@@ -10,6 +10,163 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 > Not legal advice: this output is machine-computed from published texts, carries no lawyer's
 > review, and is engineering assistance only.
 
+<!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20261216 -->
+## Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on persistent organic […]
+### `02019R1021-20260930` → `02019R1021-20261216`
+
+- **Act** `eu:32019R1021` · **In force** 2026-11-23, 2026-12-16 · **Detected** 2026-12-02
+- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 27 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Citations** `v1` = `02019R1021-20260930` · `v2` = `02019R1021-20261216`
+
+---
+
+**MODIFIED · Art. 2 — Definitions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 2 ALN 1 PO 13`, `AR 2 ALN 1 PO 14` · *dates* +2009-07-13 · *amended by* `32026R2382`
+
+Point 13 changes only its closing punctuation from a full stop to a semicolon, with no wording change. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#art_2)
+
+A new point 14 is added, defining defence readiness as the state of preparedness of a Member State or several Member States to respond to a crisis, with reference to the definition of crisis in Directive 2009/81/EC. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#art_2)
+
+*before* (`02019R1021-20260930`)
+
+> Article 2
+> Definitions
+> For the purposes of this Regulation:
+> (1) placing on the market means placing on the market as defined in point 12 of Article 3 of Regulation (EC) No 1907/2006;
+> (2) article means article as defined in point 3 of Article 3 of Regulation (EC) No 1907/2006;
+> (3) substance means substance as defined in point 1 of Article 3 of Regulation (EC) No 1907/2006;
+> (4) mixture means mixture as defined in point 2 of Article 3 of Regulation (EC) No 1907/2006;
+> (5) manufacturing means manufacturing as defined in point 8 of Article 3 of Regulation (EC) No 1907/2006;
+> (6) use means use as defined in point 24 of Article 3 of Regulation (EC) No 1907/2006;
+> (7) import means import as defined in point 10 of Article 3 of Regulation (EC) No 1907/2006;
+> (8) waste means waste as defined in point 1 of Article 3 of Directive 2008/98/EC;
+> (9) disposal means disposal as defined in point 19 of Article 3 of Directive 2008/98/EC;
+> (10) recovery means recovery as defined in point 15 of Article 3 of Directive 2008/98/EC;
+> (11) closed-system site-limited intermediate means a substance that is manufactured for, and consumed in or used for chemical processing in order to be transformed into another substance (synthesis) and where the manufacture of the intermediate and the synthesis of one or more other substances from that intermediate take place on the same site, by one or more legal entities, under strictly controlled conditions in that it is rigorously contained by technical means during its whole […truncated by emendrix: 424 characters omitted…]
+
+*after* (`02019R1021-20261216`)
+
+> Article 2
+> Definitions
+> For the purposes of this Regulation:
+> (1) placing on the market means placing on the market as defined in point 12 of Article 3 of Regulation (EC) No 1907/2006;
+> (2) article means article as defined in point 3 of Article 3 of Regulation (EC) No 1907/2006;
+> (3) substance means substance as defined in point 1 of Article 3 of Regulation (EC) No 1907/2006;
+> (4) mixture means mixture as defined in point 2 of Article 3 of Regulation (EC) No 1907/2006;
+> (5) manufacturing means manufacturing as defined in point 8 of Article 3 of Regulation (EC) No 1907/2006;
+> (6) use means use as defined in point 24 of Article 3 of Regulation (EC) No 1907/2006;
+> (7) import means import as defined in point 10 of Article 3 of Regulation (EC) No 1907/2006;
+> (8) waste means waste as defined in point 1 of Article 3 of Directive 2008/98/EC;
+> (9) disposal means disposal as defined in point 19 of Article 3 of Directive 2008/98/EC;
+> (10) recovery means recovery as defined in point 15 of Article 3 of Directive 2008/98/EC;
+> (11) closed-system site-limited intermediate means a substance that is manufactured for, and consumed in or used for chemical processing in order to be transformed into another substance (synthesis) and where the manufacture of the intermediate and the synthesis of one or more other substances from that intermediate take place on the same site, by one or more legal entities, under strictly controlled conditions in that it is rigorously contained by technical means during its whole […truncated by emendrix: 1082 characters omitted…]
+
+**MODIFIED · Art. 3 — Control of manufacturing, placing on the market and use, and the listing of substances** · applies from: unchanged
+
+*within* `AR 3 PA 4a` · *amended by* `32026R2382`
+
+A new paragraph 4a has been inserted requiring the Commission and Member States, when collecting, assessing and submitting information on socio-economic considerations under Annex F to the Convention for the risk management evaluation referred to in Article 8(7) and (8) of the Convention, to duly take into account defence readiness and specificities of the defence sector, including impact on defence production supply chains. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#art_3)
+
+The remaining paragraphs of Article 3 are unchanged between the two versions. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#art_3)
+
+*before* (`02019R1021-20260930`)
+
+> Article 3
+> Control of manufacturing, placing on the market and use, and the listing of substances
+> 1. The manufacturing, placing on the market and use of substances listed in Annex I, whether on their own, in mixtures or in articles, shall be prohibited, subject to Article 4.
+> 2. The manufacturing, placing on the market and use of substances listed in Annex II, whether on their own, in mixtures or in articles, shall be restricted, subject to Article 4.
+> 3. Member States and the Commission shall, within the assessment and authorisation schemes for existing and new substances under the relevant Union legislation, take into consideration the criteria set out in paragraph 1 of Annex D to the Convention and take appropriate measures to control existing substances and prevent the manufacturing, placing on the market and use of new substances, which exhibit characteristics of POPs.
+> 4. When preparing a proposal to the Council, pursuant to Article 218(9) TFEU, for the listing of a substance in accordance with the provisions of the Convention, the Commission shall be supported by the European Chemicals Agency (the Agency), established by Regulation (EC) No 1907/2006, as referred to in point (c) of Article 8(1). The competent authorities of Member States may forward proposals for listing to the Commission. In the further stages of the listing process, the Agency shall provide support to the Commission and the competent authorities of the Member States, as referred to in point (e) of Article […truncated by emendrix: 298 characters omitted…]
+
+*after* (`02019R1021-20261216`)
+
+> Article 3
+> Control of manufacturing, placing on the market and use, and the listing of substances
+> 1. The manufacturing, placing on the market and use of substances listed in Annex I, whether on their own, in mixtures or in articles, shall be prohibited, subject to Article 4.
+> 2. The manufacturing, placing on the market and use of substances listed in Annex II, whether on their own, in mixtures or in articles, shall be restricted, subject to Article 4.
+> 3. Member States and the Commission shall, within the assessment and authorisation schemes for existing and new substances under the relevant Union legislation, take into consideration the criteria set out in paragraph 1 of Annex D to the Convention and take appropriate measures to control existing substances and prevent the manufacturing, placing on the market and use of new substances, which exhibit characteristics of POPs.
+> 4. When preparing a proposal to the Council, pursuant to Article 218(9) TFEU, for the listing of a substance in accordance with the provisions of the Convention, the Commission shall be supported by the European Chemicals Agency (the Agency), established by Regulation (EC) No 1907/2006, as referred to in point (c) of Article 8(1). The competent authorities of Member States may forward proposals for listing to the Commission. In the further stages of the listing process, the Agency shall provide support to the Commission and the competent authorities of the Member States, as referred to in point (e) of Article […truncated by emendrix: 715 characters omitted…]
+
+**MODIFIED · Art. 13 — Monitoring of implementation** · applies from: unchanged
+
+*within* `AR 13 PA 1 ALN 4` · *amended by* `32026R2382`
+
+A new sentence is added at the end of paragraph 1 stating that Member States may make exemptions from the article on grounds of protection of Union or national defence interests for the purpose of protecting sensitive information, provided such exemptions do not undermine compliance with reporting obligations under the Convention. [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#art_13)
+
+The remainder of paragraph 1 and paragraphs 2 through 5 are unchanged between the two versions. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#art_13)
+
+*before* (`02019R1021-20260930`)
+
+> Article 13
+> Monitoring of implementation
+> 1. Without prejudice to Directives 2003/4/EC and 2007/2/EC, Member States shall draw up and publish a report containing:
+> (a) information on the application of this Regulation, including information on enforcement activities, infringements and penalties;
+> (b) information compiled from the notifications received pursuant to Article 4(2) and (3), Article 5(2) and point (b)(iv) of Article 7(4);
+> (c) information compiled from the release inventories drawn up pursuant to Article 6(1);
+> (d) information on implementation in accordance with the national implementation plans drawn up pursuant to Article 9(2);
+> (e) information on the presence of substances listed in Part A of Annex III in the environment, as compiled pursuant to Article 10;
+> (f) annual monitoring and statistical data on the actual or estimated total manufacturing and placing on the market of any substance listed in Annex I or II, including relevant indicators, overview maps, reports.
+> Member States shall update the report annually as far as new data or information is available and otherwise at least every three years.
+> Members States shall give the Commission and the Agency access to the information contained in the reports.
+> 2. Where a Member State shares the information referred to in paragraph 1, point (e), with the European Environmental Agency (the EEA), that Member State shall indicate that in the report and, in doing so, shall be deemed to have fulfilled its reporting obligations u […truncated by emendrix: 1472 characters omitted…]
+
+*after* (`02019R1021-20261216`)
+
+> Article 13
+> Monitoring of implementation
+> 1. Without prejudice to Directives 2003/4/EC and 2007/2/EC, Member States shall draw up and publish a report containing:
+> (a) information on the application of this Regulation, including information on enforcement activities, infringements and penalties;
+> (b) information compiled from the notifications received pursuant to Article 4(2) and (3), Article 5(2) and point (b)(iv) of Article 7(4);
+> (c) information compiled from the release inventories drawn up pursuant to Article 6(1);
+> (d) information on implementation in accordance with the national implementation plans drawn up pursuant to Article 9(2);
+> (e) information on the presence of substances listed in Part A of Annex III in the environment, as compiled pursuant to Article 10;
+> (f) annual monitoring and statistical data on the actual or estimated total manufacturing and placing on the market of any substance listed in Annex I or II, including relevant indicators, overview maps, reports.
+> Member States shall update the report annually as far as new data or information is available and otherwise at least every three years.
+> Members States shall give the Commission and the Agency access to the information contained in the reports.
+> Where necessary, Member States may make exemptions from this article on grounds of protection of Union or national defence interests for the purpose of protecting sensitive information provided that such exemptions do not undermine the Union’s or Member States’ compl […truncated by emendrix: 1817 characters omitted…]
+
+**MODIFIED · Annex I — ANNEX I** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AN I` · *dates* +1998-04-07 +2023-12-31 +2026-12-17 +2028-12-16 +2030-12-16 +2030-12-17 +2030-12-30 +2031-12-16 +2041-12-31 +2042-01-01 · *amended by* `32026R1972`, `32026R2035`
+
+Table entries: 2 added, 0 amended, 0 removed: "Long chain perfluorocarboxylic acids (C9-C21 PFCAs), their salts and related compounds", "Medium-chain chlorinated paraffins (MCCPs)"
+
+The list of referenced legal instruments at the start of Part A now includes an additional entry for Council Directive 98/24/EC of 7 April 1998 on the protection of the health and safety of workers from the risks related to chemical agents at work, which was not present before. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
+
+Part A also gains a new substance entry for Long chain perfluorocarboxylic acids (C9-C21 PFCAs), their salts and related compounds, following the existing Chlorpyrifos entry, complete with its own definitions, CAS and EC numbers, and specific exemption conditions. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
+
+The text describing this new entry is cut off before its conditions are fully shown, so no further difference beyond what appears before the truncation can be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
+
+*before* (`02019R1021-20260930`)
+
+> ANNEX I
+> Part A
+> Substances listed in the Convention and in the Protocol as well as substances listed only in the Convention
+> Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
+> Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive) (OJ L 263, 9.10.2007, p.1).
+> Regulation (EC) No 216/2008 of the European Parliament and of the Council of 20 February 2008 on common rules in the field of civil aviation and establishing a European Aviation Safety Agency, and repealing Council Directive 91/670/EEC, Regulation (EC) No 1592/2002 and Directive 2004/36/EC (OJ L 79, 19.3.2008, p. 1).
+> Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
+> Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
+> OJ C 10, 13.1.2016, p. 3.
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 36274 characters omitted…]
+
+*after* (`02019R1021-20261216`)
+
+> ANNEX I
+> Part A
+> Substances listed in the Convention and in the Protocol as well as substances listed only in the Convention
+> Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
+> Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive) (OJ L 263, 9.10.2007, p.1).
+> Regulation (EC) No 216/2008 of the European Parliament and of the Council of 20 February 2008 on common rules in the field of civil aviation and establishing a European Aviation Safety Agency, and repealing Council Directive 91/670/EEC, Regulation (EC) No 1592/2002 and Directive 2004/36/EC (OJ L 79, 19.3.2008, p. 1).
+> Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
+> Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
+> OJ C 10, 13.1.2016, p. 3.
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 49130 characters omitted…]
+<!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20261216 -->
+
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20260930 -->
 ## Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on persistent organic […]
 ### `02019R1021-20260101` → `02019R1021-20260930`

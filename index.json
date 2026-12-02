@@ -772,15 +772,15 @@
       "key": "32019R1021",
       "title": "Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on persistent organic pollutants (recast) (Text with EEA relevance.)",
       "index": "eu/32019R1021/index.json",
-      "index_sha256": "9e312435def07904d0452270f83b577733bb5cfd8bedf1170d6b95eb80d2e66c",
-      "events": 15,
-      "changes": 23,
-      "provisions": 10,
+      "index_sha256": "bf725f5d83301700e9c4af4809f16008d00b4948cf7daac6137ea1722a7fdddb",
+      "events": 16,
+      "changes": 27,
+      "provisions": 12,
       "disputed": 2,
-      "newest_version": "02019R1021-20260930",
-      "newest_in_force": "2026-09-30",
+      "newest_version": "02019R1021-20261216",
+      "newest_in_force": "2026-12-16",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-10-17"
+      "updated_on": "2026-12-02"
     },
     {
       "corpus": "eu",
