@@ -10,6 +10,301 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 > Not legal advice: this output is machine-computed from published texts, carries no lawyer's
 > review, and is engineering assistance only.
 
+<!-- emendrix:entry b7f4a1c2-9e3d 02013R1308-20300319 -->
+## Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common […]
+### `02013R1308-20260818` → `02013R1308-20300319`
+
+- **Act** `eu:32013R1308` · **In force** 2027-09-19, 2028-08-19, 2029-08-19, 2030-03-19 · **Detected** 2026-12-16
+- **Touched** 9 provisions — 8 substantive · 0 date-only · 1 with no text · **3 disputed**
+- **Diff** 1 inserted · 8 modified · 0 deleted · 0 renumbered · 0 deferred · 251 unchanged
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Citations** `v1` = `02013R1308-20260818` · `v2` = `02013R1308-20300319`
+
+---
+
+**MODIFIED · Art. 3 — Definitions** · applies from: unchanged
+
+*within* `AR 3 PA 3 ALN 1`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The footnote identifying the second referenced regulation now attributes its title, repealing clauses, and page citation to Regulation (EU) 2021/2115 instead of Regulation (EU) 2021/2116. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
+
+The wording of that footnote also changes slightly, referring to "the common agricultural policy" rather than "the Common agricultural policy" and to "Regulations (EU) No 1305/2013 and (EU) No 1307/2013" rather than listing them as separate instruments each tied to "of the European Parliament and of the Council". [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
+
+*before* (`02013R1308-20260818`)
+
+> Article 3
+> Definitions
+> 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
+> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
+> 3. The definitions set out in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115 of the European Parliament and of the Council
+> Regulation (EU) 2021/2116 of the European Parliament and of the Council of 2 December 2021 establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulation (EU) No 1305/2013 of the European Parliament and of the Council and Regulation (EU) No 1307/2013 of the European Parliament and of the Council (OJ L 435, 6.12.2021, p1). apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
+> 4. The Commission shall be empowered to adopt delegated acts, in accordance with Article 227, amending the definitions concerning the sectors set out in Annex II to the extent necessary to update the definitions in light of market developments without adding new definitions.
+> 5. For the purposes of this Regulation:
+> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) […truncated by emendrix: 1309 characters omitted…]
+
+*after* (`02013R1308-20300319`)
+
+> Article 3
+> Definitions
+> 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
+> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
+> 3. The definitions set out in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115 of the European Parliament and of the Council
+> Regulation (EU) 2021/2115 of the European Parliament and of the Council of 2 December 2021 establishing rules on support for strategic plans to be drawn up by Member States under the common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulations (EU) No 1305/2013 and (EU) No 1307/2013 (OJ L 435, 6.12.2021, p. 1). apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
+> 4. The Commission shall be empowered to adopt delegated acts, in accordance with Article 227, amending the definitions concerning the sectors set out in Annex II to the extent necessary to update the definitions in light of market developments without adding new definitions.
+> 5. For the purposes of this Regulation:
+> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) of Regulation (EU) No 1303/2013 of the European Parliament and of the Council
+> Regulation (EU) No 130 […truncated by emendrix: 1209 characters omitted…]
+
+**MODIFIED · Art. 67 — De minimis** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 67 ALN 1`, `AR 67 PA 1`, `AR 67 PA 2` · *dates* -2007-12-31 · *amended by* `32026R0471`
+
+The two paragraphs based on the 2007 transitional planting right regime and the fixed 31 December 2007 reference date have been replaced by a single paragraph that instead ties non-application of the authorisation scheme to the vineyard area not exceeding 10000 hectares in at least three of the previous five marketing years, with the Member State able to decide otherwise. [Art. 67, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_67) [Art. 67, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_67)
+
+The revised text also adds a rule stating that when the area condition is no longer met, the scheme of authorisations applies from the start of the marketing year following the one in which the condition ceased to be fulfilled, a mechanism absent from the earlier version. [Art. 67, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_67)
+
+*before* (`02013R1308-20260818`)
+
+> Article 67
+> De minimis
+> 1. The scheme of authorisations for vine plantings established in this Chapter shall not apply in Member States where the transitional planting right regime established in Subsection II of Section IVa of Chapter III of Title I of Part II of Regulation (EC) No 1234/2007 did not apply on 31 December 2007.
+> 2. Member States to which the regime referred to in paragraph 1 applied on 31 December 2007, and in respect of which the areas currently planted with vines do not exceed 10000 hectares, may decide not to implement the scheme of authorisations for vine plantings established in this Chapter.
+
+*after* (`02013R1308-20300319`)
+
+> Article 67
+> De minimis
+> The scheme of authorisations for vine plantings established in this Chapter shall not apply in Member States where the vineyard area has not exceeded 10000 ha in at least three of the previous five marketing years unless the Member State decides to implement the scheme of authorisations. Where the condition of the area not exceeding 10000 ha is no longer fulfilled, the scheme of authorisations for vine plantings shall apply as from the beginning of the marketing year following that in which the condition ceased to be fulfilled.
+
+**INSERTED · Art. 88a — Optional terms for commercial modalities** · applies from: unknown (an inserted provision states its own application date only in prose)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+This is a newly inserted article setting out optional terms, such as "fair or equitable" and "short supply chain", that may be used in labelling, presentation, advertising, or commercial documents for products in the sectors listed in Article 1(2), subject to conditions concerning stability, equitable pricing, and collective initiatives, or concerning direct or close connections between farmers and final consumers. [Art. 88a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_88a)
+
+The provision also empowers the Commission to adopt delegated acts adding equivalent terms or further specifying conditions, allows Member States to add further national conditions without prohibiting the use of the terms for products lawfully produced or marketed elsewhere, and states that the article does not affect the rules in Regulation (EU) No 1169/2011. [Art. 88a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_88a)
+
+*after* (`02013R1308-20300319`)
+
+> Article 88a
+> Optional terms for commercial modalities
+> 1. The term fair or equitable or terms having an equivalent meaning to those terms may be used, alone or in combination with other terms, on the labelling of, in the presentation of, on advertising material for or on the commercial documents related to a product of the sectors listed in Article 1(2) that is placed on the market, provided that those terms are used to inform purchasers about existing modalities for the organisation of production, distribution, or placing on the market, that aim to ensure at least the following:
+> (a) stability, including through the contracts between the producers and buyers, transparency in the relationships between farmers and purchasers along the supply chain, and transparency in the information about participating farmers;
+> (b) a price for their products that is considered by participating farmers to be equitable and remunerative; and
+> (c) collective initiatives pursuing one or more of the United Nations Sustainable Development Goals, notably contributing to the development of rural communities, in particular through the promotion of democratically managed collective organisations of farmers.
+> For the purpose of point (b) of the first subparagraph, the price may take into account relevant available data on production costs.
+> 2. The term short supply chain may be used, alone or in combination with other terms, on the labelling of, in the presentation of, on advertising material for or on the com […truncated by emendrix: 1955 characters omitted…]
+
+**MODIFIED · Art. 119 — Compulsory particulars** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 119 PA 1 ALN 1 PTA (a)`, `AR 119 PA 1 ALN 1 PTA (a) PTI (i)`, `AR 119 PA 1 ALN 1 PTA (a) PTI (ii)`, `AR 119 PA 1 ALN 1 PTA (j)`, `AR 119 PA 1 ALN 1 PTA (k)`, `AR 119 PA 1 ALN 2`, `AR 119 PA 6 ALN 1` · *dates* -2027-09-19 -2030-03-19 · *amended by* `32026R0471`
+
+The terms used for de-alcoholised grapevine products changed from "de-alcoholised" and "partially de-alcoholised" to "alcohol-free" and "reduced alcohol", with the alcohol-free term now also requiring the expression 0,0% where strength does not exceed 0,05% by volume, and the reduced-alcohol term now requiring a reduction of at least 30% below the category minimum rather than merely being below it. [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
+
+A new point (k) was added requiring the term "produced by de-alcoholisation" for grapevine products that underwent full or partial de-alcoholisation, and a new sentence was added stating that the obligation to indicate compulsory particulars on packaging applies only once in respect of that packaging. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
+
+Paragraph 6 was replaced: instead of stating that Article 1, point (8), applies from 19 March 2030 and Article 1, point (10)(a), applies from 19 September 2027, it now provides a derogation from paragraph 1 exempting wine products solely intended for export from the requirement to indicate the particulars referred to in points (h) and (i). [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
+
+*before* (`02013R1308-20260818`)
+
+> Article 119
+> Compulsory particulars
+> 1. Labelling and presentation of the products referred to in points 1 to 11, 13, 15 and 16 of Part II of Annex VII marketed in the Union or for export shall contain the following compulsory particulars:
+> (a) the designation for the category of the grapevine product in accordance with Annex VII, Part II. For grapevine products categories defined under Annex VII, Part II, points (1) and points (4) to (9), where such products have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E, the designation of the category shall be accompanied by:
+> (i) the term de-alcoholised if the actual alcoholic strength of the product is no more than 0,5 % by volume; or
+> (ii) the term partially de-alcoholised if the actual alcoholic strength of the product is above 0,5 % by volume and is below the minimum actual alcoholic strength of the category before de-alcoholisation;
+> (b) for wines with a protected designation of origin or a protected geographical indication:
+> (i) the term "protected designation of origin" or "protected geographical indication"; and
+> (ii) the name of the protected designation of origin or the protected geographical indication;
+> (c) the actual alcoholic strength by volume;
+> (d) an indication of provenance;
+> (e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;
+> (f) an indication of the i […truncated by emendrix: 3114 characters omitted…]
+
+*after* (`02013R1308-20300319`)
+
+> Article 119
+> Compulsory particulars
+> 1. Labelling and presentation of the products referred to in points 1 to 11, 13, 15 and 16 of Part II of Annex VII marketed in the Union or for export shall contain the following compulsory particulars:
+> (a) the designation for the category of the grapevine product in accordance with Part II of Annex VII. For grapevine product categories defined under Part II, point (1) and points (4) to (9) of Annex VII, where a de-alcoholisation treatment in accordance with Part I, Section E of Annex VIII, has been applied to the totality or to part of the product, that designation supplemented by:
+> (i) the term alcohol-free if the actual alcoholic strength of the product does not exceed 0,5 % by volume; accompanied by the expression 0,0 %, if the actual alcoholic strength of the product does not exceed 0,05 % by volume;
+> (ii) the term reduced alcohol if the actual alcoholic strength of the product is above 0,5 % by volume and is at least 30 % below the minimum actual alcoholic strength of the products in the category before de-alcoholisation;
+> (b) for wines with a protected designation of origin or a protected geographical indication:
+> (i) the term "protected designation of origin" or "protected geographical indication"; and
+> (ii) the name of the protected designation of origin or the protected geographical indication;
+> (c) the actual alcoholic strength by volume;
+> (d) an indication of provenance;
+> (e) an indication of the bottler or, in the case of sparkling wine […truncated by emendrix: 3635 characters omitted…]
+
+**MODIFIED · Art. 148 — Contractual relations in the milk and milk products sector** · applies from: unchanged
+
+*within* `AR 148 PA 1 ALN 1`, `AR 148 PA 1 ALN 2`, `AR 148 PA 1 ALN 2 PTA (a)`, `AR 148 PA 1 ALN 2 PTA (b)`, `AR 148 PA 1 ALN 3`, `AR 148 PA 1 ALN 4`, `AR 148 PA 1 ALN 5`, `AR 148 PA 2 ALN 1`, `AR 148 PA 2 ALN 1 PTA (a)`, `AR 148 PA 2 ALN 1 PTA (b)`, `AR 148 PA 2 ALN 1 PTA (c)`, `AR 148 PA 2 ALN 2`, `AR 148 PA 2 ALN 3`, `AR 148 PA 3 ALN 1`, `AR 148 PA 3 ALN 2`, `AR 148 PA 4 ALN 1`, `AR 148 PA 4 ALN 1 PTA (a)`, `AR 148 PA 4 ALN 1 PTA (b)`, `AR 148 PA 4 ALN 1 PTA (c)`, `AR 148 PA 4 ALN 2`, `AR 148 PA 4 ALN 3`, `AR 148 PA 5 ALN 1`, `AR 148 PA 5 ALN 1 PTA (a)`, `AR 148 PA 5 ALN 1 PTA (b)`, `AR 148 PA 6 ALN 1`, `AR 148 PA 6 ALN 1 PTA (a)`, `AR 148 PA 6 ALN 1 PTA (b)`, `AR 148 PA 6 ALN 1 PTA (c)`, `AR 148 PA 6 ALN 1 PTA (d)`, `AR 148 PA 6 ALN 1 PTA (e)`, `AR 148 PA 7`, `AR 148 PA 8`, `AR 148 PA 9`, `AR 148 PA 10`, `AR 148 PA 11`, `AR 148 PA 1a` · *amended by* `32026R1739`
+
+The provision moves from a scheme where Member States could choose to make written contracts or offers compulsory for raw milk deliveries, to a default rule applying a written contract obligation across the Union to deliveries of milk and milk products by farmers, farmers' associations, producer organisations or associations of producer organisations to processors, collectors, distributors or retailers, subject to the listed exceptions and Member State options. [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_148) [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_148)
+
+The contract content requirements are expanded and renumbered, adding new elements such as electronic form, production cost changes affecting farmer remuneration, revision clauses tied to contracts longer than six months, application of agreed reductions, and references to Member State-published indicators and sources like the EU Agri-food Chain Observatory. [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_148)
+
+New paragraphs are introduced covering mediation mechanisms available to contracting parties, additional cases where a contract is not required including micro and small enterprises and deliveries below a value threshold, a right for farmers to request a contract when none is required, and a possible registration obligation for purchasers, alongside renumbered notification and implementing-act provisions. [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_148) [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_148)
+
+*before* (`02013R1308-20260818`)
+
+> Article 148
+> Contractual relations in the milk and milk products sector
+> 1. Where a Member State decides that every delivery of raw milk in its territory by a farmer to a processor of raw milk must be covered by a written contract between the parties and/or decides that first purchasers must make a written offer for a contract for the delivery of raw milk by the farmers, such contract and/or such offer for a contract shall fulfil the conditions laid down in paragraph 2.
+> Where a Member State decides that deliveries of raw milk by a farmer to a processor of raw milk must be covered by a written contract between the parties, it shall also decide which stage or stages of the delivery shall be covered by such a contract if the delivery of raw milk is made through one or more collectors.
+> For the purposes of this Article, a "collector" means an undertaking which transports raw milk from a farmer or another collector to a processor of raw milk or another collector, where the ownership of the raw milk is transferred in each case.
+> 1a. Where Member States do not make use of the possibilities provided for in paragraph 1 of this Article, a producer, a producer organisation, or an association of producer organisations may require that any delivery in raw milk to a processor of raw milk be the subject of a written contract between the parties and/or be the subject of a written offer for a contract from the first purchasers, under the conditions laid down in the first subparagraph of paragraph […truncated by emendrix: 4208 characters omitted…]
+
+*after* (`02013R1308-20300319`)
+
+> Article 148
+> Contractual relations in the milk and milk products sector
+> 1. Deliveries in the Union of milk and milk products by farmers, including farmers’ associations, or by producer organisations or associations of producer organisations, to processors, collectors, distributors or retailers shall be covered by a written contract between those parties.
+> The obligation referred to in the first subparagraph shall apply only to the following:
+> (a) farmers producing raw milk on their holdings or processing the raw milk produced on their holdings into milk and milk products;
+> (b) farmers’ associations, producer organisations or associations of producer organisations processing or marketing products as referred to in point (a).
+> Such a written contract shall fulfil the conditions laid down in paragraphs 4 and 8.
+> After consulting the relevant representatives of farmers or the interbranch organisations recognised in accordance with Article 163(1), Member States may decide that the inclusion of indicators, indices or methods of calculation of the final price referred to in paragraph 4, point (c)(i), second indent, of this Article shall not be compulsory and that the delivery shall not be covered by the requirements in paragraph 4, point (c)(iii), regarding a revision clause if the effects of predictability, transparency and price transmission can be otherwise achieved for the milk or milk products concerned, or that the obligation to include the elements referred to in paragraph 4, point […truncated by emendrix: 8548 characters omitted…]
+
+**MODIFIED · Art. 153** · applies from: unknown
+
+*amended by* `32026R1739`
+
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+
+*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+
+*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+
+**MODIFIED · Art. 168 — Contractual relations** · applies from: unchanged
+
+*within* `AR 168 PA 1 ALN 1`, `AR 168 PA 1 ALN 1 PTA (a)`, `AR 168 PA 1 ALN 1 PTA (b)`, `AR 168 PA 1 ALN 2`, `AR 168 PA 1 ALN 2 PTA (a)`, `AR 168 PA 1 ALN 2 PTA (b)`, `AR 168 PA 1 ALN 3`, `AR 168 PA 2 ALN 1`, `AR 168 PA 2 ALN 1 PTA (a)`, `AR 168 PA 2 ALN 1 PTA (b)`, `AR 168 PA 2 ALN 2`, `AR 168 PA 2 ALN 3`, `AR 168 PA 3 ALN 1`, `AR 168 PA 3 ALN 2`, `AR 168 PA 4 ALN 1`, `AR 168 PA 4 ALN 1 PTA (b)`, `AR 168 PA 4 ALN 1 PTA (c) PTI (i)`, `AR 168 PA 4 ALN 1 PTA (c) PTI (ii)`, `AR 168 PA 4 ALN 1 PTA (c) PTI (iii)`, `AR 168 PA 4 ALN 1 PTA (c) PTI (iv)`, `AR 168 PA 4 ALN 1 PTA (c) PTI (v)`, `AR 168 PA 4 ALN 1 PTA (c) PTI (vi)`, `AR 168 PA 5 ALN 1`, `AR 168 PA 5 ALN 1 PTA (a)`, `AR 168 PA 5 ALN 1 PTA (b)`, `AR 168 PA 6 ALN 1`, `AR 168 PA 6 ALN 1 PTA (a)`, `AR 168 PA 6 ALN 1 PTA (b)`, `AR 168 PA 6 ALN 1 PTA (c)`, `AR 168 PA 6 ALN 1 PTA (d)`, `AR 168 PA 6 ALN 1 PTA (e)`, `AR 168 PA 6 ALN 1 PTA (f)`, `AR 168 PA 6 ALN 2`, `AR 168 PA 6 ALN 3`, `AR 168 PA 7 ALN 1`, `AR 168 PA 7 ALN 2`, `AR 168 PA 8 ALN 1`, `AR 168 PA 8 ALN 2`, `AR 168 PA 8 ALN 2 PTA (a)`, `AR 168 PA 8 ALN 2 PTA (b)`, `AR 168 PA 8 ALN 3`, `AR 168 PA 9`, `AR 168 PA 10`, `AR 168 PA 11`, `AR 168 PA 1a` · *amended by* `32026R1739`
+
+The provision changes from allowing Member States to decide whether written contracts or offers for contracts are required for deliveries in a sector, to making a written contract compulsory by default for deliveries by farmers, farmers' associations, producer organisations or associations thereof to processors, distributors or retailers, subject to specified exceptions and Member State options. [Art. 168, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_168) [Art. 168, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_168)
+
+The mandatory content elements for such contracts or offers are restated with additions, including reference to electronic written form, to production cost changes affecting farmer remuneration as a factor for price calculation, to a revision clause triggerable by the farmer or producer organisation for contracts with a minimum duration longer than twelve months, and to reductions agreed between the parties regarding payment. [Art. 168, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_168)
+
+The derogations and exemptions from the written contract requirement are reworded and expanded to cover deliveries to producer organisations as well as cooperatives, free or unsellable product deliveries, small enterprises, low-value deliveries, simultaneous or near-simultaneous payment, seasonal or perishable products, traditional selling practices, and other justified reasons, replacing the earlier narrower set of exceptions and mediation provisions. [Art. 168, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_168) [Art. 168, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_168)
+
+*before* (`02013R1308-20260818`)
+
+> Article 168
+> Contractual relations
+> 1. Without prejudice to Article 148 concerning the milk and milk products sector and Article 125 concerning the sugar sector, if a Member State decides, in respect of agricultural products from a sector listed in Article 1(2), other than milk and milk products and sugar:
+> (a) that every delivery in its territory of those products by a producer to a processor or distributor must be covered by a written contract between the parties; and/or
+> (b) that the first purchasers must make a written offer for a contract for the delivery in its territory of those agricultural products by the producer,
+> such a contract or such an offer for a contract shall fulfil the conditions laid down in paragraphs 4 and 6 of this Article.
+> 1a. Where Member States do not make use of the possibilities provided for in paragraph 1 of this Article, a producer, a producer organisation or an association of producer organisations, in respect of agricultural products in a sector referred to in Article 1(2) other than the milk, milk products and sugar sector, may require that any delivery of its products to a processor or distributor be the subject of a written contract between the parties and/or be the subject of a written offer for a contract from the first purchasers, under the conditions laid down in paragraph 4 and in the first subparagraph of paragraph 6 of this Article.
+> If the first purchaser is a micro, small or medium-sized enterprise within the meaning of Recommendation 20 […truncated by emendrix: 4949 characters omitted…]
+
+*after* (`02013R1308-20300319`)
+
+> Article 168
+> Contractual relations
+> 1. Deliveries in the Union of agricultural products from a sector listed in Article 1(2) other than milk and milk products and sugar by farmers, including farmers’ associations, or by producer organisations or associations of producer organisations, to processors, distributors or retailers, shall be covered by a written contract between the relevant parties.
+> The obligation referred to in the first subparagraph shall apply only to the following:
+> (a) farmers producing agricultural products of the soil or of stockfarming or processing such products produced on their holdings;
+> (b) farmers’ associations, producer organisations or associations of producer organisations processing or marketing products as referred to in point (a).
+> Such a written contract shall fulfil the conditions laid down in paragraphs 4 and 8.
+> 2. Member States may also decide that:
+> (a) the delivery of agricultural products by or to operators that are not covered by paragraph 1 is to be covered by a written contract;
+> (b) a written offer for a contract for the delivery of agricultural products is mandatory;
+> In respect of written offers for a contract referred to in point (b) of the first subparagraph of this paragraph, the Member State concerned may decide that such an offer is to be made either by the first purchasers of agricultural products or by the farmer, including a farmers’ association, or by a producer organisation or an association of producer organisations.
+> Contracts re […truncated by emendrix: 8034 characters omitted…]
+
+**MODIFIED · Annex VII — DEFINITIONS, DESIGNATIONS AND SALES DESCRIPTION OF PRODUCTS REFERRED TO IN ARTICLE 78** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AN VII`, `AN VII PTA (d)`, `AN VII PTA (e)`, `AN VII PTA (e) PTI (i)`, `AN VII PTA (e) PTI (ii)`, `AN VII PTA (f)`, `AN VII PTA (f) PTI (i)`, `AN VII PTA (f) PTI (ii)`, `AN VII PTA (f) PTI (iii)`, `AN VII PTA (g)`, `AN VII PTA (h)`, `AN VII PTA (i)`, `AN VII PTA (j)`, `AN VII PTA (k)`, `AN VII PTA (l)`, `AN VII PTA (m)`, `AN VII PTA (n)`, `AN VII PTA (o)`, `AN VII PTA (p)`, `AN VII PTA (q)`, `AN VII PTA (r)`, `AN VII PTA (s)`, `AN VII PTA (t)`, `AN VII PTA (u)`, `AN VII PTA (v)`, `AN VII PTA (w)`, `AN VII PTA (x)`, `AN VII PTA (y)`, `AN VII PTA (z)`, `AN VII PTA (aa)`, `AN VII PTA (ab)`, `AN VII PTA (ac)`, `AN VII PTA (ad)`, `AN VII PTA (ae)`, `AN VII PTI (i)`, `AN VII PTI (ii)`, `AN VII PTI (iii)` · *dates* +2015-11-25 · *amended by* `32026R1739`
+
+A new Part Ia, titled "Meat and meat products designations," has been inserted after Part I, setting out definitions of meat and meat products and a reserved list of terms (such as beef, veal, pork, poultry, chicken, turkey, duck, goose, lamb, mutton, ovine, goat, and various cuts) to be used only for meat products or in combination with an animal species name. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
+
+This new Part Ia also states that the term meat and the listed terms shall not be used to designate food consisting of, isolated from or produced from cell culture or tissue culture derived from animals, plants, micro-organisms, fungi or algae within the meaning of Regulation (EU) 2015/2283, and allows the listed terms to be combined to designate meat products or used with other words for composite products. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
+
+The remainder of the Annex, including Parts I through VII as shown, is unchanged in wording between the two versions, and the AFTER text is truncated at the same point in Part VII as the BEFORE text, so no further differences beyond the insertion of Part Ia can be described. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
+
+*before* (`02013R1308-20260818`)
+
+> ANNEX VII
+> DEFINITIONS, DESIGNATIONS AND SALES DESCRIPTION OF PRODUCTS REFERRED TO IN ARTICLE 78
+> For the purposes of this Annex, the "sale description" means the name under which a foodstuff is sold, within the meaning of Article 5(1) of Directive 2000/13/EC, or the name of the food, within the meaning of Article 17 of Regulation (EU) No 1169/2011.
+> PART I
+> Meat of bovine animals aged less than 12 months
+> I. Definition
+> For the purposes of this Part of this Annex, "meat" means all carcases, meat on the bone or boned, and offal, whether or not cut, intended for human consumption, obtained from bovine animals aged less than 12 months, presented fresh, frozen or deep-frozen, whether or not wrapped or packed.
+> II. Classification of bovine animals aged less than 12 months at the slaughterhouse
+> On slaughter, all bovine animals aged less than 12 months shall be classified by the operators, under the supervision of the competent authority, in one of the following two categories:
+> (A) Category V: bovine animals aged less than eight months
+> Category identification letter: V;
+> (B) Category Z: bovine animals aged from 8 months to less than 12 months
+> Category identification letter: Z.
+> This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
+> R […truncated by emendrix: 53207 characters omitted…]
+
+*after* (`02013R1308-20300319`)
+
+> ANNEX VII
+> DEFINITIONS, DESIGNATIONS AND SALES DESCRIPTION OF PRODUCTS REFERRED TO IN ARTICLE 78
+> For the purposes of this Annex, the "sale description" means the name under which a foodstuff is sold, within the meaning of Article 5(1) of Directive 2000/13/EC, or the name of the food, within the meaning of Article 17 of Regulation (EU) No 1169/2011.
+> PART I
+> Meat of bovine animals aged less than 12 months
+> I. Definition
+> For the purposes of this Part of this Annex, "meat" means all carcases, meat on the bone or boned, and offal, whether or not cut, intended for human consumption, obtained from bovine animals aged less than 12 months, presented fresh, frozen or deep-frozen, whether or not wrapped or packed.
+> II. Classification of bovine animals aged less than 12 months at the slaughterhouse
+> On slaughter, all bovine animals aged less than 12 months shall be classified by the operators, under the supervision of the competent authority, in one of the following two categories:
+> (A) Category V: bovine animals aged less than eight months
+> Category identification letter: V;
+> (B) Category Z: bovine animals aged from 8 months to less than 12 months
+> Category identification letter: Z.
+> This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
+> R […truncated by emendrix: 55954 characters omitted…]
+
+**MODIFIED · Annex X — PURCHASE TERMS FOR BEET DURING THE PERIODREFERRED TO IN ARTICLE 125(3)** · applies from: unchanged
+
+*within* `AN X`, `AN X PO 1`, `AN X PO 2` · *amended by* `32026R1739`
+
+Point I now requires that delivery contracts be made in writing before delivery of the beet and adds that pluriannual contracts of more than 12 months must include a revision clause that can be triggered by the farmer, a farmers' association, a producer organisation or an association of producer organisations. [Annex X, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_X)
+
+Point II adds a requirement that the purchase price be calculated by combining factors set out in the contract, including objective indicators, indices or calculation methods reflecting market conditions, production cost elements affecting farmer remuneration, delivered quantities and beet quality, with a mechanism for Member States to determine such indicators and for parties to use them or other indicators. [Annex X, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_X)
+
+Point III now also requires delivery contracts to contain rules applicable in the event of force majeure, and a new Point IXa allows Member States to require sugar undertakings to register written delivery contracts before delivery of the sugar beet. [Annex X, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_X)
+
+*before* (`02013R1308-20260818`)
+
+> ANNEX X
+> PURCHASE TERMS FOR BEET DURING THE PERIODREFERRED TO IN ARTICLE 125(3)
+> POINT I
+> 1. Delivery contracts shall be made in writing for a specified quantity of beet.
+> 2. The duration of the delivery contracts may be pluriannual.
+> 3. Delivery contracts may specify whether an additional quantity of beet may be supplied, and under what terms.
+> POINT II
+> 1. Delivery contracts shall indicate the purchase prices for the quantities of beet referred to in Point I.
+> 2. The price referred to in paragraph 1 shall apply to sugar beet of sound, fair and marketable quality having a sugar content of 16 % at the reception point.
+> The price shall be adjusted by price increases or reductions, agreed by the parties in advance, to allow for deviations from the quality referred to in the first subparagraph.
+> 3. The delivery contract shall specify how the evolution of market prices is to be allocated between the parties.
+> 4. Delivery contracts shall lay down a fixed sugar content for beet. They shall include a conversion scale showing the different sugar contents and factors for converting the quantities of beet supplied into quantities corresponding to the sugar content shown in the delivery contract.
+> The scale shall be based on the yields corresponding to the different sugar contents.
+> POINT III
+> Delivery contracts shall contain provisions concerning the staggering and normal duration of beet deliveries.
+> POINT IV
+> 1. Delivery contracts shall provide for beet collection places and the conditions linked to […truncated by emendrix: 4792 characters omitted…]
+
+*after* (`02013R1308-20300319`)
+
+> ANNEX X
+> PURCHASE TERMS FOR BEET DURING THE PERIODREFERRED TO IN ARTICLE 125(3)
+> POINT I
+> 1. Delivery contracts shall be made in writing for a specified quantity of beet before its delivery.
+> 2. The duration of the delivery contracts may be pluriannual. In the case of contracts with a minimum duration that is longer than 12 months, the contract shall include a revision clause that may be triggered by the farmer, including a farmers’ association, or by a producer organisation or an association of producer organisations.
+> 3. Delivery contracts may specify whether an additional quantity of beet may be supplied, and under what terms.
+> POINT II
+> 1. Delivery contracts shall indicate the purchase prices for the quantities of beet referred to in Point I.
+> 2. The price referred to in paragraph 1 shall apply to sugar beet of sound, fair and marketable quality having a sugar content of 16 % at the reception point.
+> The price shall be adjusted by price increases or reductions, agreed by the parties in advance, to allow for deviations from the quality referred to in the first subparagraph.
+> The price shall be calculated by combining various factors set out in the contract, which shall include objective indicators, indices or methods of calculation of the final price, that are easily accessible and comprehensible and that reflect changes in market conditions and changes in relevant elements of production costs which impact the remuneration of farmers, the quantities delivered and the quality or comp […truncated by emendrix: 6243 characters omitted…]
+<!-- emendrix:entry-end b7f4a1c2-9e3d 02013R1308-20300319 -->
+
 <!-- emendrix:entry b7f4a1c2-9e3d 02013R1308-20260818 -->
 ## Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common […]
 ### `02013R1308-20260318` → `02013R1308-20260818`
