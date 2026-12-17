@@ -14,7 +14,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ## Regulation (EU) 2023/956 of the European Parliament and of the Council of 10 May 2023 establishing a carbon border […]
 ### `32023R0956` → `02023R0956-20251020`
 
-- **Act** `eu:32023R0956` · **In force** 2025-10-20 · **Detected** 2026-08-12
+- **Act** `eu:32023R0956` · **In force** 2025-10-20 · **Detected** 2026-12-17
 - **Touched** 33 provisions — 33 substantive · 0 date-only · 0 with no text · **2 disputed**
 - **Diff** 4 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 13 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
@@ -26,9 +26,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AR 2 PA 3 ALN 1`, `AR 2 PA 3 ALN 1 PTA (a)`, `AR 2 PA 3 ALN 1 PTA (b)`, `AR 2 PA 3 ALN 1 PTA (c)`, `AR 2 PA 3a` · *dates* -2009-11-16 · *amended by* `32025R2083`
 
-Paragraph 3 no longer excludes goods below a negligible-value threshold imported into the customs territory or contained in travellers' personal luggage, retaining only the exclusion for goods moved or used in military activities. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2)
+Paragraph 3 no longer excludes goods below a negligible-value threshold or goods in travellers' personal luggage below that threshold, and now contains only the exclusion for goods moved or used in military activities. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2)
 
-A new paragraph 3a has been added excluding electricity generated, and hydrogen originating, on the continental shelf or in the exclusive economic zone of a Member State or of listed third countries or territories. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2)
+A new paragraph 3a has been added excluding electricity generated, and hydrogen originating, on the continental shelf or in the exclusive economic zone of a Member State or of a listed country or territory. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2)
 
 *before* (`32023R0956`)
 
@@ -38,7 +38,7 @@ A new paragraph 3a has been added excluding electricity generated, and hydrogen 
 > 2. This Regulation also applies to goods listed in Annex I to this Regulation originating in a third country, where those goods, or processed products from those goods resulting from the inward processing procedure referred to in Article 256 of Regulation (EU) No 952/2013, are brought to an artificial island, a fixed or floating structure, or any other structure on the continental shelf or in the exclusive economic zone of a Member State that is adjacent to the customs territory of the Union.
 > The Commission shall adopt implementing acts laying down detailed conditions for the application of the CBAM to such goods, in particular as regards the notions equivalent to those of importation into the customs territory of the Union and of release for free circulation, as regards the procedures relating to the submission of the CBAM declaration in respect of such goods and the controls to be carried out by customs authorities. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 29(2) of this Regulation.
 > 3. By way of derogation from paragraphs 1 and 2, this Regulation shall not apply to:
-> (a) goods listed in Annex I […truncated by emendrix: 7490 characters omitted…]
+> (a) goods listed in Annex I […truncated by emendrix: 7492 characters omitted…]
 
 *after* (`02023R0956-20251020`)
 
@@ -47,17 +47,15 @@ A new paragraph 3a has been added excluding electricity generated, and hydrogen 
 > 1. This Regulation applies to goods listed in Annex I originating in a third country, where those goods, or processed products from those goods resulting from the inward processing procedure referred to in Article 256 of Regulation (EU) No 952/2013, are imported into the customs territory of the Union.
 > 2. This Regulation also applies to goods listed in Annex I to this Regulation originating in a third country, where those goods, or processed products from those goods resulting from the inward processing procedure referred to in Article 256 of Regulation (EU) No 952/2013, are brought to an artificial island, a fixed or floating structure, or any other structure on the continental shelf or in the exclusive economic zone of a Member State that is adjacent to the customs territory of the Union.
 > The Commission shall adopt implementing acts laying down detailed conditions for the application of the CBAM to such goods, in particular as regards the notions equivalent to those of importation into the customs territory of the Union and of release for free circulation, as regards the procedures relating to the submission of the CBAM declaration in respect of such goods and the controls to be carried out by customs authorities. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 29(2) of this Regulation.
-> 3. By way of derogation from paragraphs 1 and 2, this Regulation shall not apply to goods to be moved or used in […truncated by emendrix: 7196 characters omitted…]
+> 3. By way of derogation from paragraphs 1 and 2, this Regulation shall not apply to goods to be moved or used in […truncated by emendrix: 7197 characters omitted…]
 
 **INSERTED · Art. 2a — De minimis exemption** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32025R2083`
 
-A new Article 2a introduces a de minimis exemption allowing importers, including authorised CBAM declarants, to be exempted from obligations under the Regulation where the net mass of imported goods in a calendar year does not cumulatively exceed a single mass-based threshold set in Annex VII, with that exemption to be declared in the customs declaration. [Art. 2a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2a)
+A new Article 2a has been inserted, introducing a de minimis exemption that releases importers, including authorised CBAM declarants, from obligations under the Regulation when the net mass of imported goods in a calendar year does not cumulatively exceed a single mass-based threshold set out in Annex VII. [Art. 2a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2a)
 
-The new article also sets out that exceeding the threshold within a calendar year subjects the importer or declarant to all obligations for all emissions embedded in goods imported that year, and requires the Commission to assess annually by 30 April whether the threshold keeps exempted emissions at or below 1%, adjusting it by delegated act under Article 28 when the deviation exceeds 15 tonnes. [Art. 2a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2a)
-
-The provision further states that it does not apply to imports of electricity or hydrogen. [Art. 2a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2a)
+The new provision also sets out that exceeding the threshold within a calendar year triggers full obligations for all emissions embedded in that year's imports, establishes an annual Commission assessment and possible delegated-act adjustment of the threshold, and excludes imports of electricity or hydrogen from the Article's scope. [Art. 2a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_2a)
 
 *after* (`02023R0956-20251020`)
 
@@ -71,9 +69,9 @@ The provision further states that it does not apply to imports of electricity or
 
 *within* `AR 3 ALN 1 PO 15`, `AR 3 ALN 1 PO 31` · *amended by* `32025R2083`
 
-The definition of importer in point (15) now also covers a person lodging a bill of discharge under Article 175(5) of Delegated Regulation (EU) 2015/2446, in addition to the person lodging a customs declaration for release for free circulation. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_3)
+The definition of importer in point 15 now also covers the person lodging a bill of discharge under Article 175(5) of Delegated Regulation (EU) 2015/2446, in addition to the person lodging a customs declaration for release for free circulation. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_3)
 
-The definition of operator in point (31) now adds that it includes a parent company that controls an installation in a third country, alongside the existing reference to any person that operates or controls an installation there. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_3)
+The definition of operator in point 31 now adds that it includes a parent company that controls an installation in a third country, alongside any person that operates or controls such an installation. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_3)
 
 *before* (`32023R0956`)
 
@@ -113,11 +111,11 @@ The definition of operator in point (31) now adds that it includes a parent comp
 
 *within* `AR 5 PA 1 ALN 1`, `AR 5 PA 1a`, `AR 5 PA 1b`, `AR 5 PA 2 ALN 1`, `AR 5 PA 2a`, `AR 5 PA 5 ALN 1 PTA (g)`, `AR 5 PA 5 ALN 1 PTA (ga)`, `AR 5 PA 7a` · *amended by* `32025R2083`
 
-Paragraph 1 no longer contains the sentence on indirect customs representatives, which is now set out separately in new paragraphs 1a and 1b, addressing when an indirect customs representative must obtain authorised CBAM declarant status and when an importer under Article 2a must apply, including references to the single mass-based threshold. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_5)
+The provision now splits the former paragraph 1 and 2 rules on indirect customs representatives into separate new paragraphs 1a, 1b and 2a, which set out when an indirect customs representative must itself obtain authorised CBAM declarant status, when an importer under Article 2a must apply instead, and that such a representative becomes subject to the importer's obligations under the Regulation. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_5)
 
-Paragraph 2 is reworded to state that a non-established importer's indirect customs representative must obtain the status of authorised CBAM declarant regardless of any Article 2a exemption, and a new paragraph 2a is added specifying that such a representative is subject to the obligations otherwise applicable to the importer for the goods it imports on the importer's behalf. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_5)
+Paragraph 5(g) changes the information required in the application from an estimated monetary value and volume of imports by type of goods to an estimated quantity of imports by type of goods together with information on the Member States of import, and a new point (ga) is added requiring the applicant's AEO certificate number where applicable. [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_5)
 
-Point (g) of paragraph 5 now asks for estimated quantity of imports and the Member States of import instead of estimated monetary value and volume, a new point (ga) requiring an AEO certificate number is added, and a new paragraph 7a allows an authorised CBAM declarant to delegate submission of CBAM declarations to another person while remaining responsible for compliance. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_5)
+A new paragraph 7a is added allowing an authorised CBAM declarant to delegate submission of CBAM declarations under Article 6 to another person acting in its name, while stating that the authorised CBAM declarant remains responsible for compliance with its obligations under the Regulation. [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_5)
 
 *before* (`32023R0956`)
 
@@ -143,11 +141,11 @@ Point (g) of paragraph 5 now asks for estimated quantity of imports and the Memb
 
 *within* `AR 6 PA 1 ALN 1`, `AR 6 PA 2 ALN 1 PTA (a)`, `AR 6 PA 2 ALN 1 PTA (b)`, `AR 6 PA 2 ALN 1 PTA (c)`, `AR 6 PA 2 ALN 1 PTA (d)`, `AR 6 PA 6 ALN 1` · *amended by* `32025R2083`
 
-The annual CBAM declaration deadline changed from 31 May to 30 September. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_6)
+The annual CBAM declaration deadline is moved from 31 May to 30 September, and paragraph 2(a) now specifies that the reported quantity includes imported goods below the single mass-based threshold. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_6)
 
-The reported quantity now must include imported goods below the single mass-based threshold, verification is required only where embedded emissions are determined on the basis of actual emissions, the carbon price reduction now refers to a third country rather than a country of origin, and the copies of verification reports are required only where applicable. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_6) [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_6)
+Paragraph 2(b) now requires verification under Article 8 only where embedded emissions are determined on the basis of actual emissions, paragraph 2(c) refers to carbon price paid in a third country rather than a country of origin, and paragraph 2(d) now requires verification report copies only where applicable. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_6)
 
-The implementing act provision now also covers reporting by other third country and the default carbon price for the purpose of Article 9(4), in addition to the carbon price paid. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_6)
+Paragraph 6 adds a reference to country of origin or other third country, and to the default carbon price for the purpose of Article 9(4), among the matters the Commission's implementing acts may address. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_6)
 
 *before* (`32023R0956`)
 
@@ -177,11 +175,11 @@ The implementing act provision now also covers reporting by other third country 
 
 *within* `AR 7 PA 2 ALN 1`, `AR 7 PA 2 ALN 1 PTA (a)`, `AR 7 PA 2 ALN 1 PTA (b)`, `AR 7 PA 5 ALN 1`, `AR 7 PA 7 ALN 1 PTA (a)` · *amended by* `32025R2083`
 
-Paragraph 2 now splits the determination of embedded emissions in goods other than electricity into two lettered options, (a) actual emissions or (b) default values, rather than presenting default values as a fallback used only when actual emissions cannot be adequately determined or for indirect emissions. [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_7)
+Paragraph 2 now presents determination of embedded emissions for goods other than electricity as two lettered options, actual emissions under point (a) or default values under point (b), rather than stating actual emissions as the rule with default values as a fallback used only when actual emissions cannot be adequately determined or for indirect emissions. [Art. 7, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_7) [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_7)
 
-Paragraph 5 adds the phrase "where applicable" to the reference to verifiers accredited under Article 18. [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_7)
+Paragraph 5 now qualifies the role of accredited verifiers with the phrase 'where applicable' when describing the detail required of records kept by the authorised CBAM declarant. [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_7)
 
-In paragraph 7(a), the text adds that system boundaries of production processes must be aligned with those covered by the EU ETS, removes the earlier reference to conditions for when actual emissions are deemed inadequately determinable, and extends the evidence requirement on actual-emissions criteria to also cover imported electricity and to paragraphs 2, 3 and 4 instead of only paragraph 2. [Art. 7, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_7) [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_7)
+Paragraph 7(a) adds that system boundaries of production processes are to be aligned with those covered by the EU ETS, drops the reference to verification of data among the methods to ensure reliability, removes the clause on conditions under which actual emissions are deemed not adequately determinable, and extends the evidence requirement on actual-emissions criteria to imported electricity and to paragraphs 2, 3 and 4 rather than paragraph 2 alone. [Art. 7, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_7) [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_7)
 
 *before* (`32023R0956`)
 
@@ -191,7 +189,7 @@ In paragraph 7(a), the text adds that system boundaries of production processes 
 > 2. Embedded emissions in goods other than electricity shall be determined based on the actual emissions in accordance with the methods set out in points 2 and 3 of Annex IV. Where the actual emissions cannot be adequately determined, as well as in the case of indirect emissions, the embedded emissions shall be determined by reference to default values in accordance with the methods set out in point 4.1 of Annex IV.
 > 3. Embedded emissions in imported electricity shall be determined by reference to default values in accordance with the method set out in point 4.2 of Annex IV, unless the authorised CBAM declarant demonstrates that the criteria to determine the embedded emissions based on the actual emissions listed in point 5 of Annex IV are met.
 > 4. Embedded indirect emissions shall be calculated in accordance with the method set out in point 4.3 of Annex IV and further specified in the implementing acts adopted pursuant to paragraph 7 of this Article, unless the authorised CBAM declarant demonstrates that the criteria to determine the embedded emissions based on actual emissions that are listed in point 6 of Annex IV are met.
-> 5. The authorised CBAM declarant shall keep records of the information required to calculate the embedded emissions in accor […truncated by emendrix: 3226 characters omitted…]
+> 5. The authorised CBAM declarant shall keep records of the information required to calculate the embedded emissions in accor […truncated by emendrix: 3228 characters omitted…]
 
 *after* (`02023R0956-20251020`)
 
@@ -203,13 +201,15 @@ In paragraph 7(a), the text adds that system boundaries of production processes 
 > (b) by reference to default values in accordance with the methods set out in point 4.1 of Annex IV.
 > 3. Embedded emissions in imported electricity shall be determined by reference to default values in accordance with the method set out in point 4.2 of Annex IV, unless the authorised CBAM declarant demonstrates that the criteria to determine the embedded emissions based on the actual emissions listed in point 5 of Annex IV are met.
 > 4. Embedded indirect emissions shall be calculated in accordance with the method set out in point 4.3 of Annex IV and further specified in the implementing acts adopted pursuant to paragraph 7 of this Article, unless the authorised CBAM declarant demonstrates that the criteria to determine the embedded emissions based on actual emissions that are listed in point 6 of Annex IV are met.
-> 5. The authorised CBAM declarant shall keep records of the information required to calculate the embedded emissions in accordance with the requirements laid down in Annex V. Those records shall be sufficiently detailed to enable verifiers accredited pursuant to […truncated by emendrix: 3077 characters omitted…]
+> 5. The authorised CBAM declarant shall keep records of the information required to calculate the embedded emissions in accordance with the requirements laid down in Annex V. Those records shall be sufficiently detailed to enable verifiers accredited pursuant to […truncated by emendrix: 3079 characters omitted…]
 
 **MODIFIED · Art. 8 — Verification of embedded emissions** · applies from: unchanged
 
 *within* `AR 8 PA 1 ALN 1` · *amended by* `32025R2083`
 
-Paragraph 1 now begins with a qualifying clause limiting the verification obligation to cases where embedded emissions are determined on the basis of actual emissions, a condition absent from the earlier text. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_8)
+Paragraph 1 now opens with a qualifying clause limiting the verification obligation to cases where embedded emissions are determined on the basis of actual emissions, a condition not present in the earlier text. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_8)
+
+The remainder of Article 8, including paragraphs 2 and 3, is unchanged between the two versions. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_8)
 
 *before* (`32023R0956`)
 
@@ -239,11 +239,11 @@ Paragraph 1 now begins with a qualifying clause limiting the verification obliga
 
 *within* `AR 9 PA 1 ALN 1`, `AR 9 PA 2 ALN 1`, `AR 9 PA 4 ALN 1`, `AR 9 PA 4 ALN 2`, `AR 9 PA 5` · *amended by* `32025R2083`
 
-The provision now limits the reduction claim under paragraph 1 to cases where embedded emissions are determined on the basis of actual emissions, and replaces references to the carbon price paid in the country of origin with references to a carbon price paid in a third country, including in the certification wording of paragraph 2. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_9)
+The reference to the carbon price paid in the country of origin has been changed throughout paragraphs 1 and 2 to a carbon price paid in a third country, and paragraph 1 now specifies that the claimed reduction applies where embedded emissions are determined on the basis of actual emissions. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_9)
 
-A new paragraph 4 is added allowing, by way of derogation from paragraphs 1 to 3, a reduction claim based on yearly default carbon prices where a carbon price is set by the third country's rules and a default value can be determined, with a mandatory reference to default prices when embedded emissions are determined on default values, and it adds that from 2027 the Commission may determine and publish such default carbon prices and their calculation methodology in the CBAM registry. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_9)
+A new paragraph 4 has been added allowing a reduction based on yearly default carbon prices set by the rules applicable in a third country, including a rule that where embedded emissions are determined on the basis of default values the reduction may only be claimed by reference to such yearly default carbon prices, and describing the Commission's role from 2027 in determining and publishing those default prices and their methodology. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_9)
 
-The former paragraph 4 on implementing acts is renumbered as paragraph 5 and its text is expanded to also cover the conversion of the yearly default carbon prices determined under the new paragraph 4 into a corresponding reduction of CBAM certificates. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_9)
+The former paragraph 4 on implementing acts has been renumbered as paragraph 5 and now also covers the conversion of the yearly default carbon prices determined under the new paragraph 4, and refers to the carbon price expressed in foreign currency rather than effectively paid in foreign currency. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_9)
 
 *before* (`32023R0956`)
 
@@ -265,11 +265,11 @@ The former paragraph 4 on implementing acts is renumbered as paragraph 5 and its
 
 *within* `AR 10 PA 2 ALN 1 PTA (a)`, `AR 10 PA 5 ALN 1 PTA (c)`, `AR 10 PA 5 ALN 1 PTA (d)`, `AR 10 PA 7 ALN 1`, `AR 10 PA 8 ALN 1` · *amended by* `32025R2083`
 
-The registration information required in paragraph 2(a) now also includes the operator's corporate or activity registration number, information on controlling entities including any parent company, and supporting documents, in addition to name, address and contact information. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10)
+Article 10(2)(a) now also requires the corporate or activity registration number of the operator and, where applicable, information and supporting documents on its controlling entities including the parent company, in addition to the name, address and contact information previously required. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10)
 
-Paragraph 5(c) extends the record-keeping duty to cover documentation demonstrating that declared embedded emissions were subject to an effectively paid carbon price in a third country, to be kept until the end of the fourth year after an independent person's certification under Article 9(2), and a new point 5(d) requires the operator to determine, where applicable, the carbon price paid in a third country under Article 9 and to upload accompanying documentation and evidence. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10)
+Article 10(5)(c) extends the record-keeping duty to also cover, where applicable, documentation demonstrating that declared embedded emissions were subject to a carbon price in a third country that was effectively paid, to be kept until the end of the fourth year after an independent person certified that information under Article 9(2), and a new point (d) requires the operator to determine, where applicable, the carbon price paid in a third country under Article 9 and to upload accompanying documentation and evidence. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10)
 
-Paragraph 7 correspondingly now allows an operator to disclose to an authorised CBAM declarant not only verification information on embedded emissions but also information on the carbon price paid in a third country, and the closing words of paragraph 8 change from "deregistrations" to "deregistration." [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10) [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_10)
+Article 10(7) now also allows disclosure to an authorised CBAM declarant of information on the carbon price paid in a third country, alongside the verification information already covered, while the wording of Article 10(8) changes "deregistrations" to "deregistration". [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10) [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_10)
 
 *before* (`32023R0956`)
 
@@ -304,11 +304,11 @@ Paragraph 7 correspondingly now allows an operator to disclose to an authorised 
 
 *amended by* `32025R2083`
 
-This is a new article setting out a procedure for verifiers accredited under Article 18 to request registration in the CBAM registry with the competent authority of the Member State where the national accreditation body is established. [Art. 10a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10a)
+This is a new article establishing a registration process in the CBAM registry for verifiers accredited under Article 18, including who must submit the registration request, the timing of that submission, and the information the request must contain. [Art. 10a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10a)
 
-It lists the information the registration request must contain, requires notifications to the verifier, the Commission and other competent authorities, and requires the verifier to report subsequent changes so the registry is updated. [Art. 10a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10a)
+It also sets out notification duties between the verifier, the competent authority, the Commission and other competent authorities, an obligation to keep the registered information updated, and the conditions under which a verifier is to be deregistered. [Art. 10a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10a)
 
-It also directs verifiers to use the CBAM registry for embedded emissions verification under Article 10(5)(b), and sets out grounds and steps for a competent authority to deregister and delete information on a verifier. [Art. 10a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10a)
+*Applicability:* The verifier shall submit the request for registration within two months of the date on which the accreditation was granted, but not before 1 September 2026. [Art. 10a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_10a)
 
 *after* (`02023R0956-20251020`)
 
@@ -330,7 +330,7 @@ It also directs verifiers to use the CBAM registry for embedded emissions verifi
 
 *within* `AR 11 PA 1 ALN 1`, `AR 11 PA 3` · *amended by* `32025R2083`
 
-Article 11(1) now adds a requirement that each Member State ensure its designated competent authority has all the powers necessary to perform its functions and duties, alongside the existing designation and notification obligations. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_11)
+The duty of Member States under paragraph 1 now also includes ensuring that the designated competent authority has all the powers necessary to perform its functions and duties under the Regulation, in addition to designating it and informing the Commission. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_11)
 
 A new paragraph 3 has been added requiring competent authorities to provide relevant information on the implementation of the Regulation, at the Commission's request and based on a questionnaire, for the purpose of the report referred to in Article 30(6). [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_11)
 
@@ -355,11 +355,11 @@ A new paragraph 3 has been added requiring competent authorities to provide rele
 
 *within* `AR 14 PA 3 ALN 1`, `AR 14 PA 4 ALN 1`, `AR 14 PA 6 ALN 1` · *amended by* `32025R2083`
 
-Paragraph 3 now also includes information about accredited verifiers registered under Article 10a in the separate section of the CBAM registry, alongside operators and installations in third countries. [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_14)
+Paragraph 3 now adds that the separate section of the registry also holds information about accredited verifiers registered under Article 10a, alongside the previously covered operators and installations in third countries. [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_14)
 
-Paragraph 4 extends the confidentiality exception and the operator's opt-out to cover corporate or activity registration numbers and to include information on accredited verifiers referred to in Article 10a(2), where before it covered only names, addresses, contact information and installation locations. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_14)
+Paragraph 4 expands both the list of non-confidential registry information and the list of items an operator may choose to keep from public access to include corporate or activity registration numbers and the location of installations, and it adds that information on accredited verifiers referred to in Article 10a(2) is also non-confidential. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_14)
 
-Paragraph 6 adds references to implementing acts on procedures and technical credentials for the delegation under Article 5(7a) and on information under Article 25a(3), and it now describes the transmission of information on sale and repurchase of CBAM certificates without mentioning cancellation, which had been listed in the earlier text. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_14)
+Paragraph 6 now also covers implementing acts on procedures and technical credentials for the delegation referred to in Article 5(7a) and on the information referred to in Article 25a(3), and it narrows the transmission of certificate information to sale and repurchase only, dropping the earlier reference to cancellation. [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_14)
 
 *before* (`32023R0956`)
 
@@ -391,11 +391,11 @@ Paragraph 6 adds references to implementing acts on procedures and technical cre
 
 *within* `AR 17 PA 1 ALN 2`, `AR 17 PA 5 ALN 2`, `AR 17 PA 7 ALN 1`, `AR 17 PA 7a`, `AR 17 PA 8 ALN 2`, `AR 17 PA 10 ALN 1 PTA (e)` · *dates* +2026-01-01 +2026-03-31 · *amended by* `32025R2083`
 
-The mandatory consultation procedure on granting authorisation, which previously had to involve competent authorities of other Member States and the Commission within 15 working days, is replaced by a discretionary consultation that the competent authority may hold with relevant competent authorities or the Commission, capped at 15 calendar days, and the same change is made to the consultation before revoking authorisation. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_17)
+The consultation before granting authorised CBAM declarant status changes from a mandatory multi-authority procedure within 15 working days to an optional consultation that the competent authority may conduct with relevant authorities or the Commission, within 15 calendar days, and a parallel change is made to the pre-revocation consultation in paragraph 8, which also becomes optional and limited to 15 calendar days. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_17)
 
-The guarantee amount calculation now also takes into account the adjustment reflecting the extent of free allocation of EU ETS allowances under Article 31, and the date for release of the guarantee is moved from 31 May to 30 September of the second year of surrender. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_17)
+The guarantee amount calculation in paragraph 5 now additionally requires taking into account an adjustment reflecting the extent to which EU ETS allowances are allocated free of charge under Article 31, and the guarantee release date in paragraph 7 moves from 31 May to 30 September of the relevant second year. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_17)
 
-A new paragraph 7a is added allowing provisional continued importing by an importer or indirect customs representative who applied by 31 March 2026 pending a decision, and setting out how the competent authority must establish embedded emissions for goods imported between 1 January 2026 and a refusal decision, with those emissions used for penalty calculation under Article 26(2a); paragraph 10, point (e) is also updated to add "scope" to the matters covered by implementing acts on the consultation procedure. [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_17)
+A new paragraph 7a is added allowing an importer or indirect customs representative who applied by 31 March 2026 to continue importing goods provisionally pending the authorisation decision, with provisions on establishing embedded emissions and their use for penalty calculation if authorisation is refused, and paragraph 10, point (e) now also covers the scope of the consultation procedure. [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_17)
 
 *before* (`32023R0956`)
 
@@ -425,11 +425,9 @@ A new paragraph 7a is added allowing provisional continued importing by an impor
 
 *within* `AR 18 PA 2 ALN 1` · *amended by* `32025R2083`
 
-Paragraph 2 now specifies that the national accreditation body accredits a legal person, rather than simply a person, as a verifier. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18)
+Paragraph 2 now specifies that the national accreditation body may accredit a "legal person" to be a verifier, where the earlier text referred simply to a "person". [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18) [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_18)
 
 A new sentence has been added to paragraph 2 stating that where the legal person is accredited under Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take that accreditation into account when assessing the qualifications needed to perform verification under this Regulation. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18)
-
-Paragraphs 1 and 3 remain worded as they were before this change. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18)
 
 *before* (`32023R0956`)
 
@@ -450,7 +448,7 @@ Paragraphs 1 and 3 remain worded as they were before this change. [Art. 18, v1](
 
 *within* `AR 19 PA 3 ALN 2` · *amended by* `32025R2083`
 
-In the second subparagraph of paragraph 3, the description of the information exchange the Commission facilitates with competent authorities now also includes the conclusions reached pursuant to Article 25a, alongside the previously listed fraudulent activities and penalties imposed under Article 26. [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_19)
+The second subparagraph of paragraph 3 now adds a reference to the conclusions reached pursuant to Article 25a as part of the information the Commission shares with competent authorities, alongside fraudulent activities and penalties imposed under Article 26. [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_19)
 
 *before* (`32023R0956`)
 
@@ -478,11 +476,11 @@ In the second subparagraph of paragraph 3, the description of the information ex
 
 *within* `AR 20 PA 1 ALN 1`, `AR 20 PA 3 ALN 1`, `AR 20 PA 5a`, `AR 20 PA 6 ALN 1` · *dates* -2010-11-12 +2023-10-17 +2024-09-23 +2027-02-01 · *amended by* `32025R2083`
 
-Paragraph 1 now specifies that Member States are to sell CBAM certificates on the common central platform starting from 1 February 2027, a date not present before. [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_20)
+Paragraph 1 now specifies that Member States shall sell CBAM certificates on the common central platform starting from 1 February 2027, whereas the earlier version contained no such start date. [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_20)
 
-Paragraph 3 no longer mentions cancellation of CBAM certificates as information transferred to the CBAM registry, referring only to sale and repurchase. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_20)
+Paragraph 3 no longer mentions cancellation of CBAM certificates as information to be transferred to the CBAM registry, referring only to sale and repurchase. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_20)
 
-A new paragraph 5a on financing the platform's costs through fees has been added, and paragraph 6 now also covers the structure and level of fees and the organisation and use of the platform, with its cross-reference updated from Commission Regulation (EU) No 1031/2010 of 12 November 2010 to Commission Delegated Regulation (EU) 2023/2830 of 17 October 2023. [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_20)
+A new paragraph 5a was added describing how costs of establishing, operating and managing the common central platform are financed by fees from authorised CBAM declarants, including transitional budget financing referencing Regulation (EU, Euratom) 2024/2509, and paragraph 6 was expanded to cover fee structure and level and to reference Commission Delegated Regulation (EU) 2023/2830 instead of Commission Regulation (EU) No 1031/2010. [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_20)
 
 *before* (`32023R0956`)
 
@@ -494,7 +492,8 @@ A new paragraph 5a on financing the platform's costs through fees has been added
 > 3. The information on the sale, repurchase and cancellation of CBAM certificates in the common central platform shall be transferred to the CBAM registry at the end of each working day.
 > 4. CBAM certificates shall be sold to authorised CBAM declarants at the price calculated in accordance with Article 21.
 > 5. The Commission shall ensure that each CBAM certificate is assigned a unique identification number upon its creation. The Commission shall register the unique identification number and the price and date of sale of the CBAM certificate in the CBAM registry in the account of the authorised CBAM declarant purchasing that certificate.
-> 6. The Commission shall adopt delegated acts in accordance with Article 28 supplementing this Regulation by further specifying the timing, administration and other aspects related to the management of the sale and repurchase of CBAM certificates, seeking coherence with the procedures of Commission Regulation (EU) No 1031/2010Commission Regulation (EU) No 1031/2010 of 12 November 2010 on the timing, admini […truncated by emendrix: 274 characters omitted…]
+> 6. The Commission shall adopt delegated acts in accordance with Article 28 supplementing this Regulation by further specifying the timing, administration and other aspects related to the management of the sale and repurchase of CBAM certificates, seeking coherence with the procedures of Commission Regulation (EU) No 1031/2010
+> Commission Regulation (EU) No 1031/2010 of 12 November 2010 on the timing, admin […truncated by emendrix: 275 characters omitted…]
 
 *after* (`02023R0956-20251020`)
 
@@ -507,17 +506,17 @@ A new paragraph 5a on financing the platform's costs through fees has been added
 > 4. CBAM certificates shall be sold to authorised CBAM declarants at the price calculated in accordance with Article 21.
 > 5. The Commission shall ensure that each CBAM certificate is assigned a unique identification number upon its creation. The Commission shall register the unique identification number and the price and date of sale of the CBAM certificate in the CBAM registry in the account of the authorised CBAM declarant purchasing that certificate.
 > 5a. The costs incurred in connection with the establishment, operation and management of the common central platform shall be financed by fees payable by authorised CBAM declarants.
-> For the duration of the first joint public procurement contract for the establishment, operation and management of the common central platform, those costs shall initially be borne by the general budget of the Union. T […truncated by emendrix: 2129 characters omitted…]
+> For the duration of the first joint public procurement contract for the establishment, operation and management of the common central platform, those costs shall initially be borne by the general budget of the Union. T […truncated by emendrix: 2131 characters omitted…]
 
 **MODIFIED · Art. 21 — Price of CBAM certificates** · applies from: unchanged
 
 *within* `AR 21 PA 1 ALN 1`, `AR 21 PA 1a`, `AR 21 PA 3 ALN 1` · *amended by* `32025R2083`
 
-The reference for the procedures used to calculate the average price of EU ETS allowances is changed from Regulation (EU) No 1031/2010 to Delegated Regulation (EU) 2023/2830. [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_21)
+The reference for the procedures used to calculate the price of CBAM certificates changes from Regulation (EU) No 1031/2010 to Delegated Regulation (EU) 2023/2830. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_21)
 
-A new paragraph 1a is added setting out a derogation whereby, for embedded emissions declared for 2026 under Article 6(2), point (b), the Commission calculates the price of CBAM certificates as a quarterly average of closing prices on the auction platform for the quarter of importation, rather than the calendar-week average used under paragraph 1. [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_21)
+A new paragraph 1a is added, setting out a derogation whereby the Commission calculates the price corresponding to embedded emissions declared for the year 2026 under Article 6(2), point (b), as a quarterly average of closing prices on the auction platform for the quarter of importation, following the procedures in Delegated Regulation (EU) 2023/2830. [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_21)
 
-Paragraph 3 is updated to reference the methodology in both paragraphs 1 and 1a, and drops the word "average" before "price of CBAM certificates" when describing the implementing acts' scope. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_21)
+Paragraph 3 is updated to refer to the methodology in paragraphs 1 and 1a, rather than paragraph 1 alone, and now refers to calculating the price of CBAM certificates rather than the average price. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_21)
 
 *before* (`32023R0956`)
 
@@ -542,11 +541,11 @@ Paragraph 3 is updated to reference the methodology in both paragraphs 1 and 1a,
 
 *within* `AR 22 PA 1 ALN 1`, `AR 22 PA 2 ALN 1`, `AR 22 PA 2 ALN 1 PTA (a)`, `AR 22 PA 2 ALN 1 PTA (b)`, `AR 22 PA 2 ALN 2`, `AR 22 PA 2a` · *amended by* `32025R2083`
 
-The annual surrender deadline in paragraph 1 changes from 31 May to 30 September. [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_22)
+The annual surrender deadline in paragraph 1 is changed from 31 May to 30 September. [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_22)
 
-Paragraph 2 lowers the quarterly coverage requirement from at least 80% to at least 50% of embedded emissions, starting from 2027, and now allows that percentage to be determined either by default values without the mark-up referred to in Annex IV point 4.1, or by the number of certificates surrendered for the preceding calendar year where the customs declaration matches the CN code and country of origin of the prior CBAM declaration, with the free allocation adjustment under Article 31 to be taken into account. [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_22)
+Paragraph 2 now applies from 2027, lowers the quarterly coverage threshold from 80% to 50% of embedded emissions, and allows that percentage to be determined either by default values under Annex IV without the mark-up referred to in point 4.1, or by the number of certificates surrendered under paragraph 1 for the preceding calendar year where the customs declaration matches the CN code and country of origin of the prior CBAM declaration, with the free allocation adjustment under Article 31 to be taken into account. [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_22)
 
-A new paragraph 2a is added stating that the authorised CBAM declarant complies with the paragraph 2 obligation by the end of the quarter following the one in which the single mass-based threshold is exceeded. [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_22)
+A new paragraph 2a has been added, stating that the authorised CBAM declarant must comply with the paragraph 2 obligation by the end of the quarter following the one in which the single mass-based threshold is exceeded. [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_22)
 
 *before* (`32023R0956`)
 
@@ -572,11 +571,11 @@ A new paragraph 2a is added stating that the authorised CBAM declarant complies 
 
 *within* `AR 23 PA 1 ALN 2`, `AR 23 PA 2 ALN 1`, `AR 23 PA 2 ALN 2`, `AR 23 PA 2a` · *amended by* `32025R2083`
 
-The deadline for an authorised CBAM declarant to submit a repurchase request has been changed from 30 June to 31 October of each year during which CBAM certificates were surrendered. [Art. 23, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_23) [Art. 23, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_23)
+The deadline for an authorised CBAM declarant to submit a repurchase request was moved from 30 June to 31 October of each year during which CBAM certificates were surrendered. [Art. 23, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_23) [Art. 23, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_23)
 
-The cap on the number of certificates subject to repurchase has changed from one third of the total certificates purchased in the previous calendar year to the total number of certificates the declarant had an obligation to purchase under Article 22(2) during the calendar year of purchase, and a new provision states that certificates purchased on the basis of an expectation of exceeding the single mass-based threshold that is not exceeded shall all be repurchased upon request. [Art. 23, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_23)
+The cap on the number of certificates subject to repurchase changed from one third of the total purchased in the previous calendar year to the total number the declarant had an obligation to purchase under Article 22(2) during the calendar year of purchase, and a new sentence provides that certificates purchased on the basis of an expectation of exceeding the single mass-based threshold are all repurchased upon request if that threshold is not in fact exceeded. [Art. 23, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_23) [Art. 23, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_23)
 
-A new paragraph 2a has been added stating that, by way of derogation from paragraph 2, CBAM certificates purchased in 2027 for embedded emissions for the year 2026 may only be repurchased in 2027. [Art. 23, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_23)
+A new paragraph 2a was added stating that, by way of derogation from paragraph 2, CBAM certificates purchased in 2027 in respect of embedded emissions for the year 2026 may only be repurchased in 2027. [Art. 23, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_23)
 
 *before* (`32023R0956`)
 
@@ -601,11 +600,11 @@ A new paragraph 2a has been added stating that, by way of derogation from paragr
 
 *within* `AR 24 PA 1`, `AR 24 PA 2`, `AR 24 PA 3`, `AR 24 ALN 1`, `AR 24 ALN 2` · *dates* +2027-11-01 · *amended by* `32025R2083`
 
-The provision is now split into three numbered paragraphs, and the annual cancellation date the Commission applies has changed from 1 July to 1 November. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_24)
+The text is now split into three numbered paragraphs, and the annual cancellation date for CBAM certificates held from the year before the previous calendar year is changed from 1 July to 1 November. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_24)
 
-A new paragraph 2 has been added stating that, by way of derogation from paragraph 1, on 1 November 2027 the Commission shall cancel any CBAM certificates purchased in respect of the embedded emissions for the year 2026, with cancellation again without compensation. [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_24)
+A new paragraph 2 adds a one-off derogation providing that on 1 November 2027 the Commission shall cancel, without compensation, any CBAM certificates purchased in respect of embedded emissions for the year 2026. [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_24)
 
-The former second paragraph on suspending cancellation during a pending dispute is unchanged in wording but is now numbered as paragraph 3. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_24)
+The former second paragraph on suspending cancellation during a pending dispute is retained but renumbered as paragraph 3, with its wording otherwise unchanged. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_24)
 
 *before* (`32023R0956`)
 
@@ -626,11 +625,11 @@ The former second paragraph on suspending cancellation during a pending dispute 
 
 *within* `AR 25 PA 1 ALN 1`, `AR 25 PA 2 ALN 1`, `AR 25 PA 3 ALN 1`, `AR 25 PA 4 ALN 1` · *amended by* `32025R2083`
 
-Paragraph 1 now begins with a reference stating that it applies without prejudice to Article 2a, before restating the prohibition on importation by anyone other than an authorised CBAM declarant. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25)
+Paragraph 1 now adds a reference making the restriction on who may import goods subject to Article 2a, which was absent before. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25)
 
-Paragraph 2 broadens the identifying information to be communicated, allowing the form of identification declared under Article 6(2) of Delegated Regulation (EU) 2015/2446 for the importer or the authorised CBAM declarant in place of, or alongside, the EORI number, and adds a requirement to communicate the importer's name, address and available contact information when the importer has no EORI number; paragraph 3 adds that the Commission's communication to the competent authority is periodic and extends the reference to the Member State where the importer, not only the authorised CBAM declarant, is established. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25)
+Paragraph 2 broadens the identifying information to be communicated to the Commission to include the form of identification declared under Article 6(2) of Delegated Regulation (EU) 2015/2446 for the importer or authorised CBAM declarant, and adds a requirement to communicate the importer's name, address and, where available, contact information when the importer lacks an EORI number. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25)
 
-Paragraph 4 extends the recipients of confidential information communicated by customs authorities to also include the competent authority of the Member State where the authorised CBAM declarant or importer is established, in addition to the authority that granted the CBAM declarant status. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25) [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_25)
+Paragraphs 3 and 4 extend the recipients and scope of the Commission's and customs authorities' communications to also cover the competent authority of the Member State where the importer is established, and paragraph 3 specifies that the Commission's communication to that authority occurs periodically, none of which featured in the earlier wording. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25)
 
 *before* (`32023R0956`)
 
@@ -655,7 +654,9 @@ Paragraph 4 extends the recipients of confidential information communicated by c
 
 *amended by* `32025R2083`
 
-A new Article 25a is added, establishing monitoring and enforcement mechanisms for compliance with the single mass-based threshold, covering roles for the Commission and competent authorities, information exchange via the CBAM registry, decisions on threshold breaches, treatment of non-genuine arrangements, and periodic risk-factor identification. [Art. 25a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25a)
+This article is newly inserted and establishes a monitoring and enforcement framework for the single mass-based threshold, covering Commission and competent-authority monitoring, information exchange through the CBAM registry, procedures for assessing and deciding whether an importer has exceeded the threshold, treatment of non-genuine arrangements used to fall below the threshold, and periodic risk-factor identification. [Art. 25a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25a)
+
+It did not exist in the earlier version of the Regulation, so the entire content of Article 25a is new rather than a modification of prior text. [Art. 25a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_25a)
 
 *after* (`02023R0956-20251020`)
 
@@ -672,11 +673,11 @@ A new Article 25a is added, establishing monitoring and enforcement mechanisms f
 
 *within* `AR 26 PA 1 ALN 1`, `AR 26 PA 1a`, `AR 26 PA 2a`, `AR 26 PA 3 ALN 1`, `AR 26 PA 4a` · *amended by* `32025R2083`
 
-The surrender deadline in paragraph 1 is changed from 31 May to 30 September. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_26)
+The surrender deadline in paragraph 1 was moved from 31 May to 30 September. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_26) [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_26)
 
-A new paragraph 1a is added allowing the competent authority to reduce the paragraph 1 penalty where an authorised CBAM declarant's shortfall resulted from incorrect information supplied by an operator, a verifier, or an independent person certifying carbon price documentation, subject to effectiveness, proportionality and dissuasiveness criteria, and a new paragraph 2a extends paragraph 2 to importers other than authorised CBAM declarants who exceed the single mass-based threshold, with rules on counting embedded emissions, release from declaration and surrender obligations upon payment, and a reduction mechanism for exceedances of no more than 10% of that threshold or cases under Article 17(7a). [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_26)
+New provisions were added allowing the competent authority to reduce the penalty under paragraph 1 where incorrect third-party information caused a shortfall (paragraph 1a), extending paragraph 2's penalty to importers exceeding the single mass-based threshold with a possible reduction in certain cases (paragraph 2a), and requiring the competent authority to calculate the total CBAM certificates that should have been surrendered using default values and the free allocation adjustment (paragraph 4a). [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_26)
 
-Paragraph 3 now refers to payment of the penalty under both paragraphs 1 and 1a rather than paragraph 1 alone, and a new paragraph 4a sets out how the competent authority is to calculate the total number of CBAM certificates that should have been surrendered for purposes of paragraphs 1 and 2, based on net mass, default-value embedded emissions under Annex IV, and the free allocation adjustment in Article 31. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_26) [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_26)
+Paragraph 3's release from the certificate-surrender obligation now refers to payments made under both paragraphs 1 and 1a rather than only paragraph 1. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_26) [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_26)
 
 *before* (`32023R0956`)
 
@@ -699,7 +700,7 @@ Paragraph 3 now refers to payment of the penalty under both paragraphs 1 and 1a 
 
 *within* `AR 27 PA 2 ALN 1 PTA (b)` · *amended by* `32025R2083`
 
-Point (b) no longer refers to artificially splitting shipments into consignments whose intrinsic value does not exceed the threshold referred to in Article 2(3), but instead refers to artificially splitting imports, including via non-genuine arrangements, to avoid exceeding the single mass-based threshold. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_27)
+Point (b) of Article 27(2) no longer refers to splitting shipments into consignments whose intrinsic value does not exceed the threshold in Article 2(3), and instead refers to splitting imports, including via non-genuine arrangements, to avoid exceeding the single mass-based threshold. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_27)
 
 *before* (`32023R0956`)
 
@@ -727,9 +728,9 @@ Point (b) no longer refers to artificially splitting shipments into consignments
 
 *within* `AR 28 PA 2 ALN 1`, `AR 28 PA 3 ALN 1`, `AR 28 PA 7 ALN 1` · *dates* -2023-05-17 +2025-10-20 · *amended by* `32025R2083`
 
-The list of articles whose delegated-act power is covered now includes Article 2a(3) and Article 20(5a) in addition to the previously listed provisions, across paragraphs 2, 3 and 7. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_28)
+The list of articles for which delegated-act power is conferred, may be revoked, and is subject to the objection procedure now also includes Article 2a(3) and Article 20(5a), alongside the previously listed provisions. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_28)
 
-The five-year delegation period start date in paragraph 2 has been changed from 17 May 2023 to 20 October 2025. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_28)
+The start date of the five-year delegation period in paragraph 2 was changed from 17 May 2023 to 20 October 2025. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_28)
 
 *before* (`32023R0956`)
 
@@ -756,9 +757,11 @@ The five-year delegation period start date in paragraph 2 has been changed from 
 
 *within* `AR 30 PA 6 ALN 2 PTA (b) PTI (i)`, `AR 30 PA 6 ALN 2 PTA (b) PTI (v)` · *amended by* `32025R2083`
 
-In point (b)(i) of paragraph 6, the governance system assessment now also covers the implementation and administration of guarantees, in addition to the authorisation of CBAM declarants by Member States. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_30)
+Point (b)(i) now adds the implementation and administration of guarantees to the governance-system assessment, alongside the existing reference to authorisation of CBAM declarants by Member States. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_30)
 
-A new point (b)(v) has been added to paragraph 6, requiring an assessment of the application of the single mass-based threshold, including whether that threshold could be increased and whether a supplementary consignment-based threshold could be introduced. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_30)
+A new point (b)(v) has been added requiring the report to assess the application of the single mass-based threshold, including the possibility of increasing that threshold and of introducing a supplementary consignment-based threshold. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_30)
+
+The earlier version of Article 30(6)(2)(b) contained neither of these elements. [Art. 30, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_30)
 
 *before* (`32023R0956`)
 
@@ -773,7 +776,7 @@ A new point (b)(v) has been added to paragraph 6, requiring an assessment of the
 > (iii) goods at risk of carbon leakage other than those listed in Annex I, and specifically organic chemicals and polymers;
 > (iv) other input materials (precursors) for the goods listed in Annex I;
 > (b) the criteria to be used to identify goods to be included in the list in Annex I to this Regulation based on the sectors at risk of carbon leakage identified pursuant to Article 10b of Directive 2003/87/EC; that assessment shall be accompanied by a timetable ending in 2030 for the gradual inclusion of the goods within the scope of this Regulation, taking into account in particular the level of risk of their respective carbon leakage;
-> (c) the technical requirements for calculating emb […truncated by emendrix: 5088 characters omitted…]
+> (c) the technical requirements for calculating emb […truncated by emendrix: 5089 characters omitted…]
 
 *after* (`02023R0956-20251020`)
 
@@ -788,15 +791,15 @@ A new point (b)(v) has been added to paragraph 6, requiring an assessment of the
 > (iii) goods at risk of carbon leakage other than those listed in Annex I, and specifically organic chemicals and polymers;
 > (iv) other input materials (precursors) for the goods listed in Annex I;
 > (b) the criteria to be used to identify goods to be included in the list in Annex I to this Regulation based on the sectors at risk of carbon leakage identified pursuant to Article 10b of Directive 2003/87/EC; that assessment shall be accompanied by a timetable ending in 2030 for the gradual inclusion of the goods within the scope of this Regulation, taking into account in particular the level of risk of their respective carbon leakage;
-> (c) the technical requirements for calculating emb […truncated by emendrix: 5282 characters omitted…]
+> (c) the technical requirements for calculating emb […truncated by emendrix: 5283 characters omitted…]
 
 **MODIFIED · Art. 36 — Entry into force** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 36 PA 2 ALN 1 PTA (b)`, `AR 36 PA 2 ALN 1 PTA (c)`, `AR 36 PA 2 ALN 1 PTA (d)` · *dates* +2027-01-01 +2027-02-01 · *amended by* `32025R2083`
 
-Point (b) now lists a different and expanded set of articles applying from 1 January 2026, adding references such as Article 2a, 10a and 21, and reworking the citation of Article 22 and Article 20 compared with the earlier list. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_36)
+The list of articles applying from 1 January 2026 was changed to include Articles 2a, 10a and 21 and to reference Article 22(1) and 22(3), while removing the earlier reference to Article 20 and to Articles 21 to 27 as previously listed. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_36)
 
-Two new points, (c) and (d), have been added, setting Article 22(2) to apply from 1 January 2027 and Article 20(1), (3), (4) and (5) to apply from 1 February 2027. [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_36)
+Two new points were added specifying that Article 22(2) applies from 1 January 2027 and that Article 20(1), (3), (4) and (5) applies from 1 February 2027, provisions that were not previously singled out with their own application dates. [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_36)
 
 *before* (`32023R0956`)
 
@@ -822,9 +825,7 @@ Two new points, (c) and (d), have been added, setting Article 22(2) to apply fro
 
 *within* `AN I` · *amended by* `32025R2083`
 
-The Cement table entry for CN code 25070080 changed from a plain code labelled 'Other kaolinic clays' to an 'ex' code labelled 'Other kaolinic clays except non-calcined kaolinic clays'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_I)
-
-All other entries in the goods and greenhouse gases table remain the same between the two versions. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_I)
+The entry for CN code 25070080 covering other kaolinic clays was changed from a plain listing to an 'ex' heading, with an added exception excluding non-calcined kaolinic clays from that code. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_I)
 
 *before* (`32023R0956`)
 
@@ -882,9 +883,9 @@ All other entries in the goods and greenhouse gases table remain the same betwee
 
 *within* `AN II` · *amended by* `32025R2083`
 
-The list of goods gains a new Electricity category listing CN code 27160000, described as Electrical energy, with carbon dioxide as the associated greenhouse gas. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_II)
+The list of goods was extended by adding a new Electricity category covering CN code 27160000, electrical energy, with carbon dioxide listed as the associated greenhouse gas. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_II)
 
-This entry does not appear in the earlier version of the annex, which ends its listing with the Chemicals category and the hydrogen entry. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_II)
+This category and entry do not appear in the earlier version of the Annex, which ended with the Chemicals section covering hydrogen. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_II)
 
 *before* (`32023R0956`)
 
@@ -944,13 +945,13 @@ This entry does not appear in the earlier version of the annex, which ends its l
 
 *within* `AN IV SCT 3`, `AN IV SCT 4`, `AN IV SCT 4 SCT 4.1`, `AN IV SCT 7` · *amended by* `32025R2083`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-Section 3 narrows which input materials count toward embedded emissions of complex goods, now limiting them to precursors listed in Annex I and originating in third countries and territories not exempted under Annex III point 1, rather than those listed as relevant under the implementing act system boundaries. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
+In section 3, the restriction on which input materials count toward embedded emissions of complex goods changed from materials listed as relevant to the system boundaries of the production process specified in the Article 7(7) implementing act to materials listed in Annex I and originating in third countries and territories not exempted under point 1 of Annex III. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
 
-Section 4 removes the sentence about the Commission publishing guidance on correcting for waste gases or greenhouse gases used as process input before collecting default value data, and section 4.1 drops the reference to default values applying when actual emissions cannot be adequately determined by the authorised CBAM declarant, instead stating default values shall be set at the average emission intensity outright, while also replacing the worst-performing-installations fallback mechanism with a rule based on the ten exporting countries with the highest emission intensities for which reliable data can be applied. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
+Section 4 removed the sentence requiring the Commission to publish guidance on correcting for waste gases or greenhouse gases used as process input before collecting data for default values, and section 4.1 dropped the reference to default values applying when actual emissions cannot be adequately determined by the authorised CBAM declarant, replacing the worst-performing-EU-ETS-installations fallback rule with a rule based on the 10 exporting countries with the highest emission intensities for which reliable data can be applied. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
 
-Section 7 changes the phrase describing declarants for goods from goods originating in a third country to goods produced in a third country. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
+Section 7 changed the phrase describing declarants for goods "originating in" a third country, group of third countries or region to goods "produced in" such a country, group, or region. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
 
 *before* (`32023R0956`)
 
@@ -964,7 +965,8 @@ Section 7 changes the phrase describing declarants for goods from goods originat
 > (d) CO2 emission factor, means the weighted average of the CO2 intensity of electricity produced from fossil fuels within a geographic area; the CO2 emission factor is the result of the division of the CO2 emission data of the electricity sector by the gross electricity generation based on fossil fuels in the relevant geographic area; it is expressed in tonnes of CO2 per megawatt-hour;
 > (e) emission factor for electricity means the default value, expressed in CO2e, representing the emission intensity of electricity consumed in production of goods;
 > (f) power purchase agreement means a contract under which a person agrees to purchase electricity directly from an electricity producer;
-> (g) transmission system operator means an operator as defined in Article 2, point (35), of Directive (EU) 2019/944 of the European Parliament and of the CouncilDirective (EU) 2019/944 of the European Parliament and of the Council of 5 June 2019 on common rules for the inte […truncated by emendrix: 11725 characters omitted…]
+> (g) transmission system operator means an operator as defined in Article 2, point (35), of Directive (EU) 2019/944 of the European Parliament and of the Council
+> Directive (EU) 2019/944 of the European Parliament and of the Council of 5 June 2019 on common rules for the int […truncated by emendrix: 11726 characters omitted…]
 
 *after* (`02023R0956-20251020`)
 
@@ -978,15 +980,16 @@ Section 7 changes the phrase describing declarants for goods from goods originat
 > (d) CO2 emission factor, means the weighted average of the CO2 intensity of electricity produced from fossil fuels within a geographic area; the CO2 emission factor is the result of the division of the CO2 emission data of the electricity sector by the gross electricity generation based on fossil fuels in the relevant geographic area; it is expressed in tonnes of CO2 per megawatt-hour;
 > (e) emission factor for electricity means the default value, expressed in CO2e, representing the emission intensity of electricity consumed in production of goods;
 > (f) power purchase agreement means a contract under which a person agrees to purchase electricity directly from an electricity producer;
-> (g) transmission system operator means an operator as defined in Article 2, point (35), of Directive (EU) 2019/944 of the European Parliament and of the CouncilDirective (EU) 2019/944 of the European Parliament and of the Council of 5 June 2019 on common rules for the inte […truncated by emendrix: 11034 characters omitted…]
+> (g) transmission system operator means an operator as defined in Article 2, point (35), of Directive (EU) 2019/944 of the European Parliament and of the Council
+> Directive (EU) 2019/944 of the European Parliament and of the Council of 5 June 2019 on common rules for the int […truncated by emendrix: 11035 characters omitted…]
 
 **MODIFIED · Annex V — Bookkeeping requirements for information used for the calculation of embedded emissions for the purpose of Article 7(5)** · applies from: unchanged
 
 *within* `AN V SCT 2 PTA (d)`, `AN V SCT 2 PTA (e)` · *amended by* `32025R2083`
 
-The list of additional data to be kept for embedded emissions determined on the basis of actual emissions now includes a further item covering the information and the method used to calculate those embedded emissions. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_V)
+The list of additional data to be kept for embedded emissions determined from actual emissions now ends with a semicolon after point (d) instead of a full stop. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_V)
 
-The prior version of this section ended with the requirement to keep the specific embedded emissions of the goods, without a corresponding entry on the calculation method or supporting information. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_V)
+A new point (e) is added requiring that the information and the method used to calculate the embedded emissions also be kept. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_V)
 
 *before* (`32023R0956`)
 
@@ -1031,7 +1034,7 @@ The prior version of this section ended with the requirement to keep the specifi
 
 *within* `AN VI SCT 2 PTA (k) PTI (iii)` · *amended by* `32025R2083`
 
-In point 2(k)(iii), the qualifying phrase making the identification of the input material's production installation and its actual emissions conditional on actual emissions being used has been removed, so the item now states this identification and emissions information without that condition. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_VI)
+Point (k)(iii) no longer begins with the conditional phrase limiting the requirement to cases where actual emissions are used, so the requirement to identify the installations producing the input material and report the actual emissions from its production is stated without that condition. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_VI)
 
 *before* (`32023R0956`)
 
@@ -1067,11 +1070,11 @@ In point 2(k)(iii), the qualifying phrase making the identification of the input
 
 *amended by* `32025R2083`
 
-**DISPUTED** — the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says INSERTED, the instruction parse says MODIFIED
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says INSERTED, the instruction parse says MODIFIED
 
-This annex is newly added and sets the single mass-based threshold referred to in Article 2a at 50 tonnes of net mass. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_VII)
+Annex VII is a wholly new annex setting the single mass-based threshold referred to in Article 2a at 50 tonnes of net mass, and laying out a methodology for calculating this threshold using a target emissions share of 99%, a margin of 0.25 percentage points, and rounding to the nearest ten. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_VII)
 
-It also lays out a methodology, including a target emissions share, a margin of 0.25 percentage points added to that share, and a rounding rule to the nearest ten, for use under Article 2a(3). [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_VII)
+The annex further specifies that the underlying emission intensities are based on default values without mark-up as published for the transitional period, with different treatment of direct and indirect emissions depending on the sector, and that future updates of the threshold are to follow the methods in Annex IV excluding the mark-up. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_VII)
 
 *after* (`02023R0956-20251020`)
 
@@ -1090,13 +1093,14 @@ It also lays out a methodology, including a target emissions share, a margin of 
 > Ji
 > is the number of CN codes imported by importer i among the four sectors considered (aluminium, cement, fertilisers, iron and steel);
 > EIj
-> is the emission intensity for CN code jThe emission intensities Ej are based on default values (without mark-up) for emissions published for the transitional period. For cement and fertiliser products, direct emissions and indirect emissions are considered; for aluminium and iron and steel products, only direct emissions are considered. For future updates of the single mass-based threshold, the default values shall be set in accordance with the methods set out in Annex IV without the mark-up as referred to in point 4.1 of Annex IV.;
+> is the emission intensity for CN code j
+> The emission intensities Ej are based on default values (without mark-up) for emissions published for the transitional period. For cement and fertiliser products, direct emissions and indirect emissions are considered; for aluminium and iron and steel products, only direct emissions are considered. For future updates of the single mass-based threshold, the default values shall be set in accordance with the methods set out in Annex IV without the mark-up as referred to in point 4.1 of Annex IV.;
 > Total emissions:
 > the total emissions in CO2 of the four CBAM sectors considered, that is the sum of corresponding emissions for all importers:
 > ,
 > where N is the number of importers;
 > :
 > the total quantity in tonnes of goods listed in Annex I imported by importer i;
-> is an indicator function equal to 1 when  (that is, when an importer is importing quan […truncated by emendrix: 326 characters omitted…]
+> is an indicator function equal to 1 when  (that is, when an importer is importing qua […truncated by emendrix: 327 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02023R0956-20251020 -->
 
