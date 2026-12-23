@@ -10,6 +10,129 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 > Not legal advice: this output is machine-computed from published texts, carries no lawyer's
 > review, and is engineering assistance only.
 
+<!-- emendrix:entry b7f4a1c2-9e3d 02014R0909-20271011 -->
+## Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities […]
+### `02014R0909-20260117` → `02014R0909-20271011`
+
+- **Act** `eu:32014R0909` · **In force** 2027-10-11 · **Detected** 2026-12-23
+- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 80 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Citations** `v1` = `02014R0909-20260117` · `v2` = `02014R0909-20271011`
+
+---
+
+**MODIFIED · Art. 5 — Intended settlement date** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 5 PA 2 ALN 1`, `AR 5 PA 2 ALN 2` · *dates* +2015-11-25 · *amended by* `32025R2075`
+
+The deadline for the intended settlement date for transactions in transferable securities executed on trading venues is shortened from no later than the second business day after trading to no later than the first business day after trading. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20260117#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20271011#art_5)
+
+The list of exceptions to that requirement is restructured into lettered points covering privately negotiated but trading-venue-executed transactions, bilaterally executed but trading-venue-reported transactions, and the first transaction following initial book-entry recording under Article 3(2), and a new exception is added for certain securities financing transactions documented as single transactions composed of two linked operations, namely securities lending or borrowing, buy-sell back or sell-buy back transactions, and repurchase transactions, each defined by reference to Regulation (EU) 2015/2365. [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20271011#art_5)
+
+*before* (`02014R0909-20260117`)
+
+> Article 5
+> Intended settlement date
+> 1. Any participant in a securities settlement system that settles in that system on its own account or on behalf of a third party transactions in transferable securities, money-market instruments, units in collective investment undertakings and emission allowances shall settle such transactions on the intended settlement date.
+> 2. As regards transactions in transferable securities referred to in paragraph 1 which are executed on trading venues, the intended settlement date shall be no later than on the second business day after the trading takes place. That requirement shall not apply to transactions which are negotiated privately but executed on a trading venue, to transactions which are executed bilaterally but reported to a trading venue or to the first transaction where the transferable securities concerned are subject to initial recording in book-entry form pursuant to Article 3(2).
+> 3. The competent authorities shall ensure that paragraph 1 is applied.
+> The authorities competent for the supervision of trading venues shall ensure that paragraph 2 is applied.
+
+*after* (`02014R0909-20271011`)
+
+> Article 5
+> Intended settlement date
+> 1. Any participant in a securities settlement system that settles in that system on its own account or on behalf of a third party transactions in transferable securities, money-market instruments, units in collective investment undertakings and emission allowances shall settle such transactions on the intended settlement date.
+> 2. As regards transactions in transferable securities referred to in paragraph 1 which are executed on trading venues, the intended settlement date shall be no later than on the first business day after the trading takes place.
+> The requirement laid down in the first subparagraph shall not apply to any of the following:
+> (a) transactions which are negotiated privately but executed on a trading venue;
+> (b) transactions which are executed bilaterally but reported to a trading venue;
+> (c) the first transaction where the transferable securities concerned are subject to initial recording in book-entry form pursuant to Article 3(2);
+> (d) the following securities financing transactions, provided that they are documented as single transactions composed of two linked operations:
+> (i) securities lending or securities borrowing as defined in Article 3, point (7), of Regulation (EU) 2015/2365 of the European Parliament and of the Council
+> Regulation (EU) 2015/2365 of the European Parliament and of the Council of 25 November 2015 on transparency of securities financing transactions and of reuse and amending Regulation (EU) No 648/2012 (OJ […truncated by emendrix: 477 characters omitted…]
+
+**MODIFIED · Art. 74 — Reports** · applies from: unchanged
+
+*within* `AR 74 PA 1 ALN 1 PTA (a) PTI (ia)`, `AR 74 PA 2 ALN 1 PTA (d)` · *amended by* `32025R2075`
+
+A new point (ia) is added to Article 74(1)(1)(a), requiring the settlement efficiency assessment to also cover the categories of transactions, their intended settlement date, and whether they are executed on trading venues. [Art. 74, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20271011#art_74)
+
+Article 74(2)(1)(d) is updated to add point (a)(ia) to the list of reports submitted to the Commission upon its request, alongside the previously listed points (e), (h), (j) and (k). [Art. 74, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20271011#art_74) [Art. 74, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20260117#art_74)
+
+*before* (`02014R0909-20260117`)
+
+> Article 74
+> Reports
+> 1. ESMA shall, in cooperation with EBA and the competent authorities and the relevant authorities, submit reports to the Commission providing assessments of trends, potential risks and vulnerabilities, and, where necessary, recommendations of preventative or remedial action in the markets for services covered by this Regulation. Those reports shall include an assessment of the following:
+> (a) settlement efficiency for domestic and cross-border operations for each Member State, taking into account at least the following:
+> (i) the number and volume of settlement fails and their evolution;
+> (ii) impact of cash penalties on settlement fails across instruments;
+> (iii) the duration and main drivers of settlement fails;
+> (iv) the categories of financial instruments and markets where the highest settlement fail rates are observed;
+> (v) an international comparison of settlement fail rates;
+> (vi) the amount of the cash penalties referred to in Article 7;
+> (vii) where applicable, the number and volumes of mandatory buy-ins referred to in Article 7a;
+> (viii) any measures taken by competent authorities to address situations where a CSD’s settlement efficiency over a six-month period is significantly lower than the average settlement efficiency levels recorded in the Union market;
+> (aa) the settlement efficiency levels in comparison to the situation in major third-country capital markets as well as in terms of instruments traded and types of transactions executed in such markets; […truncated by emendrix: 7360 characters omitted…]
+
+*after* (`02014R0909-20271011`)
+
+> Article 74
+> Reports
+> 1. ESMA shall, in cooperation with EBA and the competent authorities and the relevant authorities, submit reports to the Commission providing assessments of trends, potential risks and vulnerabilities, and, where necessary, recommendations of preventative or remedial action in the markets for services covered by this Regulation. Those reports shall include an assessment of the following:
+> (a) settlement efficiency for domestic and cross-border operations for each Member State, taking into account at least the following:
+> (i) the number and volume of settlement fails and their evolution;
+> (ia) the categories of transactions, the intended settlement date of the transactions and whether the transactions are executed on trading venues;
+> (ii) impact of cash penalties on settlement fails across instruments;
+> (iii) the duration and main drivers of settlement fails;
+> (iv) the categories of financial instruments and markets where the highest settlement fail rates are observed;
+> (v) an international comparison of settlement fail rates;
+> (vi) the amount of the cash penalties referred to in Article 7;
+> (vii) where applicable, the number and volumes of mandatory buy-ins referred to in Article 7a;
+> (viii) any measures taken by competent authorities to address situations where a CSD’s settlement efficiency over a six-month period is significantly lower than the average settlement efficiency levels recorded in the Union market;
+> (aa) the settlement efficiency levels in comparison to […truncated by emendrix: 7525 characters omitted…]
+
+**MODIFIED · Art. 75 — Review** · applies from: unchanged
+
+*within* `AR 75 ALN 1 PTA (aa)` · *amended by* `32025R2075`
+
+A new point (aa) is inserted into the list of matters the Commission must assess, covering the market impact of, and justification for, the exemption of certain types of securities financing transactions from the requirement to settle no later than the first business day after trading as set out in Article 5(2). [Art. 75, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20271011#art_75)
+
+The remainder of the review provision, including points (a), (b) and (c) and the reporting obligation to the European Parliament and Council, is unchanged between the two versions. [Art. 75, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20260117#art_75) [Art. 75, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20271011#art_75)
+
+*before* (`02014R0909-20260117`)
+
+> Article 75
+> Review
+> By 17 January 2029, the Commission shall review and prepare a general report on this Regulation. The Commission shall, in particular, assess:
+> (a) the matters referred to in Article 74(1), points (a) to (l), establish whether there are substantive barriers to competition in relation to the services subject to this Regulation which are insufficiently addressed and consider the potential need to apply further measures to:
+> (i) improve settlement efficiency;
+> (ii) limit the impact on taxpayers of the failure of CSDs;
+> (iii) address any identified competition or financial stability issues related to internalised settlement;
+> (iv) minimise barriers to cross-border settlement;
+> (v) ensure adequate powers and information for authorities to monitor risks;
+> (b) the functioning of the regulatory and supervisory framework for Union CSDs, especially those CSDs whose activities are of substantial importance for the functioning of securities markets and the protection of investors in the Union in at least two host Member States, focusing in particular on the cross-border provision of services, potential risks for clients and participants of CSDs, investor protection and the financial stability in the Union;
+> (c) the functioning and scope of the Union regulatory and supervisory framework for third-country CSDs, in particular the supervision of such CSDs when providing services in the Union, including the role of ESMA.
+> The Commission shall submit the report to the European Parliame […truncated by emendrix: 63 characters omitted…]
+
+*after* (`02014R0909-20271011`)
+
+> Article 75
+> Review
+> By 17 January 2029, the Commission shall review and prepare a general report on this Regulation. The Commission shall, in particular, assess:
+> (a) the matters referred to in Article 74(1), points (a) to (l), establish whether there are substantive barriers to competition in relation to the services subject to this Regulation which are insufficiently addressed and consider the potential need to apply further measures to:
+> (i) improve settlement efficiency;
+> (ii) limit the impact on taxpayers of the failure of CSDs;
+> (iii) address any identified competition or financial stability issues related to internalised settlement;
+> (iv) minimise barriers to cross-border settlement;
+> (v) ensure adequate powers and information for authorities to monitor risks;
+> (aa) the market impact of, and the justification for, the exemption for certain types of securities financing transactions from the requirement to settle no later than on the first business day after the trading takes place as laid down in Article 5(2);
+> (b) the functioning of the regulatory and supervisory framework for Union CSDs, especially those CSDs whose activities are of substantial importance for the functioning of securities markets and the protection of investors in the Union in at least two host Member States, focusing in particular on the cross-border provision of services, potential risks for clients and participants of CSDs, investor protection and the financial stability in the Union;
+> (c) the functioning an […truncated by emendrix: 317 characters omitted…]
+<!-- emendrix:entry-end b7f4a1c2-9e3d 02014R0909-20271011 -->
+
 <!-- emendrix:entry b7f4a1c2-9e3d 02014R0909-20260117 -->
 ## Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities […]
 ### `02014R0909-20250117` → `02014R0909-20260117`
