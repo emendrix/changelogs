@@ -10,6 +10,47 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 > Not legal advice: this output is machine-computed from published texts, carries no lawyer's
 > review, and is engineering assistance only.
 
+<!-- emendrix:entry b7f4a1c2-9e3d 02023R1542-20261111 -->
+## Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste […]
+### `02023R1542-20260813` → `02023R1542-20261111`
+
+- **Act** `eu:32023R1542` · **In force** 2026-11-11 · **Detected** 2026-12-23
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 110 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Citations** `v1` = `02023R1542-20260813` · `v2` = `02023R1542-20261111`
+
+---
+
+**MODIFIED · Art. 11 — Removability and replaceability of portable batteries and LMT batteries** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 11 PA 2 ALN 1`, `AR 11 PA 2 ALN 1 PTA (a)`, `AR 11 PA 2 ALN 1 PTA (b)`, `AR 11 PA 2 ALN 1 PTA (c)`, `AR 11 PA 2 ALN 1 PTA (d)`, `AR 11 PA 2 ALN 1 PTA (e)`, `AR 11 PA 2 ALN 1 PTA (f)`, `AR 11 PA 2 ALN 1 PTA (g)`, `AR 11 PA 2 ALN 1 PTA (h)`, `AR 11 PA 2 ALN 2` · *dates* +2030-07-31 · *amended by* `32026R1770`
+
+Point (a) of paragraph 2 now also covers wearable devices among the appliances designed to operate in splashing water, water streams or immersion conditions. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20261111#art_11)
+
+Paragraph 2 adds new points (c) through (h), listing further products that may be designed with batteries removable and replaceable only by independent professionals, including certain wearable devices, electric toys with rechargeable batteries until 31 July 2030, wireless food thermometer probes, products within the scope of Directive 2014/34/EU, on-body medicinal delivery systems, and roof-mounted agricultural and construction telematics devices. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20261111#art_11)
+
+The closing sentence of paragraph 2 is expanded so that the safety-necessity condition for the derogation now applies to points (a), (c), (d), (e), (f), (g) and (h), rather than only to point (a) as before. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20260813#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20261111#art_11)
+
+*before* (`02023R1542-20260813`)
+
+> Article 11
+> Removability and replaceability of portable batteries and LMT batteries
+> 1. Any natural or legal person that places on the market products incorporating portable batteries shall ensure that those batteries are readily removable and replaceable by the end-user at any time during the lifetime of the product. That obligation shall only apply to entire batteries and not to individual cells or other parts included in such batteries.
+> A portable battery shall be considered readily removable by the end-user where it can be removed from a product with the use of commercially available tools, without requiring the use of specialised tools, unless provided free of charge with the product, proprietary tools, thermal energy, or solvents to disassemble the product.
+> Any natural or legal person that places on the market products incorporating portable batteries shall ensure that those products are accompanied with instructions and safety information on the use, removal and replacement of the batteries. Those instructions and that safety information shall be made available permanently online, on a publicly available website, in an easily understandable way for end-users.
+> This paragraph shall be without prejudice to any specific provisions ensuring a higher level of protection of the environment and human health relating to the removability and replaceability of portable batteries by end-users laid down in any Union law on electrical and electronic equipment as defined in Article 3(1 […truncated by emendrix: 3241 characters omitted…]
+
+*after* (`02023R1542-20261111`)
+
+> Article 11
+> Removability and replaceability of portable batteries and LMT batteries
+> 1. Any natural or legal person that places on the market products incorporating portable batteries shall ensure that those batteries are readily removable and replaceable by the end-user at any time during the lifetime of the product. That obligation shall only apply to entire batteries and not to individual cells or other parts included in such batteries.
+> A portable battery shall be considered readily removable by the end-user where it can be removed from a product with the use of commercially available tools, without requiring the use of specialised tools, unless provided free of charge with the product, proprietary tools, thermal energy, or solvents to disassemble the product.
+> Any natural or legal person that places on the market products incorporating portable batteries shall ensure that those products are accompanied with instructions and safety information on the use, removal and replacement of the batteries. Those instructions and that safety information shall be made available permanently online, on a publicly available website, in an easily understandable way for end-users.
+> This paragraph shall be without prejudice to any specific provisions ensuring a higher level of protection of the environment and human health relating to the removability and replaceability of portable batteries by end-users laid down in any Union law on electrical and electronic equipment as defined in Article 3(1 […truncated by emendrix: 4456 characters omitted…]
+<!-- emendrix:entry-end b7f4a1c2-9e3d 02023R1542-20261111 -->
+
 <!-- emendrix:entry b7f4a1c2-9e3d 02023R1542-20260813 -->
 ## Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste […]
 ### `02023R1542-20250731` → `02023R1542-20260813`

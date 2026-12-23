@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.3",
+  "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
+  "act": {
+    "corpus": "eu",
+    "key": "32023R1542",
+    "display_name": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)"
+  },
+  "from_version": "02023R1542-20260813",
+  "to_version": "02023R1542-20261111",
+  "detected_on": "2026-12-23",
+  "in_force": [
+    "2026-11-11"
+  ],
+  "diff_only": false,
+  "summary": {
+    "inserted": 0,
+    "modified": 1,
+    "deleted": 0,
+    "renumbered": 0,
+    "deferred": 0,
+    "touched_units": 1,
+    "unchanged_units": 110,
+    "disputed": 0
+  },
+  "counts": {
+    "touched": 1,
+    "substantive": 1,
+    "date_only": 0,
+    "textless": 0,
+    "disputed": 0,
+    "quoted": 0,
+    "unexplained": 0
+  },
+  "changes": [
+    {
+      "change": {
+        "change_type": "MODIFIED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32023R1542",
+            "display_name": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)"
+          },
+          "version": "02023R1542-20261111",
+          "location": "AR 11"
+        },
+        "heading": "Removability and replaceability of portable batteries and LMT batteries",
+        "before": "Article 11\nRemovability and replaceability of portable batteries and LMT batteries\n1. Any natural or legal person that places on the market products incorporating portable batteries shall ensure that those batteries are readily removable and replaceable by the end-user at any time during the lifetime of the product. That obligation shall only apply to entire batteries and not to individual cells or other parts included in such batteries.\nA portable battery shall be considered readily removable by the end-user where it can be removed from a product with the use of commercially available tools, without requiring the use of specialised tools, unless provided free of charge with the product, proprietary tools, thermal energy, or solvents to disassemble the product.\nAny natural or legal person that places on the market products incorporating portable batteries shall ensure that those products are accompanied with instructions and safety information on the use, removal and replacement of the batteries. Those instructions and that safety information shall be made available permanently online, on a publicly available website, in an easily understandable way for end-users.\nThis paragraph shall be without prejudice to any specific provisions ensuring a higher level of protection of the environment and human health relating to the removability and replaceability of portable batteries by end-users laid down in any Union law on electrical and electronic equipment as defined in Article 3(1), point (a), of Directive 2012/19/EU.\n2. By way of derogation from paragraph 1, the following products incorporating portable batteries may be designed in such a way as to make the battery removable and replaceable only by independent professionals:\n(a) appliances specifically designed to operate primarily in an environment that is regularly subject to splashing water, water streams or water immersion, and that are intended to be washable or rinseable;\n(b) professional medical imaging and radiotherapy devices, as defined in Article 2, point (1), of Regulation (EU) 2017/745, and in vitro diagnostic medical devices, as defined in Article 2, point (2), of Regulation (EU) 2017/746.\nThe derogation set out in point (a) of this paragraph shall only be applicable where such derogation is required to ensure the safety of the user and the appliance.\n3. The obligations laid down in paragraph 1 shall not apply where continuity of power supply is necessary and a permanent connection between the product and the respective portable battery is required to ensure the safety of the user and the appliance or, for products that collect and supply data as their main function, for data integrity reasons.\n4. The Commission is empowered to adopt delegated acts in accordance with Article 89 to amend paragraph 2 of this Article by adding further products to be exempted from the removability and replaceability requirements laid down in paragraph 1 of this Article. Such delegated acts shall be adopted only on account of market developments and technical and scientific progress, and provided that there are scientifically grounded concerns over the safety of end-users removing or replacing the portable battery, or in cases where there is a risk that the removal or the replacement of the battery by end-users would be in violation of any product safety requirements provided for by applicable Union law.\n5. Any natural or legal person that places on the market products incorporating LMT batteries shall ensure that those batteries, as well as individual battery cells included in the battery pack, are readily removable and replaceable by an independent professional at any time during the lifetime of the product.\n6. For the purposes of paragraphs 1 and 5, a portable battery or LMT battery shall be considered readily replaceable where, after its removal from an appliance or light means of transport, it can be substituted by another compatible battery without affecting the functioning, the performance or the safety of that appliance or light means of transport.\n7. Any natural or legal person that places on the market products incorporating portable batteries or LMT batteries shall ensure that those batteries are available as spare parts of the equipment that they power for a minimum of five years after placing the last unit of the equipment model on the market, with a reasonable and non-discriminatory price for independent professionals and end-users.\n8. Software shall not be used to impede the replacement of a portable battery or LMT battery, or of their key components, with another compatible battery or key components.\n9. The Commission shall publish guidelines to facilitate the harmonised application of this Article.",
+        "after": "Article 11\nRemovability and replaceability of portable batteries and LMT batteries\n1. Any natural or legal person that places on the market products incorporating portable batteries shall ensure that those batteries are readily removable and replaceable by the end-user at any time during the lifetime of the product. That obligation shall only apply to entire batteries and not to individual cells or other parts included in such batteries.\nA portable battery shall be considered readily removable by the end-user where it can be removed from a product with the use of commercially available tools, without requiring the use of specialised tools, unless provided free of charge with the product, proprietary tools, thermal energy, or solvents to disassemble the product.\nAny natural or legal person that places on the market products incorporating portable batteries shall ensure that those products are accompanied with instructions and safety information on the use, removal and replacement of the batteries. Those instructions and that safety information shall be made available permanently online, on a publicly available website, in an easily understandable way for end-users.\nThis paragraph shall be without prejudice to any specific provisions ensuring a higher level of protection of the environment and human health relating to the removability and replaceability of portable batteries by end-users laid down in any Union law on electrical and electronic equipment as defined in Article 3(1), point (a), of Directive 2012/19/EU.\n2. By way of derogation from paragraph 1, the following products incorporating portable batteries may be designed in such a way as to make the battery removable and replaceable only by independent professionals:\n(a) appliances, including wearable devices, specifically designed to operate primarily in an environment that is regularly subject to splashing water, water streams or water immersion, and that are intended to be washable or rinseable;\n(b) professional medical imaging and radiotherapy devices, as defined in Article 2, point (1), of Regulation (EU) 2017/745, and in vitro diagnostic medical devices, as defined in Article 2, point (2), of Regulation (EU) 2017/746;\n(c) wearable devices for which the safety, durability, or water resistance may be compromised by user access to the battery and which:\n(i) due to their nature, size or form, are considered to be too small to allow the end-user to properly and safely handle a battery replacement; or\n(ii) rely on a compact, sealed enclosure to maintain functional integrity, including protection against dust, and shock;\n(d) until 31 July 2030, electric toys that incorporate rechargeable batteries. when, due to the nature or size of the toy, the derogation is necessary to ensure the safety of the toy when used in accordance with Article 10(2) of Directive 2009/48/EC;\n(e) wireless thermometer probes specifically designed for food contact during food preparation processes;\n(f) products falling within the scope of Article 1 of Directive 2014/34/EU;\n(g) on-body delivery systems specifically designed for the subcutaneous administration of medicinal products;\n(h) telematics devices intended for roof-mounted installation in agricultural and construction machinery and designed to be exposed to harsh vibrations, dust and wet conditions during their intended use.\nThe derogations set out in points (a), (c), (d), (e), (f), (g) and (h) of this paragraph shall only be applicable where such derogation is required to ensure the safety of the user and the appliance.\n3. The obligations laid down in paragraph 1 shall not apply where continuity of power supply is necessary and a permanent connection between the product and the respective portable battery is required to ensure the safety of the user and the appliance or, for products that collect and supply data as their main function, for data integrity reasons.\n4. The Commission is empowered to adopt delegated acts in accordance with Article 89 to amend paragraph 2 of this Article by adding further products to be exempted from the removability and replaceability requirements laid down in paragraph 1 of this Article. Such delegated acts shall be adopted only on account of market developments and technical and scientific progress, and provided that there are scientifically grounded concerns over the safety of end-users removing or replacing the portable battery, or in cases where there is a risk that the removal or the replacement of the battery by end-users would be in violation of any product safety requirements provided for by applicable Union law.\n5. Any natural or legal person that places on the market products incorporating LMT batteries shall ensure that those batteries, as well as individual battery cells included in the battery pack, are readily removable and replaceable by an independent professional at any time during the lifetime of the product.\n6. For the purposes of paragraphs 1 and 5, a portable battery or LMT battery shall be considered readily replaceable where, after its removal from an appliance or light means of transport, it can be substituted by another compatible battery without affecting the functioning, the performance or the safety of that appliance or light means of transport.\n7. Any natural or legal person that places on the market products incorporating portable batteries or LMT batteries shall ensure that those batteries are available as spare parts of the equipment that they power for a minimum of five years after placing the last unit of the equipment model on the market, with a reasonable and non-discriminatory price for independent professionals and end-users.\n8. Software shall not be used to impede the replacement of a portable battery or LMT battery, or of their key components, with another compatible battery or key components.\n9. The Commission shall publish guidelines to facilitate the harmonised application of this Article.",
+        "previous_location": null,
+        "changed_within": [
+          "AR 11 PA 2 ALN 1",
+          "AR 11 PA 2 ALN 1 PTA (a)",
+          "AR 11 PA 2 ALN 1 PTA (b)",
+          "AR 11 PA 2 ALN 1 PTA (c)",
+          "AR 11 PA 2 ALN 1 PTA (d)",
+          "AR 11 PA 2 ALN 1 PTA (e)",
+          "AR 11 PA 2 ALN 1 PTA (f)",
+          "AR 11 PA 2 ALN 1 PTA (g)",
+          "AR 11 PA 2 ALN 1 PTA (h)",
+          "AR 11 PA 2 ALN 2"
+        ],
+        "table_entries": null,
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32026R1770",
+            "display_name": null
+          }
+        ],
+        "dates_removed": [],
+        "dates_added": [
+          "2030-07-31"
+        ],
+        "in_force": "2026-11-11",
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "MODIFIED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "observed",
+            "detail": "32026R1770 R",
+            "change_types": [
+              "MODIFIED"
+            ]
+          },
+          "instruction_parse": {
+            "status": "observed",
+            "detail": "AR 001",
+            "change_types": [
+              "MODIFIED"
+            ]
+          }
+        },
+        "disputed": false,
+        "dispute_reason": null
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Point (a) of paragraph 2 now also covers wearable devices among the appliances designed to operate in splashing water, water streams or immersion conditions.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1542",
+                  "display_name": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)"
+                },
+                "version": "02023R1542-20261111",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20261111#art_11",
+              "label": "Art. 11, 02023R1542-20261111"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 2 adds new points (c) through (h), listing further products that may be designed with batteries removable and replaceable only by independent professionals, including certain wearable devices, electric toys with rechargeable batteries until 31 July 2030, wireless food thermometer probes, products within the scope of Directive 2014/34/EU, on-body medicinal delivery systems, and roof-mounted agricultural and construction telematics devices.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1542",
+                  "display_name": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)"
+                },
+                "version": "02023R1542-20261111",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20261111#art_11",
+              "label": "Art. 11, 02023R1542-20261111"
+            }
+          ]
+        },
+        {
+          "text": "The closing sentence of paragraph 2 is expanded so that the safety-necessity condition for the derogation now applies to points (a), (c), (d), (e), (f), (g) and (h), rather than only to point (a) as before.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1542",
+                  "display_name": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)"
+                },
+                "version": "02023R1542-20260813",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20260813#art_11",
+              "label": "Art. 11, 02023R1542-20260813"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1542",
+                  "display_name": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)"
+                },
+                "version": "02023R1542-20261111",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20261111#art_11",
+              "label": "Art. 11, 02023R1542-20261111"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    }
+  ],
+  "corroboration": {
+    "act": {
+      "corpus": "eu",
+      "key": "32023R1542",
+      "display_name": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)"
+    },
+    "from_version": "02023R1542-20260813",
+    "to_version": "02023R1542-20261111",
+    "signals": [
+      {
+        "signal": "structural_diff",
+        "available": true,
+        "units": [
+          "AR 11"
+        ],
+        "note": null,
+        "claims": []
+      },
+      {
+        "signal": "corpus_metadata",
+        "available": true,
+        "units": [
+          "AR 11"
+        ],
+        "note": "1 annotations in (2026-08-13, 2026-11-11]",
+        "claims": [
+          {
+            "location": "AR 11 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2026-11-11",
+            "source": "32026R1770 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1770",
+              "display_name": null
+            }
+          }
+        ]
+      },
+      {
+        "signal": "instruction_parse",
+        "available": true,
+        "units": [
+          "AR 11"
+        ],
+        "note": "32026R1770, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "claims": [
+          {
+            "location": "AR 11 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1770",
+              "display_name": "Commission Delegated Regulation (EU) 2026/1770 of 14 July 2026 on supplementing Regulation (EU) 2023/1542 of the European Parliament and of the Council as regards derogations for the removability and replaceability of portable batteries"
+            }
+          }
+        ]
+      }
+    ],
+    "agreements": [
+      {
+        "left": "structural_diff",
+        "right": "corpus_metadata",
+        "left_units": 1,
+        "right_units": 1,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0
+      },
+      {
+        "left": "structural_diff",
+        "right": "instruction_parse",
+        "left_units": 1,
+        "right_units": 1,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0
+      },
+      {
+        "left": "corpus_metadata",
+        "right": "instruction_parse",
+        "left_units": 1,
+        "right_units": 1,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0
+      }
+    ],
+    "disagreements": [],
+    "metadata_only_units": [],
+    "instruction_only_units": []
+  },
+  "explain": {
+    "model_id": "openrouter:anthropic/claude-sonnet-5",
+    "changes": 1,
+    "explained": 1,
+    "unavailable": 0,
+    "replayed": 0,
+    "synthetic": 0,
+    "truncated": 0,
+    "no_evidence": 0,
+    "model_failed": 0,
+    "nothing_to_explain": 0,
+    "provider_unavailable": 0,
+    "usage": {
+      "input_tokens": 5647,
+      "output_tokens": 412,
+      "requests": 1,
+      "schema_repairs": 0
+    }
+  },
+  "gate": {
+    "changes": 1,
+    "passed_first": 1,
+    "passed_on_retry": 0,
+    "fallback": 0,
+    "unexplained": 0,
+    "retries": 0,
+    "sentences": 3,
+    "citations": 4,
+    "citations_rejected": 0,
+    "notes_dropped": 0,
+    "coordinates_unsupported": 0
+  },
+  "repairs": [],
+  "evidence": [
+    {
+      "location": "AR 11",
+      "occurrence": 0,
+      "digest": "sha256:6213957da9a596e13bdb73055d4e3b2e307020c8955cc620af6a271d28d7fc59"
+    }
+  ]
+}
