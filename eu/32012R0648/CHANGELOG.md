@@ -328,22 +328,64 @@ Point III(a), on infringing Article 34(1), replaces the earlier reference to a d
 ### `02012R0648-20220812` → `02012R0648-20241224`
 
 - **Act** `eu:32012R0648` · **In force** 2022-10-01, 2024-12-24 · **Detected** 2026-08-13
-- **Touched** 61 provisions — 58 substantive · 0 date-only · 3 with no text · **3 disputed**
-- **Diff** 12 inserted · 49 modified · 0 deleted · 0 renumbered · 0 deferred · 83 unchanged
-- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
+- **Touched** 61 provisions — 59 substantive · 0 date-only · 2 with no text · **2 disputed**
+- **Diff** 12 inserted · 49 modified · 0 deleted · 0 renumbered · 0 deferred · 82 unchanged
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02012R0648-20220812` · `v2` = `02012R0648-20241224`
 
 ---
 
-**MODIFIED · Art. 1** · applies from: unknown
+**MODIFIED · Art. 1 — Subject matter and scope** · applies from: unchanged
 
-*amended by* `32024R2987`
+*within* `AR 1 PA 3` · *amended by* `32024R2987`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+Paragraph 3, which had stated that Title V applies only to transferable securities and money-market instruments as defined by reference to Article 4(1) of Directive 2004/39/EC, has been removed entirely. [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_1) [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_1)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02012R0648-20220812`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 1
+> Subject matter and scope
+> 1. This Regulation lays down clearing and bilateral risk-management requirements for over-the-counter (OTC) derivative contracts, reporting requirements for derivative contracts and uniform requirements for the performance of activities of central counterparties (CCPs) and trade repositories.
+> 2. This Regulation shall apply to CCPs and their clearing members, to financial counterparties and to trade repositories. It shall apply to non-financial counterparties and trading venues where so provided.
+> 3. Title V of this Regulation shall apply only to transferable securities and money-market instruments, as defined in point (18)(a) and (b) and point (19) of Article 4(1) of Directive 2004/39/EC.
+> 4. This Regulation shall not apply to:
+> (a) the members of the ESCB and other Member States’ bodies performing similar functions and other Union public bodies charged with or intervening in the management of the public debt;
+> (b) the Bank for International Settlements;
+> (c) the central banks and public bodies charged with or intervening in the management of the public debt in the following countries:
+> (i) Japan;
+> (ii) United States of America;
+> (iii) Australia;
+> (iv) Canada;
+> (v) Hong Kong;
+> (vi) Mexico;
+> (vii) Singapore;
+> (viii) Switzerland;
+> (ix) the United Kingdom of Great Britain and Northern Ireland.
+> 5. With the exception of the reporting obligation under Article 9, this Regulation shall not apply to the following entities:
+> (a) multilateral development banks, as li […truncated by emendrix: 1481 characters omitted…]
+
+*after* (`02012R0648-20241224`)
+
+> Article 1
+> Subject matter and scope
+> 1. This Regulation lays down clearing and bilateral risk-management requirements for over-the-counter (OTC) derivative contracts, reporting requirements for derivative contracts and uniform requirements for the performance of activities of central counterparties (CCPs) and trade repositories.
+> 2. This Regulation shall apply to CCPs and their clearing members, to financial counterparties and to trade repositories. It shall apply to non-financial counterparties and trading venues where so provided.
+> 4. This Regulation shall not apply to:
+> (a) the members of the ESCB and other Member States’ bodies performing similar functions and other Union public bodies charged with or intervening in the management of the public debt;
+> (b) the Bank for International Settlements;
+> (c) the central banks and public bodies charged with or intervening in the management of the public debt in the following countries:
+> (i) Japan;
+> (ii) United States of America;
+> (iii) Australia;
+> (iv) Canada;
+> (v) Hong Kong;
+> (vi) Mexico;
+> (vii) Singapore;
+> (viii) Switzerland;
+> (ix) the United Kingdom of Great Britain and Northern Ireland.
+> 5. With the exception of the reporting obligation under Article 9, this Regulation shall not apply to the following entities:
+> (a) multilateral development banks, as listed under Section 4.2 of Part 1 of Annex VI to Directive 2006/48/EC;
+> (b) public sector entities within the meaning of point (18) of Article 4 of Directive 2006/48/EC where they are owned by centr […truncated by emendrix: 1285 characters omitted…]
 
 **MODIFIED · Art. 3 — Intragroup transactions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -420,7 +462,7 @@ All other paragraphs of Article 4, including the intragroup exemption and cleari
 
 *amended by* `32024R2987`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
@@ -455,9 +497,9 @@ The provision sets out detailed criteria for what counts as an eligible PTRR exe
 
 *within* `AR 6 PA 2 ALN 1 PTA (f)`, `AR 6 PA 2 ALN 1 PTA (g)` · *amended by* `32024R2987`
 
-Point (f) of Article 6(2)(1) now ends with a semicolon instead of a full stop, and a new point (g) is added to the list of items the public register must include. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_6)
+Point (f) now ends with a semicolon instead of a full stop, and a new point (g) has been added requiring the register to include the proportion, as of the end of the calendar year, of derivatives contracts cleared in CCPs authorised under Article 14 compared with those cleared in third-country CCPs recognised under Article 25, presented on an aggregated basis and per asset class. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_6)
 
-The new point (g) requires the register to include the proportion, as of the end of the calendar year, of derivatives contracts cleared in CCPs authorised under Article 14 compared with those cleared in third-country CCPs recognised under Article 25, presented on an aggregated basis and per asset class, a requirement absent from the earlier text. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_6)
+The before text contained no equivalent point (g). [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_6)
 
 *before* (`02012R0648-20220812`)
 
@@ -469,10 +511,10 @@ The new point (g) requires the register to include the proportion, as of the end
 > (b) the CCPs that are authorised in accordance with Article 17 or recognised in accordance with Article 25 and the date of authorisation or recognition respectively, indicating the CCPs that are authorised or recognised for the purpose of the clearing obligation;
 > (c) the dates from which the clearing obligation takes effect, including any phased-in implementation;
 > (d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);
-> (e) the minimum remaining maturity of the derivative contracts referred to in Article 4(1)(b)(ii);
 > (f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them.
 > 3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from the public register in relation to that class of OTC derivatives.
-> 4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the detail […truncated by emendrix: 360 characters omitted…]
+> 4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the details to be included in the public register referred to in paragraph 1.
+> ESMA shall submit any such draf […truncated by emendrix: 261 characters omitted…]
 
 *after* (`02012R0648-20241224`)
 
@@ -484,10 +526,9 @@ The new point (g) requires the register to include the proportion, as of the end
 > (b) the CCPs that are authorised in accordance with Article 17 or recognised in accordance with Article 25 and the date of authorisation or recognition respectively, indicating the CCPs that are authorised or recognised for the purpose of the clearing obligation;
 > (c) the dates from which the clearing obligation takes effect, including any phased-in implementation;
 > (d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);
-> (e) the minimum remaining maturity of the derivative contracts referred to in Article 4(1)(b)(ii);
 > (f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them;
 > (g) the proportion, as of the end of the calendar year, of derivatives contracts cleared in CCPs authorised in accordance with Article 14 compared with derivatives contracts cleared in third-country CCPs recognised in accordance with Article 25, presented on an aggregated basis and per asset class.
-> 3. Where a CCP is no longer authorised or recognised in accordance with this Regu […truncated by emendrix: 660 characters omitted…]
+> 3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from th […truncated by emendrix: 561 characters omitted…]
 
 **INSERTED · Art. 7a — Active account** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -594,13 +635,13 @@ The provision further states that college members of the CCP referred to in Arti
 
 **MODIFIED · Art. 9 — Reporting obligation** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 9 PA 1 ALN 2`, `AR 9 PA 1 ALN 2 PTA (a)`, `AR 9 PA 1 ALN 2 PTA (b)`, `AR 9 PA 1 ALN 3`, `AR 9 PA 1 ALN 3 PTA (a)`, `AR 9 PA 1 ALN 3 PTA (b)`, `AR 9 PA 1 ALN 3 PTA (c)`, `AR 9 PA 1 ALN 4`, `AR 9 PA 1 ALN 4 PTA (a)`, `AR 9 PA 1 ALN 4 PTA (b)`, `AR 9 PA 1 ALN 5`, `AR 9 PA 1 ALN 6`, `AR 9 PA 1a ALN 4 PTA (a)`, `AR 9 PA 1e ALN 1`, `AR 9 PA 4a` · *dates* +2025-12-25 · *amended by* `32024R2987`
+*within* `AR 9 PA 1 ALN 2`, `AR 9 PA 1 ALN 2 PTA (a)`, `AR 9 PA 1 ALN 2 PTA (b)`, `AR 9 PA 1 ALN 3`, `AR 9 PA 1 ALN 3 PTA (a)`, `AR 9 PA 1 ALN 3 PTA (b)`, `AR 9 PA 1 ALN 3 PTA (c)`, `AR 9 PA 1 ALN 4`, `AR 9 PA 1 ALN 4 PTA (a)`, `AR 9 PA 1 ALN 4 PTA (b)`, `AR 9 PA 1 ALN 5`, `AR 9 PA 1 ALN 6`, `AR 9 PA 1a ALN 4 PTA (a)`, `AR 9 PA 1a ALN 4 PTA (b)`, `AR 9 PA 1e ALN 1`, `AR 9 PA 4a` · *dates* +2025-12-25 · *amended by* `32024R2987`
 
-Article 9(1) now adds a new subparagraph requiring financial counterparties, non-financial counterparties and CCPs subject to the reporting obligation to put in place appropriate procedures and arrangements to ensure the quality of reported data, and a further new subparagraph requiring a Union parent undertaking of a group-exempt non-financial counterparty to report net aggregate positions by class of derivatives to its competent authority on a weekly basis, with that authority sharing the information with ESMA and the counterparty's competent authority. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_9)
+Article 9(1) now adds a new subparagraph requiring financial counterparties, non-financial counterparties and CCPs subject to the reporting obligation to put in place appropriate procedures and arrangements to ensure data quality, and a further new subparagraph requiring a Union parent undertaking of an exempted group non-financial counterparty to report net aggregate positions by class of derivatives to its competent authority on a weekly basis, with that authority sharing the information with ESMA and the counterparty's competent authority. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_9)
 
-In Article 9(1a), point (a) of the third-country exemption list now ends with 'and' rather than standing alone, a wording change in how the listed conditions are joined. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_9)
+In Article 9(1a), the condition in point (b) concerning equivalence of the third-country reporting regime under Article 13 has been removed, leaving only points (a) and (c) of that list. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_9)
 
-Article 9(1e) now adds that reports must be correct and free of duplication including where reporting has been delegated under paragraph 1f, and a new Article 9(4a) requires ESMA, with EBA and EIOPA, to draft guidelines specifying the data-quality procedures and arrangements of paragraph 1's second subparagraph. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_9)
+Article 9(1e) now also covers correctness and non-duplication of reporting where the obligation has been delegated under paragraph 1f, and a new Article 9(4a) requires ESMA, with EBA and EIOPA, to draft guidelines by 25 December 2025 to further specify the procedures and arrangements referred to in the new second subparagraph of paragraph 1. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_9)
 
 *before* (`02012R0648-20220812`)
 
@@ -625,13 +666,13 @@ Article 9(1e) now adds that reports must be correct and free of duplication incl
 > Where a non-financial counterparty that is part of a group meets the conditions set out in Article 10(1), second subparagraph, and benefits from the exemption set out in the fifth subparagraph of this paragraph, the Union parent undertaking of that non-financial counterparty shall report the net aggregate positions by class of derivatives of that non-financial counterparty to its competent authority on a weekly basis. For a counterparty established in the Union, the competent authority of the parent undertaking shall share the information with ESMA and with the competent authority of that counterparty.
 > The reporting obligation shall apply to derivative contracts which:
 > (a) were entered into before 12 February 2014 and remain outstanding on that date;
-> (b) […truncated by emendrix: 8083 characters omitted…]
+> (b) […truncated by emendrix: 7945 characters omitted…]
 
 **MODIFIED · Art. 10** · applies from: unknown
 
 *amended by* `32024R2987`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
@@ -817,13 +858,13 @@ It also directs ESMA, working closely with ESCB members, to develop draft regula
 
 **MODIFIED · Art. 17 — Procedure for granting and refusing authorisation** · applies from: unchanged
 
-*within* `AR 17 PA 1 ALN 1`, `AR 17 PA 1 ALN 2`, `AR 17 PA 1 ALN 3`, `AR 17 PA 2 ALN 1`, `AR 17 PA 2 ALN 2`, `AR 17 PA 2 ALN 3`, `AR 17 PA 3 ALN 1`, `AR 17 PA 3 ALN 2`, `AR 17 PA 3 ALN 3`, `AR 17 PA 3 ALN 4`, `AR 17 PA 3 ALN 5`, `AR 17 PA 3 ALN 6`, `AR 17 PA 3 ALN 7`, `AR 17 PA 3a`, `AR 17 PA 3b`, `AR 17 PA 3c`, `AR 17 PA 4 ALN 1`, `AR 17 PA 4 ALN 1 PTA (a)`, `AR 17 PA 4 ALN 1 PTA (b)`, `AR 17 PA 4 ALN 2`, `AR 17 PA 4 ALN 3`, `AR 17 PA 4 ALN 3 PTA (a)`, `AR 17 PA 4 ALN 3 PTA (b)`, `AR 17 PA 4 ALN 4`, `AR 17 PA 4 ALN 5`, `AR 17 PA 4 ALN 6`, `AR 17 PA 4 ALN 7`, `AR 17 PA 4 ALN 8`, `AR 17 PA 4 ALN 9` · *amended by* `32024R2987`
+*within* `AR 17 PA 1 ALN 1`, `AR 17 PA 1 ALN 2`, `AR 17 PA 1 ALN 3`, `AR 17 PA 2 ALN 1`, `AR 17 PA 2 ALN 2`, `AR 17 PA 2 ALN 3`, `AR 17 PA 3 ALN 1`, `AR 17 PA 3 ALN 2`, `AR 17 PA 3 ALN 3`, `AR 17 PA 3 ALN 4`, `AR 17 PA 3 ALN 5`, `AR 17 PA 3 ALN 6`, `AR 17 PA 3 ALN 7`, `AR 17 PA 3a`, `AR 17 PA 3b`, `AR 17 PA 3c`, `AR 17 PA 4 ALN 1`, `AR 17 PA 4 ALN 1 PTA (a)`, `AR 17 PA 4 ALN 1 PTA (b)`, `AR 17 PA 4 ALN 2`, `AR 17 PA 4 ALN 3`, `AR 17 PA 4 ALN 3 PTA (a)`, `AR 17 PA 4 ALN 3 PTA (b)`, `AR 17 PA 4 ALN 4`, `AR 17 PA 4 ALN 5`, `AR 17 PA 4 ALN 6`, `AR 17 PA 4 ALN 7`, `AR 17 PA 4 ALN 8`, `AR 17 PA 4 ALN 9`, `AR 17 PA 7` · *amended by* `32024R2987`
 
-The provision replaces the earlier single-track application, completeness-check and authorisation process with a new electronic, central-database-based procedure that distinguishes initial authorisation applications under Article 14 from extension applications under Article 15, and introduces new fixed timelines for acknowledgment of receipt, notification of document sufficiency, and a defined risk-assessment period with separate deadlines depending on which type of application is made. [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_17)
+The provision replaces the earlier single written application and 30-working-day completeness-check process with a new electronic submission via a central database, distinguishing between initial authorisation applications under Article 14 and extension applications under Article 15, and introducing acknowledgment-of-receipt and document-completeness notification steps with specific working-day deadlines for each type of application. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_17)
 
-New paragraphs 3a, 3b and 3c are added, setting out additional ESMA opinions to promote consistency, procedures for questions and requests for information during the risk-assessment period, and a structured decision-adoption process following receipt of ESMA's and the college's opinions, none of which appeared in the earlier text. [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_17)
+The text adds new risk-assessment procedures with defined time periods, new mechanisms for ESMA and the college to submit opinions and conditions or recommendations, and new paragraphs 3a, 3b and 3c covering ESMA's additional opinions, information requests during the risk assessment period, and the competent authority's final decision timeline, none of which existed in the earlier version. [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_17)
 
-Paragraph 4 is substantially rewritten to reference the new risk-assessment and opinion procedures, to allow reliance on prior assessments for extension applications, and to require that the competent authority inform the applicant CCP of its decision via the central database, whereas the earlier version referred only to the college's opinion under Article 19 and did not mention a central database or extension applications. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_17)
+Paragraph 4 is reworded to incorporate the new opinions from ESMA and the college, to address extensions of existing authorisations and reliance on prior assessments, and to require notification of the decision via the central database, whereas paragraph 7 of the earlier text, which set a six-month deadline for informing the applicant CCP of the outcome, is absent from the later text as shown. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_17)
 
 *before* (`02012R0648-20220812`)
 
@@ -843,7 +884,7 @@ Paragraph 4 is substantially rewritten to reference the new risk-assessment and 
 > The applicant CCP shall provide all information necessary to demonstrate that it has established, at the time of the initial authorisation, all the necessary arrangements to meet the requirements laid down in this Regulation. Where a CCP is applying for an extension of an existing authorisation pursuant to Article 15, it shall provide all information necessary to demonstrate that, at the time such an extension is granted, it will have established all additional arrangements to meet any requirements laid down in this Regulation in respect of such an extension.
 > In accordance with Article 17c, an acknowledgement of receipt of the application shall be sent via the central database within two working days of submission of that application under the first subparagraph of this paragraph.
 > 2. The CCP’s competent authority shall, following the acknowledgement of receipt referred to in paragraph 1, third subparagraph, notify the applicant CCP whether the application contains the documents and information required.
-> The notification shal […truncated by emendrix: 11323 characters omitted…]
+> The notification shal […truncated by emendrix: 11104 characters omitted…]
 
 **INSERTED · Art. 17a — Accelerated procedure for authorisation of an extension of authorisation** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -942,11 +983,13 @@ In paragraph 5, the list of parties to whom tasks may be entrusted is expanded t
 
 **MODIFIED · Art. 19 — Opinion of the college** · applies from: unchanged
 
-*within* `AR 19 PA 1 ALN 1`, `AR 19 PA 1 ALN 2`, `AR 19 PA 1 ALN 3` · *amended by* `32024R2987`
+*within* `AR 19 PA 1 ALN 1`, `AR 19 PA 1 ALN 2`, `AR 19 PA 1 ALN 3`, `AR 19 PA 4` · *amended by* `32024R2987`
 
-The first subparagraph of paragraph 1 no longer refers to a four-month risk assessment and report by the CCP's competent authority following a complete application under Article 17, nor to a 30-calendar-day period for the college to act on that report; instead it simply states that where the college referred to in Article 18 is required to give an opinion under the Regulation, it shall reach a joint opinion on the CCP's compliance with the Regulation's requirements. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_19)
+The opening paragraph no longer ties the college's joint opinion to a four-month risk assessment report following a complete application under Article 17, and instead frames the joint opinion as arising whenever the college referred to in Article 18 is required to give an opinion under the Regulation. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_19)
 
-The second subparagraph's cross-reference changed from the fourth subparagraph of Article 17(4) to point (b) of the third subparagraph of Article 17(4), and it now names the college referred to in Article 18 as the body adopting the majority opinion when no joint opinion is reached. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_19)
+The cross-reference for the fallback majority-opinion rule changes from the fourth subparagraph of Article 17(4) to point (b) of the third subparagraph of Article 17(4), and the majority opinion is now attributed to the college referred to in Article 18 rather than simply the college. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_19)
+
+Paragraph 4, which in the earlier text required the competent authority to duly consider the college's opinion and to give reasons for any significant deviation, is absent from the later text. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_19)
 
 *before* (`02012R0648-20220812`)
 
@@ -970,7 +1013,7 @@ The second subparagraph's cross-reference changed from the fourth subparagraph o
 > Where the college may give an opinion, any central bank of issue, which is a member of the college pursuant to points (h) and (i) of Article 18(2), may adopt recommendations relating to the currency it issues.
 > 2. ESMA shall facilitate the adoption of the joint opinion in accordance with its general coordination function under Article 31 of Regulation (EU) No 1095/2010.
 > 3. A majority opinion of the college shall be adopted on the basis of a simple majority of its members.
-> For colleges up to and including 12 members, a maximum of two college members belongin […truncated by emendrix: 1196 characters omitted…]
+> For colleges up to and including 12 members, a maximum of two college members belongin […truncated by emendrix: 512 characters omitted…]
 
 **MODIFIED · Art. 20 — Withdrawal of authorisation** · applies from: unchanged
 
@@ -1945,13 +1988,13 @@ Paragraph 2 also now specifies that the indeterminate period of conferral runs f
 
 **MODIFIED · Art. 85 — Reports and review** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 85`, `AR 85 PA 1 ALN 1`, `AR 85 ALN 1`, `AR 85 PA 8`, `AR 85 PA 9`, `AR 85 PA 10`, `AR 85 PA 11`, `AR 85 PA 12`, `AR 85 PA 13`, `AR 85 PA 14` · *dates* -2024-06-18 +2012-12-19 +2023-05-31 +2024-11-27 +2026-12-25 +2027-12-25 +2028-12-25 +2029-12-25 · *amended by* `32024R2987`
+*within* `AR 85 PA 1 ALN 1`, `AR 85 PA 7 ALN 1`, `AR 85 PA 7 ALN 1 PTA (a)`, `AR 85 PA 7 ALN 1 PTA (b)`, `AR 85 PA 7 ALN 1 PTA (c)`, `AR 85 PA 7 ALN 1 PTA (d)`, `AR 85 PA 8`, `AR 85 PA 9`, `AR 85 PA 10`, `AR 85 PA 11`, `AR 85 PA 12`, `AR 85 PA 13`, `AR 85 PA 14`, `AR 85 PA 2`, `AR 85 PA 4` · *dates* -2019-12-18 -2020-06-18 -2023-01-02 -2024-06-18 +2012-12-19 +2023-05-31 +2024-11-27 +2026-12-25 +2027-12-25 +2028-12-25 +2029-12-25 · *amended by* `32024R2987`
 
-The deadline in paragraph 1 for the Commission's general report on the application of the Regulation was changed from 18 June 2024 to 25 December 2029. [Art. 85, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_85) [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_85)
+The deadline in paragraph 1 for the Commission's general report changed from 18 June 2024 to 25 December 2029, and paragraph 2 on pension scheme arrangements and its related subparagraphs have been removed entirely. [Art. 85, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_85) [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_85)
 
-A second paragraph 7 and new paragraphs 8 through 14 were added, setting out further reporting obligations for ESMA and the Commission with deadlines of 25 December 2026, 25 December 2027 and 25 December 2028, covering topics such as segregation of accounts, the definition of a CCP, central bank access, derivative activity of counterparties, procyclicality, the effects of Regulation (EU) 2024/2987, and post-trade risk reduction services. [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_85)
+Paragraph 7, previously a single report due 2 January 2023 on the effectiveness of ESMA's tasks and related matters with points (a) to (d), is replaced by a new paragraph 7 requiring ESMA to submit by 25 December 2026 a report on segregation of accounts across the clearing chain, accompanied by a cost-benefit analysis. [Art. 85, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20220812#art_85) [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_85)
 
-These added paragraphs also introduce references to instruments and dates not present before, including Regulation (EU) 2023/1114 of 31 May 2023, Commission Delegated Regulation (EU) No 153/2013 of 19 December 2012, and Regulation (EU) 2024/2987 of 27 November 2024. [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_85)
+New paragraphs 8 through 14 have been added, each with its own deadline (ranging from 25 December 2026 to 25 December 2028) and subject matter, covering topics such as extending the CCP definition, central bank access, derivative activity reporting, procyclicality, the effects of Regulation (EU) 2024/2987, and PTRR services. [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_85)
 
 *before* (`02012R0648-20220812`)
 
@@ -1973,7 +2016,7 @@ These added paragraphs also introduce references to instruments and dates not pr
 > (a) the impact of Regulation (EU) 2019/834 of the European Parliament and of the Council
 > Regulation (EU) 2019/834 of the European Parliament and of the Council of 20 May 2019 amending Regulation (EU) No 648/2012 as regards the clearing obligation, the suspension of the clearing obligation, the reporting requirements, the risk-mitigation techniques for OTC derivative contracts not cleared by a central counterparty, the registration and supervision of trade repositories and the requirements for trade repositories (OJ L 141, 28.5.2019, p. 42). on the level of clearing by financial and non-financial counterparties and on the distribution of clearing within each type of counterparty, in particular with regard to financial counterparties that have a limited volume of activity in OTC derivatives and with regard to the appropriateness of the clearing thresholds referred to in Article 10(4);
 > (b) the impact of Regulation (EU) 2019/834 on the quality and accessibility of the data reported to trade repositories, as well as the quality of the information made available by trade repositories;
-> (c) the changes to the reporting framework, inc […truncated by emendrix: 17093 characters omitted…]
+> (c) the changes to the reporting framework, inc […truncated by emendrix: 12337 characters omitted…]
 
 **MODIFIED · Art. 89 — Transitional provisions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
