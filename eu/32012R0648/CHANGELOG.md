@@ -2793,7 +2793,7 @@ The earlier text contained no equivalent paragraphs 1a to 1d, moving directly fr
 ### `02012R0648-20191218` → `02012R0648-20200101`
 
 - **Act** `eu:32012R0648` · **In force** 2020-01-01 · **Detected** 2026-08-13
-- **Touched** 40 provisions — 39 substantive · 1 date-only · 0 with no text · **7 disputed**
+- **Touched** 40 provisions — 39 substantive · 1 date-only · 0 with no text · **2 disputed**
 - **Diff** 25 inserted · 14 modified · 0 deleted · 0 renumbered · 1 deferred · 86 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02012R0648-20191218` · `v2` = `02012R0648-20200101`
@@ -3046,8 +3046,6 @@ The list of possible adverse effects has been expanded to include the transmissi
 
 *amended by* `32019R2099`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This article is entirely new text, establishing a permanent internal ESMA committee called the CCP Supervisory Committee, setting out its composition, voting arrangements, appointment and removal procedures for its Chair and independent members, and the tasks it carries out in relation to both authorised and third-country CCPs. [Art. 24a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_24a)
 
 *after* (`02012R0648-20200101`)
@@ -3067,8 +3065,6 @@ This article is entirely new text, establishing a permanent internal ESMA commit
 
 *amended by* `32019R2099`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is entirely new text introducing Article 24b, which sets out procedures for the CCP Supervisory Committee to consult central banks of issue on certain draft decisions concerning Tier 2 CCPs, including response timeframes and treatment of proposed amendments or objections. [Art. 24b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_24b)
 
 It also establishes a separate agreement-seeking procedure for decisions under specified articles, under which a central bank of issue's silence within a set period is treated as agreement, while proposed amendments or objections on matters relating to its own currency affect what the Committee may submit to the Board of Supervisors. [Art. 24b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_24b)
@@ -3085,8 +3081,6 @@ It also establishes a separate agreement-seeking procedure for decisions under s
 
 *amended by* `32019R2099`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added and sets out that the CCP Supervisory Committee decides matters by a simple majority of its voting members, with the Chair given a casting vote in case of a tie. [Art. 24c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_24c)
 
 *after* (`02012R0648-20200101`)
@@ -3098,8 +3092,6 @@ This provision is newly added and sets out that the CCP Supervisory Committee de
 **INSERTED · Art. 24d — Decision making within the Board of Supervisors** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2099`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted provision setting out how the Board of Supervisors decides on draft decisions submitted to it by the CCP Supervisory Committee. [Art. 24d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_24d)
 
@@ -3115,8 +3107,6 @@ It distinguishes decisions arising under a specified list of articles, including
 **INSERTED · Art. 24e — Accountability** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2099`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a new Article 24e establishing that the European Parliament or the Council may invite the Chair and independent members of the CCP Supervisory Committee to make a statement, with an obligation to do so and answer questions before the European Parliament when requested. [Art. 24e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_24e)
 
