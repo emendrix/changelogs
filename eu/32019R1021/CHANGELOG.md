@@ -588,9 +588,9 @@ The later text also inserts an entirely new substance entry for 2-(2H-benzotriaz
 
 Table entries: 1 added, 1 amended, 0 removed: "Hexabromocyclododecane", "Methoxychlor"
 
-The hexabromocyclododecane entry's point 1 concentration limit changed from a single threshold of 100 mg/kg (0,01% by weight) reviewed by 22 March 2019, to a general threshold of 75 mg/kg (0,0075% by weight), with a separate 100 mg/kg (0,01% by weight) threshold specifically for recycled polystyrene used in EPS and XPS insulation material in buildings or civil engineering works, and a review date of 1 January 2026. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20241017#anx_I)
+The hexabromocyclododecane exemption threshold was changed from a single limit of 100 mg/kg (0,01% by weight) with review by 22 March 2019 to a general limit of 75 mg/kg (0,0075% by weight), with a separate 100 mg/kg (0,01% by weight) threshold specifically for recycled polystyrene used in EPS and XPS insulation material in buildings or civil engineering works, and review of these exemptions is now set for 1 January 2026. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20241017#anx_I)
 
-A new substance entry for Methoxychlor, including its definition and a specific concentration limit of 0,01 mg/kg (0,000001% by weight) in substances, mixtures or articles, has been added to Part A after the PFHxS entry. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20241017#anx_I)
+A new entry for Methoxychlor, including its CAS and EC numbers and a specific exemption limiting concentrations to 0,01 mg/kg (0,000001% by weight), was added at the end of Part A. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20241017#anx_I)
 
 *before* (`02019R1021-20230828`)
 
@@ -603,7 +603,7 @@ A new substance entry for Methoxychlor, including its definition and a specific 
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 24241 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 23233 characters omitted…]
 
 *after* (`02019R1021-20241017`)
 
@@ -616,7 +616,7 @@ A new substance entry for Methoxychlor, including its definition and a specific 
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 24982 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 23974 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20241017 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20230828 -->
