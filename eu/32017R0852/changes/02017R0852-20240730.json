@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -53,6 +53,7 @@
           "AR 10 PA 2a",
           "AR 10 PA 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -95,7 +96,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -175,14 +177,16 @@
         },
         "heading": "Report",
         "before": "Article 18\nReport\n1. By 1 January 2020 and at appropriate intervals thereafter, Member States shall prepare, provide to the Commission and make publicly available on the internet a report with the following:\n(a) information concerning the implementation of this Regulation;\n(b) information needed for the fulfilment by the Union of its reporting obligation under Article 21 of the Convention;\n(c) a summary of the information gathered in accordance with Article 12 of this Regulation;\n(d) information regarding mercury located in their territories:\n(i) a list of sites where stocks of more than 50 metric tonnes of mercury other than mercury waste are located as well as the amount of mercury at each site;\n(ii) a list of sites where more than 50 metric tonnes of mercury waste is accumulated as well as the amount of mercury waste at each site; and\n(e) a list of sources supplying more than 10 metric tonnes of mercury per year, where Member States are made aware of such sources.\nMember States may decide not to make any of the information referred to in the first subparagraph publicly available on any of the grounds mentioned in Article 4(1) and (2) of Directive 2003/4/EC of the European Parliament and of the Council\nDirective 2003/4/EC of the European Parliament and of the Council of 28 January 2003 on public access to environmental information and repealing Council Directive 90/313/EEC (OJ L 41, 14.2.2003, p. 26)., subject to the second subparagraph of Article 4(2) of that Directive.\n2. For the purposes of the report referred to in paragraph 1, the Commission shall make an electronic reporting tool available to the Member States.\nThe Commission shall adopt implementing acts to establish appropriate questionnaires in order to specify the content, the information and the key performance indicators needed to meet the requirements under paragraph 1 as well as the format and the frequency of the report referred to in paragraph 1. Those questionnaires shall not duplicate reporting obligations of the Parties to the Convention. The implementing acts referred to in this paragraph shall be adopted in accordance with the examination procedure referred to in Article 22(2).\n3. The Member States shall, without delay, make available to the Commission reports they provide to the Secretariat of the Convention.",
-        "after": "Article 18\nReport\n1. By 1 January 2020 and at appropriate intervals thereafter, Member States shall prepare, provide to the Commission and make publicly available on the internet a report with the following:\n(a) information concerning the implementation of this Regulation;\n(b) information needed for the fulfilment by the Union of its reporting obligation under Article 21 of the Convention;\n(c) a summary of the information gathered in accordance with Article 12 of this Regulation;\n(d) information regarding mercury located in their territories:\n(i) a list of sites where stocks of more than 50 metric tonnes of mercury other than mercury waste are located as well as the amount of mercury at each site;\n(ii) a list of sites where more than 50 metric tonnes of mercury waste is accumulated as well as the amount of mercury waste at each site; and\n(e) a list of sources supplying more than 10 metric tonnes of mercury per year, where Member States are made aware of such sources;\n(f) a summary of the information gathered in accordance with paragraph 1a of this Article as well as the information on the amounts of mercury used for specific medical needs as referred to in Article 10(2a); and\n(g) information on the measures implemented on the basis of the Commission guidance on abatement technologies for emissions of mercury and mercury compounds from crematoria referred to in Article 19(2a), point (a).\nMember States may decide not to make any of the information referred to in the first subparagraph publicly available on any of the grounds mentioned in Article 4(1) and (2) of Directive 2003/4/EC of the European Parliament and of the Council\nDirective 2003/4/EC of the European Parliament and of the Council of 28 January 2003 on public access to environmental information and repealing Council Directive 90/313/EEC (OJ L 41, 14.2.2003, p. 26)., subject to the second subparagraph of Article 4(2) of that Directive.\n1a. By 31 May of a given calendar year, importers and manufacturers of dental amalgam shall report to their competent authority for the preceding calendar year the amount of dental amalgam they imported or manufactured pursuant to Article 10(7), third subparagraph.\n2. For the purposes of the report referred to in paragraph 1, the Commission shall make an electronic reporting tool available to the Member States.\nThe Commission shall adopt implementing acts to establish appropriate questionnaires in order to specify the content, the information and the key performance indicators needed to meet the requirements under paragraph 1 as well as the format and the frequency of the report referred to in paragraph 1. Those questionnaires shall not duplicate reporting obligations of the Parties to the Convention. The implementing acts referred to in this paragraph shall be adopted in accordance with the examination procedure referred to in Article 22(2).\n3. The Member States shall, without delay, make available to the Commission reports they provide to the Secretariat of the Convention.",
+        "after": "Article 18\nReport\n1. By 1 January 2020 and at appropriate intervals thereafter, Member States shall prepare, provide to the Commission and make publicly available on the internet a report with the following:\n(a) information concerning the implementation of this Regulation;\n(b) information needed for the fulfilment by the Union of its reporting obligation under Article 21 of the Convention;\n(c) a summary of the information gathered in accordance with Article 12 of this Regulation;\n(d) information regarding mercury located in their territories:\n(i) a list of sites where stocks of more than 50 metric tonnes of mercury other than mercury waste are located as well as the amount of mercury at each site;\n(ii) a list of sites where more than 50 metric tonnes of mercury waste is accumulated as well as the amount of mercury waste at each site;\n(e) a list of sources supplying more than 10 metric tonnes of mercury per year, where Member States are made aware of such sources;\n(f) a summary of the information gathered in accordance with paragraph 1a of this Article as well as the information on the amounts of mercury used for specific medical needs as referred to in Article 10(2a); and\n(g) information on the measures implemented on the basis of the Commission guidance on abatement technologies for emissions of mercury and mercury compounds from crematoria referred to in Article 19(2a), point (a).\nMember States may decide not to make any of the information referred to in the first subparagraph publicly available on any of the grounds mentioned in Article 4(1) and (2) of Directive 2003/4/EC of the European Parliament and of the Council\nDirective 2003/4/EC of the European Parliament and of the Council of 28 January 2003 on public access to environmental information and repealing Council Directive 90/313/EEC (OJ L 41, 14.2.2003, p. 26)., subject to the second subparagraph of Article 4(2) of that Directive.\n1a. By 31 May of a given calendar year, importers and manufacturers of dental amalgam shall report to their competent authority for the preceding calendar year the amount of dental amalgam they imported or manufactured pursuant to Article 10(7), third subparagraph.\n2. For the purposes of the report referred to in paragraph 1, the Commission shall make an electronic reporting tool available to the Member States.\nThe Commission shall adopt implementing acts to establish appropriate questionnaires in order to specify the content, the information and the key performance indicators needed to meet the requirements under paragraph 1 as well as the format and the frequency of the report referred to in paragraph 1. Those questionnaires shall not duplicate reporting obligations of the Parties to the Convention. The implementing acts referred to in this paragraph shall be adopted in accordance with the examination procedure referred to in Article 22(2).\n3. The Member States shall, without delay, make available to the Commission reports they provide to the Secretariat of the Convention.",
         "previous_location": null,
         "changed_within": [
+          "AR 18 PA 1 ALN 1 PTA (d) PTI (ii)",
           "AR 18 PA 1 ALN 1 PTA (e)",
           "AR 18 PA 1 ALN 1 PTA (f)",
           "AR 18 PA 1 ALN 1 PTA (g)",
           "AR 18 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -219,12 +223,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Article 18(1)(1)(e) now ends with a semicolon instead of a full stop, and two new points, (f) and (g), have been added requiring the report to include a summary of information gathered under new paragraph 1a together with information on mercury amounts used for specific medical needs, and information on measures taken based on Commission guidance on abatement technologies for crematoria emissions.",
+          "text": "Point (d)(ii) no longer ends with \"and\", and point (e) now ends with a semicolon followed by \"and\" instead of a full stop, reflecting the addition of two new points.",
           "fallback": false,
           "citations": [
             {
@@ -243,7 +248,7 @@
           ]
         },
         {
-          "text": "A new paragraph 1a has been inserted requiring importers and manufacturers of dental amalgam to report annually, by 31 May, the amount of dental amalgam they imported or manufactured in the preceding calendar year to their competent authority.",
+          "text": "Two new points have been added to paragraph 1: point (f), requiring a summary of information gathered under new paragraph 1a together with information on dental amalgam amounts used for specific medical needs referred to in Article 10(2a), and point (g), requiring information on measures implemented based on Commission guidance on abatement technologies for mercury emissions from crematoria referred to in Article 19(2a), point (a).",
           "fallback": false,
           "citations": [
             {
@@ -262,7 +267,7 @@
           ]
         },
         {
-          "text": "The prior version of Article 18 contained neither points (f) and (g) nor paragraph 1a.",
+          "text": "A new paragraph 1a has also been inserted, requiring importers and manufacturers of dental amalgam to report annually by 31 May to their competent authority the amount of dental amalgam imported or manufactured in the preceding calendar year pursuant to Article 10(7), third subparagraph, none of which appeared in the earlier version.",
           "fallback": false,
           "citations": [
             {
@@ -277,6 +282,19 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20231016#art_18",
               "label": "Art. 18, 02017R0852-20231016"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32017R0852",
+                  "display_name": "Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury, and repealing Regulation (EC) No 1102/2008 (Text with EEA relevance. )"
+                },
+                "version": "02017R0852-20240730",
+                "location": "AR 18"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#art_18",
+              "label": "Art. 18, 02017R0852-20240730"
             }
           ]
         }
@@ -306,6 +324,7 @@
           "AR 19 PA 2a",
           "AR 19 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -348,7 +367,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -452,13 +472,14 @@
           "version": "02017R0852-20240730",
           "location": "AN II"
         },
-        "heading": "ANNEX II",
+        "heading": "Mercury-added products referred to in Article 5",
         "before": "ANNEX II\nMercury-added products referred to in Article 5\nPart A — Mercury-added products\nRegulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (OJ L 342, 22.12.2009, p. 59).\nMercury-added products Date from which the export, import and manufacturing of the mercury-added products are prohibited\n1. Batteries or accumulators that contain more than 0,0005 % of mercury by weight. 31.12.2020\n2. Switches and relays, except very high accuracy capacitance and loss measurement bridges and high frequency radio frequency switches and relays in monitoring and control instruments with a maximum mercury content of 20 mg per bridge, switch or relay. 31.12.2020\n3. Compact fluorescent lamps (CFLs) for general lighting purposes:\n(a) CFL.i ≤ 30 watts with a mercury content exceeding 2,5 mg per lamp burner;\n(b) CFL.ni ≤ 30 watts with a mercury content exceeding 3,5 mg per lamp burner. 31.12.2018\n3a. Compact fluorescent lamps with an integrated ballast (CFL.i) for general lighting purposes that are ≤ 30 watts with a mercury content not exceeding 2,5 mg per lamp burner. 31.12.2025\n4. The following linear fluorescent lamps (LFLs) for general lighting purposes:\n(a) Triband phosphor < 60 watts with a mercury content exceeding 5 mg per lamp;\n(b) Halophosphate phosphor ≤ 40 watts with a mercury content exceeding 10 mg per lamp. 31.12.2018\n5. High pressure mercury vapour lamps (HPMVs) for general lighting purposes. 31.12.2018\n6. The following mercury-added cold cathode fluorescent lamps and external electrode fluorescent lamps (CCFLs and EEFLs) for electronic displays:\n(a) short length (≤ 500 mm) with mercury content exceeding 3,5 mg per lamp;\n(b) medium length (> 500 mm and ≤ 1500 mm) with mercury content exceeding 5 mg per lamp;\n(c) long length (> 1500 mm) with mercury content exceeding 13 mg per lamp. 31.12.2018\n6a. Cold cathode fluorescent lamps (CCFL) and external electrode fluorescent lamps (EEFL) of all lengths for electronic displays, that are not included in entry 6. 31.12.2025\n7. Cosmetics with mercury and mercury compounds, except those special cases included in entries 16 and 17 of Annex V to Regulation (EC) No 1223/2009 of the European Parliament and of the Council\n. 31.12.2020\n8. Pesticides, biocides and topical antiseptics. 31.12.2020\n9. The following non-electronic measuring devices:\n(a) barometers;\n(b) hygrometers;\n(c) manometers;\n(d) thermometers and other non-electrical thermometric applications;\n(e) sphygmomanometers;\n(f) strain gauges to be used with plethysmographs;\n(g) mercury pycnometers;\n(h) mercury metering devices for determination of the softening point.\nThis entry does not cover the following measuring devices:\nnon-electronic measuring devices installed in large-scale equipment or those used for high precision measurement where no suitable mercury-free alternative is available;\nmeasuring devices more than 50 years old on 3 October 2007;\nmeasuring devices which are to be displayed in public exhibitions for cultural and historical purposes. 31.12.2020\n10. The following electrical and electronic measuring devices except those installed in large-scale equipment or those used for high precision measurement where no suitable mercury-free alternative is available:\n(a) melt pressure transducers;\n(b) melt pressure transmitters;\n(c) melt pressure sensors. 31.12.2025\n11. Other mercury-added products:\n(a) Mercury vacuum pumps;\n(b) Tyre balancers and wheel weights;\n(c) Photographic film and paper;\n(d) Propellant for satellites and spacecraft. 31.12.2025\nPart B — Additional products excluded from the list in Part A of this Annex\nSwitches and relays, cold cathode fluorescent lamps and external electrode fluorescent lamps (CCFLs and EEFLs) for electronic displays and measuring devices, when they are used to replace a component of larger equipment and provided that no feasible mercury-free alternative for that component is available, in accordance with Directive 2000/53/EC of the European Parliament and of the Council\nDirective 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of life vehicles (OJ L 269, 21.10.2000, p. 34). and Directive 2011/65/EU.",
         "after": "ANNEX II\nMercury-added products referred to in Article 5\nPart A — Mercury-added products\nRegulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (OJ L 342, 22.12.2009, p. 59).\nMercury-added products Date from which the export, import and manufacturing of the mercury-added products are prohibited\n1. Batteries or accumulators that contain more than 0,0005 % of mercury by weight. 31.12.2020\n2. Switches and relays, except very high accuracy capacitance and loss measurement bridges and high frequency radio frequency switches and relays in monitoring and control instruments with a maximum mercury content of 20 mg per bridge, switch or relay. 31.12.2020\n3. Compact fluorescent lamps (CFLs) for general lighting purposes:\n(a) CFL.i ≤ 30 watts with a mercury content exceeding 2,5 mg per lamp burner;\n(b) CFL.ni ≤ 30 watts with a mercury content exceeding 3,5 mg per lamp burner. 31.12.2018\n3a. Compact fluorescent lamps with an integrated ballast (CFL.i) for general lighting purposes that are ≤ 30 watts with a mercury content not exceeding 2,5 mg per lamp burner. 31.12.2025\n3b. All other compact fluorescent lamps (CFLs) for general lighting purposes that are not included in entries 3 and 3a. 31.12.2025\n4. The following linear fluorescent lamps (LFLs) for general lighting purposes:\n(a) Triband phosphor < 60 watts with a mercury content exceeding 5 mg per lamp;\n(b) Halophosphate phosphor ≤ 40 watts with a mercury content exceeding 10 mg per lamp. 31.12.2018\n4a. Tri-band phosphor lamps for general lighting purposes that are not included in entry 4, point (a). 31.12.2026\n4b. Halophosphate phosphor lamps for general lighting purposes that are not included in entry 4, point (b). 31.12.2025\n4c. Non-linear tri-band phosphor lamps. 31.12.2026\n4d. Non-linear halophosphate phosphor lamps. 31.12.2025\n5. High pressure mercury vapour lamps (HPMVs) for general lighting purposes. 31.12.2018\n5a. High pressure sodium (vapour) lamps (HPS) for general lighting purposes with:\n(a) P ≤ 105 W exceeding 16 mg Hg;\n(b) 105 W < P ≤ 155 W exceeding 20 mg Hg;\n(c) P > 155 W exceeding 25 mg Hg. 31.12.2025\n6. The following mercury-added cold cathode fluorescent lamps and external electrode fluorescent lamps (CCFLs and EEFLs) for electronic displays:\n(a) short length (≤ 500 mm) with mercury content exceeding 3,5 mg per lamp;\n(b) medium length (> 500 mm and ≤ 1500 mm) with mercury content exceeding 5 mg per lamp;\n(c) long length (> 1500 mm) with mercury content exceeding 13 mg per lamp. 31.12.2018\n6a. Cold cathode fluorescent lamps (CCFL) and external electrode fluorescent lamps (EEFL) of all lengths for electronic displays, that are not included in entry 6. 31.12.2025\n7. Cosmetics with mercury and mercury compounds, except those special cases included in entries 16 and 17 of Annex V to Regulation (EC) No 1223/2009 of the European Parliament and of the Council\n. 31.12.2020\n8. Pesticides, biocides and topical antiseptics. 31.12.2020\n9. The following non-electronic measuring devices:\n(a) barometers;\n(b) hygrometers;\n(c) manometers;\n(d) thermometers and other non-electrical thermometric applications;\n(e) sphygmomanometers;\n(f) strain gauges to be used with plethysmographs;\n(g) mercury pycnometers;\n(h) mercury metering devices for determination of the softening point.\nThis entry does not cover the following measuring devices:\nnon-electronic measuring devices installed in large-scale equipment or those used for high precision measurement where no suitable mercury-free alternative is available;\nmeasuring devices more than 50 years old on 3 October 2007;\nmeasuring devices which are to be displayed in public exhibitions for cultural and historical purposes. 31.12.2020\n10. The following electrical and electronic measuring devices except those installed in large-scale equipment or those used for high precision measurement where no suitable mercury-free alternative is available:\n(a) melt pressure transducers;\n(b) melt pressure transmitters;\n(c) melt pressure sensors. 31.12.2025\n11. Other mercury-added products:\n(a) Mercury vacuum pumps;\n(b) Tyre balancers and wheel weights;\n(c) Photographic film and paper;\n(d) Propellant for satellites and spacecraft. 31.12.2025\nPart B — Additional products excluded from the list in Part A of this Annex\nSwitches and relays, cold cathode fluorescent lamps and external electrode fluorescent lamps (CCFLs and EEFLs) for electronic displays and measuring devices, when they are used to replace a component of larger equipment and provided that no feasible mercury-free alternative for that component is available, in accordance with Directive 2000/53/EC of the European Parliament and of the Council\nDirective 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of life vehicles (OJ L 269, 21.10.2000, p. 34). and Directive 2011/65/EU.",
         "previous_location": null,
         "changed_within": [
           "AN II"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -496,7 +517,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -916,7 +938,8 @@
         ]
       }
     ],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -964,7 +987,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 9153,
+        "output_tokens": 803,
+        "requests": 2,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 18",
+      "occurrence": 0,
+      "digest": "sha256:cc0e63fc879e1c23e122285fe350ecb0ea1564fb7cb8d9973776af6b4c416eaa"
+    }
+  ]
 }

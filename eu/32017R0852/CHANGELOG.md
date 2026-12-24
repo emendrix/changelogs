@@ -113,13 +113,13 @@ The earlier version contained neither paragraph 2a nor paragraph 7, ending inste
 
 **MODIFIED · Art. 18 — Report** · applies from: unchanged
 
-*within* `AR 18 PA 1 ALN 1 PTA (e)`, `AR 18 PA 1 ALN 1 PTA (f)`, `AR 18 PA 1 ALN 1 PTA (g)`, `AR 18 PA 1a` · *amended by* `32024R1849`
+*within* `AR 18 PA 1 ALN 1 PTA (d) PTI (ii)`, `AR 18 PA 1 ALN 1 PTA (e)`, `AR 18 PA 1 ALN 1 PTA (f)`, `AR 18 PA 1 ALN 1 PTA (g)`, `AR 18 PA 1a` · *amended by* `32024R1849`
 
-Article 18(1)(1)(e) now ends with a semicolon instead of a full stop, and two new points, (f) and (g), have been added requiring the report to include a summary of information gathered under new paragraph 1a together with information on mercury amounts used for specific medical needs, and information on measures taken based on Commission guidance on abatement technologies for crematoria emissions. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#art_18)
+Point (d)(ii) no longer ends with "and", and point (e) now ends with a semicolon followed by "and" instead of a full stop, reflecting the addition of two new points. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#art_18)
 
-A new paragraph 1a has been inserted requiring importers and manufacturers of dental amalgam to report annually, by 31 May, the amount of dental amalgam they imported or manufactured in the preceding calendar year to their competent authority. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#art_18)
+Two new points have been added to paragraph 1: point (f), requiring a summary of information gathered under new paragraph 1a together with information on dental amalgam amounts used for specific medical needs referred to in Article 10(2a), and point (g), requiring information on measures implemented based on Commission guidance on abatement technologies for mercury emissions from crematoria referred to in Article 19(2a), point (a). [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#art_18)
 
-The prior version of Article 18 contained neither points (f) and (g) nor paragraph 1a. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20231016#art_18)
+A new paragraph 1a has also been inserted, requiring importers and manufacturers of dental amalgam to report annually by 31 May to their competent authority the amount of dental amalgam imported or manufactured in the preceding calendar year pursuant to Article 10(7), third subparagraph, none of which appeared in the earlier version. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20231016#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#art_18)
 
 *before* (`02017R0852-20231016`)
 
@@ -147,11 +147,11 @@ The prior version of Article 18 contained neither points (f) and (g) nor paragra
 > (c) a summary of the information gathered in accordance with Article 12 of this Regulation;
 > (d) information regarding mercury located in their territories:
 > (i) a list of sites where stocks of more than 50 metric tonnes of mercury other than mercury waste are located as well as the amount of mercury at each site;
-> (ii) a list of sites where more than 50 metric tonnes of mercury waste is accumulated as well as the amount of mercury waste at each site; and
+> (ii) a list of sites where more than 50 metric tonnes of mercury waste is accumulated as well as the amount of mercury waste at each site;
 > (e) a list of sources supplying more than 10 metric tonnes of mercury per year, where Member States are made aware of such sources;
 > (f) a summary of the information gathered in accordance with paragraph 1a of this Article as well as the information on the amounts of mercury used for specific medical needs as referred to in Article 10(2a); and
 > (g) information on the measures implemented on the basis of the Commission guidance on abatement technologies for emissions of mercury and mercury compounds from crematoria referred to in Article 19(2a), point (a).
-> Member States may decide not to make any of the information referred to in the first subpa […truncated by emendrix: 1517 characters omitted…]
+> Member States may decide not to make any of the information referred to in the first subparagr […truncated by emendrix: 1513 characters omitted…]
 
 **MODIFIED · Art. 19 — Review** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -187,11 +187,11 @@ Paragraph 3 was reworded to refer to the reports referred to in this Article gen
 > (a) the implementation and impact of the guidance, developed by the Commission by 31 December 2025, on abatement technologies for emissions of mercury and mercury compounds from crematoria applied in Member States;
 > (b) the need to maintain the exempti […truncated by emendrix: 1033 characters omitted…]
 
-**MODIFIED · Annex II — ANNEX II** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+**MODIFIED · Annex II — Mercury-added products referred to in Article 5** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN II` · *dates* +2026-12-31 · *amended by* `32024R1849`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The list of mercury-added products in Part A gains several new entries not present before, including entry 3b covering compact fluorescent lamps not already covered by entries 3 and 3a, entries 4a through 4d covering additional tri-band phosphor and halophosphate phosphor lamps, and entry 5a covering high pressure sodium vapour lamps with specified mercury content thresholds. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#anx_II)
 

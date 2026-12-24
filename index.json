@@ -652,7 +652,7 @@
       "key": "32017R0852",
       "title": "Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury, and repealing Regulation (EC) No 1102/2008 (Text with EEA relevance. )",
       "index": "eu/32017R0852/index.json",
-      "index_sha256": "5911b7a00448690fe326a497e180418d73e4696af0d1911d3d4b3f398976b58b",
+      "index_sha256": "e425812cd894cee72cbac70c294bcb6f56acee6b7211c8ef0b53db91156ee009",
       "events": 4,
       "changes": 7,
       "provisions": 5,
@@ -660,7 +660,7 @@
       "newest_version": "02017R0852-20260320",
       "newest_in_force": "2026-03-20",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
