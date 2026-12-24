@@ -639,9 +639,9 @@ Paragraph 3, which required a credit rating agency to apply for registration und
 ### `02009R1060-20110721` → `02009R1060-20130620`
 
 - **Act** `eu:32009R1060` · **In force** 2013-06-20 · **Detected** 2026-08-13
-- **Touched** 36 provisions — 33 substantive · 0 date-only · 3 with no text · **24 disputed**
-- **Diff** 11 inserted · 25 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
-- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
+- **Touched** 34 provisions — 33 substantive · 0 date-only · 1 with no text · **15 disputed**
+- **Diff** 11 inserted · 23 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20110721` · `v2` = `02009R1060-20130620`
 
 ---
@@ -850,8 +850,6 @@ Paragraph 8 was changed from applying Articles 20 and 24 mutatis mutandis to cer
 
 *amended by* `32013R0462`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 5a is added, requiring the entities referred to in the first subparagraph of Article 4(1) to make their own credit risk assessments and not rely solely or mechanistically on credit ratings when assessing the creditworthiness of an entity or financial instrument. [Art. 5a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5a)
 
 It also directs sectoral competent authorities supervising those entities to monitor the adequacy of their credit risk assessment processes, assess the use of contractual references to credit ratings, and, where appropriate, encourage mitigation of such references, taking into account the nature, scale and complexity of the entities' activities and in line with specific sectoral legislation. [Art. 5a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5a)
@@ -866,8 +864,6 @@ It also directs sectoral competent authorities supervising those entities to mon
 **INSERTED · Art. 5b — Reliance on credit ratings by the European Supervisory Authorities and the European Systemic Risk Board** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32013R0462`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This provision is newly added, setting out that EBA, EIOPA and ESMA are not to refer to credit ratings in their guidelines, recommendations and draft technical standards where doing so could trigger sole or mechanistic reliance on credit ratings, and that these authorities are to review and remove such references from existing guidelines and recommendations by 31 December 2013. [Art. 5b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5b)
 
@@ -886,8 +882,6 @@ It also states that the European Systemic Risk Board is not to refer to credit r
 **INSERTED · Art. 5c — Over-reliance on credit ratings in Union law** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32013R0462`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This new provision states that the Commission is to continue reviewing whether references to credit ratings in Union law cause or risk causing sole or mechanistic reliance on such ratings by competent authorities, sectoral competent authorities, the entities referred to in Article 4(1) first subparagraph, or other financial market participants. [Art. 5c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5c)
 
@@ -1349,21 +1343,9 @@ Paragraph 5 removes the 1 January 2012 date for the first annual report and adds
 > (d) the assessment of compliance of credit rating methodologies with the requirements set out in Article 8(3);
 > (e) the content […truncated by emendrix: 2656 characters omitted…]
 
-**MODIFIED · Art. 22** · applies from: unknown
-
-*amended by* `32013R0462`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
 **MODIFIED · Art. 22a — Examination of compliance with methodology requirements** · applies from: unchanged
 
 *within* `AR 22a` · *amended by* `32013R0462`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 The article heading changed from referring to compliance with the back-testing obligation to referring to compliance with methodology requirements. [Art. 22a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_22a) [Art. 22a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_22a)
 
@@ -1394,21 +1376,9 @@ The body text of paragraphs 1 and 2, including the listed points (a), (b) and (c
 > (b) analyse the results of that back-testing; and
 > (c) verify that the credit rating agencies have processes in place to take into account the results of the back-testing in their rating methodologies.
 
-**MODIFIED · Art. 25** · applies from: unknown
-
-*amended by* `32013R0462`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
 **MODIFIED · Art. 25a — Sectoral competent authorities responsible for the supervision and enforcement of Article 4(1) and Articles 5a, 8b, 8c and 8d** · applies from: unchanged
 
 *within* `AR 25a`, `AR 25a ALN 1` · *amended by* `32013R0462`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 The heading now lists Articles 5a, 8b, 8c and 8d alongside Article 4(1) as provisions covered by the sectoral competent authorities' supervision and enforcement role, whereas before it named only Article 4(1). [Art. 25a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_25a) [Art. 25a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_25a)
 
@@ -1538,8 +1508,6 @@ In their place, new paragraphs 4, 5 and 6 require Commission reports, after obta
 
 *within* `AR 39a`, `AR 39a ALN 1` · *dates* -2011-12-31 +2014-06-21 · *amended by* `32013R0462`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 The article's heading changed from describing a report by ESMA to referring to ESMA's staffing and resources. [Art. 39a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_39a) [Art. 39a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_39a)
 
 The deadline by which ESMA must assess its staffing and resources needs and submit its report was changed from 31 December 2011 to 21 June 2014. [Art. 39a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_39a) [Art. 39a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_39a)
@@ -1559,8 +1527,6 @@ The deadline by which ESMA must assess its staffing and resources needs and subm
 **INSERTED · Art. 39b — Reporting obligations** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32013R0462`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This new article requires the Commission to submit several reports to the European Parliament and the Council: one by 31 December 2015 on steps taken to delete references to credit ratings that trigger sole or mechanistic reliance and on alternative tools for investors' own credit risk assessment, with a view to removing such references from Union law by 1 January 2020, with ESMA providing technical advice. [Art. 39b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_39b)
 
