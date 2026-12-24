@@ -487,15 +487,15 @@
       "key": "32016R0426",
       "title": "Regulation (EU) 2016/426 of the European Parliament and of the Council of 9 March 2016 on appliances burning gaseous fuels and repealing Directive 2009/142/EC (Text with EEA relevance)",
       "index": "eu/32016R0426/index.json",
-      "index_sha256": "04c61b874894ea1c4de15afa74b0c93d91a341a1b0967b6567bb377b8fc63616",
+      "index_sha256": "758c76ab60a068fb5d3b1d1a00a0eeee14e4b46e0e013b5ae4a013f2423f42a7",
       "events": 1,
       "changes": 6,
       "provisions": 6,
-      "disputed": 5,
+      "disputed": 0,
       "newest_version": "02016R0426-20260529",
       "newest_in_force": "2026-05-29",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
