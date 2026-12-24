@@ -716,7 +716,7 @@ The rest of the provision, including paragraphs 1, 3 and 4, remains unchanged be
 
 - **Act** `eu:32013R1308` · **In force** 2026-03-18 · **Detected** 2026-09-04
 - **Touched** 13 provisions — 13 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 13 modified · 0 deleted · 0 renumbered · 0 deferred · 245 unchanged
+- **Diff** 0 inserted · 13 modified · 0 deleted · 0 renumbered · 0 deferred · 162 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20241108` · `v2` = `02013R1308-20260318`
 
@@ -726,33 +726,33 @@ The rest of the provision, including paragraphs 1, 3 and 4, remains unchanged be
 
 *within* `AR 3 PA 5 ALN 1 PTA (c)` · *amended by* `32026R0471`
 
-The list of definitions in point 5 gains a new point (c) defining "Green harvesting" as the total destruction or removal of immature grape bunches that reduces the yield of the relevant area to zero, excluding the practice of leaving commercial grapes on the plants at the end of the normal production cycle. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_3)
+A new point (c) has been added to Article 3(5), defining "Green harvesting" as the total destruction or removal of grape bunches while still immature, reducing the yield of the relevant area to zero, and excluding non-harvesting where commercial grapes are left on the plants at the end of the normal production cycle. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_3)
 
-This definition is not present in the earlier version, which ends its point 5 list after point (b) on adverse climatic events. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#art_3)
+This definition was absent from the earlier version of Article 3(5), which contained only points (a) and (b). [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#art_3)
 
 *before* (`02013R1308-20241108`)
 
 > Article 3
 > Definitions
 > 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
-> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
 > 3. The definitions set out in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115 of the European Parliament and of the Council
 > Regulation (EU) 2021/2116 of the European Parliament and of the Council of 2 December 2021 establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulation (EU) No 1305/2013 of the European Parliament and of the Council and Regulation (EU) No 1307/2013 of the European Parliament and of the Council (OJ L 435, 6.12.2021, p1). apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
 > 4. The Commission shall be empowered to adopt delegated acts, in accordance with Article 227, amending the definitions concerning the sectors set out in Annex II to the extent necessary to update the definitions in light of market developments without adding new definitions.
 > 5. For the purposes of this Regulation:
-> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) […truncated by emendrix: 1010 characters omitted…]
+> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) of Regulation (EU) No 1303/2013 of the European Parliament and of the Council
+> Regulation (EU) No 1303/2013 of the European Parliament and […truncated by emendrix: 873 characters omitted…]
 
 *after* (`02013R1308-20260318`)
 
 > Article 3
 > Definitions
 > 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
-> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
 > 3. The definitions set out in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115 of the European Parliament and of the Council
 > Regulation (EU) 2021/2116 of the European Parliament and of the Council of 2 December 2021 establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulation (EU) No 1305/2013 of the European Parliament and of the Council and Regulation (EU) No 1307/2013 of the European Parliament and of the Council (OJ L 435, 6.12.2021, p1). apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
 > 4. The Commission shall be empowered to adopt delegated acts, in accordance with Article 227, amending the definitions concerning the sectors set out in Annex II to the extent necessary to update the definitions in light of market developments without adding new definitions.
 > 5. For the purposes of this Regulation:
-> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) […truncated by emendrix: 1309 characters omitted…]
+> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) of Regulation (EU) No 1303/2013 of the European Parliament and of the Council
+> Regulation (EU) No 1303/2013 of the European Parliament and […truncated by emendrix: 1172 characters omitted…]
 
 **MODIFIED · Art. 61 — Duration** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -959,11 +959,9 @@ The former point (d) on co-existence of vines is retained in substance but is no
 
 *within* `AR 122 PA 1 ALN 1 PTA (c) PTI (iii)`, `AR 122 PA 1 ALN 1 PTA (d) PTI (iv)`, `AR 122 PA 1 ALN 1 PTA (d) PTI (v)`, `AR 122 PA 1 ALN 1 PTA (d) PTI (vi)` · *amended by* `32026R0471`
 
-Point (c)(iii) now adds a reference to the relationship between terms referring to a holding and trademarks and commercial names, alongside the conditions for their use. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_122)
+Point (c)(iii) of Article 122(1) now also covers the relationship of holding-related terms with trademarks and commercial names, in addition to the terms themselves and their conditions of use. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_122)
 
-Point (d) gains two new sub-points, (v) and (vi), empowering delegated acts on identifying electronic means on packaging or labels, including through a common pictogram or symbol, and on the form and layout of information provided by electronic means. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_122)
-
-The earlier version of Art. 122 contained no equivalent to these additions in point (c)(iii) or points (d)(v) and (d)(vi). [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#art_122)
+Point (d) of Article 122(1) gains two new items, (v) and (vi), empowering delegated acts on identifying electronic means on packaging or labels, including through a common pictogram or symbol, and on the form and layout of information provided by electronic means. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_122)
 
 *before* (`02013R1308-20241108`)
 
@@ -973,7 +971,6 @@ The earlier version of Art. 122 contained no equivalent to these additions in po
 > (a) the presentation and use of labelling particulars other than those provided for in this Section;
 > (b) compulsory particulars concerning:
 > (i) terms to be used to formulate the compulsory particulars and their conditions of use;
-> (ii) terms referring to a holding and the conditions for their use;
 > (iii) provisions allowing the producing Member States to establish additional rules relating to compulsory particulars;
 > (iv) provisions allowing further derogations in addition to those referred to in Article 119(2) as regards the omission of the reference to the category of the grapevine product; and
 > (v) provisions on the use of languages;
@@ -984,7 +981,8 @@ The earlier version of Art. 122 contained no equivalent to these additions in po
 > (iii) terms referring to a holding and the conditions for their use.
 > (d) the presentation concerning:
 > (i) the conditions of use of certain bottle shapes and of closures, and a list of certain specific bottle shapes;
-> (ii) the conditions of use of "sparkling wine"-type […truncated by emendrix: 1220 characters omitted…]
+> (ii) the conditions of use of "sparkling wine"-type bottles and closures;
+> (iii) provisions allowing the producing Member […truncated by emendrix: 1152 characters omitted…]
 
 *after* (`02013R1308-20260318`)
 
@@ -994,7 +992,6 @@ The earlier version of Art. 122 contained no equivalent to these additions in po
 > (a) the presentation and use of labelling particulars other than those provided for in this Section;
 > (b) compulsory particulars concerning:
 > (i) terms to be used to formulate the compulsory particulars and their conditions of use;
-> (ii) terms referring to a holding and the conditions for their use;
 > (iii) provisions allowing the producing Member States to establish additional rules relating to compulsory particulars;
 > (iv) provisions allowing further derogations in addition to those referred to in Article 119(2) as regards the omission of the reference to the category of the grapevine product; and
 > (v) provisions on the use of languages;
@@ -1004,7 +1001,8 @@ The earlier version of Art. 122 contained no equivalent to these additions in po
 > (ii) provisions allowing the producing Member States to establish additional rules relating to optional particulars;
 > (iii) terms referring to a holding, the conditions for their use and their relationship with trademarks and commercial names.
 > (d) the presentation concerning:
-> (i) the conditions of use of certain bottle shapes and of closures, and a list of certain specific bottle sha […truncated by emendrix: 1801 characters omitted…]
+> (i) the conditions of use of certain bottle shapes and of closures, and a list of certain specific bottle shapes;
+> (ii) the conditions of use of "sparkling wine"-type bottles and […truncated by emendrix: 1733 characters omitted…]
 
 **MODIFIED · Art. 167 — Marketing rules to improve and stabilise the operation of the common market in wines** · applies from: unchanged
 
@@ -1094,15 +1092,15 @@ Paragraph 2 now requires notifications to justify appropriateness, duration and 
 > The overall amount of payments available in a Member State in any given year for national payments for distillation and green harvesting shall not exceed 25 % of the globally available funds per Member State for that year as laid down in Annex VII to Regulation (EU) 2021/2115.
 > 2. Member States wishing to make use of the national payments referred to in paragraph 1 shall submit a duly substantiated notification to the […truncated by emendrix: 2550 characters omitted…]
 
-**MODIFIED · Annex VII — ANNEX VII** · applies from: unchanged
+**MODIFIED · Annex VII — DEFINITIONS, DESIGNATIONS AND SALES DESCRIPTION OF PRODUCTS REFERRED TO IN ARTICLE 78** · applies from: unchanged
 
 *within* `AN VII` · *amended by* `32026R0471`
 
-Part II now adds two new sentences stating that the sparkling wine and semi-sparkling wine categories in points (4) and (8) may be obtained by second fermentation of de-alcoholised or partially de-alcoholised wines referred to in point (1), and that the aerated sparkling wine and aerated semi-sparkling wine categories in points (7) and (9) may be obtained by adding carbon dioxide to such de-alcoholised or partially de-alcoholised wines. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#anx_VII)
+Part II now adds two new sentences after the de-alcoholisation paragraph, stating that sparkling wine and aerated semi-sparkling wine (the categories in points (4) and (8)) may be obtained by second fermentation of de-alcoholised or partially de-alcoholised wines referred to in point (1). [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#anx_VII)
 
-This text does not appear in the corresponding passage of the earlier version of Annex VII. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII)
+It also adds that the categories in points (7) and (9), aerated sparkling wine and aerated semi-sparkling wine, may be obtained by adding carbon dioxide to de-alcoholised or partially de-alcoholised wines referred to in point (1). [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#anx_VII)
 
-Both texts are cut off before the end of Part VIII on olive oils, so any further differences beyond the visible portions cannot be described. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#anx_VII)
+These two sentences are absent from the earlier version of Part II, and the remainder of the shown text, including the truncated portion, is otherwise unchanged. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#anx_VII)
 
 *before* (`02013R1308-20241108`)
 
@@ -1120,7 +1118,7 @@ Both texts are cut off before the end of Part VIII on olive oils, so any further
 > (B) Category Z: bovine animals aged from 8 months to less than 12 months
 > Category identification letter: Z.
 > This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
-> R […truncated by emendrix: 52828 characters omitted…]
+> R […truncated by emendrix: 52788 characters omitted…]
 
 *after* (`02013R1308-20260318`)
 
@@ -1138,7 +1136,7 @@ Both texts are cut off before the end of Part VIII on olive oils, so any further
 > (B) Category Z: bovine animals aged from 8 months to less than 12 months
 > Category identification letter: Z.
 > This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
-> R […truncated by emendrix: 53207 characters omitted…]
+> R […truncated by emendrix: 53167 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02013R1308-20260318 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02013R1308-20241108 -->

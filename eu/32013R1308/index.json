@@ -69,10 +69,10 @@
       "in_force": [
         "2026-03-18"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32013R1308/changes/02013R1308-20260318.json",
-      "sha256": "1f6c8453b9b31a75d06e4a99b76f3c273fc0f848d65f0fcd970c804453fb8653",
+      "sha256": "dc01c2e83d4841b2edc5284e575d33f2ecef158bee26b91a19b5b889fee51105",
       "diff_only": false,
       "counts": {
         "touched": 13,
@@ -91,9 +91,13 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": [
         "AR 67",
