@@ -12,19 +12,19 @@
       "in_force": [
         "2026-01-01"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32016R1011/changes/02016R1011-20260101.json",
-      "sha256": "dbfaca411529c2c02d48a0d40c8c4a8ca81ae16f7de5326f70d80b96ef18c242",
+      "sha256": "b09810e36a3978e7c88c7d98a0d6e5e4810ea0d536eab62a2934ccd6c80d0116",
       "diff_only": false,
       "counts": {
-        "touched": 30,
-        "substantive": 26,
+        "touched": 31,
+        "substantive": 31,
         "date_only": 0,
-        "textless": 4,
-        "disputed": 5,
+        "textless": 0,
+        "disputed": 2,
         "quoted": 0,
-        "unexplained": 4
+        "unexplained": 0
       },
       "repairs": [
         {
@@ -46,15 +46,14 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
-      "metadata_only_units": [
-        "AR 5",
-        "AR 11",
-        "AR 16",
-        "AR 53"
-      ],
+      "metadata_only_units": [],
       "instruction_only_units": []
     },
     {
@@ -301,24 +300,27 @@
         "version": "02016R1011-20260101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2026-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32025R0914"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 11 PA 5 ALN 1",
+          "AR 11 PA 6"
+        ],
         "occurrence": 1
       }
     ],
@@ -366,16 +368,21 @@
         },
         "text": "both",
         "in_force": "2026-01-01",
-        "applies_from": "unchanged",
+        "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
+        "dates_removed": [
+          "2020-04-30"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
           "32025R0914"
         ],
         "changed_within": [
-          "AR 13 PA 1 ALN 1 PTA (d)"
+          "AR 13 PA 1 ALN 1 PTA (d)",
+          "AR 13 PA 1 ALN 2",
+          "AR 13 PA 3 ALN 1",
+          "AR 13 PA 4"
         ],
         "occurrence": 1
       },
@@ -446,24 +453,27 @@
         "version": "02016R1011-20260101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2026-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32025R0914"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 16 PA 5 ALN 2",
+          "AR 16 PA 6"
+        ],
         "occurrence": 1
       }
     ],
@@ -1111,6 +1121,28 @@
     ],
     "AR 26": [
       {
+        "version": "02016R1011-20260101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "absent"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
+      {
         "version": "02016R1011-20220101",
         "change_type": "MODIFIED",
         "previous_location": null,
@@ -1375,7 +1407,8 @@
         "changed_within": [
           "AR 3 PA 1 ALN 1 PO 17 PTA (m)",
           "AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (ii)",
-          "AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (iii)"
+          "AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (iii)",
+          "AR 3 PA 1 ALN 1 PO 27"
         ],
         "occurrence": 1
       },
@@ -1534,7 +1567,8 @@
           "AR 32 PA 5 ALN 3",
           "AR 32 PA 5 ALN 3 PTA (a)",
           "AR 32 PA 5 ALN 3 PTA (b)",
-          "AR 32 PA 5 ALN 4"
+          "AR 32 PA 5 ALN 4",
+          "AR 32 PA 1"
         ],
         "occurrence": 1
       },
@@ -2648,24 +2682,27 @@
         "version": "02016R1011-20260101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2026-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32025R0914"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 5 PA 5 ALN 2",
+          "AR 5 PA 6"
+        ],
         "occurrence": 1
       }
     ],
@@ -2766,24 +2803,26 @@
         "version": "02016R1011-20260101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2026-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32025R0914"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 53 PA 1"
+        ],
         "occurrence": 1
       },
       {

@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02016R1011-20250117` → `02016R1011-20260101`
 
 - **Act** `eu:32016R1011` · **In force** 2026-01-01 · **Detected** 2026-08-13
-- **Touched** 30 provisions — 26 substantive · 0 date-only · 4 with no text · **5 disputed**
-- **Diff** 1 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 60 unchanged
-- **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
+- **Touched** 31 provisions — 31 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Diff** 1 inserted · 29 modified · 1 deleted · 0 renumbered · 0 deferred · 55 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02016R1011-20250117` · `v2` = `02016R1011-20260101`
 
 ---
@@ -65,13 +65,13 @@ Point (g) of paragraph 2, which previously excluded a commodity benchmark from s
 
 **MODIFIED · Art. 3 — Definitions** · applies from: unchanged
 
-*within* `AR 3 PA 1 ALN 1 PO 17 PTA (m)`, `AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (ii)`, `AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (iii)` · *amended by* `32025R0914`
+*within* `AR 3 PA 1 ALN 1 PO 17 PTA (m)`, `AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (ii)`, `AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (iii)`, `AR 3 PA 1 ALN 1 PO 27` · *amended by* `32025R0914`
 
-In the definition of supervised entity, point (m) now describes an administrator as one authorised or registered pursuant to Article 34, whereas previously it referred simply to an administrator with no such qualification. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_3)
+Point (17)(m) now specifies that an administrator counts as a supervised entity only if authorised or registered pursuant to Article 34, whereas the earlier text referred simply to an administrator without that qualification. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_3)
 
-In the definition of regulated-data benchmark, the reference for an approved publication arrangement and a consolidated tape provider was changed from point (52) and point (53) of Article 4(1) of Directive 2014/65/EU to point (34) and point (35) of Article 2(1) of Regulation (EU) No 600/2014, respectively. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_3)
+In point (24)(a)(ii) and (iii), the references to an approved publication arrangement, consolidated tape provider and approved reporting mechanism defined by points of Article 4(1) of Directive 2014/65/EU have been replaced with references to the corresponding points of Article 2(1) of Regulation (EU) No 600/2014. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_3)
 
-Similarly, the reference for an approved reporting mechanism was changed from point (54) of Article 4(1) of Directive 2014/65/EU to point (36) of Article 2(1) of Regulation (EU) No 600/2014. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_3)
+Point (27), which defined non-significant benchmark by reference to the conditions in Articles 20(1) and 24(1), has been removed, leaving the list of definitions running from point (26) directly to point (28). [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_3)
 
 *before* (`02016R1011-20250117`)
 
@@ -107,35 +107,87 @@ Similarly, the reference for an approved reporting mechanism was changed from po
 > (5) provision of a benchmark means:
 > (a) administering the arrangements for determining a benchmark;
 > (b) collecting, analysing or processing input data for the purpose of determining a benchmark; and
-> (c) determining a benchmark through the application of […truncated by emendrix: 15568 characters omitted…]
+> (c) determining a benchmark through the application of […truncated by emendrix: 15444 characters omitted…]
 
-**MODIFIED · Art. 5** · applies from: unknown
+**MODIFIED · Art. 5 — Oversight function requirements** · applies from: unchanged
 
-*amended by* `32025R0914`
+*within* `AR 5 PA 5 ALN 2`, `AR 5 PA 6` · *amended by* `32025R0914`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+The sentence stating that the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks has been removed from paragraph 5. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_5)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Paragraph 6, which allowed ESMA to issue guidelines addressed to administrators of non-significant benchmarks specifying the elements referred to in paragraph 5, has been deleted entirely. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_5)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02016R1011-20250117`)
 
-**MODIFIED · Art. 11** · applies from: unknown
+> Article 5
+> Oversight function requirements
+> 1. Administrators shall establish and maintain a permanent and effective oversight function to ensure oversight of all aspects of the provision of their benchmarks.
+> 2. Administrators shall develop and maintain robust procedures regarding their oversight function, which shall be made available to the relevant competent authorities.
+> 3. The oversight function shall operate with integrity and shall have the following responsibilities, which shall be adjusted by the administrator based on the complexity, use and vulnerability of the benchmark:
+> (a) reviewing the benchmark's definition and methodology at least annually;
+> (b) overseeing any changes to the benchmark methodology and being able to request the administrator to consult on such changes;
+> (c) overseeing the administrator's control framework, the management and operation of the benchmark, and, where the benchmark is based on input data from contributors, the code of conduct referred to in Article 15;
+> (d) reviewing and approving procedures for cessation of the benchmark, including any consultation about a cessation;
+> (e) overseeing any third party involved in the provision of the benchmark, including calculation or dissemination agents;
+> (f) assessing internal and external audits or reviews, and monitoring the implementation of identified remedial actions;
+> (g) where the benchmark is based on input data from contributors, monitoring the input data and contributors and the actions of the ad […truncated by emendrix: 2224 characters omitted…]
 
-*amended by* `32025R0914`
+*after* (`02016R1011-20260101`)
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+> Article 5
+> Oversight function requirements
+> 1. Administrators shall establish and maintain a permanent and effective oversight function to ensure oversight of all aspects of the provision of their benchmarks.
+> 2. Administrators shall develop and maintain robust procedures regarding their oversight function, which shall be made available to the relevant competent authorities.
+> 3. The oversight function shall operate with integrity and shall have the following responsibilities, which shall be adjusted by the administrator based on the complexity, use and vulnerability of the benchmark:
+> (a) reviewing the benchmark's definition and methodology at least annually;
+> (b) overseeing any changes to the benchmark methodology and being able to request the administrator to consult on such changes;
+> (c) overseeing the administrator's control framework, the management and operation of the benchmark, and, where the benchmark is based on input data from contributors, the code of conduct referred to in Article 15;
+> (d) reviewing and approving procedures for cessation of the benchmark, including any consultation about a cessation;
+> (e) overseeing any third party involved in the provision of the benchmark, including calculation or dissemination agents;
+> (f) assessing internal and external audits or reviews, and monitoring the implementation of identified remedial actions;
+> (g) where the benchmark is based on input data from contributors, monitoring the input data and contributors and the actions of the ad […truncated by emendrix: 1877 characters omitted…]
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+**MODIFIED · Art. 11 — Input data** · applies from: unchanged
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*within* `AR 11 PA 5 ALN 1`, `AR 11 PA 6` · *amended by* `32025R0914`
 
-**MODIFIED · Art. 13 — Transparency of methodology** · applies from: unchanged
+Paragraph 5 no longer contains the sentence stating that the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_11)
 
-*within* `AR 13 PA 1 ALN 1 PTA (d)` · *amended by* `32025R0914`
+Paragraph 6, which had allowed ESMA to issue guidelines addressed to administrators of non-significant benchmarks specifying the elements referred to in paragraph 5, has been removed entirely. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_11)
 
-Point (d) of Article 13(1) now limits the required ESG explanation to benchmarks or families of benchmarks whose legal or marketing documentation includes a reference to the consideration of ESG factors, rather than requiring such an explanation for each benchmark or family generally. [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_13)
+*before* (`02016R1011-20250117`)
 
-The earlier version required an explanation of how the methodology's key elements reflect ESG factors for each benchmark or family of benchmarks without reference to any documentation trigger, aside from the same exception for interest rate and foreign exchange benchmarks. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_13)
+> Article 11
+> Input data
+> 1. The provision of a benchmark shall be governed by the following requirements in respect of its input data:
+> (a) the input data shall be sufficient to represent accurately and reliably the market or economic reality that the benchmark is intended to measure.
+> The input data shall be transaction data, if available and appropriate. If transaction data is not sufficient or is not appropriate to represent accurately and reliably the market or economic reality that the benchmark is intended to measure, input data which is not transaction data may be used, including estimated prices, quotes and committed quotes, or other values;
+> (b) the input data referred to in point (a) shall be verifiable;
+> (c) the administrator shall draw up and publish clear guidelines regarding the types of input data, the priority of use of the different types of input data and the exercise of expert judgement, to ensure compliance with point (a) and the methodology;
+> (d) where a benchmark is based on input data from contributors, the administrator shall obtain, where appropriate, the input data from a reliable and representative panel or sample of contributors so as to ensure that the resulting benchmark is reliable and representative of the market or economic reality that the benchmark is intended to measure;
+> (e) the administrator shall not use input data from a contributor if the administrator has any indication that the contributor does not adhere to the code of conduct referred to in […truncated by emendrix: 2994 characters omitted…]
+
+*after* (`02016R1011-20260101`)
+
+> Article 11
+> Input data
+> 1. The provision of a benchmark shall be governed by the following requirements in respect of its input data:
+> (a) the input data shall be sufficient to represent accurately and reliably the market or economic reality that the benchmark is intended to measure.
+> The input data shall be transaction data, if available and appropriate. If transaction data is not sufficient or is not appropriate to represent accurately and reliably the market or economic reality that the benchmark is intended to measure, input data which is not transaction data may be used, including estimated prices, quotes and committed quotes, or other values;
+> (b) the input data referred to in point (a) shall be verifiable;
+> (c) the administrator shall draw up and publish clear guidelines regarding the types of input data, the priority of use of the different types of input data and the exercise of expert judgement, to ensure compliance with point (a) and the methodology;
+> (d) where a benchmark is based on input data from contributors, the administrator shall obtain, where appropriate, the input data from a reliable and representative panel or sample of contributors so as to ensure that the resulting benchmark is reliable and representative of the market or economic reality that the benchmark is intended to measure;
+> (e) the administrator shall not use input data from a contributor if the administrator has any indication that the contributor does not adhere to the code of conduct referred to in […truncated by emendrix: 2647 characters omitted…]
+
+**MODIFIED · Art. 13 — Transparency of methodology** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 13 PA 1 ALN 1 PTA (d)`, `AR 13 PA 1 ALN 2`, `AR 13 PA 3 ALN 1`, `AR 13 PA 4` · *dates* -2020-04-30 · *amended by* `32025R0914`
+
+Point (d) of Article 13(1) now limits the required ESG explanation to benchmarks or families of benchmarks whose legal or marketing documentation references the consideration of ESG factors, rather than applying the explanation requirement to all benchmarks regardless of such documentation, and the sentence fixing a 30 April 2020 compliance deadline for that point has been removed. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_13)
+
+Article 13(3) no longer contains the sentence excluding administrators of non-significant benchmarks from the scope of ESMA's draft regulatory technical standards. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_13)
+
+Paragraph 4, which allowed ESMA to issue guidelines addressed to administrators of non-significant benchmarks to further specify the elements in paragraph 3, has been deleted entirely. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_13)
 
 *before* (`02016R1011-20250117`)
 
@@ -160,19 +212,43 @@ The earlier version required an explanation of how the methodology's key element
 > (b) details of the internal review and the approval of a given methodology, as well as the frequency of such review;
 > (c) the procedures for consulting on any proposed material change in the administrator's methodology and the rationale for such changes, including a definition of what constitutes a material change and the circumstances in which the administrator is to notify users of any such changes;
 > (d) where a benchmark or family of benchmarks includes in its legal or marketing documentation any reference to the consideration of ESG factors, an explanation for each of those benchmarks or family of benchmarks, with the exception of interest rate and foreign exchange benchmarks, of how the key elements of the methodology reflect ESG factors.
-> Benchmark administrators shall comply with the requirement laid down in point (d) of the first subparagraph by 30 April 2020.
 > 2. The procedures required under point (c) of paragraph 1 shall provide for:
-> (a) advance notice, with a clear time frame, that gives the opportunity to analyse and comment upon the impact of such proposed […truncated by emendrix: 1854 characters omitted…]
+> (a) advance notice, with a clear time frame, that gives the opportunity to analyse and comment upon the impact of such proposed material changes; and
+> (b) the comments referred to in point (a) of this paragraph, and the administrator's response to those c […truncated by emendrix: 1373 characters omitted…]
 
-**MODIFIED · Art. 16** · applies from: unknown
+**MODIFIED · Art. 16 — Governance and control requirements for supervised contributors** · applies from: unchanged
 
-*amended by* `32025R0914`
+*within* `AR 16 PA 5 ALN 2`, `AR 16 PA 6` · *amended by* `32025R0914`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+The sentence stating that the ESMA draft regulatory technical standards shall not cover or apply to supervised contributors of non-significant benchmarks has been removed from paragraph 5. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_16)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Paragraph 6, which allowed ESMA to issue guidelines addressed to supervised contributors to non-significant benchmarks specifying the elements referred to in paragraph 5, has been deleted entirely. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_16)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02016R1011-20250117`)
+
+> Article 16
+> Governance and control requirements for supervised contributors
+> 1. The following governance and control requirements shall apply to a supervised contributor:
+> (a) the supervised contributor shall ensure that the provision of input data is not affected by any existing or potential conflict of interest and that, where any discretion is required, it is independently and honestly exercised based on relevant information in accordance with the code of conduct referred to in Article 15;
+> (b) the supervised contributor shall have in place a control framework that ensures the integrity, accuracy and reliability of input data and that input data is provided in accordance with this Regulation and the code of conduct referred to in Article 15.
+> 2. A supervised contributor shall have in place effective systems and controls to ensure the integrity and reliability of all contributions of input data to the administrator, including:
+> (a) controls regarding who may submit input data to an administrator including, where proportionate, a process for sign-off by a natural person holding a position senior to that of the submitter;
+> (b) appropriate training for submitters, covering at least this Regulation and Regulation (EU) No 596/2014;
+> (c) measures for the management of conflicts of interest, including organisational separation of employees where appropriate and consideration of how to remove incentives, created by remuneration polices, to manipulate a benchmark;
+> (d) record-keeping, for an […truncated by emendrix: 2391 characters omitted…]
+
+*after* (`02016R1011-20260101`)
+
+> Article 16
+> Governance and control requirements for supervised contributors
+> 1. The following governance and control requirements shall apply to a supervised contributor:
+> (a) the supervised contributor shall ensure that the provision of input data is not affected by any existing or potential conflict of interest and that, where any discretion is required, it is independently and honestly exercised based on relevant information in accordance with the code of conduct referred to in Article 15;
+> (b) the supervised contributor shall have in place a control framework that ensures the integrity, accuracy and reliability of input data and that input data is provided in accordance with this Regulation and the code of conduct referred to in Article 15.
+> 2. A supervised contributor shall have in place effective systems and controls to ensure the integrity and reliability of all contributions of input data to the administrator, including:
+> (a) controls regarding who may submit input data to an administrator including, where proportionate, a process for sign-off by a natural person holding a position senior to that of the submitter;
+> (b) appropriate training for submitters, covering at least this Regulation and Regulation (EU) No 596/2014;
+> (c) measures for the management of conflicts of interest, including organisational separation of employees where appropriate and consideration of how to remove incentives, created by remuneration polices, to manipulate a benchmark;
+> (d) record-keeping, for an […truncated by emendrix: 2026 characters omitted…]
 
 **MODIFIED · Art. 18 — Interest rate benchmarks** · applies from: unchanged
 
@@ -364,6 +440,22 @@ No such paragraph existed in the earlier version of the Article. [Art. 25, v1](h
 > 3. A competent authority may decide that the administrator of a significant benchmark is nevertheless to apply one or more of the requirements laid down in Article 4(2), points (c), (d) and (e) of Article 4(7), point (b) of Article 11(3) and Article 15(2) if it considers that it would be appropriate taking into account the nature or the impact of the benchmarks or the size of the administrator. In its assessment, the competent authority shall, based on the information provided by the administrator, take into account the following criteria:
 > (a) the vulnerability of the benchmark to manipulatio […truncated by emendrix: 2842 characters omitted…]
 
+**DELETED · Art. 26 — Non-significant benchmarks** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 26, which set out rules allowing administrators to opt out of certain requirements for non-significant benchmarks and the related notification, compliance statement, review and technical standards provisions, is no longer present in the later version of the text. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_26)
+
+*before* (`02016R1011-20250117`)
+
+> Article 26
+> Non-significant benchmarks
+> 1. An administrator may choose not to apply Articles 4(2), points (c), (d) and (e) of Article 4(7), Articles 4(8), 5(2), 5(3), 5(4), 6(1), 6(3), 6(5), 7(2), point (b) of Article 11(1), points (b) and (c) of Article 11(2), and Articles 11(3), 13(2), 14(2), 15(2), 16(2) and (3) with respect to its non-significant benchmarks.
+> 2. An administrator shall immediately notify its competent authority when the administrator's non-significant benchmark exceeds the threshold mentioned in point (a) of Article 24(1). In that case, it shall comply with the requirements applicable to significant benchmarks within three months.
+> 3. Where an administrator of a non-significant benchmark chooses not to apply one or more of the provisions referred to in paragraph 1, it shall publish and maintain a compliance statement which shall clearly state why it is appropriate for that administrator not to comply with those provisions. The administrator shall provide the compliance statement to its competent authority.
+> 4. The relevant competent authority shall review the compliance statement referred to in paragraph 3 of this Article. The competent authority may also request additional information from the administrator in respect of its non-significant benchmarks in accordance with Article 41 and may require changes to ensure compliance with this Regulation.
+> 5. ESMA shall develop draft implementing technical standards to develop a template for the compliance statement ref […truncated by emendrix: 858 characters omitted…]
+
 **MODIFIED · Art. 27 — Benchmark statement** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 27 PA 2a ALN 1`, `AR 27 PA 2a ALN 2`, `AR 27 PA 2a ALN 3`, `AR 27 PA 2aa`, `AR 27 PA 2b ALN 1` · *dates* -2019-12-09 -2020-04-30 -2021-12-31 · *amended by* `32025R0914`
@@ -447,13 +539,13 @@ A new paragraph 1b requires replacement of a benchmark subject to a public notic
 
 **MODIFIED · Art. 32 — Recognition of an administrator located in a third country** · applies from: unchanged
 
-*within* `AR 32 PA 2 ALN 1`, `AR 32 PA 2 ALN 2`, `AR 32 PA 2 ALN 2 PTA (a)`, `AR 32 PA 2 ALN 2 PTA (b)`, `AR 32 PA 2 ALN 3`, `AR 32 PA 3 ALN 1`, `AR 32 PA 5 ALN 1`, `AR 32 PA 5 ALN 2`, `AR 32 PA 5 ALN 3`, `AR 32 PA 5 ALN 3 PTA (a)`, `AR 32 PA 5 ALN 3 PTA (b)`, `AR 32 PA 5 ALN 4` · *amended by* `32025R0914`
+*within* `AR 32 PA 2 ALN 1`, `AR 32 PA 2 ALN 2`, `AR 32 PA 2 ALN 2 PTA (a)`, `AR 32 PA 2 ALN 2 PTA (b)`, `AR 32 PA 2 ALN 3`, `AR 32 PA 3 ALN 1`, `AR 32 PA 5 ALN 1`, `AR 32 PA 5 ALN 2`, `AR 32 PA 5 ALN 3`, `AR 32 PA 5 ALN 3 PTA (a)`, `AR 32 PA 5 ALN 3 PTA (b)`, `AR 32 PA 5 ALN 4`, `AR 32 PA 1` · *amended by* `32025R0914`
 
-Paragraph 2 now limits the compliance obligation to an administrator of a significant benchmark, an EU Paris-aligned Benchmark, an EU Climate Transition Benchmark or a commodity benchmark subject to Annex II, whereas the earlier text applied to any administrator located in a third country intending to obtain prior recognition; the exemption for regulated-data and commodity benchmarks is likewise reworded to refer to commodity benchmarks subject to Annex II and drops the reference to submissions from contributors that are mostly supervised entities. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_32)
+Paragraph 1, which previously allowed any third-country administrator to seek prior recognition pending an equivalence decision, is removed, and paragraph 2 now names only administrators of significant benchmarks, EU Paris-aligned Benchmarks, EU Climate Transition Benchmarks, or commodity benchmarks subject to Annex II as able to obtain recognition. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_32)
 
-Paragraph 3 changes the legal representative requirement from a natural or legal person to solely a legal person, and adds that ESMA may impose a supervisory measure under Article 48e or a fine under Article 48f on the administrator or the legal representative for infringements listed in Article 42(1)(a) or for failures to cooperate in investigations, inspections or requests under Section 1 of Chapter 4. [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_32)
+The list of sources ESMA may take into account when assessing compliance is reformatted into lettered points (a) and (b), the carve-out for regulated-data and commodity benchmarks now refers to commodity benchmarks subject to Annex II rather than those not based on contributor submissions, and the legal representative requirement is changed from a natural or legal person to a legal person, with a new sentence added allowing ESMA to impose a supervisory measure under Article 48e or a fine under Article 48f on the administrator or legal representative for certain infringements or failures to cooperate. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_32)
 
-Paragraph 5 adds a new procedural step requiring ESMA to assess completeness of the application within 15 working days, request missing information if incomplete, and reassess completeness within a further 15 working days after resubmission, before the existing 90-working-day verification period begins to run from receipt of the complete application rather than from receipt of the original application. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_32)
+Paragraph 5 now ties the information requirement to benchmarks that are significant under Article 24, EU Paris-aligned, EU Climate Transition, or commodity benchmarks subject to Annex II, and adds a new completeness-check procedure with two 15-working-day periods before the existing 90-working-day verification period begins. [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_32)
 
 *before* (`02016R1011-20250117`)
 
@@ -462,18 +554,17 @@ Paragraph 5 adds a new procedural step requiring ESMA to assess completeness of 
 > 1. Until such time as an equivalence decision is adopted in accordance with Article 30(2) and (3), a benchmark provided by an administrator located in a third country may be used by supervised entities in the Union, provided that that administrator acquires prior recognition by ESMA in accordance with this Article.
 > 2. An administrator located in a third country intending to obtain prior recognition as referred to in paragraph 1 of this Article shall comply with the requirements established in this Regulation, excluding Article 11(4) and Articles 16, 20, 21 and 23. The administrator may fulfil that condition by applying the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, provided that such application is equivalent to compliance with the requirements established in this Regulation, excluding Article 11(4), and Articles 16, 20, 21 and 23.
 > To determine whether the condition referred to in the first subparagraph is fulfilled and to assess compliance with the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, ESMA may take into account an assessment by an independent external auditor or, a certification provided by the competent authority of the administrator in the third country where the administrator is located.
-> If, and to the extent that, an administrator is able to demonstrate that a benchmark it provides is a regulated-data […truncated by emendrix: 8773 characters omitted…]
+> If, and to the extent that, an administrator is able to demonstrate that a benchmark it provides is a regulated-data […truncated by emendrix: 3950 characters omitted…]
 
 *after* (`02016R1011-20260101`)
 
 > Article 32
 > Recognition of an administrator located in a third country
-> 1. Until such time as an equivalence decision is adopted in accordance with Article 30(2) and (3), a benchmark provided by an administrator located in a third country may be used by supervised entities in the Union, provided that that administrator acquires prior recognition by ESMA in accordance with this Article.
 > 2. An administrator of a significant benchmark, of an EU Paris-aligned Benchmark, of an EU Climate Transition Benchmark or of a commodity benchmark subject to Annex II located in a third country that intends to obtain recognition shall comply with this Regulation, with the exception of Article 11(4) and Articles 16, 20, 21 and 23. The administrator may fulfil that condition by applying the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, provided that such application is equivalent to compliance with this Regulation, with the exception of Article 11(4) and Articles 16, 20, 21 and 23.
 > When determining whether the condition referred to in the first subparagraph is fulfilled and assessing the compliance with the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, ESMA may take into account:
 > (a) an assessment of the administrator by an independent external auditor;
 > (b) a certification provided by the competent authority of the administrator in the third country where the administrator is located.
-> Where, and to the extent […truncated by emendrix: 9690 characters omitted…]
+> Where, and to the extent that, an administrator located in a third country is able to demonstrate that a benchmark it provides is a regulated-data benchmark, or a commodity benchmark subject to Annex II, the administrator shall not be obliged to comply with the requirements which, pursuant to Articles 17 and 19, are not applicable to the p […truncated by emendrix: 4550 characters omitted…]
 
 **MODIFIED · Art. 33 — Endorsement of benchmarks provided in a third country** · applies from: unchanged
 
@@ -814,15 +905,27 @@ The remainder of Article 51, including paragraphs 1 through 4b and the first two
 > The competent authority shall keep evidence of the reasons for its decision adopted in accordance with the first subparagraph, in such a form that it is possible to fully understand the evaluations of the competent authority that the index or indices provided by the index provider are not widely used, including any market data, judgement or other information, as well as information received from the index provider.
 > 3. An index provider may continue to provide an existing benchmark which may be used by supervised entities until 1 January 2020 or, where t […truncated by emendrix: 6051 characters omitted…]
 
-**MODIFIED · Art. 53** · applies from: unknown
+**MODIFIED · Art. 53 — ESMA reviews** · applies from: unchanged
 
-*amended by* `32025R0914`
+*within* `AR 53 PA 1` · *amended by* `32025R0914`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 1, which had required ESMA to build a common supervisory culture and consistent practices around Article 33, to review endorsements authorised under Article 33 every two years, and to issue an opinion to each competent authority that has endorsed a third-country benchmark, has been removed entirely. [Art. 53, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_53) [Art. 53, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_53)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining text consists only of what was previously paragraph 2, concerning ESMA's power to require documented evidence from a competent authority, which is unchanged in wording. [Art. 53, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_53)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02016R1011-20250117`)
+
+> Article 53
+> ESMA reviews
+> 1. ESMA shall seek to build a common European supervisory culture and consistent supervisory practices and ensure consistent approaches among competent authorities in relation to the application of Article 33. To that end, the endorsements authorised in accordance with Article 33 shall be reviewed by ESMA every two years.
+> ESMA shall issue an opinion to each competent authority that has endorsed a third-country benchmark assessing how that competent authority applies the relevant requirements of Article 33 and the requirements of any relevant delegated act and regulatory or implementing technical standards based on this Regulation.
+> 2. ESMA shall have the power to require the documented evidence from a competent authority for any of the decisions adopted in accordance with the first subparagraph of Article 51(2) and Article 25(2), as well as for actions taken with regard to the enforcement of Article 24(1).
+
+*after* (`02016R1011-20260101`)
+
+> Article 53
+> ESMA reviews
+> 2. ESMA shall have the power to require the documented evidence from a competent authority for any of the decisions adopted in accordance with the first subparagraph of Article 51(2) and Article 25(2), as well as for actions taken with regard to the enforcement of Article 24(1).
 
 **MODIFIED · Art. 54 — Review** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 

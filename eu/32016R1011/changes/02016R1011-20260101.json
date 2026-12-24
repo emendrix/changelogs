@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -16,21 +16,21 @@
   "summary": {
     "inserted": 1,
     "modified": 29,
-    "deleted": 0,
+    "deleted": 1,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 30,
-    "unchanged_units": 60,
-    "disputed": 5
+    "touched_units": 31,
+    "unchanged_units": 55,
+    "disputed": 2
   },
   "counts": {
-    "touched": 30,
-    "substantive": 26,
+    "touched": 31,
+    "substantive": 31,
     "date_only": 0,
-    "textless": 4,
-    "disputed": 5,
+    "textless": 0,
+    "disputed": 2,
     "quoted": 0,
-    "unexplained": 4
+    "unexplained": 0
   },
   "changes": [
     {
@@ -57,6 +57,7 @@
           "AR 2 PA 2 ALN 1 PTA (g) PTI (i)",
           "AR 2 PA 2 ALN 1 PTA (g) PTI (ii)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -168,13 +169,15 @@
         },
         "heading": "Definitions",
         "before": "Article 3\nDefinitions\n1. For the purposes of this Regulation, the following definitions apply:\n(1) index means any figure:\n(a) that is published or made available to the public;\n(b) that is regularly determined:\n(i) entirely or partially by the application of a formula or any other method of calculation, or by an assessment; and\n(ii) on the basis of the value of one or more underlying assets or prices, including estimated prices, actual or estimated interest rates, quotes and committed quotes, or other values or surveys;\n(2) index provider means a natural or legal person that has control over the provision of an index;\n(3) benchmark means any index by reference to which the amount payable under a financial instrument or a financial contract, or the value of a financial instrument, is determined, or an index that is used to measure the performance of an investment fund with the purpose of tracking the return of such index or of defining the asset allocation of a portfolio or of computing the performance fees;\n(4) family of benchmarks means a group of benchmarks provided by the same administrator and determined from input data of the same nature which provides specific measures of the same or similar market or economic reality;\n(5) provision of a benchmark means:\n(a) administering the arrangements for determining a benchmark;\n(b) collecting, analysing or processing input data for the purpose of determining a benchmark; and\n(c) determining a benchmark through the application of a formula or other method of calculation or by an assessment of input data provided for that purpose;\n(6) administrator means a natural or legal person that has control over the provision of a benchmark;\n(7) use of a benchmark means:\n(a) issuance of a financial instrument which references an index or a combination of indices;\n(b) determination of the amount payable under a financial instrument or a financial contract by referencing an index or a combination of indices;\n(c) being a party to a financial contract which references an index or a combination of indices;\n(d) providing a borrowing rate as defined in point (j) of Article 3 of Directive 2008/48/EC calculated as a spread or mark-up over an index or a combination of indices and that is solely used as a reference in a financial contract to which the creditor is a party;\n(e) measuring the performance of an investment fund through an index or a combination of indices for the purpose of tracking the return of such index or combination of indices, of defining the asset allocation of a portfolio, or of computing the performance fees;\n(8) contribution of input data means providing any input data not readily available to an administrator, or to another person for the purposes of passing to an administrator, that is required in connection with the determination of a benchmark, and is provided for that purpose;\n(9) contributor means a natural or legal person contributing input data;\n(10) supervised contributor means a supervised entity that contributes input data to an administrator located in the Union;\n(11) submitter means a natural person employed by the contributor for the purpose of contributing input data;\n(12) assessor means an employee of an administrator of a commodity benchmark, or any other natural person whose services are placed at the administrator's disposal or under the control of the administrator, and who is responsible for applying a methodology or judgement to input data and other information to reach a conclusive assessment about the price of a certain commodity;\n(13) expert judgement means the exercise of discretion by an administrator or a contributor with respect to the use of data in determining a benchmark, including extrapolating values from prior or related transactions, adjusting values for factors that might influence the quality of data such as market events or impairment of a buyer or seller's credit quality, and weighting firm bids or offers greater than a particular concluded transaction;\n(14) input data means the data in respect of the value of one or more underlying assets, or prices, including estimated prices, quotes, committed quotes or other values, used by an administrator to determine a benchmark;\n(15) transaction data means observable prices, rates, indices or values representing transactions between unaffiliated counterparties in an active market subject to competitive supply and demand forces;\n(16) financial instrument means any of the instruments listed in Section C of Annex I to Directive 2014/65/EU for which a request for admission to trading on a trading venue, as defined in point (24) of Article 4(1) of Directive 2014/65/EU, has been made or which is traded on a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU or via a systematic internaliser as defined in point (20) of Article 4(1) of that Directive;\n(17) supervised entity means any of the following:\n(a) a credit institution as defined in point (1) of Article 4(1) of Regulation (EU) No 575/2013 of the European Parliament and of the Council\nRegulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012 (OJ L 176, 27.6.2013, p. 1).;\n(b) an investment firm as defined in point (1) of Article 4(1) of Directive 2014/65/EU;\n(c) an insurance undertaking as defined in point (1) of Article 13 of Directive 2009/138/EC of the European Parliament and of the Council\nDirective 2009/138/EC of the European Parliament and of the Council of 25 November 2009 on the taking-up and pursuit of the business of Insurance and Reinsurance (Solvency II) (OJ L 335, 17.12.2009, p. 1).;\n(d) a reinsurance undertaking as defined in point (4) of Article 13 of Directive 2009/138/EC;\n(e) a UCITS as defined in Article 1(2) of Directive 2009/65/EC or, where applicable, a UCITS management company as defined in point (b) of Article 2(1) of that Directive;\n(f) an alternative investment fund manager (AIFM) as defined in point (b) of Article 4(1) of Directive 2011/61/EU of the European Parliament and of the Council\nDirective 2011/61/EU of the European Parliament and of the Council of 8 June 2011 on Alternative Investment Fund Managers and amending Directives 2003/41/EC and 2009/65/EC and Regulations (EC) No 1060/2009 and (EU) No 1095/2010 (OJ L 174, 1.7.2011, p. 1).;\n(g) an institution for occupational retirement provision as defined in point (a) of Article 6 of Directive 2003/41/EC of the European Parliament and of the Council\nDirective 2003/41/EC of the European Parliament and of the Council of 3 June 2003 on the activities and supervision of institutions for occupational retirement provision (OJ L 235, 23.9.2003, p. 10).;\n(h) a creditor as defined in point (b) of Article 3 of Directive 2008/48/EC for the purposes of credit agreements as defined in point (c) of Article 3 of that Directive;\n(i) a non-credit institution as defined in point (10) of Article 4 of Directive 2014/17/EU for the purposes of credit agreements as defined in point (3) of Article 4 of that Directive;\n(j) a market operator as defined in point (18) of Article 4(1) of Directive 2014/65/EU;\n(k) a CCP as defined in point (1) of Article 2 of Regulation (EU) No 648/2012 of the European Parliament and of the Council\nRegulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories (OJ L 201, 27.7.2012, p. 1).;\n(l) a trade repository as defined in point (2) of Article 2 of Regulation (EU) No 648/2012;\n(m) an administrator;\n(18) financial contract means:\n(a) any credit agreement as defined in point (c) of Article 3 of Directive 2008/48/EC;\n(b) any credit agreement as defined in point (3) of Article 4 of Directive 2014/17/EU;\n(19) investment fund means an AIF as defined in point (a) of Article 4(1) of Directive 2011/61/EU, or a UCITS as defined in Article 1(2) of Directive 2009/65/EC;\n(20) management body means the body or bodies of an administrator or another supervised entity which are appointed in accordance with national law, which are empowered to set the strategy, objectives and overall direction of the administrator or other supervised entity, and which oversee and monitor management decision-making and include persons who effectively direct the business of the administrator or other supervised entity;\n(21) consumer means a natural person who, in financial contracts covered by this Regulation, is acting for purposes which are outside his or her trade, business or profession;\n(22) interest rate benchmark means a benchmark which for the purposes of point (1)(b)(ii) of this paragraph is determined on the basis of the rate at which banks may lend to, or borrow from, other banks, or agents other than banks, in the money market;\n(22a) spot foreign exchange benchmark means a benchmark which reflects the price, expressed in one currency, of another or a basket of other currencies, for delivery on the earliest possible value date;\n(23) commodity benchmark means a benchmark where the underlying asset for the purposes of point (1)(b)(ii) of this paragraph is a commodity within the meaning of point (1) of Article 2 of Commission Regulation (EC) No 1287/2006\nCommission Regulation (EC) No 1287/2006 of 10 August 2006 implementing Directive 2004/39/EC of the European Parliament and of the Council as regards record-keeping obligations for investment firms, transaction reporting, market transparency, admission of financial instruments to trading, and defined terms for the purposes of that Directive (OJ L 241, 2.9.2006, p. 1)., excluding emission allowances as referred to in point (11) of Section C of Annex I to Directive 2014/65/EU;\n(23a) EU Climate Transition Benchmark means a benchmark which is labelled as an EU Climate Transition Benchmark and fulfils the following requirements:\n(a) for the purposes of point 1(b)(ii) of this paragraph and of Article 19b, its underlying assets are selected, weighted or excluded in such a manner that the resulting benchmark portfolio is on a decarbonisation trajectory; and\n(b) it is constructed in accordance with the minimum standards laid down in the delegated acts referred to in Article 19a(2);\n(23b) EU Paris-aligned Benchmark means a benchmark which is labelled as an EU Paris-aligned Benchmark and fulfils the following requirements:\n(a) for the purposes of point 1(b)(ii) of this paragraph and of the delegated act referred to in Article 19c, its underlying assets are selected, weighted or excluded in such a manner that the resulting benchmark portfolio’s carbon emissions are aligned with the objectives of the Paris Agreement adopted under the United Nations Framework Convention on Climate Change, approved by the Union on 5 October 2016\nCouncil Decision (EU) 2016/1841 of 5 October 2016 on the conclusion, on behalf of the European Union, of the Paris Agreement adopted under the United Nations Framework Convention on Climate Change (OJ L 282, 19.10.2016, p. 1). (the Paris Agreement);\n(b) it is constructed in accordance with the minimum standards laid down in the delegated acts referred to in Article 19a(2); and\n(c) the activities relating to its underlying assets do not significantly harm other environmental, social and governance (ESG) objectives;\n(23c) decarbonisation trajectory means a measurable, science-based and time-bound trajectory towards alignment with the objectives of the Paris Agreement by reducing Scope 1, 2 and 3 carbon emissions as referred to in point (1)(e) of Annex III;\n(24) regulated-data benchmark means a benchmark determined by the application of a formula from:\n(a) input data contributed entirely from:\n(i) a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU or a trading venue in a third country for which the Commission has adopted an implementing decision that the legal and supervisory framework of that country is considered to have equivalent effect within the meaning of Article 28(4) of Regulation (EU) No 600/2014 of the European Parliament and of the Council\nRegulation (EU) No 600/2014 of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Regulation (EU) No 648/2012 (OJ L 173, 12.6.2014, p. 84). or Article 25(4) of Directive 2014/65/EU of the European Parliament and of the Council, or a regulated market considered to be equivalent under Article 2a of Regulation (EU) No 648/2012, but in each case only with reference to transaction data concerning financial instruments;\n(ii) an approved publication arrangement as defined in point (52) of Article 4(1) of Directive 2014/65/EU or a consolidated tape provider as defined in point (53) of Article 4(1) of Directive 2014/65/EU, in accordance with mandatory post-trade transparency requirements, but only with reference to transaction data concerning financial instruments that are traded on a trading venue;\n(iii) an approved reporting mechanism as defined in point (54) of Article 4(1) of Directive 2014/65/EU, but only with reference to transaction data concerning financial instruments that are traded on a trading venue and that must be disclosed in accordance with mandatory post-trade transparency requirements;\n(iv) an electricity exchange as referred to in point (j) of Article 37(1) of Directive 2009/72/EC of the European Parliament and of the Council\nDirective 2009/72/EC of the European Parliament and of the Council of 13 July 2009 concerning common rules for the internal market in electricity and repealing Directive 2003/54/EC (OJ L 211, 14.8.2009, p. 55).;\n(v) a natural gas exchange as referred to in point (j) of Article 41(1) of Directive 2009/73/EC of the European Parliament and of the Council\nDirective 2009/73/EC of the European Parliament and of the Council of 13 July 2009 concerning common rules for the internal market in natural gas and repealing Directive 2003/55/EC (OJ L 211, 14.8.2009, p. 94).;\n(vi) an auction platform referred to in Article 26 or 30 of Commission Regulation (EU) No 1031/2010\nCommission Regulation (EU) No 1031/2010 of 12 November 2010 on the timing, administration and other aspects of auctioning of greenhouse gas emission allowances pursuant to Directive 2003/87/EC of the European Parliament and of the Council establishing a scheme for greenhouse gas emission allowances trading within the Community (OJ L 302, 18.11.2010, p. 1).;\n(vii) a service provider to which the benchmark administrator has outsourced the data collection in accordance with Article 10, with the exception of point (f) of Article 10(3), provided that the service provider receives the data entirely from an entity referred to in points (i) to (vi) of this point;\n(b) net asset values of investment funds;\n(25) critical benchmark means a benchmark other than a regulated-data benchmark that fulfils any of the conditions laid down in Article 20(1) and which is on the list established by the Commission pursuant to that Article;\n(26) significant benchmark means a benchmark that fulfils the conditions laid down in Article 24(1);\n(27) non-significant benchmark means a benchmark that does not fulfil the conditions laid down in Articles 20(1) and 24(1);\n(28) located means, in relation to a legal person, the country where that person's registered office or other official address is situated and, in relation to a natural person, the country where that person is resident for tax purposes;\n(29) public authority means:\n(a) any government or other public administration, including the entities charged with or intervening in the management of the public debt;\n(b) any entity or person either performing public administrative functions under national law or having public responsibilities or functions or providing public services, including measures of employment, economic activities and inflation, under the control of an entity within the meaning of point (a).\n2. The Commission shall be empowered to adopt delegated acts in accordance with Article 49 in order to specify further technical elements of the definitions laid down in paragraph 1 of this Article, in particular specifying what constitutes making available to the public for the purposes of the definition of an index.\nWhere applicable, the Commission shall take into account the market or technological developments and the international convergence of supervisory practice in relation to benchmarks.\n3. The Commission shall adopt implementing acts in order to establish and review a list of public authorities in the Union falling within the definition under point (29) of paragraph 1 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 50(2).\nWhere applicable, the Commission shall take into account the market or technological developments and the international convergence of supervisory practice in relation to benchmarks.",
-        "after": "Article 3\nDefinitions\n1. For the purposes of this Regulation, the following definitions apply:\n(1) index means any figure:\n(a) that is published or made available to the public;\n(b) that is regularly determined:\n(i) entirely or partially by the application of a formula or any other method of calculation, or by an assessment; and\n(ii) on the basis of the value of one or more underlying assets or prices, including estimated prices, actual or estimated interest rates, quotes and committed quotes, or other values or surveys;\n(2) index provider means a natural or legal person that has control over the provision of an index;\n(3) benchmark means any index by reference to which the amount payable under a financial instrument or a financial contract, or the value of a financial instrument, is determined, or an index that is used to measure the performance of an investment fund with the purpose of tracking the return of such index or of defining the asset allocation of a portfolio or of computing the performance fees;\n(4) family of benchmarks means a group of benchmarks provided by the same administrator and determined from input data of the same nature which provides specific measures of the same or similar market or economic reality;\n(5) provision of a benchmark means:\n(a) administering the arrangements for determining a benchmark;\n(b) collecting, analysing or processing input data for the purpose of determining a benchmark; and\n(c) determining a benchmark through the application of a formula or other method of calculation or by an assessment of input data provided for that purpose;\n(6) administrator means a natural or legal person that has control over the provision of a benchmark;\n(7) use of a benchmark means:\n(a) issuance of a financial instrument which references an index or a combination of indices;\n(b) determination of the amount payable under a financial instrument or a financial contract by referencing an index or a combination of indices;\n(c) being a party to a financial contract which references an index or a combination of indices;\n(d) providing a borrowing rate as defined in point (j) of Article 3 of Directive 2008/48/EC calculated as a spread or mark-up over an index or a combination of indices and that is solely used as a reference in a financial contract to which the creditor is a party;\n(e) measuring the performance of an investment fund through an index or a combination of indices for the purpose of tracking the return of such index or combination of indices, of defining the asset allocation of a portfolio, or of computing the performance fees;\n(8) contribution of input data means providing any input data not readily available to an administrator, or to another person for the purposes of passing to an administrator, that is required in connection with the determination of a benchmark, and is provided for that purpose;\n(9) contributor means a natural or legal person contributing input data;\n(10) supervised contributor means a supervised entity that contributes input data to an administrator located in the Union;\n(11) submitter means a natural person employed by the contributor for the purpose of contributing input data;\n(12) assessor means an employee of an administrator of a commodity benchmark, or any other natural person whose services are placed at the administrator's disposal or under the control of the administrator, and who is responsible for applying a methodology or judgement to input data and other information to reach a conclusive assessment about the price of a certain commodity;\n(13) expert judgement means the exercise of discretion by an administrator or a contributor with respect to the use of data in determining a benchmark, including extrapolating values from prior or related transactions, adjusting values for factors that might influence the quality of data such as market events or impairment of a buyer or seller's credit quality, and weighting firm bids or offers greater than a particular concluded transaction;\n(14) input data means the data in respect of the value of one or more underlying assets, or prices, including estimated prices, quotes, committed quotes or other values, used by an administrator to determine a benchmark;\n(15) transaction data means observable prices, rates, indices or values representing transactions between unaffiliated counterparties in an active market subject to competitive supply and demand forces;\n(16) financial instrument means any of the instruments listed in Section C of Annex I to Directive 2014/65/EU for which a request for admission to trading on a trading venue, as defined in point (24) of Article 4(1) of Directive 2014/65/EU, has been made or which is traded on a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU or via a systematic internaliser as defined in point (20) of Article 4(1) of that Directive;\n(17) supervised entity means any of the following:\n(a) a credit institution as defined in point (1) of Article 4(1) of Regulation (EU) No 575/2013 of the European Parliament and of the Council\nRegulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012 (OJ L 176, 27.6.2013, p. 1).;\n(b) an investment firm as defined in point (1) of Article 4(1) of Directive 2014/65/EU;\n(c) an insurance undertaking as defined in point (1) of Article 13 of Directive 2009/138/EC of the European Parliament and of the Council\nDirective 2009/138/EC of the European Parliament and of the Council of 25 November 2009 on the taking-up and pursuit of the business of Insurance and Reinsurance (Solvency II) (OJ L 335, 17.12.2009, p. 1).;\n(d) a reinsurance undertaking as defined in point (4) of Article 13 of Directive 2009/138/EC;\n(e) a UCITS as defined in Article 1(2) of Directive 2009/65/EC or, where applicable, a UCITS management company as defined in point (b) of Article 2(1) of that Directive;\n(f) an alternative investment fund manager (AIFM) as defined in point (b) of Article 4(1) of Directive 2011/61/EU of the European Parliament and of the Council\nDirective 2011/61/EU of the European Parliament and of the Council of 8 June 2011 on Alternative Investment Fund Managers and amending Directives 2003/41/EC and 2009/65/EC and Regulations (EC) No 1060/2009 and (EU) No 1095/2010 (OJ L 174, 1.7.2011, p. 1).;\n(g) an institution for occupational retirement provision as defined in point (a) of Article 6 of Directive 2003/41/EC of the European Parliament and of the Council\nDirective 2003/41/EC of the European Parliament and of the Council of 3 June 2003 on the activities and supervision of institutions for occupational retirement provision (OJ L 235, 23.9.2003, p. 10).;\n(h) a creditor as defined in point (b) of Article 3 of Directive 2008/48/EC for the purposes of credit agreements as defined in point (c) of Article 3 of that Directive;\n(i) a non-credit institution as defined in point (10) of Article 4 of Directive 2014/17/EU for the purposes of credit agreements as defined in point (3) of Article 4 of that Directive;\n(j) a market operator as defined in point (18) of Article 4(1) of Directive 2014/65/EU;\n(k) a CCP as defined in point (1) of Article 2 of Regulation (EU) No 648/2012 of the European Parliament and of the Council\nRegulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories (OJ L 201, 27.7.2012, p. 1).;\n(l) a trade repository as defined in point (2) of Article 2 of Regulation (EU) No 648/2012;\n(m) an administrator authorised or registered pursuant to Article 34;\n(18) financial contract means:\n(a) any credit agreement as defined in point (c) of Article 3 of Directive 2008/48/EC;\n(b) any credit agreement as defined in point (3) of Article 4 of Directive 2014/17/EU;\n(19) investment fund means an AIF as defined in point (a) of Article 4(1) of Directive 2011/61/EU, or a UCITS as defined in Article 1(2) of Directive 2009/65/EC;\n(20) management body means the body or bodies of an administrator or another supervised entity which are appointed in accordance with national law, which are empowered to set the strategy, objectives and overall direction of the administrator or other supervised entity, and which oversee and monitor management decision-making and include persons who effectively direct the business of the administrator or other supervised entity;\n(21) consumer means a natural person who, in financial contracts covered by this Regulation, is acting for purposes which are outside his or her trade, business or profession;\n(22) interest rate benchmark means a benchmark which for the purposes of point (1)(b)(ii) of this paragraph is determined on the basis of the rate at which banks may lend to, or borrow from, other banks, or agents other than banks, in the money market;\n(22a) spot foreign exchange benchmark means a benchmark which reflects the price, expressed in one currency, of another or a basket of other currencies, for delivery on the earliest possible value date;\n(23) commodity benchmark means a benchmark where the underlying asset for the purposes of point (1)(b)(ii) of this paragraph is a commodity within the meaning of point (1) of Article 2 of Commission Regulation (EC) No 1287/2006\nCommission Regulation (EC) No 1287/2006 of 10 August 2006 implementing Directive 2004/39/EC of the European Parliament and of the Council as regards record-keeping obligations for investment firms, transaction reporting, market transparency, admission of financial instruments to trading, and defined terms for the purposes of that Directive (OJ L 241, 2.9.2006, p. 1)., excluding emission allowances as referred to in point (11) of Section C of Annex I to Directive 2014/65/EU;\n(23a) EU Climate Transition Benchmark means a benchmark which is labelled as an EU Climate Transition Benchmark and fulfils the following requirements:\n(a) for the purposes of point 1(b)(ii) of this paragraph and of Article 19b, its underlying assets are selected, weighted or excluded in such a manner that the resulting benchmark portfolio is on a decarbonisation trajectory; and\n(b) it is constructed in accordance with the minimum standards laid down in the delegated acts referred to in Article 19a(2);\n(23b) EU Paris-aligned Benchmark means a benchmark which is labelled as an EU Paris-aligned Benchmark and fulfils the following requirements:\n(a) for the purposes of point 1(b)(ii) of this paragraph and of the delegated act referred to in Article 19c, its underlying assets are selected, weighted or excluded in such a manner that the resulting benchmark portfolio’s carbon emissions are aligned with the objectives of the Paris Agreement adopted under the United Nations Framework Convention on Climate Change, approved by the Union on 5 October 2016\nCouncil Decision (EU) 2016/1841 of 5 October 2016 on the conclusion, on behalf of the European Union, of the Paris Agreement adopted under the United Nations Framework Convention on Climate Change (OJ L 282, 19.10.2016, p. 1). (the Paris Agreement);\n(b) it is constructed in accordance with the minimum standards laid down in the delegated acts referred to in Article 19a(2); and\n(c) the activities relating to its underlying assets do not significantly harm other environmental, social and governance (ESG) objectives;\n(23c) decarbonisation trajectory means a measurable, science-based and time-bound trajectory towards alignment with the objectives of the Paris Agreement by reducing Scope 1, 2 and 3 carbon emissions as referred to in point (1)(e) of Annex III;\n(24) regulated-data benchmark means a benchmark determined by the application of a formula from:\n(a) input data contributed entirely from:\n(i) a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU or a trading venue in a third country for which the Commission has adopted an implementing decision that the legal and supervisory framework of that country is considered to have equivalent effect within the meaning of Article 28(4) of Regulation (EU) No 600/2014 of the European Parliament and of the Council\nRegulation (EU) No 600/2014 of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Regulation (EU) No 648/2012 (OJ L 173, 12.6.2014, p. 84). or Article 25(4) of Directive 2014/65/EU of the European Parliament and of the Council, or a regulated market considered to be equivalent under Article 2a of Regulation (EU) No 648/2012, but in each case only with reference to transaction data concerning financial instruments;\n(ii) an approved publication arrangement as defined in Article 2(1), point (34), of Regulation (EU) No 600/2014 or a consolidated tape provider as defined in Article 2(1), point (35), of Regulation (EU) No 600/2014, in accordance with mandatory post-trade transparency requirements, but only with reference to transaction data concerning financial instruments that are traded on a trading venue;\n(iii) an approved reporting mechanism as defined in Article 2(1), point (36), of Regulation (EU) No 600/2014, but only with reference to transaction data concerning financial instruments that are traded on a trading venue and that must be disclosed in accordance with mandatory post-trade transparency requirements;\n(iv) an electricity exchange as referred to in point (j) of Article 37(1) of Directive 2009/72/EC of the European Parliament and of the Council\nDirective 2009/72/EC of the European Parliament and of the Council of 13 July 2009 concerning common rules for the internal market in electricity and repealing Directive 2003/54/EC (OJ L 211, 14.8.2009, p. 55).;\n(v) a natural gas exchange as referred to in point (j) of Article 41(1) of Directive 2009/73/EC of the European Parliament and of the Council\nDirective 2009/73/EC of the European Parliament and of the Council of 13 July 2009 concerning common rules for the internal market in natural gas and repealing Directive 2003/55/EC (OJ L 211, 14.8.2009, p. 94).;\n(vi) an auction platform referred to in Article 26 or 30 of Commission Regulation (EU) No 1031/2010\nCommission Regulation (EU) No 1031/2010 of 12 November 2010 on the timing, administration and other aspects of auctioning of greenhouse gas emission allowances pursuant to Directive 2003/87/EC of the European Parliament and of the Council establishing a scheme for greenhouse gas emission allowances trading within the Community (OJ L 302, 18.11.2010, p. 1).;\n(vii) a service provider to which the benchmark administrator has outsourced the data collection in accordance with Article 10, with the exception of point (f) of Article 10(3), provided that the service provider receives the data entirely from an entity referred to in points (i) to (vi) of this point;\n(b) net asset values of investment funds;\n(25) critical benchmark means a benchmark other than a regulated-data benchmark that fulfils any of the conditions laid down in Article 20(1) and which is on the list established by the Commission pursuant to that Article;\n(26) significant benchmark means a benchmark that fulfils the conditions laid down in Article 24(1);\n(27) non-significant benchmark means a benchmark that does not fulfil the conditions laid down in Articles 20(1) and 24(1);\n(28) located means, in relation to a legal person, the country where that person's registered office or other official address is situated and, in relation to a natural person, the country where that person is resident for tax purposes;\n(29) public authority means:\n(a) any government or other public administration, including the entities charged with or intervening in the management of the public debt;\n(b) any entity or person either performing public administrative functions under national law or having public responsibilities or functions or providing public services, including measures of employment, economic activities and inflation, under the control of an entity within the meaning of point (a).\n2. The Commission shall be empowered to adopt delegated acts in accordance with Article 49 in order to specify further technical elements of the definitions laid down in paragraph 1 of this Article, in particular specifying what constitutes making available to the public for the purposes of the definition of an index.\nWhere applicable, the Commission shall take into account the market or technological developments and the international convergence of supervisory practice in relation to benchmarks.\n3. The Commission shall adopt implementing acts in order to establish and review a list of public authorities in the Union falling within the definition under point (29) of paragraph 1 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 50(2).\nWhere applicable, the Commission shall take into account the market or technological developments and the international convergence of supervisory practice in relation to benchmarks.",
+        "after": "Article 3\nDefinitions\n1. For the purposes of this Regulation, the following definitions apply:\n(1) index means any figure:\n(a) that is published or made available to the public;\n(b) that is regularly determined:\n(i) entirely or partially by the application of a formula or any other method of calculation, or by an assessment; and\n(ii) on the basis of the value of one or more underlying assets or prices, including estimated prices, actual or estimated interest rates, quotes and committed quotes, or other values or surveys;\n(2) index provider means a natural or legal person that has control over the provision of an index;\n(3) benchmark means any index by reference to which the amount payable under a financial instrument or a financial contract, or the value of a financial instrument, is determined, or an index that is used to measure the performance of an investment fund with the purpose of tracking the return of such index or of defining the asset allocation of a portfolio or of computing the performance fees;\n(4) family of benchmarks means a group of benchmarks provided by the same administrator and determined from input data of the same nature which provides specific measures of the same or similar market or economic reality;\n(5) provision of a benchmark means:\n(a) administering the arrangements for determining a benchmark;\n(b) collecting, analysing or processing input data for the purpose of determining a benchmark; and\n(c) determining a benchmark through the application of a formula or other method of calculation or by an assessment of input data provided for that purpose;\n(6) administrator means a natural or legal person that has control over the provision of a benchmark;\n(7) use of a benchmark means:\n(a) issuance of a financial instrument which references an index or a combination of indices;\n(b) determination of the amount payable under a financial instrument or a financial contract by referencing an index or a combination of indices;\n(c) being a party to a financial contract which references an index or a combination of indices;\n(d) providing a borrowing rate as defined in point (j) of Article 3 of Directive 2008/48/EC calculated as a spread or mark-up over an index or a combination of indices and that is solely used as a reference in a financial contract to which the creditor is a party;\n(e) measuring the performance of an investment fund through an index or a combination of indices for the purpose of tracking the return of such index or combination of indices, of defining the asset allocation of a portfolio, or of computing the performance fees;\n(8) contribution of input data means providing any input data not readily available to an administrator, or to another person for the purposes of passing to an administrator, that is required in connection with the determination of a benchmark, and is provided for that purpose;\n(9) contributor means a natural or legal person contributing input data;\n(10) supervised contributor means a supervised entity that contributes input data to an administrator located in the Union;\n(11) submitter means a natural person employed by the contributor for the purpose of contributing input data;\n(12) assessor means an employee of an administrator of a commodity benchmark, or any other natural person whose services are placed at the administrator's disposal or under the control of the administrator, and who is responsible for applying a methodology or judgement to input data and other information to reach a conclusive assessment about the price of a certain commodity;\n(13) expert judgement means the exercise of discretion by an administrator or a contributor with respect to the use of data in determining a benchmark, including extrapolating values from prior or related transactions, adjusting values for factors that might influence the quality of data such as market events or impairment of a buyer or seller's credit quality, and weighting firm bids or offers greater than a particular concluded transaction;\n(14) input data means the data in respect of the value of one or more underlying assets, or prices, including estimated prices, quotes, committed quotes or other values, used by an administrator to determine a benchmark;\n(15) transaction data means observable prices, rates, indices or values representing transactions between unaffiliated counterparties in an active market subject to competitive supply and demand forces;\n(16) financial instrument means any of the instruments listed in Section C of Annex I to Directive 2014/65/EU for which a request for admission to trading on a trading venue, as defined in point (24) of Article 4(1) of Directive 2014/65/EU, has been made or which is traded on a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU or via a systematic internaliser as defined in point (20) of Article 4(1) of that Directive;\n(17) supervised entity means any of the following:\n(a) a credit institution as defined in point (1) of Article 4(1) of Regulation (EU) No 575/2013 of the European Parliament and of the Council\nRegulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012 (OJ L 176, 27.6.2013, p. 1).;\n(b) an investment firm as defined in point (1) of Article 4(1) of Directive 2014/65/EU;\n(c) an insurance undertaking as defined in point (1) of Article 13 of Directive 2009/138/EC of the European Parliament and of the Council\nDirective 2009/138/EC of the European Parliament and of the Council of 25 November 2009 on the taking-up and pursuit of the business of Insurance and Reinsurance (Solvency II) (OJ L 335, 17.12.2009, p. 1).;\n(d) a reinsurance undertaking as defined in point (4) of Article 13 of Directive 2009/138/EC;\n(e) a UCITS as defined in Article 1(2) of Directive 2009/65/EC or, where applicable, a UCITS management company as defined in point (b) of Article 2(1) of that Directive;\n(f) an alternative investment fund manager (AIFM) as defined in point (b) of Article 4(1) of Directive 2011/61/EU of the European Parliament and of the Council\nDirective 2011/61/EU of the European Parliament and of the Council of 8 June 2011 on Alternative Investment Fund Managers and amending Directives 2003/41/EC and 2009/65/EC and Regulations (EC) No 1060/2009 and (EU) No 1095/2010 (OJ L 174, 1.7.2011, p. 1).;\n(g) an institution for occupational retirement provision as defined in point (a) of Article 6 of Directive 2003/41/EC of the European Parliament and of the Council\nDirective 2003/41/EC of the European Parliament and of the Council of 3 June 2003 on the activities and supervision of institutions for occupational retirement provision (OJ L 235, 23.9.2003, p. 10).;\n(h) a creditor as defined in point (b) of Article 3 of Directive 2008/48/EC for the purposes of credit agreements as defined in point (c) of Article 3 of that Directive;\n(i) a non-credit institution as defined in point (10) of Article 4 of Directive 2014/17/EU for the purposes of credit agreements as defined in point (3) of Article 4 of that Directive;\n(j) a market operator as defined in point (18) of Article 4(1) of Directive 2014/65/EU;\n(k) a CCP as defined in point (1) of Article 2 of Regulation (EU) No 648/2012 of the European Parliament and of the Council\nRegulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories (OJ L 201, 27.7.2012, p. 1).;\n(l) a trade repository as defined in point (2) of Article 2 of Regulation (EU) No 648/2012;\n(m) an administrator authorised or registered pursuant to Article 34;\n(18) financial contract means:\n(a) any credit agreement as defined in point (c) of Article 3 of Directive 2008/48/EC;\n(b) any credit agreement as defined in point (3) of Article 4 of Directive 2014/17/EU;\n(19) investment fund means an AIF as defined in point (a) of Article 4(1) of Directive 2011/61/EU, or a UCITS as defined in Article 1(2) of Directive 2009/65/EC;\n(20) management body means the body or bodies of an administrator or another supervised entity which are appointed in accordance with national law, which are empowered to set the strategy, objectives and overall direction of the administrator or other supervised entity, and which oversee and monitor management decision-making and include persons who effectively direct the business of the administrator or other supervised entity;\n(21) consumer means a natural person who, in financial contracts covered by this Regulation, is acting for purposes which are outside his or her trade, business or profession;\n(22) interest rate benchmark means a benchmark which for the purposes of point (1)(b)(ii) of this paragraph is determined on the basis of the rate at which banks may lend to, or borrow from, other banks, or agents other than banks, in the money market;\n(22a) spot foreign exchange benchmark means a benchmark which reflects the price, expressed in one currency, of another or a basket of other currencies, for delivery on the earliest possible value date;\n(23) commodity benchmark means a benchmark where the underlying asset for the purposes of point (1)(b)(ii) of this paragraph is a commodity within the meaning of point (1) of Article 2 of Commission Regulation (EC) No 1287/2006\nCommission Regulation (EC) No 1287/2006 of 10 August 2006 implementing Directive 2004/39/EC of the European Parliament and of the Council as regards record-keeping obligations for investment firms, transaction reporting, market transparency, admission of financial instruments to trading, and defined terms for the purposes of that Directive (OJ L 241, 2.9.2006, p. 1)., excluding emission allowances as referred to in point (11) of Section C of Annex I to Directive 2014/65/EU;\n(23a) EU Climate Transition Benchmark means a benchmark which is labelled as an EU Climate Transition Benchmark and fulfils the following requirements:\n(a) for the purposes of point 1(b)(ii) of this paragraph and of Article 19b, its underlying assets are selected, weighted or excluded in such a manner that the resulting benchmark portfolio is on a decarbonisation trajectory; and\n(b) it is constructed in accordance with the minimum standards laid down in the delegated acts referred to in Article 19a(2);\n(23b) EU Paris-aligned Benchmark means a benchmark which is labelled as an EU Paris-aligned Benchmark and fulfils the following requirements:\n(a) for the purposes of point 1(b)(ii) of this paragraph and of the delegated act referred to in Article 19c, its underlying assets are selected, weighted or excluded in such a manner that the resulting benchmark portfolio’s carbon emissions are aligned with the objectives of the Paris Agreement adopted under the United Nations Framework Convention on Climate Change, approved by the Union on 5 October 2016\nCouncil Decision (EU) 2016/1841 of 5 October 2016 on the conclusion, on behalf of the European Union, of the Paris Agreement adopted under the United Nations Framework Convention on Climate Change (OJ L 282, 19.10.2016, p. 1). (the Paris Agreement);\n(b) it is constructed in accordance with the minimum standards laid down in the delegated acts referred to in Article 19a(2); and\n(c) the activities relating to its underlying assets do not significantly harm other environmental, social and governance (ESG) objectives;\n(23c) decarbonisation trajectory means a measurable, science-based and time-bound trajectory towards alignment with the objectives of the Paris Agreement by reducing Scope 1, 2 and 3 carbon emissions as referred to in point (1)(e) of Annex III;\n(24) regulated-data benchmark means a benchmark determined by the application of a formula from:\n(a) input data contributed entirely from:\n(i) a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU or a trading venue in a third country for which the Commission has adopted an implementing decision that the legal and supervisory framework of that country is considered to have equivalent effect within the meaning of Article 28(4) of Regulation (EU) No 600/2014 of the European Parliament and of the Council\nRegulation (EU) No 600/2014 of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Regulation (EU) No 648/2012 (OJ L 173, 12.6.2014, p. 84). or Article 25(4) of Directive 2014/65/EU of the European Parliament and of the Council, or a regulated market considered to be equivalent under Article 2a of Regulation (EU) No 648/2012, but in each case only with reference to transaction data concerning financial instruments;\n(ii) an approved publication arrangement as defined in Article 2(1), point (34), of Regulation (EU) No 600/2014 or a consolidated tape provider as defined in Article 2(1), point (35), of Regulation (EU) No 600/2014, in accordance with mandatory post-trade transparency requirements, but only with reference to transaction data concerning financial instruments that are traded on a trading venue;\n(iii) an approved reporting mechanism as defined in Article 2(1), point (36), of Regulation (EU) No 600/2014, but only with reference to transaction data concerning financial instruments that are traded on a trading venue and that must be disclosed in accordance with mandatory post-trade transparency requirements;\n(iv) an electricity exchange as referred to in point (j) of Article 37(1) of Directive 2009/72/EC of the European Parliament and of the Council\nDirective 2009/72/EC of the European Parliament and of the Council of 13 July 2009 concerning common rules for the internal market in electricity and repealing Directive 2003/54/EC (OJ L 211, 14.8.2009, p. 55).;\n(v) a natural gas exchange as referred to in point (j) of Article 41(1) of Directive 2009/73/EC of the European Parliament and of the Council\nDirective 2009/73/EC of the European Parliament and of the Council of 13 July 2009 concerning common rules for the internal market in natural gas and repealing Directive 2003/55/EC (OJ L 211, 14.8.2009, p. 94).;\n(vi) an auction platform referred to in Article 26 or 30 of Commission Regulation (EU) No 1031/2010\nCommission Regulation (EU) No 1031/2010 of 12 November 2010 on the timing, administration and other aspects of auctioning of greenhouse gas emission allowances pursuant to Directive 2003/87/EC of the European Parliament and of the Council establishing a scheme for greenhouse gas emission allowances trading within the Community (OJ L 302, 18.11.2010, p. 1).;\n(vii) a service provider to which the benchmark administrator has outsourced the data collection in accordance with Article 10, with the exception of point (f) of Article 10(3), provided that the service provider receives the data entirely from an entity referred to in points (i) to (vi) of this point;\n(b) net asset values of investment funds;\n(25) critical benchmark means a benchmark other than a regulated-data benchmark that fulfils any of the conditions laid down in Article 20(1) and which is on the list established by the Commission pursuant to that Article;\n(26) significant benchmark means a benchmark that fulfils the conditions laid down in Article 24(1);\n(28) located means, in relation to a legal person, the country where that person's registered office or other official address is situated and, in relation to a natural person, the country where that person is resident for tax purposes;\n(29) public authority means:\n(a) any government or other public administration, including the entities charged with or intervening in the management of the public debt;\n(b) any entity or person either performing public administrative functions under national law or having public responsibilities or functions or providing public services, including measures of employment, economic activities and inflation, under the control of an entity within the meaning of point (a).\n2. The Commission shall be empowered to adopt delegated acts in accordance with Article 49 in order to specify further technical elements of the definitions laid down in paragraph 1 of this Article, in particular specifying what constitutes making available to the public for the purposes of the definition of an index.\nWhere applicable, the Commission shall take into account the market or technological developments and the international convergence of supervisory practice in relation to benchmarks.\n3. The Commission shall adopt implementing acts in order to establish and review a list of public authorities in the Union falling within the definition under point (29) of paragraph 1 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 50(2).\nWhere applicable, the Commission shall take into account the market or technological developments and the international convergence of supervisory practice in relation to benchmarks.",
         "previous_location": null,
         "changed_within": [
           "AR 3 PA 1 ALN 1 PO 17 PTA (m)",
           "AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (ii)",
-          "AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (iii)"
+          "AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (iii)",
+          "AR 3 PA 1 ALN 1 PO 27"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -217,7 +220,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "In the definition of supervised entity, point (m) now describes an administrator as one authorised or registered pursuant to Article 34, whereas previously it referred simply to an administrator with no such qualification.",
+          "text": "Point (17)(m) now specifies that an administrator counts as a supervised entity only if authorised or registered pursuant to Article 34, whereas the earlier text referred simply to an administrator without that qualification.",
           "fallback": false,
           "citations": [
             {
@@ -249,7 +252,7 @@
           ]
         },
         {
-          "text": "In the definition of regulated-data benchmark, the reference for an approved publication arrangement and a consolidated tape provider was changed from point (52) and point (53) of Article 4(1) of Directive 2014/65/EU to point (34) and point (35) of Article 2(1) of Regulation (EU) No 600/2014, respectively.",
+          "text": "In point (24)(a)(ii) and (iii), the references to an approved publication arrangement, consolidated tape provider and approved reporting mechanism defined by points of Article 4(1) of Directive 2014/65/EU have been replaced with references to the corresponding points of Article 2(1) of Regulation (EU) No 600/2014.",
           "fallback": false,
           "citations": [
             {
@@ -281,22 +284,9 @@
           ]
         },
         {
-          "text": "Similarly, the reference for an approved reporting mechanism was changed from point (54) of Article 4(1) of Directive 2014/65/EU to point (36) of Article 2(1) of Regulation (EU) No 600/2014.",
+          "text": "Point (27), which defined non-significant benchmark by reference to the conditions in Articles 20(1) and 24(1), has been removed, leaving the list of definitions running from point (26) directly to point (28).",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32016R1011",
-                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
-                },
-                "version": "02016R1011-20250117",
-                "location": "AR 3"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_3",
-              "label": "Art. 3, 02016R1011-20250117"
-            },
             {
               "ref": {
                 "act": {
@@ -329,11 +319,15 @@
           "version": "02016R1011-20260101",
           "location": "AR 5"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Oversight function requirements",
+        "before": "Article 5\nOversight function requirements\n1. Administrators shall establish and maintain a permanent and effective oversight function to ensure oversight of all aspects of the provision of their benchmarks.\n2. Administrators shall develop and maintain robust procedures regarding their oversight function, which shall be made available to the relevant competent authorities.\n3. The oversight function shall operate with integrity and shall have the following responsibilities, which shall be adjusted by the administrator based on the complexity, use and vulnerability of the benchmark:\n(a) reviewing the benchmark's definition and methodology at least annually;\n(b) overseeing any changes to the benchmark methodology and being able to request the administrator to consult on such changes;\n(c) overseeing the administrator's control framework, the management and operation of the benchmark, and, where the benchmark is based on input data from contributors, the code of conduct referred to in Article 15;\n(d) reviewing and approving procedures for cessation of the benchmark, including any consultation about a cessation;\n(e) overseeing any third party involved in the provision of the benchmark, including calculation or dissemination agents;\n(f) assessing internal and external audits or reviews, and monitoring the implementation of identified remedial actions;\n(g) where the benchmark is based on input data from contributors, monitoring the input data and contributors and the actions of the administrator in challenging or validating contributions of input data;\n(h) where the benchmark is based on input data from contributors, taking effective measures in respect of any breaches of the code of conduct referred to in Article 15; and\n(i) reporting to the relevant competent authorities any misconduct by contributors, where the benchmark is based on input data from contributors, or administrators, of which the oversight function becomes aware, and any anomalous or suspicious input data.\n4. The oversight function shall be carried out by a separate committee or by means of another appropriate governance arrangement.\n5. ESMA shall develop draft regulatory technical standards to specify the procedures regarding the oversight function and the characteristics of the oversight function including its composition as well as its positioning within the organisational structure of the administrator, so as to ensure the integrity of the function and the absence of conflicts of interest. In particular, ESMA shall develop a non-exhaustive list of appropriate governance arrangements as laid down in paragraph 4.\nESMA shall distinguish between the different types of benchmarks and sectors as set out in this Regulation and shall take into consideration the differences in the ownership and control structure of administrators, the nature, scale and complexity of the provision of the benchmark, and the risk and impact of the benchmark, also in light of international convergence of supervisory practice in relation to governance requirements of benchmarks. However, the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks.\nESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.\n6. ESMA may issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to administrators of non-significant benchmarks to specify the elements referred to in paragraph 5 of this Article.",
+        "after": "Article 5\nOversight function requirements\n1. Administrators shall establish and maintain a permanent and effective oversight function to ensure oversight of all aspects of the provision of their benchmarks.\n2. Administrators shall develop and maintain robust procedures regarding their oversight function, which shall be made available to the relevant competent authorities.\n3. The oversight function shall operate with integrity and shall have the following responsibilities, which shall be adjusted by the administrator based on the complexity, use and vulnerability of the benchmark:\n(a) reviewing the benchmark's definition and methodology at least annually;\n(b) overseeing any changes to the benchmark methodology and being able to request the administrator to consult on such changes;\n(c) overseeing the administrator's control framework, the management and operation of the benchmark, and, where the benchmark is based on input data from contributors, the code of conduct referred to in Article 15;\n(d) reviewing and approving procedures for cessation of the benchmark, including any consultation about a cessation;\n(e) overseeing any third party involved in the provision of the benchmark, including calculation or dissemination agents;\n(f) assessing internal and external audits or reviews, and monitoring the implementation of identified remedial actions;\n(g) where the benchmark is based on input data from contributors, monitoring the input data and contributors and the actions of the administrator in challenging or validating contributions of input data;\n(h) where the benchmark is based on input data from contributors, taking effective measures in respect of any breaches of the code of conduct referred to in Article 15; and\n(i) reporting to the relevant competent authorities any misconduct by contributors, where the benchmark is based on input data from contributors, or administrators, of which the oversight function becomes aware, and any anomalous or suspicious input data.\n4. The oversight function shall be carried out by a separate committee or by means of another appropriate governance arrangement.\n5. ESMA shall develop draft regulatory technical standards to specify the procedures regarding the oversight function and the characteristics of the oversight function including its composition as well as its positioning within the organisational structure of the administrator, so as to ensure the integrity of the function and the absence of conflicts of interest. In particular, ESMA shall develop a non-exhaustive list of appropriate governance arrangements as laid down in paragraph 4.\nESMA shall distinguish between the different types of benchmarks and sectors as set out in this Regulation and shall take into consideration the differences in the ownership and control structure of administrators, the nature, scale and complexity of the provision of the benchmark, and the risk and impact of the benchmark, also in light of international convergence of supervisory practice in relation to governance requirements of benchmarks. ESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 5 PA 5 ALN 2",
+          "AR 5 PA 6"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -345,14 +339,15 @@
         "dates_added": [],
         "in_force": "2026-01-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -369,14 +364,79 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The sentence stating that the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks has been removed from paragraph 5.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 5"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_5",
+              "label": "Art. 5, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 5"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_5",
+              "label": "Art. 5, 02016R1011-20260101"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 6, which allowed ESMA to issue guidelines addressed to administrators of non-significant benchmarks specifying the elements referred to in paragraph 5, has been deleted entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 5"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_5",
+              "label": "Art. 5, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 5"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_5",
+              "label": "Art. 5, 02016R1011-20260101"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -390,11 +450,15 @@
           "version": "02016R1011-20260101",
           "location": "AR 11"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Input data",
+        "before": "Article 11\nInput data\n1. The provision of a benchmark shall be governed by the following requirements in respect of its input data:\n(a) the input data shall be sufficient to represent accurately and reliably the market or economic reality that the benchmark is intended to measure.\nThe input data shall be transaction data, if available and appropriate. If transaction data is not sufficient or is not appropriate to represent accurately and reliably the market or economic reality that the benchmark is intended to measure, input data which is not transaction data may be used, including estimated prices, quotes and committed quotes, or other values;\n(b) the input data referred to in point (a) shall be verifiable;\n(c) the administrator shall draw up and publish clear guidelines regarding the types of input data, the priority of use of the different types of input data and the exercise of expert judgement, to ensure compliance with point (a) and the methodology;\n(d) where a benchmark is based on input data from contributors, the administrator shall obtain, where appropriate, the input data from a reliable and representative panel or sample of contributors so as to ensure that the resulting benchmark is reliable and representative of the market or economic reality that the benchmark is intended to measure;\n(e) the administrator shall not use input data from a contributor if the administrator has any indication that the contributor does not adhere to the code of conduct referred to in Article 15, and in such a case shall obtain representative publicly available data.\n2. Administrators shall ensure that their controls in respect of input data include:\n(a) criteria that determine who may contribute input data to the administrator and a process for selecting contributors;\n(b) a process for evaluating a contributor's input data and for stopping the contributor from providing further input data, or applying other penalties for non-compliance against the contributor, where appropriate; and\n(c) a process for validating input data, including against other indicators or data, to ensure its integrity and accuracy.\n3. Where the input data of a benchmark is contributed from a front office function, meaning any department, division, group, or personnel of contributors or any of its affiliates that performs any pricing, trading, sales, marketing, advertising, solicitation, structuring, or brokerage activities, the administrator shall:\n(a) obtain data from other sources that corroborate that input data; and\n(b) ensure that contributors have in place adequate internal oversight and verification procedures.\n4. Where an administrator considers that the input data does not represent the market or economic reality that a benchmark is intended to measure, that administrator shall, within a reasonable time period, either change the input data, the contributors or the methodology in order to ensure that the input data does represent such market or economic reality, or else cease to provide that benchmark.\n5. ESMA shall develop draft regulatory technical standards to specify further how to ensure that input data is appropriate and verifiable, as required under points (a) and (b) of paragraph 1, as well as the internal oversight and verification procedures of a contributor that the administrator has to ensure are in place, in compliance with point (b) of paragraph 3, in order to ensure the integrity and accuracy of input data. However, the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks.\nESMA shall take into account the different types of benchmarks and sectors as set out in this Regulation, the nature of input data, the characteristics of the underlying market or economic reality and the principle of proportionality, the vulnerability of the benchmarks to manipulation as well as the international convergence of supervisory practice in relation to benchmarks.\nESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.\n6. ESMA may issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to administrators of non-significant benchmarks to specify the elements referred to in paragraph 5 of this Article.",
+        "after": "Article 11\nInput data\n1. The provision of a benchmark shall be governed by the following requirements in respect of its input data:\n(a) the input data shall be sufficient to represent accurately and reliably the market or economic reality that the benchmark is intended to measure.\nThe input data shall be transaction data, if available and appropriate. If transaction data is not sufficient or is not appropriate to represent accurately and reliably the market or economic reality that the benchmark is intended to measure, input data which is not transaction data may be used, including estimated prices, quotes and committed quotes, or other values;\n(b) the input data referred to in point (a) shall be verifiable;\n(c) the administrator shall draw up and publish clear guidelines regarding the types of input data, the priority of use of the different types of input data and the exercise of expert judgement, to ensure compliance with point (a) and the methodology;\n(d) where a benchmark is based on input data from contributors, the administrator shall obtain, where appropriate, the input data from a reliable and representative panel or sample of contributors so as to ensure that the resulting benchmark is reliable and representative of the market or economic reality that the benchmark is intended to measure;\n(e) the administrator shall not use input data from a contributor if the administrator has any indication that the contributor does not adhere to the code of conduct referred to in Article 15, and in such a case shall obtain representative publicly available data.\n2. Administrators shall ensure that their controls in respect of input data include:\n(a) criteria that determine who may contribute input data to the administrator and a process for selecting contributors;\n(b) a process for evaluating a contributor's input data and for stopping the contributor from providing further input data, or applying other penalties for non-compliance against the contributor, where appropriate; and\n(c) a process for validating input data, including against other indicators or data, to ensure its integrity and accuracy.\n3. Where the input data of a benchmark is contributed from a front office function, meaning any department, division, group, or personnel of contributors or any of its affiliates that performs any pricing, trading, sales, marketing, advertising, solicitation, structuring, or brokerage activities, the administrator shall:\n(a) obtain data from other sources that corroborate that input data; and\n(b) ensure that contributors have in place adequate internal oversight and verification procedures.\n4. Where an administrator considers that the input data does not represent the market or economic reality that a benchmark is intended to measure, that administrator shall, within a reasonable time period, either change the input data, the contributors or the methodology in order to ensure that the input data does represent such market or economic reality, or else cease to provide that benchmark.\n5. ESMA shall develop draft regulatory technical standards to specify further how to ensure that input data is appropriate and verifiable, as required under points (a) and (b) of paragraph 1, as well as the internal oversight and verification procedures of a contributor that the administrator has to ensure are in place, in compliance with point (b) of paragraph 3, in order to ensure the integrity and accuracy of input data. ESMA shall take into account the different types of benchmarks and sectors as set out in this Regulation, the nature of input data, the characteristics of the underlying market or economic reality and the principle of proportionality, the vulnerability of the benchmarks to manipulation as well as the international convergence of supervisory practice in relation to benchmarks.\nESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 11 PA 5 ALN 1",
+          "AR 11 PA 6"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -406,14 +470,15 @@
         "dates_added": [],
         "in_force": "2026-01-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -430,14 +495,79 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Paragraph 5 no longer contains the sentence stating that the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_11",
+              "label": "Art. 11, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_11",
+              "label": "Art. 11, 02016R1011-20260101"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 6, which had allowed ESMA to issue guidelines addressed to administrators of non-significant benchmarks specifying the elements referred to in paragraph 5, has been removed entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_11",
+              "label": "Art. 11, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_11",
+              "label": "Art. 11, 02016R1011-20260101"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -453,11 +583,15 @@
         },
         "heading": "Transparency of methodology",
         "before": "Article 13\nTransparency of methodology\n1. An administrator shall develop, operate and administer the benchmark and methodology transparently. To that end, the administrator shall publish or make available the following information:\n(a) the key elements of the methodology that the administrator uses for each benchmark provided and published or, when applicable, for each family of benchmarks provided and published;\n(b) details of the internal review and the approval of a given methodology, as well as the frequency of such review;\n(c) the procedures for consulting on any proposed material change in the administrator's methodology and the rationale for such changes, including a definition of what constitutes a material change and the circumstances in which the administrator is to notify users of any such changes;\n(d) an explanation of how the key elements of the methodology laid down in point (a) reflect ESG factors for each benchmark or family of benchmarks, with the exception of interest rate and foreign exchange benchmarks.\nBenchmark administrators shall comply with the requirement laid down in point (d) of the first subparagraph by 30 April 2020.\n2. The procedures required under point (c) of paragraph 1 shall provide for:\n(a) advance notice, with a clear time frame, that gives the opportunity to analyse and comment upon the impact of such proposed material changes; and\n(b) the comments referred to in point (a) of this paragraph, and the administrator's response to those comments, to be made accessible after any consultation, except where confidentiality has been requested by the originator of the comments.\n2a. The Commission is empowered to adopt delegated acts in accordance with Article 49 to supplement this Regulation by laying down the minimum content of the explanation referred to in point (d) of the first subparagraph of paragraph 1 of this Article, as well as the standard format to be used.\n3. ESMA shall develop draft regulatory technical standards to specify further the information to be provided by an administrator in compliance with the requirements laid down in paragraphs 1 and 2, distinguishing for different types of benchmarks and sectors as set out in this Regulation. ESMA shall take into account the need to disclose those elements of the methodology that provide for sufficient detail to allow users to understand how a benchmark is provided and to assess its representativeness, its relevance to particular users and its appropriateness as a reference for financial instruments and contracts and the principle of proportionality. However, the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks.\nESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n4. ESMA may issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to administrators of non-significant benchmarks to specify further the elements referred to in paragraph 3 of this Article.",
-        "after": "Article 13\nTransparency of methodology\n1. An administrator shall develop, operate and administer the benchmark and methodology transparently. To that end, the administrator shall publish or make available the following information:\n(a) the key elements of the methodology that the administrator uses for each benchmark provided and published or, when applicable, for each family of benchmarks provided and published;\n(b) details of the internal review and the approval of a given methodology, as well as the frequency of such review;\n(c) the procedures for consulting on any proposed material change in the administrator's methodology and the rationale for such changes, including a definition of what constitutes a material change and the circumstances in which the administrator is to notify users of any such changes;\n(d) where a benchmark or family of benchmarks includes in its legal or marketing documentation any reference to the consideration of ESG factors, an explanation for each of those benchmarks or family of benchmarks, with the exception of interest rate and foreign exchange benchmarks, of how the key elements of the methodology reflect ESG factors.\nBenchmark administrators shall comply with the requirement laid down in point (d) of the first subparagraph by 30 April 2020.\n2. The procedures required under point (c) of paragraph 1 shall provide for:\n(a) advance notice, with a clear time frame, that gives the opportunity to analyse and comment upon the impact of such proposed material changes; and\n(b) the comments referred to in point (a) of this paragraph, and the administrator's response to those comments, to be made accessible after any consultation, except where confidentiality has been requested by the originator of the comments.\n2a. The Commission is empowered to adopt delegated acts in accordance with Article 49 to supplement this Regulation by laying down the minimum content of the explanation referred to in point (d) of the first subparagraph of paragraph 1 of this Article, as well as the standard format to be used.\n3. ESMA shall develop draft regulatory technical standards to specify further the information to be provided by an administrator in compliance with the requirements laid down in paragraphs 1 and 2, distinguishing for different types of benchmarks and sectors as set out in this Regulation. ESMA shall take into account the need to disclose those elements of the methodology that provide for sufficient detail to allow users to understand how a benchmark is provided and to assess its representativeness, its relevance to particular users and its appropriateness as a reference for financial instruments and contracts and the principle of proportionality. However, the ESMA draft regulatory technical standards shall not cover or apply to administrators of non-significant benchmarks.\nESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n4. ESMA may issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to administrators of non-significant benchmarks to specify further the elements referred to in paragraph 3 of this Article.",
+        "after": "Article 13\nTransparency of methodology\n1. An administrator shall develop, operate and administer the benchmark and methodology transparently. To that end, the administrator shall publish or make available the following information:\n(a) the key elements of the methodology that the administrator uses for each benchmark provided and published or, when applicable, for each family of benchmarks provided and published;\n(b) details of the internal review and the approval of a given methodology, as well as the frequency of such review;\n(c) the procedures for consulting on any proposed material change in the administrator's methodology and the rationale for such changes, including a definition of what constitutes a material change and the circumstances in which the administrator is to notify users of any such changes;\n(d) where a benchmark or family of benchmarks includes in its legal or marketing documentation any reference to the consideration of ESG factors, an explanation for each of those benchmarks or family of benchmarks, with the exception of interest rate and foreign exchange benchmarks, of how the key elements of the methodology reflect ESG factors.\n2. The procedures required under point (c) of paragraph 1 shall provide for:\n(a) advance notice, with a clear time frame, that gives the opportunity to analyse and comment upon the impact of such proposed material changes; and\n(b) the comments referred to in point (a) of this paragraph, and the administrator's response to those comments, to be made accessible after any consultation, except where confidentiality has been requested by the originator of the comments.\n2a. The Commission is empowered to adopt delegated acts in accordance with Article 49 to supplement this Regulation by laying down the minimum content of the explanation referred to in point (d) of the first subparagraph of paragraph 1 of this Article, as well as the standard format to be used.\n3. ESMA shall develop draft regulatory technical standards to specify further the information to be provided by an administrator in compliance with the requirements laid down in paragraphs 1 and 2, distinguishing for different types of benchmarks and sectors as set out in this Regulation. ESMA shall take into account the need to disclose those elements of the methodology that provide for sufficient detail to allow users to understand how a benchmark is provided and to assess its representativeness, its relevance to particular users and its appropriateness as a reference for financial instruments and contracts and the principle of proportionality. ESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [
-          "AR 13 PA 1 ALN 1 PTA (d)"
+          "AR 13 PA 1 ALN 1 PTA (d)",
+          "AR 13 PA 1 ALN 2",
+          "AR 13 PA 3 ALN 1",
+          "AR 13 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -465,11 +599,14 @@
             "display_name": null
           }
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "2020-04-30"
+        ],
         "dates_added": [],
         "in_force": "2026-01-01",
         "applies_from": {
-          "kind": "unchanged"
+          "kind": "unknown",
+          "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
         },
         "signals": {
           "structural_diff": {
@@ -500,9 +637,22 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Point (d) of Article 13(1) now limits the required ESG explanation to benchmarks or families of benchmarks whose legal or marketing documentation includes a reference to the consideration of ESG factors, rather than requiring such an explanation for each benchmark or family generally.",
+          "text": "Point (d) of Article 13(1) now limits the required ESG explanation to benchmarks or families of benchmarks whose legal or marketing documentation references the consideration of ESG factors, rather than applying the explanation requirement to all benchmarks regardless of such documentation, and the sentence fixing a 30 April 2020 compliance deadline for that point has been removed.",
           "fallback": false,
           "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 13"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_13",
+              "label": "Art. 13, 02016R1011-20250117"
+            },
             {
               "ref": {
                 "act": {
@@ -519,7 +669,7 @@
           ]
         },
         {
-          "text": "The earlier version required an explanation of how the methodology's key elements reflect ESG factors for each benchmark or family of benchmarks without reference to any documentation trigger, aside from the same exception for interest rate and foreign exchange benchmarks.",
+          "text": "Article 13(3) no longer contains the sentence excluding administrators of non-significant benchmarks from the scope of ESMA's draft regulatory technical standards.",
           "fallback": false,
           "citations": [
             {
@@ -534,6 +684,51 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_13",
               "label": "Art. 13, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 13"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_13",
+              "label": "Art. 13, 02016R1011-20260101"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 4, which allowed ESMA to issue guidelines addressed to administrators of non-significant benchmarks to further specify the elements in paragraph 3, has been deleted entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 13"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_13",
+              "label": "Art. 13, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 13"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_13",
+              "label": "Art. 13, 02016R1011-20260101"
             }
           ]
         }
@@ -554,11 +749,15 @@
           "version": "02016R1011-20260101",
           "location": "AR 16"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Governance and control requirements for supervised contributors",
+        "before": "Article 16\nGovernance and control requirements for supervised contributors\n1. The following governance and control requirements shall apply to a supervised contributor:\n(a) the supervised contributor shall ensure that the provision of input data is not affected by any existing or potential conflict of interest and that, where any discretion is required, it is independently and honestly exercised based on relevant information in accordance with the code of conduct referred to in Article 15;\n(b) the supervised contributor shall have in place a control framework that ensures the integrity, accuracy and reliability of input data and that input data is provided in accordance with this Regulation and the code of conduct referred to in Article 15.\n2. A supervised contributor shall have in place effective systems and controls to ensure the integrity and reliability of all contributions of input data to the administrator, including:\n(a) controls regarding who may submit input data to an administrator including, where proportionate, a process for sign-off by a natural person holding a position senior to that of the submitter;\n(b) appropriate training for submitters, covering at least this Regulation and Regulation (EU) No 596/2014;\n(c) measures for the management of conflicts of interest, including organisational separation of employees where appropriate and consideration of how to remove incentives, created by remuneration polices, to manipulate a benchmark;\n(d) record-keeping, for an appropriate period of time, of communications in relation to provision of input data, of all information used to enable the contributor to make each submission, and of all existing or potential conflicts of interest including, but not limited to, the contributor's exposure to financial instruments which use a benchmark as a reference;\n(e) record-keeping of internal and external audits.\n3. Where input data relies on expert judgement, supervised contributors shall establish, in addition to the systems and controls referred to in paragraph 2, policies guiding any use of judgement or exercise of discretion and shall retain records of the rationale for any such judgement or discretion. Where proportionate, supervised contributors shall take into account the nature of the benchmark and its input data.\n4. A supervised contributor shall fully cooperate with the administrator and the relevant competent authority in the auditing and supervision of the provision of a benchmark and make available the information and records kept in accordance with paragraphs 2 and 3.\n5. ESMA shall develop draft regulatory technical standards to specify further the requirements concerning governance, systems and controls, and policies set out in paragraphs 1, 2 and 3.\nESMA shall take into account the different characteristics of benchmarks and supervised contributors, in particular in terms of differences in input data provided and methodologies used, the risks of manipulation of the input data and the nature of the activities carried out by the supervised contributors, and the developments in benchmarks and financial markets in light of international convergence of supervisory practices in relation to benchmarks. However, the ESMA draft regulatory technical standards shall not cover or apply to supervised contributors of non-significant benchmarks.\nESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.\n6. ESMA may issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to supervised contributors to non-significant benchmarks to specify the elements referred to in paragraph 5 of this Article.",
+        "after": "Article 16\nGovernance and control requirements for supervised contributors\n1. The following governance and control requirements shall apply to a supervised contributor:\n(a) the supervised contributor shall ensure that the provision of input data is not affected by any existing or potential conflict of interest and that, where any discretion is required, it is independently and honestly exercised based on relevant information in accordance with the code of conduct referred to in Article 15;\n(b) the supervised contributor shall have in place a control framework that ensures the integrity, accuracy and reliability of input data and that input data is provided in accordance with this Regulation and the code of conduct referred to in Article 15.\n2. A supervised contributor shall have in place effective systems and controls to ensure the integrity and reliability of all contributions of input data to the administrator, including:\n(a) controls regarding who may submit input data to an administrator including, where proportionate, a process for sign-off by a natural person holding a position senior to that of the submitter;\n(b) appropriate training for submitters, covering at least this Regulation and Regulation (EU) No 596/2014;\n(c) measures for the management of conflicts of interest, including organisational separation of employees where appropriate and consideration of how to remove incentives, created by remuneration polices, to manipulate a benchmark;\n(d) record-keeping, for an appropriate period of time, of communications in relation to provision of input data, of all information used to enable the contributor to make each submission, and of all existing or potential conflicts of interest including, but not limited to, the contributor's exposure to financial instruments which use a benchmark as a reference;\n(e) record-keeping of internal and external audits.\n3. Where input data relies on expert judgement, supervised contributors shall establish, in addition to the systems and controls referred to in paragraph 2, policies guiding any use of judgement or exercise of discretion and shall retain records of the rationale for any such judgement or discretion. Where proportionate, supervised contributors shall take into account the nature of the benchmark and its input data.\n4. A supervised contributor shall fully cooperate with the administrator and the relevant competent authority in the auditing and supervision of the provision of a benchmark and make available the information and records kept in accordance with paragraphs 2 and 3.\n5. ESMA shall develop draft regulatory technical standards to specify further the requirements concerning governance, systems and controls, and policies set out in paragraphs 1, 2 and 3.\nESMA shall take into account the different characteristics of benchmarks and supervised contributors, in particular in terms of differences in input data provided and methodologies used, the risks of manipulation of the input data and the nature of the activities carried out by the supervised contributors, and the developments in benchmarks and financial markets in light of international convergence of supervisory practices in relation to benchmarks. ESMA shall submit those draft regulatory technical standards to the Commission by 1 April 2017.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 16 PA 5 ALN 2",
+          "AR 16 PA 6"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -570,14 +769,15 @@
         "dates_added": [],
         "in_force": "2026-01-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -594,14 +794,79 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The sentence stating that the ESMA draft regulatory technical standards shall not cover or apply to supervised contributors of non-significant benchmarks has been removed from paragraph 5.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 16"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_16",
+              "label": "Art. 16, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 16"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_16",
+              "label": "Art. 16, 02016R1011-20260101"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 6, which allowed ESMA to issue guidelines addressed to supervised contributors to non-significant benchmarks specifying the elements referred to in paragraph 5, has been deleted entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 16"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_16",
+              "label": "Art. 16, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 16"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_16",
+              "label": "Art. 16, 02016R1011-20260101"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -622,6 +887,7 @@
         "changed_within": [
           "AR 18 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -725,6 +991,7 @@
           "AR 18a PA 2 ALN 1",
           "AR 18a PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -882,6 +1149,7 @@
           "AR 19 PA 1",
           "AR 19 PA 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1034,6 +1302,7 @@
           "AR 19a PA 4",
           "AR 19a PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1191,6 +1460,7 @@
           "AR 24 PA 9",
           "AR 24 PA 10"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1342,6 +1612,7 @@
         "after": "Article 24a\nRequirements for administrators of significant benchmarks\n1. Within 60 working days of the notification referred to in Article 24(2), the administrator of a benchmark fulfilling the condition referred to in Article 24(1), point (a), shall seek authorisation or registration with the competent authority of the Member State where it is located. Where that administrator is located in a third country and unless the benchmark is covered by an equivalence decision adopted pursuant to Article 30, that administrator shall, within 60 working days of the notification referred to in Article 24(2), seek either of the following:\n(a) recognition with ESMA pursuant to the procedure set out in Article 32;\n(b) endorsement pursuant to the procedure set out in Article 33, in which case the administrator is to select an endorsing administrator in the Union that submits an application to ESMA.\n2. Within 60 working days of a designation as referred to in Article 24(3), the administrator of the benchmark, unless that administrator is already authorised or registered, shall seek authorisation or registration with the competent authority of the Member State where it is located in accordance with Article 34.\n3. Within 60 working days of a designation as referred to in Article 24(6), the administrator of the benchmark, unless the benchmark is covered by an equivalence decision adopted pursuant to Article 30, shall seek either of the following:\n(a) recognition with ESMA pursuant to the procedure set out in Article 32;\n(b) endorsement pursuant to the procedure set out in Article 33, in which case the administrator is to select an endorsing administrator in the Union that submits an application to ESMA.\n4. Within 60 working days of a designation as referred to in Article 24(7), the administrator of the benchmark, unless that administrator is already authorised or registered, shall seek authorisation or registration with the designating competent authority in accordance with Article 34.\n5. ESMA and the competent authorities shall make use of the supervisory and sanction powers they are entrusted with pursuant to this Regulation to ensure that the administrators comply with their obligations.\n6. The competent authority or ESMA, as applicable, shall issue a public notice stating that a significant benchmark provided by an administrator does not comply with this Regulation, and that users are to refrain from using that benchmark, where any of the following conditions is fulfilled:\n(a) within 60 working days of the notification referred to in Article 24(2), of the designation referred to in Article 24(3) or of the designation referred to in Article 24(6), the administrator concerned has not initiated procedures to comply with paragraph 1, 2 or 3 of this Article, respectively;\n(b) the authorisation, registration, recognition or endorsement procedures have failed;\n(c) ESMA has withdrawn the registration of the administrator concerned in accordance with Article 31;\n(d) ESMA has withdrawn or suspended the recognition of the administrator concerned in accordance with Article 32(8);\n(e) the endorsement of the administrator concerned has ceased in accordance with Article 33(6);\n(f) the competent authority has withdrawn or suspended the authorisation or registration of the administrator concerned in accordance with Article 35.\nCompetent authorities shall notify ESMA of all issued public notices without undue delay. ESMA shall publish all issued public notices on its website. ESMA and the competent authority shall remove the public notice without undue delay as soon as the reason for which it was issued is no longer valid.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1446,6 +1717,7 @@
         "changed_within": [
           "AR 25 PA 10"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1532,6 +1804,80 @@
     },
     {
       "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32016R1011",
+            "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+          },
+          "version": "02016R1011-20250117",
+          "location": "AR 26"
+        },
+        "heading": "Non-significant benchmarks",
+        "before": "Article 26\nNon-significant benchmarks\n1. An administrator may choose not to apply Articles 4(2), points (c), (d) and (e) of Article 4(7), Articles 4(8), 5(2), 5(3), 5(4), 6(1), 6(3), 6(5), 7(2), point (b) of Article 11(1), points (b) and (c) of Article 11(2), and Articles 11(3), 13(2), 14(2), 15(2), 16(2) and (3) with respect to its non-significant benchmarks.\n2. An administrator shall immediately notify its competent authority when the administrator's non-significant benchmark exceeds the threshold mentioned in point (a) of Article 24(1). In that case, it shall comply with the requirements applicable to significant benchmarks within three months.\n3. Where an administrator of a non-significant benchmark chooses not to apply one or more of the provisions referred to in paragraph 1, it shall publish and maintain a compliance statement which shall clearly state why it is appropriate for that administrator not to comply with those provisions. The administrator shall provide the compliance statement to its competent authority.\n4. The relevant competent authority shall review the compliance statement referred to in paragraph 3 of this Article. The competent authority may also request additional information from the administrator in respect of its non-significant benchmarks in accordance with Article 41 and may require changes to ensure compliance with this Regulation.\n5. ESMA shall develop draft implementing technical standards to develop a template for the compliance statement referred to in paragraph 3.\nESMA shall submit the draft implementing technical standards referred to in the first subparagraph to the Commission by 1 April 2017.\nPower is conferred to the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n6. ESMA shall develop draft regulatory technical standards to specify the criteria under which competent authorities may require changes to the compliance statement as referred to in paragraph 4.\nESMA shall submit those draft regulatory technical standards to the Commission by 1 October 2020.\nPower is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "82 annotations in (2025-01-17, 2026-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32025R0914, 0.969 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 26, which set out rules allowing administrators to opt out of certain requirements for non-significant benchmarks and the related notification, compliance statement, review and technical standards provisions, is no longer present in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 26"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_26",
+              "label": "Art. 26, 02016R1011-20250117"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
         "change_type": "MODIFIED",
         "provision": {
           "act": {
@@ -1553,6 +1899,7 @@
           "AR 27 PA 2aa",
           "AR 27 PA 2b ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1706,6 +2053,7 @@
         "changed_within": [
           "AR 28 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1810,6 +2158,7 @@
           "AR 29 PA 2 ALN 1",
           "AR 29 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1942,8 +2291,8 @@
           "location": "AR 32"
         },
         "heading": "Recognition of an administrator located in a third country",
-        "before": "Article 32\nRecognition of an administrator located in a third country\n1. Until such time as an equivalence decision is adopted in accordance with Article 30(2) and (3), a benchmark provided by an administrator located in a third country may be used by supervised entities in the Union, provided that that administrator acquires prior recognition by ESMA in accordance with this Article.\n2. An administrator located in a third country intending to obtain prior recognition as referred to in paragraph 1 of this Article shall comply with the requirements established in this Regulation, excluding Article 11(4) and Articles 16, 20, 21 and 23. The administrator may fulfil that condition by applying the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, provided that such application is equivalent to compliance with the requirements established in this Regulation, excluding Article 11(4), and Articles 16, 20, 21 and 23.\nTo determine whether the condition referred to in the first subparagraph is fulfilled and to assess compliance with the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, ESMA may take into account an assessment by an independent external auditor or, a certification provided by the competent authority of the administrator in the third country where the administrator is located.\nIf, and to the extent that, an administrator is able to demonstrate that a benchmark it provides is a regulated-data benchmark or a commodity benchmark that is not based on submissions by contributors the majority of which are supervised entities, there shall be no obligation on the administrator to comply with requirements not applicable to the provision of regulated-data benchmarks and of commodity benchmarks as provided for in Article 17 and Article 19(1) respectively.\n3. An administrator located in a third country intending to obtain prior recognition as referred to in paragraph 1 shall have a legal representative. The legal representative shall be a natural or legal person located in the Union and expressly appointed by that administrator to act on behalf of that administrator with regard to the administrator’s obligations under this Regulation. The legal representative shall, together with the administrator, perform the oversight function relating to the provision of benchmarks performed by the administrator under this Regulation and, in that respect, be accountable to ESMA.\n4. The Member State of reference of an administrator located in a third country shall be determined as follows:\n(a) where an administrator is part of a group that contains one supervised entity located in the Union, the Member State of reference shall be the Member State where that supervised entity is located. Such supervised entity shall be appointed as the legal representative for the purposes of paragraph 3;\n(b) if point (a) does not apply, where an administrator is part of a group that contains more than one supervised entity located in the Union, the Member State of reference shall be the Member State where the highest number of supervised entities are located or, in the event that there is an equal number of supervised entities, the Member State of reference shall be the one where the value of financial instruments, financial contracts or investment funds that reference the benchmark is highest. One of the supervised entities located in the Member State of reference determined pursuant to this point shall be appointed as the legal representative for the purposes of paragraph 3;\n(c) if neither point (a) nor (b) of this paragraph applies, where one or more benchmarks provided by the administrator are used as a reference for financial instruments admitted to trading in a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU in one or more Member States, the Member State of reference shall be the Member State where the financial instrument referencing any of those benchmarks was admitted to trading or traded on a trading venue for the first time and is still traded. If the relevant financial instruments were admitted to trading or traded for the first time simultaneously on trading venues in different Member States, and are still traded, the Member State of reference shall be the one where the value of financial instruments, financial contracts or investment funds that reference the benchmark is highest;\n(d) if points (a), (b) and (c) do not apply, where one or more benchmarks provided by the administrator are used by supervised entities in more than one Member State, the Member State of reference shall be the Member State where the highest number of such supervised entities are located or, in the event that there is an equal number of supervised entities, the Member State of reference shall be the one where the value of financial instruments, financial contracts or investment funds that reference the benchmark is highest;\n(e) if points (a), (b), (c) and (d) do not apply and if the administrator enters into an agreement consenting to the use of a benchmark it provides with a supervised entity, the Member State of reference shall be the Member State where such supervised entity is located.\n5. An administrator located in a third country intending to obtain prior recognition as referred to in paragraph 1 shall apply for recognition with ESMA. The applicant administrator shall provide all information necessary to satisfy ESMA that it has established, at the time of recognition, all the necessary arrangements to meet the requirements referred to in paragraph 2 and shall provide the list of its actual or prospective benchmarks which are intended for use in the Union and shall, where applicable, indicate the competent authority in the third country responsible for its supervision.\nWithin 90 working days of receipt of the application referred to in the first subparagraph of this paragraph, ESMA shall verify that the conditions laid down in paragraphs 2 and 3 are fulfilled.\nWhere ESMA considers that the conditions laid down in paragraphs 2 and 3 are not fulfilled, it shall refuse the recognition request and set out the reasons for that refusal. In addition, no recognition shall be granted unless the following additional conditions are fulfilled:\n(a) where an administrator located in a third country is subject to supervision, an appropriate cooperation arrangement is in place between ESMA and the competent authority of the third country where the administrator is located, in compliance with the regulatory technical standards adopted pursuant to Article 30(5), to ensure an efficient exchange of information that enables the competent authority of that third country to carry out its duties in accordance with this Regulation;\n(b) the effective exercise by ESMA of its supervisory functions under this Regulation is neither prevented by the laws, regulations or administrative provisions of the third country where the administrator is located, nor, where applicable, by limitations in the supervisory and investigatory powers of that third country’s competent authority.\n6. In the event that the competent authority of the Member State of reference considers that an administrator located in a third country provides a benchmark that fulfils the conditions of a significant or non-significant benchmark, as provided for in Articles 24 and 26 respectively, it shall, without undue delay, notify ESMA thereof. It shall support such assessment with the information provided by the administrator in the relevant application for recognition.\nWithin one month of receipt of the notification referred to in the first subparagraph, ESMA shall issue advice to the competent authority about the type of the benchmark and the requirements applicable to its provision, as provided for in Articles 24, 25 and 26. The advice may, in particular, address whether ESMA considers that the conditions for such type are fulfilled on the basis of the information provided by the administrator in the application for recognition.\nThe period of time referred to in paragraph 5 shall be suspended from the date on which the notification is received by ESMA, until such time as ESMA issues advice in accordance with this paragraph.\nIf the competent authority of the Member State of reference proposes to grant recognition contrary to ESMA's advice referred to in the second subparagraph, it shall inform ESMA thereof, stating its reasons. ESMA shall publish the fact that the competent authority does not comply or intend to comply with that advice. ESMA may also decide, on a case-by-case basis, to publish the reasons provided by the competent authority for not complying with that advice. The competent authority concerned shall receive advance notice of such publication.\n7. The competent authority of the Member State of reference shall notify ESMA of any decision to recognise an administrator located in a third country within five working days, along with the list of the benchmarks provided by the administrator which may be used in the Union and, where applicable, the competent authority responsible for its supervision in the third country.\n8. ESMA shall suspend or, where appropriate, withdraw the recognition granted in accordance with paragraph 5 where it has well-founded reasons, based on documented evidence, to consider that the administrator:\n(a) is acting in a manner which is clearly prejudicial to the interests of users of its benchmarks or to the orderly functioning of markets;\n(b) has seriously infringed the relevant requirements set out in this Regulation;\n(c) made false statements or used any other irregular means to obtain the recognition.\n9. ESMA may develop draft regulatory technical standards to determine the form and content of the application referred to in paragraph 5 and, in particular, the presentation of the information required in paragraph 6.\nIn the event that such draft regulatory technical standards are developed, ESMA shall submit them to the Commission.\nPower is conferred on the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.",
-        "after": "Article 32\nRecognition of an administrator located in a third country\n1. Until such time as an equivalence decision is adopted in accordance with Article 30(2) and (3), a benchmark provided by an administrator located in a third country may be used by supervised entities in the Union, provided that that administrator acquires prior recognition by ESMA in accordance with this Article.\n2. An administrator of a significant benchmark, of an EU Paris-aligned Benchmark, of an EU Climate Transition Benchmark or of a commodity benchmark subject to Annex II located in a third country that intends to obtain recognition shall comply with this Regulation, with the exception of Article 11(4) and Articles 16, 20, 21 and 23. The administrator may fulfil that condition by applying the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, provided that such application is equivalent to compliance with this Regulation, with the exception of Article 11(4) and Articles 16, 20, 21 and 23.\nWhen determining whether the condition referred to in the first subparagraph is fulfilled and assessing the compliance with the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, ESMA may take into account:\n(a) an assessment of the administrator by an independent external auditor;\n(b) a certification provided by the competent authority of the administrator in the third country where the administrator is located.\nWhere, and to the extent that, an administrator located in a third country is able to demonstrate that a benchmark it provides is a regulated-data benchmark, or a commodity benchmark subject to Annex II, the administrator shall not be obliged to comply with the requirements which, pursuant to Articles 17 and 19, are not applicable to the provision of regulated-data benchmarks and of commodity benchmarks subject to Annex II.\n3. An administrator located in a third country intending to obtain recognition shall have a legal representative. The legal representative shall be a legal person located in the Union and expressly appointed by that administrator to act on behalf of that administrator with regard to the administrator’s obligations under this Regulation. The legal representative shall, together with the administrator, perform the oversight function relating to the provision of benchmarks performed by the administrator under this Regulation and be accountable to ESMA. ESMA may impose a supervisory measure in accordance with Article 48e, or a fine in accordance with Article 48f, on the administrator or on the legal representative for an infringement listed in Article 42(1), point (a), or in relation to any failure to cooperate or comply in an investigation or with an inspection or request covered by Section 1 of Chapter 4, as applicable.\n4. The Member State of reference of an administrator located in a third country shall be determined as follows:\n(a) where an administrator is part of a group that contains one supervised entity located in the Union, the Member State of reference shall be the Member State where that supervised entity is located. Such supervised entity shall be appointed as the legal representative for the purposes of paragraph 3;\n(b) if point (a) does not apply, where an administrator is part of a group that contains more than one supervised entity located in the Union, the Member State of reference shall be the Member State where the highest number of supervised entities are located or, in the event that there is an equal number of supervised entities, the Member State of reference shall be the one where the value of financial instruments, financial contracts or investment funds that reference the benchmark is highest. One of the supervised entities located in the Member State of reference determined pursuant to this point shall be appointed as the legal representative for the purposes of paragraph 3;\n(c) if neither point (a) nor (b) of this paragraph applies, where one or more benchmarks provided by the administrator are used as a reference for financial instruments admitted to trading in a trading venue as defined in point (24) of Article 4(1) of Directive 2014/65/EU in one or more Member States, the Member State of reference shall be the Member State where the financial instrument referencing any of those benchmarks was admitted to trading or traded on a trading venue for the first time and is still traded. If the relevant financial instruments were admitted to trading or traded for the first time simultaneously on trading venues in different Member States, and are still traded, the Member State of reference shall be the one where the value of financial instruments, financial contracts or investment funds that reference the benchmark is highest;\n(d) if points (a), (b) and (c) do not apply, where one or more benchmarks provided by the administrator are used by supervised entities in more than one Member State, the Member State of reference shall be the Member State where the highest number of such supervised entities are located or, in the event that there is an equal number of supervised entities, the Member State of reference shall be the one where the value of financial instruments, financial contracts or investment funds that reference the benchmark is highest;\n(e) if points (a), (b), (c) and (d) do not apply and if the administrator enters into an agreement consenting to the use of a benchmark it provides with a supervised entity, the Member State of reference shall be the Member State where such supervised entity is located.\n5. An administrator located in a third country intending to obtain recognition as referred to in paragraph 2 shall apply for recognition with ESMA. The applicant administrator shall provide all information necessary to satisfy ESMA that it has established, at the time of recognition, all the necessary arrangements to meet the requirements laid down in paragraph 2 with respect to any of its benchmarks that are significant pursuant to Article 24, that are EU Paris-aligned benchmarks or EU Climate Transition benchmarks, or that are commodity benchmarks subject to Annex II. Where applicable, the applicant administrator shall indicate the competent authority in the third country responsible for its supervision.\nWithin 15 working days of receipt of the application, ESMA shall assess whether the application is complete and shall notify the applicant accordingly. Where the application is incomplete, ESMA shall request the applicant to submit the missing information. Upon the submission by the applicant of the information requested, ESMA shall reassess, within 15 working days of receipt of the additional information, whether the application is complete and shall notify the applicant accordingly.\nWithin 90 working days of receipt of the complete application, ESMA shall verify that the conditions laid down in paragraphs 2 and 3 are fulfilled.\nWhere ESMA considers that the conditions laid down in paragraphs 2 and 3 are not fulfilled, it shall refuse the recognition request and set out the reasons for that refusal. In addition, no recognition shall be granted unless the following additional conditions are fulfilled:\n(a) where an administrator located in a third country is subject to supervision, an appropriate cooperation arrangement is in place between ESMA and the competent authority of the third country where the administrator is located, in compliance with the regulatory technical standards adopted pursuant to Article 30(5), to ensure an efficient exchange of information that enables the competent authority of that third country to carry out its duties in accordance with this Regulation;\n(b) the effective exercise by ESMA of its supervisory functions under this Regulation is neither prevented by the laws, regulations or administrative provisions of the third country where the administrator is located, nor, where applicable, by limitations in the supervisory and investigatory powers of that third country’s competent authority.\n6. In the event that the competent authority of the Member State of reference considers that an administrator located in a third country provides a benchmark that fulfils the conditions of a significant or non-significant benchmark, as provided for in Articles 24 and 26 respectively, it shall, without undue delay, notify ESMA thereof. It shall support such assessment with the information provided by the administrator in the relevant application for recognition.\nWithin one month of receipt of the notification referred to in the first subparagraph, ESMA shall issue advice to the competent authority about the type of the benchmark and the requirements applicable to its provision, as provided for in Articles 24, 25 and 26. The advice may, in particular, address whether ESMA considers that the conditions for such type are fulfilled on the basis of the information provided by the administrator in the application for recognition.\nThe period of time referred to in paragraph 5 shall be suspended from the date on which the notification is received by ESMA, until such time as ESMA issues advice in accordance with this paragraph.\nIf the competent authority of the Member State of reference proposes to grant recognition contrary to ESMA's advice referred to in the second subparagraph, it shall inform ESMA thereof, stating its reasons. ESMA shall publish the fact that the competent authority does not comply or intend to comply with that advice. ESMA may also decide, on a case-by-case basis, to publish the reasons provided by the competent authority for not complying with that advice. The competent authority concerned shall receive advance notice of such publication.\n7. The competent authority of the Member State of reference shall notify ESMA of any decision to recognise an administrator located in a third country within five working days, along with the list of the benchmarks provided by the administrator which may be used in the Union and, where applicable, the competent authority responsible for its supervision in the third country.\n8. ESMA shall suspend or, where appropriate, withdraw the recognition granted in accordance with paragraph 5 where it has well-founded reasons, based on documented evidence, to consider that the administrator:\n(a) is acting in a manner which is clearly prejudicial to the interests of users of its benchmarks or to the orderly functioning of markets;\n(b) has seriously infringed the relevant requirements set out in this Regulation;\n(c) made false statements or used any other irregular means to obtain the recognition.\n9. ESMA may develop draft regulatory technical standards to determine the form and content of the application referred to in paragraph 5 and, in particular, the presentation of the information required in paragraph 6.\nIn the event that such draft regulatory technical standards are developed, ESMA shall submit them to the Commission.\nPower is conferred on the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.",
+        "before": "Article 32\nRecognition of an administrator located in a third country\n1. Until such time as an equivalence decision is adopted in accordance with Article 30(2) and (3), a benchmark provided by an administrator located in a third country may be used by supervised entities in the Union, provided that that administrator acquires prior recognition by ESMA in accordance with this Article.\n2. An administrator located in a third country intending to obtain prior recognition as referred to in paragraph 1 of this Article shall comply with the requirements established in this Regulation, excluding Article 11(4) and Articles 16, 20, 21 and 23. The administrator may fulfil that condition by applying the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, provided that such application is equivalent to compliance with the requirements established in this Regulation, excluding Article 11(4), and Articles 16, 20, 21 and 23.\nTo determine whether the condition referred to in the first subparagraph is fulfilled and to assess compliance with the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, ESMA may take into account an assessment by an independent external auditor or, a certification provided by the competent authority of the administrator in the third country where the administrator is located.\nIf, and to the extent that, an administrator is able to demonstrate that a benchmark it provides is a regulated-data benchmark or a commodity benchmark that is not based on submissions by contributors the majority of which are supervised entities, there shall be no obligation on the administrator to comply with requirements not applicable to the provision of regulated-data benchmarks and of commodity benchmarks as provided for in Article 17 and Article 19(1) respectively.\n3. An administrator located in a third country intending to obtain prior recognition as referred to in paragraph 1 shall have a legal representative. The legal representative shall be a natural or legal person located in the Union and expressly appointed by that administrator to act on behalf of that administrator with regard to the administrator’s obligations under this Regulation. The legal representative shall, together with the administrator, perform the oversight function relating to the provision of benchmarks performed by the administrator under this Regulation and, in that respect, be accountable to ESMA.\n5. An administrator located in a third country intending to obtain prior recognition as referred to in paragraph 1 shall apply for recognition with ESMA. The applicant administrator shall provide all information necessary to satisfy ESMA that it has established, at the time of recognition, all the necessary arrangements to meet the requirements referred to in paragraph 2 and shall provide the list of its actual or prospective benchmarks which are intended for use in the Union and shall, where applicable, indicate the competent authority in the third country responsible for its supervision.\nWithin 90 working days of receipt of the application referred to in the first subparagraph of this paragraph, ESMA shall verify that the conditions laid down in paragraphs 2 and 3 are fulfilled.\nWhere ESMA considers that the conditions laid down in paragraphs 2 and 3 are not fulfilled, it shall refuse the recognition request and set out the reasons for that refusal. In addition, no recognition shall be granted unless the following additional conditions are fulfilled:\n(a) where an administrator located in a third country is subject to supervision, an appropriate cooperation arrangement is in place between ESMA and the competent authority of the third country where the administrator is located, in compliance with the regulatory technical standards adopted pursuant to Article 30(5), to ensure an efficient exchange of information that enables the competent authority of that third country to carry out its duties in accordance with this Regulation;\n(b) the effective exercise by ESMA of its supervisory functions under this Regulation is neither prevented by the laws, regulations or administrative provisions of the third country where the administrator is located, nor, where applicable, by limitations in the supervisory and investigatory powers of that third country’s competent authority.\n8. ESMA shall suspend or, where appropriate, withdraw the recognition granted in accordance with paragraph 5 where it has well-founded reasons, based on documented evidence, to consider that the administrator:\n(a) is acting in a manner which is clearly prejudicial to the interests of users of its benchmarks or to the orderly functioning of markets;\n(b) has seriously infringed the relevant requirements set out in this Regulation;\n(c) made false statements or used any other irregular means to obtain the recognition.\n9. ESMA may develop draft regulatory technical standards to determine the form and content of the application referred to in paragraph 5 and, in particular, the presentation of the information required in paragraph 6.\nIn the event that such draft regulatory technical standards are developed, ESMA shall submit them to the Commission.\nPower is conferred on the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.",
+        "after": "Article 32\nRecognition of an administrator located in a third country\n2. An administrator of a significant benchmark, of an EU Paris-aligned Benchmark, of an EU Climate Transition Benchmark or of a commodity benchmark subject to Annex II located in a third country that intends to obtain recognition shall comply with this Regulation, with the exception of Article 11(4) and Articles 16, 20, 21 and 23. The administrator may fulfil that condition by applying the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, provided that such application is equivalent to compliance with this Regulation, with the exception of Article 11(4) and Articles 16, 20, 21 and 23.\nWhen determining whether the condition referred to in the first subparagraph is fulfilled and assessing the compliance with the IOSCO principles for financial benchmarks or the IOSCO principles for PRAs, as applicable, ESMA may take into account:\n(a) an assessment of the administrator by an independent external auditor;\n(b) a certification provided by the competent authority of the administrator in the third country where the administrator is located.\nWhere, and to the extent that, an administrator located in a third country is able to demonstrate that a benchmark it provides is a regulated-data benchmark, or a commodity benchmark subject to Annex II, the administrator shall not be obliged to comply with the requirements which, pursuant to Articles 17 and 19, are not applicable to the provision of regulated-data benchmarks and of commodity benchmarks subject to Annex II.\n3. An administrator located in a third country intending to obtain recognition shall have a legal representative. The legal representative shall be a legal person located in the Union and expressly appointed by that administrator to act on behalf of that administrator with regard to the administrator’s obligations under this Regulation. The legal representative shall, together with the administrator, perform the oversight function relating to the provision of benchmarks performed by the administrator under this Regulation and be accountable to ESMA. ESMA may impose a supervisory measure in accordance with Article 48e, or a fine in accordance with Article 48f, on the administrator or on the legal representative for an infringement listed in Article 42(1), point (a), or in relation to any failure to cooperate or comply in an investigation or with an inspection or request covered by Section 1 of Chapter 4, as applicable.\n5. An administrator located in a third country intending to obtain recognition as referred to in paragraph 2 shall apply for recognition with ESMA. The applicant administrator shall provide all information necessary to satisfy ESMA that it has established, at the time of recognition, all the necessary arrangements to meet the requirements laid down in paragraph 2 with respect to any of its benchmarks that are significant pursuant to Article 24, that are EU Paris-aligned benchmarks or EU Climate Transition benchmarks, or that are commodity benchmarks subject to Annex II. Where applicable, the applicant administrator shall indicate the competent authority in the third country responsible for its supervision.\nWithin 15 working days of receipt of the application, ESMA shall assess whether the application is complete and shall notify the applicant accordingly. Where the application is incomplete, ESMA shall request the applicant to submit the missing information. Upon the submission by the applicant of the information requested, ESMA shall reassess, within 15 working days of receipt of the additional information, whether the application is complete and shall notify the applicant accordingly.\nWithin 90 working days of receipt of the complete application, ESMA shall verify that the conditions laid down in paragraphs 2 and 3 are fulfilled.\nWhere ESMA considers that the conditions laid down in paragraphs 2 and 3 are not fulfilled, it shall refuse the recognition request and set out the reasons for that refusal. In addition, no recognition shall be granted unless the following additional conditions are fulfilled:\n(a) where an administrator located in a third country is subject to supervision, an appropriate cooperation arrangement is in place between ESMA and the competent authority of the third country where the administrator is located, in compliance with the regulatory technical standards adopted pursuant to Article 30(5), to ensure an efficient exchange of information that enables the competent authority of that third country to carry out its duties in accordance with this Regulation;\n(b) the effective exercise by ESMA of its supervisory functions under this Regulation is neither prevented by the laws, regulations or administrative provisions of the third country where the administrator is located, nor, where applicable, by limitations in the supervisory and investigatory powers of that third country’s competent authority.\n8. ESMA shall suspend or, where appropriate, withdraw the recognition granted in accordance with paragraph 5 where it has well-founded reasons, based on documented evidence, to consider that the administrator:\n(a) is acting in a manner which is clearly prejudicial to the interests of users of its benchmarks or to the orderly functioning of markets;\n(b) has seriously infringed the relevant requirements set out in this Regulation;\n(c) made false statements or used any other irregular means to obtain the recognition.\n9. ESMA may develop draft regulatory technical standards to determine the form and content of the application referred to in paragraph 5 and, in particular, the presentation of the information required in paragraph 6.\nIn the event that such draft regulatory technical standards are developed, ESMA shall submit them to the Commission.\nPower is conferred on the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with the procedure laid down in Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [
           "AR 32 PA 2 ALN 1",
@@ -1957,8 +2306,10 @@
           "AR 32 PA 5 ALN 3",
           "AR 32 PA 5 ALN 3 PTA (a)",
           "AR 32 PA 5 ALN 3 PTA (b)",
-          "AR 32 PA 5 ALN 4"
+          "AR 32 PA 5 ALN 4",
+          "AR 32 PA 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2001,7 +2352,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 2 now limits the compliance obligation to an administrator of a significant benchmark, an EU Paris-aligned Benchmark, an EU Climate Transition Benchmark or a commodity benchmark subject to Annex II, whereas the earlier text applied to any administrator located in a third country intending to obtain prior recognition; the exemption for regulated-data and commodity benchmarks is likewise reworded to refer to commodity benchmarks subject to Annex II and drops the reference to submissions from contributors that are mostly supervised entities.",
+          "text": "Paragraph 1, which previously allowed any third-country administrator to seek prior recognition pending an equivalence decision, is removed, and paragraph 2 now names only administrators of significant benchmarks, EU Paris-aligned Benchmarks, EU Climate Transition Benchmarks, or commodity benchmarks subject to Annex II as able to obtain recognition.",
           "fallback": false,
           "citations": [
             {
@@ -2033,9 +2384,22 @@
           ]
         },
         {
-          "text": "Paragraph 3 changes the legal representative requirement from a natural or legal person to solely a legal person, and adds that ESMA may impose a supervisory measure under Article 48e or a fine under Article 48f on the administrator or the legal representative for infringements listed in Article 42(1)(a) or for failures to cooperate in investigations, inspections or requests under Section 1 of Chapter 4.",
+          "text": "The list of sources ESMA may take into account when assessing compliance is reformatted into lettered points (a) and (b), the carve-out for regulated-data and commodity benchmarks now refers to commodity benchmarks subject to Annex II rather than those not based on contributor submissions, and the legal representative requirement is changed from a natural or legal person to a legal person, with a new sentence added allowing ESMA to impose a supervisory measure under Article 48e or a fine under Article 48f on the administrator or legal representative for certain infringements or failures to cooperate.",
           "fallback": false,
           "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 32"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_32",
+              "label": "Art. 32, 02016R1011-20250117"
+            },
             {
               "ref": {
                 "act": {
@@ -2052,22 +2416,9 @@
           ]
         },
         {
-          "text": "Paragraph 5 adds a new procedural step requiring ESMA to assess completeness of the application within 15 working days, request missing information if incomplete, and reassess completeness within a further 15 working days after resubmission, before the existing 90-working-day verification period begins to run from receipt of the complete application rather than from receipt of the original application.",
+          "text": "Paragraph 5 now ties the information requirement to benchmarks that are significant under Article 24, EU Paris-aligned, EU Climate Transition, or commodity benchmarks subject to Annex II, and adds a new completeness-check procedure with two 15-working-day periods before the existing 90-working-day verification period begins.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32016R1011",
-                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
-                },
-                "version": "02016R1011-20250117",
-                "location": "AR 32"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_32",
-              "label": "Art. 32, 02016R1011-20250117"
-            },
             {
               "ref": {
                 "act": {
@@ -2113,6 +2464,7 @@
           "AR 33 PA 6 ALN 1",
           "AR 33 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2266,6 +2618,7 @@
           "AR 34 PA 1a ALN 1",
           "AR 34 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2411,6 +2764,7 @@
           "AR 36 PA 1 ALN 1 PTA (j)",
           "AR 36 PA 1 ALN 1 PTA (k)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2547,6 +2901,7 @@
           "AR 40 PA 1 ALN 1 PTA (b)",
           "AR 40 PA 1 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2652,6 +3007,7 @@
           "AR 41 PA 1 ALN 1 PTA (k)",
           "AR 41 PA 1 ALN 1 PTA (l)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2757,6 +3113,7 @@
           "AR 42 PA 2 ALN 1 PTA (g) PTI (i)",
           "AR 42 PA 2 ALN 1 PTA (h) PTI (i)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2860,6 +3217,7 @@
         "changed_within": [
           "AR 48f PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2977,6 +3335,7 @@
           "AR 48i PA 1 ALN 1",
           "AR 48i PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3107,6 +3466,7 @@
           "AR 48n PA 4 ALN 1",
           "AR 48n PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3251,6 +3611,7 @@
           "AR 49 PA 6 ALN 1",
           "AR 49 PA 6a ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3388,6 +3749,7 @@
           "AR 51 PA 4c",
           "AR 51 PA 5 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3521,11 +3883,14 @@
           "version": "02016R1011-20260101",
           "location": "AR 53"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "ESMA reviews",
+        "before": "Article 53\nESMA reviews\n1. ESMA shall seek to build a common European supervisory culture and consistent supervisory practices and ensure consistent approaches among competent authorities in relation to the application of Article 33. To that end, the endorsements authorised in accordance with Article 33 shall be reviewed by ESMA every two years.\nESMA shall issue an opinion to each competent authority that has endorsed a third-country benchmark assessing how that competent authority applies the relevant requirements of Article 33 and the requirements of any relevant delegated act and regulatory or implementing technical standards based on this Regulation.\n2. ESMA shall have the power to require the documented evidence from a competent authority for any of the decisions adopted in accordance with the first subparagraph of Article 51(2) and Article 25(2), as well as for actions taken with regard to the enforcement of Article 24(1).",
+        "after": "Article 53\nESMA reviews\n2. ESMA shall have the power to require the documented evidence from a competent authority for any of the decisions adopted in accordance with the first subparagraph of Article 51(2) and Article 25(2), as well as for actions taken with regard to the enforcement of Article 24(1).",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 53 PA 1"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3537,14 +3902,15 @@
         "dates_added": [],
         "in_force": "2026-01-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -3561,14 +3927,66 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Paragraph 1, which had required ESMA to build a common supervisory culture and consistent practices around Article 33, to review endorsements authorised under Article 33 every two years, and to issue an opinion to each competent authority that has endorsed a third-country benchmark, has been removed entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20250117",
+                "location": "AR 53"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_53",
+              "label": "Art. 53, 02016R1011-20250117"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 53"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_53",
+              "label": "Art. 53, 02016R1011-20260101"
+            }
+          ]
+        },
+        {
+          "text": "The remaining text consists only of what was previously paragraph 2, concerning ESMA's power to require documented evidence from a competent authority, which is unchanged in wording.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32016R1011",
+                  "display_name": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+                },
+                "version": "02016R1011-20260101",
+                "location": "AR 53"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_53",
+              "label": "Art. 53, 02016R1011-20260101"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -3589,6 +4007,7 @@
         "changed_within": [
           "AR 54 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3724,7 +4143,10 @@
         "units": [
           "AR 2",
           "AR 3",
+          "AR 5",
+          "AR 11",
           "AR 13",
+          "AR 16",
           "AR 18",
           "AR 18a",
           "AR 19",
@@ -3732,6 +4154,7 @@
           "AR 24",
           "AR 24a",
           "AR 25",
+          "AR 26",
           "AR 27",
           "AR 28",
           "AR 29",
@@ -3747,6 +4170,7 @@
           "AR 48n",
           "AR 49",
           "AR 51",
+          "AR 53",
           "AR 54"
         ],
         "note": null,
@@ -5395,23 +5819,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 26,
+        "left_units": 31,
         "right_units": 29,
-        "shared": 25,
-        "precision": 0.9615384615384616,
-        "recall": 0.8620689655172413,
-        "f1": 0.9090909090909091,
+        "shared": 29,
+        "precision": 0.9354838709677419,
+        "recall": 1.0,
+        "f1": 0.9666666666666666,
         "kind_mismatches": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 26,
+        "left_units": 31,
         "right_units": 29,
-        "shared": 25,
-        "precision": 0.9615384615384616,
-        "recall": 0.8620689655172413,
-        "f1": 0.9090909090909091,
+        "shared": 29,
+        "precision": 0.9354838709677419,
+        "recall": 1.0,
+        "f1": 0.9666666666666666,
         "kind_mismatches": 0
       },
       {
@@ -5427,81 +5851,6 @@
       }
     ],
     "disagreements": [
-      {
-        "unit": "AR 5",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 11",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 16",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
       {
         "unit": "AR 19",
         "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
@@ -5522,37 +5871,26 @@
         ]
       },
       {
-        "unit": "AR 53",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
+        "unit": "AR 26",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
           "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "structural_diff"
-        ],
         "kinds": [
           [
-            "corpus_metadata",
+            "structural_diff",
             [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
+              "DELETED"
             ]
           ]
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 5",
-      "AR 11",
-      "AR 16",
-      "AR 53"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": []
   },
   "explain": {
@@ -5657,13 +5995,52 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 8,
+      "repaired": 8,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 44021,
+        "output_tokens": 2558,
+        "requests": 8,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
     {
       "location": "AR 3",
       "occurrence": 0,
-      "digest": "sha256:81fb7385f8c3fabcf4551c84d60e049056df677f2c10cc5a8a3a1f10d09aec7a"
+      "digest": "sha256:dc6ad28013ba10f482cf49dae01469ce85e2a01e74caa93a2f584e2be7df450e"
+    },
+    {
+      "location": "AR 5",
+      "occurrence": 0,
+      "digest": "sha256:b3c9f006fc9012a78045f4142767f30fafb93503c3f587408e506e00eb016a53"
+    },
+    {
+      "location": "AR 11",
+      "occurrence": 0,
+      "digest": "sha256:2f0dacb5fbfe047aeda47561126fa25f9c1a0200b40f6adfa98645bf86911cf8"
+    },
+    {
+      "location": "AR 13",
+      "occurrence": 0,
+      "digest": "sha256:eafc6eeb0c3e26fd3bca5d55ea46383340963251a29500ce3bd1a5e020496511"
+    },
+    {
+      "location": "AR 16",
+      "occurrence": 0,
+      "digest": "sha256:409d02ced78db0fb1db335a357162cdbf9de7ca7abea90424a34a07c358eab08"
+    },
+    {
+      "location": "AR 26",
+      "occurrence": 0,
+      "digest": "sha256:8a3ffa2215f9a6d79fce310cdd85e16c8d82efffad9ce8889976317bd05cf536"
     },
     {
       "location": "AR 27",
@@ -5676,9 +6053,19 @@
       "digest": "sha256:f9c1ba72d04f1821afa8469f8851e37a386bed879a1235d6de243aaddb9ff756"
     },
     {
+      "location": "AR 32",
+      "occurrence": 0,
+      "digest": "sha256:c083c30a14add75ca16010d449ffb8a0b1f7c992f47e34d562c51e39b9eac29a"
+    },
+    {
       "location": "AR 42",
       "occurrence": 0,
       "digest": "sha256:d7f41e3bb1ceeae78e87bfc273ccbef70aebf63a90d7f518d078c84b7f54fb15"
+    },
+    {
+      "location": "AR 53",
+      "occurrence": 0,
+      "digest": "sha256:4fd33449b9c9c8bc0823f3e408c4a9c33de02221ee60457eb3709abf38290b98"
     }
   ]
 }
