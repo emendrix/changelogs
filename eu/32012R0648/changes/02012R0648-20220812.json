@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -50,6 +50,7 @@
         "after": "Article 6b\nSuspension of clearing obligation in the case of resolution\n1. Where a CCP meets the conditions under Article 22 of Regulation (EU) 2021/23 of the European Parliament and of the Council\nRegulation (EU) 2021/23 of the European Parliament and of the Council of 16 December 2020 on a framework for the recovery and resolution of central counterparties and amending Regulations (EU) No 1095/2010, (EU) No 648/2012, (EU) No 600/2014, (EU) No 806/2014 and (EU) 2015/2365 and Directives 2002/47/EC, 2004/25/EC, 2007/36/EC, 2014/59/EU and (EU) 2017/1132 (OJ L 022, 22.1.2021, p. 1)., the resolution authority of the CCP designated under Article 3(1) of that Regulation or the competent authority designated in accordance with Article 22(1) of this Regulation may, on their own initiative or at the request of a competent authority responsible for the supervision of a clearing member of the CCP under resolution, request that the Commission suspend the clearing obligation referred to in Article 4(1) of this Regulation for specific classes of OTC derivatives or for a specific type of counterparty where the following conditions are met:\n(a) the CCP under resolution is authorised to clear the specific classes of OTC derivatives subject to the clearing obligation for which the suspension is requested; and\n(b) the suspension of the clearing obligation for those specific classes of OTC derivatives or for a specific type of counterparty is necessary to avoid or address a serious threat to financial stability or to the orderly functioning of financial markets in the Union in connection with the resolution of the CCP, and that suspension is proportionate to those aims.\nThe request referred to in the first subparagraph shall be accompanied by evidence that the conditions laid down in points (a) and (b) of that subparagraph are met.\nThe authority referred to in the first subparagraph shall notify its reasoned request to ESMA and the ESRB at the same time that the request is submitted to the Commission.\n2. ESMA shall, within 24 hours of notification of the request from the authority referred to in the first subparagraph of paragraph 1 of this Article, and, to the extent possible, after consulting the ESRB, issue an opinion on the intended suspension taking into account the necessity to avoid or address a serious threat to financial stability or to the orderly functioning of financial markets in the Union, the resolution objectives laid down in Article 21 of Regulation (EU) 2021/23 and the criteria set out in Article 5(4) and (5) of this Regulation.\n3. Where the suspension of the clearing obligation is considered by ESMA to be a material change in the criteria for the trading obligation to take effect referred to in Article 32(5) of Regulation (EU) No 600/2014, ESMA may request the Commission to suspend the trading obligation laid down in Article 28(1) and (2) of that Regulation for the same specific classes of OTC derivatives that are subject to the request to suspend the clearing obligation.\nESMA shall submit its reasoned request to the authority referred to in the first subparagraph of paragraph 1 and the ESRB at the same time the request is submitted to the Commission.\n4. The requests referred to in paragraphs 1 and 3 and the opinion referred to in paragraph 2 shall not be made public.\n5. The Commission shall, without undue delay after receipt of the request referred to in paragraph 1, on the basis of the reasons and evidence provided by the authority referred to in paragraph 1, either suspend the clearing obligation for the specific classes of OTC derivatives by way of an implementing act, or reject the requested suspension.\nIn adopting the implementing act referred to in the first subparagraph, the Commission shall take into account the opinion issued by ESMA referred to in paragraph 2 of this Article, the resolution objectives referred to in Article 21 of Regulation (EU) 2021/23, the criteria set out in Article 5(4) and (5) of this Regulation regarding those OTC derivative classes and the necessity of the suspension to avoid or address a serious threat to financial stability or the orderly functioning of financial markets in the Union.\nWhere the Commission rejects the requested suspension, it shall provide reasons therefor in writing to the requesting authority referred to in the first subparagraph of paragraph 1 and to ESMA. The Commission shall immediately inform the European Parliament and the Council thereof and forward them the reasons provided to the requesting authority referred to in the first subparagraph of paragraph 1 and to ESMA. Such information shall not be made public.\nThe implementing act referred to in the first subparagraph of this paragraph shall be adopted in accordance with the procedure referred to in Article 86(3).\n6. Where requested by ESMA in accordance with paragraph 3 of this Article, the implementing act suspending the clearing obligation may also suspend the trading obligation laid down in Article 28(1) and (2) of Regulation (EU) No 600/2014 for the same specific classes of OTC derivatives that are subject to the suspension of the clearing obligation.\n7. The suspension of the clearing obligation and, where applicable, of the trading obligation shall be communicated to the requesting authority referred to in the first subparagraph of paragraph 1 of this Article and to ESMA and shall be published in the Official Journal of the European Union, on the Commission’s website and in the public register referred to in Article 6.\n8. The suspension of the clearing obligation pursuant to paragraph 5 shall be valid for an initial period of no more than three months from the date of application of that suspension.\nThe suspension of the trading obligation referred to in paragraph 6 shall be valid for the same initial period.\n9. Where the grounds for the suspension continue to apply, the Commission may, by way of an implementing act, extend the suspension referred to in paragraph 5 for additional periods of no more than three months, with the total period of the suspension of no more than 12 months. Any extensions of the suspension shall be published in accordance with paragraph 7.\nThe implementing act referred to in the first subparagraph of this paragraph shall be adopted in accordance with the procedure referred to in Article 86(3).\n10. Any of the authorities referred to in the first subparagraph of paragraph 1 may, in sufficient time before the end of the initial suspension period referred to in paragraph 5, or the extension period referred to in paragraph 9, issue a request to the Commission to extend the suspension of the clearing obligation.\nThe request shall be accompanied by evidence that the conditions laid down in points (a) and (b) of the first subparagraph of paragraph 1 continue to be met.\nThe authority referred to in the first subparagraph shall notify its reasoned request to ESMA and the ESRB at the same time that the request is notified to the Commission.\nThe request referred to in the first subparagraph shall not be made public.\nESMA shall without undue delay after the receipt of the notification of the request and, if it deems necessary, after consulting the ESRB, issue an opinion to the Commission on whether the grounds for the suspension continue to apply taking into account the necessity to avoid or address a serious threat to financial stability or the orderly functioning of financial markets in the Union, the resolution objectives laid down in Article 21 of Regulation (EU) 2021/23 and the criteria set out in Article 5(4) and (5) of this Regulation. ESMA shall send a copy of that opinion to the European Parliament and to the Council. That opinion shall not be made public.\nThe implementing act extending the suspension of the clearing obligation may also extend the period of the suspension of the trading obligation referred to in paragraph 6.\nThe extension of the suspension of the trading obligation shall be valid for the same period as the extension of the suspension of the clearing obligation.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -154,6 +155,7 @@
         "changed_within": [
           "AR 24a PA 7 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -271,6 +273,7 @@
           "AR 28 PA 3 ALN 1",
           "AR 28 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -374,6 +377,7 @@
         "changed_within": [
           "AR 37 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -490,6 +494,7 @@
         "changed_within": [
           "AR 38 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -604,6 +609,7 @@
         "after": "Article 45a\nTemporary restrictions in the case of a significant non-default event\n1. In the case of a significant non-default event as defined in point (9) of Article 2 of Regulation (EU) 2021/23, the competent authority may require the CCP to refrain from any of the following actions for a period specified by the competent authority, that cannot exceed five years:\n(a) making a dividend distribution or give an irrevocable commitment to make a dividend distribution, except for rights to dividends specifically referred to in Regulation (EU) 2021/23 as a form of compensation;\n(b) buy-back of ordinary shares;\n(c) creating an obligation to pay variable remuneration as defined by the CCP’s remuneration policy pursuant to Article 26(5) of this Regulation, discretionary pension benefits or severance packages to senior management as defined in point 29 of Article 2 of this Regulation.\nThe competent authority shall not restrict the CCP from undertaking any of the actions referred to in the first subparagraph, if the CCP is legally obliged to undertake that action and the obligation predates the events pursuant to the first subparagraph.\n2. The competent authority may decide to waive the restrictions in paragraph 1 where it deems that waiving those restrictions would not reduce the quantity or availability of the CCP’s own resources, in particular own resources available for use as a recovery measure.\n3. ESMA shall by 12 February 2022 draft guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010 further specifying the circumstances in which the competent authority may require the CCP to refrain from undertaking any of the actions referred to in paragraph 1 of this Article.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -709,6 +715,7 @@
           "AR 81 PA 3 ALN 1 PTA (q)",
           "AR 81 PA 3 ALN 1 PTA (r)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -810,7 +817,8 @@
           "AR 81"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -827,17 +835,6 @@
         "note": "8 annotations in (2021-06-28, 2022-08-12]",
         "claims": [
           {
-            "location": "AR 28 PA 5",
-            "change_type": "MODIFIED",
-            "in_force": "2022-08-12",
-            "source": "32021R0023 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0023",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 38 PA 8",
             "change_type": "INSERTED",
             "in_force": "2022-08-12",
@@ -853,28 +850,6 @@
             "change_type": "MODIFIED",
             "in_force": "2022-08-12",
             "source": "32021R0023 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0023",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 81 PA 3 ALN 1 PTA (r)",
-            "change_type": "INSERTED",
-            "in_force": "2022-08-12",
-            "source": "32021R0023 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0023",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 37 PA 2 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2022-08-12",
-            "source": "32021R0023 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0023",
@@ -904,6 +879,17 @@
             }
           },
           {
+            "location": "AR 81 PA 3 ALN 1 PTA (r)",
+            "change_type": "INSERTED",
+            "in_force": "2022-08-12",
+            "source": "32021R0023 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0023",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 45a",
             "change_type": "INSERTED",
             "in_force": "2022-08-12",
@@ -913,8 +899,31 @@
               "key": "32021R0023",
               "display_name": null
             }
+          },
+          {
+            "location": "AR 37 PA 2 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2022-08-12",
+            "source": "32021R0023 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0023",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 28 PA 5",
+            "change_type": "MODIFIED",
+            "in_force": "2022-08-12",
+            "source": "32021R0023 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0023",
+              "display_name": null
+            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -1032,8 +1041,8 @@
             }
           },
           {
-            "location": "AR 1",
-            "change_type": "MODIFIED",
+            "location": "AR 1 PA 3",
+            "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 093",
             "amending_act": {
@@ -1042,7 +1051,8 @@
               "display_name": "Regulation (EU) 2021/23 of the European Parliament and of the Council of 16 December 2020 on a framework for the recovery and resolution of central counterparties and amending Regulations (EU) No 1095/2010, (EU) No 648/2012, (EU) No 600/2014, (EU) No 806/2014 and (EU) 2015/2365 and Directives 2002/47/EC, 2004/25/EC, 2007/36/EC, 2014/59/EU and (EU) 2017/1132 (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1055,7 +1065,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -1066,7 +1077,8 @@
         "precision": 1.0,
         "recall": 0.7777777777777778,
         "f1": 0.8750000000000001,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -1077,7 +1089,8 @@
         "precision": 1.0,
         "recall": 0.7777777777777778,
         "f1": 0.8750000000000001,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
@@ -1085,7 +1098,8 @@
     "instruction_only_units": [
       "AR 1",
       "AR 13a"
-    ]
+    ],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1167,6 +1181,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 9,
       "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 7,
+      "repaired": 0,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
