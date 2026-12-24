@@ -4564,9 +4564,9 @@ The after text adds a new paragraph 3 requiring Member States that grant such na
 ### `02013R1308-20170801` → `02013R1308-20180101`
 
 - **Act** `eu:32013R1308` · **In force** 2018-01-01 · **Detected** 2026-09-04
-- **Touched** 25 provisions — 21 substantive · 0 date-only · 4 with no text · **7 disputed**
-- **Diff** 3 inserted · 22 modified · 0 deleted · 0 renumbered · 0 deferred · 225 unchanged
-- **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
+- **Touched** 25 provisions — 25 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Diff** 1 inserted · 21 modified · 3 deleted · 0 renumbered · 0 deferred · 221 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20170801` · `v2` = `02013R1308-20180101`
 
 ---
@@ -4860,11 +4860,13 @@ The cross-reference for the recognition of a producer organisation in paragraph 
 
 **MODIFIED · Art. 152 — Producer organisations** · applies from: unchanged
 
-*within* `AR 152 PA 1 ALN 1 PTA (b)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (i)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (ii)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (iii)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (iv)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (v)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (vi)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (vii)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (viii)`, `AR 152 PA 1a`, `AR 152 PA 1b`, `AR 152 PA 1c` · *amended by* `32017R2393`
+*within* `AR 152 PA 1 ALN 1 PTA (b)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (i)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (ii)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (iii)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (iv)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (v)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (vi)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (vii)`, `AR 152 PA 1 ALN 1 PTA (b) PTI (viii)`, `AR 152 PA 1a`, `AR 152 PA 1b`, `AR 152 PA 1c`, `AR 152 PA 3` · *amended by* `32017R2393`
 
-Point (b) of Article 152(1)(1) now requires producer organisations to be formed on the initiative of producers and to carry out at least one of eight listed joint activities, such as joint processing, distribution, packaging, quality control, equipment or storage use, waste management, input procurement, or other joint service activities pursuing the objectives in point (c), whereas the earlier version contained no such list of joint activities and moved directly to the objectives clause. [Art. 152, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_152) [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_152)
+The requirement that producer organisations be formed on the initiative of producers now also requires that they carry out at least one of eight listed joint activities, such as joint processing, distribution, packaging, labelling, quality control, use of equipment, waste management, or procurement, and the former point (b) listing the specific aims has been renumbered as point (c). [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_152)
 
-The objectives clause that previously sat at point (c) is renumbered without change of content, and three entirely new paragraphs, 1a, 1b and 1c, are added covering a derogation allowing recognised producer organisations to plan production and negotiate supply contracts on behalf of members under listed conditions, extending the term producer organisations to certain associations, and empowering national competition authorities and the Commission to require modification or discontinuation of such activities in specified circumstances. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_152)
+New paragraphs 1a, 1b and 1c have been added, covering a derogation allowing recognised producer organisations to plan production, optimise costs, and negotiate supply contracts on behalf of members under specified conditions, extending references to producer organisations to cover certain associations of producer organisations, and empowering national competition authorities or the Commission to require modification, discontinuation or non-occurrence of such activities in certain circumstances. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_152)
+
+The former paragraph 3, which required Member States to recognise producer organisations in the milk and milk products sector under a derogation from paragraph 1, no longer appears in the text shown. [Art. 152, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_152)
 
 *before* (`02013R1308-20170801`)
 
@@ -4902,7 +4904,7 @@ The objectives clause that previously sat at point (c) is renumbered without cha
 > (ii) concentration of supply and the placing on the market of the products produced by its members, including through direct marketing;
 > (iii) optimising production costs and returns on investments in response to environmental and animal welfare standards, and stabilising producer prices;
 > (iv) carrying out research and developing initiatives on sustainable production methods, innovative practices, economic competitiveness and market developments;
-> (v) promoting, and providin […truncated by emendrix: 5353 characters omitted…]
+> (v) promoting, and providin […truncated by emendrix: 4773 characters omitted…]
 
 **MODIFIED · Art. 154 — Recognition of producer organisations** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -4943,13 +4945,13 @@ Paragraph 3 was reworded so that instead of allowing non-conforming organisation
 
 **MODIFIED · Art. 157 — Interbranch organisations** · applies from: unchanged
 
-*within* `AR 157 PA 1 ALN 1 PTA (c) PTI (xiv)`, `AR 157 PA 1 ALN 1 PTA (c) PTI (xv)`, `AR 157 PA 1 ALN 1 PTA (c) PTI (xvi)`, `AR 157 PA 1a`, `AR 157 PA 3 ALN 1 PTA (c) PTI (xi)`, `AR 157 PA 3 ALN 1 PTA (c) PTI (xii)`, `AR 157 PA 3 ALN 1 PTA (c) PTI (xiii)` · *amended by* `32017R2393`
+*within* `AR 157 PA 1 ALN 1 PTA (c) PTI (xiv)`, `AR 157 PA 1 ALN 1 PTA (c) PTI (xv)`, `AR 157 PA 1 ALN 1 PTA (c) PTI (xvi)`, `AR 157 PA 1a`, `AR 157 PA 3 ALN 1 PTA (c) PTI (x)`, `AR 157 PA 3 ALN 1 PTA (c) PTI (xi)`, `AR 157 PA 3 ALN 1 PTA (c) PTI (xii)`, `AR 157 PA 3 ALN 1 PTA (c) PTI (xiii)` · *amended by* `32017R2393`
 
-The list of objectives that an interbranch organisation may pursue under point (c) of paragraph 1 gains two new entries covering the establishment of standard value sharing clauses referred to in Article 172a and the implementation of measures to prevent and manage animal health, plant-protection and environmental risks. [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_157)
+Two new objectives were added to the list in paragraph 1(c): one on establishing standard value sharing clauses under Article 172a covering market bonuses and losses and the allocation of market price evolution among members, and another on implementing measures to prevent and manage animal health, plant-protection and environmental risks. [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_157)
 
-A new paragraph 1a is added allowing Member States, on request, to grant more than one recognition to an interbranch organisation active in several sectors, provided it meets the conditions of paragraph 1 and, where applicable, paragraph 3 for each sector concerned. [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_157)
+A new paragraph 1a was inserted allowing Member States to grant more than one recognition to an interbranch organisation active in several sectors under Article 1(2), provided it meets the paragraph 1 conditions, and where applicable the paragraph 3 conditions, for each sector concerned. [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_157)
 
-The milk and milk products derogation in paragraph 3(c) is likewise extended with two new activities, matching the same standard value sharing clauses and animal-health, plant-protection and environmental risk measures added to paragraph 1. [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_157) [Art. 157, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_157)
+The same two additional activities, on standard value sharing clauses and on preventing and managing animal health, plant-protection and environmental risks, were likewise added to the list of milk and milk products sector activities in paragraph 3(1)(c). [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_157)
 
 *before* (`02013R1308-20170801`)
 
@@ -4977,7 +4979,7 @@ The milk and milk products derogation in paragraph 3(c) is likewise extended wit
 > (ii) forecasting of production potential, and recording public market prices;
 > (iii) helping to coordinate better the way the products are placed on the market, in particular by means of research and market studies;
 > (iv) exploring potential export markets;
-> (v) without prejudice to Articles 148 and 168, drawing up standard forms of contract, compatible with Union rules, for the sale of agricultural products to purchasers and/or the supply […truncated by emendrix: 6324 characters omitted…]
+> (v) without prejudice to Articles 148 and 168, drawing up standard forms of contract, compatible with Union rules, for the sale of agricultural products to purchasers and/or the supply […truncated by emendrix: 6320 characters omitted…]
 
 **MODIFIED · Art. 159 — Mandatory recognition** · applies from: unchanged
 
@@ -5081,35 +5083,87 @@ Paragraph 5 is reworded so the derogation now refers to paragraphs 1 and 1a and 
 > 1a. Where Member States do not make use of the possibilities provided for in paragraph 1 of this Article, a producer, a producer organisation or an association of producer organisations, in respect of agricultural products in a sector referred to in Article 1(2) other than the milk, milk products and sugar sector, may require that any delivery of its products to a processor or distributor be the subject of a written contract between the parties and/or be the subject of a written offer for a contract from the first purchasers, under the conditions laid down in paragraph 4 and in the first subparagraph of paragraph 6 of this Article.
 > If the first purchaser is a micro, small or medium-sized enterprise within the meaning of Recommendation 20 […truncated by emendrix: 4479 characters omitted…]
 
-**MODIFIED · Art. 169** · applies from: unknown
+**DELETED · Art. 169 — Contractual negotiations in the olive oil sector** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R2393`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The provision setting out rules for contractual negotiations by recognised producer organisations in the olive oil sector, including the conditions under which such negotiations could occur and the thresholds and notification requirements attached to them, no longer appears in the later version of the text. [Art. 169, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_169)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20170801`)
 
-**INSERTED · Art. 170** · applies from: unknown
+> Article 169
+> Contractual negotiations in the olive oil sector
+> 1. A producer organisation in the olive oil sector which is recognised under Article 152(1) and which pursues one or more of the objectives of concentrating supply, the placing on the market of the products produced by its members and optimising production costs, may negotiate on behalf of its members, in respect of part or all of the aggregate production of their members, contracts for the supply of olive oil.
+> A producer organisation fulfils the objectives mentioned in this paragraph provided that the pursuit of those objectives leads to the integration of activities and such integration is likely to generate significant efficiencies so that the activities of the producer organisation overall contribute to the fulfilment of the objectives of Article 39 TFEU.
+> This could be realised provided that:
+> (a) the producer organisation carries out at least one of the following activities:
+> (i) joint distribution, including joint selling platform or joint transportation;
+> (ii) joint packaging, labelling or promotion;
+> (iii) joint organising of quality control;
+> (iv) joint use of equipment or storage facilities;
+> (v) joint processing;
+> (vi) joint management of waste directly related to the production of olive oil;
+> (vii) joint procurement of inputs;
+> (b) these activities are significant in terms of volume of olive oil concerned and in terms of cost of the production and placing of the product on the market.
+> 2. The negotiations by the r […truncated by emendrix: 3170 characters omitted…]
+
+**DELETED · Art. 170 — Contractual negotiations in the beef and veal sector** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R2393`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The provision setting out rules for contractual negotiations by recognised producer organisations in the beef and veal sector, including the conditions, thresholds and notification obligations it described, no longer appears in the text. [Art. 170, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_170)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20170801`)
 
-**INSERTED · Art. 171** · applies from: unknown
+> Article 170
+> Contractual negotiations in the beef and veal sector
+> 1. A producer organisation in the beef and veal sector which is recognised under Article 152(1) and which pursues one or more of the objectives of concentrating supply, the placing on the market of the products produced by its members and optimising production costs may negotiate on behalf of its members, in respect of part or all of the aggregate production of their members, contracts for the supply of live cattle of genus Bos taurus for slaughter falling within CN codes ex01022921, ex01022941, ex01022951, ex01022961, or ex01022991:
+> (a) aged less than 12 months; and
+> (b) aged from 12 months and older.
+> A producer organisation fulfils the objectives mentioned in this paragraph provided that the pursuit of those objectives leads to the integration of activities and such integration is likely to generate significant efficiencies so that the activities of the producer organisation overall contribute to the fulfilment of the objectives of Article 39 TFEU.
+> This could be realised provided that:
+> (a) the producer organisation carries out at least one of the following activities:
+> (i) joint distribution, including joint selling platform or joint transportation;
+> (ii) joint promotion;
+> (iii) joint organising of quality control;
+> (iv) joint use of equipment or storage facilities;
+> (v) joint management of waste directly related to the production of live cattle;
+> (vi) joint procurement of inputs;
+> (b) these activities are significant […truncated by emendrix: 3645 characters omitted…]
+
+**DELETED · Art. 171 — Contractual negotiations for certain arable crops** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R2393`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The entire text of Article 171, covering contractual negotiations for certain arable crops by recognised producer organisations, no longer appears in the later version. [Art. 171, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_171)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+All of its provisions, including the list of covered products, the conditions for negotiation, the notification duties and the competition-authority derogation, are absent from the later text. [Art. 171, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_171)
+
+*before* (`02013R1308-20170801`)
+
+> Article 171
+> Contractual negotiations for certain arable crops
+> 1. A producer organisation which is recognised under Article 152(1) and which pursues one or more of the objectives of concentrating supply, the placing on the market of the products produced by its members and optimising production costs, may negotiate on behalf of its members, in respect of part or all of the aggregate production of their members, contracts for the supply of one or more of the following products not intended for sowing and in the case of barley not intended for malting:
+> (a) common wheat falling within CN code ex10019900;
+> (b) barley falling within CN code ex10039000;
+> (c) maize falling within CN code 10059000;
+> (d) rye falling within CN code 10029000;
+> (e) durum wheat falling within CN code 10011900;
+> (f) oats falling within CN code 10049000;
+> (g) triticale falling within CN code ex10086000;
+> (h) rapeseed falling within CN code ex1205;
+> (i) sunflower seed falling within CN code ex120600;
+> (j) soya beans falling within CN code 12019000;
+> (k) field beans falling within CN codes ex0708 and ex0713;
+> (l) field peas falling within CN codes ex0708 and ex0713.
+> A producer organisation fulfils the objectives mentioned in this paragraph provided that the pursuit of those objectives leads to the integration of activities and such integration is likely to generate significant efficiencies so that the activities of the producer organisation overall contribute to the fulfilment of the objectives of Article 39 TFEU.
+> This c […truncated by emendrix: 3954 characters omitted…]
 
 **INSERTED · Art. 172a — Value-sharing** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -5213,11 +5267,11 @@ Paragraph 2 adds new text allowing farmers, farmers' associations, associations 
 
 **MODIFIED · Art. 222 — Application of Article 101(1) TFEU** · applies from: unchanged
 
-*within* `AR 222 PA 1 ALN 1` · *amended by* `32017R2393`
+*within* `AR 222 PA 1 ALN 1`, `AR 222 PA 2` · *amended by* `32017R2393`
 
-The list of entities whose agreements and decisions may be exempted from Article 101(1) TFEU during periods of severe market imbalance now also includes farmers, farmers' associations, and associations of such associations, alongside the previously named recognised producer organisations and recognised interbranch organisations. [Art. 222, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_222) [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_222)
+Paragraph 1 now extends the categories of entities whose agreements and decisions may be exempted from Article 101(1) TFEU to include farmers, farmers' associations and associations of such associations, alongside recognised producer organisations, associations of recognised producer organisations and recognised interbranch organisations, where the earlier version named only recognised producer organisations, their associations and recognised interbranch organisations. [Art. 222, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_222) [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_222)
 
-The reference to associations of recognised producer organisations is also made explicit, where the earlier text referred only to producer organisations and their associations. [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_222)
+The former paragraph 2, which stated that paragraph 1 applies only if the Commission had already adopted certain measures, products had been bought in under public intervention, or aid for private storage had been granted, has been removed, and the paragraph previously numbered 3 is now the second paragraph of the article. [Art. 222, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_222) [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_222)
 
 *before* (`02013R1308-20170801`)
 
@@ -5248,19 +5302,40 @@ The reference to associations of recognised producer organisations is also made 
 > (f) joint purchasing of inputs necessary to combat the spread of pests and diseases in animals and plants in the Union or of inputs necessary to address the effects of natural disasters in the Union;
 > (g) temporary planning of production taking into account the specific nature of the production cycle.
 > The Commission shall specify in implementing acts the substantive and geographic scope of this derogation and, subject to paragraph 3, the period for which the derogation applies.
-> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 22 […truncated by emendrix: 643 characters omitted…]
+> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 22 […truncated by emendrix: 371 characters omitted…]
 
-**MODIFIED · Art. 232** · applies from: unknown
+**MODIFIED · Art. 232 — Entry into force and application** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*amended by* `32017R2393`
+*within* `AR 232 PA 2` · *dates* -2020-06-30 · *amended by* `32017R2393`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 2, which had listed a set of articles applying until 30 June 2020, has been removed entirely from the provision. [Art. 232, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_232) [Art. 232, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_232)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining text, covering paragraph 1 and the renumbered paragraph 3, is otherwise unchanged. [Art. 232, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_232) [Art. 232, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_232)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20170801`)
 
-**MODIFIED · Annex VII — ANNEX VII** · applies from: unchanged
+> Article 232
+> Entry into force and application
+> 1. This Regulation shall enter into force on the day of its publication in the Official Journal of the European Union.
+> It shall apply from 1 January 2014.
+> However:
+> (a) Article 181 shall apply from 1 October 2014;
+> (b) point II(3) of Part VII of Annex VII shall apply from 1 January 2016;
+> 2. Articles 148 to 151, Article 152(3), Article 156(2), Article 157(3), Articles 161 and 163, Article 173(2) and Article 174(2) shall apply until 30 June 2020.
+> 3. Articles 127 to 144 and Articles 192 and 193 shall apply until the end of the 2016/2017 marketing year for sugar on 30 September 2017.
+
+*after* (`02013R1308-20180101`)
+
+> Article 232
+> Entry into force and application
+> 1. This Regulation shall enter into force on the day of its publication in the Official Journal of the European Union.
+> It shall apply from 1 January 2014.
+> However:
+> (a) Article 181 shall apply from 1 October 2014;
+> (b) point II(3) of Part VII of Annex VII shall apply from 1 January 2016;
+> 3. Articles 127 to 144 and Articles 192 and 193 shall apply until the end of the 2016/2017 marketing year for sugar on 30 September 2017.
+
+**MODIFIED · Annex VII — DEFINITIONS, DESIGNATIONS AND SALES DESCRIPTION OF PRODUCTS REFERRED TO IN ARTICLE 78** · applies from: unchanged
 
 *within* `AN VII` · *amended by* `32017R2393`
 
@@ -5308,7 +5383,7 @@ Both texts provided are truncated before their end, so no comparison can be made
 > This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
 > R […truncated by emendrix: 51333 characters omitted…]
 
-**MODIFIED · Annex VIII — ANNEX VIII** · applies from: unchanged
+**MODIFIED · Annex VIII — OENOLOGICAL PRACTICES REFERRED TO IN ARTICLE 80** · applies from: unchanged
 
 *within* `AN VIII PO 3` · *amended by* `32017R2393`
 

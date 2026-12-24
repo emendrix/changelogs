@@ -406,19 +406,19 @@
       "in_force": [
         "2018-01-01"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32013R1308/changes/02013R1308-20180101.json",
-      "sha256": "b968cac34d8fb3af8b1efd72a89978c30b984b91a7b57af9c934b9afada42553",
+      "sha256": "6ac71848ef9d4722c92909525708f1bef3f8eb8844db6d97191161e30999801a",
       "diff_only": false,
       "counts": {
         "touched": 25,
-        "substantive": 21,
+        "substantive": 25,
         "date_only": 0,
-        "textless": 4,
-        "disputed": 7,
+        "textless": 0,
+        "disputed": 6,
         "quoted": 0,
-        "unexplained": 4
+        "unexplained": 0
       },
       "repairs": [
         {
@@ -428,15 +428,14 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
-      "metadata_only_units": [
-        "AR 169",
-        "AR 170",
-        "AR 171",
-        "AR 232"
-      ],
+      "evidence": true,
+      "metadata_only_units": [],
       "instruction_only_units": []
     },
     {
@@ -2556,7 +2555,8 @@
           "AR 152 PA 1 ALN 1 PTA (b) PTI (viii)",
           "AR 152 PA 1a",
           "AR 152 PA 1b",
-          "AR 152 PA 1c"
+          "AR 152 PA 1c",
+          "AR 152 PA 3"
         ],
         "occurrence": 1
       },
@@ -2812,6 +2812,7 @@
           "AR 157 PA 1 ALN 1 PTA (c) PTI (xv)",
           "AR 157 PA 1 ALN 1 PTA (c) PTI (xvi)",
           "AR 157 PA 1a",
+          "AR 157 PA 3 ALN 1 PTA (c) PTI (x)",
           "AR 157 PA 3 ALN 1 PTA (c) PTI (xi)",
           "AR 157 PA 3 ALN 1 PTA (c) PTI (xii)",
           "AR 157 PA 3 ALN 1 PTA (c) PTI (xiii)"
@@ -3292,22 +3293,22 @@
     "AR 169": [
       {
         "version": "02013R1308-20180101",
-        "change_type": "MODIFIED",
+        "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "dispute_reason": "kind_mismatch",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2018-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32017R2393"
         ],
@@ -3346,22 +3347,22 @@
     "AR 170": [
       {
         "version": "02013R1308-20180101",
-        "change_type": "INSERTED",
+        "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "instruction_silent",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2018-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32017R2393"
         ],
@@ -3372,22 +3373,22 @@
     "AR 171": [
       {
         "version": "02013R1308-20180101",
-        "change_type": "INSERTED",
+        "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "instruction_silent",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2018-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32017R2393"
         ],
@@ -4411,7 +4412,8 @@
           "32017R2393"
         ],
         "changed_within": [
-          "AR 222 PA 1 ALN 1"
+          "AR 222 PA 1 ALN 1",
+          "AR 222 PA 2"
         ],
         "occurrence": 1
       }
@@ -4794,24 +4796,28 @@
         "version": "02013R1308-20180101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2018-01-01",
         "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "dates_removed": [
+          "2020-06-30"
+        ],
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32017R2393"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 232 PA 2"
+        ],
         "occurrence": 1
       }
     ],
