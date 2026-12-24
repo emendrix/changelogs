@@ -157,9 +157,9 @@ This is a new Article 13a establishing rules for making information under this R
 ### `02009R1060-20150621` → `02009R1060-20190101`
 
 - **Act** `eu:32009R1060` · **In force** 2018-06-01, 2019-01-01 · **Detected** 2026-08-13
-- **Touched** 14 provisions — 8 substantive · 0 date-only · 6 with no text · **6 disputed**
-- **Diff** 1 inserted · 13 modified · 0 deleted · 0 renumbered · 0 deferred · 66 unchanged
-- **Gate** 0 sentences quoted verbatim · 6 changes shipped without an explanation
+- **Touched** 14 provisions — 12 substantive · 0 date-only · 2 with no text · **3 disputed**
+- **Diff** 0 inserted · 13 modified · 1 deleted · 0 renumbered · 0 deferred · 59 unchanged
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20150621` · `v2` = `02009R1060-20190101`
 
 ---
@@ -220,25 +220,61 @@ The cross-reference for that definition changes from Article 4(36) of Directive 
 > (f) rated entity means a legal person whose creditworthiness is explicitly or implicitly rated in the credit rating, whether or not it has solicited that credit rating and whether or not it has provided information for that credit rating;
 > (g) regulatory purposes means the use of credit ratings f […truncated by emendrix: 7872 characters omitted…]
 
-**MODIFIED · Art. 4** · applies from: unknown
+**MODIFIED · Art. 4 — Use of credit ratings** · applies from: unchanged
 
-*amended by* `32017R2402`
+*within* `AR 4 PA 3 ALN 1 PTA (b)` · *amended by* `32017R2402`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+In point (b) of Article 4(3), the list of articles excepted from the stringency comparison no longer includes Article 8b, leaving only Article 6a, 6b, 8a, 8c and 11a along with the specified points of Section B of Annex I. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#art_4)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02009R1060-20150621`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 4
+> Use of credit ratings
+> 1. Credit institutions, investment firms, insurance undertakings, reinsurance undertakings, institutions for occupational retirement provision, management companies, investment companies, alternative investment fund managers and central counterparties may use credit ratings for regulatory purposes only if they are issued by credit rating agencies established in the Union and registered in accordance with this Regulation.
+> Where a prospectus contains a reference to a credit rating or credit ratings, the issuer, offeror, or person asking for admission to trading on a regulated market shall ensure that the prospectus also includes clear and prominent information stating whether or not such credit ratings are issued by a credit rating agency established in the Union and registered under this Regulation.
+> 2. A credit rating agency established in the Union and registered in accordance with this Regulation shall be deemed to have issued a credit rating when the credit rating has been published on the credit rating agency’s website or by other means or distributed by subscription and presented and disclosed in accordance with the obligations of Article 10, clearly identifying that the credit rating is endorsed in accordance with paragraph 3 of this Article.
+> 3. A credit rating agency established in the Union and registered in accordance with this Regulation may endorse a credit rating issued in a third country only when credit rating activities resulting […truncated by emendrix: 3543 characters omitted…]
 
-**MODIFIED · Art. 5** · applies from: unknown
+*after* (`02009R1060-20190101`)
 
-*amended by* `32017R2402`
+> Article 4
+> Use of credit ratings
+> 1. Credit institutions, investment firms, insurance undertakings, reinsurance undertakings, institutions for occupational retirement provision, management companies, investment companies, alternative investment fund managers and central counterparties may use credit ratings for regulatory purposes only if they are issued by credit rating agencies established in the Union and registered in accordance with this Regulation.
+> Where a prospectus contains a reference to a credit rating or credit ratings, the issuer, offeror, or person asking for admission to trading on a regulated market shall ensure that the prospectus also includes clear and prominent information stating whether or not such credit ratings are issued by a credit rating agency established in the Union and registered under this Regulation.
+> 2. A credit rating agency established in the Union and registered in accordance with this Regulation shall be deemed to have issued a credit rating when the credit rating has been published on the credit rating agency’s website or by other means or distributed by subscription and presented and disclosed in accordance with the obligations of Article 10, clearly identifying that the credit rating is endorsed in accordance with paragraph 3 of this Article.
+> 3. A credit rating agency established in the Union and registered in accordance with this Regulation may endorse a credit rating issued in a third country only when credit rating activities resulting […truncated by emendrix: 3540 characters omitted…]
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+**MODIFIED · Art. 5 — Equivalence and certification based on equivalence** · applies from: unchanged
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*within* `AR 5 PA 6 ALN 1 PTA (b)` · *amended by* `32017R2402`
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+In Article 5(6), the list of exceptions to the equivalence rules for third-country legally binding requirements no longer includes Article 8b, while Article 6a, 6b, 8a, 8c and 11a remain listed as exceptions. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#art_5)
+
+*before* (`02009R1060-20150621`)
+
+> Article 5
+> Equivalence and certification based on equivalence
+> 1. The credit ratings that are related to entities established or financial instruments issued in third countries and that are issued by a credit rating agency established in a third country may be used in the Union under Article 4(1) without being endorsed in accordance with Article 4(3), provided that:
+> (a) the credit rating agency is authorised or registered in and is subject to supervision in that third country;
+> (b) the Commission has adopted an equivalence decision in accordance with paragraph 6 of this Article, recognising the legal and supervisory framework of that third country as equivalent to the requirements of this Regulation;
+> (c) the cooperation arrangements referred to in paragraph 7 of this Article are operational;
+> (d) the credit ratings issued by the credit rating agency and its credit rating activities are not of systemic importance to the financial stability or integrity of the financial markets of one or more Member States; and
+> (e) the credit rating agency is certified in accordance with paragraph 2 of this Article.
+> 2. The credit rating agency referred to in paragraph 1 may apply for certification. The application shall be submitted to ESMA in accordance with the relevant provisions of Article 15.
+> 3. ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out in points (a […truncated by emendrix: 3812 characters omitted…]
+
+*after* (`02009R1060-20190101`)
+
+> Article 5
+> Equivalence and certification based on equivalence
+> 1. The credit ratings that are related to entities established or financial instruments issued in third countries and that are issued by a credit rating agency established in a third country may be used in the Union under Article 4(1) without being endorsed in accordance with Article 4(3), provided that:
+> (a) the credit rating agency is authorised or registered in and is subject to supervision in that third country;
+> (b) the Commission has adopted an equivalence decision in accordance with paragraph 6 of this Article, recognising the legal and supervisory framework of that third country as equivalent to the requirements of this Regulation;
+> (c) the cooperation arrangements referred to in paragraph 7 of this Article are operational;
+> (d) the credit ratings issued by the credit rating agency and its credit rating activities are not of systemic importance to the financial stability or integrity of the financial markets of one or more Member States; and
+> (e) the credit rating agency is certified in accordance with paragraph 2 of this Article.
+> 2. The credit rating agency referred to in paragraph 1 may apply for certification. The application shall be submitted to ESMA in accordance with the relevant provisions of Article 15.
+> 3. ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out in points (a […truncated by emendrix: 3809 characters omitted…]
 
 **MODIFIED · Art. 6** · applies from: unknown
 
@@ -286,15 +322,26 @@ The only change is a terminology substitution in the first paragraph of Article 
 > 3. A credit rating agency shall use rating methodologies that are rigorous, systematic, continuous and subject to validation based on historical experience, including back-testing.
 > 4. Where a credit rating agency is using an existing credit rating prepared by another credit rating agency with respect to underlying assets or securitisation instruments, it shall not refuse to issue a credit rating of an entity or a financial instrument because a portion o […truncated by emendrix: 2955 characters omitted…]
 
-**INSERTED · Art. 8b** · applies from: unknown
+**DELETED · Art. 8b — Information on structured finance instruments** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R2402`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 8b, which required issuers, originators and sponsors of structured finance instruments to jointly publish information on credit quality, performance, structure, cash flows and collateral on an ESMA website, and which directed ESMA to develop related regulatory technical standards, has been removed entirely. [Art. 8b, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_8b)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02009R1060-20150621`)
+
+> Article 8b
+> Information on structured finance instruments
+> 1. The issuer, the originator and the sponsor of a structured finance instrument established in the Union shall, on the website set up by ESMA pursuant to paragraph 4, jointly publish information on the credit quality and performance of the underlying assets of the structured finance instrument, the structure of the securitisation transaction, the cash flows and any collateral supporting a securitisation exposure as well as any information that is necessary to conduct comprehensive and well-informed stress tests on the cash flows and collateral values supporting the underlying exposures.
+> 2. The obligation under paragraph 1 to publish information shall not extend to where such publication would breach national or Union law governing the protection of confidentiality of information sources or the processing of personal data.
+> 3. ESMA shall develop draft regulatory technical standards to specify:
+> (a) the information that the persons referred to in paragraph 1 must publish in order to comply with the obligation resulting from paragraph 1 in accordance with paragraph 2;
+> (b) the frequency with which the information referred to in point (a) is to be updated;
+> (c) the presentation of the information referred to in point (a) by means of a standardised disclosure template.
+> ESMA shall submit those draft regulatory technical standards to the Commission by 21 June 2014.
+> Power is delegated to the Commission to adopt the regulatory tech […truncated by emendrix: 285 characters omitted…]
 
 **MODIFIED · Art. 8c — Double credit rating of securitisation instruments** · applies from: unchanged
 
@@ -360,51 +407,63 @@ In paragraph 3, the term used for the type of instrument covered by the addition
 > The list of persons to whom credit ratings, rating outlooks and information relating thereto are communicated before being disclosed shall be limited to persons identified by each rated entity for that purpose.
 > 3. When a credit rating agency issues credit ratings for securitisation instruments […truncated by emendrix: 1160 characters omitted…]
 
-**MODIFIED · Art. 25a** · applies from: unknown
+**MODIFIED · Art. 25a — Sectoral competent authorities responsible for the supervision and enforcement of Article 4(1) and Articles 5a, 8c and 8d** · applies from: unchanged
 
-*amended by* `32017R2402`
+*within* `AR 25a`, `AR 25a ALN 1` · *amended by* `32017R2402`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+The heading and the operative sentence both drop the reference to Article 8b, leaving only Article 4(1) and Articles 5a, 8c and 8d named as the provisions subject to sectoral competent authority supervision and enforcement. [Art. 25a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_25a) [Art. 25a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#art_25a)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02009R1060-20150621`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 25a
+> Sectoral competent authorities responsible for the supervision and enforcement of Article 4(1) and Articles 5a, 8b, 8c and 8d
+> The sectoral competent authorities shall be responsible for the supervision and enforcement of Article 4(1) and Articles 5a, 8b, 8c and 8d in accordance with the relevant sectoral legislation.
+
+*after* (`02009R1060-20190101`)
+
+> Article 25a
+> Sectoral competent authorities responsible for the supervision and enforcement of Article 4(1) and Articles 5a,  8c and 8d
+> The sectoral competent authorities shall be responsible for the supervision and enforcement of Article 4(1) and Articles 5a,  8c and 8d in accordance with the relevant sectoral legislation.
 
 **MODIFIED · Art. 39 — Reports** · applies from: unchanged
 
 *within* `AR 39 PA 4 ALN 1` · *amended by* `32017R2402`
 
-In paragraph 4, the phrase describing the credit rating market the Commission must review was changed from referring to structured finance instruments to referring to securitisation instruments. [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#art_39)
-
-The rest of the provision, including all other paragraphs and reporting deadlines, remains the same in both versions. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#art_39)
+The only change is in paragraph 4, where the phrase describing the credit rating market being reviewed was changed from referring to structured finance instruments to referring to securitisation instruments. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#art_39)
 
 *before* (`02009R1060-20150621`)
 
 > Article 39
 > Reports
-> 1. By 7 December 2012, the Commission shall make an assessment of the application of this Regulation, including an assessment of the reliance on credit ratings in the Community, the impact on the level of concentration in the credit rating market, the cost and benefit of impacts of the Regulation and of the appropriateness of the remuneration of the credit rating agency by the rated entity (issuer-pays model), and submit a report thereon to the European Parliament and the Council.
-> 2. By 7 December 2010, the Commission shall, in the light of discussions with the competent authorities, assess the application of Title III of this Regulation, in particular of the cooperation of the competent authorities, the legal status of CESR and supervisory practices. The Commission shall present a report on those matters to the European Parliament and to the Council, accompanied, where appropriate, by proposals for a review of that Title.
-> That report shall include a reference to the Commission proposal of 12 November 2008 for a regulation on credit rating agencies and to the report of the Committee on Economic and Monetary Affairs of the European Parliament of 23 March 2009 relating to that proposal.
-> 3. By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and of t […truncated by emendrix: 2690 characters omitted…]
+> 4. The Commission shall, after obtaining technical advice from ESMA, review the situation in the credit rating market for structured finance instruments, in particular the credit rating market for re-securitisations. Following that review, the Commission shall, by 1 July 2016, submit a report to the European Parliament and to the Council, accompanied by a legislative proposal if appropriate, assessing, in particular:
+> (a) the availability of sufficient choice in order to comply with the requirements set out in Articles 6b and 8c;
+> (b) whether it is appropriate to shorten or extend the maximum duration of the contractual relationship referred to in Article 6b(1) and the minimum period before the credit rating agency may re-enter into a contract with an issuer or a related third party for the issuing of credit ratings on re-securitisations referred to in Article 6b(3);
+> (c) whether it is appropriate to amend the exemption referred to in the second subparagraph of Article 6b(2).
+> 5. The Commission shall, after obtaining technical advice from ESMA, review the situation in the credit rating market. Following that review, the Commission shall, by 1 January 2016, submit a report to the European Parliament and to the Council, accompanied by a legislative proposal if appropriate, assessing, in particular:
+> (a) whether there is a need to extend the scope of the obligations referred to in Article 8b to include any other financial credit products;
+> (b) whether the requiremen […truncated by emendrix: 1104 characters omitted…]
 
 *after* (`02009R1060-20190101`)
 
 > Article 39
 > Reports
-> 1. By 7 December 2012, the Commission shall make an assessment of the application of this Regulation, including an assessment of the reliance on credit ratings in the Community, the impact on the level of concentration in the credit rating market, the cost and benefit of impacts of the Regulation and of the appropriateness of the remuneration of the credit rating agency by the rated entity (issuer-pays model), and submit a report thereon to the European Parliament and the Council.
-> 2. By 7 December 2010, the Commission shall, in the light of discussions with the competent authorities, assess the application of Title III of this Regulation, in particular of the cooperation of the competent authorities, the legal status of CESR and supervisory practices. The Commission shall present a report on those matters to the European Parliament and to the Council, accompanied, where appropriate, by proposals for a review of that Title.
-> That report shall include a reference to the Commission proposal of 12 November 2008 for a regulation on credit rating agencies and to the report of the Committee on Economic and Monetary Affairs of the European Parliament of 23 March 2009 relating to that proposal.
-> 3. By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and of t […truncated by emendrix: 2686 characters omitted…]
+> 4. The Commission shall, after obtaining technical advice from ESMA, review the situation in the credit rating market for securitisation instruments, in particular the credit rating market for re-securitisations. Following that review, the Commission shall, by 1 July 2016, submit a report to the European Parliament and to the Council, accompanied by a legislative proposal if appropriate, assessing, in particular:
+> (a) the availability of sufficient choice in order to comply with the requirements set out in Articles 6b and 8c;
+> (b) whether it is appropriate to shorten or extend the maximum duration of the contractual relationship referred to in Article 6b(1) and the minimum period before the credit rating agency may re-enter into a contract with an issuer or a related third party for the issuing of credit ratings on re-securitisations referred to in Article 6b(3);
+> (c) whether it is appropriate to amend the exemption referred to in the second subparagraph of Article 6b(2).
+> 5. The Commission shall, after obtaining technical advice from ESMA, review the situation in the credit rating market. Following that review, the Commission shall, by 1 January 2016, submit a report to the European Parliament and to the Council, accompanied by a legislative proposal if appropriate, assessing, in particular:
+> (a) whether there is a need to extend the scope of the obligations referred to in Article 8b to include any other financial credit products;
+> (b) whether the requirements r […truncated by emendrix: 1100 characters omitted…]
 
 **MODIFIED · Annex I — INDEPENDENCE AND AVOIDANCE OF CONFLICTS OF INTEREST** · applies from: unchanged
 
 *within* `AN I SCT A SCT 2`, `AN I SCT B SCT 5`, `AN I SCT D` · *amended by* `32017R2402`, `32013R0462`
 
-In Section A point 2, the reference to credit ratings and markets in structured finance instruments was replaced with a reference to securitisation instruments. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#anx_I)
+In Section A point 2, references to credit ratings and markets involving structured finance instruments were replaced with references to securitisation instruments. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#anx_I)
 
-In Section B point 5, the reference to the design of structured finance instruments was replaced with a reference to securitisation instruments. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#anx_I)
+In Section B point 5, the restriction on proposals or recommendations regarding the design of instruments was changed from structured finance instruments to securitisation instruments. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#anx_I)
 
-In Section D, Part II's heading and points 1 and 2 now refer to securitisation instruments and rating a securitisation instrument, rather than structured finance instruments and rating a structured finance instrument, while points 3 and 4 of that Part still refer to structured finance instruments and structured finance products. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#anx_I)
+In Section D, Part II, the heading and both numbered points were changed from referring to structured finance instruments to referring to securitisation instruments. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#anx_I)
 
 *before* (`02009R1060-20150621`)
 
@@ -419,7 +478,7 @@ In Section D, Part II's heading and points 1 and 2 now refer to securitisation i
 > 2. A credit rating agency shall be organised in a way that ensures that its business interest does not impair the independence or accuracy of the credit rating activities.
 > The senior management of a credit rating agency shall be of good repute and sufficiently skilled and experienced, and shall ensure the sound and prudent management of the credit rating agency.
 > At least one third, but no less than two, of the members of the administrative or supervisory board of a credit rating agency shall be independent members who are not involved in credit rating activities.
-> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 34444 characters omitted…]
+> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 33664 characters omitted…]
 
 *after* (`02009R1060-20190101`)
 
@@ -434,9 +493,9 @@ In Section D, Part II's heading and points 1 and 2 now refer to securitisation i
 > 2. A credit rating agency shall be organised in a way that ensures that its business interest does not impair the independence or accuracy of the credit rating activities.
 > The senior management of a credit rating agency shall be of good repute and sufficiently skilled and experienced, and shall ensure the sound and prudent management of the credit rating agency.
 > At least one third, but no less than two, of the members of the administrative or supervisory board of a credit rating agency shall be independent members who are not involved in credit rating activities.
-> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 34420 characters omitted…]
+> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 33640 characters omitted…]
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — List of infringements referred to in Article 24(1) and Article 36a(1)** · applies from: unchanged
 
 *within* `AN III`, `AN III PO 8`, `AN III PO 24`, `AN III PO 45` · *amended by* `32017R2402`
 
