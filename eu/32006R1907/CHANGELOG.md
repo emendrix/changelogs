@@ -2429,7 +2429,7 @@ Because the difference lies beyond the truncation marker, the specific wording t
 
 - **Act** `eu:32006R1907` · **In force** 2017-03-02 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 156 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20170102` · `v2` = `02006R1907-20170302`
 
@@ -2477,11 +2477,11 @@ A minor wording change also adds a colon after the phrase introducing the condit
 
 Table entries: 1 added, 0 amended, 0 removed: Entry 67
 
-The list of directives and regulations cited at the start of Annex XVII gains three additional entries in the later version: Regulation (EU) No 167/2013 on agricultural and forestry vehicles, Directive 2006/42/EC on machinery, and Regulation (EC) No 216/2008 on civil aviation. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
+The AFTER text adds three new reference instruments to the introductory list of legal citations at the start of the Annex: Regulation (EU) No 167/2013 on agricultural and forestry vehicles, Directive 2006/42/EC on machinery, and Regulation (EC) No 216/2008 on civil aviation. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
 
-The earlier version's reference list ends after the industrial emissions directive and does not include these three additional legal acts. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170102#anx_XVII)
+The main body of the entries that is visible in both texts, covering entries 1 through 31 and their conditions, remains the same between the BEFORE and AFTER versions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170102#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
 
-Because the supplied texts were truncated before the body of the restriction entries could be fully compared, only this addition to the introductory citation list can be described with certainty. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170102#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
+Both texts are cut off before reaching the end of entry 31, so any further differences beyond that point cannot be described. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170102#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
 
 *before* (`02006R1907-20170102`)
 
@@ -2506,7 +2506,7 @@ Because the supplied texts were truncated before the body of the restriction ent
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
 > Column 1
-> Designation of the substance, of the group of substances or of the […truncated by emendrix: 555677 characters omitted…]
+> Designation of the substance, of the group of substances or of the […truncated by emendrix: 502638 characters omitted…]
 
 *after* (`02006R1907-20170302`)
 
@@ -2530,7 +2530,7 @@ Because the supplied texts were truncated before the body of the restriction ent
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 558323 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 505284 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20170302 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20170102 -->
