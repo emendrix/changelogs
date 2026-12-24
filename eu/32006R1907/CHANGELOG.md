@@ -3348,7 +3348,7 @@ Table entries: 7 added, 0 amended, 0 removed: Index No 031-001-00-4, Index No 05
 
 - **Act** `eu:32006R1907` · **In force** 2014-08-22 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 156 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20140410` · `v2` = `02006R1907-20140822`
 
