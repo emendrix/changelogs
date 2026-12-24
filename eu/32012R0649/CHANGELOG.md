@@ -1160,24 +1160,24 @@ The Part 3 list of chemicals subject to the PIC procedure now also includes entr
 ### `32012R0649` → `02012R0649-20141201`
 
 - **Act** `eu:32012R0649` · **In force** 2014-03-01 · **Detected** 2026-09-04
-- **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 2 provisions — 1 substantive · 0 date-only · 1 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `32012R0649` · `v2` = `02012R0649-20141201`
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — LIST OF CHEMICALS** · applies from: unchanged
 
 *within* `AN I` · *amended by* `32014R1078`, `32019R1701`
 
-Table entries: 22 added, 4 amended, 5 removed: "(PFOS)", "(X = OH, Metal salt (O-M+), halide, amide, and other derivatives including polymers)", "Azinphos-methyl", "Azocyclotin", "Bitertanol", "C8F17SO2X", "Chlorate", "Cinidon-ethyl", "Cyclanilide", "Cyfluthrin" and 21 more
+Table entries: 22 added, 4 amended, 6 removed: "(PFOS)", "(X = OH, Metal salt (O-M+), halide, amide, and other derivatives including polymers)", "Azinphos-methyl", "Azocyclotin", "Bitertanol", "C8F17SO2X", "Chlorate", "Cinidon-ethyl", "Cyclanilide", "Cyfluthrin" and 22 more
 
-Part 1 of the Annex gains a number of new chemical entries, including Azocyclotin, Bitertanol, Cinidon-ethyl, Cyclanilide, Cyhexatin, Didecyldimethylammonium chloride, Ethoxysulfuron, Oxadiargyl, Rotenone and Warfarin, alongside expanded CAS/Einecs/CN code listings for Chlorate and a revised entry for perfluorooctane sulfonates and related substances. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I)
+Part 1 of the list gains a number of new chemical entries not present before, including Azocyclotin, Bitertanol, Chlordimeform-adjacent Chlorate CAS updates, Cinidon-ethyl, Cyclanilide, Cyhexatin, Didecyldimethylammonium chloride, Ethoxysulfuron, Oxadiargyl, Rotenone and Warfarin, and the entry for Perfluorooctane sulfonates is expanded with additional CAS, Einecs and CN code references. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I)
 
-Part 2 similarly adds corresponding new entries for the same chemicals such as Azocyclotin, Bitertanol, Cinidon-ethyl, Cyclanilide, Cyhexatin, Ethoxysulfuron, Oxadiargyl and Rotenone, and replaces the prior perfluorooctane sulfonates entry with a differently described entry for perfluorooctane sulfonate derivatives and related substances with new CAS numbers and CN codes. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0649#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I)
+Part 2 is similarly expanded with corresponding new chemical entries such as Azocyclotin, Bitertanol, Cinidon-ethyl, Cyclanilide, Cyhexatin, Ethoxysulfuron, Oxadiargyl and Rotenone, and the Perfluorooctane sulfonates entry is replaced by a broader description covering Perfluorooctane sulfonate derivatives and related sulfonic acid, sulfonates, sulfonamides and sulfonyls with new CAS numbers and codes. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I)
 
-Part 3 adds a new entry for Azinphos-methyl with its CAS number and HS codes, and replaces the earlier entry structure for perfluorooctane sulfonates and related compounds with a longer list of chemical names, CAS numbers and HS codes under a differently worded heading. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0649#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I)
+Part 3 adds a new entry for Azinphos-methyl and replaces the earlier Perfluorooctane sulfonates line with a longer list naming Perfluorooctane sulfonic acid, Perfluorooctane sulfonates, Perfluorooctane sulfonamides and Perfluorooctane sulfonyls together with an expanded set of CAS numbers and HS codes under the Industrial category. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0649#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I)
 
 *before* (`32012R0649`)
 
@@ -1209,7 +1209,7 @@ Part 3 adds a new entry for Azinphos-methyl with its CAS number and HS codes, an
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
 > This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 23801 characters omitted…]
+> Except motor fuels subject to […truncated by emendrix: 23754 characters omitted…]
 
 **MODIFIED · Annex V** · applies from: unknown
 
@@ -1217,7 +1217,7 @@ Part 3 adds a new entry for Azinphos-methyl with its CAS number and HS codes, an
 
 **DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships as `disputed`.*
+*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
 *No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02012R0649-20141201 -->

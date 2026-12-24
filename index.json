@@ -232,7 +232,7 @@
       "key": "32012R0649",
       "title": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance",
       "index": "eu/32012R0649/index.json",
-      "index_sha256": "b0b233c3cd6aa1b5aaa96f1ec71a7bcdb3bf5b1f6b49f71a29b06e014bcfe40e",
+      "index_sha256": "c95416d39644452ab2c11f7e39cc6344e11cefffabfe3e0ccd46db1cd5a0c783",
       "events": 9,
       "changes": 16,
       "provisions": 2,
@@ -240,7 +240,7 @@
       "newest_version": "02012R0649-20261001",
       "newest_in_force": "2026-10-01",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-17"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
