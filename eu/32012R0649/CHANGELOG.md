@@ -201,13 +201,13 @@ Part 2 of the Annex, covering mercury and mercury-added products, remains identi
 
 *within* `AN I` · *amended by* `32024R3199`
 
-Table entries: 83 added, 4 amended, 0 removed: "1,2-benzenedicarboxylic acid, di-C6-10-alkyl esters or mixed decyl and hexyl and octyl diesters", "1,2-Benzenedicarboxylic acid, dihexyl ester, branched and linear", "Abamectin", "Acrolein", "Asulam-sodium", "Bendiocarb", "Benfluralin", "Benthiavalicarb", "Calcium phosphide", "Chloridazon" and 77 more
+Table entries: 83 added, 4 amended, 1 removed: "1,2-benzenedicarboxylic acid, di-C6-10-alkyl esters or mixed decyl and hexyl and octyl diesters", "1,2-Benzenedicarboxylic acid, dihexyl ester, branched and linear", "Abamectin", "Acrolein", "Asulam-sodium", "Bendiocarb", "Benfluralin", "Benthiavalicarb", "Calcium phosphide", "Chloridazon" and 78 more
 
-The AFTER text adds numerous new chemical entries across Part 1 and Part 2 of Annex I, including substances such as 1,2-Benzenedicarboxylic acid, dihexyl ester and its di-C6-10-alkyl mixed ester variant, Abamectin, Acrolein, Asulam-sodium, Bendiocarb, Benfluralin, Benthiavalicarb, Calcium phosphide, Chloridazon, Chlorsulfuron, Clofentezine, d-Allethrin, Difenacoum, Dihexyl phthalate, Dimethomorph, Dimoxystrobin, Fenpropimorph, Flusilazole, Fuberidazole, Ioxynil, Ipconazole, Mepanipyrim, Methylene dithiocyanate, Metiram, Molinate, Oxadiazon, Oxamyl, Penflufen, Profenofos, Quinoclamine, Silver copper zeolite, Silver sodium hydrogen zirconium phosphate, Silver zeolite, S-metolachlor, Sodium perborate/perboric acid sodium salt, Sodium peroxometaborate, Spirotetramat, Tralkoxydim, Triadimenol and Triflusulfuron-methyl, each with their CAS, EC/CN or category and use-limitation codes. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
+The chemical lists in Parts 1 and 2 of the Annex have been expanded with numerous additional entries, including substances such as Abamectin, Acrolein, Asulam-sodium, Bendiocarb, Benfluralin, Benthiavalicarb, Calcium phosphide, Chloridazon, Chlorsulfuron, Clofentezine, d-Allethrin, Difenacoum, Dihexyl phthalate, Dimethomorph, Dimoxystrobin, Fenpropimorph, Flusilazole, Fuberidazole, Ioxynil, Ipconazole, Mepanipyrim, Methylene dithiocyanate, Metiram, Molinate, Oxadiazon, Oxamyl, Penflufen, Profenofos, Quinoclamine, Silver copper zeolite, Silver sodium hydrogen zirconium phosphate, Silver zeolite, S-metolachlor, Sodium perborate, Sodium peroxometaborate, Spirotetramat, Tralkoxydim, Triadimenol and Triflusulfuron-methyl, each with their CAS, EC and CN code details and subcategory/use-limitation codes. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
 
-In the BEFORE text these substances are absent from both Part 1 and Part 2, and the earlier entry for Warfarin in Part 2 lacks the use-limitation code that the AFTER text adds to it. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20231101#anx_I)
+Several existing entries also have added companion substances listed alongside them, such as the addition of 1,2-Benzenedicarboxylic acid dihexyl ester and the di-C6-10-alkyl ester mixture following the existing phthalate ester entries, and the Use limitation code for Warfarin in Part 1 and Zineb in Part 1 has been changed. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20231101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
 
-The Part 3 list of chemicals subject to the PIC procedure is shown truncated in the AFTER text, so no comparison of that part can be described beyond what is visible. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
+Part 3 in the earlier text listed Mercury compounds and Toxaphene among the chemicals subject to the PIC procedure, but the later text as shown is truncated before reaching these entries, so no comparison can be made for the remainder of Part 3. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20231101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
 
 *before* (`02012R0649-20231101`)
 
@@ -223,7 +223,7 @@ The Part 3 list of chemicals subject to the PIC procedure is shown truncated in 
 > Use limitation: sr — severe restriction, b — ban (for the subcategory or subcategories concerned) according to Union legislation.
 > An ex before a code implies that chemicals other than those referred to in the column Chemical may also fall under that subheading.
 > This entry does not affect the existing entry for 1,3-Dichloropropene (cis) (CAS No 10061-01-5).
-> Except motor fuels subject to Directive […truncated by emendrix: 37743 characters omitted…]
+> Except motor fuels subject to Directive […truncated by emendrix: 37545 characters omitted…]
 
 *after* (`02012R0649-20250301`)
 
@@ -239,9 +239,9 @@ The Part 3 list of chemicals subject to the PIC procedure is shown truncated in 
 > Use limitation: sr — severe restriction, b — ban (for the subcategory or subcategories concerned) according to Union legislation.
 > An ex before a code implies that chemicals other than those referred to in the column Chemical may also fall under that subheading.
 > This entry does not affect the existing entry for 1,3-Dichloropropene (cis) (CAS No 10061-01-5).
-> Except motor fuels subject to Directive […truncated by emendrix: 42513 characters omitted…]
+> Except motor fuels subject to Directive […truncated by emendrix: 42270 characters omitted…]
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unchanged
+**MODIFIED · Annex V — Chemicals and articles subject to export ban** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32024R3199`
 
