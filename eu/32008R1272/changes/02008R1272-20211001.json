@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -83,7 +83,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32021R0797 R; 32020R0217 J; 32020R0217 R",
+            "detail": "32021R0797 R; 32020R0217 R; 32020R0217 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -2152,7 +2152,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32021R0797 R; 32020R0217 A; 32020R0217 J; 32020R0217 R; 32021R1962 R",
+            "detail": "32021R0797 R; 32020R0217 J; 32020R0217 A; 32020R0217 R; 32021R1962 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -2275,7 +2275,8 @@
           "AN VI"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -2288,6 +2289,17 @@
         "note": "11 annotations in (2021-05-10, 2021-10-01]",
         "claims": [
           {
+            "location": "AN II PRT 2 SCT 2.12",
+            "change_type": "MODIFIED",
+            "in_force": "2021-06-08",
+            "source": "32021R0797 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0797",
+              "display_name": null
+            }
+          },
+          {
             "location": "AN VI PRT 1 SCT 1.1.3.2 TXT",
             "change_type": "MODIFIED",
             "in_force": "2021-06-08",
@@ -2299,13 +2311,46 @@
             }
           },
           {
-            "location": "AN II PRT 2 SCT 2.12",
-            "change_type": "MODIFIED",
-            "in_force": "2021-06-08",
-            "source": "32021R0797 R",
+            "location": "AN VI PRT 3 TAB 3 TEXT",
+            "change_type": "INSERTED",
+            "in_force": "2021-10-01",
+            "source": "32020R0217 J",
             "amending_act": {
               "corpus": "eu",
-              "key": "32021R0797",
+              "key": "32020R0217",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN VI PRT 3 TAB 3 TEXT",
+            "change_type": "DELETED",
+            "in_force": "2021-10-01",
+            "source": "32020R0217 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32020R0217",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN II PRT 2 ALN 1",
+            "change_type": "MODIFIED",
+            "in_force": "2021-10-01",
+            "source": "32020R0217 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32020R0217",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN VI PRT 1 PO 1.1.3.1 TEXT",
+            "change_type": "INSERTED",
+            "in_force": "2021-10-01",
+            "source": "32020R0217 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32020R0217",
               "display_name": null
             }
           },
@@ -2321,18 +2366,7 @@
             }
           },
           {
-            "location": "AN VI PRT 3 TAB 3 TEXT",
-            "change_type": "INSERTED",
-            "in_force": "2021-10-01",
-            "source": "32020R0217 A",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32020R0217",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN VI PRT 3 TAB 3 TEXT",
+            "location": "AN VI PRT 1 PO 1.1.3.2 TEXT",
             "change_type": "INSERTED",
             "in_force": "2021-10-01",
             "source": "32020R0217 J",
@@ -2365,39 +2399,6 @@
             }
           },
           {
-            "location": "AN VI PRT 1 PO 1.1.3.2 TEXT",
-            "change_type": "INSERTED",
-            "in_force": "2021-10-01",
-            "source": "32020R0217 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32020R0217",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN II PRT 2 ALN 1",
-            "change_type": "MODIFIED",
-            "in_force": "2021-10-01",
-            "source": "32020R0217 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32020R0217",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN VI PRT 1 PO 1.1.3.1 TEXT",
-            "change_type": "INSERTED",
-            "in_force": "2021-10-01",
-            "source": "32020R0217 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32020R0217",
-              "display_name": null
-            }
-          },
-          {
             "location": "AN VI PRT 3 TAB 3 COL 7 TXT",
             "change_type": "MODIFIED",
             "in_force": "2021-10-01",
@@ -2408,14 +2409,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "the window folds in 3 amending acts: 32021R0797, 32020R0217, 32021R1962",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -2428,12 +2431,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -2509,6 +2514,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 3,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

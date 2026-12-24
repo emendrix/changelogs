@@ -545,9 +545,9 @@
         "2021-10-01"
       ],
       "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "schema_version": "1.4",
       "path": "eu/32008R1272/changes/02008R1272-20211001.json",
-      "sha256": "d6cfed68d342b9cc803cb014bb0b1ba89025bdca3242a350e42e99019121fd9b",
+      "sha256": "b4f59c52477ac90ae2254907e2528b2bbfbdb17677410d79cfbd31023b1e9c64",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -569,6 +569,10 @@
         },
         {
           "kind": "evidence",
+          "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
           "repaired_on": "2026-12-24"
         }
       ],
