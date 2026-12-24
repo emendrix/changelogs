@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -14,28 +14,28 @@
   ],
   "diff_only": false,
   "summary": {
-    "inserted": 0,
-    "modified": 2,
+    "inserted": 1,
+    "modified": 0,
     "deleted": 0,
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 1,
     "unchanged_units": 48,
-    "disputed": 2
+    "disputed": 0
   },
   "counts": {
     "touched": 1,
     "substantive": 1,
     "date_only": 0,
     "textless": 0,
-    "disputed": 2,
+    "disputed": 0,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
       "change": {
-        "change_type": "MODIFIED",
+        "change_type": "INSERTED",
         "provision": {
           "act": {
             "corpus": "eu",
@@ -46,74 +46,11 @@
           "location": "AR 15"
         },
         "heading": "Buy-in procedures",
-        "before": "Article 15\nBuy-in procedures\n1. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place which comply with all of the following requirements:\n(a) where a natural or legal person who sells shares is not able to deliver the shares for settlement within four business days after the day on which settlement is due, procedures are automatically triggered for the buy-in of the shares to ensure delivery for settlement;\n(b) where the buy-in of the shares for delivery is not possible, an amount is paid to the buyer based on the value of the shares to be delivered at the delivery date plus an amount for losses incurred by the buyer as a result of the settlement failure; and\n(c) the natural or legal person who fails to settle reimburses all amounts paid pursuant to points (a) and (b).\n2. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place, which ensure that where a natural or legal person who sells shares fails to deliver the shares for settlement by the date on which settlement is due, such person must make daily payments for each day that the failure continues.\nThe daily payments shall be sufficiently high to act as a deterrent to natural or legal persons failing to settle.",
-        "after": "Article 15\nBuy-in procedures\n1. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place which comply with all of the following requirements:\n(a) where a natural or legal person who sells shares is not able to deliver the shares for settlement within four business days after the day on which settlement is due, procedures are automatically triggered for the buy-in of the shares to ensure delivery for settlement;\n(b) where the buy-in of the shares for delivery is not possible, an amount is paid to the buyer based on the value of the shares to be delivered at the delivery date plus an amount for losses incurred by the buyer as a result of the settlement failure; and\n(c) the natural or legal person who fails to settle reimburses all amounts paid pursuant to points (a) and (b).\n2. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place, which ensure that where a natural or legal person who sells shares fails to deliver the shares for settlement by the date on which settlement is due, such person must make daily payments for each day that the failure continues.\nThe daily payments shall be sufficiently high to act as a deterrent to natural or legal persons failing to settle.",
-        "previous_location": null,
-        "changed_within": [],
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32023R2845",
-            "display_name": null
-          }
-        ],
-        "dates_removed": [],
-        "dates_added": [],
-        "in_force": "2024-01-16",
-        "applies_from": {
-          "kind": "unchanged"
-        },
-        "signals": {
-          "structural_diff": {
-            "status": "observed",
-            "detail": "structural_diff",
-            "change_types": [
-              "MODIFIED"
-            ]
-          },
-          "corpus_metadata": {
-            "status": "observed",
-            "detail": "32023R2845 J",
-            "change_types": [
-              "INSERTED"
-            ]
-          },
-          "instruction_parse": {
-            "status": "unavailable",
-            "detail": "32023R2845, 0.988 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed, nothing claimed in this window, so this signal has no reading of it",
-            "change_types": []
-          }
-        },
-        "disputed": true,
-        "dispute_reason": "kind_mismatch"
-      },
-      "outcome": "unexplained",
-      "sentences": [],
-      "applicability_note": null,
-      "unexplained": "the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested",
-      "unexplained_kind": ""
-    },
-    {
-      "change": {
-        "change_type": "MODIFIED",
-        "provision": {
-          "act": {
-            "corpus": "eu",
-            "key": "32012R0236",
-            "display_name": "Regulation (EU) No 236/2012 of the European Parliament and of the Council of 14 March 2012 on short selling and certain aspects of credit default swaps  Text with EEA relevance"
-          },
-          "version": "02012R0236-20240116",
-          "location": "AR 15"
-        },
-        "heading": "Buy-in procedures",
-        "before": "Article 15\nBuy-in procedures\n1. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place which comply with all of the following requirements:\n(a) where a natural or legal person who sells shares is not able to deliver the shares for settlement within four business days after the day on which settlement is due, procedures are automatically triggered for the buy-in of the shares to ensure delivery for settlement;\n(b) where the buy-in of the shares for delivery is not possible, an amount is paid to the buyer based on the value of the shares to be delivered at the delivery date plus an amount for losses incurred by the buyer as a result of the settlement failure; and\n(c) the natural or legal person who fails to settle reimburses all amounts paid pursuant to points (a) and (b).\n2. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place, which ensure that where a natural or legal person who sells shares fails to deliver the shares for settlement by the date on which settlement is due, such person must make daily payments for each day that the failure continues.\nThe daily payments shall be sufficiently high to act as a deterrent to natural or legal persons failing to settle.",
+        "before": null,
         "after": "Article 15\nBuy-in procedures\nA central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place which comply with all of the following requirements:\n(a) where a natural or legal person who sells shares is not able to deliver the shares for settlement within four business days of the day on which settlement is due, procedures are automatically triggered for the buy-in of the shares to ensure delivery for settlement;\n(b) where the buy-in of the shares for delivery is not possible, an amount is paid to the buyer based on the value of the shares to be delivered at the delivery date plus an amount for losses incurred by the buyer as a result of the settlement failure;\n(c) the natural or legal person who fails to settle reimburses all amounts paid pursuant to points (a) and (b).",
         "previous_location": null,
-        "changed_within": [
-          "AR 15 ALN 1",
-          "AR 15 PA 1",
-          "AR 15 PA 2"
-        ],
+        "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -125,14 +62,15 @@
         "dates_added": [],
         "in_force": "2024-01-16",
         "applies_from": {
-          "kind": "unchanged"
+          "kind": "unknown",
+          "reason": "an inserted provision states its own application date only in prose"
         },
         "signals": {
           "structural_diff": {
             "status": "observed",
             "detail": "structural_diff",
             "change_types": [
-              "MODIFIED"
+              "INSERTED"
             ]
           },
           "corpus_metadata": {
@@ -148,60 +86,15 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The provision no longer contains a separate numbered paragraph 2 requiring daily payments from a person who fails to deliver shares by settlement date, nor the following sentence requiring those payments to be sufficiently high to act as a deterrent.",
+          "text": "Article 15 is a new provision requiring central counterparties in a Member State that provide clearing services for shares to have procedures in place covering automatic buy-in triggers when a seller fails to deliver shares within four business days, payment to the buyer when a buy-in is not possible, and reimbursement by the defaulting party of amounts so paid.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0236",
-                  "display_name": "Regulation (EU) No 236/2012 of the European Parliament and of the Council of 14 March 2012 on short selling and certain aspects of credit default swaps  Text with EEA relevance"
-                },
-                "version": "02012R0236-20240109",
-                "location": "AR 15"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0236-20240109#art_15",
-              "label": "Art. 15, 02012R0236-20240109"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0236",
-                  "display_name": "Regulation (EU) No 236/2012 of the European Parliament and of the Council of 14 March 2012 on short selling and certain aspects of credit default swaps  Text with EEA relevance"
-                },
-                "version": "02012R0236-20240116",
-                "location": "AR 15"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0236-20240116#art_15",
-              "label": "Art. 15, 02012R0236-20240116"
-            }
-          ]
-        },
-        {
-          "text": "The remaining text, previously labeled as paragraph 1, is no longer numbered and instead runs as the sole introductory statement before points (a) to (c), with the phrase \"within four business days after the day\" changed to \"within four business days of the day\".",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0236",
-                  "display_name": "Regulation (EU) No 236/2012 of the European Parliament and of the Council of 14 March 2012 on short selling and certain aspects of credit default swaps  Text with EEA relevance"
-                },
-                "version": "02012R0236-20240109",
-                "location": "AR 15"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0236-20240109#art_15",
-              "label": "Art. 15, 02012R0236-20240109"
-            },
             {
               "ref": {
                 "act": {
@@ -280,57 +173,10 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 2
+        "kind_mismatches": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 15",
-        "reason": "signals disagree on the kind of change",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 15",
-        "reason": "signals disagree on the kind of change",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
     "instruction_only_units": []
   },
@@ -408,7 +254,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 2595,
+        "output_tokens": 177,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 15",
+      "occurrence": 0,
+      "digest": "sha256:4f5910c7bd159f12ef10ffa6bea6a7c711db22f819ecfd548ca42558232a39a3"
+    }
+  ]
 }
