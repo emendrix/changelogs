@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -25,8 +25,9 @@
   },
   "counts": {
     "touched": 2,
-    "substantive": 2,
+    "substantive": 0,
     "date_only": 0,
+    "textless": 2,
     "disputed": 2,
     "quoted": 0,
     "unexplained": 2
@@ -49,6 +50,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -87,12 +89,14 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "textless_metadata_only"
       },
       "outcome": "unexplained",
       "sentences": [],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships as `disputed`"
+      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
+      "unexplained_kind": "nothing_to_explain"
     },
     {
       "change": {
@@ -111,6 +115,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -144,12 +149,14 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "textless_metadata_only"
       },
       "outcome": "unexplained",
       "sentences": [],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships as `disputed`"
+      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
+      "unexplained_kind": "nothing_to_explain"
     }
   ],
   "corroboration": {
@@ -166,7 +173,8 @@
         "available": true,
         "units": [],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -179,7 +187,7 @@
         "claims": [
           {
             "location": "AN II COL B TXT",
-            "change_type": "INSERTED",
+            "change_type": "DELETED",
             "in_force": "2021-01-01",
             "source": "32020R0128 A",
             "amending_act": {
@@ -190,7 +198,7 @@
           },
           {
             "location": "AN II COL A TXT",
-            "change_type": "INSERTED",
+            "change_type": "DELETED",
             "in_force": "2021-01-01",
             "source": "32020R0128 A",
             "amending_act": {
@@ -201,7 +209,7 @@
           },
           {
             "location": "AN IV TXT",
-            "change_type": "INSERTED",
+            "change_type": "DELETED",
             "in_force": "2021-01-01",
             "source": "32018R0148 A",
             "amending_act": {
@@ -212,7 +220,7 @@
           },
           {
             "location": "AN II TXT",
-            "change_type": "INSERTED",
+            "change_type": "DELETED",
             "in_force": "2021-01-01",
             "source": "32018R0148 A",
             "amending_act": {
@@ -221,14 +229,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "the window folds in 2 amending acts: 32020R0128, 32018R0148",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -241,7 +251,8 @@
         "precision": 1.0,
         "recall": 0.0,
         "f1": 0.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -285,7 +296,9 @@
     "metadata_only_units": [
       "AN II",
       "AN IV"
-    ]
+    ],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -296,6 +309,9 @@
     "synthetic": 0,
     "truncated": 0,
     "no_evidence": 0,
+    "model_failed": 0,
+    "nothing_to_explain": 0,
+    "provider_unavailable": 0,
     "usage": {
       "input_tokens": 0,
       "output_tokens": 0,
@@ -315,5 +331,22 @@
     "citations_rejected": 0,
     "notes_dropped": 0,
     "coordinates_unsupported": 0
-  }
+  },
+  "repairs": [
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    }
+  ],
+  "evidence": []
 }
