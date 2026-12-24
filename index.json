@@ -757,15 +757,15 @@
       "key": "32019R1020",
       "title": "Regulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance of products and amending Directive 2004/42/EC and Regulations (EC) No 765/2008 and (EU) No 305/2011 (Text with EEA relevance.)",
       "index": "eu/32019R1020/index.json",
-      "index_sha256": "d0269af8c132299cff92ac7451bc96cec16be4e3550758e74bf9d93850a45a9c",
+      "index_sha256": "b7c5f452a6f6921caabc1050bf2bcf3f3c490033bde62f9360e0822c306e019c",
       "events": 3,
       "changes": 6,
       "provisions": 3,
-      "disputed": 1,
+      "disputed": 0,
       "newest_version": "02019R1020-20260812",
       "newest_in_force": "2026-08-12",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-09-05"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",

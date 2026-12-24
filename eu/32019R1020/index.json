@@ -12,30 +12,32 @@
       "in_force": [
         "2026-08-12"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32019R1020/changes/02019R1020-20260812.json",
-      "sha256": "1725be78557b1fddc78f4a56e73b8281cf86e596b699b57f201bf5fa377fc396",
+      "sha256": "5000d24139637105471d21bca321a43c20e9414e34254c3e75fb7440126aa04f",
       "diff_only": false,
       "counts": {
         "touched": 2,
-        "substantive": 1,
+        "substantive": 2,
         "date_only": 0,
-        "textless": 1,
-        "disputed": 1,
+        "textless": 0,
+        "disputed": 0,
         "quoted": 0,
-        "unexplained": 1
+        "unexplained": 0
       },
       "repairs": [
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
-      "metadata_only_units": [
-        "AN II"
-      ],
+      "evidence": true,
+      "metadata_only_units": [],
       "instruction_only_units": []
     },
     {
@@ -199,24 +201,28 @@
         "version": "02019R1020-20260812",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2026-08-12",
         "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "dates_removed": [
+          "1994-12-20"
+        ],
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32025R0040"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AN II PO 8"
+        ],
         "occurrence": 1
       }
     ],
