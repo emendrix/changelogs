@@ -2284,7 +2284,7 @@ Table entries: 6 added, 1 amended, 0 removed: Entry 62, Index No 031-001-00-4, I
 
 - **Act** `eu:32006R1907` · **In force** 2017-07-04 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 156 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20170302` · `v2` = `02006R1907-20170704`
 
@@ -2370,9 +2370,9 @@ The after text also adds twelve new entries (numbers 32 to 43) covering addition
 
 Table entries: 1 added, 0 amended, 0 removed: Entry 68
 
-Both versions of Annex XVII shown here are truncated at the same point, and the visible portions of the text through the entries for creosote-related substances appear identical between the two dates. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170704#anx_XVII)
+The visible text of the two versions of Annex XVII is identical in all the portions shown, with the only detectable change being a larger amount of truncated content following the point where both texts are cut off. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170704#anx_XVII)
 
-Because the difference lies beyond the truncation marker, the specific wording that changed cannot be identified from the material provided. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170704#anx_XVII)
+Because the difference lies beyond the truncation marker in both texts, no specific wording change within the visible entries can be described. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170704#anx_XVII)
 
 *before* (`02006R1907-20170302`)
 
@@ -2396,7 +2396,7 @@ Because the difference lies beyond the truncation marker, the specific wording t
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 558323 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 505284 characters omitted…]
 
 *after* (`02006R1907-20170704`)
 
@@ -2420,7 +2420,7 @@ Because the difference lies beyond the truncation marker, the specific wording t
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 561591 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 508552 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20170704 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20170302 -->
