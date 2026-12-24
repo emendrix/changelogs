@@ -4487,13 +4487,13 @@ The two texts are identical in substance, with the only visible difference being
 
 *within* `AN VI SCT 1 SCT 1.1 SCT 1.1.1 SCT 1.1.1.4`, `AN VI SCT 3` · *amended by* `32018R0669`, `32018R1480`, `32020R0217`
 
-Table entries: 0 added, 1306 amended (496 only in spacing, dash forms or accents), 1 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-010-00-9, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 005-017-00-7, Index No 005-017-01-4, Index No 005-018-00-2, Index No 005-019-01-5 and 1297 more
+Table entries: 2 added, 1059 amended (650 only in spacing, dash forms or accents), 1 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-010-00-9, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 005-017-00-7, Index No 005-017-01-4, Index No 005-018-00-2, Index No 005-019-01-5 and 1052 more
 
-The heading of section 1.1.1.4 was renamed from 'International Chemical Identification' to 'Chemical name', though the body text of that section remains the same. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
+The heading of section 1.1.1.4 was changed from 'International Chemical Identification' to 'Chemical name', with the explanatory text beneath it left unchanged. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
 
-In the Table 3 header, the column previously labelled 'International Chemical Identification' is now labelled 'Chemical name', and the column previously labelled 'Specific Conc. Limits, M-factors and ATE' is now labelled 'Specific Conc. Limits, M-factors', dropping the reference to Acute Toxicity Estimates (ATE). [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
+In the Table 3 header of Part 3, the column previously labelled 'International Chemical Identification' is now labelled 'Chemical name', and the column previously labelled 'Specific Conc. Limits, M-factors and ATE' is now labelled 'Specific Conc. Limits, M-factors' only. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
 
-The visible portion of the entries table otherwise continues with the same substances and codes, and both versions are truncated before any further differences can be observed. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
+Both versions are truncated before the full list of substance entries in Table 3 ends, so any further differences within the table entries themselves cannot be described from the text shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
 
 *before* (`02008R1272-20190726`)
 
@@ -4506,7 +4506,7 @@ The visible portion of the entries table otherwise continues with the same subst
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1997798 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1066683 characters omitted…]
 
 *after* (`02008R1272-20191201`)
 
@@ -4519,7 +4519,7 @@ The visible portion of the entries table otherwise continues with the same subst
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1995660 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1066425 characters omitted…]
 
 **MODIFIED · Annex VII — Translation table from classification under Directive 67/548/EEC to classification under this Regulation** · applies from: unchanged
 
@@ -4527,9 +4527,7 @@ The visible portion of the entries table otherwise continues with the same subst
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The only visible difference is in Note 4, where the phrase describing the unborn child gained a stray character, rendering it as "unborn childñ" instead of "unborn child". [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VII)
-
-No other wording, table entries, or structure in section 1 of Annex VII changed between the two versions. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VII)
+The only visible change in Note 4 is the insertion of a stray character, "ñ", immediately after the word "child" in the phrase about damaging the unborn child. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VII)
 
 *before* (`02008R1272-20190726`)
 
@@ -4545,7 +4543,7 @@ No other wording, table entries, or structure in section 1 of Annex VII changed 
 > Note 2
 > Going back to original data may not result in a possibility to distinguish between Category 1B or 1C, since the exposure period has normally been up to 4 hours according to Regulation (EC) No 440/2008. In these cases, Category 1 shall be assigned. However, when data are derived from tests following a sequential approach as foreseen in the Regulation (EC) No 440/2008, further sub-categorisation into Category 1B or Category 1C shall be considered.
 > Note 3
-> The route of exposure could be added to the hazard statement if it is conclusiv […truncated by emendrix: 4481 characters omitted…]
+> The route of exposure could be added to the hazard statement if it is conclusiv […truncated by emendrix: 4471 characters omitted…]
 
 *after* (`02008R1272-20191201`)
 
@@ -4561,7 +4559,7 @@ No other wording, table entries, or structure in section 1 of Annex VII changed 
 > Note 2
 > Going back to original data may not result in a possibility to distinguish between Category 1B or 1C, since the exposure period has normally been up to 4 hours according to Regulation (EC) No 440/2008. In these cases, Category 1 shall be assigned. However, when data are derived from tests following a sequential approach as foreseen in the Regulation (EC) No 440/2008, further sub-categorisation into Category 1B or Category 1C shall be considered.
 > Note 3
-> The route of exposure could be added to the hazard statement if it is conclusiv […truncated by emendrix: 4482 characters omitted…]
+> The route of exposure could be added to the hazard statement if it is conclusiv […truncated by emendrix: 4472 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20191201 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20190726 -->
