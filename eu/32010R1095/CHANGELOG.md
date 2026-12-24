@@ -524,9 +524,9 @@ The rest of Article 40, including the existing sentence on Directive 97/9/EC rep
 ### `02010R1095-20140523` → `02010R1095-20200101`
 
 - **Act** `eu:32010R1095` · **In force** 2020-01-01 · **Detected** 2026-08-13
-- **Touched** 68 provisions — 64 substantive · 0 date-only · 4 with no text · **8 disputed**
-- **Diff** 12 inserted · 56 modified · 0 deleted · 0 renumbered · 0 deferred · 30 unchanged
-- **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
+- **Touched** 68 provisions — 68 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Diff** 12 inserted · 54 modified · 2 deleted · 0 renumbered · 0 deferred · 26 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1095-20140523` · `v2` = `02010R1095-20200101`
 
 ---
@@ -683,13 +683,13 @@ The earlier version contained only the single sentence naming Paris as the seat,
 
 **MODIFIED · Art. 8 — Tasks and powers of the Authority** · applies from: unchanged
 
-*within* `AR 8 PA 1 ALN 1 PTA (a)`, `AR 8 PA 1 ALN 1 PTA (aa)`, `AR 8 PA 1 ALN 1 PTA (b)`, `AR 8 PA 1 ALN 1 PTA (e)`, `AR 8 PA 1 ALN 1 PTA (f)`, `AR 8 PA 1 ALN 1 PTA (g)`, `AR 8 PA 1 ALN 1 PTA (h)`, `AR 8 PA 1 ALN 1 PTA (ia)`, `AR 8 PA 1 ALN 1 PTA (ka)`, `AR 8 PA 1a`, `AR 8 PA 2 ALN 1 PTA (ca)`, `AR 8 PA 2 ALN 1 PTA (da)`, `AR 8 PA 2 ALN 1 PTA (g)`, `AR 8 PA 2 ALN 1 PTA (ga)`, `AR 8 PA 2 ALN 1 PTA (gb)`, `AR 8 PA 3` · *amended by* `32019R2175`
+*within* `AR 8 PA 1 ALN 1 PTA (a)`, `AR 8 PA 1 ALN 1 PTA (aa)`, `AR 8 PA 1 ALN 1 PTA (b)`, `AR 8 PA 1 ALN 1 PTA (e)`, `AR 8 PA 1 ALN 1 PTA (f)`, `AR 8 PA 1 ALN 1 PTA (g)`, `AR 8 PA 1 ALN 1 PTA (h)`, `AR 8 PA 1 ALN 1 PTA (ia)`, `AR 8 PA 1 ALN 1 PTA (ka)`, `AR 8 PA 1 ALN 1 PTA (l)`, `AR 8 PA 1a`, `AR 8 PA 2 ALN 1 PTA (ca)`, `AR 8 PA 2 ALN 1 PTA (da)`, `AR 8 PA 2 ALN 1 PTA (g)`, `AR 8 PA 2 ALN 1 PTA (ga)`, `AR 8 PA 2 ALN 1 PTA (gb)`, `AR 8 PA 3` · *amended by* `32019R2175`
 
-Paragraph 1 gains new tasks, including maintaining a Union supervisory handbook, contributing to a common Union financial data strategy, and publishing an overview of technical standards, guidelines, recommendations and questions and answers, while existing points such as (a), (b), (e), (f), (g) and (h) are reworded, for example to add references to innovation, sustainability, cross-border consumer and investor protection, and supervisory independence. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_8)
+Paragraph 1 adds several new tasks, including maintaining a Union supervisory handbook, contributing to a common Union financial data strategy, publishing overviews of standards, guidelines and recommendations, and fostering supervisory independence, while also rewording existing tasks such as peer reviews, market monitoring, market analyses and investor/consumer protection. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_8)
 
-A new paragraph 1a is inserted requiring the Authority, when carrying out its tasks, to use its full powers, take account of different types, business models and sizes of financial market participants, and consider technological innovation and environmental, social and governance factors. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_8)
+A new paragraph 1a is inserted requiring the Authority to use its full powers, take account of financial market participants' types, business models and sizes, and consider technological innovation and environmental, social and governance factors when carrying out its tasks. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_8)
 
-Paragraph 2 adds new powers such as issuing recommendations under Article 29a, issuing warnings under Article 9(3), issuing answers to questions under Article 16b, and taking action under Article 9a, and paragraph 3 is rewritten to require acting within the legislative framework with due regard to proportionality and better regulation, including describing how public consultations under Articles 10, 15, 16 and 16a are to be conducted and how stakeholder input is to be published, none of which appeared in the earlier version. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_8)
+Paragraph 2 gains new powers referencing issuing recommendations under Article 29a, warnings under Article 9(3), answers under Article 16b, and action under Article 9a, and a new paragraph 3 is added describing how the Authority exercises its powers and conducts public consultations, none of which appear in the earlier version. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_8)
 
 *before* (`02010R1095-20140523`)
 
@@ -711,17 +711,17 @@ Paragraph 2 adds new powers such as issuing recommendations under Article 29a, i
 > (aa) to develop and maintain an up-to-date Union supervisory handbook on the supervision of financial market participants in the Union which is to set out best practices and high-quality methodologies and processes and takes into account, inter alia, changing business practices and business models and the size of financial market participants and of markets;
 > (b) to contribute to the consistent application of legally binding Union acts, in particular by contributing to a common supervisory culture, ensuring consistent, efficient and effective application of the legislative acts referred to in Article 1(2), preventing regulatory arbitrage, fostering and monitoring supervisory independence, mediating and settling disagreements between competent authorities, ensuring effective and consistent supervision of financial market participants, ensuring a coherent functioning of colleges of supervisors and taking actions, inter alia, in emergency situations;
 > (c) to stimulate and facilitate the delegation of tasks and responsibilities among competent authorities;
-> (d) to cooperat […truncated by emendrix: 5454 characters omitted…]
+> (d) to cooperat […truncated by emendrix: 5328 characters omitted…]
 
 **MODIFIED · Art. 9 — Tasks related to consumer protection and financial activities** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 9 PA 1 ALN 1 PTA (a)`, `AR 9 PA 1 ALN 1 PTA (aa)`, `AR 9 PA 1 ALN 1 PTA (ab)`, `AR 9 PA 1 ALN 1 PTA (d)`, `AR 9 PA 1 ALN 1 PTA (e)`, `AR 9 PA 1 ALN 1 PTA (f)`, `AR 9 PA 2 ALN 1`, `AR 9 PA 4 ALN 1`, `AR 9 PA 5 ALN 1`, `AR 9 PA 5 ALN 2`, `AR 9 PA 5 ALN 3`, `AR 9 PA 5 ALN 4` · *dates* +2016-04-27 · *amended by* `32019R2175`
+*within* `AR 9 PA 1 ALN 1 PTA (a)`, `AR 9 PA 1 ALN 1 PTA (aa)`, `AR 9 PA 1 ALN 1 PTA (ab)`, `AR 9 PA 1 ALN 1 PTA (c)`, `AR 9 PA 1 ALN 1 PTA (d)`, `AR 9 PA 1 ALN 1 PTA (e)`, `AR 9 PA 1 ALN 1 PTA (f)`, `AR 9 PA 2 ALN 1`, `AR 9 PA 4 ALN 1`, `AR 9 PA 5 ALN 1`, `AR 9 PA 5 ALN 2`, `AR 9 PA 5 ALN 3`, `AR 9 PA 5 ALN 4` · *dates* +2016-04-27 · *amended by* `32019R2175`
 
-Paragraph 1 gains new points on retail cost and charge trends, thematic market conduct reviews, retail risk indicators, a level-playing-field goal, and coordination of mystery shopping, alongside the existing points on consumer trends, financial literacy, training standards and disclosure rules. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_9)
+Paragraph 1 adds new tasks covering thematic reviews of market conduct, retail risk indicators, contributing to a level playing field for consumers, and coordinating mystery shopping activities, alongside an expanded description of the consumer trends task. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_9)
 
-Paragraph 4 renames the committee to cover consumer protection as well as financial innovation, widens its membership to consumer-protection authorities, adds a cooperation duty with the European Data Protection Board and a possible role for national data protection authorities as observers, and paragraph 2 adds effectiveness of supervisory practices to the convergence goal. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_9)
+Paragraph 2 now refers to promoting convergence and effectiveness of regulatory and supervisory practices rather than just convergence of regulatory practice. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_9)
 
-Paragraph 5 extends the temporary-prohibition power to marketing, distribution or sale of products or instruments causing significant financial damage to customers or consumers, changes the review interval from three months with automatic expiry to six months with possible annual renewal after two renewals based on impact analysis, and adds the competent authorities alongside the Commission as recipients of information on prohibiting or restricting a financial activity or practice. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_9)
+Paragraph 4 renames the committee to cover consumer protection and financial innovation, widens its membership to authorities responsible for consumer protection, and adds provisions on cooperation with the European Data Protection Board and on inviting national data protection authorities as observers, while paragraph 5 extends the temporary prohibition power to marketing, distribution or sale of products causing significant financial damage, changes the review interval from three months to six months with a new renewal mechanism, and adds the competent authorities as a body to be informed by the Authority. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_9)
 
 *before* (`02010R1095-20140523`)
 
@@ -746,12 +746,12 @@ Paragraph 5 extends the temporary-prohibition power to marketing, distribution o
 > (aa) undertaking in-depth thematic reviews of market conduct, building a common understanding of markets practices in order to identify potential problems and analyse their impact;
 > (ab) developing retail risk indicators for the timely identification of potential causes of consumer and investor harm;
 > (b) reviewing and coordinating financial literacy and education initiatives by the competent authorities;
-> (c) developing training standards for the industry; and
+> (c) developing training standards for the industry;
 > (d) contributing to the development of common disclosure rules;
 > (e) contributing to a level playing field in the internal market where consumers and other users of financial services have fair access to financial services and products; and
 > (f) coordinating mystery shopping activities of competent authorities, if applicable.
 > 2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the safety and soundness of markets, and convergence and effectiveness of regulatory and supervisory practices.
-> 3. The Authority may also iss […truncated by emendrix: 2762 characters omitted…]
+> 3. The Authority may also issue w […truncated by emendrix: 2758 characters omitted…]
 
 **INSERTED · Art. 9a — No action letters** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -776,11 +776,11 @@ The new provision describes procedures for the Authority to notify competent aut
 
 *within* `AR 10 PA 1 ALN 1`, `AR 10 PA 2 ALN 1`, `AR 10 PA 3 ALN 1`, `AR 10 PA 4 ALN 1` · *amended by* `32019R2175`
 
-Paragraph 1 now describes the Authority submitting draft regulatory technical standards to the Commission for adoption rather than endorsement, adds a requirement that the Authority forward those drafts to the European Parliament and Council for information at the same time, and requires the Commission to inform the European Parliament and Council if adoption cannot occur within the three-month period, while the consultation threshold changes from consultations being disproportionate to being highly disproportionate. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_10)
+Paragraph 1 now describes the Authority submitting draft regulatory technical standards to the Commission for adoption rather than endorsement, with simultaneous forwarding to the European Parliament and Council, and the Commission's three-month decision duty includes a new requirement to inform Parliament and the Council if adoption cannot occur within that period, while the Commission's rejection letter must also be copied to Parliament and the Council. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_10)
 
-Paragraph 2 adds a requirement that the Authority inform the European Parliament, the Council and the Commission in due time if it will not meet a new time limit for submitting a draft. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_10)
+Paragraph 2 adds a duty for the Authority to inform the European Parliament, the Council and the Commission in due time if it will not meet a new time limit set after an initial missed deadline. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_10)
 
-Paragraph 3 changes the wording from requesting the opinion or advice of the Stakeholder Group to requesting its advice, and paragraph 4 adds a requirement that the words regulatory technical standard appear in the title of the regulations or decisions adopting them. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_10)
+Paragraph 4 adds a requirement that the words regulatory technical standard appear in the title of the regulations or decisions adopting such standards, a specification absent from the earlier text. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_10)
 
 *before* (`02010R1095-20140523`)
 
@@ -799,17 +799,32 @@ Paragraph 3 changes the wording from requesting the opinion or advice of the Sta
 > 1. Where the European Parliament and the Council delegate power to the Commission to adopt regulatory technical standards by means of delegated acts pursuant to Article 290 TFEU in order to ensure consistent harmonisation in the areas specifically set out in the legislative acts referred to in Article 1(2) of this Regulation, the Authority may develop draft regulatory technical standards. The Authority shall submit its draft regulatory technical standards to the Commission for adoption. At the same time, the Authority shall forward those draft regulatory technical standards for information to the European Parliament and to the Council.
 > Regulatory technical standards shall be technical, shall not imply strategic decisions or policy choices and their content shall be delimited by the legislative acts on which they are based.
 > Before submitting them to the Commission, the Authority shall conduct open public consultations on draft regulatory technical standards and shall analyse the potential related costs and benefits, unless such consultations and analyses are highly disproportionate in relation to the scope and impact of the draft regulatory technical standards concerned or in relation to the particular urgency of the matter. The Authority shall also request the advice of the Securities and Markets Stakeholder Group referred to in Article 37.
-> Where the Authority submits a draft regulatory technical standard, the Commission shall immedia […truncated by emendrix: 4361 characters omitted…]
+> Within three months of receipt of a draft regulatory technical standard, the Commission shall d […truncated by emendrix: 4206 characters omitted…]
 
-**MODIFIED · Art. 13** · applies from: unknown
+**MODIFIED · Art. 13 — Objections to regulatory technical standards** · applies from: unchanged
 
-*amended by* `32019R2175`
+*within* `AR 13 PA 1 ALN 2` · *amended by* `32019R2175`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+The second paragraph of Article 13(1), which set a shorter one-month objection period (extendable by up to two further months) for cases where the Commission adopts a regulatory technical standard identical to the draft submitted by the Authority, has been removed, leaving only the three-month objection period extendable by three months. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_13)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02010R1095-20140523`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 13
+> Objections to regulatory technical standards
+> 1. The European Parliament or the Council may object to a regulatory technical standard within a period of three months from the date of notification of the regulatory technical standard adopted by the Commission. At the initiative of the European Parliament or the Council that period shall be extended by three months.
+> Where the Commission adopts a regulatory technical standard which is the same as the draft regulatory technical standard submitted by the Authority, the period during which the European Parliament and the Council may object shall be one month from the date of notification. At the initiative of the European Parliament or the Council that period shall be extended by one month. That extended period may be further extended by one month at initiative of the European Parliament or the Council.
+> 2. If, on the expiry of the period referred to in paragraph 1, neither the European Parliament nor the Council has objected to the regulatory technical standard, it shall be published in the Official Journal of the European Union and shall enter into force on the date stated therein.
+> The regulatory technical standard may be published in the Official Journal of the European Union and enter into force before the expiry of that period if the European Parliament and the Council have both informed the Commission of their intention not to raise objections.
+> 3. If either the European Parliament or the Council objects to a regulato […truncated by emendrix: 241 characters omitted…]
+
+*after* (`02010R1095-20200101`)
+
+> Article 13
+> Objections to regulatory technical standards
+> 1. The European Parliament or the Council may object to a regulatory technical standard within a period of three months from the date of notification of the regulatory technical standard adopted by the Commission. At the initiative of the European Parliament or the Council that period shall be extended by three months.
+> 2. If, on the expiry of the period referred to in paragraph 1, neither the European Parliament nor the Council has objected to the regulatory technical standard, it shall be published in the Official Journal of the European Union and shall enter into force on the date stated therein.
+> The regulatory technical standard may be published in the Official Journal of the European Union and enter into force before the expiry of that period if the European Parliament and the Council have both informed the Commission of their intention not to raise objections.
+> 3. If either the European Parliament or the Council objects to a regulatory technical standard within the period referred to in paragraph 1, it shall not enter into force. In accordance with Article 296 TFEU, the institution which objects shall state the reasons for objecting to the regulatory technical standard.
 
 **MODIFIED · Art. 15 — Implementing technical standards** · applies from: unchanged
 
@@ -1092,25 +1107,36 @@ The provision also adds a reference to potential environmental-related systemic 
 > 1. The Authority shall, in consultation with the ESRB, develop criteria for the identification and measurement of systemic risk and an adequate stress-testing regime which includes an evaluation of the potential for systemic risk posed by, or to, financial market participants to increase in situations of stress, including potential environmental-related systemic risk. The financial market participants that may pose a systemic risk shall be subject to strengthened supervision, and where necessary, the recovery and resolution procedures referred to in Article 25.
 > 2. The Authority shall take fully into account the relevant international approaches when developing the criteria for the identification and measurement of systemic risk posed by financial market participants, including those established by the Financial Stability Board, the International Monetary Fund and the Bank for International Settlements.
 
-**MODIFIED · Art. 27** · applies from: unknown
+**MODIFIED · Art. 27 — European system of resolution and funding arrangements** · applies from: unchanged
 
-*amended by* `32019R2175`
+*within* `AR 27 PA 2 ALN 1` · *amended by* `32019R2175`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+The sentence stating that the review of the Regulation under Article 81 would examine a possible enhancement of the Authority's role in crisis prevention, management and resolution has been removed from paragraph 2. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_27)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02010R1095-20140523`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 27
+> European system of resolution and funding arrangements
+> 1. In the areas of its competence, the Authority shall contribute to developing methods for the resolution of failing key financial market participants in ways which avoid contagion, allow them to be wound down in an orderly and timely manner, and, where applicable, including coherent and credible funding mechanisms as appropriate.
+> 2. The Authority shall contribute to the work on the level playing field issues and cumulative impacts of any systems of levies and contributions on financial institutions that may be introduced to ensure fair burden sharing and incentives to contain systemic risk as a part of a coherent and credible resolution framework.
+> The review of this Regulation provided for in Article 81 shall in particular examine the possible enhancement of the role of the Authority in a framework of crisis prevention, management and resolution.
+
+*after* (`02010R1095-20200101`)
+
+> Article 27
+> European system of resolution and funding arrangements
+> 1. In the areas of its competence, the Authority shall contribute to developing methods for the resolution of failing key financial market participants in ways which avoid contagion, allow them to be wound down in an orderly and timely manner, and, where applicable, including coherent and credible funding mechanisms as appropriate.
+> 2. The Authority shall contribute to the work on the level playing field issues and cumulative impacts of any systems of levies and contributions on financial institutions that may be introduced to ensure fair burden sharing and incentives to contain systemic risk as a part of a coherent and credible resolution framework.
 
 **MODIFIED · Art. 29 — Common supervisory culture** · applies from: unchanged
 
-*within* `AR 29 PA 1 ALN 1 PTA (aa)`, `AR 29 PA 1 ALN 1 PTA (ab)`, `AR 29 PA 1 ALN 1 PTA (b)`, `AR 29 PA 1 ALN 1 PTA (e)`, `AR 29 PA 1 ALN 1 PTA (f)`, `AR 29 PA 2 ALN 2`, `AR 29 PA 2 ALN 3` · *amended by* `32019R2175`
+*within* `AR 29 PA 1 ALN 1 PTA (aa)`, `AR 29 PA 1 ALN 1 PTA (ab)`, `AR 29 PA 1 ALN 1 PTA (b)`, `AR 29 PA 1 ALN 1 PTA (d)`, `AR 29 PA 1 ALN 1 PTA (e)`, `AR 29 PA 1 ALN 1 PTA (f)`, `AR 29 PA 2 ALN 2`, `AR 29 PA 2 ALN 3` · *amended by* `32019R2175`
 
-Two new activities were added to the list of tasks the Authority must carry out at a minimum: establishing Union strategic supervisory priorities and establishing coordination groups to promote supervisory convergence and identify best practices. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_29)
+The list of activities the Authority must carry out at a minimum gains two new points, establishing Union strategic supervisory priorities and establishing coordination groups to promote supervisory convergence and identify best practices, inserted before the existing point on exchanging information between competent authorities. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_29)
 
-The information-exchange duty now explicitly covers issues such as cyber security and cyber-attacks, the training-programme duty now explicitly includes technological innovation, and a new duty was added to put in place a monitoring system for material environmental, social and governance-related risks that takes into account the Paris Agreement. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_29) [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_29)
+The point on exchanging information between competent authorities now specifies that this covers all relevant issues including cyber security and cyber-attacks, and refers to confidentiality and data protection provisions in relevant Union legislative acts rather than relevant Union legislation. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_29) [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_29)
 
-Paragraph 2 gained new text requiring the Authority to develop and maintain a Union supervisory handbook and, where appropriate, to conduct open public consultations and cost-benefit analyses on its opinions, tools and instruments, and to seek advice from the Securities and Markets Stakeholder Group. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_29)
+The training-programmes point now mentions technological innovation, a new point is added on putting in place a monitoring system to assess material environmental, social and governance-related risks with reference to the Paris Agreement, and paragraph 2 gains new text requiring the Authority to develop and maintain a Union supervisory handbook and, where appropriate, to conduct public consultations and cost-benefit analysis and seek advice from the Securities and Markets Stakeholder Group. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_29)
 
 *before* (`02010R1095-20140523`)
 
@@ -1134,8 +1160,8 @@ Paragraph 2 gained new text requiring the Authority to develop and maintain a Un
 > (ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;
 > (b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;
 > (c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);
-> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and
-> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encou […truncated by emendrix: 1575 characters omitted…]
+> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
+> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouragi […truncated by emendrix: 1571 characters omitted…]
 
 **INSERTED · Art. 29a — Union strategic supervisory priorities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -1307,23 +1333,30 @@ New paragraphs 4, 5 and 6 are added covering cooperation with competent authorit
 > Where a third country, in accordance with a delegated act, which is in force, adopted by the Commission pursuant to Article 9 of Directive (EU) 2015/849, is on the list of jurisdictions which have strategic deficiencies in their national anti-money laundering and countering the financing of terrorism regimes that pose significant threats to the financial system of the Union, the Authority shall not conclude administrative arrangements with the regulatory and supervisory authorities of that third country. This shall not preclude other forms of cooperation between the Authority and the respective third-country authorities with a view to reduce threats to the financial system of the Union.
 > 2. The Authority shall assist the Commission in preparing equivalence decisions pertaining to regulatory and supervisory regimes in third countries following a specific request for advice from the Commission o […truncated by emendrix: 4052 characters omitted…]
 
-**MODIFIED · Art. 34** · applies from: unknown
+**DELETED · Art. 34 — Other tasks** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2175`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 34, titled "Other tasks," which allowed the Authority to issue opinions to the European Parliament, Council and Commission and to issue opinions on certain prudential assessments of mergers and acquisitions, no longer appears in the later version of the text. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_34)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02010R1095-20140523`)
+
+> Article 34
+> Other tasks
+> 1. The Authority may, upon a request from the European Parliament, the Council or the Commission, or on its own initiative, provide opinions to the European Parliament, the Council and the Commission on all issues related to its area of competence.
+> 2. With regard to prudential assessments of mergers and acquisitions falling within the scope of Directive 2004/39/EC, as amended by Directive 2007/44/EC, and which according to that Directive require consultation between competent authorities from two or more Member States, the Authority may, on application of one of the competent authorities concerned, issue and publish an opinion on a prudential assessment, except in relation to the criteria in Article 10b(e) of Directive 2004/39/EC. The opinion shall be issued promptly and in any event before the end of the assessment period in accordance with Directive 2004/39/EC, as amended by Directive 2007/44/EC. Article 35 shall apply to the areas in respect of which the Authority may issue an opinion.
 
 **MODIFIED · Art. 36 — Relationship with the ESRB** · applies from: unchanged
 
-*within* `AR 36 PA 4 ALN 1`, `AR 36 PA 4 ALN 2`, `AR 36 PA 4 ALN 3`, `AR 36 PA 5 ALN 1`, `AR 36 PA 5 ALN 2`, `AR 36 PA 5 ALN 3` · *amended by* `32019R2175`
+*within* `AR 36 PA 4 ALN 1`, `AR 36 PA 4 ALN 2`, `AR 36 PA 4 ALN 3`, `AR 36 PA 5 ALN 1`, `AR 36 PA 5 ALN 2`, `AR 36 PA 5 ALN 3`, `AR 36 PA 3`, `AR 36 PA 6` · *amended by* `32019R2175`
 
-Paragraph 4 changes the Authority's response to an ESRB warning or recommendation addressed to it from convening a Board of Supervisors meeting without delay to discussing the matter at the next Board of Supervisors meeting or earlier where appropriate, and it adds that if the Authority does not act, the ESRB is to inform the European Parliament and the Council, rather than the Authority explaining directly to the Council as before. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_36)
+Paragraph 3, which previously stated that the Authority shall ensure a proper follow-up to ESRB warnings and recommendations in accordance with paragraphs 4 and 5, has been removed, and paragraph 6 on taking utmost account of ESRB warnings and recommendations has also been removed. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_36)
 
-Paragraph 5 replaces the reference to a 'competent national supervisory authority' with 'competent authority' and rewrites how informing the Council and ESRB under the Regulation (EU) No 1092/2010 provisions is described, now referencing Article 17(1) and mentioning that the competent authority informs the European Parliament, Council, Commission and ESRB while taking due account of the Board of Supervisors' views. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_36)
+In paragraph 4, the requirement to convene a meeting of the Board of Supervisors without delay has been replaced by a requirement to discuss the warning or recommendation at the next Board of Supervisors meeting or earlier where appropriate, and the sentence on not acting on a recommendation now covers not acting on a warning or recommendation, removes the direct obligation to explain to the Council, and adds that the ESRB shall inform the European Parliament under Article 19(5) of Regulation (EU) No 1092/2010 and shall also inform the Council. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_36)
+
+In paragraph 5, the addressee is now described as a competent authority rather than a competent national supervisory authority, and the final sentence no longer refers to the competent authority informing the Council and the ESRB under Article 17 of Regulation (EU) No 1092/2010, instead referring to the competent authority informing the European Parliament, the Council, the Commission and the ESRB of actions taken in response to a recommendation, in accordance with Article 17(1) of that Regulation, while taking due account of the views of the Board of Supervisors. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_36)
 
 *before* (`02010R1095-20140523`)
 
@@ -1343,10 +1376,9 @@ Paragraph 5 replaces the reference to a 'competent national supervisory authorit
 > Relationship with the ESRB
 > 1. The Authority shall cooperate closely and on a regular basis with the ESRB.
 > 2. The Authority shall provide the ESRB with regular and timely information necessary for the achievement of its tasks. Any data necessary for the achievement of its tasks that are not in summary or aggregate form shall be provided, without delay, to the ESRB upon a reasoned request, as specified in Article 15 of Regulation (EU) No 1092/2010. The Authority, in cooperation with the ESRB, shall have in place adequate internal procedures for the transmission of confidential information, in particular information regarding individual financial market participants.
-> 3. The Authority shall, in accordance with paragraphs 4 and 5, ensure a proper follow-up to ESRB warnings and recommendations referred to in Article 16 of Regulation (EU) No 1092/2010.
 > 4. On receipt of a warning or recommendation from the ESRB addressed to the Authority, the Authority shall discuss that warning or recommendation at the next meeting of the Board of Supervisors or, where appropriate, earlier, in order to assess the implications of, and possible follow-up to, such a warning or recommendation for the fulfilment of its tasks.
 > It shall decide, by the relevant decision-making procedure, on any actions to be taken in accordance with the powers conferred upon it by this Regulation for addressing the issues identified in the warnings and recommendations.
-> If the Authority does not act on a warning o […truncated by emendrix: 1084 characters omitted…]
+> If the Authority does not act on a warning or recommendation, it shall explain to the ESRB its reasons for not doing so. The ESRB shall inform the European Parliament thereof in accordance with Article 19(5) of Regulation (EU) No […truncated by emendrix: 750 characters omitted…]
 
 **MODIFIED · Art. 37 — Securities and Markets Stakeholder Group** · applies from: unchanged
 
@@ -1481,7 +1513,7 @@ The final paragraphs are renumbered and altered accordingly, with paragraph 5 no
 
 *within* `AR 42`, `AR 42 PA 1`, `AR 42 PA 2`, `AR 42 PA 3`, `AR 42 PA 4`, `AR 42 ALN 1` · *amended by* `32019R2175`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The heading changes from a general reference to independence to one specifically naming the Board of Supervisors, and the text is now organized into four numbered paragraphs rather than two unnumbered ones. [Art. 42, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_42) [Art. 42, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_42)
 
@@ -1507,13 +1539,13 @@ Two new paragraphs are added covering a declaration-of-interest obligation befor
 
 **MODIFIED · Art. 43 — Tasks** · applies from: unchanged
 
-*within* `AR 43 PA 1 ALN 1`, `AR 43 PA 5 ALN 1`, `AR 43 PA 8 ALN 1` · *amended by* `32019R2175`
+*within* `AR 43 PA 1 ALN 1`, `AR 43 PA 5 ALN 1`, `AR 43 PA 8 ALN 1`, `AR 43 PA 2`, `AR 43 PA 3` · *amended by* `32019R2175`
 
-Paragraph 1 now adds that the Board of Supervisors shall adopt the Authority's opinions, recommendations, guidelines and decisions and issue the advice referred to in Chapter II, based on a proposal of the relevant internal committee or panel, the Chairperson, or the Management Board, as applicable, which was not stated before. [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_43) [Art. 43, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_43)
+Paragraph 1 now also absorbs the content of the former separate paragraph 2, stating that the Board of Supervisors adopts opinions, recommendations, guidelines and decisions and issues advice based on a proposal of the relevant internal committee or panel, the Chairperson, or the Management Board, as applicable, with guidelines added to the list of instruments and the former standalone paragraph 2 and paragraph 3 on appointing the Chairperson no longer appearing as separate numbered provisions. [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_43) [Art. 43, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_43)
 
-Paragraph 5 removes the reference to the draft report under Article 53(7) as the basis for the annual report and rephrases the list of recipients of that report using repeated 'to' before each recipient. [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_43) [Art. 43, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_43)
+Paragraph 5 drops the reference to the draft report under Article 53(7) as the basis for the annual report and otherwise rephrases the recipients using repeated 'to' before each institution. [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_43) [Art. 43, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_43)
 
-Paragraph 8 no longer refers to removing the Chairperson from office under Article 48(5), and now states that the Board may remove only the Executive Director from office in accordance with Article 51(5). [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_43) [Art. 43, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_43)
+Paragraph 8 removes the reference to removing the Chairperson from office under Article 48(5), now stating only that the Board may remove the Executive Director from office in accordance with Article 51(5), split into two sentences. [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_43) [Art. 43, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_43)
 
 *before* (`02010R1095-20140523`)
 
@@ -1533,12 +1565,11 @@ Paragraph 8 no longer refers to removing the Chairperson from office under Artic
 > Article 43
 > Tasks
 > 1. The Board of Supervisors shall give guidance to the work of the Authority and shall be in charge of taking the decisions referred to in Chapter II. The Board of Supervisors shall adopt the opinions, recommendations, guidelines and decisions of the Authority, and issue the advice referred to in Chapter II, based on a proposal of the relevant internal committee or panel, the Chairperson, or of the Management Board, as applicable.
-> 2. The Board of Supervisors shall adopt the opinions, recommendations, and decisions, and issue the advice referred to in Chapter II.
-> 3. The Board of Supervisors shall appoint the Chairperson.
 > 4. The Board of Supervisors shall adopt, before 30 September of each year, on the basis of a proposal by the Management Board, the work programme of the Authority for the coming year, and shall transmit it for information to the European Parliament, the Council and the Commission.
 > The work programme shall be adopted without prejudice to the annual budgetary procedure and shall be made public.
 > 5. The Board of Supervisors shall adopt, on the basis of a proposal by the Management Board, the annual report on the activities of the Authority, including on the performance of the Chairperson’s duties, and shall transmit that report to the European Parliament, to the Council, to the Commission, to the Court of Auditors and to the European Economic and Social Committee by 15 June each year. The report shall be made public.
-> 6. The Board of Supervisors sh […truncated by emendrix: 564 characters omitted…]
+> 6. The Board of Supervisors shall adopt the multi-annual work programme of the Authority, and shall transmit it for information to the European Parliament, the Council and the Commission.
+> The multi-annual work programme sha […truncated by emendrix: 371 characters omitted…]
 
 **INSERTED · Art. 43a — Transparency of decisions adopted by the Board of Supervisors** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -1772,6 +1803,22 @@ In the first paragraph, the phrase referring to instructions from 'any governmen
 > Neither Member States, the Union institutions or bodies, nor any other public or private body shall seek to influence the Chairperson in the performance of his tasks.
 > In accordance with the Staff Regulations referred to in Article 68, the Chairperson shall, after leaving service, continue to be bound by the duty to behave with integrity and discretion as regards the acceptance of certain appointments or benefits.
 
+**DELETED · Art. 50 — Report** · applies from: unknown (a deleted provision has no application date to move)
+
+*amended by* `32019R2175`
+
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
+
+Article 50, which set out the Chairperson's obligations to make statements to the European Parliament and to submit a written report on the Authority's main activities, has been removed entirely and no longer appears in the text. [Art. 50, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_50)
+
+*before* (`02010R1095-20140523`)
+
+> Article 50
+> Report
+> 1. The European Parliament and the Council may invite the Chairperson or his alternate to make a statement, while fully respecting his independence. The Chairperson shall, make a statement before the European Parliament and answer any questions put by its members, whenever so requested.
+> 2. The Chairperson shall report in writing on the main activities of the Authority to the European Parliament when requested and at least 15 days before making the statement referred to in paragraph 1.
+> 3. In addition to the information referred to in Articles 11 to 18 and Articles 20 and 33, the report shall also include any relevant information requested by the European Parliament on an ad-hoc basis.
+
 **INSERTED · Art. 49a — Expenses** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2175`
@@ -1785,16 +1832,6 @@ It also states that expenses are to be recorded publicly in accordance with the 
 > Article 49a
 > Expenses
 > The Chairperson shall make public all meetings held with external stakeholders within a period of two weeks following the meeting and any hospitality received. Expenses shall be recorded publicly in accordance with the Staff Regulations.
-
-**MODIFIED · Art. 50** · applies from: unknown
-
-*amended by* `32019R2175`
-
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
 **MODIFIED · Art. 54 — Establishment** · applies from: unchanged
 
@@ -1895,7 +1932,7 @@ The second paragraph adds a qualifier that the parallel adoption applies where r
 
 *within* `AR 57 PA 1 ALN 1`, `AR 57 PA 2 ALN 1`, `AR 57 PA 3 ALN 1`, `AR 57 PA 4 ALN 1`, `AR 57 PA 5` · *amended by* `32019R2175`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The provision now opens by stating that the Joint Committee may establish sub-committees for the purpose of preparing draft joint positions and common acts, whereas the earlier text opened by establishing a Sub-Committee on Financial Conglomerates and only later, in a separate paragraph, allowed the Joint Committee to establish further sub-committees. [Art. 57, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_57) [Art. 57, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_57)
 
@@ -2098,7 +2135,7 @@ A new paragraph requires authorisation from the European Parliament and the Coun
 
 *within* `AR 64 PA 1 ALN 1`, `AR 64 PA 2 ALN 1`, `AR 64 PA 3 ALN 1`, `AR 64 PA 4 ALN 1`, `AR 64 PA 5 ALN 1`, `AR 64 PA 6 ALN 1`, `AR 64 PA 6 ALN 2`, `AR 64 PA 7 ALN 1`, `AR 64 PA 8 ALN 1`, `AR 64 PA 9 ALN 1`, `AR 64 PA 10`, `AR 64 PA 11` · *amended by* `32019R2175`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The provision restructures the accounts and reporting procedure, splitting the former single paragraph on provisional accounts into separate steps for sending provisional accounts, sending consolidation information, and sending the budgetary and financial management report, each with its own deadline. [Art. 64, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_64) [Art. 64, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_64)
 
@@ -2132,7 +2169,7 @@ The publication of final accounts now specifies publication in the Official Jour
 
 *within* `AR 65 ALN 1` · *dates* -2002-11-19 +2018-12-18 · *amended by* `32019R2175`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The provision now identifies Commission Delegated Regulation (EU) 2019/715 of 18 December 2018, on the framework financial regulation for bodies set up under the TFEU and Euratom Treaty and referred to in Article 70 of Regulation (EU, Euratom) 2018/1046, as the instrument that the Authority's financial rules may not depart from, replacing the earlier reference to Commission Regulation (EC, Euratom) No 2343/2002 of 19 November 2002. [Art. 65, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_65) [Art. 65, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_65)
 

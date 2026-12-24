@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -15,22 +15,22 @@
   "diff_only": false,
   "summary": {
     "inserted": 12,
-    "modified": 56,
-    "deleted": 0,
+    "modified": 54,
+    "deleted": 2,
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 68,
-    "unchanged_units": 30,
-    "disputed": 8
+    "unchanged_units": 26,
+    "disputed": 6
   },
   "counts": {
     "touched": 68,
-    "substantive": 64,
+    "substantive": 68,
     "date_only": 0,
-    "textless": 4,
-    "disputed": 8,
+    "textless": 0,
+    "disputed": 6,
     "quoted": 0,
-    "unexplained": 4
+    "unexplained": 0
   },
   "changes": [
     {
@@ -60,6 +60,7 @@
           "AR 1 PA 5 ALN 1 PTA (g)",
           "AR 1 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -102,7 +103,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -202,6 +204,7 @@
           "AR 2 PA 4 ALN 1",
           "AR 2 PA 5 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -238,7 +241,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -358,6 +362,7 @@
           "AR 3 PA 9",
           "AR 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -394,7 +399,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -454,6 +460,7 @@
         "changed_within": [
           "AR 4 ALN 1 PO 3 PTI (ii)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -490,7 +497,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -569,6 +577,7 @@
         "changed_within": [
           "AR 7 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -605,7 +614,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -685,7 +695,7 @@
         },
         "heading": "Tasks and powers of the Authority",
         "before": "Article 8\nTasks and powers of the Authority\n1. The Authority shall have the following tasks:\n(a) to contribute to the establishment of high- quality common regulatory and supervisory standards and practices, in particular by providing opinions to the Union institutions and by developing guidelines, recommendations, and draft regulatory and implementing technical standards which shall be based on the legislative acts referred to in Article 1(2);\n(b) to contribute to the consistent application of legally binding Union acts, in particular by contributing to a common supervisory culture, ensuring consistent, efficient and effective application of the acts referred to in Article 1(2), preventing regulatory arbitrage, mediating and settling disagreements between competent authorities, ensuring effective and consistent supervision of financial market participants, ensuring a coherent functioning of colleges of supervisors and taking actions, inter alia, in emergency situations;\n(c) to stimulate and facilitate the delegation of tasks and responsibilities among competent authorities;\n(d) to cooperate closely with the ESRB, in particular by providing the ESRB with the necessary information for the achievement of its tasks and by ensuring a proper follow up to the warnings and recommendations of the ESRB;\n(e) to organise and conduct peer review analyses of competent authorities, including issuing guidelines and recommendations and identifying best practices, in order to strengthen consistency in supervisory outcomes;\n(f) to monitor and assess market developments in the area of its competence;\n(g) to undertake economic analyses of markets to inform the discharge of the Authority's functions;\n(h) to foster investor protection;\n(i) to contribute to the consistent and coherent functioning of colleges of supervisors, the monitoring, assessment and measurement of systemic risk, the development and coordination of recovery and resolution plans, providing a high level of protection to investors throughout the Union and developing methods for the resolution of failing financial market participants and an assessment of the need for appropriate financing instruments, in accordance with Articles 21 to 26;\n(j) to fulfil any other specific tasks set out in this Regulation or in other legislative acts;\n(k) to publish on its website, and to update regularly, information relating to its field of activities, in particular, within the area of its competence, on registered financial market participants, in order to ensure information is easily accessible by the public;\n(l) to take over, as appropriate, all existing and ongoing tasks from the Committee of European Securities Regulators (CESR).\n2. To achieve the tasks set out in paragraph 1, the Authority shall have the powers set out in this Regulation, in particular to:\n(a) develop draft regulatory technical standards in the specific cases referred to in Article 10;\n(b) develop draft implementing technical standards in the specific cases referred to in Article 15;\n(c) issue guidelines and recommendations, as laid down in Article 16;\n(d) issue recommendations in specific cases, as referred to in Article 17(3);\n(e) take individual decisions addressed to competent authorities in the specific cases referred to in Articles 18(3) and 19(3);\n(f) in cases concerning directly applicable Union law, take individual decisions addressed to financial market participants, in the specific cases referred to in Article 17(6), in Article 18(4) and in Article 19(4);\n(g) issue opinions to the European Parliament, the Council, or the Commission as provided for in Article 34;\n(h) collect the necessary information concerning financial market participants as provided for in Article 35;\n(i) develop common methodologies for assessing the effect of product characteristics and distribution processes on the financial position of financial market participants and on consumer protection;\n(j) provide a centrally accessible database of registered financial market participants in the area of its competence where specified in the acts referred to in Article 1(2).",
-        "after": "Article 8\nTasks and powers of the Authority\n1. The Authority shall have the following tasks:\n(a) based on the legislative acts referred to in Article 1(2), to contribute to the establishment of high-quality common regulatory and supervisory standards and practices, in particular by developing draft regulatory and implementing technical standards, guidelines, recommendations, and other measures, including opinions;\n(aa) to develop and maintain an up-to-date Union supervisory handbook on the supervision of financial market participants in the Union which is to set out best practices and high-quality methodologies and processes and takes into account, inter alia, changing business practices and business models and the size of financial market participants and of markets;\n(b) to contribute to the consistent application of legally binding Union acts, in particular by contributing to a common supervisory culture, ensuring consistent, efficient and effective application of the legislative acts referred to in Article 1(2), preventing regulatory arbitrage, fostering and monitoring supervisory independence, mediating and settling disagreements between competent authorities, ensuring effective and consistent supervision of financial market participants, ensuring a coherent functioning of colleges of supervisors and taking actions, inter alia, in emergency situations;\n(c) to stimulate and facilitate the delegation of tasks and responsibilities among competent authorities;\n(d) to cooperate closely with the ESRB, in particular by providing the ESRB with the necessary information for the achievement of its tasks and by ensuring a proper follow up to the warnings and recommendations of the ESRB;\n(e) to organise and conduct peer reviews of competent authorities and, in that context, to issue guidelines and recommendations and to identify best practices, with a view to strengthening consistency in supervisory outcomes;\n(f) to monitor and assess market developments in the area of its competence including where relevant, developments relating to trends in innovative financial services duly considering developments relating to environmental, social and governance related factors;\n(g) to undertake market analyses to inform the discharge of the Authority’s functions;\n(h) to foster, where relevant, consumer and investor protection, in particular with regards to shortcomings in a cross-border context and taking related risks into account;\n(i) to contribute to the consistent and coherent functioning of colleges of supervisors, the monitoring, assessment and measurement of systemic risk, the development and coordination of recovery and resolution plans, providing a high level of protection to investors throughout the Union and developing methods for the resolution of failing financial market participants and an assessment of the need for appropriate financing instruments, in accordance with Articles 21 to 26;\n(ia) to contribute to the establishment of a common Union financial data strategy;\n(j) to fulfil any other specific tasks set out in this Regulation or in other legislative acts;\n(k) to publish on its website, and to update regularly, information relating to its field of activities, in particular, within the area of its competence, on registered financial market participants, in order to ensure information is easily accessible by the public;\n(ka) to publish on its website, and to update regularly, all regulatory technical standards, implementing technical standards, guidelines, recommendations and questions and answers for each legislative act referred to in Article 1(2), including overviews that concern the state of play of ongoing work and the planned timing of the adoption of draft regulatory technical standards and draft implementing technical standards;\n(l) to take over, as appropriate, all existing and ongoing tasks from the Committee of European Securities Regulators (CESR).\n1a. When carrying out its tasks in accordance with this Regulation, the Authority shall:\n(a) use the full powers available to it;\n(b) with due regard to the objective to ensure the safety and soundness of financial market participants, take fully into account the different types, business models and sizes of financial market participants; and\n(c) take account of technological innovation, innovative and sustainable business models, and the integration of environmental, social and governance related factors.\n2. To achieve the tasks set out in paragraph 1, the Authority shall have the powers set out in this Regulation, in particular to:\n(a) develop draft regulatory technical standards in the specific cases referred to in Article 10;\n(b) develop draft implementing technical standards in the specific cases referred to in Article 15;\n(c) issue guidelines and recommendations, as laid down in Article 16;\n(ca) issue recommendations, as laid down in Article 29a;\n(d) issue recommendations in specific cases, as referred to in Article 17(3);\n(da) issue warnings in accordance with Article 9(3);\n(e) take individual decisions addressed to competent authorities in the specific cases referred to in Articles 18(3) and 19(3);\n(f) in cases concerning directly applicable Union law, take individual decisions addressed to financial market participants, in the specific cases referred to in Article 17(6), in Article 18(4) and in Article 19(4);\n(g) issue opinions to the European Parliament, to the Council, or to the Commission as provided for in Article 16a;\n(ga) issue answers to questions, as laid down in Article 16b;\n(gb) take action in accordance with Article 9a;\n(h) collect the necessary information concerning financial market participants as provided for in Article 35;\n(i) develop common methodologies for assessing the effect of product characteristics and distribution processes on the financial position of financial market participants and on consumer protection;\n(j) provide a centrally accessible database of registered financial market participants in the area of its competence where specified in the acts referred to in Article 1(2).\n3. When carrying out the tasks referred to in paragraph 1 and exercising the powers referred to in paragraph 2, the Authority shall act based on and within the limits of the legislative framework and shall have due regard to the principle of proportionality, where relevant, and better regulation, including the results of cost-benefit analyses in accordance with this Regulation.\nThe open public consultations referred to in Articles 10, 15, 16 and 16a shall be conducted as widely as possible to ensure an inclusive approach towards all interested parties and shall allow reasonable time for stakeholders to respond. The Authority shall publish a summary of the input received from stakeholders and an overview of how information and views gathered from the consultations were used in a draft regulatory technical standard and a draft implementing technical standard.",
+        "after": "Article 8\nTasks and powers of the Authority\n1. The Authority shall have the following tasks:\n(a) based on the legislative acts referred to in Article 1(2), to contribute to the establishment of high-quality common regulatory and supervisory standards and practices, in particular by developing draft regulatory and implementing technical standards, guidelines, recommendations, and other measures, including opinions;\n(aa) to develop and maintain an up-to-date Union supervisory handbook on the supervision of financial market participants in the Union which is to set out best practices and high-quality methodologies and processes and takes into account, inter alia, changing business practices and business models and the size of financial market participants and of markets;\n(b) to contribute to the consistent application of legally binding Union acts, in particular by contributing to a common supervisory culture, ensuring consistent, efficient and effective application of the legislative acts referred to in Article 1(2), preventing regulatory arbitrage, fostering and monitoring supervisory independence, mediating and settling disagreements between competent authorities, ensuring effective and consistent supervision of financial market participants, ensuring a coherent functioning of colleges of supervisors and taking actions, inter alia, in emergency situations;\n(c) to stimulate and facilitate the delegation of tasks and responsibilities among competent authorities;\n(d) to cooperate closely with the ESRB, in particular by providing the ESRB with the necessary information for the achievement of its tasks and by ensuring a proper follow up to the warnings and recommendations of the ESRB;\n(e) to organise and conduct peer reviews of competent authorities and, in that context, to issue guidelines and recommendations and to identify best practices, with a view to strengthening consistency in supervisory outcomes;\n(f) to monitor and assess market developments in the area of its competence including where relevant, developments relating to trends in innovative financial services duly considering developments relating to environmental, social and governance related factors;\n(g) to undertake market analyses to inform the discharge of the Authority’s functions;\n(h) to foster, where relevant, consumer and investor protection, in particular with regards to shortcomings in a cross-border context and taking related risks into account;\n(i) to contribute to the consistent and coherent functioning of colleges of supervisors, the monitoring, assessment and measurement of systemic risk, the development and coordination of recovery and resolution plans, providing a high level of protection to investors throughout the Union and developing methods for the resolution of failing financial market participants and an assessment of the need for appropriate financing instruments, in accordance with Articles 21 to 26;\n(ia) to contribute to the establishment of a common Union financial data strategy;\n(j) to fulfil any other specific tasks set out in this Regulation or in other legislative acts;\n(k) to publish on its website, and to update regularly, information relating to its field of activities, in particular, within the area of its competence, on registered financial market participants, in order to ensure information is easily accessible by the public;\n(ka) to publish on its website, and to update regularly, all regulatory technical standards, implementing technical standards, guidelines, recommendations and questions and answers for each legislative act referred to in Article 1(2), including overviews that concern the state of play of ongoing work and the planned timing of the adoption of draft regulatory technical standards and draft implementing technical standards;\n1a. When carrying out its tasks in accordance with this Regulation, the Authority shall:\n(a) use the full powers available to it;\n(b) with due regard to the objective to ensure the safety and soundness of financial market participants, take fully into account the different types, business models and sizes of financial market participants; and\n(c) take account of technological innovation, innovative and sustainable business models, and the integration of environmental, social and governance related factors.\n2. To achieve the tasks set out in paragraph 1, the Authority shall have the powers set out in this Regulation, in particular to:\n(a) develop draft regulatory technical standards in the specific cases referred to in Article 10;\n(b) develop draft implementing technical standards in the specific cases referred to in Article 15;\n(c) issue guidelines and recommendations, as laid down in Article 16;\n(ca) issue recommendations, as laid down in Article 29a;\n(d) issue recommendations in specific cases, as referred to in Article 17(3);\n(da) issue warnings in accordance with Article 9(3);\n(e) take individual decisions addressed to competent authorities in the specific cases referred to in Articles 18(3) and 19(3);\n(f) in cases concerning directly applicable Union law, take individual decisions addressed to financial market participants, in the specific cases referred to in Article 17(6), in Article 18(4) and in Article 19(4);\n(g) issue opinions to the European Parliament, to the Council, or to the Commission as provided for in Article 16a;\n(ga) issue answers to questions, as laid down in Article 16b;\n(gb) take action in accordance with Article 9a;\n(h) collect the necessary information concerning financial market participants as provided for in Article 35;\n(i) develop common methodologies for assessing the effect of product characteristics and distribution processes on the financial position of financial market participants and on consumer protection;\n(j) provide a centrally accessible database of registered financial market participants in the area of its competence where specified in the acts referred to in Article 1(2).\n3. When carrying out the tasks referred to in paragraph 1 and exercising the powers referred to in paragraph 2, the Authority shall act based on and within the limits of the legislative framework and shall have due regard to the principle of proportionality, where relevant, and better regulation, including the results of cost-benefit analyses in accordance with this Regulation.\nThe open public consultations referred to in Articles 10, 15, 16 and 16a shall be conducted as widely as possible to ensure an inclusive approach towards all interested parties and shall allow reasonable time for stakeholders to respond. The Authority shall publish a summary of the input received from stakeholders and an overview of how information and views gathered from the consultations were used in a draft regulatory technical standard and a draft implementing technical standard.",
         "previous_location": null,
         "changed_within": [
           "AR 8 PA 1 ALN 1 PTA (a)",
@@ -697,6 +707,7 @@
           "AR 8 PA 1 ALN 1 PTA (h)",
           "AR 8 PA 1 ALN 1 PTA (ia)",
           "AR 8 PA 1 ALN 1 PTA (ka)",
+          "AR 8 PA 1 ALN 1 PTA (l)",
           "AR 8 PA 1a",
           "AR 8 PA 2 ALN 1 PTA (ca)",
           "AR 8 PA 2 ALN 1 PTA (da)",
@@ -705,6 +716,7 @@
           "AR 8 PA 2 ALN 1 PTA (gb)",
           "AR 8 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -741,12 +753,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 gains new tasks, including maintaining a Union supervisory handbook, contributing to a common Union financial data strategy, and publishing an overview of technical standards, guidelines, recommendations and questions and answers, while existing points such as (a), (b), (e), (f), (g) and (h) are reworded, for example to add references to innovation, sustainability, cross-border consumer and investor protection, and supervisory independence.",
+          "text": "Paragraph 1 adds several new tasks, including maintaining a Union supervisory handbook, contributing to a common Union financial data strategy, publishing overviews of standards, guidelines and recommendations, and fostering supervisory independence, while also rewording existing tasks such as peer reviews, market monitoring, market analyses and investor/consumer protection.",
           "fallback": false,
           "citations": [
             {
@@ -765,7 +778,7 @@
           ]
         },
         {
-          "text": "A new paragraph 1a is inserted requiring the Authority, when carrying out its tasks, to use its full powers, take account of different types, business models and sizes of financial market participants, and consider technological innovation and environmental, social and governance factors.",
+          "text": "A new paragraph 1a is inserted requiring the Authority to use its full powers, take account of financial market participants' types, business models and sizes, and consider technological innovation and environmental, social and governance factors when carrying out its tasks.",
           "fallback": false,
           "citations": [
             {
@@ -784,7 +797,7 @@
           ]
         },
         {
-          "text": "Paragraph 2 adds new powers such as issuing recommendations under Article 29a, issuing warnings under Article 9(3), issuing answers to questions under Article 16b, and taking action under Article 9a, and paragraph 3 is rewritten to require acting within the legislative framework with due regard to proportionality and better regulation, including describing how public consultations under Articles 10, 15, 16 and 16a are to be conducted and how stakeholder input is to be published, none of which appeared in the earlier version.",
+          "text": "Paragraph 2 gains new powers referencing issuing recommendations under Article 29a, warnings under Article 9(3), answers under Article 16b, and action under Article 9a, and a new paragraph 3 is added describing how the Authority exercises its powers and conducts public consultations, none of which appear in the earlier version.",
           "fallback": false,
           "citations": [
             {
@@ -834,12 +847,13 @@
         },
         "heading": "Tasks related to consumer protection and financial activities",
         "before": "Article 9\nTasks related to consumer protection and financial activities\n1. The Authority shall take a leading role in promoting transparency, simplicity and fairness in the market for consumer financial products or services across the internal market, including by:\n(a) collecting, analysing and reporting on consumer trends;\n(b) reviewing and coordinating financial literacy and education initiatives by the competent authorities;\n(c) developing training standards for the industry; and\n(d) contributing to the development of common disclosure rules.\n2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the safety and soundness of markets and convergence of regulatory practice.\n3. The Authority may also issue warnings in the event that a financial activity poses a serious threat to the objectives laid down in Article 1(5).\n4. The Authority shall establish, as an integral part of the Authority, a Committee on financial innovation, which brings together all relevant competent national supervisory authorities with a view to achieving a coordinated approach to the regulatory and supervisory treatment of new or innovative financial activities and providing advice for the Authority to present to the European Parliament, the Council and the Commission.\n5. The Authority may temporarily prohibit or restrict certain financial activities that threaten the orderly functioning and integrity of financial markets or the stability of the whole or part of the financial system in the Union in the cases specified and under the conditions laid down in the legislative acts referred to in Article 1(2) or if so required in the case of an emergency situation in accordance with and under the conditions laid down in Article 18.\nThe Authority shall review the decision referred to in the first subparagraph at appropriate intervals and at least every 3 months. If the decision is not renewed after a three-month period, it shall automatically expire.\nA Member State may request the Authority to reconsider its decision. In that case, the Authority shall decide in accordance with the procedure set out in the second subparagraph of Article 44(1), whether it maintains its decision.\nThe Authority may also assess the need to prohibit or restrict certain types of financial activity and, where there is such a need, inform the Commission in order to facilitate the adoption of any such prohibition or restriction.",
-        "after": "Article 9\nTasks related to consumer protection and financial activities\n1. The Authority shall take a leading role in promoting transparency, simplicity and fairness in the market for consumer financial products or services across the internal market, including by:\n(a) collecting, analysing and reporting on consumer trends, such as the development of costs and charges of retail financial services and products in Member States;\n(aa) undertaking in-depth thematic reviews of market conduct, building a common understanding of markets practices in order to identify potential problems and analyse their impact;\n(ab) developing retail risk indicators for the timely identification of potential causes of consumer and investor harm;\n(b) reviewing and coordinating financial literacy and education initiatives by the competent authorities;\n(c) developing training standards for the industry; and\n(d) contributing to the development of common disclosure rules;\n(e) contributing to a level playing field in the internal market where consumers and other users of financial services have fair access to financial services and products; and\n(f) coordinating mystery shopping activities of competent authorities, if applicable.\n2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the safety and soundness of markets, and convergence and effectiveness of regulatory and supervisory practices.\n3. The Authority may also issue warnings in the event that a financial activity poses a serious threat to the objectives laid down in Article 1(5).\n4. The Authority shall establish, as an integral part thereof, a Committee on consumer protection and financial innovation, which brings together all relevant competent authorities and authorities responsible for consumer protection with a view to enhancing consumer protection, achieving a coordinated approach to the regulatory and supervisory treatment of new or innovative financial activities, and providing advice for the Authority to present to the European Parliament, to the Council and to the Commission. The Authority shall closely cooperate with the European Data Protection Board established by Regulation (EU) 2016/679 of the European Parliament and of the Council\nRegulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (OJ L 119, 4.5.2016, p. 1). to avoid duplication, inconsistencies and legal uncertainty in the sphere of data protection. The Authority may also invite national data protection authorities as observers in the Committee.\n5. The Authority may temporarily prohibit or restrict the marketing, distribution or sale of certain financial products, instruments or activities that have the potential to cause significant financial damage to customers or consumers, or threaten the orderly functioning and integrity of financial markets or the stability of the whole or part of the financial system in the Union in the cases specified, and under the conditions laid down, in the legislative acts referred to in Article 1(2), or, if so required, in the case of an emergency situation in accordance with, and under the conditions laid down in, Article 18.\nThe Authority shall review the decision referred to in the first subparagraph at appropriate intervals and at least every six months. Following at least two consecutive renewals, and based on proper analysis which aims to assess the impact on the customer or consumer, the Authority may decide on the annual renewal of the prohibition.\nA Member State may request the Authority to reconsider its decision. In that case, the Authority shall decide, in accordance with the procedure set out in the second subparagraph of Article 44(1), whether to maintain that decision.\nThe Authority may also assess the need to prohibit or restrict certain types of financial activity or practice and, where there is such a need, inform the Commission and the competent authorities in order to facilitate the adoption of any such prohibition or restriction.",
+        "after": "Article 9\nTasks related to consumer protection and financial activities\n1. The Authority shall take a leading role in promoting transparency, simplicity and fairness in the market for consumer financial products or services across the internal market, including by:\n(a) collecting, analysing and reporting on consumer trends, such as the development of costs and charges of retail financial services and products in Member States;\n(aa) undertaking in-depth thematic reviews of market conduct, building a common understanding of markets practices in order to identify potential problems and analyse their impact;\n(ab) developing retail risk indicators for the timely identification of potential causes of consumer and investor harm;\n(b) reviewing and coordinating financial literacy and education initiatives by the competent authorities;\n(c) developing training standards for the industry;\n(d) contributing to the development of common disclosure rules;\n(e) contributing to a level playing field in the internal market where consumers and other users of financial services have fair access to financial services and products; and\n(f) coordinating mystery shopping activities of competent authorities, if applicable.\n2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the safety and soundness of markets, and convergence and effectiveness of regulatory and supervisory practices.\n3. The Authority may also issue warnings in the event that a financial activity poses a serious threat to the objectives laid down in Article 1(5).\n4. The Authority shall establish, as an integral part thereof, a Committee on consumer protection and financial innovation, which brings together all relevant competent authorities and authorities responsible for consumer protection with a view to enhancing consumer protection, achieving a coordinated approach to the regulatory and supervisory treatment of new or innovative financial activities, and providing advice for the Authority to present to the European Parliament, to the Council and to the Commission. The Authority shall closely cooperate with the European Data Protection Board established by Regulation (EU) 2016/679 of the European Parliament and of the Council\nRegulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (OJ L 119, 4.5.2016, p. 1). to avoid duplication, inconsistencies and legal uncertainty in the sphere of data protection. The Authority may also invite national data protection authorities as observers in the Committee.\n5. The Authority may temporarily prohibit or restrict the marketing, distribution or sale of certain financial products, instruments or activities that have the potential to cause significant financial damage to customers or consumers, or threaten the orderly functioning and integrity of financial markets or the stability of the whole or part of the financial system in the Union in the cases specified, and under the conditions laid down, in the legislative acts referred to in Article 1(2), or, if so required, in the case of an emergency situation in accordance with, and under the conditions laid down in, Article 18.\nThe Authority shall review the decision referred to in the first subparagraph at appropriate intervals and at least every six months. Following at least two consecutive renewals, and based on proper analysis which aims to assess the impact on the customer or consumer, the Authority may decide on the annual renewal of the prohibition.\nA Member State may request the Authority to reconsider its decision. In that case, the Authority shall decide, in accordance with the procedure set out in the second subparagraph of Article 44(1), whether to maintain that decision.\nThe Authority may also assess the need to prohibit or restrict certain types of financial activity or practice and, where there is such a need, inform the Commission and the competent authorities in order to facilitate the adoption of any such prohibition or restriction.",
         "previous_location": null,
         "changed_within": [
           "AR 9 PA 1 ALN 1 PTA (a)",
           "AR 9 PA 1 ALN 1 PTA (aa)",
           "AR 9 PA 1 ALN 1 PTA (ab)",
+          "AR 9 PA 1 ALN 1 PTA (c)",
           "AR 9 PA 1 ALN 1 PTA (d)",
           "AR 9 PA 1 ALN 1 PTA (e)",
           "AR 9 PA 1 ALN 1 PTA (f)",
@@ -850,6 +864,7 @@
           "AR 9 PA 5 ALN 3",
           "AR 9 PA 5 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -889,12 +904,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 gains new points on retail cost and charge trends, thematic market conduct reviews, retail risk indicators, a level-playing-field goal, and coordination of mystery shopping, alongside the existing points on consumer trends, financial literacy, training standards and disclosure rules.",
+          "text": "Paragraph 1 adds new tasks covering thematic reviews of market conduct, retail risk indicators, contributing to a level playing field for consumers, and coordinating mystery shopping activities, alongside an expanded description of the consumer trends task.",
           "fallback": false,
           "citations": [
             {
@@ -926,7 +942,7 @@
           ]
         },
         {
-          "text": "Paragraph 4 renames the committee to cover consumer protection as well as financial innovation, widens its membership to consumer-protection authorities, adds a cooperation duty with the European Data Protection Board and a possible role for national data protection authorities as observers, and paragraph 2 adds effectiveness of supervisory practices to the convergence goal.",
+          "text": "Paragraph 2 now refers to promoting convergence and effectiveness of regulatory and supervisory practices rather than just convergence of regulatory practice.",
           "fallback": false,
           "citations": [
             {
@@ -958,7 +974,7 @@
           ]
         },
         {
-          "text": "Paragraph 5 extends the temporary-prohibition power to marketing, distribution or sale of products or instruments causing significant financial damage to customers or consumers, changes the review interval from three months with automatic expiry to six months with possible annual renewal after two renewals based on impact analysis, and adds the competent authorities alongside the Commission as recipients of information on prohibiting or restricting a financial activity or practice.",
+          "text": "Paragraph 4 renames the committee to cover consumer protection and financial innovation, widens its membership to authorities responsible for consumer protection, and adds provisions on cooperation with the European Data Protection Board and on inviting national data protection authorities as observers, while paragraph 5 extends the temporary prohibition power to marketing, distribution or sale of products causing significant financial damage, changes the review interval from three months to six months with a new renewal mechanism, and adds the competent authorities as a body to be informed by the Authority.",
           "fallback": false,
           "citations": [
             {
@@ -1011,6 +1027,7 @@
         "after": "Article 9a\nNo action letters\n1. The Authority shall take the measures referred to in paragraph 2 of this Article only in exceptional circumstances when it considers that the application of one of the legislative acts referred to in Article 1(2), or of any delegated or implementing acts based on those legislative acts, is liable to raise significant issues, for one of the following reasons:\n(a) the Authority considers that provisions contained in such act may directly conflict with another relevant act;\n(b) where the act is one of the legislative acts referred to in Article 1(2), the absence of delegated or implementing acts that would complement or specify the act in question would raise legitimate doubts concerning the legal consequences flowing from the legislative act or its proper application;\n(c) the absence of guidelines and recommendations as referred to in Article 16 would raise practical difficulties concerning the application of the relevant legislative act.\n2. In the cases referred to in paragraph 1, the Authority shall send a detailed account in writing to the competent authorities and the Commission of the issues it considers to exist.\nIn the cases referred to in points (a) and (b) of paragraph 1, the Authority shall provide the Commission with an opinion on any action it considers appropriate, in the form of a new legislative proposal or a proposal for a new delegated or implementing act, and on the urgency that, in the Authority’s judgment, is attached to the issue. The Authority shall make its opinion public.\nIn the case referred to in point (c) of paragraph 1 of this Article, the Authority shall evaluate as soon as possible the need to adopt relevant guidelines or recommendations in accordance with Article 16.\nThe Authority shall act expeditiously, in particular with a view to contributing to the prevention of the issues as referred to in paragraph 1, whenever possible.\n3. Where necessary in the cases referred to in paragraph 1, and pending the adoption and application of new measures following the steps referred to in paragraph 2, the Authority shall issue opinions regarding specific provisions of the acts referred to in paragraph 1 with a view to furthering consistent, efficient and effective supervisory and enforcement practices, and the common, uniform and consistent application of Union law.\n4. Where, on the basis of information received, in particular from competent authorities, the Authority considers that any of the legislative acts referred to in Article 1(2), or any delegated or implementing act based on those legislative acts, raises significant exceptional issues pertaining to market confidence, customer or investor protection, the orderly functioning and integrity of financial markets or commodity markets, or the stability of the whole or part of the financial system in the Union, it shall, without undue delay, send a detailed account in writing to the competent authorities and the Commission of the issues it considers to exist. The Authority may provide the Commission with an opinion on any action it considers appropriate, in the form of a new legislative proposal or a proposal for a new delegated or implementing act, and on the urgency of the issue. The Authority shall make its opinion public.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1048,7 +1065,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1109,7 +1127,7 @@
         },
         "heading": "Regulatory technical standards",
         "before": "Article 10\nRegulatory technical standards\n1. Where the European Parliament and the Council delegate power to the Commission to adopt regulatory technical standards by means of delegated acts under Article 290 TFEU in order to ensure consistent harmonisation in the areas specifically set out in the legislative acts referred to in Article 1(2), the Authority may develop draft regulatory technical standards. The Authority shall submit its draft standards to the Commission for endorsement.\nRegulatory technical standards shall be technical, shall not imply strategic decisions or policy choices and their content shall be delimited by the legislative acts on which they are based.\nBefore submitting them to the Commission, the Authority shall conduct open public consultations on draft regulatory technical standards and analyse the potential related costs and benefits, unless such consultations and analyses are disproportionate in relation to the scope and impact of the draft regulatory technical standards concerned or in relation to the particular urgency of the matter. The Authority shall also request the opinion of the Securities and Markets Stakeholder Group referred to in Article 37.\nWhere the Authority submits a draft regulatory technical standard, the Commission shall immediately forward it to the European Parliament and the Council.\nWithin 3 months of receipt of a draft regulatory technical standard, the Commission shall decide whether to endorse it. The Commission may endorse the draft regulatory technical standards in part only, or with amendments, where the Union’s interests so require.\nWhere the Commission intends not to endorse a draft regulatory technical standard or to endorse it in part or with amendments, it shall send the draft regulatory technical standard back to the Authority, explaining why it does not endorse it, or, as the case may be, explaining the reasons for its amendments. Within a period of 6 weeks, the Authority may amend the draft regulatory technical standard on the basis of the Commission’s proposed amendments and resubmit it in the form of a formal opinion to the Commission. The Authority shall send a copy of its formal opinion to the European Parliament and to the Council.\nIf, on the expiry of that six-week period, the Authority has not submitted an amended draft regulatory technical standard, or has submitted a draft regulatory technical standard that is not amended in a way consistent with the Commission’s proposed amendments, the Commission may adopt the regulatory technical standard with the amendments it considers relevant, or reject it.\nThe Commission may not change the content of a draft regulatory technical standard prepared by the Authority without prior coordination with the Authority, as set out in this Article.\n2. Where the Authority has not submitted a draft regulatory technical standard within the time limit set out in the legislative acts referred to in Article 1(2), the Commission may request such a draft within a new time limit.\n3. Only where the Authority does not submit a draft regulatory technical standard to the Commission within the time limits in accordance with paragraph 2, may the Commission adopt a regulatory technical standard by means of a delegated act without a draft from the Authority.\nThe Commission shall conduct open public consultations on draft regulatory technical standards and analyse the potential related costs and benefits, unless such consultations and analyses are disproportionate in relation to the scope and impact of the draft regulatory technical standards concerned or in relation to the particular urgency of the matter. The Commission shall also request the opinion or advice of the Securities and Markets Stakeholder Group referred to in Article 37.\nThe Commission shall immediately forward the draft regulatory technical standard to the European Parliament and the Council.\nThe Commission shall send its draft regulatory technical standard to the Authority. Within a period of 6 weeks, the Authority may amend the draft regulatory technical standard and submit it in the form of a formal opinion to the Commission. The Authority shall send a copy of its formal opinion to the European Parliament and to the Council.\nIf, on the expiry of the six-week period referred to in the fourth subparagraph, the Authority has not submitted an amended draft regulatory technical standard, the Commission may adopt the regulatory technical standard.\nIf the Authority has submitted an amended draft regulatory technical standard within the six-week period, the Commission may amend the draft regulatory technical standard on the basis of the Authority’s proposed amendments or adopt the regulatory technical standard with the amendments it considers relevant. The Commission shall not change the content of the draft regulatory technical standard prepared by the Authority without prior coordination with the Authority, as set out in this Article.\n4. The regulatory technical standards shall be adopted by means of regulations or decisions. They shall be published in the Official Journal of the European Union and shall enter into force on the date stated therein.",
-        "after": "Article 10\nRegulatory technical standards\n1. Where the European Parliament and the Council delegate power to the Commission to adopt regulatory technical standards by means of delegated acts pursuant to Article 290 TFEU in order to ensure consistent harmonisation in the areas specifically set out in the legislative acts referred to in Article 1(2) of this Regulation, the Authority may develop draft regulatory technical standards. The Authority shall submit its draft regulatory technical standards to the Commission for adoption. At the same time, the Authority shall forward those draft regulatory technical standards for information to the European Parliament and to the Council.\nRegulatory technical standards shall be technical, shall not imply strategic decisions or policy choices and their content shall be delimited by the legislative acts on which they are based.\nBefore submitting them to the Commission, the Authority shall conduct open public consultations on draft regulatory technical standards and shall analyse the potential related costs and benefits, unless such consultations and analyses are highly disproportionate in relation to the scope and impact of the draft regulatory technical standards concerned or in relation to the particular urgency of the matter. The Authority shall also request the advice of the Securities and Markets Stakeholder Group referred to in Article 37.\nWhere the Authority submits a draft regulatory technical standard, the Commission shall immediately forward it to the European Parliament and the Council.\nWithin three months of receipt of a draft regulatory technical standard, the Commission shall decide whether to adopt it. The Commission shall inform the European Parliament and the Council, in due time, where the adoption cannot take place within the three-month period. The Commission may adopt the draft regulatory technical standard in part only, or with amendments, where the Union’s interests so require.\nWhere the Commission intends not to adopt a draft regulatory technical standard or to adopt it in part or with amendments, it shall send the draft regulatory technical standard back to the Authority, explaining why it does not adopt it, or explaining the reasons for its amendments. The Commission shall send a copy of its letter to the European Parliament and to the Council. Within a period of six weeks, the Authority may amend the draft regulatory technical standard on the basis of the Commission’s proposed amendments and resubmit it in the form of a formal opinion to the Commission. The Authority shall send a copy of its formal opinion to the European Parliament and to the Council.\nIf, on the expiry of that six-week period, the Authority has not submitted an amended draft regulatory technical standard, or has submitted a draft regulatory technical standard that is not amended in a way consistent with the Commission’s proposed amendments, the Commission may adopt the regulatory technical standard with the amendments it considers relevant, or reject it.\nThe Commission may not change the content of a draft regulatory technical standard prepared by the Authority without prior coordination with the Authority, as set out in this Article.\n2. Where the Authority has not submitted a draft regulatory technical standard within the time limit set out in the legislative acts referred to in Article 1(2), the Commission may request such a draft within a new time limit. The Authority shall inform the European Parliament, the Council and the Commission, in due time, that it will not comply with the new time limit.\n3. Only where the Authority does not submit a draft regulatory technical standard to the Commission within the time limits in accordance with paragraph 2, may the Commission adopt a regulatory technical standard by means of a delegated act without a draft from the Authority.\nThe Commission shall conduct open public consultations on draft regulatory technical standards and analyse the potential related costs and benefits, unless such consultations and analyses are disproportionate in relation to the scope and impact of the draft regulatory technical standards concerned or in relation to the particular urgency of the matter. The Commission shall also request the advice of the Securities and Markets Stakeholder Group referred to in Article 37.\nThe Commission shall immediately forward the draft regulatory technical standard to the European Parliament and the Council.\nThe Commission shall send its draft regulatory technical standard to the Authority. Within a period of 6 weeks, the Authority may amend the draft regulatory technical standard and submit it in the form of a formal opinion to the Commission. The Authority shall send a copy of its formal opinion to the European Parliament and to the Council.\nIf, on the expiry of the six-week period referred to in the fourth subparagraph, the Authority has not submitted an amended draft regulatory technical standard, the Commission may adopt the regulatory technical standard.\nIf the Authority has submitted an amended draft regulatory technical standard within the six-week period, the Commission may amend the draft regulatory technical standard on the basis of the Authority’s proposed amendments or adopt the regulatory technical standard with the amendments it considers relevant. The Commission shall not change the content of the draft regulatory technical standard prepared by the Authority without prior coordination with the Authority, as set out in this Article.\n4. The regulatory technical standards shall be adopted by means of regulations or decisions. The words regulatory technical standard shall appear in the title of such regulations or decisions. Those standards shall be published in the Official Journal of the European Union and shall enter into force on the date stated therein.",
+        "after": "Article 10\nRegulatory technical standards\n1. Where the European Parliament and the Council delegate power to the Commission to adopt regulatory technical standards by means of delegated acts pursuant to Article 290 TFEU in order to ensure consistent harmonisation in the areas specifically set out in the legislative acts referred to in Article 1(2) of this Regulation, the Authority may develop draft regulatory technical standards. The Authority shall submit its draft regulatory technical standards to the Commission for adoption. At the same time, the Authority shall forward those draft regulatory technical standards for information to the European Parliament and to the Council.\nRegulatory technical standards shall be technical, shall not imply strategic decisions or policy choices and their content shall be delimited by the legislative acts on which they are based.\nBefore submitting them to the Commission, the Authority shall conduct open public consultations on draft regulatory technical standards and shall analyse the potential related costs and benefits, unless such consultations and analyses are highly disproportionate in relation to the scope and impact of the draft regulatory technical standards concerned or in relation to the particular urgency of the matter. The Authority shall also request the advice of the Securities and Markets Stakeholder Group referred to in Article 37.\nWithin three months of receipt of a draft regulatory technical standard, the Commission shall decide whether to adopt it. The Commission shall inform the European Parliament and the Council, in due time, where the adoption cannot take place within the three-month period. The Commission may adopt the draft regulatory technical standard in part only, or with amendments, where the Union’s interests so require.\nWhere the Commission intends not to adopt a draft regulatory technical standard or to adopt it in part or with amendments, it shall send the draft regulatory technical standard back to the Authority, explaining why it does not adopt it, or explaining the reasons for its amendments. The Commission shall send a copy of its letter to the European Parliament and to the Council. Within a period of six weeks, the Authority may amend the draft regulatory technical standard on the basis of the Commission’s proposed amendments and resubmit it in the form of a formal opinion to the Commission. The Authority shall send a copy of its formal opinion to the European Parliament and to the Council.\nIf, on the expiry of that six-week period, the Authority has not submitted an amended draft regulatory technical standard, or has submitted a draft regulatory technical standard that is not amended in a way consistent with the Commission’s proposed amendments, the Commission may adopt the regulatory technical standard with the amendments it considers relevant, or reject it.\nThe Commission may not change the content of a draft regulatory technical standard prepared by the Authority without prior coordination with the Authority, as set out in this Article.\n2. Where the Authority has not submitted a draft regulatory technical standard within the time limit set out in the legislative acts referred to in Article 1(2), the Commission may request such a draft within a new time limit. The Authority shall inform the European Parliament, the Council and the Commission, in due time, that it will not comply with the new time limit.\n3. Only where the Authority does not submit a draft regulatory technical standard to the Commission within the time limits in accordance with paragraph 2, may the Commission adopt a regulatory technical standard by means of a delegated act without a draft from the Authority.\nThe Commission shall conduct open public consultations on draft regulatory technical standards and analyse the potential related costs and benefits, unless such consultations and analyses are disproportionate in relation to the scope and impact of the draft regulatory technical standards concerned or in relation to the particular urgency of the matter. The Commission shall also request the advice of the Securities and Markets Stakeholder Group referred to in Article 37.\nThe Commission shall immediately forward the draft regulatory technical standard to the European Parliament and the Council.\nThe Commission shall send its draft regulatory technical standard to the Authority. Within a period of 6 weeks, the Authority may amend the draft regulatory technical standard and submit it in the form of a formal opinion to the Commission. The Authority shall send a copy of its formal opinion to the European Parliament and to the Council.\nIf, on the expiry of the six-week period referred to in the fourth subparagraph, the Authority has not submitted an amended draft regulatory technical standard, the Commission may adopt the regulatory technical standard.\nIf the Authority has submitted an amended draft regulatory technical standard within the six-week period, the Commission may amend the draft regulatory technical standard on the basis of the Authority’s proposed amendments or adopt the regulatory technical standard with the amendments it considers relevant. The Commission shall not change the content of the draft regulatory technical standard prepared by the Authority without prior coordination with the Authority, as set out in this Article.\n4. The regulatory technical standards shall be adopted by means of regulations or decisions. The words regulatory technical standard shall appear in the title of such regulations or decisions. Those standards shall be published in the Official Journal of the European Union and shall enter into force on the date stated therein.",
         "previous_location": null,
         "changed_within": [
           "AR 10 PA 1 ALN 1",
@@ -1117,6 +1135,7 @@
           "AR 10 PA 3 ALN 1",
           "AR 10 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1153,27 +1172,15 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 now describes the Authority submitting draft regulatory technical standards to the Commission for adoption rather than endorsement, adds a requirement that the Authority forward those drafts to the European Parliament and Council for information at the same time, and requires the Commission to inform the European Parliament and Council if adoption cannot occur within the three-month period, while the consultation threshold changes from consultations being disproportionate to being highly disproportionate.",
+          "text": "Paragraph 1 now describes the Authority submitting draft regulatory technical standards to the Commission for adoption rather than endorsement, with simultaneous forwarding to the European Parliament and Council, and the Commission's three-month decision duty includes a new requirement to inform Parliament and the Council if adoption cannot occur within that period, while the Commission's rejection letter must also be copied to Parliament and the Council.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32010R1095",
-                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
-                },
-                "version": "02010R1095-20140523",
-                "location": "AR 10"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_10",
-              "label": "Art. 10, 02010R1095-20140523"
-            },
             {
               "ref": {
                 "act": {
@@ -1190,22 +1197,9 @@
           ]
         },
         {
-          "text": "Paragraph 2 adds a requirement that the Authority inform the European Parliament, the Council and the Commission in due time if it will not meet a new time limit for submitting a draft.",
+          "text": "Paragraph 2 adds a duty for the Authority to inform the European Parliament, the Council and the Commission in due time if it will not meet a new time limit set after an initial missed deadline.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32010R1095",
-                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
-                },
-                "version": "02010R1095-20140523",
-                "location": "AR 10"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_10",
-              "label": "Art. 10, 02010R1095-20140523"
-            },
             {
               "ref": {
                 "act": {
@@ -1222,7 +1216,7 @@
           ]
         },
         {
-          "text": "Paragraph 3 changes the wording from requesting the opinion or advice of the Stakeholder Group to requesting its advice, and paragraph 4 adds a requirement that the words regulatory technical standard appear in the title of the regulations or decisions adopting them.",
+          "text": "Paragraph 4 adds a requirement that the words regulatory technical standard appear in the title of the regulations or decisions adopting such standards, a specification absent from the earlier text.",
           "fallback": false,
           "citations": [
             {
@@ -1270,11 +1264,14 @@
           "version": "02010R1095-20200101",
           "location": "AR 13"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Objections to regulatory technical standards",
+        "before": "Article 13\nObjections to regulatory technical standards\n1. The European Parliament or the Council may object to a regulatory technical standard within a period of three months from the date of notification of the regulatory technical standard adopted by the Commission. At the initiative of the European Parliament or the Council that period shall be extended by three months.\nWhere the Commission adopts a regulatory technical standard which is the same as the draft regulatory technical standard submitted by the Authority, the period during which the European Parliament and the Council may object shall be one month from the date of notification. At the initiative of the European Parliament or the Council that period shall be extended by one month. That extended period may be further extended by one month at initiative of the European Parliament or the Council.\n2. If, on the expiry of the period referred to in paragraph 1, neither the European Parliament nor the Council has objected to the regulatory technical standard, it shall be published in the Official Journal of the European Union and shall enter into force on the date stated therein.\nThe regulatory technical standard may be published in the Official Journal of the European Union and enter into force before the expiry of that period if the European Parliament and the Council have both informed the Commission of their intention not to raise objections.\n3. If either the European Parliament or the Council objects to a regulatory technical standard within the period referred to in paragraph 1, it shall not enter into force. In accordance with Article 296 TFEU, the institution which objects shall state the reasons for objecting to the regulatory technical standard.",
+        "after": "Article 13\nObjections to regulatory technical standards\n1. The European Parliament or the Council may object to a regulatory technical standard within a period of three months from the date of notification of the regulatory technical standard adopted by the Commission. At the initiative of the European Parliament or the Council that period shall be extended by three months.\n2. If, on the expiry of the period referred to in paragraph 1, neither the European Parliament nor the Council has objected to the regulatory technical standard, it shall be published in the Official Journal of the European Union and shall enter into force on the date stated therein.\nThe regulatory technical standard may be published in the Official Journal of the European Union and enter into force before the expiry of that period if the European Parliament and the Council have both informed the Commission of their intention not to raise objections.\n3. If either the European Parliament or the Council objects to a regulatory technical standard within the period referred to in paragraph 1, it shall not enter into force. In accordance with Article 296 TFEU, the institution which objects shall state the reasons for objecting to the regulatory technical standard.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 13 PA 1 ALN 2"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1286,14 +1283,15 @@
         "dates_added": [],
         "in_force": "2020-01-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -1310,13 +1308,47 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The second paragraph of Article 13(1), which set a shorter one-month objection period (extendable by up to two further months) for cases where the Commission adopts a regulatory technical standard identical to the draft submitted by the Authority, has been removed, leaving only the three-month objection period extendable by three months.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20140523",
+                "location": "AR 13"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_13",
+              "label": "Art. 13, 02010R1095-20140523"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20200101",
+                "location": "AR 13"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_13",
+              "label": "Art. 13, 02010R1095-20200101"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1345,6 +1377,7 @@
           "AR 15 PA 3 ALN 1",
           "AR 15 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1381,7 +1414,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1496,6 +1530,7 @@
           "AR 16 PA 2a",
           "AR 16 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1532,7 +1567,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1628,6 +1664,7 @@
         "after": "Article 16a\nOpinions\n1. The Authority may, upon a request from the European Parliament, from the Council or from the Commission, or on its own initiative, provide opinions to the European Parliament, the Council and the Commission on all issues related to its area of competence.\n2. The request referred to in paragraph 1 may include a public consultation or a technical analysis.\n3. With regard to the prudential assessment of mergers and acquisitions falling within the scope of Directive 2014/65/EU and which according to that Directive require consultation between competent authorities from two or more Member States, the Authority may, at the request of one of the competent authorities concerned, issue and publish an opinion on a prudential assessment, except in relation to the criteria set out in in point (e) of Article 13(1) of Directive 2014/65/EU. The opinion shall be issued promptly and, in any event, before the end of the assessment period in accordance with Directive 2014/65/EU.\n4. The Authority may, upon a request from the European Parliament, from the Council or from the Commission provide technical advice to the European Parliament, to the Council and to the Commission in the areas set out in the legislative acts referred to in Article 1(2).",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1665,7 +1702,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1729,6 +1767,7 @@
         "after": "Article 16b\nQuestions and answers\n1. Without prejudice to paragraph 5 of this Article, questions relating to the practical application or implementation of the provisions of legislative acts referred to in Article 1(2), associated delegated and implementing acts, and guidelines and recommendations, adopted pursuant to those legislative acts, may be submitted by any natural or legal person, including competent authorities and Union institutions and bodies, to the Authority in any official language of the Union.\nBefore submitting a question to the Authority, financial market participants shall consider whether to address the question in the first place to their competent authority.\nBefore publishing answers to admissible questions, the Authority may seek further clarification on questions asked by the natural or legal person referred to in this paragraph.\n2. Answers by the Authority to questions as referred to in paragraph 1 shall be non-binding. Answers shall be made available at least in the language in which the question was submitted.\n3. The Authority shall establish and maintain a web-based tool available on its website for the submission of questions and the timely publication of all questions received as well as all answers to all admissible questions pursuant to paragraph 1, unless such publication is in conflict with the legitimate interest of those persons or would involve risks to the stability of the financial system. The Authority may reject questions it does not intend to answer. Rejected questions shall be published by the Authority on its website for a period of two months.\n4. Three voting members of the Board of Supervisors may request the Board of Supervisors to decide pursuant to Article 44 whether to address the issue of the admissible question referred to in paragraph 1 of this Article in guidelines pursuant to Article 16, to request advice from the Stakeholder Group referred to in Article 37, to review questions and answers at appropriate intervals, to conduct open public consultations or to analyse potential related costs and benefits. Such consultations and analyses shall be proportionate in relation to the scope, nature and impact of the draft questions and answers concerned or in relation to the particular urgency of the matter. When involving the Stakeholder Group referred to in Article 37, a duty of confidentiality shall apply.\n5. The Authority shall forward questions that require the interpretation of Union law to the Commission. The Authority shall publish any answers provided by the Commission.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1766,7 +1805,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1837,6 +1877,7 @@
           "AR 17 PA 7 ALN 1",
           "AR 17 PA 7 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1873,7 +1914,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1969,6 +2011,7 @@
         "after": "Article 17a\nProtection of reporting persons\n1. The Authority shall have in place dedicated reporting channels for receiving and handling information provided by a natural or legal person reporting on actual or potential breaches, abuse of law, or non-application of Union law.\n2. The natural or legal persons reporting through those channels shall be protected against retaliation in accordance with Directive (EU) 2019/1937 of the European Parliament and of the Council\nDirective (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17)., where applicable.\n3. The Authority shall ensure that all information may be submitted anonymously or confidentially, and safely. Where the Authority deems that the submitted information contains evidence or significant indications of a material breach, it shall provide feedback to the reporting person.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2006,7 +2049,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2072,6 +2116,7 @@
         "changed_within": [
           "AR 18 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2108,7 +2153,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2195,6 +2241,7 @@
           "AR 19 PA 3a",
           "AR 19 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2231,7 +2278,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2332,6 +2380,7 @@
           "AR 21 PA 2 ALN 1 PTA (b)",
           "AR 21 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2368,7 +2417,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2495,6 +2545,7 @@
           "AR 22 PA 4 ALN 2",
           "AR 22 PA 4 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2531,7 +2582,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2629,6 +2681,7 @@
         "changed_within": [
           "AR 23 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2665,7 +2718,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2724,11 +2778,14 @@
           "version": "02010R1095-20200101",
           "location": "AR 27"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "European system of resolution and funding arrangements",
+        "before": "Article 27\nEuropean system of resolution and funding arrangements\n1. In the areas of its competence, the Authority shall contribute to developing methods for the resolution of failing key financial market participants in ways which avoid contagion, allow them to be wound down in an orderly and timely manner, and, where applicable, including coherent and credible funding mechanisms as appropriate.\n2. The Authority shall contribute to the work on the level playing field issues and cumulative impacts of any systems of levies and contributions on financial institutions that may be introduced to ensure fair burden sharing and incentives to contain systemic risk as a part of a coherent and credible resolution framework.\nThe review of this Regulation provided for in Article 81 shall in particular examine the possible enhancement of the role of the Authority in a framework of crisis prevention, management and resolution.",
+        "after": "Article 27\nEuropean system of resolution and funding arrangements\n1. In the areas of its competence, the Authority shall contribute to developing methods for the resolution of failing key financial market participants in ways which avoid contagion, allow them to be wound down in an orderly and timely manner, and, where applicable, including coherent and credible funding mechanisms as appropriate.\n2. The Authority shall contribute to the work on the level playing field issues and cumulative impacts of any systems of levies and contributions on financial institutions that may be introduced to ensure fair burden sharing and incentives to contain systemic risk as a part of a coherent and credible resolution framework.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 27 PA 2 ALN 1"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2740,14 +2797,15 @@
         "dates_added": [],
         "in_force": "2020-01-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -2764,13 +2822,47 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The sentence stating that the review of the Regulation under Article 81 would examine a possible enhancement of the Authority's role in crisis prevention, management and resolution has been removed from paragraph 2.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20140523",
+                "location": "AR 27"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_27",
+              "label": "Art. 27, 02010R1095-20140523"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20200101",
+                "location": "AR 27"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_27",
+              "label": "Art. 27, 02010R1095-20200101"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -2786,17 +2878,19 @@
         },
         "heading": "Common supervisory culture",
         "before": "Article 29\nCommon supervisory culture\n1. The Authority shall play an active role in building a common Union supervisory culture and consistent supervisory practices, as well as in ensuring uniform procedures and consistent approaches throughout the Union. The Authority shall carry out, at a minimum, the following activities:\n(a) providing opinions to competent authorities;\n(b) promoting an effective bilateral and multilateral exchange of information between competent authorities, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislation;\n(c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);\n(d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and\n(e) establishing sectoral and cross-sectoral training programmes, facilitating personnel exchanges and encouraging competent authorities to intensify the use of secondment schemes and other tools.\n2. The Authority may, as appropriate, develop new practical instruments and convergence tools to promote common supervisory approaches and practices.",
-        "after": "Article 29\nCommon supervisory culture\n1. The Authority shall play an active role in building a common Union supervisory culture and consistent supervisory practices, as well as in ensuring uniform procedures and consistent approaches throughout the Union. The Authority shall carry out, at a minimum, the following activities:\n(a) providing opinions to competent authorities;\n(aa) establishing Union strategic supervisory priorities in accordance with Article 29a;\n(ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;\n(b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;\n(c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);\n(d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and\n(e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouraging competent authorities to intensify the use of secondment schemes and other tools; and\n(f) putting in place a monitoring system to assess material environmental, social and governance-related risks, taking into account the Paris Agreement to the United Nations Framework Convention on Climate Change.\n2. The Authority may, as appropriate, develop new practical instruments and convergence tools to promote common supervisory approaches and practices.\nFor the purpose of establishing a common supervisory culture, the Authority shall develop and maintain an up-to-date Union supervisory handbook on the supervision of financial markets participants in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and size of financial institutions and of markets, including changes due to technological innovation, of financial market participants and markets. The Union supervisory handbook shall set out best practices and shall specify high-quality methodologies and processes.\nThe Authority shall, where appropriate, conduct open public consultations regarding the opinions referred to in point (a) of paragraph 1, and tools and instruments referred to in this paragraph. It shall also, where appropriate, analyse the related potential costs and benefits. Such consultations and analyses shall be proportionate in relation to the scope, nature and impact of the opinions or tools and instruments. The Authority shall, where appropriate, also request advice from the Securities and Markets Stakeholder Group.",
+        "after": "Article 29\nCommon supervisory culture\n1. The Authority shall play an active role in building a common Union supervisory culture and consistent supervisory practices, as well as in ensuring uniform procedures and consistent approaches throughout the Union. The Authority shall carry out, at a minimum, the following activities:\n(a) providing opinions to competent authorities;\n(aa) establishing Union strategic supervisory priorities in accordance with Article 29a;\n(ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;\n(b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;\n(c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);\n(d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;\n(e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouraging competent authorities to intensify the use of secondment schemes and other tools; and\n(f) putting in place a monitoring system to assess material environmental, social and governance-related risks, taking into account the Paris Agreement to the United Nations Framework Convention on Climate Change.\n2. The Authority may, as appropriate, develop new practical instruments and convergence tools to promote common supervisory approaches and practices.\nFor the purpose of establishing a common supervisory culture, the Authority shall develop and maintain an up-to-date Union supervisory handbook on the supervision of financial markets participants in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and size of financial institutions and of markets, including changes due to technological innovation, of financial market participants and markets. The Union supervisory handbook shall set out best practices and shall specify high-quality methodologies and processes.\nThe Authority shall, where appropriate, conduct open public consultations regarding the opinions referred to in point (a) of paragraph 1, and tools and instruments referred to in this paragraph. It shall also, where appropriate, analyse the related potential costs and benefits. Such consultations and analyses shall be proportionate in relation to the scope, nature and impact of the opinions or tools and instruments. The Authority shall, where appropriate, also request advice from the Securities and Markets Stakeholder Group.",
         "previous_location": null,
         "changed_within": [
           "AR 29 PA 1 ALN 1 PTA (aa)",
           "AR 29 PA 1 ALN 1 PTA (ab)",
           "AR 29 PA 1 ALN 1 PTA (b)",
+          "AR 29 PA 1 ALN 1 PTA (d)",
           "AR 29 PA 1 ALN 1 PTA (e)",
           "AR 29 PA 1 ALN 1 PTA (f)",
           "AR 29 PA 2 ALN 2",
           "AR 29 PA 2 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2833,12 +2927,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Two new activities were added to the list of tasks the Authority must carry out at a minimum: establishing Union strategic supervisory priorities and establishing coordination groups to promote supervisory convergence and identify best practices.",
+          "text": "The list of activities the Authority must carry out at a minimum gains two new points, establishing Union strategic supervisory priorities and establishing coordination groups to promote supervisory convergence and identify best practices, inserted before the existing point on exchanging information between competent authorities.",
           "fallback": false,
           "citations": [
             {
@@ -2857,7 +2952,7 @@
           ]
         },
         {
-          "text": "The information-exchange duty now explicitly covers issues such as cyber security and cyber-attacks, the training-programme duty now explicitly includes technological innovation, and a new duty was added to put in place a monitoring system for material environmental, social and governance-related risks that takes into account the Paris Agreement.",
+          "text": "The point on exchanging information between competent authorities now specifies that this covers all relevant issues including cyber security and cyber-attacks, and refers to confidentiality and data protection provisions in relevant Union legislative acts rather than relevant Union legislation.",
           "fallback": false,
           "citations": [
             {
@@ -2889,7 +2984,7 @@
           ]
         },
         {
-          "text": "Paragraph 2 gained new text requiring the Authority to develop and maintain a Union supervisory handbook and, where appropriate, to conduct open public consultations and cost-benefit analyses on its opinions, tools and instruments, and to seek advice from the Securities and Markets Stakeholder Group.",
+          "text": "The training-programmes point now mentions technological innovation, a new point is added on putting in place a monitoring system to assess material environmental, social and governance-related risks with reference to the Paris Agreement, and paragraph 2 gains new text requiring the Authority to develop and maintain a Union supervisory handbook and, where appropriate, to conduct public consultations and cost-benefit analysis and seek advice from the Securities and Markets Stakeholder Group.",
           "fallback": false,
           "citations": [
             {
@@ -2929,6 +3024,7 @@
         "after": "Article 29a\nUnion strategic supervisory priorities\nFollowing a discussion in the Board of Supervisors and taking into account contributions received from competent authorities, existing work by the Union institutions, and analysis, warnings and recommendations published by the ESRB, the Authority shall, at least every three years, by 31 March, identify up to two priorities of Union-wide relevance which shall reflect future developments and trends. Competent authorities shall take those priorities into account when drawing up their work programmes and shall notify the Authority accordingly. The Authority shall discuss the relevant activities by the competent authorities in the following year and draw conclusions. The Authority shall discuss possible follow up which may include guidelines, recommendations to competent authorities, and peer reviews, in the respective area.\nThe priorities of Union-wide relevance identified by the Authority shall not prevent competent authorities from applying their best practices, acting on their additional priorities and developments, and national specificities shall be considered.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2966,7 +3062,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3068,6 +3165,7 @@
           "AR 30 PA 7",
           "AR 30 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3104,7 +3202,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3218,6 +3317,7 @@
           "AR 31 PA 3",
           "AR 31 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3254,7 +3354,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3350,6 +3451,7 @@
         "after": "Article 31a\nInformation exchange on fitness and propriety\nThe Authority shall, together with the European Supervisory Authority (European Banking Authority) and with the European Supervisory Authority (European Insurance and Occupational Pensions Authority), establish a system for the exchange of information relevant to the assessment of the fitness and propriety of holders of qualifying holdings, directors and key function holders of financial market participant by competent authorities in accordance with the legislative acts referred to in Article 1(2).",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3387,7 +3489,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3451,6 +3554,7 @@
         "after": "Article 31b\nCoordination function in relation to orders, transactions and activities with significant cross-border effects\nWhere a competent authority has evidence or clear indications from several different sources to suspect that orders, transactions or any other activity with significant cross-border effects threaten the orderly functioning and integrity of financial markets or the financial stability in the Union, it shall promptly notify the Authority and provide the relevant information. The Authority may issue an opinion on appropriate follow-up to the competent authorities of the Member States where the suspected activity has occurred.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3488,7 +3592,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3561,6 +3666,7 @@
           "AR 32 PA 2 ALN 1 PTA (d)",
           "AR 32 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3597,7 +3703,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3731,6 +3838,7 @@
           "AR 33 PA 5",
           "AR 33 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3767,7 +3875,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3861,21 +3970,22 @@
     },
     {
       "change": {
-        "change_type": "MODIFIED",
+        "change_type": "DELETED",
         "provision": {
           "act": {
             "corpus": "eu",
             "key": "32010R1095",
             "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
           },
-          "version": "02010R1095-20200101",
+          "version": "02010R1095-20140523",
           "location": "AR 34"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Other tasks",
+        "before": "Article 34\nOther tasks\n1. The Authority may, upon a request from the European Parliament, the Council or the Commission, or on its own initiative, provide opinions to the European Parliament, the Council and the Commission on all issues related to its area of competence.\n2. With regard to prudential assessments of mergers and acquisitions falling within the scope of Directive 2004/39/EC, as amended by Directive 2007/44/EC, and which according to that Directive require consultation between competent authorities from two or more Member States, the Authority may, on application of one of the competent authorities concerned, issue and publish an opinion on a prudential assessment, except in relation to the criteria in Article 10b(e) of Directive 2004/39/EC. The opinion shall be issued promptly and in any event before the end of the assessment period in accordance with Directive 2004/39/EC, as amended by Directive 2007/44/EC. Article 35 shall apply to the areas in respect of which the Authority may issue an opinion.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3888,13 +3998,15 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -3911,13 +4023,34 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "kind_mismatch"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 34, titled \"Other tasks,\" which allowed the Authority to issue opinions to the European Parliament, Council and Commission and to issue opinions on certain prudential assessments of mergers and acquisitions, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20140523",
+                "location": "AR 34"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_34",
+              "label": "Art. 34, 02010R1095-20140523"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -3933,7 +4066,7 @@
         },
         "heading": "Relationship with the ESRB",
         "before": "Article 36\nRelationship with the ESRB\n1. The Authority shall cooperate closely and on a regular basis with the ESRB.\n2. The Authority shall provide the ESRB with regular and timely information necessary for the achievement of its tasks. Any data necessary for the achievement of its tasks that are not in summary or aggregate form shall be provided, without delay, to the ESRB upon a reasoned request, as specified in Article 15 of Regulation (EU) No 1092/2010. The Authority, in cooperation with the ESRB, shall have in place adequate internal procedures for the transmission of confidential information, in particular information regarding individual financial market participants.\n3. The Authority shall, in accordance with paragraphs 4 and 5, ensure a proper follow-up to ESRB warnings and recommendations referred to in Article 16 of Regulation (EU) No 1092/2010.\n4. On receipt of a warning or recommendation from the ESRB addressed to the Authority, the Authority shall convene a meeting of the Board of Supervisors without delay and assess the implications of such a warning or recommendation for the fulfilment of its tasks.\nIt shall decide, by the relevant decision-making procedure, on any actions to be taken in accordance with the powers conferred upon it by this Regulation for addressing the issues identified in the warnings and recommendations.\nIf the Authority does not act on a recommendation, it shall explain to the ESRB and the Council its reasons for not doing so.\n5. On receipt of a warning or recommendation from the ESRB addressed to a competent national supervisory authority, the Authority shall, where relevant, use the powers conferred upon it by this Regulation to ensure a timely follow-up.\nWhere the addressee intends not to follow the recommendation of the ESRB, it shall inform and discuss with the Board of Supervisors its reasons for not acting.\nThe competent authority shall take due account of the views of the Board of Supervisors when informing the Council and the ESRB in accordance with Article 17 of Regulation (EU) No 1092/2010.\n6. In discharging the tasks set out in this Regulation, the Authority shall take the utmost account of the warnings and recommendations of the ESRB.",
-        "after": "Article 36\nRelationship with the ESRB\n1. The Authority shall cooperate closely and on a regular basis with the ESRB.\n2. The Authority shall provide the ESRB with regular and timely information necessary for the achievement of its tasks. Any data necessary for the achievement of its tasks that are not in summary or aggregate form shall be provided, without delay, to the ESRB upon a reasoned request, as specified in Article 15 of Regulation (EU) No 1092/2010. The Authority, in cooperation with the ESRB, shall have in place adequate internal procedures for the transmission of confidential information, in particular information regarding individual financial market participants.\n3. The Authority shall, in accordance with paragraphs 4 and 5, ensure a proper follow-up to ESRB warnings and recommendations referred to in Article 16 of Regulation (EU) No 1092/2010.\n4. On receipt of a warning or recommendation from the ESRB addressed to the Authority, the Authority shall discuss that warning or recommendation at the next meeting of the Board of Supervisors or, where appropriate, earlier, in order to assess the implications of, and possible follow-up to, such a warning or recommendation for the fulfilment of its tasks.\nIt shall decide, by the relevant decision-making procedure, on any actions to be taken in accordance with the powers conferred upon it by this Regulation for addressing the issues identified in the warnings and recommendations.\nIf the Authority does not act on a warning or recommendation, it shall explain to the ESRB its reasons for not doing so. The ESRB shall inform the European Parliament thereof in accordance with Article 19(5) of Regulation (EU) No 1092/2010. The ESRB shall also inform the Council thereof.\n5. On receipt of a warning or recommendation from the ESRB addressed to a competent authority, the Authority shall, where relevant, use the powers conferred upon it by this Regulation to ensure a timely follow-up.\nWhere the addressee intends not to follow the recommendation of the ESRB, it shall inform and discuss with the Board of Supervisors its reasons for not acting.\nWhere the competent authority, in accordance with Article 17(1) of Regulation (EU) No 1092/2010, informs the European Parliament, the Council, the Commission and the ESRB of the actions it has undertaken in response to a recommendation of the ESRB, it shall take due account of the views of the Board of Supervisors.\n6. In discharging the tasks set out in this Regulation, the Authority shall take the utmost account of the warnings and recommendations of the ESRB.",
+        "after": "Article 36\nRelationship with the ESRB\n1. The Authority shall cooperate closely and on a regular basis with the ESRB.\n2. The Authority shall provide the ESRB with regular and timely information necessary for the achievement of its tasks. Any data necessary for the achievement of its tasks that are not in summary or aggregate form shall be provided, without delay, to the ESRB upon a reasoned request, as specified in Article 15 of Regulation (EU) No 1092/2010. The Authority, in cooperation with the ESRB, shall have in place adequate internal procedures for the transmission of confidential information, in particular information regarding individual financial market participants.\n4. On receipt of a warning or recommendation from the ESRB addressed to the Authority, the Authority shall discuss that warning or recommendation at the next meeting of the Board of Supervisors or, where appropriate, earlier, in order to assess the implications of, and possible follow-up to, such a warning or recommendation for the fulfilment of its tasks.\nIt shall decide, by the relevant decision-making procedure, on any actions to be taken in accordance with the powers conferred upon it by this Regulation for addressing the issues identified in the warnings and recommendations.\nIf the Authority does not act on a warning or recommendation, it shall explain to the ESRB its reasons for not doing so. The ESRB shall inform the European Parliament thereof in accordance with Article 19(5) of Regulation (EU) No 1092/2010. The ESRB shall also inform the Council thereof.\n5. On receipt of a warning or recommendation from the ESRB addressed to a competent authority, the Authority shall, where relevant, use the powers conferred upon it by this Regulation to ensure a timely follow-up.\nWhere the addressee intends not to follow the recommendation of the ESRB, it shall inform and discuss with the Board of Supervisors its reasons for not acting.\nWhere the competent authority, in accordance with Article 17(1) of Regulation (EU) No 1092/2010, informs the European Parliament, the Council, the Commission and the ESRB of the actions it has undertaken in response to a recommendation of the ESRB, it shall take due account of the views of the Board of Supervisors.",
         "previous_location": null,
         "changed_within": [
           "AR 36 PA 4 ALN 1",
@@ -3941,8 +4074,11 @@
           "AR 36 PA 4 ALN 3",
           "AR 36 PA 5 ALN 1",
           "AR 36 PA 5 ALN 2",
-          "AR 36 PA 5 ALN 3"
+          "AR 36 PA 5 ALN 3",
+          "AR 36 PA 3",
+          "AR 36 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3979,12 +4115,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 4 changes the Authority's response to an ESRB warning or recommendation addressed to it from convening a Board of Supervisors meeting without delay to discussing the matter at the next Board of Supervisors meeting or earlier where appropriate, and it adds that if the Authority does not act, the ESRB is to inform the European Parliament and the Council, rather than the Authority explaining directly to the Council as before.",
+          "text": "Paragraph 3, which previously stated that the Authority shall ensure a proper follow-up to ESRB warnings and recommendations in accordance with paragraphs 4 and 5, has been removed, and paragraph 6 on taking utmost account of ESRB warnings and recommendations has also been removed.",
           "fallback": false,
           "citations": [
             {
@@ -4016,7 +4153,39 @@
           ]
         },
         {
-          "text": "Paragraph 5 replaces the reference to a 'competent national supervisory authority' with 'competent authority' and rewrites how informing the Council and ESRB under the Regulation (EU) No 1092/2010 provisions is described, now referencing Article 17(1) and mentioning that the competent authority informs the European Parliament, Council, Commission and ESRB while taking due account of the Board of Supervisors' views.",
+          "text": "In paragraph 4, the requirement to convene a meeting of the Board of Supervisors without delay has been replaced by a requirement to discuss the warning or recommendation at the next Board of Supervisors meeting or earlier where appropriate, and the sentence on not acting on a recommendation now covers not acting on a warning or recommendation, removes the direct obligation to explain to the Council, and adds that the ESRB shall inform the European Parliament under Article 19(5) of Regulation (EU) No 1092/2010 and shall also inform the Council.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20140523",
+                "location": "AR 36"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_36",
+              "label": "Art. 36, 02010R1095-20140523"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20200101",
+                "location": "AR 36"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_36",
+              "label": "Art. 36, 02010R1095-20200101"
+            }
+          ]
+        },
+        {
+          "text": "In paragraph 5, the addressee is now described as a competent authority rather than a competent national supervisory authority, and the final sentence no longer refers to the competent authority informing the Council and the ESRB under Article 17 of Regulation (EU) No 1092/2010, instead referring to the competent authority informing the European Parliament, the Council, the Commission and the ESRB of actions taken in response to a recommendation, in accordance with Article 17(1) of that Regulation, while taking due account of the views of the Board of Supervisors.",
           "fallback": false,
           "citations": [
             {
@@ -4081,6 +4250,7 @@
           "AR 37 PA 5 ALN 3",
           "AR 37 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4117,7 +4287,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4246,6 +4417,7 @@
           "AR 39 PA 5 ALN 1",
           "AR 39 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4282,7 +4454,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4407,6 +4580,7 @@
           "AR 40 PA 1 ALN 1 PTA (a)",
           "AR 40 PA 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4443,7 +4617,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4534,6 +4709,7 @@
           "AR 41 PA 5",
           "AR 41 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4570,7 +4746,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4699,6 +4876,7 @@
           "AR 42 PA 4",
           "AR 42 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4733,7 +4911,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4839,13 +5018,16 @@
         },
         "heading": "Tasks",
         "before": "Article 43\nTasks\n1. The Board of Supervisors shall give guidance to the work of the Authority and shall be in charge of taking the decisions referred to in Chapter II.\n2. The Board of Supervisors shall adopt the opinions, recommendations, and decisions, and issue the advice referred to in Chapter II.\n3. The Board of Supervisors shall appoint the Chairperson.\n4. The Board of Supervisors shall adopt, before 30 September of each year, on the basis of a proposal by the Management Board, the work programme of the Authority for the coming year, and shall transmit it for information to the European Parliament, the Council and the Commission.\nThe work programme shall be adopted without prejudice to the annual budgetary procedure and shall be made public.\n5. The Board of Supervisors shall, on the basis of a proposal by the Management Board, adopt the annual report on the activities of the Authority, including on the performance of the Chairperson’s duties, on the basis of the draft report referred to in Article 53(7) and shall transmit that report to the European Parliament, the Council, the Commission, the Court of Auditors and the European Economic and Social Committee by 15 June each year. The report shall be made public.\n6. The Board of Supervisors shall adopt the multi-annual work programme of the Authority, and shall transmit it for information to the European Parliament, the Council and the Commission.\nThe multi-annual work programme shall be adopted without prejudice to the annual budgetary procedure and shall be made public.\n7. The Board of Supervisors shall adopt the budget in accordance with Article 63.\n8. The Board of Supervisors shall exercise disciplinary authority over the Chairperson and the Executive Director and may remove them from office in accordance with Article 48(5) or Article 51(5) respectively.",
-        "after": "Article 43\nTasks\n1. The Board of Supervisors shall give guidance to the work of the Authority and shall be in charge of taking the decisions referred to in Chapter II. The Board of Supervisors shall adopt the opinions, recommendations, guidelines and decisions of the Authority, and issue the advice referred to in Chapter II, based on a proposal of the relevant internal committee or panel, the Chairperson, or of the Management Board, as applicable.\n2. The Board of Supervisors shall adopt the opinions, recommendations, and decisions, and issue the advice referred to in Chapter II.\n3. The Board of Supervisors shall appoint the Chairperson.\n4. The Board of Supervisors shall adopt, before 30 September of each year, on the basis of a proposal by the Management Board, the work programme of the Authority for the coming year, and shall transmit it for information to the European Parliament, the Council and the Commission.\nThe work programme shall be adopted without prejudice to the annual budgetary procedure and shall be made public.\n5. The Board of Supervisors shall adopt, on the basis of a proposal by the Management Board, the annual report on the activities of the Authority, including on the performance of the Chairperson’s duties, and shall transmit that report to the European Parliament, to the Council, to the Commission, to the Court of Auditors and to the European Economic and Social Committee by 15 June each year. The report shall be made public.\n6. The Board of Supervisors shall adopt the multi-annual work programme of the Authority, and shall transmit it for information to the European Parliament, the Council and the Commission.\nThe multi-annual work programme shall be adopted without prejudice to the annual budgetary procedure and shall be made public.\n7. The Board of Supervisors shall adopt the budget in accordance with Article 63.\n8. The Board of Supervisors shall exercise disciplinary authority over the Chairperson and the Executive Director. It may remove the Executive Director from office in accordance with Article 51(5).",
+        "after": "Article 43\nTasks\n1. The Board of Supervisors shall give guidance to the work of the Authority and shall be in charge of taking the decisions referred to in Chapter II. The Board of Supervisors shall adopt the opinions, recommendations, guidelines and decisions of the Authority, and issue the advice referred to in Chapter II, based on a proposal of the relevant internal committee or panel, the Chairperson, or of the Management Board, as applicable.\n4. The Board of Supervisors shall adopt, before 30 September of each year, on the basis of a proposal by the Management Board, the work programme of the Authority for the coming year, and shall transmit it for information to the European Parliament, the Council and the Commission.\nThe work programme shall be adopted without prejudice to the annual budgetary procedure and shall be made public.\n5. The Board of Supervisors shall adopt, on the basis of a proposal by the Management Board, the annual report on the activities of the Authority, including on the performance of the Chairperson’s duties, and shall transmit that report to the European Parliament, to the Council, to the Commission, to the Court of Auditors and to the European Economic and Social Committee by 15 June each year. The report shall be made public.\n6. The Board of Supervisors shall adopt the multi-annual work programme of the Authority, and shall transmit it for information to the European Parliament, the Council and the Commission.\nThe multi-annual work programme shall be adopted without prejudice to the annual budgetary procedure and shall be made public.\n7. The Board of Supervisors shall adopt the budget in accordance with Article 63.\n8. The Board of Supervisors shall exercise disciplinary authority over the Chairperson and the Executive Director. It may remove the Executive Director from office in accordance with Article 51(5).",
         "previous_location": null,
         "changed_within": [
           "AR 43 PA 1 ALN 1",
           "AR 43 PA 5 ALN 1",
-          "AR 43 PA 8 ALN 1"
+          "AR 43 PA 8 ALN 1",
+          "AR 43 PA 2",
+          "AR 43 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4882,12 +5064,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 now adds that the Board of Supervisors shall adopt the Authority's opinions, recommendations, guidelines and decisions and issue the advice referred to in Chapter II, based on a proposal of the relevant internal committee or panel, the Chairperson, or the Management Board, as applicable, which was not stated before.",
+          "text": "Paragraph 1 now also absorbs the content of the former separate paragraph 2, stating that the Board of Supervisors adopts opinions, recommendations, guidelines and decisions and issues advice based on a proposal of the relevant internal committee or panel, the Chairperson, or the Management Board, as applicable, with guidelines added to the list of instruments and the former standalone paragraph 2 and paragraph 3 on appointing the Chairperson no longer appearing as separate numbered provisions.",
           "fallback": false,
           "citations": [
             {
@@ -4919,7 +5102,7 @@
           ]
         },
         {
-          "text": "Paragraph 5 removes the reference to the draft report under Article 53(7) as the basis for the annual report and rephrases the list of recipients of that report using repeated 'to' before each recipient.",
+          "text": "Paragraph 5 drops the reference to the draft report under Article 53(7) as the basis for the annual report and otherwise rephrases the recipients using repeated 'to' before each institution.",
           "fallback": false,
           "citations": [
             {
@@ -4951,7 +5134,7 @@
           ]
         },
         {
-          "text": "Paragraph 8 no longer refers to removing the Chairperson from office under Article 48(5), and now states that the Board may remove only the Executive Director from office in accordance with Article 51(5).",
+          "text": "Paragraph 8 removes the reference to removing the Chairperson from office under Article 48(5), now stating only that the Board may remove the Executive Director from office in accordance with Article 51(5), split into two sentences.",
           "fallback": false,
           "citations": [
             {
@@ -5004,6 +5187,7 @@
         "after": "Article 43a\nTransparency of decisions adopted by the Board of Supervisors\nNotwithstanding Article 70, within six weeks of each meeting of the Board of Supervisors, the Authority shall, at least, provide the European Parliament with a comprehensive and meaningful record of the proceedings of that meeting that enables a full understanding of the discussions, including an annotated list of decisions. Such record shall not reflect discussions within the Board of Supervisors relating to individual financial market participants, unless otherwise provided for in Article 75(3) or in the legislative acts referred to in Article 1(2).",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5041,7 +5225,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5114,6 +5299,7 @@
           "AR 44 PA 4 ALN 2",
           "AR 44 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5150,7 +5336,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5264,6 +5451,7 @@
           "AR 45 PA 2 ALN 1",
           "AR 45 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5300,7 +5488,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5409,6 +5598,7 @@
         "after": "Article 45a\nDecision-making\n1. Decisions by the Management Board shall be adopted by simple majority of its members whilst striving for consensus. Each member shall have one vote. The Chairperson shall be a voting member.\n2. The Executive Director and a representative of the Commission shall participate in meetings of the Management Board without the right to vote. The representative of the Commission shall have the right to vote on matters referred to in Article 63.\n3. The Management Board shall adopt and make public its rules of procedure.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5446,7 +5636,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5491,6 +5682,7 @@
         "after": "Article 45b\nCoordination Groups\n1. The Management Board may set up coordination groups on its own initiative or upon the request of a competent authority on defined topics for which there may be a need to coordinate having regard to specific market developments. The Management Board shall set up coordination groups on defined topics at the request of five members of the Board of Supervisors.\n2. All competent authorities shall participate in the coordination groups and shall provide, in accordance with Article 35, to the coordination groups the information necessary in order to allow the coordination groups to conduct their coordinating tasks in accordance with their mandate. The work of the coordination groups shall be based on information provided by the competent authorities and any findings identified by the Authority.\n3. The groups shall be chaired by a member of the Management Board. Each year, the respective member of the Management Board in charge of the coordination group shall report to the Board of Supervisors on the main elements of the discussions and findings and, where relevant, make a suggestion for a regulatory follow-up or a peer review in the respective area. Competent authorities shall notify the Authority as to how they have taken into account the work of coordination groups in their activities.\n4. When monitoring market developments that may be the focus of coordination groups, the Authority may request competent authorities in accordance with Article 35 to provide information necessary to allow the Authority to perform its monitoring role.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5528,7 +5720,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5577,6 +5770,7 @@
           "AR 46 ALN 1",
           "AR 46 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5613,7 +5807,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5740,6 +5935,7 @@
           "AR 47 PA 8 ALN 1",
           "AR 47 PA 9"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5776,7 +5972,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5879,6 +6076,7 @@
           "AR 48 PA 4 ALN 1",
           "AR 48 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5915,7 +6113,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6014,6 +6213,7 @@
           "AR 49",
           "AR 49 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6050,7 +6250,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6125,6 +6326,90 @@
     },
     {
       "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32010R1095",
+            "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+          },
+          "version": "02010R1095-20140523",
+          "location": "AR 50"
+        },
+        "heading": "Report",
+        "before": "Article 50\nReport\n1. The European Parliament and the Council may invite the Chairperson or his alternate to make a statement, while fully respecting his independence. The Chairperson shall, make a statement before the European Parliament and answer any questions put by its members, whenever so requested.\n2. The Chairperson shall report in writing on the main activities of the Authority to the European Parliament when requested and at least 15 days before making the statement referred to in paragraph 1.\n3. In addition to the information referred to in Articles 11 to 18 and Articles 20 and 33, the report shall also include any relevant information requested by the European Parliament on an ad-hoc basis.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R2175",
+            "display_name": null
+          }
+        ],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": "2020-01-01",
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "observed",
+            "detail": "32019R2175 A",
+            "change_types": [
+              "INSERTED"
+            ]
+          },
+          "instruction_parse": {
+            "status": "observed",
+            "detail": "AR 003 (45)",
+            "change_types": [
+              "DELETED"
+            ]
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "kind_mismatch"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 50, which set out the Chairperson's obligations to make statements to the European Parliament and to submit a written report on the Authority's main activities, has been removed entirely and no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1095",
+                  "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
+                },
+                "version": "02010R1095-20140523",
+                "location": "AR 50"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_50",
+              "label": "Art. 50, 02010R1095-20140523"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
         "change_type": "INSERTED",
         "provision": {
           "act": {
@@ -6140,6 +6425,7 @@
         "after": "Article 49a\nExpenses\nThe Chairperson shall make public all meetings held with external stakeholders within a period of two weeks following the meeting and any hospitality received. Expenses shall be recorded publicly in accordance with the Staff Regulations.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6177,7 +6463,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6234,66 +6521,6 @@
             "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
           },
           "version": "02010R1095-20200101",
-          "location": "AR 50"
-        },
-        "heading": null,
-        "before": null,
-        "after": null,
-        "previous_location": null,
-        "changed_within": [],
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32019R2175",
-            "display_name": null
-          }
-        ],
-        "dates_removed": [],
-        "dates_added": [],
-        "in_force": "2020-01-01",
-        "applies_from": {
-          "kind": "unknown",
-          "reason": null
-        },
-        "signals": {
-          "structural_diff": {
-            "status": "absent",
-            "detail": "structural_diff",
-            "change_types": []
-          },
-          "corpus_metadata": {
-            "status": "observed",
-            "detail": "32019R2175 A",
-            "change_types": [
-              "INSERTED"
-            ]
-          },
-          "instruction_parse": {
-            "status": "observed",
-            "detail": "AR 003 (45)",
-            "change_types": [
-              "DELETED"
-            ]
-          }
-        },
-        "disputed": true
-      },
-      "outcome": "unexplained",
-      "sentences": [],
-      "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
-    },
-    {
-      "change": {
-        "change_type": "MODIFIED",
-        "provision": {
-          "act": {
-            "corpus": "eu",
-            "key": "32010R1095",
-            "display_name": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC"
-          },
-          "version": "02010R1095-20200101",
           "location": "AR 54"
         },
         "heading": "Establishment",
@@ -6305,6 +6532,7 @@
           "AR 54 PA 2a",
           "AR 54 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6341,7 +6569,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6454,6 +6683,7 @@
           "AR 55 PA 4 ALN 1",
           "AR 55 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6490,7 +6720,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6602,6 +6833,7 @@
           "AR 56 ALN 1",
           "AR 56 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6638,7 +6870,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6734,6 +6967,7 @@
           "AR 57 PA 4 ALN 1",
           "AR 57 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6768,7 +7002,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -6883,6 +7118,7 @@
           "AR 58 PA 3 ALN 2",
           "AR 58 PA 3 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6919,7 +7155,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -7017,6 +7254,7 @@
         "changed_within": [
           "AR 59 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7053,7 +7291,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -7120,6 +7359,7 @@
           "AR 60 PA 2 ALN 1",
           "AR 60 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7156,7 +7396,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -7246,6 +7487,7 @@
         "after": "Article 60a\nExceeding of competence by the Authority\nAny natural or legal person may send reasoned advice to the Commission if that person is of the opinion that the Authority has exceeded its competence, including by failing to respect the principle of proportionality referred to in Article 1(5), when acting under Articles 16 and 16b, and that is of direct and individual concern to that person.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7283,7 +7525,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -7333,6 +7576,7 @@
           "AR 62 PA 1 ALN 1 PTA (d)",
           "AR 62 PA 1 ALN 1 PTA (e)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7374,7 +7618,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -7479,6 +7724,7 @@
           "AR 63 PA 7 ALN 1",
           "AR 63 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7518,7 +7764,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -7640,6 +7887,7 @@
           "AR 64 PA 10",
           "AR 64 PA 11"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7674,7 +7922,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -7785,6 +8034,7 @@
         "changed_within": [
           "AR 65 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7824,7 +8074,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -7903,6 +8154,7 @@
         "changed_within": [
           "AR 66 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -7942,7 +8194,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -8026,6 +8279,7 @@
           "AR 70 PA 3 ALN 2",
           "AR 70 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -8067,7 +8321,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -8178,6 +8433,7 @@
         "changed_within": [
           "AR 71 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -8217,7 +8473,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -8296,6 +8553,7 @@
         "changed_within": [
           "AR 72 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -8335,7 +8593,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -8395,6 +8654,7 @@
         "changed_within": [
           "AR 74 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -8431,7 +8691,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -8515,6 +8776,7 @@
           "AR 76 PA 3",
           "AR 76 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -8551,7 +8813,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -8638,6 +8901,7 @@
           "AR 81 PA 2c",
           "AR 81 PA 2d"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -8680,7 +8944,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -8763,6 +9028,7 @@
           "AR 9",
           "AR 9a",
           "AR 10",
+          "AR 13",
           "AR 15",
           "AR 16",
           "AR 16a",
@@ -8774,6 +9040,7 @@
           "AR 21",
           "AR 22",
           "AR 23",
+          "AR 27",
           "AR 29",
           "AR 29a",
           "AR 30",
@@ -8782,6 +9049,7 @@
           "AR 31b",
           "AR 32",
           "AR 33",
+          "AR 34",
           "AR 36",
           "AR 37",
           "AR 39",
@@ -8799,6 +9067,7 @@
           "AR 48",
           "AR 49",
           "AR 49a",
+          "AR 50",
           "AR 54",
           "AR 55",
           "AR 56",
@@ -12871,23 +13140,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 64,
+        "left_units": 68,
         "right_units": 68,
-        "shared": 64,
+        "shared": 68,
         "precision": 1.0,
-        "recall": 0.9411764705882353,
-        "f1": 0.9696969696969697,
-        "kind_mismatches": 0
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 2
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 64,
+        "left_units": 68,
         "right_units": 64,
-        "shared": 60,
-        "precision": 0.9375,
-        "recall": 0.9375,
-        "f1": 0.9375,
+        "shared": 64,
+        "precision": 0.9411764705882353,
+        "recall": 1.0,
+        "f1": 0.9696969696969697,
         "kind_mismatches": 0
       },
       {
@@ -12904,66 +13173,21 @@
     ],
     "disagreements": [
       {
-        "unit": "AR 13",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 27",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 34",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "structural_diff"
-        ],
+        "absent_from": [],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -13005,15 +13229,20 @@
       },
       {
         "unit": "AR 50",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "structural_diff"
-        ],
+        "absent_from": [],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -13104,12 +13333,8 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 13",
-      "AR 27",
-      "AR 34",
-      "AR 50"
-    ]
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -13199,6 +13424,20 @@
         "schema_repairs": 2
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 10,
+      "repaired": 10,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 38793,
+        "output_tokens": 3478,
+        "requests": 10,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -13213,9 +13452,24 @@
       "digest": "sha256:dd93e24557456c18cd05d800fd7c623f0117db9f288f4aa1a7546e7fb704f516"
     },
     {
+      "location": "AR 8",
+      "occurrence": 0,
+      "digest": "sha256:101cb38d775a56761a63fc433daa680418394cdf135857d91c460ae767aa16c3"
+    },
+    {
       "location": "AR 9",
       "occurrence": 0,
-      "digest": "sha256:aaadd3aada3ba790ed3d5fb1a479ea3f2e38bd5d435cfcae3de44f6c812cd899"
+      "digest": "sha256:1b8f643e161e60d695ff497afdb30a4c229015c31a13dd859d31431d93118ef8"
+    },
+    {
+      "location": "AR 10",
+      "occurrence": 0,
+      "digest": "sha256:e46b1c8127865226a12a151128f2e0c8d7cb53afe5b5beafed4809011dc7f594"
+    },
+    {
+      "location": "AR 13",
+      "occurrence": 0,
+      "digest": "sha256:e0cfb772a2f54d6ff79fbeee55daef4999d944c962fa815885fcd462523e736f"
     },
     {
       "location": "AR 17a",
@@ -13223,9 +13477,39 @@
       "digest": "sha256:1c5495772be738e0b8effa1d0d79daeb83c965ce9642aeaeac3aba49e042c3a1"
     },
     {
+      "location": "AR 27",
+      "occurrence": 0,
+      "digest": "sha256:4e5609a988a5e2bc4b9d848a1166191b8329ddb9a17bac3705c1bc6b91d63831"
+    },
+    {
+      "location": "AR 29",
+      "occurrence": 0,
+      "digest": "sha256:de06ebdae28549fef406b2725b5bc6bbb40563c228971f443cd8fe8708671a63"
+    },
+    {
+      "location": "AR 34",
+      "occurrence": 0,
+      "digest": "sha256:e2b843947cf824d4ada5be19255e6557e5e865b662a847eb620a94af9f07f78e"
+    },
+    {
+      "location": "AR 36",
+      "occurrence": 0,
+      "digest": "sha256:83d612ad93bd66884955eac86f899c33557af39ac61afc1b9ea6468979d33414"
+    },
+    {
       "location": "AR 37",
       "occurrence": 0,
       "digest": "sha256:dcb7a4d73a7fa0ba39108d0f0651b348ec9bcc2527f6e19d5e3897a0f9f6d4f3"
+    },
+    {
+      "location": "AR 43",
+      "occurrence": 0,
+      "digest": "sha256:3fcaa994773dfeaab045d685b186049ab7d7b56fa270b0d263dba0dd1cc4b73c"
+    },
+    {
+      "location": "AR 50",
+      "occurrence": 0,
+      "digest": "sha256:ba7145aa354972c0280fb4dfac04cc51428ee25d662c673a36b26a748f796ae9"
     },
     {
       "location": "AR 62",
