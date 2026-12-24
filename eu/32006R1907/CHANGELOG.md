@@ -4572,8 +4572,8 @@ The sub-provisions said to differ, Appendix 1, Appendix 2 and Appendix 4, fall w
 ### `02006R1907-20081012` → `02006R1907-20090120`
 
 - **Act** `eu:32006R1907` · **In force** 2009-01-20 · **Detected** 2026-08-13
-- **Touched** 40 provisions — 40 substantive · 0 date-only · 0 with no text · **32 disputed**
-- **Diff** 0 inserted · 40 modified · 0 deleted · 0 renumbered · 0 deferred · 118 unchanged
+- **Touched** 45 provisions — 45 substantive · 0 date-only · 0 with no text · **37 disputed**
+- **Diff** 0 inserted · 40 modified · 5 deleted · 0 renumbered · 0 deferred · 113 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20081012` · `v2` = `02006R1907-20090120`
 
@@ -5533,6 +5533,83 @@ The only change is the replacement of the word "preparations" with "mixtures" wh
 > Rules on transparency
 > To ensure transparency, the Management Board shall, on the basis of a proposal by the Executive Director and in agreement with the Commission, adopt rules to ensure the availability to the public of regulatory, scientific or technical information concerning the safety of substances on their own, in mixtures or in articles which is not of a confidential nature.
 
+**DELETED · Art. 112 — Scope** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 112, which set out the scope of this Title as covering substances subject to registration and certain substances meeting dangerous-classification criteria under Directive 67/548/EEC placed on the market alone or in a preparation above specified concentration limits, no longer appears in the later version. [Art. 112, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_112)
+
+*before* (`02006R1907-20081012`)
+
+> Article 112
+> Scope
+> This Title shall apply to:
+> (a) substances subject to registration;
+> (b) substances within the scope of Article 1 of Directive 67/548/EEC, which meet the criteria for classification as dangerous in accordance with that Directive, and which are placed on the market either on their own, or in a preparation above the concentration limits specified in Directive 1999/45/EC, where relevant, which results in the classification of the preparation as dangerous.
+
+**DELETED · Art. 113 — Obligation to notify the Agency** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 113, which set out an obligation for manufacturers, producers of articles or importers to notify the Agency of specified substance identity, classification, labelling and concentration-limit information for inclusion in the inventory, along with provisions on reconciling differing entries and updating the notified information, is no longer present in the later text. [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_113)
+
+*before* (`02006R1907-20081012`)
+
+> Article 113
+> Obligation to notify the Agency
+> 1. Any manufacturer, producer of articles or importer, or group of manufacturers or producers of articles or importers, who place on the market a substance within the scope of Article 112, shall notify to the Agency the following information in order for it to be included in the inventory in accordance with Article 114, unless submitted as part of the registration:
+> (a) the identity(ies) of the manufacturer(s), producer(s) of articles or importer(s) responsible for placing the substance(s) on the market as specified in Section 1 of Annex VI;
+> (b) the identity of the substance(s) as specified in Sections 2.1 to 2.3.4 of Annex VI;
+> (c) the hazard classification of the substance(s), resulting from the application of Articles 4 and 6 of Directive 67/548/EEC;
+> (d) the hazard label for the substance(s), resulting from the application of Article 23(c) to (f), of Directive 67/548/EEC;
+> (e) specific concentration limits, where applicable, resulting from the application of Article 4(4) of Directive 67/548/EEC and Articles 4 to 7 of Directive 1999/45/EC.
+> 2. Where the obligation under paragraph 1 results in different entries on the inventory for the same substance, the notifiers and registrants shall make every effort to come to an agreed entry to be included in the inventory.
+> 3. The information listed in paragraph 1 shall be updated by the notifier(s) whenever:
+> (a) any new scientific or technical information is generated which results in a change t […truncated by emendrix: 182 characters omitted…]
+
+**DELETED · Art. 114 — Classification and labelling inventory** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision establishing and describing the classification and labelling inventory, including the Agency's duties to maintain the database, grant access to data, and record supplementary information against each entry, no longer appears in the text. [Art. 114, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_114)
+
+*before* (`02006R1907-20081012`)
+
+> Article 114
+> Classification and labelling inventory
+> 1. A classification and labelling inventory, listing the information referred to in Article 113(1), both for information notified under Article 113(1) as well as for information submitted as part of a registration, shall be established and maintained by the Agency in the form of a database. The information in this database identified in Article 119(1) shall be publicly accessible. The Agency shall grant access to the other data on each substance in the inventory to the notifiers and registrants who have submitted information on that substance in accordance with Article 29(1).
+> The Agency shall update the inventory when it receives updated information in accordance with Article 113(3).
+> 2. In addition to the information referred to in paragraph 1, the Agency shall record the following information, where appropriate, against each entry:
+> (a) whether, in respect of the entry, there is a harmonised classification and labelling at Community level by inclusion in Annex I of Directive 67/548/EEC;
+> (b) whether, in respect of the entry, it is a joint entry between registrants of the same substance as per Article 11(1);
+> (c) if the entry differs from another entry on the inventory for the same substance;
+> (d) the relevant registration number(s), if available.
+
+**DELETED · Art. 115 — Harmonisation of classification and labelling** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision setting out a process for harmonised classification and labelling of substances, including the role of Member State competent authorities in submitting proposals and the Committee for Risk Assessment in adopting an opinion before a Commission decision, no longer appears in the later version of the text. [Art. 115, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_115)
+
+*before* (`02006R1907-20081012`)
+
+> Article 115
+> Harmonisation of classification and labelling
+> 1. Harmonised classification and labelling at Community level shall, from 1 June 2007, normally be added to Annex I of Directive 67/548/EEC for classification of a substance as carcinogenic, mutagenic or toxic for reproduction category 1, 2 or 3, or as a respiratory sensitiser. Harmonised classification and labelling for other effects may also be added to Annex I of Directive 67/548/EEC on a case-by-case basis if justification is provided demonstrating the need for action at Community level. To this end, Member State competent authorities may submit proposals to the Agency for harmonised classification and labelling in accordance with Annex XV.
+> 2. The Committee for Risk Assessment shall adopt an opinion on the proposal, giving parties concerned the opportunity to comment. The Agency shall forward this opinion and any comments to the Commission, which shall take a decision in accordance with Article 4(3) of Directive 67/548/EEC.
+
+**DELETED · Art. 116 — Transitional arrangements** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 116, which stated that the obligations set out in Article 113 would apply from 1 December 2010, no longer appears in the text. [Art. 116, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_116)
+
+*before* (`02006R1907-20081012`)
+
+> Article 116
+> Transitional arrangements
+> The obligations set out in Article 113 shall apply from 1 December 2010.
+
 **MODIFIED · Art. 118 — Access to information** · applies from: unchanged
 
 *within* `AR 118 PA 2 ALN 1 PTA (a)`, `AR 118 PA 2 ALN 1 PTA (b)`, `AR 118 PA 2 ALN 1 PTA (c)`
@@ -5800,7 +5877,7 @@ In point (b)(i), the term used to describe dispersive or diffuse consumer uses w
 >
 > (ii) for which it is predicted (i.e. by application of (Q)SARs or other evidence) that they are likely to meet the classification criteria for any human health or environmental effects endpoints under Directive 67/548/EEC.
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unchanged
+**MODIFIED · Annex V — EXEMPTIONS FROM THE OBLIGATION TO REGISTER IN ACCORDANCE WITH ARTICLE 2(7)(b)** · applies from: unchanged
 
 *within* `AN V PO 2`, `AN V PO 3`
 
@@ -5904,11 +5981,13 @@ The only textual change is in the introduction, where the word "preparation" des
 
 **MODIFIED · Annex XV — DOSSIERS** · applies from: unchanged
 
-*within* `AN XV` · *amended by* `32008R1272`
+*within* `AN XV`, `AN XV SCT 1` · *amended by* `32008R1272`
 
-The list of purposes for dossiers in the introduction now describes the identification item as covering CMRs, PBTs, vPvBs, or a substance of equivalent concern in accordance with Article 59, whereas the earlier version described this item as covering PBTs, vPvBs, or a substance of equivalent concern without mentioning CMRs or Article 59 there. [Annex XV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XV) [Annex XV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XV)
+The introductory list of purposes no longer refers to harmonised classification and labelling of CMRs, respiratory sensitisers and other effects as a separate purpose, replacing it with a single reference to the identification of CMRs, PBTs, vPvBs, or a substance of equivalent concern in accordance with Article 59. [Annex XV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XV) [Annex XV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XV)
 
-The remainder of the Annex, including the content-of-dossiers section, is unchanged in substance between the two versions. [Annex XV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XV) [Annex XV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XV)
+The entire first content section, previously numbered 1, covering the dossier for harmonised classification and labelling for CMRs, respiratory sensitisers and other effects, including its Proposal, Justification, and Justification for other effects at Community Level subsections, has been removed, leaving the dossier content starting directly at section 2. [Annex XV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XV) [Annex XV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XV)
+
+The remaining sections 2 and 3, covering identification of substances under Article 59 and restriction proposals, are otherwise unchanged in wording. [Annex XV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XV)
 
 *before* (`02006R1907-20081012`)
 
@@ -5940,8 +6019,6 @@ The remainder of the Annex, including the content-of-dossiers section, is unchan
 > I. INTRODUCTION AND GENERAL PROVISIONS
 > This Annex lays down general principles for preparing dossiers to propose and justify:
 >
-> harmonised classification and labelling of CMRs, respiratory sensitisers and other effects,
->
 >
 > the identification of CMRs, PBTs, vPvBs, or a substance of equivalent concern in accordance with Article 59,
 >
@@ -5954,15 +6031,13 @@ The remainder of the Annex, including the content-of-dossiers section, is unchan
 >
 >
 >
-> 1. Dossier for harmonised classification and labelling for CMRs, respiratory sensitisers and other effects
+> 2. Dossier for the identification of a substance as a CMR, PBT, vPvB or a substance of equivalent concern according to Article 59
 >
 > Proposal
-> The proposal shall include the identity of the substance(s) concerned and the harmonised classification and labelling proposed.
+> The proposal shall include the identity of substance(s) concerned and whether it is proposed to be identified as a CMR according to Article 57(a), (b) or (c), a PBT according to Article 57(d), a vPvB according to Article 57(e), or a substance of equivalent concern according to Article 57(f).
 >
 > Justification
-> A comparison of the available information with the criteria for CMRs, respiratory sensitisers and other effects on a case by case basis in Directive 67/548/EEC according to the relevant parts of Section 1 of Annex I shall be completed and documented in the format set out in Part B of the Chemical Safety Report in Annex I.
->
-> Justification for other effects at Community Level […truncated by emendrix: 3327 characters omitted…]
+> A comparison of the available information with the criteria in Annex XIII for PBT according to Article 57(d), and vPvBs according to Article 57(e), or an assessment of the hazards and a comparison with Article 57(f), according to the relevant parts of Sections 1 to 4 of Annex I sh […truncated by emendrix: 2498 characters omitted…]
 
 **MODIFIED · Annex XVII — RESTRICTIONS ON THE MANUFACTURE, PLACING ON THE MARKET AND USE OF CERTAIN DANGEROUS SUBSTANCES, MIXTURES AND ARTICLES** · applies from: unchanged
 
@@ -5970,11 +6045,11 @@ The remainder of the Annex, including the content-of-dossiers section, is unchan
 
 Table entries: 0 added, 36 amended, 0 removed: Entry 1, Entry 3, Entry 5, Entry 6, Entry 12, Entry 16, Entry 18, Entry 19, Entry 20, Entry 21 and 26 more
 
-Throughout the Annex the word 'preparations' has been replaced by 'mixtures', including in the Annex heading and in the column header describing the substances, groups of substances or mixtures covered. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
+The heading and the body text of Annex XVII replace the term "preparations" with "mixtures" throughout, including in the column header "Designation of the substance, of the groups of substances or of the preparation/mixture" and in numerous individual entries describing restricted substances. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
 
-Entries 28 to 30 no longer cross-refer to carcinogen, mutagen and reproductive-toxicant classifications under Directive 67/548/EEC and Annex I to that Directive, but instead refer to classifications and concentration limits set out in Part 3 of Annex VI to Regulation (EC) No 1272/2008, using its Table 3.1 and Table 3.2 category labels alongside the corresponding former category numbers. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
+Entries 28, 29 and 30 are reworded to refer to classifications under Part 3 of Annex VI to Regulation (EC) No 1272/2008, including new category labels such as carcinogen category 1A or 1B and corresponding Table 3.1/3.2 references, in place of the earlier references to Annex I to Directive 67/548/EEC and its risk-phrase labelling. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
 
-Because the visible material is truncated before the end of both texts, further differences beyond these terminology and cross-reference changes cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
+Because the provided text is truncated partway through entry 50, any further differences in the appendices or later entries cannot be described from what is shown. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
 
 *before* (`02006R1907-20081012`)
 
@@ -6019,7 +6094,7 @@ Because the visible material is truncated before the end of both texts, further 
 >
 > (c) small condensers;
 >
-> (d) heat-transmitting fluids in clo […truncated by emendrix: 406799 characters omitted…]
+> (d) heat-transmitting fluids in clo […truncated by emendrix: 406300 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20090120 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20081012 -->

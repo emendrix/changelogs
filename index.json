@@ -7,15 +7,15 @@
       "key": "32006R1907",
       "title": "Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC",
       "index": "eu/32006R1907/index.json",
-      "index_sha256": "d1b87153bcafc3e4c5a991e3f465e62020f730bd5edd1116b4f89169e3e92c6c",
+      "index_sha256": "e0f74fb18141daf471e6669706f469129eb591eaf46f9ce3a3e1ce67a5dfc256",
       "events": 59,
-      "changes": 136,
-      "provisions": 48,
-      "disputed": 45,
+      "changes": 141,
+      "provisions": 53,
+      "disputed": 50,
       "newest_version": "02006R1907-20260622",
       "newest_in_force": null,
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-17"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",

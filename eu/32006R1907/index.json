@@ -2242,17 +2242,17 @@
       "in_force": [
         "2009-01-20"
       ],
-      "updated_on": "2026-10-17",
+      "updated_on": "2026-12-24",
       "schema_version": "1.3",
       "path": "eu/32006R1907/changes/02006R1907-20090120.json",
-      "sha256": "51e26ca8a04b6271edb0d9aeebce34f7028ee5606c78fd44c63b5844a8f46ee5",
+      "sha256": "4d476ba6d3d0e13b500a41547c547bbcb4ac2e0812a496700dd11167ac254555",
       "diff_only": false,
       "counts": {
-        "touched": 40,
-        "substantive": 40,
+        "touched": 45,
+        "substantive": 45,
         "date_only": 0,
         "textless": 0,
-        "disputed": 32,
+        "disputed": 37,
         "quoted": 0,
         "unexplained": 0
       },
@@ -2272,6 +2272,10 @@
         {
           "kind": "tables",
           "repaired_on": "2026-10-17"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
@@ -3916,7 +3920,8 @@
           "32008R1272"
         ],
         "changed_within": [
-          "AN XV"
+          "AN XV",
+          "AN XV SCT 1"
         ],
         "occurrence": 1
       }
@@ -5455,6 +5460,126 @@
         "changed_within": [
           "AR 109 ALN 1"
         ],
+        "occurrence": 1
+      }
+    ],
+    "AR 112": [
+      {
+        "version": "02006R1907-20090120",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 113": [
+      {
+        "version": "02006R1907-20090120",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 114": [
+      {
+        "version": "02006R1907-20090120",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 115": [
+      {
+        "version": "02006R1907-20090120",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 116": [
+      {
+        "version": "02006R1907-20090120",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
         "occurrence": 1
       }
     ],
