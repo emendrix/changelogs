@@ -321,7 +321,7 @@ The added table lists numbered entries covering a wide range of chemical substan
 
 - **Act** `eu:32009R1107` · **In force** 2019-12-14 · **Detected** 2026-09-04
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 87 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 86 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02009R1107-20190715` · `v2` = `02009R1107-20191214`
 
@@ -329,11 +329,11 @@ The added table lists numbered entries covering a wide range of chemical substan
 
 **MODIFIED · Art. 68 — Monitoring and controls** · applies from: unchanged
 
-*within* `AR 68 ALN 1` · *amended by* `32017R0625`
+*within* `AR 68 ALN 1`, `AR 68 ALN 2`, `AR 68 ALN 3` · *amended by* `32017R0625`
 
-The first paragraph changes how Member States report on official controls: instead of finalising and transmitting a report on the scope and results of controls within six months of the end of the year to which it relates, they must submit to the Commission by 31 August each year a report on the scope and outcome of official controls performed for the previous year. [Art. 68, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20190715#art_68) [Art. 68, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20191214#art_68)
+The provision now requires Member States to submit a single annual report to the Commission by 31 August covering the previous year's scope and outcome of official controls, replacing the earlier six-month post-year deadline and the earlier requirement to first finalise the report before transmitting it. [Art. 68, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20190715#art_68) [Art. 68, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20191214#art_68)
 
-The remaining paragraphs on Commission audits and on the Regulation governing controls and reporting of suspected poisonings are unchanged. [Art. 68, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20191214#art_68)
+The provisions on Commission experts carrying out general and specific audits in Member States, and on a Regulation setting out detailed control provisions and provisions on collecting and reporting suspected poisoning information, no longer appear in the text. [Art. 68, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20190715#art_68) [Art. 68, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20191214#art_68)
 
 *before* (`02009R1107-20190715`)
 
@@ -348,14 +348,12 @@ The remaining paragraphs on Commission audits and on the Regulation governing co
 > Article 68
 > Monitoring and controls
 > Member States shall submit to the Commission by 31 August each year a report, for the previous year, on the scope and the outcome of the official controls performed in order to verify compliance with this Regulation.
-> Commission experts shall carry out general and specific audits in the Member States for purposes of verifying the official controls carried out by the Member States.
-> A Regulation, adopted in accordance with the regulatory procedure with scrutiny referred to in Article 79(4), shall set out provisions for the controls, in particular on the production, packaging, labelling, storage, transport, marketing, formulation, parallel trade and use of plant protection products. It shall also contain provisions concerning the collection of information and reporting on suspected poisonings.
 
 **MODIFIED · Art. 78 — Amendments and implementing measures** · applies from: unchanged
 
-*within* `AR 78 PA 1 ALN 1 PTA (m)` · *amended by* `32017R0625`
+*within* `AR 78 PA 1 ALN 1 PTA (m)`, `AR 78 PA 1 ALN 1 PTA (n)` · *amended by* `32017R0625`
 
-The only change is a punctuation correction at the end of point (m), where a semicolon has been replaced by a full stop. [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20191214#art_78)
+Point (n), which referred to a Regulation on controls as mentioned in the third subparagraph of Article 68, has been removed, and point (m) now ends the list with a full stop instead of a semicolon. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20190715#art_78) [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20191214#art_78)
 
 *before* (`02009R1107-20190715`)
 
@@ -389,7 +387,7 @@ The only change is a punctuation correction at the end of point (m), where a sem
 > (h) inclusion of co-formulants in Annex III, as referred to in Article 27(2);
 > (i) extension of the date of application of this Regulation to provisional authorisations, as referred to in Article 30(3);
 > (j) information requirements for parallel trade, as referred to in Article 52(4);
-> (k) rules for the app […truncated by emendrix: 817 characters omitted…]
+> (k) rules for the app […truncated by emendrix: 731 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1107-20191214 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1107-20190715 -->
