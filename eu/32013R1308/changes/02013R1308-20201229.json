@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -22,14 +22,14 @@
     "deferred": 0,
     "touched_units": 10,
     "unchanged_units": 237,
-    "disputed": 1
+    "disputed": 0
   },
   "counts": {
     "touched": 10,
     "substantive": 10,
     "date_only": 0,
     "textless": 0,
-    "disputed": 1,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -57,6 +57,7 @@
           "AR 29 PA 2 ALN 1 PTA (b)",
           "AR 29 PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -178,6 +179,7 @@
           "AR 33 PA 1 ALN 3",
           "AR 33 PA 1 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -298,6 +300,7 @@
         "changed_within": [
           "AR 55 PA 1 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -439,6 +442,7 @@
           "AR 58 PA 2 ALN 1",
           "AR 58 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -543,6 +547,7 @@
           "AR 62 PA 3 ALN 2",
           "AR 62 PA 3 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -670,6 +675,7 @@
           "AR 68 PA 1 ALN 2",
           "AR 68 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -804,16 +810,17 @@
         "after": "Article 167a\nMarketing rules to improve and stabilise the operation of the common market in olive oils\n1. In order to improve and stabilise the operation of the common market in olive oils, including the olives from which they derive, producer Member States may lay down marketing rules to regulate supply.\nSuch rules shall be proportionate to the objective pursued and shall not:\n(a) relate to any transaction after the first marketing of the produce concerned;\n(b) allow for price fixing, including where prices are set for guidance or recommendation;\n(c) render unavailable an excessive proportion of the production of the marketing year that would otherwise be available.\n2. The rules provided for in paragraph 1 shall be brought to the attention of operators by being published in full in an official publication of the Member State concerned.\n3. Member States shall notify the Commission of any decisions taken under this Article.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
             "key": "32020R2220",
-            "display_name": "Regulation (EU) 2020/2220 of the European Parliament and of the Council of 23 December 2020 laying down certain transitional provisions for support from the European Agricultural Fund for Rural Development (EAFRD) and from the European Agricultural Guarantee Fund (EAGF) in the years 2021 and 2022 and amending Regulations (EU) No 1305/2013, (EU) No 1306/2013 and (EU) No 1307/2013 as regards resources and application in the years 2021 and 2022 and Regulation (EU) No 1308/2013 as regards resources and the distribution of such support in respect of the years 2021 and 2022"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2020-12-29",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -827,9 +834,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "12 annotations in (2019-01-01, 2020-12-29]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32020R2220 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -839,8 +848,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -906,6 +915,7 @@
         "changed_within": [
           "AR 211 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1022,6 +1032,7 @@
         "changed_within": [
           "AR 214a ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1106,6 +1117,7 @@
         "changed_within": [
           "AN VI"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1229,7 +1241,8 @@
           "AN VI"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1241,25 +1254,15 @@
           "AR 58",
           "AR 62",
           "AR 68",
+          "AR 167a",
           "AR 211",
           "AR 214a",
           "AN VI"
         ],
-        "note": "12 annotations in (2019-01-01, 2020-12-29]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "12 annotations in (2019-01-01, 2020-12-29]",
         "claims": [
           {
-            "location": "AR 29 PA 1 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2020-12-29",
-            "source": "32020R2220 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32020R2220",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 68 PA 1 ALN 2",
+            "location": "AR 58 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2020-12-29",
             "source": "32020R2220 R",
@@ -1292,7 +1295,7 @@
             }
           },
           {
-            "location": "AR 68 PA 2",
+            "location": "AN VI",
             "change_type": "MODIFIED",
             "in_force": "2020-12-29",
             "source": "32020R2220 R",
@@ -1303,10 +1306,10 @@
             }
           },
           {
-            "location": "AN VI",
-            "change_type": "MODIFIED",
+            "location": "AR 29 PA 1 ALN",
+            "change_type": "INSERTED",
             "in_force": "2020-12-29",
-            "source": "32020R2220 R",
+            "source": "32020R2220 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32020R2220",
@@ -1325,10 +1328,43 @@
             }
           },
           {
-            "location": "AR 58 PA 2",
+            "location": "AR 33 PA 1 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2020-12-29",
+            "source": "32020R2220 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32020R2220",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 68 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2020-12-29",
             "source": "32020R2220 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32020R2220",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 55 PA 1 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2020-12-29",
+            "source": "32020R2220 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32020R2220",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 167a",
+            "change_type": "INSERTED",
+            "in_force": "2020-12-29",
+            "source": "32020R2220 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32020R2220",
@@ -1347,28 +1383,18 @@
             }
           },
           {
-            "location": "AR 33 PA 1 ALN",
-            "change_type": "INSERTED",
+            "location": "AR 68 PA 1 ALN 2",
+            "change_type": "MODIFIED",
             "in_force": "2020-12-29",
-            "source": "32020R2220 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32020R2220",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 55 PA 1 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2020-12-29",
-            "source": "32020R2220 J",
+            "source": "32020R2220 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32020R2220",
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -1519,7 +1545,8 @@
               "display_name": "Regulation (EU) 2020/2220 of the European Parliament and of the Council of 23 December 2020 laying down certain transitional provisions for support from the European Agricultural Fund for Rural Development (EAFRD) and from the European Agricultural Guarantee Fund (EAGF) in the years 2021 and 2022 and amending Regulations (EU) No 1305/2013, (EU) No 1306/2013 and (EU) No 1307/2013 as regards resources and application in the years 2021 and 2022 and Regulation (EU) No 1308/2013 as regards resources and the distribution of such support in respect of the years 2021 and 2022"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1527,12 +1554,13 @@
         "left": "structural_diff",
         "right": "corpus_metadata",
         "left_units": 10,
-        "right_units": 9,
-        "shared": 9,
-        "precision": 0.9,
+        "right_units": 10,
+        "shared": 10,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9473684210526316,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -1543,49 +1571,26 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
-        "left_units": 9,
+        "left_units": 10,
         "right_units": 10,
-        "shared": 9,
+        "shared": 10,
         "precision": 1.0,
-        "recall": 0.9,
-        "f1": 0.9473684210526316,
-        "kind_mismatches": 0
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 167a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1653,6 +1658,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 11,
       "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 10,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

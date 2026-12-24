@@ -5608,7 +5608,7 @@ Annex XIII, which set out detailed rules on transfers of sugar or isoglucose quo
 ### `02013R1308-20190101` → `02013R1308-20201229`
 
 - **Act** `eu:32013R1308` · **In force** 2020-01-01, 2020-12-29 · **Detected** 2026-09-04
-- **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 1 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 237 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20190101` · `v2` = `02013R1308-20201229`
@@ -5821,8 +5821,6 @@ The latest expiry date for unused authorisations, in cases where a Member State 
 **INSERTED · Art. 167a — Marketing rules to improve and stabilise the operation of the common market in olive oils** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32020R2220`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a wholly new article allowing producer Member States to lay down marketing rules to regulate supply of olive oil and olives in order to improve and stabilise the common market's operation, subject to conditions that such rules be proportionate, not apply beyond the first marketing of the produce, not permit price fixing including guidance or recommended prices, and not withhold an excessive share of a marketing year's production. [Art. 167a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_167a)
 
