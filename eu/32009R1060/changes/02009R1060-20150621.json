@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -15,28 +15,28 @@
   ],
   "diff_only": false,
   "summary": {
-    "inserted": 1,
-    "modified": 2,
+    "inserted": 3,
+    "modified": 0,
     "deleted": 0,
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 3,
     "unchanged_units": 73,
-    "disputed": 3
+    "disputed": 2
   },
   "counts": {
     "touched": 3,
     "substantive": 1,
     "date_only": 0,
     "textless": 2,
-    "disputed": 3,
+    "disputed": 2,
     "quoted": 0,
     "unexplained": 2
   },
   "changes": [
     {
       "change": {
-        "change_type": "MODIFIED",
+        "change_type": "INSERTED",
         "provision": {
           "act": {
             "corpus": "eu",
@@ -44,13 +44,14 @@
             "display_name": "Regulation (EC) No 1060/2009 of the European Parliament and of the Council of 16 September 2009 on credit rating agencies (Text with EEA relevance)"
           },
           "version": "02009R1060-20150621",
-          "location": "AR 6"
+          "location": "AR 6a"
         },
         "heading": null,
         "before": null,
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -75,14 +76,14 @@
             "status": "observed",
             "detail": "32013R0462 J",
             "change_types": [
-              "MODIFIED"
+              "INSERTED"
             ]
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 001 (7) (a); AR 001 (7) (b); AR 001 (7) (c)",
+            "detail": "AR 001 (8)",
             "change_types": [
-              "MODIFIED"
+              "INSERTED"
             ]
           }
         },
@@ -97,7 +98,7 @@
     },
     {
       "change": {
-        "change_type": "MODIFIED",
+        "change_type": "INSERTED",
         "provision": {
           "act": {
             "corpus": "eu",
@@ -105,13 +106,14 @@
             "display_name": "Regulation (EC) No 1060/2009 of the European Parliament and of the Council of 16 September 2009 on credit rating agencies (Text with EEA relevance)"
           },
           "version": "02009R1060-20150621",
-          "location": "AR 11"
+          "location": "AR 6b"
         },
         "heading": null,
         "before": null,
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -121,7 +123,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": "2015-06-21",
+        "in_force": "2014-06-21",
         "applies_from": {
           "kind": "unknown",
           "reason": null
@@ -136,14 +138,14 @@
             "status": "observed",
             "detail": "32013R0462 J",
             "change_types": [
-              "MODIFIED"
+              "INSERTED"
             ]
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 001 (14)",
+            "detail": "AR 001 (8)",
             "change_types": [
-              "MODIFIED"
+              "INSERTED"
             ]
           }
         },
@@ -173,16 +175,17 @@
         "after": "Article 11a\nEuropean rating platform\n1. A registered or certified credit rating agency shall, when issuing a credit rating or a rating outlook, submit to ESMA rating information, including the credit rating and rating outlook of the rated instrument, information on the type of credit rating, the type of rating action, and date and hour of publication.\n2. ESMA shall publish the individual credit ratings submitted to it pursuant to paragraph 1 on a website (European rating platform).\nThe central repository referred to in Article 11(2) shall be incorporated in the European rating platform.\n3. This Article shall not apply to credit ratings or rating outlooks which are exclusively produced for and disclosed to investors for a fee.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
             "key": "32013R0462",
-            "display_name": "Regulation (EU) No 462/2013 of the European Parliament and of the Council of 21 May 2013 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2015-06-21",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -196,9 +199,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "3 annotations in (2014-05-23, 2015-06-21]",
-            "change_types": []
+            "status": "observed",
+            "detail": "32013R0462 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -208,8 +213,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -273,19 +278,32 @@
           "AR 11a"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
         "available": true,
         "units": [
-          "AR 6",
-          "AR 11"
+          "AR 6a",
+          "AR 6b",
+          "AR 11a"
         ],
         "note": "3 annotations in (2014-05-23, 2015-06-21]",
         "claims": [
           {
-            "location": "AR 11 BI",
+            "location": "AR 6a",
+            "change_type": "INSERTED",
+            "in_force": "2014-06-21",
+            "source": "32013R0462 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R0462",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 11a",
             "change_type": "INSERTED",
             "in_force": "2015-06-21",
             "source": "32013R0462 J",
@@ -296,18 +314,7 @@
             }
           },
           {
-            "location": "AR 6 BI",
-            "change_type": "INSERTED",
-            "in_force": "2014-06-21",
-            "source": "32013R0462 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R0462",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 TR",
+            "location": "AR 6b",
             "change_type": "INSERTED",
             "in_force": "2014-06-21",
             "source": "32013R0462 J",
@@ -317,7 +324,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -962,7 +970,8 @@
               "display_name": "Regulation (EU) No 462/2013 of the European Parliament and of the Council of 21 May 2013 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -970,12 +979,13 @@
         "left": "structural_diff",
         "right": "corpus_metadata",
         "left_units": 1,
-        "right_units": 2,
-        "shared": 0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "kind_mismatches": 0
+        "right_units": 3,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -986,23 +996,25 @@
         "precision": 1.0,
         "recall": 0.03225806451612903,
         "f1": 0.0625,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
-        "left_units": 2,
+        "left_units": 3,
         "right_units": 31,
-        "shared": 2,
+        "shared": 3,
         "precision": 1.0,
-        "recall": 0.06451612903225806,
-        "f1": 0.12121212121212122,
-        "kind_mismatches": 0
+        "recall": 0.0967741935483871,
+        "f1": 0.17647058823529413,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
       {
-        "unit": "AR 6",
+        "unit": "AR 6a",
         "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
         "observed_by": [
           "corpus_metadata",
@@ -1015,19 +1027,19 @@
           [
             "corpus_metadata",
             [
-              "MODIFIED"
+              "INSERTED"
             ]
           ],
           [
             "instruction_parse",
             [
-              "MODIFIED"
+              "INSERTED"
             ]
           ]
         ]
       },
       {
-        "unit": "AR 11",
+        "unit": "AR 6b",
         "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
         "observed_by": [
           "corpus_metadata",
@@ -1039,31 +1051,6 @@
         "kinds": [
           [
             "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 11a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
             [
               "INSERTED"
             ]
@@ -1078,8 +1065,8 @@
       }
     ],
     "metadata_only_units": [
-      "AR 6",
-      "AR 11"
+      "AR 6a",
+      "AR 6b"
     ],
     "instruction_only_units": [
       "AR 1",
@@ -1090,8 +1077,7 @@
       "AR 5a",
       "AR 5b",
       "AR 5c",
-      "AR 6a",
-      "AR 6b",
+      "AR 6",
       "AR 7",
       "AR 8",
       "AR 8a",
@@ -1099,6 +1085,7 @@
       "AR 8c",
       "AR 8d",
       "AR 10",
+      "AR 11",
       "AR 14",
       "AR 18",
       "AR 19",
@@ -1110,7 +1097,8 @@
       "AR 39",
       "AR 39a",
       "AR 39b"
-    ]
+    ],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1164,6 +1152,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 31,
       "repaired": 28,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 3,
+      "repaired": 5,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

@@ -535,14 +535,14 @@ The same substitution of "structured finance instruments" with "securitisation i
 ### `02009R1060-20140523` → `02009R1060-20150621`
 
 - **Act** `eu:32009R1060` · **In force** 2014-06-21, 2015-06-21 · **Detected** 2026-08-13
-- **Touched** 3 provisions — 1 substantive · 0 date-only · 2 with no text · **3 disputed**
-- **Diff** 1 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 73 unchanged
+- **Touched** 3 provisions — 1 substantive · 0 date-only · 2 with no text · **2 disputed**
+- **Diff** 3 inserted · 0 modified · 0 deleted · 0 renumbered · 0 deferred · 73 unchanged
 - **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20140523` · `v2` = `02009R1060-20150621`
 
 ---
 
-**MODIFIED · Art. 6** · applies from: unknown
+**INSERTED · Art. 6a** · applies from: unknown
 
 *amended by* `32013R0462`
 
@@ -552,7 +552,7 @@ The same substitution of "structured finance instruments" with "securitisation i
 
 *No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
-**MODIFIED · Art. 11** · applies from: unknown
+**INSERTED · Art. 6b** · applies from: unknown
 
 *amended by* `32013R0462`
 
@@ -565,8 +565,6 @@ The same substitution of "structured finance instruments" with "securitisation i
 **INSERTED · Art. 11a — European rating platform** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32013R0462`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 11a is added, requiring a registered or certified credit rating agency to submit rating information, including the credit rating and rating outlook, type of credit rating, type of rating action, and the date and hour of publication, to ESMA when it issues a credit rating or rating outlook. [Art. 11a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_11a)
 
