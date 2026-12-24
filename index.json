@@ -412,15 +412,15 @@
       "key": "32015R0760",
       "title": "Regulation (EU) 2015/760 of the European Parliament and of the Council of 29 April 2015 on European long-term investment funds (Text with EEA relevance)",
       "index": "eu/32015R0760/index.json",
-      "index_sha256": "435b083b187330221ef3fd61b7a8f21ea29842eda976cba856195b3dffb311d0",
+      "index_sha256": "a461d5f261f88717a99581c8cc05926ea9821ef05b0753c0b15ac6ed25990f98",
       "events": 1,
       "changes": 28,
       "provisions": 28,
-      "disputed": 2,
+      "disputed": 0,
       "newest_version": "02015R0760-20240110",
       "newest_in_force": "2024-01-10",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-09-05"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",

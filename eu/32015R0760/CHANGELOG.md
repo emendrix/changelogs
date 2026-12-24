@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32015R0760` → `02015R0760-20240110`
 
 - **Act** `eu:32015R0760` · **In force** 2024-01-09, 2024-01-10 · **Detected** 2026-08-13
-- **Touched** 28 provisions — 26 substantive · 0 date-only · 2 with no text · **2 disputed**
-- **Diff** 2 inserted · 24 modified · 2 deleted · 0 renumbered · 0 deferred · 14 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 28 provisions — 28 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 2 inserted · 24 modified · 2 deleted · 0 renumbered · 0 deferred · 12 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32015R0760` · `v2` = `02015R0760-20240110`
 
 ---
@@ -626,6 +626,21 @@ Paragraph 2 previously required disclosure of an overall ratio of the costs to t
 > ESMA shall submit those draft regulatory technical standards to the Commission by 9 September 2015.
 > Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.
 
+**DELETED · Art. 26 — Facilities available to investors** · applies from: unknown (a deleted provision has no application date to move)
+
+*amended by* `32023R0606`
+
+Article 26, which required the manager of an ELTIF marketed to retail investors to set up local facilities for subscriptions, payments, repurchases or redemptions, and provision of required information, and which also mandated ESMA to develop related regulatory technical standards, has been removed entirely and no longer appears in the text. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R0760#art_26)
+
+*before* (`32015R0760`)
+
+> Article 26
+> Facilities available to investors
+> 1. The manager of an ELTIF the units or shares of which are intended to be marketed to retail investors shall, in each Member State where it intends to market such units or shares, put in place facilities available for making subscriptions, making payments to unit- or shareholders, repurchasing or redeeming units or shares and making available the information which the ELTIF and the manager of the ELTIF are required to provide.
+> 2. ESMA shall develop draft regulatory technical standards to specify the types and characteristics of the facilities referred to in paragraph 1, their technical infrastructure and the content of their tasks in respect of the retail investors.
+> ESMA shall submit those draft regulatory technical standards to the Commission by 9 September 2015.
+> Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.
+
 **INSERTED · Art. 25a — Accessibility of information on the European single access point** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32023R2869`
@@ -645,16 +660,6 @@ The provision also sets requirements for the format of that information and the 
 > (b) be accompanied by the following metadata:
 > (i) all the names of the authorised ELTIF to which the information relates;
 > (ii) where available, the legal entity identifier of the authorised ELTIF, as specified purs […truncated by emendrix: 234 characters omitted…]
-
-**DELETED · Art. 26** · applies from: unknown
-
-*amended by* `32023R0606`
-
-**DISPUTED** — seen by corpus metadata, not by the structural diff
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
 **MODIFIED · Art. 27 — Internal assessment process for ELTIFs that can be marketed to retail investors** · applies from: unchanged
 
@@ -680,15 +685,22 @@ In their place, the revised article states that the manager of such an ELTIF is 
 > Internal assessment process for ELTIFs that can be marketed to retail investors
 > The manager of an ELTIF, the units or shares of which can be marketed to retail investors, shall be subject to the requirements laid down in Article 16(3), second to fifth and seventh subparagraphs, of Directive 2014/65/EU and in Article 24(2) of that Directive.
 
-**DELETED · Art. 28** · applies from: unknown
+**DELETED · Art. 28 — Specific requirements concerning the distribution of ELTIFs to retail investors** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32023R0606`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+The provision setting out specific requirements for distributing ELTIFs to retail investors, including obtaining information on an investor's knowledge, financial situation and objectives, and issuing a written alert for ELTIFs with a life exceeding 10 years, has been removed entirely. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R0760#art_28)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`32015R0760`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 28
+> Specific requirements concerning the distribution of ELTIFs to retail investors
+> 1. When directly offering or placing units or shares of an ELTIF to a retail investor, the manager of the ELTIF shall obtain information regarding the following:
+> (a) the retail investor's knowledge and experience in the investment field relevant to the ELTIF;
+> (b) the retail investor's financial situation, including that investor's ability to bear losses;
+> (c) the retail investor's investment objectives, including that investor's time horizon.
+> Based on the information obtained under the first subparagraph, the manager of the ELTIF shall recommend the ELTIF only if it is suitable for that particular retail investor.
+> 2. Where the life of an ELTIF that is offered or placed to retail investors exceeds 10 years, the manager of the ELTIF or the distributor shall issue a clear written alert that the ELTIF product may not be suitable for retail investors that are unable to sustain such a long-term and illiquid commitment.
 
 **MODIFIED · Art. 29 — Specific provisions concerning the depositary of an ELTIF marketed to retail investors** · applies from: unchanged
 
@@ -762,11 +774,11 @@ The complaints-handling paragraph is retained in substance but is renumbered as 
 
 **MODIFIED · Art. 31 — Marketing of units or shares of ELTIFs** · applies from: unchanged
 
-*within* `AR 31 PA 4 ALN 1 PTA (a)`, `AR 31 PA 4 ALN 1 PTA (b)` · *amended by* `32023R0606`
+*within* `AR 31 PA 4 ALN 1 PTA (a)`, `AR 31 PA 4 ALN 1 PTA (b)`, `AR 31 PA 4 ALN 1 PTA (c)` · *amended by* `32023R0606`
 
-In point (a) of Article 31(4)(1), a semicolon was replaced with a semicolon followed by 'and' at the end of the sentence listing the prospectus requirement. [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02015R0760-20240110#art_31)
+The list in paragraph 4 of the documentation and information the manager of the ELTIF must provide to competent authorities now ends after the key information document item, with that item joined to the prospectus item by 'and'. [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02015R0760-20240110#art_31)
 
-In point (b), the trailing 'and' following the key information document requirement was removed, with the sentence now ending in a full stop. [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02015R0760-20240110#art_31)
+The separate item on information about the facilities referred to in Article 26, which previously appeared as point (c), is no longer present in this list. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R0760#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02015R0760-20240110#art_31)
 
 *before* (`32015R0760`)
 
@@ -792,9 +804,8 @@ In point (b), the trailing 'and' following the key information document requirem
 > 4. In addition to the documentation and information required pursuant to Articles 31 and 32 of Directive 2011/61/EU, the manager of the ELTIF shall provide competent authorities with the following:
 > (a) the prospectus of the ELTIF; and
 > (b) the key information document of the ELTIF in the event that it is marketed to retail investors.
-> (c) information on the facilities referred to in Article 26.
 > 5. The competences and powers of the competent authorities pursuant to Articles 31 and 32 of Directive 2011/61/EU shall be understood to refer also to the marketing of ELTIFs to retail investors and to cover the additional requirements laid down in this Regulation.
-> 6. In addition to its powers set out in the first subparagraph of Article 31(3) of Directive 2011/61/EU, the compete […truncated by emendrix: 595 characters omitted…]
+> 6. In addition to its powers set out in the first subparagraph of Article 31(3) of Directive 2011/61/EU, the competent authority of the home Member State of the manager of the E […truncated by emendrix: 534 characters omitted…]
 
 **MODIFIED · Art. 34 — Powers and competences of ESMA** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
