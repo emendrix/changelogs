@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -16,21 +16,21 @@
   "summary": {
     "inserted": 1,
     "modified": 11,
-    "deleted": 7,
+    "deleted": 9,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 19,
-    "unchanged_units": 248,
-    "disputed": 11
+    "touched_units": 21,
+    "unchanged_units": 163,
+    "disputed": 9
   },
   "counts": {
-    "touched": 19,
-    "substantive": 10,
+    "touched": 21,
+    "substantive": 21,
     "date_only": 0,
-    "textless": 9,
-    "disputed": 11,
+    "textless": 0,
+    "disputed": 9,
     "quoted": 0,
-    "unexplained": 9
+    "unexplained": 0
   },
   "changes": [
     {
@@ -46,13 +46,14 @@
           "location": "AR 93"
         },
         "heading": "Definitions",
-        "before": "Article 93\nDefinitions\n1. For the purposes of this Section, the following definitions shall apply:\n(a) designation of origin means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose quality or characteristics are essentially or exclusively due to a particular geographical environment with its inherent natural and human factors;\n(ii) as originating in a specific place, region or, in exceptional cases, country;\n(iii) produced from grapes which originate exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n(b) geographical indication means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose specific quality, reputation or other characteristics are attributable to its geographical origin;\n(ii) as originating in a specific place, region or, in exceptional cases, country;\n(iii) as having at least 85 % of the grapes used for its production come exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n2. Certain traditionally used names shall constitute a designation of origin where they:\n(a) designate a wine;\n(b) refer to a geographical name;\n(c) fulfil the requirements referred to in points (a)(i) to (iv) of paragraph 1; and\n(d) have undergone the procedure conferring protection on designations of origin and geographical indications laid down in this Subsection.\n3. Designations of origin and geographical indications, including those relating to geographical areas in third countries, shall be eligible for protection in the Union in accordance with the rules laid down in this Subsection.\n4. Production as referred to in paragraph 1, points (a)(iv) and (b)(iv), includes all the operations involved, from the harvesting of the grapes to the completion of the wine-making processes, with the exception of the harvesting of grapes not coming from the geographical area concerned as referred to in paragraph 1, point (b)(iii), and with the exception of any post-production processes.\n5. For the purpose of the application of point (b)(ii) of paragraph 1, the maximum 15 % share of grapes which may originate outside the demarcated area shall originate from the Member State or third country in which the demarcated area is situated.",
-        "after": "Article 93\nDefinitions\n1. For the purposes of this Section, the following definitions shall apply:\n(a) designation of origin means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose quality or characteristics are essentially or exclusively due to a particular geographical environment with its inherent natural and human factors;\n(ii) as originating in a specific place, region or, in exceptional cases, country;\n(iii) produced from grapes which originate exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n(b) geographical indication means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose specific quality, reputation or other characteristics are attributable to its geographical origin;\n(ii) as originating in a specific place, region or country;\n(iii) as having at least 85 % of the grapes used for its production originating exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n2. Certain traditionally used names shall constitute a designation of origin where they:\n(a) designate a wine;\n(b) refer to a geographical name;\n(c) fulfil the requirements referred to in points (a)(i) to (iv) of paragraph 1; and\n(d) have undergone the procedure conferring protection on designations of origin and geographical indications laid down in this Subsection.\n3. Designations of origin and geographical indications, including those relating to geographical areas in third countries, shall be eligible for protection in the Union in accordance with the rules laid down in this Subsection.\n4. Production as referred to in paragraph 1, points (a)(iv) and (b)(iv), includes all the operations involved, from the harvesting of the grapes to the completion of the wine-making processes, with the exception of the harvesting of grapes not coming from the geographical area concerned as referred to in paragraph 1, point (b)(iii), and with the exception of any post-production processes.\n5. For the purpose of the application of point (b)(ii) of paragraph 1, the maximum 15 % share of grapes which may originate outside the demarcated area shall originate from the Member State or third country in which the demarcated area is situated.",
+        "before": "Article 93\nDefinitions\n1. For the purposes of this Section, the following definitions shall apply:\n(a) designation of origin means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose quality or characteristics are essentially or exclusively due to a particular geographical environment with its inherent natural and human factors;\n(ii) as originating in a specific place, region or, in exceptional cases, country;\n(iii) produced from grapes which originate exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n(b) geographical indication means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose specific quality, reputation or other characteristics are attributable to its geographical origin;\n(ii) as originating in a specific place, region or, in exceptional cases, country;\n(iii) as having at least 85 % of the grapes used for its production come exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n3. Designations of origin and geographical indications, including those relating to geographical areas in third countries, shall be eligible for protection in the Union in accordance with the rules laid down in this Subsection.\n4. Production as referred to in paragraph 1, points (a)(iv) and (b)(iv), includes all the operations involved, from the harvesting of the grapes to the completion of the wine-making processes, with the exception of the harvesting of grapes not coming from the geographical area concerned as referred to in paragraph 1, point (b)(iii), and with the exception of any post-production processes.\n5. For the purpose of the application of point (b)(ii) of paragraph 1, the maximum 15 % share of grapes which may originate outside the demarcated area shall originate from the Member State or third country in which the demarcated area is situated.",
+        "after": "Article 93\nDefinitions\n1. For the purposes of this Section, the following definitions shall apply:\n(a) designation of origin means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose quality or characteristics are essentially or exclusively due to a particular geographical environment with its inherent natural and human factors;\n(ii) as originating in a specific place, region or, in exceptional cases, country;\n(iii) produced from grapes which originate exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n(b) geographical indication means a name, including a traditionally used name, which identifies a product referred to in Article 92(1):\n(i) whose specific quality, reputation or other characteristics are attributable to its geographical origin;\n(ii) as originating in a specific place, region or country;\n(iii) as having at least 85 % of the grapes used for its production originating exclusively from that geographical area;\n(iv) the production of which takes place in that geographical area; and\n(v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.\n3. Designations of origin and geographical indications, including those relating to geographical areas in third countries, shall be eligible for protection in the Union in accordance with the rules laid down in this Subsection.\n4. Production as referred to in paragraph 1, points (a)(iv) and (b)(iv), includes all the operations involved, from the harvesting of the grapes to the completion of the wine-making processes, with the exception of the harvesting of grapes not coming from the geographical area concerned as referred to in paragraph 1, point (b)(iii), and with the exception of any post-production processes.\n5. For the purpose of the application of point (b)(ii) of paragraph 1, the maximum 15 % share of grapes which may originate outside the demarcated area shall originate from the Member State or third country in which the demarcated area is situated.",
         "previous_location": null,
         "changed_within": [
           "AR 93 PA 1 ALN 1 PTA (b) PTI (ii)",
           "AR 93 PA 1 ALN 1 PTA (b) PTI (iii)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -95,22 +96,9 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "In the geographical indication definition, point (b)(ii) no longer includes the phrase referring to \"in exceptional cases\" before the word country, now simply listing place, region or country.",
+          "text": "In the definition of geographical indication, the phrase describing origin in a specific place, region or, in exceptional cases, country was changed to remove the words \"in exceptional cases\", so it now reads as originating in a specific place, region or country.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R1308",
-                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
-                },
-                "version": "02013R1308-20240513",
-                "location": "AR 93"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93",
-              "label": "Art. 93, 02013R1308-20240513"
-            },
             {
               "ref": {
                 "act": {
@@ -123,26 +111,26 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_93",
               "label": "Art. 93, 02013R1308-20231208"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20240513",
+                "location": "AR 93"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93",
+              "label": "Art. 93, 02013R1308-20240513"
             }
           ]
         },
         {
-          "text": "Point (b)(iii) changes wording from grapes coming exclusively from that geographical area to grapes originating exclusively from that geographical area.",
+          "text": "The clause on the 85% grape share was reworded from describing grapes that come exclusively from that geographical area to describing grapes originating exclusively from that geographical area.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R1308",
-                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
-                },
-                "version": "02013R1308-20240513",
-                "location": "AR 93"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93",
-              "label": "Art. 93, 02013R1308-20240513"
-            },
             {
               "ref": {
                 "act": {
@@ -155,6 +143,19 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_93",
               "label": "Art. 93, 02013R1308-20231208"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20240513",
+                "location": "AR 93"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93",
+              "label": "Art. 93, 02013R1308-20240513"
             }
           ]
         }
@@ -198,6 +199,7 @@
           "AR 94 PA 2 ALN 3",
           "AR 94 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -376,6 +378,7 @@
           "AR 95 PA 2 ALN 1",
           "AR 95 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -493,14 +496,15 @@
             "key": "32013R1308",
             "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
           },
-          "version": "02013R1308-20240513",
+          "version": "02013R1308-20231208",
           "location": "AR 96"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Preliminary national procedure",
+        "before": "Article 96\nPreliminary national procedure\n1. Applications for protection of a designation of origin or a geographical indication for wines originating in the Union shall be subject to a preliminary national procedure.\n2. The application for protection shall be filed with the Member State in the territory of which the designation of origin or geographical indication originates.\n3. The Member State with which the application for protection is filed shall examine it in order to verify whether it meets the conditions set out in this Subsection.\nThat Member State shall carry out a national procedure ensuring adequate publication of the application and providing for a period of at least two months from the date of publication within which any natural or legal person having a legitimate interest and resident or established on its territory may object to the proposed protection by lodging a duly substantiated statement with that Member State.\n4. If the Member State assessing the application considers that the designation of origin or the geographical indication does not comply with the conditions laid down in this Subsection or is incompatible with Union law, it shall reject the application.\n5. If the Member State assessing the application considers that the requirements are fulfilled, it shall carry out a national procedure which ensures adequate publication of the product specification at least on the Internet and forward the application to the Commission.\nWhen forwarding an application for protection to the Commission under the first subparagraph of this paragraph, the Member State shall include a declaration that it considers that the application lodged by the applicant meets the conditions for protection under this Section and the provisions adopted pursuant thereto and that it certifies that the single document referred to in Article 94(1), point (d), constitutes a faithful summary of the product specification.\nMember States shall inform the Commission of any admissible oppositions submitted under the national procedure.\n6. The Member State shall inform the Commission without delay if any proceedings are initiated before a national court or other national body concerning an application for protection that the Member State has forwarded to the Commission, in accordance with paragraph 5, and if the application has been invalidated at national level by an immediately applicable but not final judicial decision.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -513,13 +517,15 @@
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -536,14 +542,53 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 96, which set out the preliminary national procedure for applications to protect a designation of origin or geographical indication for wines, has been removed entirely and no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 96"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_96",
+              "label": "Art. 96, 02013R1308-20231208"
+            }
+          ]
+        },
+        {
+          "text": "This includes the removal of the provisions on filing the application with the relevant Member State, the national examination and publication steps, rejection or forwarding of the application to the Commission, and the duty to inform the Commission of national oppositions or court proceedings.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 96"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_96",
+              "label": "Art. 96, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -554,14 +599,15 @@
             "key": "32013R1308",
             "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
           },
-          "version": "02013R1308-20240513",
+          "version": "02013R1308-20231208",
           "location": "AR 97"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Scrutiny by the Commission",
+        "before": "Article 97\nScrutiny by the Commission\n1. The Commission shall make public the date of submission of the application for protection of the designation of origin or geographical indication.\n2. The Commission shall examine applications for protection that it receives in accordance with Article 96(5). The Commission shall check that the applications contain the required information and that they do not contain manifest errors, taking into account the outcome of the preliminary national procedure carried out by the Member State concerned. That scrutiny shall focus in particular on the single document referred to in Article 94(1), point (d).\nScrutiny by the Commission should not exceed a period of six months from the date of receipt of the application from the Member State. Where that period is exceeded, the Commission shall inform the applicants of the reasons for the delay, in writing.\n3. The Commission shall be exempted from the obligation to meet the deadline to perform the scrutiny referred to in paragraph 2, second subparagraph, and to inform the applicant of the reasons for the delay where it receives a communication from a Member State, concerning an application for registration lodged with the Commission in accordance with Article 96(5), which either:\n(a) informs the Commission that the application has been invalidated at national level by an immediately applicable but not final judicial decision; or\n(b) requests the Commission to suspend the scrutiny referred to in paragraph 2 because national judicial proceedings have been initiated to challenge the validity of the application and the Member State considers that those proceedings are based on valid grounds.\nThe exemption shall have effect until the Commission is informed by the Member State that the original application has been restored or that the Member State withdraws its request for suspension.\n4. Where, on the basis of the scrutiny carried out pursuant to paragraph 2 of this Article, the Commission considers that the conditions laid down in Articles 93, 100 and 101 are met, it shall adopt implementing acts concerning the publication, in the Official Journal of the European Union, of the single document referred to in Article 94(1), point (d), and of the reference to the publication of the product specification made in the course of the preliminary national procedure. Those implementing acts shall be adopted without applying the procedure referred to in Article 229(2) or (3).\nWhere, on the basis of the scrutiny carried out pursuant to paragraph 2 of this Article, the Commission considers that the conditions laid down in Articles 93, 100 and 101 are not met, it shall adopt implementing acts rejecting the application.\nThose implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -574,13 +620,15 @@
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -596,13 +644,33 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "instruction_silent"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 97, which set out the Commission's scrutiny procedure for applications for protection of a designation of origin or geographical indication, including the publication of submission dates, the six-month scrutiny period, exemptions from that deadline, and the adoption of implementing acts on publication or rejection, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 97"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_97",
+              "label": "Art. 97, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -613,14 +681,15 @@
             "key": "32013R1308",
             "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
           },
-          "version": "02013R1308-20240513",
+          "version": "02013R1308-20231208",
           "location": "AR 98"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Objection procedure",
+        "before": "Article 98\nObjection procedure\n1. Within three months from the date of publication of the single document referred to in Article 94(1), point (d), in the Official Journal of the European Union, the authorities of a Member State or of a third country, or any natural or legal person residing or established in a third country and having a legitimate interest, may submit a reasoned statement of objection to the Commission opposing the proposed protection.\nAny natural or legal person residing or established in a Member State other than the Member State that forwarded the application for protection and having a legitimate interest, may submit the statement of objection via the authorities of the Member State in which it is resident or established within a time limit permitting a statement of objections to be submitted pursuant to the first subparagraph.\n2. If the Commission considers that the objection is admissible, it shall invite the authority or natural or legal person that lodged the objection and the authority or natural or legal person that lodged the application for protection to engage in appropriate consultations for a reasonable period that shall not exceed three months. The invitation shall be issued within a period of five months from the date on which the application for protection to which the reasoned statement of objection relates was published in the Official Journal of the European Union. The invitation shall be accompanied by a copy of the reasoned statement of objection. At any time during these three months, the Commission may extend the deadline for the consultations by a maximum of three months at the request of the authority or natural or legal person that lodged the application.\n3. The authority or person that lodged the objection and the authority or person that lodged the application for protection shall start the consultations referred to in paragraph 2 without undue delay. They shall provide each other with the information necessary to assess whether the application for protection complies with this Regulation and the provisions adopted pursuant thereto.\n4. If the authority or person that lodged the objection and the authority or person that lodged the application for protection reach an agreement, either the applicant established in the third country or the authorities of the Member State or of the third country from which the application for protection was lodged shall notify the Commission of the results of the consultations and of all the factors which enabled that agreement to be reached, including the opinions of the parties. If the details published pursuant to Article 97(4) have been substantially amended, the Commission shall repeat the scrutiny referred to in Article 97(2) after a national procedure ensuring adequate publication of those amended details has been carried out. Where, following the agreement, there are no amendments to the product specification or where the amendments to the product specification are not substantial, the Commission shall adopt a decision in accordance with Article 99(1) conferring protection on the designation of origin or geographical indication, notwithstanding the receipt of an admissible statement of objection.\n5. If no agreement is reached, either the applicant established in the third country or the authorities of the Member State or of the third country from which the application for protection was lodged shall notify the Commission of the results of the consultations carried out and of all the related information and documents. The Commission shall adopt a decision in accordance with Article 99(2) either conferring protection or rejecting the application.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -633,13 +702,15 @@
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -655,13 +726,33 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "instruction_silent"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 98, which set out the objection procedure for proposed protection of a designation of origin or geographical indication, including the timing for submitting objections, the consultation process, and the Commission's decisions depending on whether agreement was reached, has been removed entirely from the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 98"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_98",
+              "label": "Art. 98, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -672,14 +763,15 @@
             "key": "32013R1308",
             "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
           },
-          "version": "02013R1308-20240513",
+          "version": "02013R1308-20231208",
           "location": "AR 99"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Decision on protection",
+        "before": "Article 99\nDecision on protection\n1. Where the Commission has not received an admissible statement of objection in accordance with Article 98, it shall adopt implementing acts conferring protection. Those implementing acts shall be adopted without applying the procedure referred to in Article 229(2) or (3).\n2. Where the Commission has received an admissible statement of objection, it shall adopt implementing acts either conferring protection or rejecting the application. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).\n3. Protection conferred under this Article is without prejudice to the obligation of producers to comply with other Union rules, in particular those relating to the placing of products on the market and to food labelling.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -692,13 +784,15 @@
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -714,13 +808,33 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "instruction_silent"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 99, which set out the Commission's procedure for deciding whether to confer protection, grant protection after an objection, or reject an application, and clarified that any protection conferred did not override other Union rules on marketing and labelling, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 99"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_99",
+              "label": "Art. 99, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -734,11 +848,15 @@
           "version": "02013R1308-20240513",
           "location": "AR 100"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Homonyms",
+        "before": "Article 100\nHomonyms\n1. A name for which an application is submitted and which is wholly or partially homonymous with a name already registered under this Regulation shall be registered with due regard to local and traditional usage and any risk of confusion.\nA homonymous name which misleads the consumer into believing that products come from another territory shall not be registered even if the name is accurate as far as the actual territory, region or place of origin of those products is concerned.\nA registered homonymous name may be used only if there is a sufficient distinction in practice between the homonym registered subsequently and the name already in the register, having regard to the need to treat the producers concerned in an equitable manner and the need to avoid misleading the consumer.\n2. Paragraph 1 shall apply mutatis mutandis if a name for which an application is submitted is wholly or partially homonymous with a geographical indication protected under the national law of Member States.\n3. Where the name of a wine grape variety contains or consists of a protected designation of origin or a protected geographical indication, that name shall not be used for the purposes of labelling agricultural products.\nIn order to take into account existing labelling practices, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 laying down exceptions from that rule.\n4. The protection of designations of origin and geographical indications of products covered by Article 93 of this Regulation shall be without prejudice to protected geographical indications applying to spirit drinks as defined in Article 2 of Regulation (EC) No 110/2008 of the European Parliament and of the Council\nRegulation (EC) No 110/2008 of the European Parliament and of the Council of 15 January 2008 on the definition, description, presentation, labelling and the protection of geographical indications of spirit drinks (OJ L 39, 13.2.2008, p. 16)..",
+        "after": "Article 100\nHomonyms\n3. Where the name of a wine grape variety contains or consists of a protected designation of origin or a protected geographical indication, that name shall not be used for the purposes of labelling agricultural products.\nIn order to take into account existing labelling practices, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 laying down exceptions from that rule.\n4. The protection of designations of origin and geographical indications of products covered by Article 93 of this Regulation shall be without prejudice to protected geographical indications applying to spirit drinks as defined in Article 2 of Regulation (EC) No 110/2008 of the European Parliament and of the Council\nRegulation (EC) No 110/2008 of the European Parliament and of the Council of 15 January 2008 on the definition, description, presentation, labelling and the protection of geographical indications of spirit drinks (OJ L 39, 13.2.2008, p. 16)..",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 100 PA 1",
+          "AR 100 PA 2"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -750,14 +868,15 @@
         "dates_added": [],
         "in_force": "2024-05-13",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -774,14 +893,254 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Paragraph 1, which covered registration of homonymous names with regard to local and traditional usage, consumer confusion, and distinction between a later-registered homonym and an existing registered name, has been removed entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 100"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_100",
+              "label": "Art. 100, 02013R1308-20231208"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20240513",
+                "location": "AR 100"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_100",
+              "label": "Art. 100, 02013R1308-20240513"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 2, which applied paragraph 1 mutatis mutandis to names homonymous with a geographical indication protected under national law, has also been removed.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 100"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_100",
+              "label": "Art. 100, 02013R1308-20231208"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20240513",
+                "location": "AR 100"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_100",
+              "label": "Art. 100, 02013R1308-20240513"
+            }
+          ]
+        },
+        {
+          "text": "The remaining text, covering wine grape variety names and the relationship with spirit drink geographical indications, is unchanged and now appears as paragraphs 3 and 4 without the preceding two paragraphs.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20240513",
+                "location": "AR 100"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_100",
+              "label": "Art. 100, 02013R1308-20240513"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R1308",
+            "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+          },
+          "version": "02013R1308-20231208",
+          "location": "AR 101"
+        },
+        "heading": "Additional grounds for refusal of protection",
+        "before": "Article 101\nAdditional grounds for refusal of protection\n1. A name that has become generic shall not be protected as a designation of origin or a geographical indication.\nFor the purposes of this Section, a \"name that has become generic\" means the name of a wine which, although it relates to the place or the region where this product was originally produced or marketed, has become the common name of a wine in the Union.\nTo establish whether or not a name has become generic, the relevant factors shall be taken into account, in particular:\n(a) the existing situation in the Union, notably in areas of consumption;\n(b) the relevant Union or national law.\n2. A name shall not be protected as a designation of origin or geographical indication where, in the light of a trade mark's reputation and renown, protection could mislead the consumer as to the true identity of the wine.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32024R1143",
+            "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+          }
+        ],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "23 annotations in (2023-12-08, 2024-05-13]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "observed",
+            "detail": "AR 084 (5)",
+            "change_types": [
+              "DELETED"
+            ]
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out additional grounds for refusal of protection, covering names that have become generic and names that could mislead consumers because of a trade mark's reputation, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 101"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_101",
+              "label": "Art. 101, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R1308",
+            "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+          },
+          "version": "02013R1308-20231208",
+          "location": "AR 102"
+        },
+        "heading": "Relationship with trade marks",
+        "before": "Article 102\nRelationship with trade marks\n1. Where a designation of origin or a geographical indication is registered under this Regulation, the registration of a trade mark the use of which would contravene Article 103(2), and which relates to a product falling under one of the categories listed in Annex VII, Part II, shall be refused if the application for registration of the trade mark was submitted after the date of submission of the registration application in respect of the designation of origin or the geographical indication to the Commission.\nTrade marks registered in breach of the first subparagraph shall be invalidated.\n2. Without prejudice to Article 101(2) of this Regulation, a trade mark the use of which contravenes Article 103(2) of this Regulation, which has been applied for, registered or established by use, if that possibility is provided for by the legislation concerned, in good faith within the territory of the Union, before the date on which the application for protection of the designation of origin or geographical indication was submitted to the Commission, may continue to be used and renewed, notwithstanding the registration of a designation of origin or geographical indication, provided that no grounds for the trade mark’s invalidity or revocation exist under Directive (EU) 2015/2436 of the European Parliament and of the Council\nDirective (EU) 2015/2436 of the European Parliament and of the Council of 16 December 2015 to approximate the laws of the Member States relating to trade marks (OJ L 336, 23.12.2015, p. 1). or under Regulation (EU) 2017/1001 of the European Parliament and of the Council\nRegulation (EU) 2017/1001 of the European Parliament and of the Council of 14 June 2017 on the European Union trade mark (OJ L 154, 16.6.2017, p. 1)..\nIn such cases, the use of the designation of origin or geographical indication shall be permitted as well as use of the relevant trade marks.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "23 annotations in (2023-12-08, 2024-05-13]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 102, which set out rules on the relationship between protected designations of origin or geographical indications and trade marks, including refusal and invalidation of later-filed conflicting trade marks and continued use of earlier good-faith trade marks, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 102"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_102",
+              "label": "Art. 102, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -806,6 +1165,7 @@
           "AR 103 PA 3",
           "AR 103 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -899,14 +1259,15 @@
             "key": "32013R1308",
             "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
           },
-          "version": "02013R1308-20240513",
+          "version": "02013R1308-20231208",
           "location": "AR 104"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Register",
+        "before": "Article 104\nRegister\nThe Commission shall establish and maintain an electronic register of protected designations of origin and protected geographical indications for wine which shall be publicly accessible. Designations of origin and geographical indications pertaining to products of third countries that are protected in the Union pursuant to an international agreement to which the Union is a contracting party may be entered in the register. Unless specifically identified in that agreement as protected designations of origin within the meaning of this Regulation, such names shall be entered in the register as protected geographical indications.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -919,13 +1280,15 @@
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -942,14 +1305,34 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision establishing and maintaining a publicly accessible electronic register of protected designations of origin and protected geographical indications for wine, including rules for entering third-country names protected under international agreements, has been removed entirely and no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 104"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_104",
+              "label": "Art. 104, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -960,14 +1343,15 @@
             "key": "32013R1308",
             "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
           },
-          "version": "02013R1308-20240513",
+          "version": "02013R1308-20231208",
           "location": "AR 105"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Amendments to product specifications",
+        "before": "Article 105\nAmendments to product specifications\n1. An applicant satisfying the conditions laid down in Article 95 may apply for approval of an amendment to the product specification of a protected designation of origin or of a protected geographical indication, in particular to take account of developments in scientific and technical knowledge or to modify the demarcation of the geographical area referred to in Article 94(2), second subparagraph, point (d). Applications shall describe and state reasons for the amendments requested.\n2. Amendments to a product specification shall be classified into two categories as regards their importance: Union amendments requiring an objection procedure at Union level and standard amendments to be dealt with at Member State or third country level.\nFor the purposes of this Regulation, Union amendment means an amendment to a product specification that:\n(a) includes a change in the name of the protected designation of origin or the protected geographical indication;\n(b) consists of a change, a deletion or an addition of a category of grapevine products referred to in Annex VII, Part II;\n(c) risks voiding the link referred to in Article 93(1), point (a)(i), for protected designations of origin, or the link referred to in Article 93(1), point (b)(i), for protected geographical indications; or\n(d) entails further restrictions on the marketing of the product.\nStandard amendment means any amendment to a product specification that is not a Union amendment.\nTemporary amendment means a standard amendment concerning a temporary change in the product specification resulting from the imposition of obligatory sanitary and phytosanitary measures by the public authorities or linked to natural disasters or adverse weather conditions formally recognised by the competent authorities.\n3. Union amendments shall be approved by the Commission. The approval procedure shall follow the procedure laid down in Article 94 and Articles 96 to 99, mutatis mutandis.\nApplications for approval of Union amendments submitted by third countries or by third country producers shall contain proof that the requested amendment complies with the laws on the protection of designations of origin or geographical indications in force in that third country.\nApplications for approval of Union amendments shall relate exclusively to Union amendments. If an application for a Union amendment also relates to standard amendments, the parts relating to standard amendments shall be deemed as not having been submitted, and the procedure for Union amendments shall apply only to the parts relating to that Union amendment.\nThe scrutiny of such applications shall focus on the proposed Union amendments.\n4. Standard amendments shall be approved and made public by Member States in whose territory the geographical area of the product concerned is located and communicated to the Commission.\nAs regards third countries, amendments shall be approved in accordance with the law applicable in the third country concerned.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -980,13 +1364,15 @@
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -1002,13 +1388,33 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "instruction_silent"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 105, which set out the rules and procedure for amending product specifications of protected designations of origin and protected geographical indications, including the distinction between Union amendments and standard amendments, has been removed and no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 105"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_105",
+              "label": "Art. 105, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1019,14 +1425,15 @@
             "key": "32013R1308",
             "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
           },
-          "version": "02013R1308-20240513",
+          "version": "02013R1308-20231208",
           "location": "AR 106"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Cancellation",
+        "before": "Article 106\nCancellation\nThe Commission may, on its own initiative or at the duly substantiated request of a Member State, a third country, or a natural or legal person having a legitimate interest, adopt implementing acts cancelling the protection of a designation of origin or a geographical indication in one or more of the following circumstances:\n(a) where compliance with the corresponding product specification is no longer guaranteed;\n(b) where no product has been placed on the market bearing the designation of origin or geographical indication for at least seven consecutive years;\n(c) where an applicant satisfying the conditions laid down in Article 95 declares that it no longer wishes to maintain the protection of a designation of origin or a geographical indication.\nThose implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1039,13 +1446,15 @@
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -1061,13 +1470,33 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "instruction_silent"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 106, which allowed the Commission to adopt implementing acts cancelling the protection of a designation of origin or geographical indication on grounds such as non-compliance with the product specification, at least seven years of no market placement, or a withdrawal request by a qualifying applicant, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 106"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_106",
+              "label": "Art. 106, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1081,11 +1510,16 @@
           "version": "02013R1308-20240513",
           "location": "AR 107"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Existing protected wine names",
+        "before": "Article 107\nExisting protected wine names\n1. Wine names referred to in Articles 51 and 54 of Council Regulation (EC) No 1493/1999\nCouncil Regulation (EC) No 1493/1999 of 17 May 1999 on the common organisation of the market in wine (OJ L 179, 14.7.1999, p. 1). and Article 28 of Commission Regulation (EC) No 753/2002\nCommission Regulation (EC) No 753/2002 of 29 April 2002 laying down certain rules for applying Council Regulation (EC) No 1493/1999 as regards the description, designation, presentation and protection of certain wine sector products (OJ L 118, 4.5.2002, p. 1). shall be automatically protected under this Regulation. The Commission shall list them in the register provided for in Article 104 of this Regulation.\n2. The Commission shall take the corresponding formal step of removing wine names to which Article 118s(3) of Regulation (EC) No 1234/2007 applies from the register provided for in Article 104 of this Regulation by means of implementing acts adopted without applying the procedure referred to in Article 229(2) or (3) of this Regulation.\n3. Article 106 shall not apply to existing protected wine names referred to in paragraph 1 of this Article.\nUntil 31 December 2014, the Commission may, on its own initiative, adopt implementing acts cancelling the protection of existing protected wine names referred to in paragraph 1 of this Article if they do not meet the conditions laid down in Article 93.\nThose implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).\n4. For Croatia, the wine names published in the Official Journal of the European Union\nOJ C 116, 14.4.2011, p. 12. shall be protected under this Regulation, subject to a favourable outcome of the objection procedure. The Commission shall list them in the register provided for in Article 104.",
+        "after": "Article 107\nExisting protected wine names\n1. Wine names referred to in Articles 51 and 54 of Council Regulation (EC) No 1493/1999\nCouncil Regulation (EC) No 1493/1999 of 17 May 1999 on the common organisation of the market in wine (OJ L 179, 14.7.1999, p. 1). and Article 28 of Commission Regulation (EC) No 753/2002\nCommission Regulation (EC) No 753/2002 of 29 April 2002 laying down certain rules for applying Council Regulation (EC) No 1493/1999 as regards the description, designation, presentation and protection of certain wine sector products (OJ L 118, 4.5.2002, p. 1). shall be automatically protected under this Regulation. The Commission shall list them in the register provided for in Article 104 of this Regulation.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 107 PA 2",
+          "AR 107 PA 3",
+          "AR 107 PA 4"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1093,18 +1527,22 @@
             "display_name": null
           }
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "2014-12-31"
+        ],
         "dates_added": [],
         "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -1121,14 +1559,66 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The later text removes paragraphs 2, 3 and 4 entirely, leaving only paragraph 1 of the article in place.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 107"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_107",
+              "label": "Art. 107, 02013R1308-20231208"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20240513",
+                "location": "AR 107"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_107",
+              "label": "Art. 107, 02013R1308-20240513"
+            }
+          ]
+        },
+        {
+          "text": "This drops the provisions on the Commission's removal of certain wine names from the register, the former power to cancel protection for names not meeting Article 93 conditions (including the 31 December 2014 deadline for acting on its own initiative), and the separate rule on wine names for Croatia.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R1308",
+                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
+                },
+                "version": "02013R1308-20231208",
+                "location": "AR 107"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_107",
+              "label": "Art. 107, 02013R1308-20231208"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1161,6 +1651,7 @@
           "AR 110 PA 2 ALN 1 PTA (c)",
           "AR 110 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1288,6 +1779,7 @@
         "after": "Article 113a\nRelationship with designations of origin and geographical indications\n1. The registration of a traditional term the use of which would contravene Article 26 of Regulation (EU) 2024/1143 shall be rejected if the application for registration of the traditional term is submitted after the date of submission to the Commission of the application for the registration of the designation of origin or of the geographical indication.\n2. The Commission shall, by means of implementing acts, declare invalid and remove from the register referred to in Article 25 of Commission Implementing Regulation (EU) 2019/34\nCommission Implementing Regulation (EU) 2019/34 of 17 October 2018laying down rules for the application of Regulation (EU) No 1308/2013 of the European Parliament and of the Council as regards applications for protection of designations of origin, geographical indications and traditional terms in the wine sector, the objection procedure, amendments to product specifications, the register of protected names, cancellation of protection and use of symbols, and of Regulation (EU) No 1306/2013 of the European Parliament and of the Council as regards an appropriate system of checks (OJ L 9, 11.1.2019, p. 46). any traditional terms registered in breach of paragraph 1 of this Article.\n3. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1380,6 +1872,7 @@
           "AR 116a PA 4 ALN 1 PTA (c)",
           "AR 116a PA 4 ALN 1 PTA (d)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1532,6 +2025,7 @@
           "AR 120 PA 1 ALN 1 PTA (g)",
           "AR 120 PA 1 ALN 1 PTA (h)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1636,6 +2130,7 @@
           "AR 166a PA 1 ALN 1",
           "AR 166a PA 4 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1765,6 +2260,7 @@
         "changed_within": [
           "AR 231 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1850,7 +2346,18 @@
           "AR 93",
           "AR 94",
           "AR 95",
+          "AR 96",
+          "AR 97",
+          "AR 98",
+          "AR 99",
+          "AR 100",
+          "AR 101",
+          "AR 102",
           "AR 103",
+          "AR 104",
+          "AR 105",
+          "AR 106",
+          "AR 107",
           "AR 110",
           "AR 113a",
           "AR 116a",
@@ -2323,23 +2830,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 10,
+        "left_units": 21,
         "right_units": 18,
-        "shared": 9,
-        "precision": 0.9,
-        "recall": 0.5,
-        "f1": 0.6428571428571429,
+        "shared": 18,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.923076923076923,
         "kind_mismatches": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 10,
+        "left_units": 21,
         "right_units": 14,
-        "shared": 8,
-        "precision": 0.8,
-        "recall": 0.5714285714285714,
-        "f1": 0.6666666666666666,
+        "shared": 13,
+        "precision": 0.6190476190476191,
+        "recall": 0.9285714285714286,
+        "f1": 0.742857142857143,
         "kind_mismatches": 0
       },
       {
@@ -2381,41 +2888,22 @@
         ]
       },
       {
-        "unit": "AR 96",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
+        "unit": "AR 97",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
+          "structural_diff",
+          "corpus_metadata"
         ],
         "absent_from": [
-          "structural_diff"
+          "instruction_parse"
         ],
         "kinds": [
           [
-            "corpus_metadata",
+            "structural_diff",
             [
               "DELETED"
             ]
           ],
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 97",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "kinds": [
           [
             "corpus_metadata",
             [
@@ -2426,15 +2914,21 @@
       },
       {
         "unit": "AR 98",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata"
         ],
         "absent_from": [
-          "structural_diff",
           "instruction_parse"
         ],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -2445,17 +2939,48 @@
       },
       {
         "unit": "AR 99",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata"
         ],
         "absent_from": [
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 101",
+        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
+        "observed_by": [
           "structural_diff",
           "instruction_parse"
         ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
         "kinds": [
           [
-            "corpus_metadata",
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
+          [
+            "instruction_parse",
             [
               "DELETED"
             ]
@@ -2463,49 +2988,18 @@
         ]
       },
       {
-        "unit": "AR 100",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
+        "unit": "AR 102",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
           "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "structural_diff"
-        ],
         "kinds": [
           [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 104",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "instruction_parse",
+            "structural_diff",
             [
               "DELETED"
             ]
@@ -2514,15 +3008,21 @@
       },
       {
         "unit": "AR 105",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata"
         ],
         "absent_from": [
-          "structural_diff",
           "instruction_parse"
         ],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -2533,44 +3033,25 @@
       },
       {
         "unit": "AR 106",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata"
         ],
         "absent_from": [
-          "structural_diff",
           "instruction_parse"
         ],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
               "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 107",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
             ]
           ]
         ]
@@ -2595,19 +3076,8 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 96",
-      "AR 97",
-      "AR 98",
-      "AR 99",
-      "AR 100",
-      "AR 104",
-      "AR 105",
-      "AR 106",
-      "AR 107"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": [
-      "AR 101",
       "PRT II"
     ]
   },
@@ -2685,7 +3155,82 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 12,
+      "repaired": 12,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 36626,
+        "output_tokens": 2282,
+        "requests": 12,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 93",
+      "occurrence": 0,
+      "digest": "sha256:12fc69178ba4240dd965138908c3c7f63158290518daa76c1ab3b62b429faaee"
+    },
+    {
+      "location": "AR 96",
+      "occurrence": 0,
+      "digest": "sha256:6b55ad3392a0593e376c79cad196cbc3dec9ca0623a3e6e587caed350ac08b41"
+    },
+    {
+      "location": "AR 97",
+      "occurrence": 0,
+      "digest": "sha256:a6f1ae622ce4d58e76e1c2c06a7c78a4867d8ddc45e5a44c75bb34a4d4c67d3b"
+    },
+    {
+      "location": "AR 98",
+      "occurrence": 0,
+      "digest": "sha256:6ee096034fdcc08a73af3eb3d43ce14548510f7211eb2c77b4c5056e7af36d8f"
+    },
+    {
+      "location": "AR 99",
+      "occurrence": 0,
+      "digest": "sha256:397b4b49ace4122f9726045684d2b0a03677eaced23e7b425911fbbf1f9504b9"
+    },
+    {
+      "location": "AR 100",
+      "occurrence": 0,
+      "digest": "sha256:02569b6632da2438e053d03d09c643d8858b7d483a489738482d2fe5de6036b9"
+    },
+    {
+      "location": "AR 101",
+      "occurrence": 0,
+      "digest": "sha256:32007e177d617a55bf114a75965ff4ae8eb4150ec5154edd4fee182bc8261ba9"
+    },
+    {
+      "location": "AR 102",
+      "occurrence": 0,
+      "digest": "sha256:68efe2aa0496c45794c0899f3abba13074a99269b90bb7853dae9e749e5b833b"
+    },
+    {
+      "location": "AR 104",
+      "occurrence": 0,
+      "digest": "sha256:582de0d26a36bc89ea1a5f3580fa599dcf6670bd2fdc45172d21d18ca1c1bc65"
+    },
+    {
+      "location": "AR 105",
+      "occurrence": 0,
+      "digest": "sha256:56f544e4a95131d59327dd5521f25b303f5c9107bd9fcf2d513c5bbf47260685"
+    },
+    {
+      "location": "AR 106",
+      "occurrence": 0,
+      "digest": "sha256:127d8a083de2fed997b5a89a9394582d9ab465377925f262f225736c2132df71"
+    },
+    {
+      "location": "AR 107",
+      "occurrence": 0,
+      "digest": "sha256:fe185077e42bddf5d39453e40f067e2020d6366a7b093e59c0d748c5c8bfc585"
+    }
+  ]
 }

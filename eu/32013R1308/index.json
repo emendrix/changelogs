@@ -138,19 +138,19 @@
       "in_force": [
         "2024-05-13"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32013R1308/changes/02013R1308-20240513.json",
-      "sha256": "58985b882b4b810cf867949dbeb2d772e53b2fe216396c03be1d4c4db1629eb9",
+      "sha256": "4e32fa092126597e4d6d4834ed7b8fb02bab5bfd5e23db26135ef8057be1f582",
       "diff_only": false,
       "counts": {
-        "touched": 19,
-        "substantive": 10,
+        "touched": 21,
+        "substantive": 21,
         "date_only": 0,
-        "textless": 9,
-        "disputed": 11,
+        "textless": 0,
+        "disputed": 9,
         "quoted": 0,
-        "unexplained": 9
+        "unexplained": 0
       },
       "repairs": [
         {
@@ -164,22 +164,15 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
-      "metadata_only_units": [
-        "AR 96",
-        "AR 97",
-        "AR 98",
-        "AR 99",
-        "AR 100",
-        "AR 104",
-        "AR 105",
-        "AR 106",
-        "AR 107"
-      ],
+      "evidence": true,
+      "metadata_only_units": [],
       "instruction_only_units": [
-        "AR 101",
         "PRT II"
       ]
     },
@@ -1358,20 +1351,49 @@
         "version": "02013R1308-20240513",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2024-05-13",
+        "applies_from": "unchanged",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [
+          "32024R1143"
+        ],
+        "changed_within": [
+          "AR 100 PA 1",
+          "AR 100 PA 2"
+        ],
+        "occurrence": 1
+      }
+    ],
+    "AR 101": [
+      {
+        "version": "02013R1308-20240513",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "observed"
+        },
+        "text": "before",
+        "in_force": null,
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
@@ -1380,6 +1402,28 @@
       }
     ],
     "AR 102": [
+      {
+        "version": "02013R1308-20240513",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "absent"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
       {
         "version": "02013R1308-20211207",
         "change_type": "MODIFIED",
@@ -1485,20 +1529,20 @@
         "version": "02013R1308-20240513",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
@@ -1512,19 +1556,19 @@
         "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "instruction_silent",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
@@ -1568,19 +1612,19 @@
         "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "instruction_silent",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
@@ -1648,24 +1692,30 @@
         "version": "02013R1308-20240513",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "dates_removed": [
+          "2014-12-31"
+        ],
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 107 PA 2",
+          "AR 107 PA 3",
+          "AR 107 PA 4"
+        ],
         "occurrence": 1
       }
     ],
@@ -7986,20 +8036,20 @@
         "version": "02013R1308-20240513",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
@@ -8041,19 +8091,19 @@
         "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "instruction_silent",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
@@ -8101,19 +8151,19 @@
         "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "instruction_silent",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],
@@ -8159,19 +8209,19 @@
         "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "instruction_silent",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-05-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1143"
         ],

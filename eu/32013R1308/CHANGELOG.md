@@ -1203,9 +1203,9 @@ A new point 2a has been added allowing Member States to exempt eggs from the poi
 ### `02013R1308-20231208` → `02013R1308-20240513`
 
 - **Act** `eu:32013R1308` · **In force** 2024-05-13 · **Detected** 2026-09-04
-- **Touched** 19 provisions — 10 substantive · 0 date-only · 9 with no text · **11 disputed**
-- **Diff** 1 inserted · 11 modified · 7 deleted · 0 renumbered · 0 deferred · 248 unchanged
-- **Gate** 0 sentences quoted verbatim · 9 changes shipped without an explanation
+- **Touched** 21 provisions — 21 substantive · 0 date-only · 0 with no text · **9 disputed**
+- **Diff** 1 inserted · 11 modified · 9 deleted · 0 renumbered · 0 deferred · 163 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20231208` · `v2` = `02013R1308-20240513`
 
 ---
@@ -1214,9 +1214,9 @@ A new point 2a has been added allowing Member States to exempt eggs from the poi
 
 *within* `AR 93 PA 1 ALN 1 PTA (b) PTI (ii)`, `AR 93 PA 1 ALN 1 PTA (b) PTI (iii)` · *amended by* `32024R1143`
 
-In the geographical indication definition, point (b)(ii) no longer includes the phrase referring to "in exceptional cases" before the word country, now simply listing place, region or country. [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93) [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_93)
+In the definition of geographical indication, the phrase describing origin in a specific place, region or, in exceptional cases, country was changed to remove the words "in exceptional cases", so it now reads as originating in a specific place, region or country. [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_93) [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93)
 
-Point (b)(iii) changes wording from grapes coming exclusively from that geographical area to grapes originating exclusively from that geographical area. [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93) [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_93)
+The clause on the 85% grape share was reworded from describing grapes that come exclusively from that geographical area to describing grapes originating exclusively from that geographical area. [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_93) [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_93)
 
 *before* (`02013R1308-20231208`)
 
@@ -1235,7 +1235,7 @@ Point (b)(iii) changes wording from grapes coming exclusively from that geograph
 > (iii) as having at least 85 % of the grapes used for its production come exclusively from that geographical area;
 > (iv) the production of which takes place in that geographical area; and
 > (v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.
-> 2. Certain traditionally used names shall consti […truncated by emendrix: 1190 characters omitted…]
+> 3. Designations of origin and geographical indic […truncated by emendrix: 820 characters omitted…]
 
 *after* (`02013R1308-20240513`)
 
@@ -1254,7 +1254,7 @@ Point (b)(iii) changes wording from grapes coming exclusively from that geograph
 > (iii) as having at least 85 % of the grapes used for its production originating exclusively from that geographical area;
 > (iv) the production of which takes place in that geographical area; and
 > (v) which is obtained from vine varieties belonging to Vitis vinifera or a cross between the Vitis vinifera species and other species of the genus Vitis.
-> 2. Certain traditionally used names shall constitute a designati […truncated by emendrix: 1174 characters omitted…]
+> 3. Designations of origin and geographical indications, includin […truncated by emendrix: 804 characters omitted…]
 
 **MODIFIED · Art. 94 — Product specification** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1342,55 +1342,141 @@ The earlier text set out three short paragraphs on applicants, joint application
 > (k) where applicable, the specific rules concerning packaging and labelling as well as any other essential relevant requirements.
 > 2. Where an application covers different categories of grapevine products, the details bearing out the link referred to in Article 94(1), point (i) shall be demonstrated for each category of grapevine products concerned.
 
-**DELETED · Art. 96** · applies from: unknown
+**DELETED · Art. 96 — Preliminary national procedure** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Article 96, which set out the preliminary national procedure for applications to protect a designation of origin or geographical indication for wines, has been removed entirely and no longer appears in the later version of the text. [Art. 96, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_96)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+This includes the removal of the provisions on filing the application with the relevant Member State, the national examination and publication steps, rejection or forwarding of the application to the Commission, and the duty to inform the Commission of national oppositions or court proceedings. [Art. 96, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_96)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20231208`)
 
-**DELETED · Art. 97** · applies from: unknown
+> Article 96
+> Preliminary national procedure
+> 1. Applications for protection of a designation of origin or a geographical indication for wines originating in the Union shall be subject to a preliminary national procedure.
+> 2. The application for protection shall be filed with the Member State in the territory of which the designation of origin or geographical indication originates.
+> 3. The Member State with which the application for protection is filed shall examine it in order to verify whether it meets the conditions set out in this Subsection.
+> That Member State shall carry out a national procedure ensuring adequate publication of the application and providing for a period of at least two months from the date of publication within which any natural or legal person having a legitimate interest and resident or established on its territory may object to the proposed protection by lodging a duly substantiated statement with that Member State.
+> 4. If the Member State assessing the application considers that the designation of origin or the geographical indication does not comply with the conditions laid down in this Subsection or is incompatible with Union law, it shall reject the application.
+> 5. If the Member State assessing the application considers that the requirements are fulfilled, it shall carry out a national procedure which ensures adequate publication of the product specification at least on the Internet and forward the application to the Commission.
+> When forwarding an applic […truncated by emendrix: 948 characters omitted…]
 
-*amended by* `32024R1143`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
-**DELETED · Art. 98** · applies from: unknown
-
-*amended by* `32024R1143`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
-**DELETED · Art. 99** · applies from: unknown
+**DELETED · Art. 97 — Scrutiny by the Commission** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 97, which set out the Commission's scrutiny procedure for applications for protection of a designation of origin or geographical indication, including the publication of submission dates, the six-month scrutiny period, exemptions from that deadline, and the adoption of implementing acts on publication or rejection, no longer appears in the text. [Art. 97, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_97)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20231208`)
 
-**MODIFIED · Art. 100** · applies from: unknown
+> Article 97
+> Scrutiny by the Commission
+> 1. The Commission shall make public the date of submission of the application for protection of the designation of origin or geographical indication.
+> 2. The Commission shall examine applications for protection that it receives in accordance with Article 96(5). The Commission shall check that the applications contain the required information and that they do not contain manifest errors, taking into account the outcome of the preliminary national procedure carried out by the Member State concerned. That scrutiny shall focus in particular on the single document referred to in Article 94(1), point (d).
+> Scrutiny by the Commission should not exceed a period of six months from the date of receipt of the application from the Member State. Where that period is exceeded, the Commission shall inform the applicants of the reasons for the delay, in writing.
+> 3. The Commission shall be exempted from the obligation to meet the deadline to perform the scrutiny referred to in paragraph 2, second subparagraph, and to inform the applicant of the reasons for the delay where it receives a communication from a Member State, concerning an application for registration lodged with the Commission in accordance with Article 96(5), which either:
+> (a) informs the Commission that the application has been invalidated at national level by an immediately applicable but not final judicial decision; or
+> (b) requests the Commission to suspend the scrutiny referred to in paragr […truncated by emendrix: 1341 characters omitted…]
+
+**DELETED · Art. 98 — Objection procedure** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 98, which set out the objection procedure for proposed protection of a designation of origin or geographical indication, including the timing for submitting objections, the consultation process, and the Commission's decisions depending on whether agreement was reached, has been removed entirely from the text. [Art. 98, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_98)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20231208`)
+
+> Article 98
+> Objection procedure
+> 1. Within three months from the date of publication of the single document referred to in Article 94(1), point (d), in the Official Journal of the European Union, the authorities of a Member State or of a third country, or any natural or legal person residing or established in a third country and having a legitimate interest, may submit a reasoned statement of objection to the Commission opposing the proposed protection.
+> Any natural or legal person residing or established in a Member State other than the Member State that forwarded the application for protection and having a legitimate interest, may submit the statement of objection via the authorities of the Member State in which it is resident or established within a time limit permitting a statement of objections to be submitted pursuant to the first subparagraph.
+> 2. If the Commission considers that the objection is admissible, it shall invite the authority or natural or legal person that lodged the objection and the authority or natural or legal person that lodged the application for protection to engage in appropriate consultations for a reasonable period that shall not exceed three months. The invitation shall be issued within a period of five months from the date on which the application for protection to which the reasoned statement of objection relates was published in the Official Journal of the European Union. The invitation shall be accompanied by a copy of the reasoned statement of […truncated by emendrix: 2194 characters omitted…]
+
+**DELETED · Art. 99 — Decision on protection** · applies from: unknown (a deleted provision has no application date to move)
+
+*amended by* `32024R1143`
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
+
+Article 99, which set out the Commission's procedure for deciding whether to confer protection, grant protection after an objection, or reject an application, and clarified that any protection conferred did not override other Union rules on marketing and labelling, no longer appears in the text. [Art. 99, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_99)
+
+*before* (`02013R1308-20231208`)
+
+> Article 99
+> Decision on protection
+> 1. Where the Commission has not received an admissible statement of objection in accordance with Article 98, it shall adopt implementing acts conferring protection. Those implementing acts shall be adopted without applying the procedure referred to in Article 229(2) or (3).
+> 2. Where the Commission has received an admissible statement of objection, it shall adopt implementing acts either conferring protection or rejecting the application. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
+> 3. Protection conferred under this Article is without prejudice to the obligation of producers to comply with other Union rules, in particular those relating to the placing of products on the market and to food labelling.
+
+**MODIFIED · Art. 100 — Homonyms** · applies from: unchanged
+
+*within* `AR 100 PA 1`, `AR 100 PA 2` · *amended by* `32024R1143`
+
+Paragraph 1, which covered registration of homonymous names with regard to local and traditional usage, consumer confusion, and distinction between a later-registered homonym and an existing registered name, has been removed entirely. [Art. 100, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_100) [Art. 100, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_100)
+
+Paragraph 2, which applied paragraph 1 mutatis mutandis to names homonymous with a geographical indication protected under national law, has also been removed. [Art. 100, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_100) [Art. 100, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_100)
+
+The remaining text, covering wine grape variety names and the relationship with spirit drink geographical indications, is unchanged and now appears as paragraphs 3 and 4 without the preceding two paragraphs. [Art. 100, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_100)
+
+*before* (`02013R1308-20231208`)
+
+> Article 100
+> Homonyms
+> 1. A name for which an application is submitted and which is wholly or partially homonymous with a name already registered under this Regulation shall be registered with due regard to local and traditional usage and any risk of confusion.
+> A homonymous name which misleads the consumer into believing that products come from another territory shall not be registered even if the name is accurate as far as the actual territory, region or place of origin of those products is concerned.
+> A registered homonymous name may be used only if there is a sufficient distinction in practice between the homonym registered subsequently and the name already in the register, having regard to the need to treat the producers concerned in an equitable manner and the need to avoid misleading the consumer.
+> 2. Paragraph 1 shall apply mutatis mutandis if a name for which an application is submitted is wholly or partially homonymous with a geographical indication protected under the national law of Member States.
+> 3. Where the name of a wine grape variety contains or consists of a protected designation of origin or a protected geographical indication, that name shall not be used for the purposes of labelling agricultural products.
+> In order to take into account existing labelling practices, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 laying down exceptions from that rule.
+> 4. The protection of designations of origin and geographical indication […truncated by emendrix: 489 characters omitted…]
+
+*after* (`02013R1308-20240513`)
+
+> Article 100
+> Homonyms
+> 3. Where the name of a wine grape variety contains or consists of a protected designation of origin or a protected geographical indication, that name shall not be used for the purposes of labelling agricultural products.
+> In order to take into account existing labelling practices, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 laying down exceptions from that rule.
+> 4. The protection of designations of origin and geographical indications of products covered by Article 93 of this Regulation shall be without prejudice to protected geographical indications applying to spirit drinks as defined in Article 2 of Regulation (EC) No 110/2008 of the European Parliament and of the Council
+> Regulation (EC) No 110/2008 of the European Parliament and of the Council of 15 January 2008 on the definition, description, presentation, labelling and the protection of geographical indications of spirit drinks (OJ L 39, 13.2.2008, p. 16)..
+
+**DELETED · Art. 101 — Additional grounds for refusal of protection** · applies from: unknown (a deleted provision has no application date to move)
+
+*amended by* `32024R1143`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+
+The provision setting out additional grounds for refusal of protection, covering names that have become generic and names that could mislead consumers because of a trade mark's reputation, no longer appears in the text. [Art. 101, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_101)
+
+*before* (`02013R1308-20231208`)
+
+> Article 101
+> Additional grounds for refusal of protection
+> 1. A name that has become generic shall not be protected as a designation of origin or a geographical indication.
+> For the purposes of this Section, a "name that has become generic" means the name of a wine which, although it relates to the place or the region where this product was originally produced or marketed, has become the common name of a wine in the Union.
+> To establish whether or not a name has become generic, the relevant factors shall be taken into account, in particular:
+> (a) the existing situation in the Union, notably in areas of consumption;
+> (b) the relevant Union or national law.
+> 2. A name shall not be protected as a designation of origin or geographical indication where, in the light of a trade mark's reputation and renown, protection could mislead the consumer as to the true identity of the wine.
+
+**DELETED · Art. 102 — Relationship with trade marks** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 102, which set out rules on the relationship between protected designations of origin or geographical indications and trade marks, including refusal and invalidation of later-filed conflicting trade marks and continued use of earlier good-faith trade marks, no longer appears in the text. [Art. 102, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_102)
+
+*before* (`02013R1308-20231208`)
+
+> Article 102
+> Relationship with trade marks
+> 1. Where a designation of origin or a geographical indication is registered under this Regulation, the registration of a trade mark the use of which would contravene Article 103(2), and which relates to a product falling under one of the categories listed in Annex VII, Part II, shall be refused if the application for registration of the trade mark was submitted after the date of submission of the registration application in respect of the designation of origin or the geographical indication to the Commission.
+> Trade marks registered in breach of the first subparagraph shall be invalidated.
+> 2. Without prejudice to Article 101(2) of this Regulation, a trade mark the use of which contravenes Article 103(2) of this Regulation, which has been applied for, registered or established by use, if that possibility is provided for by the legislation concerned, in good faith within the territory of the Union, before the date on which the application for protection of the designation of origin or geographical indication was submitted to the Commission, may continue to be used and renewed, notwithstanding the registration of a designation of origin or geographical indication, provided that no grounds for the trade mark’s invalidity or revocation exist under Directive (EU) 2015/2436 of the European Parliament and of the Council
+> Directive (EU) 2015/2436 of the European Parliament and of the Council of 16 December 2015 to approximate the laws of the Mem […truncated by emendrix: 438 characters omitted…]
 
 **MODIFIED · Art. 103 — Protection** · applies from: unchanged
 
@@ -1419,45 +1505,84 @@ The later text replaces all of that detail with a single sentence stating that p
 > Protection
 > Protected designations of origin and protected geographical indications referred to in this Regulation shall be protected in accordance with Articles 26 to 31, 35 and 36 of Regulation (EU) 2024/1143.
 
-**DELETED · Art. 104** · applies from: unknown
+**DELETED · Art. 104 — Register** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+The provision establishing and maintaining a publicly accessible electronic register of protected designations of origin and protected geographical indications for wine, including rules for entering third-country names protected under international agreements, has been removed entirely and no longer appears in the text. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_104)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R1308-20231208`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 104
+> Register
+> The Commission shall establish and maintain an electronic register of protected designations of origin and protected geographical indications for wine which shall be publicly accessible. Designations of origin and geographical indications pertaining to products of third countries that are protected in the Union pursuant to an international agreement to which the Union is a contracting party may be entered in the register. Unless specifically identified in that agreement as protected designations of origin within the meaning of this Regulation, such names shall be entered in the register as protected geographical indications.
 
-**DELETED · Art. 105** · applies from: unknown
-
-*amended by* `32024R1143`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
-**DELETED · Art. 106** · applies from: unknown
+**DELETED · Art. 105 — Amendments to product specifications** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 105, which set out the rules and procedure for amending product specifications of protected designations of origin and protected geographical indications, including the distinction between Union amendments and standard amendments, has been removed and no longer appears in the text. [Art. 105, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_105)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20231208`)
 
-**MODIFIED · Art. 107** · applies from: unknown
+> Article 105
+> Amendments to product specifications
+> 1. An applicant satisfying the conditions laid down in Article 95 may apply for approval of an amendment to the product specification of a protected designation of origin or of a protected geographical indication, in particular to take account of developments in scientific and technical knowledge or to modify the demarcation of the geographical area referred to in Article 94(2), second subparagraph, point (d). Applications shall describe and state reasons for the amendments requested.
+> 2. Amendments to a product specification shall be classified into two categories as regards their importance: Union amendments requiring an objection procedure at Union level and standard amendments to be dealt with at Member State or third country level.
+> For the purposes of this Regulation, Union amendment means an amendment to a product specification that:
+> (a) includes a change in the name of the protected designation of origin or the protected geographical indication;
+> (b) consists of a change, a deletion or an addition of a category of grapevine products referred to in Annex VII, Part II;
+> (c) risks voiding the link referred to in Article 93(1), point (a)(i), for protected designations of origin, or the link referred to in Article 93(1), point (b)(i), for protected geographical indications; or
+> (d) entails further restrictions on the marketing of the product.
+> Standard amendment means any amendment to a product specification that is not a Union am […truncated by emendrix: 1538 characters omitted…]
+
+**DELETED · Art. 106 — Cancellation** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 106, which allowed the Commission to adopt implementing acts cancelling the protection of a designation of origin or geographical indication on grounds such as non-compliance with the product specification, at least seven years of no market placement, or a withdrawal request by a qualifying applicant, no longer appears in the text. [Art. 106, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_106)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20231208`)
+
+> Article 106
+> Cancellation
+> The Commission may, on its own initiative or at the duly substantiated request of a Member State, a third country, or a natural or legal person having a legitimate interest, adopt implementing acts cancelling the protection of a designation of origin or a geographical indication in one or more of the following circumstances:
+> (a) where compliance with the corresponding product specification is no longer guaranteed;
+> (b) where no product has been placed on the market bearing the designation of origin or geographical indication for at least seven consecutive years;
+> (c) where an applicant satisfying the conditions laid down in Article 95 declares that it no longer wishes to maintain the protection of a designation of origin or a geographical indication.
+> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
+
+**MODIFIED · Art. 107 — Existing protected wine names** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 107 PA 2`, `AR 107 PA 3`, `AR 107 PA 4` · *dates* -2014-12-31 · *amended by* `32024R1143`
+
+The later text removes paragraphs 2, 3 and 4 entirely, leaving only paragraph 1 of the article in place. [Art. 107, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_107) [Art. 107, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_107)
+
+This drops the provisions on the Commission's removal of certain wine names from the register, the former power to cancel protection for names not meeting Article 93 conditions (including the 31 December 2014 deadline for acting on its own initiative), and the separate rule on wine names for Croatia. [Art. 107, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_107)
+
+*before* (`02013R1308-20231208`)
+
+> Article 107
+> Existing protected wine names
+> 1. Wine names referred to in Articles 51 and 54 of Council Regulation (EC) No 1493/1999
+> Council Regulation (EC) No 1493/1999 of 17 May 1999 on the common organisation of the market in wine (OJ L 179, 14.7.1999, p. 1). and Article 28 of Commission Regulation (EC) No 753/2002
+> Commission Regulation (EC) No 753/2002 of 29 April 2002 laying down certain rules for applying Council Regulation (EC) No 1493/1999 as regards the description, designation, presentation and protection of certain wine sector products (OJ L 118, 4.5.2002, p. 1). shall be automatically protected under this Regulation. The Commission shall list them in the register provided for in Article 104 of this Regulation.
+> 2. The Commission shall take the corresponding formal step of removing wine names to which Article 118s(3) of Regulation (EC) No 1234/2007 applies from the register provided for in Article 104 of this Regulation by means of implementing acts adopted without applying the procedure referred to in Article 229(2) or (3) of this Regulation.
+> 3. Article 106 shall not apply to existing protected wine names referred to in paragraph 1 of this Article.
+> Until 31 December 2014, the Commission may, on its own initiative, adopt implementing acts cancelling the protection of existing protected wine names referred to in paragraph 1 of this Article if they do not meet the conditions laid down in Article 93.
+> Those implementing acts shall be adopted in accordance with the examinat […truncated by emendrix: 337 characters omitted…]
+
+*after* (`02013R1308-20240513`)
+
+> Article 107
+> Existing protected wine names
+> 1. Wine names referred to in Articles 51 and 54 of Council Regulation (EC) No 1493/1999
+> Council Regulation (EC) No 1493/1999 of 17 May 1999 on the common organisation of the market in wine (OJ L 179, 14.7.1999, p. 1). and Article 28 of Commission Regulation (EC) No 753/2002
+> Commission Regulation (EC) No 753/2002 of 29 April 2002 laying down certain rules for applying Council Regulation (EC) No 1493/1999 as regards the description, designation, presentation and protection of certain wine sector products (OJ L 118, 4.5.2002, p. 1). shall be automatically protected under this Regulation. The Commission shall list them in the register provided for in Article 104 of this Regulation.
 
 **MODIFIED · Art. 110 — Implementing powers** · applies from: unchanged
 
