@@ -3675,11 +3675,11 @@ The notes relating to classification and labelling of mixtures also gain a new N
 
 Table entries: none changed.
 
-The wording of Notes J, K, L, M, N, P, Q and R in section 1.1.3.1 was rephrased from describing classification exemptions that 'need not apply' below stated thresholds to describing the harmonised classification as applying unless the substance is shown to fall below the stated threshold, with classification under Title II to be performed for those hazard classes in that case. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI)
+The notes J, K, L, M, N, P, Q and R in section 1.1.3.1 have been reworded from a permissive 'need not apply' phrasing to a mandatory phrasing stating that the harmonised classification applies unless the stated exception condition is met, with several notes adding that a classification under Title II of the Regulation shall then be performed for those hazard classes. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI)
 
-Note R was also expanded to add a cross-reference to Test method A.22 in the Annex to Commission Regulation (EC) No 440/2008, which was not present before. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI)
+Note R also now specifies that the fibre diameter measurement is to be made in accordance with Test method A.22 in the Annex to Commission Regulation (EC) No 440/2008, with a corresponding footnote reference, which was absent before. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI)
 
-In section 1.1.3.2, Notes 8 and 9 were changed from stating that the carcinogen or mutagen classification 'need not apply' below the stated formaldehyde concentration to stating that the classification 'shall apply' unless that concentration threshold is shown to be met. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI)
+In section 1.1.3.2, Notes 8 and 9 were changed from stating that the classification as a carcinogen or mutagen 'need not apply' below the stated formaldehyde concentration thresholds to stating that the classification 'shall apply unless' those thresholds are met. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI)
 
 *before* (`02008R1272-20201114`)
 
@@ -3692,7 +3692,7 @@ In section 1.1.3.2, Notes 8 and 9 were changed from stating that the carcinogen 
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2000876 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1071501 characters omitted…]
 
 *after* (`02008R1272-20210510`)
 
@@ -3705,7 +3705,7 @@ In section 1.1.3.2, Notes 8 and 9 were changed from stating that the carcinogen 
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2001646 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1072271 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20210510 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20201114 -->
