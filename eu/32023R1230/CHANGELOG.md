@@ -115,7 +115,7 @@ Paragraph 6 likewise extends the non-objection entry-into-force procedure for de
 ### `02023R1230-20230629` → `02023R1230-20260529`
 
 - **Act** `eu:32023R1230` · **In force** 2026-05-29 · **Detected** 2026-08-12
-- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 5 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 65 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02023R1230-20230629` · `v2` = `02023R1230-20260529`
@@ -162,8 +162,6 @@ The earlier text ends the list of definitions at point 36, professional user, wi
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 25a has been added, setting out conditions under which Articles 25b to 25e apply, namely that the Commission has adopted an implementing act under Article 28 of Regulation (EU) 2024/2747 for the relevant machinery and related products, that those products have been designated as crisis-relevant goods under Article 18(4) of that Regulation, and that an internal market emergency mode activated under Article 18 of that Regulation is in effect. [Art. 25a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25a)
 
 The new article also states that Article 25c(7) continues to apply during the emergency mode and after its expiry or deactivation, and that the Commission may adopt implementing acts on corrective or restrictive actions, procedures, and labelling and traceability requirements for machinery and related products under Articles 25c and 25d, following the examination procedure in Article 48(3). [Art. 25a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25a)
@@ -182,8 +180,6 @@ The new article also states that Article 25c(7) continues to apply during the em
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out how notified bodies are to handle conformity assessments for machinery and related products designated as crisis-relevant goods. [Art. 25b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25b)
 
 It defines its own scope by reference to the list in the emergency implementing act and to the conformity assessment procedures requiring notified body involvement, directs notified bodies to prioritise related applications regardless of when they were lodged, states that such prioritisation must not create disproportionate additional costs for the manufacturers who lodged the applications, and calls for reasonable efforts to increase testing capacities. [Art. 25b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25b)
@@ -201,8 +197,6 @@ It defines its own scope by reference to the list in the emergency implementing 
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article allowing a Member State to authorise, on a duly justified request from an economic operator, the placing on the market or putting into service of specific machinery or related products for which mandatory notified-body conformity assessment procedures were not carried out but for which compliance with the applicable essential health and safety requirements has been demonstrated by other means. [Art. 25c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25c)
 
 The provision sets out related mechanisms including Commission notification and possible extension of the authorisation's validity across the Union, urgency procedures for adopting implementing acts, conditions such as an end date tied to activation of the internal market emergency mode, exemption from CE marking, and market surveillance powers, all attached to this newly added text. [Art. 25c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25c)
@@ -217,8 +211,6 @@ The provision sets out related mechanisms including Commission notification and 
 **INSERTED · Art. 25d — Presumption of conformity based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 25d is a newly added provision setting out when the Commission may adopt implementing acts listing standards or establishing common specifications for machinery or related products designated as crisis-relevant goods, covering the essential health and safety requirements of Annex III where harmonised standards are missing or delayed, or where an internal market emergency mode significantly restricts use of existing harmonised standards. [Art. 25d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25d)
 
@@ -236,8 +228,6 @@ The provision describes the procedure for adopting and time-limiting such implem
 **INSERTED · Art. 25e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article requiring Member States to prioritise market surveillance activities for machinery and related products listed in the implementing act referred to in Article 25a(1), with the Commission facilitating coordination of that prioritisation through the Union Product Compliance Network. [Art. 25e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_25e)
 
