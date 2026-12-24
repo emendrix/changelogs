@@ -5092,11 +5092,11 @@ The remainder of the visible list is otherwise unchanged in substance, and the t
 
 Table entries: 103 added, 75 amended, 0 removed: Reference number 8, Reference number 8a, Reference number 9, Reference number 9a, Reference number 10, Reference number 12, Reference number 14, Reference number 16, Reference number 22, Reference number 26 and 168 more
 
-Annex III adds new introductory footnotes, including references to an Official Journal citation, a note that a limit applies to the substance rather than the finished product, a note on combined-substance limits, a statement that free base and salts of a hair colouring ingredient are permitted unless prohibited under Annex II, and a new preservative cross-reference to Annex V No 58. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
+The annex's footnote section gains several new notes, including a reference to an Official Journal citation, a note that a limit applies to the substance rather than the finished product, a note on combined substance limits, a note on permitted free base and salts of a hair colouring ingredient, and a new preservative cross-reference to Annex V, No 58. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
 
-Numerous individual entries are rewritten in substance, for example entry 8 on phenylenediamine derivatives and entry 9 on methylphenylenediamines are restructured with new split entries such as 8a and 9a, new labelling text about mixing ratios and allergy warnings, and revised maximum concentration wording, while entry 10 is emptied of its prior content and entries such as 12, 14, 26 through 43, 45, and others have their conditions of use, wording, and identifiers altered. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1223#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
+Within the substance table, entry 8 is rewritten to cover N-substituted derivatives of p-Phenylenediamine and o-Phenylenediamine with new labelling and concentration conditions, a new entry 8a is added for p-Phenylenediamine and its salts, entry 9 is narrowed to exclude the substance now in new entry 9a and altered Annex II references, and entry 10 is emptied of its prior content. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1223#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
 
-The supplied AFTER text is truncated partway through entry 73, so further differences beyond that point cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
+Other entries such as 12, 14, 16, 22, 26 through 47, 56, 65, 72 and 73 have revised wording, conditions, concentration figures or product descriptions, while entry 68 is likewise emptied, and the text supplied here is truncated before the full extent of later entries can be seen. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
 
 *before* (`32009R1223`)
 
@@ -5130,8 +5130,6 @@ The supplied AFTER text is truncated partway through entry 73, so further differ
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
 >
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
->
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 >
@@ -5145,7 +5143,15 @@ The supplied AFTER text is truncated partway through entry 73, so further differ
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8. […truncated by emendrix: 96532 characters omitted…]
+> For use as a preservative, see Annex V, No 8.
+>
+> OJ L 255, 30.9.2005, p. 22.
+>
+>
+> This limit applies to the substance and not to the finished cosmetic product.
+>
+>
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use pr […truncated by emendrix: 96294 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
