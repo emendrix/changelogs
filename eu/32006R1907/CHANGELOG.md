@@ -394,7 +394,7 @@ Both texts are truncated before their end, so any further differences beyond wha
 
 - **Act** `eu:32006R1907` · **In force** 2024-06-06 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20231201` · `v2` = `02006R1907-20240606`
 
@@ -406,11 +406,9 @@ Both texts are truncated before their end, so any further differences beyond wha
 
 Table entries: 0 added, 2 amended, 0 removed: Entry 70, Entry 75
 
-The list of Union acts referenced at the start of the Annex gains one further entry, an additional citation to Regulation (EC) No 1223/2009 on cosmetic products described as a recast, alongside the earlier reference list. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII)
+The list of referenced Union acts following the introductory paragraph of Annex XVII has gained an additional entry citing Regulation (EC) No 1223/2009 on cosmetic products, described as a recast, which was not present in the earlier list. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
 
-The remainder of the visible text, including the numbered entries and their conditions of restriction, appears unchanged between the two versions shown. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII)
-
-Both texts are cut off before the end of the Annex, so any further differences beyond the point shown cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII)
+Both versions are cut short before the full set of entries could be compared, so any further differences beyond this added reference citation cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
 
 *before* (`02006R1907-20231201`)
 
@@ -434,7 +432,7 @@ Both texts are cut off before the end of the Annex, so any further differences b
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 661098 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 600391 characters omitted…]
 
 *after* (`02006R1907-20240606`)
 
@@ -458,7 +456,7 @@ Both texts are cut off before the end of the Annex, so any further differences b
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 666017 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 605310 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20240606 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20231201 -->
