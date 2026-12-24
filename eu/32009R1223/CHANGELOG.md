@@ -830,20 +830,17 @@ Table entries: 14 added, 1 amended, 0 removed: Reference number 1680, Reference 
 
 Table entries: 3 added, 1 amended, 0 removed: Reference number 22, Reference number 324, Reference number 325, Reference number 326
 
-The list of introductory footnotes/explanatory statements gained two new market-restriction statements referencing 1 July 2023 and 1 January 2024 dates, one concerning a substance generally and one specifically concerning non-oxidative hair dye products. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
+The introductory notes section gains two new dated transitional statements, one tied to 1 July 2023 and 1 January 2024 for a substance's placement and availability on the Union market, and another using the same two dates specifically for non-oxidative hair dye products. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
 
-A new footnote cross-referencing Annex IV, entry No 82 for use as a colorant was also added. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
+A new cross-reference note is also added directing to Annex IV, entry No 82, for use of a substance as a colorant. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
 
-Within entry 22, the eyelash-colouring restriction wording changed from prohibiting use to dye eyelashes or eyebrows to prohibiting use to dye eyelashes only. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
+Within entry 22, the wording on eyelash colouring is tightened by dropping the words "or eyebrows" from the instruction not to use the substance to dye eyelashes, while the surrounding table entries and restrictions are otherwise unchanged in the visible text, which is truncated before the comparison can continue further. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
 
 *before* (`02009R1223-20221006`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -853,17 +850,16 @@ Within entry 22, the eyelash-colouring restriction wording changed from prohibit
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 166816 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 163539 characters omitted…]
 
 *after* (`02009R1223-20221217`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -873,8 +869,10 @@ Within entry 22, the eyelash-colouring restriction wording changed from prohibit
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 168824 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 165547 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
@@ -884,7 +882,7 @@ Within entry 22, the eyelash-colouring restriction wording changed from prohibit
 
 Table entries: 0 added, 1 amended (1 only in spacing, dash forms or accents), 0 removed: Reference number 51
 
-The two texts are identical apart from a minor spacing change in entry 51, where the substance name "Sodium N-(hydroxymethyl)glycinate" has an added space before "glycinate" in the later version. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_V)
+The only textual difference found between the two versions of Annex V is a minor spacing change in entry 51, where "Sodium N-(hydroxymethyl)glycinate" becomes "Sodium N-(hydroxymethyl) glycinate" with an added space before "glycinate". [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_V)
 
 *before* (`02009R1223-20221006`)
 
@@ -898,11 +896,12 @@ The two texts are identical apart from a minor spacing change in entry 51, where
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 15167 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 14440 characters omitted…]
 
 *after* (`02009R1223-20221217`)
 
@@ -916,11 +915,12 @@ The two texts are identical apart from a minor spacing change in entry 51, where
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 15168 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 14441 characters omitted…]
 
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -928,11 +928,11 @@ The two texts are identical apart from a minor spacing change in entry 51, where
 
 Table entries: 2 added, 1 amended, 0 removed: Reference number 3, Reference number 33, Reference number 34
 
-The introductory notes for Annex VI gained a new phase-out passage stating that from 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market, and that from 1 July 2025 such non-complying products shall not be made available on the Union market, along with a new sentence limiting the combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and its nano form to 10 %. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_VI)
+The entry for Homosalate (reference 3) now restricts its listed use to face products excluding propellant spray products and lowers the maximum concentration from 10% to 7,34%. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_VI)
 
-Entry 3 (Homosalate) had its product type and body parts column changed from an unrestricted listing to face products with the exception of propellant spray products, and its maximum concentration changed from 10 % to 7,34 %. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_VI)
+New transitional wording was added stating that from 1 January 2025 products containing that substance and not complying with the conditions shall not be placed on the Union market, and from 1 July 2025 such non-compliant products shall not be made available on the Union market, alongside a new combined-use limit of 10% for Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and its nano form. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_VI)
 
-Two new entries, 33 and 34, were added for Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and its nano form, each with identification data, a 10 % maximum concentration, and for the nano form additional conditions on purity, particle size, and a restriction against inhalation exposure. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_VI)
+Two new table entries, numbered 33 and 34, were added for Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and its nano form, each with a 10% maximum concentration, with entry 34 additionally specifying purity, particle size, and inhalation-exposure conditions for the nanomaterial. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_VI)
 
 *before* (`02009R1223-20221006`)
 
@@ -948,7 +948,7 @@ Two new entries, 33 and 34, were added for Bis-(Diethylaminohydroxybenzoyl Benzo
 > Reference number Substance identification Conditions Wording of conditions of use and warnings
 > Chemical name/INN/XAN Name of Common Ingredients Glossary CAS number EC number Product type, body parts Maximum concentration in ready for use preparation Other
 > a b c d e f g h i
-> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 8070 characters omitted…]
+> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 7998 characters omitted…]
 
 *after* (`02009R1223-20221217`)
 
@@ -963,7 +963,7 @@ Two new entries, 33 and 34, were added for Bis-(Diethylaminohydroxybenzoyl Benzo
 > Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.
 > From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 July 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.
 > In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %.
-> Reference nu […truncated by emendrix: 9229 characters omitted…]
+> Reference nu […truncated by emendrix: 9157 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20221217 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20221006 -->
