@@ -4842,13 +4842,13 @@ A new Article 53c has been added, stating that the Commission shall adopt a sepa
 
 *within* `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.1`, `AN VI SCT 3` · *amended by* `32017R0776`
 
-Table entries: 24 added, 22 amended (9 only in spacing, dash forms or accents), 0 removed: Index No 006-046-00-8, Index No 014-046-00-4, Index No 047-003-00-3, Index No 048-012-00-5, Index No 048-013-00-0, Index No 048-014-00-6, Index No 050-030-00-3, Index No 603-235-00-2, Index No 604-057-00-8, Index No 604-093-00-4 and 36 more
+Table entries: 24 added, 22 amended (8 only in spacing, dash forms or accents), 0 removed: Index No 006-046-00-8, Index No 014-046-00-4, Index No 047-003-00-3, Index No 048-012-00-5, Index No 048-013-00-0, Index No 048-014-00-6, Index No 050-030-00-3, Index No 603-235-00-2, Index No 604-057-00-8, Index No 604-093-00-4 and 36 more
 
-The reference in Note K to the substance identifier changed from "EINECS No" to "Einecs No", and the accompanying sentence dropped the parenthetical "(Table 3.2)" after the precautionary statement codes. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
+The table previously called Table 3.1 and Table 3.2 (with Note E only appearing in Table 3.2 and references to R-phrases and S-phrases alongside the GHS codes) has been consolidated into a single Table 3, with Note E removed and the surviving notes stripped of their Table 3.2-specific R-phrase and S-phrase cross-references. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
 
-Note P similarly changed "EINECS No" to "Einecs No" and removed the "(Table 3.1)" and "or the S-phrases (2-)23-24-62 (Table 3.2)" wording, leaving only the precautionary statement codes as applying. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
+Note K and Note P no longer include the parallel S-phrase alternative that previously sat alongside the precautionary statement option, and Note S's two separate paragraphs for Table 3.1 and Table 3.2 have been merged into one paragraph referencing only Table 3. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
 
-Note S and Note U were consolidated so that they now refer to a single "Table 3" instead of separately to Table 3.1 and Table 3.2, and the Part 3 table itself was retitled from "Table 3.1" to "Table 3", with the column heading changed from "Specific Conc. Limits, M-factors" to "Specific Conc. Limits, M-factors and ATE" and a new note on converted acute toxicity point estimates added before the table. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
+The column heading for specific concentration limits and M-factors now also expressly mentions ATE, and the Part 3 table title adds a note about a converted acute toxicity point estimate referencing Table 3.1.2 of Annex I. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
 
 *before* (`02008R1272-20180301`)
 
@@ -4861,7 +4861,7 @@ Note S and Note U were consolidated so that they now refer to a single "Table 3"
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1990009 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1059477 characters omitted…]
 
 *after* (`02008R1272-20181201`)
 
@@ -4874,7 +4874,7 @@ Note S and Note U were consolidated so that they now refer to a single "Table 3"
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1997798 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1066683 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20181201 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20180301 -->
