@@ -22,7 +22,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 ---
 
-**MODIFIED · Annex II — ANNEX II** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+**MODIFIED · Annex II — DETAILED PRODUCTION RULES REFERRED TO IN CHAPTER III** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN II` · *dates* -2009-07-10 -2009-07-14 +2018-10-17 +2019-03-12 · *amended by* `32025R0405`
 
@@ -56,13 +56,15 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 > (b) the obtaining of chicory heads, including by dipping them in clear water, provided that the plant reproductive material is organic. The use of a growing medium shall be allowed only when its components are authorised in compliance with Article 24.
 > 1.4. By way of derogation f […truncated by emendrix: 123511 characters omitted…]
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — COLLECTION, PACKAGING, TRANSPORT AND STORAGE OF PRODUCTS** · applies from: unchanged
 
 *within* `AN III SCT 2 SCT 2.1`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The sentence stating that the information referred to in points 2.1.1 and 2.1.2 may be presented solely on an accompanying document, and that this document must include information on the supplier or the transporter, is retained at the end of point 2.1.3 and is also added as a new separate point 2.1.4 repeating the same wording. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20241201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20250325#anx_III)
+The paragraph that previously formed the final unnumbered paragraph of point 2.1.3, concerning the presentation of information in points 2.1.1 and 2.1.2 on an accompanying document, has been separated out and given its own numbered heading, 2.1.4. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20241201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20250325#anx_III)
+
+The wording of that paragraph itself is unchanged between the two versions, so the difference is limited to its numbering and placement as a distinct sub-point. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20241201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20250325#anx_III)
 
 *before* (`02018R0848-20241201`)
 
@@ -90,7 +92,7 @@ The sentence stating that the information referred to in points 2.1.1 and 2.1.2 
 > (a) the name and address of the operator and, where different, of the owner or seller of the product;
 > (b) the name of the product;
 > (c) the name or the code number of the control authority or control body to which the operator is subject; and
-> (d) where relevant, the lot identification mark in acco […truncated by emendrix: 9004 characters omitted…]
+> (d) where relevant, the lot identification mark in acco […truncated by emendrix: 8695 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02018R0848-20250325 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02018R0848-20241201 -->
