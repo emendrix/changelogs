@@ -1580,10 +1580,10 @@
       "in_force": [
         "2013-07-31"
       ],
-      "updated_on": "2026-10-17",
+      "updated_on": "2026-12-24",
       "schema_version": "1.3",
       "path": "eu/32009R1223/changes/02009R1223-20130901.json",
-      "sha256": "2dc5158ce28cd27d90483752260487af0c7d786c32ee10a40ed05892a931cdb2",
+      "sha256": "6341e72fe2313073833df47447ee192d4e1f7168fc78122691b3523d4d6d03a8",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -1610,6 +1610,10 @@
         {
           "kind": "tables",
           "repaired_on": "2026-10-17"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,

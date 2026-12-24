@@ -4813,11 +4813,11 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1373
 
 Table entries: 19 added, 9 amended, 0 removed: Reference number 16, Reference number 22, Reference number 198, Reference number 199, Reference number 200, Reference number 206, Reference number 207, Reference number 208, Reference number 209, Reference number 210 and 18 more
 
-Entry 16 changes its chemical name from 1-Naphthol to 1-Naphthalenol and raises the maximum concentration applied to hair after mixing under oxidative conditions from 1 % to 2,0 %, and also drops language previously excluding eyelash and eyebrow dyeing use. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
+The chemical name for entry 16 changed from "1-Naphthol" to "1-Naphthalenol", and the restriction for its use as a hair dye substance changed from a maximum applied concentration of 1 % calculated as free base to a maximum applied concentration of 2,0 %, with the free-base calculation wording removed. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
 
-Entry 22 for Resorcinol renames the chemical name to 1,3-benzenediol, lowers the maximum concentration applied to hair after mixing under oxidative conditions from 2,5 % to 1,25 %, and rewrites the associated labelling text, including moving the instruction not to use to dye eyelashes or eyebrows into the general-use wording. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
+For entry 22 (Resorcinol), the restriction text changed from separate general-use and professional-use maximum concentrations of 2,5 % calculated as free base to a combined maximum applied concentration of 1,25 % for both uses, and the labelling text for general and professional use was restructured and reworded, including rearrangement of warning statements and addition of a "Do not use to dye eyelashes or eyebrows" statement under general use. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
 
-The text as provided is truncated, so further differences beyond entry 73 in this Annex cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
+The entries also show minor spelling changes from "colourants" to "colorants" and small reformatting of surrounding text, such as in entries 60 and 62 where a line break was removed. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
 
 *before* (`02009R1223-20130711`)
 
@@ -4831,8 +4831,6 @@ The text as provided is truncated, so further differences beyond entry 73 in thi
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
 >
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
->
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 >
@@ -4846,7 +4844,15 @@ The text as provided is truncated, so further differences beyond entry 73 in thi
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8. […truncated by emendrix: 96532 characters omitted…]
+> For use as a preservative, see Annex V, No 8.
+>
+> OJ L 255, 30.9.2005, p. 22.
+>
+>
+> This limit applies to the substance and not to the finished cosmetic product.
+>
+>
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use pr […truncated by emendrix: 96294 characters omitted…]
 
 *after* (`02009R1223-20130901`)
 
@@ -4860,8 +4866,6 @@ The text as provided is truncated, so further differences beyond entry 73 in thi
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
 >
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
->
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 >
@@ -4875,7 +4879,15 @@ The text as provided is truncated, so further differences beyond entry 73 in thi
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8. […truncated by emendrix: 111840 characters omitted…]
+> For use as a preservative, see Annex V, No 8.
+>
+> OJ L 255, 30.9.2005, p. 22.
+>
+>
+> This limit applies to the substance and not to the finished cosmetic product.
+>
+>
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use pr […truncated by emendrix: 111602 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20130901 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20130711 -->
