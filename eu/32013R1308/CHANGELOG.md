@@ -1682,9 +1682,9 @@ The earlier version of the provision contained only points (a) through (g) in pa
 ### `02013R1308-20211207` → `02013R1308-20230101`
 
 - **Act** `eu:32013R1308` · **In force** 2023-01-01 · **Detected** 2026-09-04
-- **Touched** 9 provisions — 7 substantive · 0 date-only · 2 with no text · **6 disputed**
-- **Diff** 2 inserted · 6 modified · 1 deleted · 0 renumbered · 0 deferred · 250 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 42 provisions — 42 substantive · 0 date-only · 0 with no text · **37 disputed**
+- **Diff** 2 inserted · 6 modified · 34 deleted · 0 renumbered · 0 deferred · 175 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20211207` · `v2` = `02013R1308-20230101`
 
 ---
@@ -1714,32 +1714,607 @@ The remainder of the sentence, stating that the referenced regulation and the pr
 
 *within* `AR 3 PA 3 ALN 1`, `AR 3 PA 4 ALN 1` · *dates* +2021-12-02 · *amended by* `32021R2117`
 
-Paragraph 3 no longer refers to definitions in Regulation (EU) No 1306/2013 and Regulation (EU) No 1307/2013, and instead refers to definitions in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_3)
+Paragraph 3 now refers to the definitions in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115, replacing the earlier references to Regulation (EU) No 1306/2013, Regulation (EU) No 1307/2013 and Regulation (EU) No 1305/2013. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_3)
 
-Paragraph 4 no longer limits the Commission's delegated act power to updating definitions concerning the rice sector in Part I of Annex II, and instead allows updating definitions concerning the sectors set out in Annex II, while adding wording that this must be done without adding new definitions. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_3)
+Paragraph 4 removes the earlier mention of the rice sector and the reference to Part I of Annex II, instead empowering the Commission to adopt delegated acts amending definitions concerning the sectors set out in Annex II generally, and it adds the restriction that such updates may not add new definitions. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_3)
 
 *before* (`02013R1308-20211207`)
 
 > Article 3
 > Definitions
 > 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
-> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
 > 3. The definitions set out in Regulation (EU) No 1306/2013, Regulation (EU) No 1307/2013
 > Regulation (EU) No 1307/2013 of the European Parliament and of the Council of 17 December 2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy and repealing Council Regulation (EC) No 637/2008 and Council Regulation (EC) No 73/2009 (See page 608 of this Official Journal) of the European Parliament and of the Council and Regulation (EU) No 1305/2013 of the European Parliament and of the Council
 > Regulation (EU) No 1305/2013 of the European Parliament and of the Council of 17 December 2013 on support for rural development by the European Agricultural Fund for Rural Development (EAFRD) and repealing Council Regulation (EC) No 1698/2005 (See page 487 of this Official Journal). shall apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
-> 4. In order to take into account the specific characteristics of the rice sector, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 amending the definitions concerning the rice sector set out in Part I of Annex II to the extent necess […truncated by emendrix: 1238 characters omitted…]
+> 4. In order to take into account the specific characteristics of the rice sector, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 amending the definitions concerning the rice sector set out in Part I of Annex II to the extent necessary to update the definitions in the light of market developments.
+> 5. For the purposes of this Regulation:
+> (a) "less developed regions" m […truncated by emendrix: 1101 characters omitted…]
 
 *after* (`02013R1308-20230101`)
 
 > Article 3
 > Definitions
 > 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
-> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
 > 3. The definitions set out in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115 of the European Parliament and of the Council
 > Regulation (EU) 2021/2116 of the European Parliament and of the Council of 2 December 2021 establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulation (EU) No 1305/2013 of the European Parliament and of the Council and Regulation (EU) No 1307/2013 of the European Parliament and of the Council (OJ L 435, 6.12.2021, p1). apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
 > 4. The Commission shall be empowered to adopt delegated acts, in accordance with Article 227, amending the definitions concerning the sectors set out in Annex II to the extent necessary to update the definitions in light of market developments without adding new definitions.
 > 5. For the purposes of this Regulation:
-> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) […truncated by emendrix: 1010 characters omitted…]
+> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) of Regulation (EU) No 1303/2013 of the European Parliament and of the Council
+> Regulation (EU) No 1303/2013 of the European Parliament and […truncated by emendrix: 873 characters omitted…]
+
+**DELETED · Art. 29 — Programmes to support the olive oil and table olives sector** · applies from: unknown (a deleted provision has no application date to move)
+
+*amended by* `32021R2117`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+
+The provision setting out three-year work programmes for producer organisations, associations of producer organisations, and interbranch organisations in the olive oil and table olives sector, along with the associated funding amounts and maximum financing rates, no longer appears in the text. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_29)
+
+*before* (`02013R1308-20211207`)
+
+> Article 29
+> Programmes to support the olive oil and table olives sector
+> 1. The Union shall finance three-year work programmes to be drawn up by producer organisations recognised under Article 152, associations of producer organisations recognised under Article 156 or interbranch organisations recognised under Article 157 in one or more of the following areas:
+> (a) market follow-up and management in the olive oil and table olives sector;
+> (b) the improvement of the environmental impact of olive cultivation;
+> (c) the improvement of the competitiveness of olive cultivation through modernisation;
+> (d) the improvement of the production quality of olive oil and table olives;
+> (e) the traceability system, the certification and protection of the quality of olive oil and table olives, in particular the monitoring of the quality of olive oils sold to final consumers, under the authority of the national administrations;
+> (f) the dissemination of information on measures carried out by producer organisations, associations of producer organisations or interbranch organisations to improve the quality of olive oil and table olives.
+> Work programmes drawn up for the period running from 1 April 2021 shall end on 31 December 2022.
+> 2. The Union financing of the work programmes referred to in paragraph 1 for 2020 shall be:
+> (a) EUR 11098000 for Greece;
+> (b) EUR 576000 for France;
+> (c) EUR 35991000 for Italy.
+> The Union financing of the work programmes referred to in paragraph 1 for each of the years 2021 and […truncated by emendrix: 942 characters omitted…]
+
+**DELETED · Art. 30 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 30, which empowered the Commission to adopt delegated acts concerning Union aid for olive oil and table olives, no longer appears in the later version of the text. [Art. 30, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_30)
+
+The provisions listing the specific matters covered by that delegation, including financed measures, minimum allocation of funding, security requirements, and selection criteria for work programmes, are absent from the later version. [Art. 30, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_30)
+
+*before* (`02013R1308-20211207`)
+
+> Article 30
+> Delegated powers
+> In order to ensure the efficient and effective use of the Union aid provided for in Article 29 and in order to improve the production quality of olive oil and table olives, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 concerning:
+> (a) in respect of the areas referred to in Article 29(1), the specific measures that can be financed by the Union aid and the activities and costs that cannot be so financed;
+> (b) the minimum allocation by Member States of Union financing to specific areas;
+> (c) the requirement to lodge a security when an application for approval of a work programme is submitted and where an advance payment of aid is made;
+> (d) the criteria to be taken into account by Member States in the selection and approval of work programmes.
+
+**DELETED · Art. 31 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 31, which authorized the Commission to adopt implementing acts setting out measures for applying the relevant Section, including rules on work programme implementation, aid payments, and security procedures, has been removed entirely. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_31)
+
+No replacement text for this article is present in the later version. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_31)
+
+*before* (`02013R1308-20211207`)
+
+> Article 31
+> Implementing powers in accordance with the examination procedure
+> The Commission may adopt implementing acts laying down the measures necessary for the application of this Section concerning:
+> (a) the implementation of work programmes and amendments to such programmes;
+> (b) the payment of aid, including advance payments of aid;
+> (c) the procedures for, and the amount of, the security to be lodged when an application for approval of a work programme is submitted and where an advance payment of aid is made.
+> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
+
+**DELETED · Art. 32 — Operational funds** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 32, which set out rules for producer organisations in the fruit and vegetables sector to establish an operational fund financed by member contributions and Union financial assistance and used only for approved operational programmes, no longer appears in the later version of the text. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_32)
+
+*before* (`02013R1308-20211207`)
+
+> Article 32
+> Operational funds
+> 1. Producer organisations in the fruit and vegetables sector and/or their associations may set up an operational fund. The fund shall be financed by:
+> (a) financial contributions from:
+> (i) members of the producer organisation and/or the producer organisation itself; or
+> (ii) associations of producer organisations through the members of those associations;
+> (b) Union financial assistance, which may be granted to producer organisations, or to their associations where those associations present, manage and implement an operational programme or a partial operational programme, in accordance with the terms and conditions to be adopted by the Commission by means of delegated acts pursuant to Article 37 and implementing acts pursuant to Article 38.
+> 2. Operational funds shall be used only to finance operational programmes that have been submitted to and approved by Member States.
+
+**DELETED · Art. 33 — Operational programmes** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The provision setting out detailed rules for operational programmes in the fruit and vegetables sector, including their duration, objectives, crisis prevention and management measures, and environmental action requirements, no longer appears in the text. [Art. 33, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_33)
+
+*before* (`02013R1308-20211207`)
+
+> Article 33
+> Operational programmes
+> 1. Operational programmes in the fruit and vegetables sector shall have a minimum duration of three years and a maximum duration of five years. They shall have at least two of the objectives referred to in point (c) of Article 152(1) or two of the following objectives:
+> (a) planning of production, including production and consumption forecasting and follow-up;
+> (b) improvement of product quality, whether in a fresh or processed form;
+> (c) boosting products' commercial value;
+> (d) promotion of the products, whether in a fresh or processed form;
+> (e) environmental measures, particularly those relating to water, and methods of production respecting the environment, including organic farming;
+> (f) crisis prevention and management, including providing coaching to other producer organisations, associations of producer organisations, producer groups or individual producers.
+> Operational programmes shall be submitted to the Member States for their approval.
+> Operational programmes for which an extension in line with the maximum duration of five years referred to in the first subparagraph is to be approved after 29 December 2020 may only be extended until 31 December 2022.
+> By way of derogation from the first subparagraph, new operational programmes that are approved after 29 December 2020 shall have a maximum duration of three years.
+> 2. Associations of producer organisations may also present an entire or partial operational programme composed of measures iden […truncated by emendrix: 4700 characters omitted…]
+
+**DELETED · Art. 34 — Union financial assistance** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The provision setting out the rules on Union financial assistance, including the percentage limits on expenditure and the conditions for increasing those limits, has been removed entirely and no longer appears in the text. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_34)
+
+*before* (`02013R1308-20211207`)
+
+> Article 34
+> Union financial assistance
+> 1. The Union financial assistance shall be equal to the amount of the financial contributions referred to in point (a) of Article 32(1) actually paid and limited to 50 % of the actual expenditure incurred.
+> 2. The Union financial assistance shall be limited to 4,1 % of the value of the marketed production of each producer organisation or of their association.
+> However, in the case of producer organisations, that percentage may be increased to 4,6 % of the value of the marketed production, provided that the amount in excess of 4,1 % of the value of the marketed production is used solely for crisis prevention and management measures.
+> In the case of associations of producer organisations, that percentage may be increased to 4,7 % of the value of the marketed production, provided that the amount in excess of 4,1 % of the value of the marketed production is used solely for crisis prevention and management measures implemented by the association of producer organisations on behalf of its members.
+> 3. At the request of a producer organisation, the 50 % limit provided for in paragraph 1 shall be increased to 60 % for an operational programme or part of an operational programme satisfying at least one of the following conditions:
+> (a) it is submitted by several Union producer organisations operating in different Member States on transnational schemes;
+> (b) it is submitted by one or more producer organisations engaged in schemes operated on an interbran […truncated by emendrix: 2144 characters omitted…]
+
+**DELETED · Art. 35 — National financial assistance** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 35, which set out rules on national financial assistance for producer organisations in regions where producer organisation is significantly below the Union average, including the assistance cap, the method for calculating the degree of organisation, and the Member State notification duty, no longer appears in the text. [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_35)
+
+*before* (`02013R1308-20211207`)
+
+> Article 35
+> National financial assistance
+> 1. In regions of Member States in which the degree of organisation of producers in the fruit and vegetables sector is significantly below the Union average, Member States may grant producer organisations national financial assistance equal to a maximum of 80 % of the financial contributions referred to in point (a) of Article 32(1) and up to 10 % of the value of the marketed production of any such producer organisation. That assistance shall be additional to the operational fund.
+> 2. The degree of organisation of producers in a region of a Member State shall be considered as significantly below the Union average where the average degree of organisation has been less than 20 % for three consecutive years preceding the implementation of the operational programme. The degree of organisation shall be calculated as the value of fruit and vegetable production that was obtained in the region concerned and marketed by producer organisations, associations of producer organisations and producer groups recognised in accordance with Article 125e of Regulation (EC) No 1234/2007 or Article 27 of Regulation (EU) No 1305/2013, divided by the total value of the fruit and vegetable production that was obtained in that region.
+> 3. Member States that grant national financial assistance in accordance with paragraph 1 shall inform the Commission of the regions that meet the criteria referred to in paragraph 2 and of the national financial assistance granted t […truncated by emendrix: 42 characters omitted…]
+
+**DELETED · Art. 36 — National framework and national strategy for operational programmes** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 36, which set out requirements for Member States to establish a national framework for environmental actions and a national strategy for operational programmes in the fruit and vegetable sector, no longer appears in the text. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_36)
+
+*before* (`02013R1308-20211207`)
+
+> Article 36
+> National framework and national strategy for operational programmes
+> 1. Member States shall establish a national framework containing general conditions relating to the environmental actions referred to in Article 33(5). That framework shall provide, in particular, that such actions are to meet the appropriate requirements of Regulation (EU) No 1305/2013, in particular those set out in Article 3 thereof.
+> Member States shall submit their proposed framework to the Commission which, by means of implementing acts adopted without applying the procedure referred to in Article 229(2) or (3), may within three months of the submission require modifications if it finds that the proposal would not contribute to the achievement of the objectives set out in Article 191 TFEU and in the seventh Union environment action programme. Investments on individual holdings supported by operational programmes shall also respect those objectives.
+> 2. Each Member State shall establish a national strategy for sustainable operational programmes in the fruit and vegetable market. Such a strategy shall include:
+> (a) an analysis of the situation in terms of strengths and weaknesses and the potential for development;
+> (b) justification of the priorities chosen;
+> (c) the objectives of operational programmes and instruments, and performance indicators;
+> (d) assessment of operational programmes;
+> (e) reporting obligations for producer organisations.
+> The national strategy shall also integrate the national fr […truncated by emendrix: 139 characters omitted…]
+
+**DELETED · Art. 37 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 37, which set out delegated powers for the Commission to establish rules on operational funds and programmes, national frameworks, Union financial assistance, crisis prevention and management measures, and national financial assistance for the fruit and vegetables sector, no longer appears in the text. [Art. 37, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_37)
+
+*before* (`02013R1308-20211207`)
+
+> Article 37
+> Delegated powers
+> In order to ensure an efficient, targeted and sustainable support of producer organisations and their associations in the fruit and vegetables sector, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 establishing rules on:
+> (a) operational funds and operational programmes, concerning:
+> (i) the estimated amounts, the decisions by producer organisations and their associations on the financial contributions and the use of operational funds;
+> (ii) the measures, actions, expenditure and administrative and personnel costs to be included or excluded under operational programmes, the modification thereof and the additional requirements to be determined by Member States;
+> (iii) the avoidance of double funding between operational programmes and rural development programmes;
+> (iv) operational programmes of associations of producer organisations;
+> (v) the specific rules applicable to cases in which associations of producer organisations manage, process, implement and present, wholly or in part, operational programmes;
+> (vi) the obligation to use common indicators for the purposes of monitoring and evaluation of operational programmes;
+> (b) the national framework and national strategy for operational programmes concerning the obligation to monitor and evaluate the effectiveness of the national frameworks and the national strategies;
+> (c) Union financial assistance, concerning:
+> (i) the basis for the calculation of Union financial a […truncated by emendrix: 2018 characters omitted…]
+
+**DELETED · Art. 38 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The article setting out the Commission's implementing powers under the examination procedure, covering matters such as operational fund management, operational programme content and approval, aid applications and payments, promotion and crisis-prevention measures, and security for advance payments, no longer appears in the later version of the text. [Art. 38, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_38)
+
+*before* (`02013R1308-20211207`)
+
+> Article 38
+> Implementing powers in accordance with the examination procedure
+> The Commission may adopt implementing acts laying down measures concerning:
+> (a) the management of operational funds;
+> (b) the information to be contained in operational programmes, national frameworks and national strategies referred to in Article 36, the submission of operational programmes to Member States, time limits, accompanying documents and approval by Member States;
+> (c) the implementation of operational programmes by producer organisations and associations of producer organisations;
+> (d) the submission, format and content of monitoring and evaluation reports of national strategies and operational programmes;
+> (e) aid applications and payments of aid, including advance and partial payments of aid;
+> (f) the practical arrangements for the display of the Union emblem on packages of products for free distribution;
+> (g) the respect for marketing standards in case of withdrawals;
+> (h) transport, sorting and packaging costs in case of free distribution;
+> (i) promotion, communication, training and coaching measures in cases of crisis prevention and management;
+> (j) the implementation of withdrawal operations, green harvesting, non-harvesting and harvest insurance measures;
+> (k) the application, authorisation, payment and reimbursement of the national financial assistance;
+> (l) the procedures for, and the amount of, the security to be lodged where an advance payment is made.
+> Those implementing acts shall be adop […truncated by emendrix: 79 characters omitted…]
+
+**DELETED · Art. 39 — Scope** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 39, which set out the scope of the rules on allocating and using Union funds through five-year national support programmes for the wine sector, no longer appears in the later version of the text. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_39)
+
+*before* (`02013R1308-20211207`)
+
+> Article 39
+> Scope
+> This Section lays down the rules governing the attribution of Union funds to Member States and the use of those funds by Member States through five-year national support programmes ("support programmes") to finance specific support measures to assist the wine sector.
+
+**DELETED · Art. 40 — Compatibility and consistency** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 40, which required support programmes to be compatible with Union law and consistent with Union activities, policies and priorities, and which barred support for certain research-related measures and for measures already covered under rural development programmes, no longer appears in the text. [Art. 40, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_40)
+
+*before* (`02013R1308-20211207`)
+
+> Article 40
+> Compatibility and consistency
+> 1. Support programmes shall be compatible with Union law and shall be consistent with the activities, policies and priorities of the Union.
+> 2. Member States shall be responsible for support programmes and shall ensure that they are internally consistent and that they are drawn up and implemented in an objective manner, taking into account the economic situation of the producers concerned and the need to avoid unjustified unequal treatment of producers.
+> 3. No support shall be granted for:
+> (a) research projects and measures to support research projects other than those referred to in points (d) and (e) of Article 45(2);
+> (b) measures contained in Member States' rural development programmes under Regulation (EU) No 1305/2013.
+
+**DELETED · Art. 41 — Submission of support programmes** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The provision setting out the process for Member States to submit draft five-year support programmes, including requirements on geographic scope, consultation, consolidation into a single programme, and timing for applicability and revisions, is no longer present in the later version of the text. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_41)
+
+*before* (`02013R1308-20211207`)
+
+> Article 41
+> Submission of support programmes
+> 1. Each producer Member State listed in Annex VI shall submit to the Commission a draft five-year support programme containing at least one of the eligible measures set out in Article 43.
+> 2. The support measures in the draft support programmes shall be drawn up at the geographical level which the Member State considers most appropriate. The Member State shall consult the competent authorities and organisations at the appropriate territorial level on the draft support programme before submitting it to the Commission.
+> 3. Each Member State shall submit a single draft support programme, which may take into account regional particularities.
+> 4. Support programmes shall become applicable three months after the submission of the draft support programme to the Commission.
+> However, the Commission may adopt implementing acts establishing that the submitted draft support programme does not comply with the rules laid down in this Section, and shall inform the Member State thereof. In such a case, the Member State shall submit a revised draft support programme to the Commission. The revised support programme shall become applicable two months after the submission of the draft revised support programme unless an incompatibility persists, in which case this subparagraph shall apply.
+> Those implementing acts shall be adopted without applying the procedure referred to in Article 229(2) or (3).
+> 5. Paragraph 4 shall apply mutatis mutandis to changes in […truncated by emendrix: 68 characters omitted…]
+
+**DELETED · Art. 42 — Content of support programmes** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The article setting out the required content of support programmes, including the list of elements such as measure descriptions, consultation results, impact appraisals, implementation schedules, financing tables, monitoring criteria, and designation of competent authorities, no longer appears in the text. [Art. 42, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_42)
+
+*before* (`02013R1308-20211207`)
+
+> Article 42
+> Content of support programmes
+> Support programmes shall include at least the following elements:
+> (a) a detailed description of the measures proposed, as well as their quantified objectives;
+> (b) the results of consultations held;
+> (c) an appraisal showing the expected technical, economic, environmental and social impact;
+> (d) a schedule for implementing the measures;
+> (e) a general financing table showing the resources to be deployed and the envisaged indicative allocation of the resources between the measures in accordance with the budgetary limits provided for in Annex VI;
+> (f) the criteria and quantitative indicators to be used for monitoring and evaluation as well as the steps taken to ensure that the support programmes are implemented appropriately and effectively; and
+> (g) the designation of competent authorities and bodies responsible for implementing the support programme.
+
+**DELETED · Art. 43 — Eligible measures** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The list of eligible support programme measures previously set out in Article 43, including promotion, restructuring and conversion of vineyards, green harvesting, mutual funds, harvest insurance, investments, innovation in the wine sector, and by-product distillation, no longer appears in the text. [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_43)
+
+*before* (`02013R1308-20211207`)
+
+> Article 43
+> Eligible measures
+> Support programmes may contain only one or more of the following measures:
+> (a) promotion, in accordance with Article 45;
+> (b) restructuring and conversion of vineyards, in accordance with Article 46;
+> (c) green harvesting, in accordance with Article 47;
+> (d) mutual funds, in accordance with Article 48;
+> (e) harvest insurance, in accordance with Article 49;
+> (f) investments, in accordance with Article 50;
+> (g) innovation in the wine sector, in accordance with Article 51;
+> (h) by-product distillation, in accordance with Article 52.
+
+**DELETED · Art. 44 — General rules concerning support programmes** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 44, which set general rules on allocating Union funds within Annex VI budgetary limits, restricting support to eligible expenditure incurred after submission of a draft support programme, and barring Member States from contributing to the costs of Union-financed measures, no longer appears in the text. [Art. 44, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_44)
+
+*before* (`02013R1308-20211207`)
+
+> Article 44
+> General rules concerning support programmes
+> 1. The available Union funds shall be allocated within the budgetary limits provided for in Annex VI.
+> 2. Union support shall only be granted for eligible expenditure incurred after the submission of the relevant draft support programme.
+> 3. Member States shall not contribute to the costs of measures financed by the Union under the support programmes.
+
+**DELETED · Art. 45 — Promotion** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 45, titled Promotion, which set out rules on Union support for information and promotion measures for Union wines in Member States and third countries, including the types of eligible measures and a cap of 50% on the Union contribution to eligible expenditure, no longer appears in the later text. [Art. 45, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_45)
+
+*before* (`02013R1308-20211207`)
+
+> Article 45
+> Promotion
+> 1. Support under this Article shall cover information or promotion measures concerning Union wines:
+> (a) in Member States, with a view to informing consumers about the responsible consumption of wine and about the Union systems covering designations of origin and geographical indications; or
+> (b) in third countries, with a view to improving their competitiveness.
+> 2. The measures referred to in point (b) of paragraph 1 shall apply to wines with a protected designation of origin or a protected geographical indication or wines with an indication of the wine grape variety and shall consist only of one or more of the following:
+> (a) public relations, promotion or advertisement measures, in particular highlighting the high standards of the Union products, especially in terms of quality, food safety or the environment;
+> (b) participation at events, fairs or exhibitions of international importance;
+> (c) information campaigns, in particular on the Union systems covering designations of origin, geographical indications and organic production;
+> (d) studies of new markets, necessary for the expansion of market outlets;
+> (e) studies to evaluate the results of the information and promotion measures.
+> 3. The Union contribution to information or promotion measures referred to in paragraph 1 shall not exceed 50 % of the eligible expenditure.
+
+**DELETED · Art. 46 — Restructuring and conversion of vineyards** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 46, which set out rules on support for restructuring and conversion of vineyards, including its objectives, eligible activities, allowed forms of compensation, and Union contribution ceilings, no longer appears in the text. [Art. 46, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_46)
+
+*before* (`02013R1308-20211207`)
+
+> Article 46
+> Restructuring and conversion of vineyards
+> 1. The objective of measures relating to the restructuring and conversion of vineyards shall be to increase the competitiveness of wine producers.
+> 2. The restructuring and conversion of vineyards shall be supported if Member States submit the inventory of their production potential in accordance with Article 145(3).
+> 3. Support for the restructuring and conversion of vineyards, which could also contribute to improving sustainable production systems and the environmental footprint of the wine sector, may only cover one or more of the following activities:
+> (a) varietal conversion, including by means of grafting-on;
+> (b) relocation of vineyards;
+> (c) replanting of vineyards where that is necessary following mandatory grubbing up for health or phytosanitary reasons on the instruction of the Member State competent authority;
+> (d) improvements to vineyard management techniques, in particular the introduction of advanced systems of sustainable production.
+> The normal renewal of vineyards, which means the replanting of the same parcel of land with the same wine grape variety according to the same system of vine cultivation, when vines have come to the end of their natural life, shall not be supported.
+> Member States may lay down further specifications, especially as regards the age of the vineyards replaced.
+> 4. Support for the restructuring and conversion of vineyards, including improving vineyard management techniques, may only take the […truncated by emendrix: 929 characters omitted…]
+
+**DELETED · Art. 47 — Green harvesting** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 47, which set out the green harvesting rules including its definition, its aim of restoring supply and demand balance, the compensation cap of 50% of direct costs and lost revenue, and the requirement for Member States to set objective criteria limiting producer compensation, no longer appears in the later version of the text. [Art. 47, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_47)
+
+*before* (`02013R1308-20211207`)
+
+> Article 47
+> Green harvesting
+> 1. For the purposes of this Article, "green harvesting" means the total destruction or removal of grape bunches while still in their immature stage, thereby reducing the yield of the relevant area to zero.
+> Leaving commercial grapes on the plants at the end of the normal production cycle (non-harvesting) shall not be considered to be green harvesting.
+> 2. Support for green harvesting shall contribute to restoring the balance of supply and demand in the Union wine market in order to prevent market crises.
+> 3. Support for green harvesting may be granted as compensation in the form of a flat rate payment per hectare to be determined by the Member State concerned. The payment shall not exceed 50 % of the sum of the direct costs of the destruction or removal of grape bunches and the loss of revenue related to such destruction or removal.
+> 4. The Member State concerned shall establish a system based on objective criteria to ensure that the green harvesting measure does not lead to compensation of individual wine producers in excess of the ceiling fixed in paragraph 3.
+
+**DELETED · Art. 48 — Mutual funds** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 48, which addressed mutual funds and described support for their setting up to help producers insure against market fluctuations and for covering the funds' administrative costs through temporary, degressive aid, no longer appears in this version of the text. [Art. 48, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_48)
+
+*before* (`02013R1308-20211207`)
+
+> Article 48
+> Mutual funds
+> 1. Support for the setting up of mutual funds shall provide assistance to producers seeking to insure themselves against market fluctuations.
+> 2. Support for the setting up of mutual funds may be granted in the form of temporary and degressive aid to cover the administrative costs of the funds.
+
+**DELETED · Art. 49 — Harvest insurance** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 49, which set out rules on support for harvest insurance including the required contribution rates and conditions, no longer appears in the later version of the text. [Art. 49, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_49)
+
+*before* (`02013R1308-20211207`)
+
+> Article 49
+> Harvest insurance
+> 1. Support for harvest insurance shall contribute to safeguarding producers' incomes where there are losses as a consequence of natural disasters, adverse climatic events, diseases or pest infestations.
+> Insurance contracts shall require that beneficiaries undertake necessary risk prevention measures.
+> 2. Support for harvest insurance may be granted in the form of a Union financial contribution which shall not exceed:
+> (a) 80 % of the cost of the insurance premiums paid for by producers for insurance against losses resulting from adverse climatic events which can be assimilated to natural disasters;
+> (b) 50 % of the cost of the insurance premiums paid for by producers for insurance:
+> (i) against losses referred to in point (a) and against other losses caused by adverse climatic events;
+> (ii) against losses caused by animals, plant diseases or pest infestations.
+> 3. Support for harvest insurance may be granted if the insurance payments concerned do not compensate producers for more than 100 % of the income loss suffered, taking into account any compensation the producers may have obtained from other support schemes related to the insured risk.
+> 4. Support for harvest insurance shall not distort competition in the insurance market.
+
+**DELETED · Art. 50 — Investments** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 50, which set out support rules for investments in processing facilities, winery infrastructure, and marketing structures and tools for grapevine products, along with aid intensity caps and references to enterprise size and related EU rescue-aid and cohesion fund provisions, no longer appears in the text. [Art. 50, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_50)
+
+*before* (`02013R1308-20211207`)
+
+> Article 50
+> Investments
+> 1. Support may be granted for tangible or intangible investments in processing facilities and winery infrastructure, as well as marketing structures and tools. Those investments shall be intended to improve the overall performance of the enterprise and its adaptation to market demands, as well as to increase its competitiveness, and shall concern the production or marketing of grapevine products referred to in Part II of Annex VII, including with a view to improving energy savings, global energy efficiency and sustainable processes.
+> 2. Support under paragraph 1 at its maximum rate:
+> (a) shall apply only to micro, small and medium-sized enterprises within the meaning of Commission Recommendation 2003/361/EC
+> Commission Recommendation 2003/361/EC of 6 May 2003 concerning the definition of micro, small and medium-sized enterprises (OJ L 124, 20.5.2003, p. 36).;
+> (b) may, in addition, apply to all enterprises for the outermost regions referred to in Article 349 TFEU and the smaller Aegean islands as defined in Article 1(2) of Regulation (EU) No 229/2013 of the European Parliament and of the Council
+> Regulation (EU) No 229/2013 of the European Parliament and of the Council of 13 March 2013 laying down specific measures for agriculture in favour of the smaller Aegean islands and repealing Council Regulation (EC) No 1405/2006 (OJ L 78, 20.3.2013, p. 41)..
+> For enterprises not covered by Article 2(1) of Title I of the Annex to Recommendation 2003/361/EC with fewer t […truncated by emendrix: 935 characters omitted…]
+
+**DELETED · Art. 51 — Innovation in the wine sector** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The provision setting out support for tangible or intangible investments in new products, processes and technologies for wine sector products, including a knowledge-transfer element and aid-rate linkage to Article 50(4), is no longer present in the later version of the text. [Art. 51, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_51)
+
+*before* (`02013R1308-20211207`)
+
+> Article 51
+> Innovation in the wine sector
+> Support may be granted for tangible or intangible investments aimed at the development of new products, processes and technologies concerning the products referred to in Part II of Annex VII. The support shall be intended to increase the marketability and competitiveness of Union grapevine products and may include an element of knowledge transfer. The maximum aid rates concerning the Union contribution to the support provided under this Article shall be the same as those set out in Article 50(4).
+
+**DELETED · Art. 52 — By-product distillation** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The provision on by-product distillation support, covering aid calculation, payment to distillers, maximum aid levels, lump-sum collection cost compensation, and restriction of the resulting alcohol to industrial or energy use, no longer appears in the later version of the text. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_52)
+
+*before* (`02013R1308-20211207`)
+
+> Article 52
+> By-product distillation
+> 1. Support may be granted for the voluntary or obligatory distillation of by-products of wine making which has been carried out in accordance with the conditions laid down in Section D of Part II of Annex VIII.
+> The amount of aid shall be fixed per % volume and per hectolitre of alcohol produced. No aid shall be paid for the volume of alcohol contained in the by-products to be distilled which exceeds 10 % in relation to the volume of alcohol contained in the wine produced.
+> 2. The aid shall be paid to distillers that process by-products of winemaking delivered for distillation into raw alcohol with an alcoholic strength of at least 92 % by volume.
+> Member States may make the granting of support conditional upon the lodging of a security by the beneficiary.
+> 3. The maximum applicable aid levels shall be based on collection and processing costs and shall be fixed by the Commission by means of implementing acts pursuant to Article 54.
+> 4. The relevant aid shall include a lump-sum amount to compensate for the costs of collection of the by-products of winemaking. That amount shall be transferred from the distiller to the producer, where the relevant costs are borne by the latter.
+> 5. The alcohol resulting from the supported distillation referred to in paragraph 1 shall be used exclusively for industrial or energy purposes to avoid distortion of competition.
+
+**DELETED · Art. 53 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The article that empowered the Commission to adopt delegated acts covering responsibility for expenditure, content and permissible costs of wine support programmes, security requirements for advance payments, definitions, replanting expenditure ceilings, avoidance of double funding, withdrawal of winemaking by-products, and Member States' conditions for support measures has been removed entirely. [Art. 53, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_53)
+
+*before* (`02013R1308-20211207`)
+
+> Article 53
+> Delegated powers
+> In order to ensure that Member States' wine support programmes meet their objectives and that there is an efficient and effective use of Union funds, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 establishing:
+> (a) rules on the responsibility for expenditure between the date of receipt by the Commission of the support programmes and modifications to support programmes, and their date of applicability;
+> (b) rules on the content of support programmes and the expenditure, administrative and personnel costs and operations that may be included in Member States' support programmes and the conditions for, and the possibility to make, payments through intermediaries in the case of support for harvest insurance provided for in Article 49;
+> (c) rules on the requirement to lodge a security where an advance payment is made;
+> (d) rules on the use of terms for the purposes of this Section;
+> (e) rules on the fixing of a ceiling for expenditure on the replanting of vineyards for health or phytosanitary reasons in accordance with point (c) of the first subparagraph of Article 46(3);
+> (f) rules on the avoidance of double funding between:
+> (i) the different operations of a Member State's wine support programme, and
+> (ii) a Member State's wine support programme and its rural development or promotional programmes;
+> (g) rules under which producers are to withdraw the by-products of winemaking, and on exceptions to that obligation in ord […truncated by emendrix: 227 characters omitted…]
+
+**DELETED · Art. 54 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 54, which had allowed the Commission to adopt implementing acts in accordance with the examination procedure covering matters such as support programme submission and revision, financial planning, application and payment procedures, reporting and evaluation, rates of aid for green harvesting and by-product distillation, financial management, and security for advance payments, no longer appears in the text. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_54)
+
+*before* (`02013R1308-20211207`)
+
+> Article 54
+> Implementing powers in accordance with the examination procedure
+> The Commission may adopt implementing acts laying down measures concerning:
+> (a) the submission of the support programmes, the corresponding financial planning and revision of support programmes;
+> (b) application, selection and payment procedures;
+> (c) the submission, format and content of the reports and evaluations of Member States' support programmes;
+> (d) the fixing, by Member States, of the rates of aid for green harvesting and by-product distillation;
+> (e) financial management and provisions concerning the application of the support measures by the Member States;
+> (f) the procedures for, and the amount of, the security to be lodged where an advance payment is made.
+> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
+
+**DELETED · Art. 55 — National programmes and financing** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 55, which set out rules for national apiculture programmes and the Union's 50% co-financing of related expenditure, along with the measures such programmes could include, no longer appears in the text. [Art. 55, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_55)
+
+*before* (`02013R1308-20211207`)
+
+> Article 55
+> National programmes and financing
+> 1. With a view to improving general conditions for the production and marketing of apiculture products, Member States may draw up national programmes for the apiculture sector covering a period of three years ("apiculture programmes"). These programmes shall be developed in cooperation with representative organisations in the beekeeping field.
+> By way of derogation from the first subparagraph, national programmes drawn up for the period running from 1 August 2019 until 31 July 2022 shall be extended until 31 December 2022. Member States shall modify their national programmes to take account of that extension and shall notify the modified programmes to the Commission for their approval.
+> 2. The Union contribution to the apiculture programmes shall be equivalent to 50 % of the expenditure borne by Member States for those programmes, as approved in accordance with point (c) of the first paragraph of Article 57.
+> 3. To be eligible for the Union contribution provided for in paragraph 2, Member States shall carry out a study of the production and marketing structure in the beekeeping sector in their territory.
+> 4. The following measures may be included in apiculture programmes:
+> (a) technical assistance to beekeepers and beekeepers' organisations;
+> (b) combating beehive invaders and diseases, particularly varroasis;
+> (c) rationalisation of transhumance;
+> (d) measures to support laboratories for the analysis of apiculture products with the aim of […truncated by emendrix: 404 characters omitted…]
+
+**DELETED · Art. 56 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 56, which had set out delegated powers for the Commission concerning apiculture funding rules and updates to the list of measures in Member States' apiculture programmes, no longer appears in the later version of the text. [Art. 56, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_56)
+
+*before* (`02013R1308-20211207`)
+
+> Article 56
+> Delegated powers
+> 1. In order to ensure the effective and efficient use of Union funds for apiculture, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 on:
+> (a) the avoidance of double funding between Member States' apiculture programmes and rural development programmes;
+> (b) the basis for allocating the Union's financial contribution to each participating Member State, based, inter alia, on the total number of bee hives in the Union.
+> 2. In order to ensure that the Union aid scheme is adapted to the latest developments and that the measures covered are effective in improving the general conditions for the production and marketing of apiculture products, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 to update the list of measures referred to in Article 55(4) that may be included in Member States' apiculture programmes, by adding other measures or adapting those measures without deleting any of them. That update of the list of measures shall not affect national programmes adopted prior to the entry into force of the delegated act.
+
+**DELETED · Art. 57 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 57, which set out the Commission's implementing powers for apiculture programmes under the examination procedure, no longer appears in the text. [Art. 57, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_57)
+
+The provisions it contained, covering national programme content, reallocation of unused funds, and approval of apiculture programmes including funding allocations, are absent from the later version. [Art. 57, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_57)
+
+*before* (`02013R1308-20211207`)
+
+> Article 57
+> Implementing powers in accordance with the examination procedure
+> The Commission may adopt implementing acts laying down the measures necessary for the application of this Section concerning:
+> (a) the content of national programmes and of the studies carried out by Member States on the production and marketing structure of their beekeeping sectors;
+> (b) the procedure for the reallocation of unused funds;
+> (c) the approval of apiculture programmes submitted by Member States, including the allocation of the Union's financial contribution to each participating Member State and the maximum level of funding by Member States.
+> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
+
+**DELETED · Art. 58 — Aid to producer organisations** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+The provision setting out Union aid to hops producer organisations, including the specific financing amounts for Germany for 2020, 2021 and 2022, no longer appears in the text. [Art. 58, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_58)
+
+*before* (`02013R1308-20211207`)
+
+> Article 58
+> Aid to producer organisations
+> 1. The Union shall grant an aid to producer organisations in the hops sector recognised in accordance with Article 152 to finance the pursuit of the aims referred to in points (c)(i), (ii) or (iii) of Article 152(1).
+> 2. The Union financing for the aid to producer organisations provided for in paragraph 1 for 2020 shall be EUR 2277000 for Germany.
+> The Union financing for the aid to producer organisations provided for in paragraph 1 for each of the years 2021 and 2022 shall be EUR 2188000 for Germany.
+
+**DELETED · Art. 59 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 59, which empowered the Commission to adopt delegated acts covering aid applications and rules on eligible hop areas and payment calculations for producer organisations, no longer appears in the text. [Art. 59, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_59)
+
+*before* (`02013R1308-20211207`)
+
+> Article 59
+> Delegated powers
+> In order to ensure that the aid referred to in Article 58 finances the pursuit of the aims referred to in Article 152, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 concerning:
+> (a) aid applications, including rules on deadlines and accompanying documents;
+> (b) rules on eligible hop areas and the calculation of the amounts to be paid to each producer organisation.
+
+**DELETED · Art. 60 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Article 60, which had authorised the Commission to adopt implementing acts setting out measures necessary for applying the Section on payment of aid, no longer appears in the text. [Art. 60, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_60)
+
+The accompanying provision specifying that such implementing acts were to be adopted under the examination procedure referred to in Article 229(2) is likewise absent. [Art. 60, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_60)
+
+*before* (`02013R1308-20211207`)
+
+> Article 60
+> Implementing powers in accordance with the examination procedure
+> The Commission may adopt implementing acts laying down the measures necessary for the application of this Section concerning the payment of aid.
+> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
 
 **INSERTED · Art. 90a — Checks and penalties related to marketing rules** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -1831,23 +2406,68 @@ The final paragraph permitting continued aid in 2021 and 2022 under the same con
 > (b) prior to any recourse to this possibility, full use has been made of the support schemes under the CAP for the sectors concerned.
 > The Commission shall adopt its authorisation without applying the procedure referred to in Article 229(2) or (3) of this Regulation.
 
-**MODIFIED · Art. 225** · applies from: unknown
+**MODIFIED · Art. 225 — Reporting obligation of the Commission** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+
+*within* `AR 225 ALN 1 PTA (a)` · *dates* -2016-12-21 · *amended by* `32021R2117`
+
+Point (a), which required the Commission to report every three years, first by 21 December 2016, on the implementation of apiculture sector measures under Articles 55, 56 and 57 including beehive identification systems, has been removed entirely. [Art. 225, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_225) [Art. 225, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_225)
+
+The remaining points (d) through (f) are unchanged between the two versions. [Art. 225, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_225) [Art. 225, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_225)
+
+*before* (`02013R1308-20211207`)
+
+> Article 225
+> Reporting obligation of the Commission
+> The Commission shall present a report to the European Parliament and to the Council:
+> (a) every three years and for the first time by21 December 2016 the implementation of the measures concerning the apiculture sector as set out in Articles 55, 56 and 57, including on the latest developments on beehive identification systems;
+> (d) by 31 December 2025, and every seven years thereafter, on the application of the competition rules as laid down in this Regulation to the agricultural sector in all Member States;
+> (da) by 31 December 2023 on the Union market observatories set up in accordance with Article 222a;
+> (db) by 31 December 2023, and every three years thereafter, on the use of the crisis measures in particular adopted pursuant to Articles 219, to 222;
+> (dc) by 31 December 2024 on the use of new information and communication technologies to ensure better market transparency as referred to in Article 223;
+> (dd) by 30 June 2024 on sales designations and carcass classification in the sheepmeat and goatmeat sector;
+> (e) by 31 July 2023, on the application of the allocation criteria referred to in Article 23a(2);
+> (f) by 31 July 2023, on the impact of the transfers referred to in Article 23a(4) on the effectiveness of the school scheme in relation to the distribution of school fruit and vegetables and school milk.
+
+*after* (`02013R1308-20230101`)
+
+> Article 225
+> Reporting obligation of the Commission
+> The Commission shall present a report to the European Parliament and to the Council:
+> (d) by 31 December 2025, and every seven years thereafter, on the application of the competition rules as laid down in this Regulation to the agricultural sector in all Member States;
+> (da) by 31 December 2023 on the Union market observatories set up in accordance with Article 222a;
+> (db) by 31 December 2023, and every three years thereafter, on the use of the crisis measures in particular adopted pursuant to Articles 219, to 222;
+> (dc) by 31 December 2024 on the use of new information and communication technologies to ensure better market transparency as referred to in Article 223;
+> (dd) by 30 June 2024 on sales designations and carcass classification in the sheepmeat and goatmeat sector;
+> (e) by 31 July 2023, on the application of the allocation criteria referred to in Article 23a(2);
+> (f) by 31 July 2023, on the impact of the transfers referred to in Article 23a(4) on the effectiveness of the school scheme in relation to the distribution of school fruit and vegetables and school milk.
+
+**DELETED · Art. 226 — Use of the Reserve** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32021R2117`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 226, which described the use of funds transferred from the Reserve for crises in the agricultural sector and listed the specific provisions for which such transferred funds would be made available, no longer appears in the text. [Art. 226, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_226)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R1308-20211207`)
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+> Article 226
+> Use of the Reserve
+> Funds transferred from the Reserve for crises in the agricultural sector under the conditions and procedure referred to in Article 25 of Regulation (EU) No 1306/2013 and paragraph 22 of the Interinstitutional Agreement between the European Parliament, the Council and the Commission on budgetary discipline, cooperation in budgetary matters and on sound financial management shall be made available for the measures to which this Regulation applies for the year or years for which the additional support is required and which are implemented in circumstances that go beyond normal market developments.
+> In particular, funds shall be transferred for any expenditure under:
+> (a) Articles 8 to 21;
+> (b) Articles 196 to 204; and
+> (c) Articles 219, 220 and 221 of this Regulation.
+
+**MODIFIED · Annex III — STANDARD QUALITY OF RICE AND SUGAR AS REFERRED TO IN ARTICLE 1a OF REGULATION (EU) No 1370/2013 Council Regulation (EU) No 1370/2013 of 16 December 2013 determining measures on fixing certain aids and refunds related to the common organisation of the markets in agricultural products ( OJ L 346, 20.12.2013, p. 12 )** · applies from: unchanged
 
 *within* `AN III`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-The only visible difference between the two versions is the removal of a semicolon after the citation of Council Regulation (EU) No 1370/2013, which is now followed by no punctuation mark. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#anx_III)
+The only visible change is the removal of a semicolon after the citation of Council Regulation (EU) No 1370/2013, which now ends without punctuation. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#anx_III)
+
+All other text in the Annex, including the rice and sugar quality standards, remains identical between the two versions. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#anx_III)
 
 *before* (`02013R1308-20211207`)
 
@@ -1867,16 +2487,15 @@ The only visible difference between the two versions is the removal of a semicol
 > yellow grains 0,02 %
 > amber grains 0,05 %
 > B. Standard qualities for sugar
-> I. Standard quality for sugar beet
-> Standard quality beet shall:
-> (a) be of sound, fair and marketable quality;
-> (b) have a sugar content of 16 % at the reception point.
 > II. Standard quality for white sugar
 > 1. White sugar of the standard quality shall have the following characteristics:
 > (a) sound, fair and marketable quality; dry, in homogeneous granulated crystals, free-flowing;
 > (b) minimum polarisation: 99,7;
 > (c) maximum moisture content: 0,06 %;
-> (d) maximum invert sugar cont […truncated by emendrix: 1316 characters omitted…]
+> (d) maximum invert sugar content: 0,04 %;
+> (e) the number of points determined under point 2 not exceeding a total of 22, nor:
+> 15 for the ash content,
+> 9 for the colour type, determined using the me […truncated by emendrix: 1149 characters omitted…]
 
 *after* (`02013R1308-20230101`)
 
@@ -1896,26 +2515,47 @@ The only visible difference between the two versions is the removal of a semicol
 > yellow grains 0,02 %
 > amber grains 0,05 %
 > B. Standard qualities for sugar
-> I. Standard quality for sugar beet
-> Standard quality beet shall:
-> (a) be of sound, fair and marketable quality;
-> (b) have a sugar content of 16 % at the reception point.
 > II. Standard quality for white sugar
 > 1. White sugar of the standard quality shall have the following characteristics:
 > (a) sound, fair and marketable quality; dry, in homogeneous granulated crystals, free-flowing;
 > (b) minimum polarisation: 99,7;
 > (c) maximum moisture content: 0,06 %;
-> (d) maximum invert sugar conte […truncated by emendrix: 1315 characters omitted…]
+> (d) maximum invert sugar content: 0,04 %;
+> (e) the number of points determined under point 2 not exceeding a total of 22, nor:
+> 15 for the ash content,
+> 9 for the colour type, determined using the met […truncated by emendrix: 1148 characters omitted…]
 
-**DELETED · Annex VI** · applies from: unknown
+**DELETED · Annex VI — BUDGETARY LIMITS FOR SUPPORT PROGRAMMES REFERRED TO IN ARTICLE 44(1)** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32021R2117`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Annex VI, which listed the per-country, per-year budgetary limits for support programmes referred to in Article 44(1), has been removed entirely and no longer appears in the text. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_VI)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R1308-20211207`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> ANNEX VI
+> BUDGETARY LIMITS FOR SUPPORT PROGRAMMES REFERRED TO IN ARTICLE 44(1)
+> in 1000 EUR per budget year
+> 2014 2015 2016 2017-2020 2021 onwards
+> Bulgaria 26762 26762 26762 26762 25721
+> Czechia 5155 5155 5155 5155 4954
+> Germany 38895 38895 38895 38895 37381
+> Greece 23963 23963 23963 23963 23030
+> Spain 353081 210332 210332 210332 202147
+> France 280545 280545 280545 280545 269628
+> Croatia 11885 11885 11885 10832 10410
+> Italy 336997 336997 336997 336997 323883
+> Cyprus 4646 4646 4646 4646 4465
+> Lithuania 45 45 45 45 43
+> Luxembourg 588 — — — —
+> Hungary 29103 29103 29103 29103 27970
+> Malta 402 — — — —
+> Austria 13688 13688 13688 13688 13155
+> Portugal 65208 65208 65208 65208 62670
+> Romania 47700 47700 47700 47700 45844
+> Slovenia 5045 5045 5045 5045 4849
+> Slovakia 5085 5085 5085 5085 4887
+> United Kingdom 120 — — — —
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02013R1308-20230101 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02013R1308-20211207 -->
