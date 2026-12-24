@@ -159,21 +159,28 @@ The percentage defining a relevant notification threshold in paragraph 2 was cha
 ### `32012R0236` → `02012R0236-20140917`
 
 - **Act** `eu:32012R0236` · **In force** 2014-09-17 · **Detected** 2026-08-13
-- **Touched** 1 provisions — 0 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 0 modified · 1 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 0 modified · 1 deleted · 0 renumbered · 0 deferred · 47 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32012R0236` · `v2` = `02012R0236-20140917`
 
 ---
 
-**DELETED · Art. 15** · applies from: unknown
+**DELETED · Art. 15 — Buy-in procedures** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32014R0909`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+The provision setting out buy-in procedures for central counterparties clearing shares, including the automatic triggering of buy-ins after settlement failure, the payment of compensation when a buy-in is not possible, and the requirement for daily penalty payments by a failing seller, has been removed entirely. [Art. 15, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0236#art_15)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`32012R0236`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 15
+> Buy-in procedures
+> 1. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place which comply with all of the following requirements:
+> (a) where a natural or legal person who sells shares is not able to deliver the shares for settlement within four business days after the day on which settlement is due, procedures are automatically triggered for the buy-in of the shares to ensure delivery for settlement;
+> (b) where the buy-in of the shares for delivery is not possible, an amount is paid to the buyer based on the value of the shares to be delivered at the delivery date plus an amount for losses incurred by the buyer as a result of the settlement failure; and
+> (c) the natural or legal person who fails to settle reimburses all amounts paid pursuant to points (a) and (b).
+> 2. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place, which ensure that where a natural or legal person who sells shares fails to deliver the shares for settlement by the date on which settlement is due, such person must make daily payments for each day that the failure continues.
+> The daily payments shall be sufficiently high to act as a deterrent to natural or legal persons failing to settle.
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02012R0236-20140917 -->
 

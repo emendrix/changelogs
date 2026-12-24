@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 1,
-    "unchanged_units": 48,
-    "disputed": 1
+    "unchanged_units": 47,
+    "disputed": 0
   },
   "counts": {
     "touched": 1,
-    "substantive": 0,
+    "substantive": 1,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 1,
+    "textless": 0,
+    "disputed": 0,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
@@ -42,14 +42,15 @@
             "key": "32012R0236",
             "display_name": "Regulation (EU) No 236/2012 of the European Parliament and of the Council of 14 March 2012 on short selling and certain aspects of credit default swaps  Text with EEA relevance"
           },
-          "version": "02012R0236-20140917",
+          "version": "32012R0236",
           "location": "AR 15"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Buy-in procedures",
+        "before": "Article 15\nBuy-in procedures\n1. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place which comply with all of the following requirements:\n(a) where a natural or legal person who sells shares is not able to deliver the shares for settlement within four business days after the day on which settlement is due, procedures are automatically triggered for the buy-in of the shares to ensure delivery for settlement;\n(b) where the buy-in of the shares for delivery is not possible, an amount is paid to the buyer based on the value of the shares to be delivered at the delivery date plus an amount for losses incurred by the buyer as a result of the settlement failure; and\n(c) the natural or legal person who fails to settle reimburses all amounts paid pursuant to points (a) and (b).\n2. A central counterparty in a Member State that provides clearing services for shares shall ensure that procedures are in place, which ensure that where a natural or legal person who sells shares fails to deliver the shares for settlement by the date on which settlement is due, such person must make daily payments for each day that the failure continues.\nThe daily payments shall be sufficiently high to act as a deterrent to natural or legal persons failing to settle.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -62,13 +63,15 @@
         "in_force": "2014-09-17",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -83,13 +86,34 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out buy-in procedures for central counterparties clearing shares, including the automatic triggering of buy-ins after settlement failure, the payment of compensation when a buy-in is not possible, and the requirement for daily penalty payments by a failing seller, has been removed entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0236",
+                  "display_name": "Regulation (EU) No 236/2012 of the European Parliament and of the Council of 14 March 2012 on short selling and certain aspects of credit default swaps  Text with EEA relevance"
+                },
+                "version": "32012R0236",
+                "location": "AR 15"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0236#art_15",
+              "label": "Art. 15, 32012R0236"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     }
   ],
   "corroboration": {
@@ -104,7 +128,9 @@
       {
         "signal": "structural_diff",
         "available": true,
-        "units": [],
+        "units": [
+          "AR 15"
+        ],
         "note": null,
         "claims": []
       },
@@ -155,23 +181,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 0,
+        "left_units": 1,
         "right_units": 1,
-        "shared": 0,
+        "shared": 1,
         "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "kind_mismatches": 0
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 1
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 0,
+        "left_units": 1,
         "right_units": 1,
-        "shared": 0,
+        "shared": 1,
         "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 0
       },
       {
@@ -186,30 +212,9 @@
         "kind_mismatches": 1
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 15",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      }
-    ],
-    "metadata_only_units": [
-      "AR 15"
-    ]
+    "disagreements": [],
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -271,7 +276,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 2711,
+        "output_tokens": 157,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 15",
+      "occurrence": 0,
+      "digest": "sha256:4f5b535f9230046ac3f4e00343f1f0a630de182e4e7a17466c998805bce70d30"
+    }
+  ]
 }
