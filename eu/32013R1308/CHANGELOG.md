@@ -7339,9 +7339,9 @@ This point did not appear in the earlier version of the Annex, which ended at po
 ### `32013R1308` → `02013R1308-20140101`
 
 - **Act** `eu:32013R1308` · **In force** 2014-01-01 · **Detected** 2026-09-04
-- **Touched** 19 provisions — 18 substantive · 0 date-only · 1 with no text · **18 disputed**
-- **Diff** 1 inserted · 16 modified · 2 deleted · 0 renumbered · 0 deferred · 231 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **16 disputed**
+- **Diff** 1 inserted · 15 modified · 2 deleted · 0 renumbered · 0 deferred · 231 unchanged
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `32013R1308` · `v2` = `02013R1308-20140101`
 
 ---
@@ -7350,7 +7350,7 @@ This point did not appear in the earlier version of the Annex, which ended at po
 
 *within* `AR 13 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The only change is that the cross-reference in paragraph 1 was updated from Article 11 to Article 12. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_13)
 
@@ -7378,7 +7378,7 @@ The only change is that the cross-reference in paragraph 1 was updated from Arti
 
 *within* `AR 16 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The cross-reference in Article 16(2) was changed from Article 14(2) to Article 15(2) of the Regulation. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_16)
 
@@ -7408,7 +7408,7 @@ The cross-reference in Article 16(2) was changed from Article 14(2) to Article 1
 
 *within* `AR 41 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The only change is that the cross-reference to the eligible measures has been altered from Article 38 to Article 43. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_41) [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_41)
 
@@ -7440,7 +7440,7 @@ The only change is that the cross-reference to the eligible measures has been al
 
 *within* `AR 91 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In point (a), the reference to the sixth paragraph of Section I of Part VII of Annex VII was changed to refer instead to the sixth paragraph of point I of Part VII of Annex VII. [Art. 91, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_91) [Art. 91, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_91)
 
@@ -7476,7 +7476,7 @@ In point (a), the reference to the sixth paragraph of Section I of Part VII of A
 
 *within* `AR 92 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The reference in paragraph 1 to Part II of an Annex was changed from Annex VIII to Annex VII, while the list of point numbers referenced remains the same. [Art. 92, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_92) [Art. 92, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_92)
 
@@ -7504,7 +7504,7 @@ The reference in paragraph 1 to Part II of an Annex was changed from Annex VIII 
 
 *within* `AR 141 PA 2 ALN 1 PTA (a) PTI (ii)`, `AR 141 PA 5 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 2(1)(a)(ii), the reference to isoglucose alongside beet sugar or inulin syrup being carried forward is removed, leaving only beet sugar or inulin syrup. [Art. 141, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_141) [Art. 141, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_141)
 
@@ -7542,7 +7542,7 @@ In paragraph 5, the cross-reference to storage measures is changed from Article 
 
 *within* `AR 152 PA 1 ALN 1 PTA (c) PTI (x)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The internal cross-reference within point (x) was changed from Article 31(2) to point (d) of Article 33(3) of the Regulation. [Art. 152, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_152) [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_152)
 
@@ -7584,7 +7584,7 @@ A semicolon was also added at the end of point (x) where the earlier text had no
 
 *within* `AR 173 PA 1 ALN 1 PTA (f)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In point (f) of Article 173(1), the cross-reference to the sectors covered has been changed from Article 161 to Article 155. [Art. 173, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_173) [Art. 173, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_173)
 
@@ -7608,7 +7608,7 @@ In point (f) of Article 173(1), the cross-reference to the sectors covered has b
 
 *within* `AR 175 ALN 1 PTA (a)`, `AR 175 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Point (a) now cross-references point (d) of Article 173(1) instead of point (d) of Article 174(1). [Art. 175, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_175) [Art. 175, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_175)
 
@@ -7640,7 +7640,7 @@ Point (c) now cross-references point (i) of Article 173(1) and point (d) of Arti
 
 *within* `AR 181 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The only change is in the reference to the Council and Commission regulations establishing and implementing the Community Customs Code, where the abbreviation "EC" is replaced with "EEC" in both instances. [Art. 181, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_181) [Art. 181, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_181)
 
@@ -7666,21 +7666,9 @@ The rest of paragraph 1, and paragraphs 2 and 3, remain textually identical betw
 > 2. In order to ensure the efficiency of the system, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 to provide that the veracity of the declared entry price of a consignment is to be checked using a flat-rate import value, and to provide the conditions under which the lodging of a security is required.
 > 3. The Commission shall adopt implementing acts establishing rules for the calculation of the flat-rate import value referred to in paragraph 2. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
 
-**MODIFIED · Art. 214** · applies from: unknown
-
-*amended by* `32013R1310`
-
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
 **INSERTED · Art. 214a — National payments for certain sectors in Finland** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32013R1310`
-
-**DISPUTED** — seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 214a was added, allowing Finland, subject to Commission authorisation, to continue for 2014-2020 the national aids it granted in 2013 to producers under Article 141 of the 1994 Act of Accession, subject to a degressive cap reaching no more than 30% of the 2013 amount by 2020 and to prior full use of CAP support schemes for the sectors concerned. [Art. 214a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_214a)
 
@@ -7738,7 +7726,7 @@ Point (h) was narrowed from referring to point 3(b) of Part III of Annex XV to r
 
 *within* `AN I`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
@@ -7818,7 +7806,7 @@ Point (h) was narrowed from referring to point 3(b) of Part III of Annex XV to r
 
 *within* `AN II`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In Part V, the CN code listed among those covering bovine animals changed from a plain code 01023100 to the prefixed form ex01023100. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_II)
 
@@ -7858,7 +7846,7 @@ In Part V, the CN code listed among those covering bovine animals changed from a
 
 *within* `AN VII`, `AN VII PTI (iii)`, `AN VII APP I`, `AN VII APP II` · *dates* +1981-12-15 +1986-03-01 +1998-03-01
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The visible portions of Annex VII, including Parts I through VIII up to the definition of crude olive-pomace oil, are identical between the two versions, with only a minor spacing difference in the conductivity figure under Part II point (14)(a). [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_VII)
 
@@ -7902,7 +7890,7 @@ Both texts are cut off before reaching the end of the crude olive-pomace oil def
 
 **DELETED · Appendix I — Appendix I** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The Appendix I text defining wine-growing zones A, B, C I, C II, C III(a) and C III(b), along with the country-by-country listings of regions and departments and the rule on demarcation of territories, is no longer present in the later version. [Appendix I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308)
 
@@ -7931,7 +7919,7 @@ The Appendix I text defining wine-growing zones A, B, C I, C II, C III(a) and C 
 
 **DELETED · Appendix II — Appendix II** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Appendix II, which set out the definitions and fat-content rules for spreadable fats including butter, margarine, and blended-fat spread categories, no longer appears in the later version of the text. [Appendix II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308)
 
@@ -7964,7 +7952,7 @@ Appendix II, which set out the definitions and fat-content rules for spreadable 
 
 *within* `AN XIV` · *dates* +2013-12-16
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The introductory reference to a Council Regulation still to be adopted under Article 43(3) TFEU is replaced with a specific citation to Council Regulation (EU) No 1370/2013 of 16 December 2013, including its official journal reference. [Annex XIV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_XIV) [Annex XIV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_XIV)
 

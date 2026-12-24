@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -15,22 +15,22 @@
   "diff_only": false,
   "summary": {
     "inserted": 1,
-    "modified": 16,
+    "modified": 15,
     "deleted": 2,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 19,
+    "touched_units": 18,
     "unchanged_units": 231,
-    "disputed": 18
+    "disputed": 16
   },
   "counts": {
-    "touched": 19,
+    "touched": 18,
     "substantive": 18,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 18,
+    "textless": 0,
+    "disputed": 16,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 1
   },
   "changes": [
     {
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 13 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -78,7 +79,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -138,6 +140,7 @@
         "changed_within": [
           "AR 16 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -164,7 +167,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -224,6 +228,7 @@
         "changed_within": [
           "AR 41 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -250,7 +255,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -310,6 +316,7 @@
         "changed_within": [
           "AR 91 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -336,7 +343,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -396,6 +404,7 @@
         "changed_within": [
           "AR 92 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -422,7 +431,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -483,6 +493,7 @@
           "AR 141 PA 2 ALN 1 PTA (a) PTI (ii)",
           "AR 141 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -509,7 +520,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -601,6 +613,7 @@
         "changed_within": [
           "AR 152 PA 1 ALN 1 PTA (c) PTI (x)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -627,7 +640,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -719,6 +733,7 @@
         "changed_within": [
           "AR 173 PA 1 ALN 1 PTA (f)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -745,7 +760,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -806,6 +822,7 @@
           "AR 175 ALN 1 PTA (a)",
           "AR 175 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -832,7 +849,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -924,6 +942,7 @@
         "changed_within": [
           "AR 181 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -950,7 +969,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1025,64 +1045,6 @@
     },
     {
       "change": {
-        "change_type": "MODIFIED",
-        "provision": {
-          "act": {
-            "corpus": "eu",
-            "key": "32013R1308",
-            "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
-          },
-          "version": "02013R1308-20140101",
-          "location": "AR 214"
-        },
-        "heading": null,
-        "before": null,
-        "after": null,
-        "previous_location": null,
-        "changed_within": [],
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32013R1310",
-            "display_name": null
-          }
-        ],
-        "dates_removed": [],
-        "dates_added": [],
-        "in_force": "2014-01-01",
-        "applies_from": {
-          "kind": "unknown",
-          "reason": null
-        },
-        "signals": {
-          "structural_diff": {
-            "status": "absent",
-            "detail": "structural_diff",
-            "change_types": []
-          },
-          "corpus_metadata": {
-            "status": "observed",
-            "detail": "32013R1310 J",
-            "change_types": [
-              "MODIFIED"
-            ]
-          },
-          "instruction_parse": {
-            "status": "absent",
-            "detail": "32013R1310, 0.950 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
-          }
-        },
-        "disputed": true
-      },
-      "outcome": "unexplained",
-      "sentences": [],
-      "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
-    },
-    {
-      "change": {
         "change_type": "INSERTED",
         "provision": {
           "act": {
@@ -1098,16 +1060,17 @@
         "after": "Article 214a\nNational payments for certain sectors in Finland\nSubject to authorisation by the Commission, for the period 2014-2020, Finland may continue to grant national aids which it granted in 2013 to producers on the basis of Article 141 of the 1994 Act of Accession, provided that:\n(a) the amount of income aid is degressive over the whole period and in 2020 does not exceed 30 % of the amount granted in 2013; and\n(b) prior to any recourse to this possibility, full use has been made of the support schemes under the CAP for the sectors concerned.\nThe Commission shall adopt its authorisation without applying the procedure referred to in Article 229(2) or (3) of this Regulation.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
             "key": "32013R1310",
-            "display_name": "Regulation (EU) No 1310/2013 of the European Parliament and of the Council of 17 December 2013 laying down certain transitional provisions on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), amending Regulation (EU) No 1305/2013 of the European Parliament and of the Council as regards resources and their distribution in respect of the year 2014 and amending Council Regulation (EC) No 73/2009 and Regulations (EU) No 1307/2013, (EU) No 1306/2013 and (EU) No 1308/2013of the European Parliament and of the Council as regards their application in the year 2014"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2014-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -1121,9 +1084,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "4 annotations in (the act itself, 2014-01-01]",
-            "change_types": []
+            "status": "observed",
+            "detail": "32013R1310 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -1133,7 +1098,8 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1203,6 +1169,7 @@
           "AR 230 PA 1 ALN 2 PTA (da)",
           "AR 230 PA 1 ALN 2 PTA (h)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1242,7 +1209,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1340,6 +1308,7 @@
         "changed_within": [
           "AN I"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1366,7 +1335,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -1393,6 +1363,7 @@
         "changed_within": [
           "AN II"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1419,7 +1390,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1482,6 +1454,7 @@
           "AN VII APP I",
           "AN VII APP II"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -1513,7 +1486,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1603,6 +1577,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1630,7 +1605,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1675,6 +1651,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1702,7 +1679,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1749,6 +1727,7 @@
         "changed_within": [
           "AN XIV"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -1778,7 +1757,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1885,28 +1865,18 @@
           "APP II"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
         "available": true,
         "units": [
-          "AR 214",
+          "AR 214a",
           "AR 230"
         ],
         "note": "4 annotations in (the act itself, 2014-01-01]",
         "claims": [
-          {
-            "location": "AR 214 BI",
-            "change_type": "INSERTED",
-            "in_force": "2014-01-01",
-            "source": "32013R1310 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1310",
-              "display_name": null
-            }
-          },
           {
             "location": "AR 230 .1 PO C)BI",
             "change_type": "INSERTED",
@@ -1930,6 +1900,17 @@
             }
           },
           {
+            "location": "AR 214a",
+            "change_type": "INSERTED",
+            "in_force": "2014-01-01",
+            "source": "32013R1310 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1310",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 230 .1 PO D)BI",
             "change_type": "INSERTED",
             "in_force": "2014-01-01",
@@ -1940,7 +1921,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -1973,7 +1955,8 @@
               "display_name": "Regulation (EU) No 1310/2013 of the European Parliament and of the Council of 17 December 2013 laying down certain transitional provisions on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), amending Regulation (EU) No 1305/2013 of the European Parliament and of the Council as regards resources and their distribution in respect of the year 2014 and amending Council Regulation (EC) No 73/2009 and Regulations (EU) No 1307/2013, (EU) No 1306/2013 and (EU) No 1308/2013of the European Parliament and of the Council as regards their application in the year 2014"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1982,11 +1965,12 @@
         "right": "corpus_metadata",
         "left_units": 18,
         "right_units": 2,
-        "shared": 1,
-        "precision": 0.05555555555555555,
-        "recall": 0.5,
-        "f1": 0.09999999999999999,
-        "kind_mismatches": 0
+        "shared": 2,
+        "precision": 0.1111111111111111,
+        "recall": 1.0,
+        "f1": 0.19999999999999998,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -1997,18 +1981,20 @@
         "precision": 0.1111111111111111,
         "recall": 1.0,
         "f1": 0.19999999999999998,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 2,
         "right_units": 2,
-        "shared": 1,
-        "precision": 0.5,
-        "recall": 0.5,
-        "f1": 0.5,
-        "kind_mismatches": 0
+        "shared": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -2203,50 +2189,6 @@
         ]
       },
       {
-        "unit": "AR 214",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 214a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AN I",
         "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
@@ -2361,9 +2303,9 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 214"
-    ]
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -2417,6 +2359,20 @@
       "repaired_on": "2026-09-05",
       "addressed": 19,
       "repaired": 17,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 19,
+      "repaired": 2,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
