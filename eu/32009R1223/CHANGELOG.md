@@ -972,7 +972,7 @@ Two new entries, 33 and 34, were added for Bis-(Diethylaminohydroxybenzoyl Benzo
 
 - **Act** `eu:32009R1223` · **In force** 2022-10-06 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 2 substantive · 0 date-only · 1 with no text · **2 disputed**
-- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
+- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 47 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20220731` · `v2` = `02009R1223-20221006`
 
@@ -994,9 +994,9 @@ Two new entries, 33 and 34, were added for Bis-(Diethylaminohydroxybenzoyl Benzo
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 51
 
-Also missing from the earlier list, entry 51's chemical name for the substance changed from Sodium hydroxymethylamino acetate to Sodium N-(hydroxymethyl)glycinate. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_V)
+In entry 51, the chemical name for the substance is changed from "Sodium hydroxymethylamino acetate" to "Sodium N-(hydroxymethyl)glycinate". [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_V)
 
-The condition of use for that entry changed from a prohibition applying when the maximum theoretical concentration of releasable formaldehyde is 0,1% w/w or greater, to a prohibition applying unless it can be shown that concentration is below 0,1% w/w. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_V)
+The condition wording for entry 51 is also reworded, replacing the restriction on use where the maximum theoretical concentration of releasable formaldehyde is 0,1% w/w or more with a condition requiring that it be shown that the concentration is below 0,1% w/w. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_V)
 
 *before* (`02009R1223-20220731`)
 
@@ -1010,11 +1010,12 @@ The condition of use for that entry changed from a prohibition applying when the
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 15142 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 14415 characters omitted…]
 
 *after* (`02009R1223-20221006`)
 
@@ -1028,11 +1029,12 @@ The condition of use for that entry changed from a prohibition applying when the
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 15167 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 14440 characters omitted…]
 
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
@@ -1042,9 +1044,9 @@ The condition of use for that entry changed from a prohibition applying when the
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 10
 
-Comparing the two texts, the only visible difference is the removal of a stray letter "s" that appeared on its own line after entry 10 (Octocrylene) in the earlier version, which is absent in the later version. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_VI)
+The only discernible difference between the two versions is the removal of a stray lowercase 's' character that appeared on its own line after the entry for Octocrylene (entry 10) in the before text. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_VI)
 
-All other wording, entries, substance identifications, concentration limits and conditions of use in the list remain identical between the two versions. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_VI)
+All substance entries, concentration limits, and conditions of use in the list otherwise remain textually identical between the two versions. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_VI)
 
 *before* (`02009R1223-20220731`)
 
@@ -1060,7 +1062,7 @@ All other wording, entries, substance identifications, concentration limits and 
 > Reference number Substance identification Conditions Wording of conditions of use and warnings
 > Chemical name/INN/XAN Name of Common Ingredients Glossary CAS number EC number Product type, body parts Maximum concentration in ready for use preparation Other
 > a b c d e f g h i
-> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 8072 characters omitted…]
+> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 8000 characters omitted…]
 
 *after* (`02009R1223-20221006`)
 
@@ -1076,7 +1078,7 @@ All other wording, entries, substance identifications, concentration limits and 
 > Reference number Substance identification Conditions Wording of conditions of use and warnings
 > Chemical name/INN/XAN Name of Common Ingredients Glossary CAS number EC number Product type, body parts Maximum concentration in ready for use preparation Other
 > a b c d e f g h i
-> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 8070 characters omitted…]
+> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 7998 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20221006 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20220731 -->
