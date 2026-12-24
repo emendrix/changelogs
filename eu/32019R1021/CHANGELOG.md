@@ -863,7 +863,7 @@ The waste code table adds new entries for fly ash from peat and untreated wood (
 
 Table entries: 0 added, 1 amended, 0 removed: "Hexachlorobenzene"
 
-The Hexachlorobenzene entry, which previously showed a dash with no specific exemption or specification, now includes a specification stating that Article 4(1), point (b), applies to concentrations of hexachlorobenzene equal to or below 10 mg/kg (0,001 % by weight) where it is present in substances, mixtures or articles. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210315#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20221213#anx_I)
+In the entry for Hexachlorobenzene, the specific exemption column changes from a dash, meaning no specific exemption, to a statement that Article 4(1), point (b), applies to concentrations of hexachlorobenzene at or below 10 mg/kg (0.001% by weight) where it is present in substances, mixtures or articles. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210315#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20221213#anx_I)
 
 *before* (`02019R1021-20210315`)
 
@@ -876,7 +876,7 @@ The Hexachlorobenzene entry, which previously showed a dash with no specific exe
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22363 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21763 characters omitted…]
 
 *after* (`02019R1021-20221213`)
 
@@ -889,7 +889,7 @@ The Hexachlorobenzene entry, which previously showed a dash with no specific exe
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22573 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21973 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20221213 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20210315 -->
