@@ -1110,17 +1110,17 @@ Part 2, covering mercury-related chemicals and articles, remains unchanged betwe
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — LIST OF CHEMICALS** · applies from: unchanged
 
 *within* `AN I` · *amended by* `32015R2229`
 
-Table entries: 17 added, 0 amended, 0 removed: "1,1,1,2-Tetrachloroethane", "1,1,2,2-Tetrachloroethane", "1,1,2-Trichloroethane", "1,1-Dichloroethene", "Dibutyltin compounds", "Dioctyltin compounds", "Fenbutatin oxide", "Lead compounds", "Pentachloroethane", "Trichlorobenzene" and 7 more
+Table entries: 17 added, 0 amended, 1 removed: "1,1,1,2-Tetrachloroethane", "1,1,2,2-Tetrachloroethane", "1,1,2-Trichloroethane", "1,1-Dichloroethene", "Dibutyltin compounds", "Dioctyltin compounds", "Endosulfan", "Fenbutatin oxide", "Lead compounds", "Pentachloroethane" and 8 more
 
-The Part 1 list of chemicals subject to export notification now includes additional entries such as 1,1-Dichloroethene, 1,1,2-Trichloroethane, 1,1,1,2-Tetrachloroethane, 1,1,2,2-Tetrachloroethane, Dibutyltin compounds, Dioctyltin compounds, Fenbutatin oxide, Lead compounds, Pentachloroethane, and Trichlorobenzene, none of which appeared in the earlier version. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I)
+Part 1 of the list of chemicals subject to export notification adds new entries including 1,1-Dichloroethene, 1,1,2-Trichloroethane, 1,1,1,2-Tetrachloroethane, 1,1,2,2-Tetrachloroethane, Dibutyltin compounds, Dioctyltin compounds, Fenbutatin oxide, Lead compounds, Pentachloroethane and Trichlorobenzene, and adds a note that an 'ex' before a code implies other chemicals may also fall under that subheading. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I)
 
-A new explanatory note stating that an ex before a code implies that chemicals other than those referred to in the column Chemical may also fall under that subheading has been added before the tables in Part 1, Part 2 and Part 3. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I)
+Part 2 of the list of chemicals qualifying for PIC notification adds a Fenbutatin oxide entry and the same explanatory note about the 'ex' prefix before a CN code. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I)
 
-The Part 3 list of chemicals subject to the PIC procedure now also includes entries for commercial octabromodiphenyl ether and commercial pentabromodiphenyl ether, including their listed sub-compounds, which were absent from the earlier version. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I)
+Part 3 of the list of chemicals subject to the PIC procedure adds entries for commercial octabromodiphenyl ether and commercial pentabromodiphenyl ether, each with their constituent compounds, and adds the same 'ex' prefix explanatory note, none of which appear in the earlier version. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20141201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I)
 
 *before* (`02012R0649-20141201`)
 
@@ -1136,7 +1136,7 @@ The Part 3 list of chemicals subject to the PIC procedure now also includes entr
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
 > This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 23801 characters omitted…]
+> Except motor fuels subject to […truncated by emendrix: 23754 characters omitted…]
 
 *after* (`02012R0649-20160201`)
 
@@ -1152,7 +1152,7 @@ The Part 3 list of chemicals subject to the PIC procedure now also includes entr
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
 > This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 25596 characters omitted…]
+> Except motor fuels subject to […truncated by emendrix: 25503 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02012R0649-20160201 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02012R0649-20141201 -->
