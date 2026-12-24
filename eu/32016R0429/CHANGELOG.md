@@ -124,9 +124,9 @@ Several diseases present in the earlier list, such as swine vesicular disease, T
 ### `02016R0429-20160331` → `02016R0429-20191214`
 
 - **Act** `eu:32016R0429` · **In force** 2019-12-14 · **Detected** 2026-09-04
-- **Touched** 5 provisions — 4 substantive · 0 date-only · 1 with no text · **5 disputed**
-- **Diff** 1 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 284 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Diff** 0 inserted · 4 modified · 1 deleted · 0 renumbered · 0 deferred · 283 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02016R0429-20160331` · `v2` = `02016R0429-20191214`
 
 ---
@@ -273,15 +273,21 @@ In paragraph 2, the reference to official control under Article 3 of Directive 9
 > (d) they are accompanied by an animal health certificate and by declarations and other documents where required by Article 237(1) or by rules adopted pursuant to Article 237(4);
 > 2. The operators responsible for the consignment in question shall present consignments of animals, germinal products and products of animal origin from third countries or terr […truncated by emendrix: 103 characters omitted…]
 
-**INSERTED · Art. 281** · applies from: unknown
+**DELETED · Art. 281 — Relation with acts concerning official controls** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R0625`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 281, which stated that this Regulation would prevail over Regulation (EC) No 882/2004 and several listed Council Directives and a Decision in the event of any conflict between their provisions, no longer appears in the later version of the text. [Art. 281, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_281)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02016R0429-20160331`)
+
+> Article 281
+> Relation with acts concerning official controls
+> In the event of any conflict between the provisions of this Regulation and the provisions of Regulation (EC) No 882/2004, Council Directives 89/608/EEC
+> Council Directive 89/608/EEC of 21 November 1989 on mutual assistance between the administrative authorities of the Member States and cooperation between the latter and the Commission to ensure the correct application of legislation on veterinary and zootechnical matters (OJ L 351, 2.12.1989, p. 34)., 89/662/EEC, 90/425/EEC, 91/496/EEC, 96/93/EC
+> Council Directive 96/93/EC of 17 December 1996 on the certification of animals and animal products (OJ L 13, 16.1.1997, p. 28). and 97/78/EC and Decision 92/438/EEC, the provisions of this Regulation shall prevail.
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02016R0429-20191214 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02016R0429-20160331 -->
