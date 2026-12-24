@@ -880,7 +880,7 @@ This point did not appear in the earlier version of that list, which moved direc
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — Product Function Categories (PFCs) of EU fertilising products** · applies from: unchanged
 
 *within* `AN I` · *amended by* `32022R1519`
 
@@ -976,15 +976,15 @@ Both texts are cut off before the end of PFC 6(B), so any further differences be
 > 1. This Part sets out the requirements related to the PFCs to which EU fertilising products belong by virtue of their claimed function.
 > 2. The requirements l […truncated by emendrix: 41396 characters omitted…]
 
-**MODIFIED · Annex II — ANNEX II** · applies from: unchanged
+**MODIFIED · Annex II — Component Material Categories (CMCs)** · applies from: unchanged
 
 *within* `AN II`, `AN II PO 2`, `AN II PO 2 PTA (a)`, `AN II PO 4`, `AN II PO 4 PTA (a)`, `AN II PO 4 PTA (a) PTI (i)`, `AN II PO 4 PTA (a) PTI (ii)`, `AN II PO 4 PTA (b)`, `AN II PO 4 PTA (c)`, `AN II PTA (d) PTI (i)`, `AN II PTI (i)`, `AN II PO 3a`, `AN II PO 3b`, `AN II PO 3c`, `AN II PO 3d`, `AN II PO 6`, `AN II PO 13`, `AN II PO 13 PTA (a)`, `AN II PO 13 PTA (b)` · *amended by* `32022R1519`
 
-The registration requirement in CMC 1 point 2 now excludes polymers, adds a reference to point 10 (only for magnesia) among the Annex V exemptions, and several CMCs (3, 4, 5, 6 and 11) that previously repeated the full REACH registration wording now simply cross-refer to that point 2 requirement in CMC 1. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
+CMC 1 point 2 now excludes polymers from the registration requirement under Regulation (EC) No 1907/2006 and adds point 10 (only for magnesia) of Annex V to the list of exemption references, whereas the earlier text applied the registration requirement to all substances and only referenced points 6 to 9 of Annex V. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
 
-CMC 1 point 4 renames the substances as nitrification, denitrification and urease "inhibiting compounds" rather than "inhibitors," adds wording tying the oxidation, nitrous oxide formation and hydrolysis to the nitrogen contained in the EU fertilising product itself, and adds new sentences requiring the inhibiting compound to be present within a concentration range that ensures the stated reduction. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
+Throughout CMC 1 point 4 and CMCs 3, 4, 5, 6 and 11, the substances formerly called nitrification, denitrification and urease inhibitors are now termed nitrification, denitrification and urease inhibiting compounds, and the additive and by-product registration conditions in those CMCs are replaced by cross-references to the requirement in point 2 of CMC 1 rather than repeating the Annexes VI-VIII and chemical safety report wording. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
 
-CMC 4 and CMC 5 add new points 3a, 3b, 3c and 3d covering mechanically separated fractions, nutrient-recovery treatment and water-removal processing of digestate, together with an additive rule, and the subsequent stability, contamination and impurity criteria in point 4 (and point 5/6 in CMC 5) are extended to cover the digestate or the fraction referred to in those new points, while CMC 12 gains new points 4, 5 and 6 on derivates from precipitated phosphate salts and on precipitation from Category 2 or 3 materials before the text is cut off. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
+CMC 4 and CMC 5 add new points 3a, 3b, 3c and 3d covering fractions obtained by mechanical separation of digestate, digestate or fractions with ammonium or phosphate removed, digestate or fractions with water removed, and additives used in that post-processing, and the subsequent stability, PAH16 and impurity criteria in those CMCs are reworded to refer to "the digestate or a fraction referred to in points 3a, 3b and 3c" instead of "both the solid and the liquid part of the digestate"; CMC 12 adds a new point 6 allowing precipitated phosphate salts from Category 2 or 3 materials subject to end-point and other conditions, and the text is truncated before the full extent of this new point can be seen. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
 
 *before* (`02019R1009-20220716`)
 
@@ -1014,7 +1014,7 @@ CMC 4 and CMC 5 add new points 3a, 3b, 3c and 3d covering mechanically separated
 > This Part defines the component materials of which EU fertilising products shall solely consist.
 > CMC 1: VIRGIN MATERIAL SUBSTANCES AND MIXTURES
 > 1. An EU fertilising product may contain substances and mixtures, except
-> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 69522 characters omitted…]
+> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 69050 characters omitted…]
 
 *after* (`02019R1009-20221003`)
 
@@ -1044,17 +1044,17 @@ CMC 4 and CMC 5 add new points 3a, 3b, 3c and 3d covering mechanically separated
 > This Part defines the component materials of which EU fertilising products shall solely consist.
 > CMC 1: VIRGIN MATERIAL SUBSTANCES AND MIXTURES
 > 1. An EU fertilising product may contain substances and mixtures, except
-> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 67008 characters omitted…]
+> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 66450 characters omitted…]
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — Labelling requirements** · applies from: unchanged
 
 *within* `AN III`, `AN III PTA (b)`, `AN III PTA (c)`, `AN III PTA (d)`, `AN III PTI (ii)` · *amended by* `32022R1519`
 
-The PFC 1 rules on inhibitors now refer to 'inhibiting compounds' rather than to 'inhibitors' when describing the nitrification, denitrification and urease content to be expressed, both in the general labelling text and in the corresponding tolerance table. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III) [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III)
+References to 'inhibitors' in the PFC 1 fertiliser rules, including the mineral fertiliser conditions and the PART III tolerance table, were replaced with references to 'inhibiting compounds'. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
 
-The PFC 5 (Inhibitor) section is expanded from a single sentence on declaring ingredients into three numbered points, adding a requirement to declare the content of the inhibiting compound(s) and detailed use-instruction requirements about compatible fertiliser types and minimum/maximum recommended mixing concentrations for nitrification, denitrification and urease inhibitors. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
+The PFC 5 (Inhibitor) labelling section was expanded from a single sentence on declaring ingredients into three numbered points, adding a requirement to declare the content of inhibiting compounds and to include use-instruction information on compatible fertiliser types and minimum/maximum recommended mixing concentrations for nitrification, denitrification and urease inhibitors. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
 
-The PFC 7 (Fertilising Product Blend) section adds a new sentence stating that where a blend contains one or more inhibitors belonging to PFC 5, the use instructions referred to in point 3 of PFC 5 in Part II of the Annex shall not be added. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
+A new sentence was added to the PFC 7 (Fertilising Product Blend) section stating that where the blend contains one or more inhibitors belonging to PFC 5, the use instructions referred to in point 3 of PFC 5 in Part II of the Annex shall not be added. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
 
 *before* (`02019R1009-20220716`)
 
@@ -1071,7 +1071,7 @@ The PFC 7 (Fertilising Product Blend) section adds a new sentence stating that w
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (g) any relevant information on measures recommended to manage risks to human, animal or plant health, to safety or to the environment; and
-> (h) a list of all ingredients ab […truncated by emendrix: 43736 characters omitted…]
+> (h) a list of all ingredients ab […truncated by emendrix: 42484 characters omitted…]
 
 *after* (`02019R1009-20221003`)
 
@@ -1088,17 +1088,17 @@ The PFC 7 (Fertilising Product Blend) section adds a new sentence stating that w
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (g) any relevant information on measures recommended to manage risks to human, animal or plant health, to safety or to the environment; and
-> (h) a list of all ingredients ab […truncated by emendrix: 45296 characters omitted…]
+> (h) a list of all ingredients ab […truncated by emendrix: 44044 characters omitted…]
 
-**MODIFIED · Annex IV — ANNEX IV** · applies from: unchanged
+**MODIFIED · Annex IV — Conformity assessment procedures** · applies from: unchanged
 
 *within* `AN IV SCT 1 PTA (a)`, `AN IV SCT 3 PTA (a)` · *amended by* `32022R1519`
 
-In section 1(a), the exclusion for virgin material substances or mixtures is rephrased from listing 'a nitrification inhibitor, a denitrification inhibitor or a urease inhibitor' to referring instead to 'a nitrification, a denitrification or a urease inhibiting compound'. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV)
+In section 1.1(a), the exception for a nitrification inhibitor, a denitrification inhibitor or a urease inhibitor was reworded to refer instead to a nitrification, a denitrification or a urease inhibiting compound. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV)
 
-Correspondingly, in section 3(a), the component material description changes from 'nitrification inhibitor, denitrification inhibitor or urease inhibitor' to 'nitrification, denitrification or urease inhibiting compound'. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV)
+Correspondingly, in section 3.1(a), the listed component material changed from a nitrification inhibitor, denitrification inhibitor or urease inhibitor to a nitrification, denitrification or urease inhibiting compound. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV)
 
-The remainder of the compared text, including the visible portion of Module B point 2.2(i), is otherwise unchanged, and the after text is truncated at the same point as the before text, so no further difference can be confirmed beyond what is shown. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV)
+The remainder of the shown text in both versions is identical, and the supplied excerpts are truncated before the end of Module B's technical documentation list, so no further differences can be described from what was given. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV)
 
 *before* (`02019R1009-20220716`)
 
@@ -1112,12 +1112,12 @@ The remainder of the compared text, including the visible portion of Module B po
 > (a) virgin material substances or mixtures as specified in CMC 1 in Part II of Annex II, except a nitrification inhibitor, a denitrification inhibitor or a urease inhibitor,
 > (b) fresh crop digestates as specified in CMC 4 in Part II of Annex II,
 > (c) food industry by-products as specified in CMC 6 in Part II of Annex II,
-> (d) micro-organisms as specified in CMC 7 in Part II of Annex II,
 > (e) nutrient polymers as specified in CMC 8 in Part II of Annex II,
 > (f) by-products within the meaning of Directive 2008/98/EC as specified in CMC 11 in Part II of Annex II.
 > 1.2. Module A may also be used for a fertilising product blend as specified in PFC 7.
 > 1.3. By derogation from points 1.1 and 1.2, Module A must not be used for:
-> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from […truncated by emendrix: 69727 characters omitted…]
+> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fertilising product belonging to PFC 1(C)(I)(a)(i-ii)(A),
+> ( […truncated by emendrix: 69661 characters omitted…]
 
 *after* (`02019R1009-20221003`)
 
@@ -1131,12 +1131,12 @@ The remainder of the compared text, including the visible portion of Module B po
 > (a) virgin material substances or mixtures as specified in CMC 1 in Part II of Annex II, except a nitrification, a denitrification or a urease inhibiting compound,
 > (b) fresh crop digestates as specified in CMC 4 in Part II of Annex II,
 > (c) food industry by-products as specified in CMC 6 in Part II of Annex II,
-> (d) micro-organisms as specified in CMC 7 in Part II of Annex II,
 > (e) nutrient polymers as specified in CMC 8 in Part II of Annex II,
 > (f) by-products within the meaning of Directive 2008/98/EC as specified in CMC 11 in Part II of Annex II.
 > 1.2. Module A may also be used for a fertilising product blend as specified in PFC 7.
 > 1.3. By derogation from points 1.1 and 1.2, Module A must not be used for:
-> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fer […truncated by emendrix: 69707 characters omitted…]
+> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fertilising product belonging to PFC 1(C)(I)(a)(i-ii)(A),
+> (b) an inhi […truncated by emendrix: 69641 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1009-20221003 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1009-20220716 -->
