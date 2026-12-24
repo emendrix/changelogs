@@ -7264,22 +7264,52 @@ The text shown is truncated at the same point in both versions, so further diffe
 ### `02008R1272-20101201` → `02008R1272-20110419`
 
 - **Act** `eu:32008R1272` · **In force** 2011-04-19 · **Detected** 2026-08-13
-- **Touched** 9 provisions — 8 substantive · 0 date-only · 1 with no text · **8 disputed**
-- **Diff** 0 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 61 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 9 provisions — 9 substantive · 0 date-only · 0 with no text · **7 disputed**
+- **Diff** 0 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 60 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20101201` · `v2` = `02008R1272-20110419`
 
 ---
 
-**MODIFIED · Art. 25** · applies from: unknown
+**MODIFIED · Art. 25 — Supplemental information on the label** · applies from: unchanged
 
-*amended by* `32011R0286`
+*within* `AR 25 PA 5` · *amended by* `32011R0286`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 5, which had addressed substances or mixtures classified under Part 5 of Annex I and set out rules on omitting the hazard pictogram and placing signal words, hazard statements and precautionary statements in the supplemental information section, has been removed entirely. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#art_25)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining paragraphs 1 through 4 and paragraph 6 are unchanged in wording. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#art_25)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02008R1272-20101201`)
+
+> Article 25
+> Supplemental information on the label
+> 1.
+> Statements shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous has the physical properties or health properties referred to in sections 1.1 and 1.2 of Annex II.
+> The statements shall be worded in accordance with sections 1.1 and 1.2 of Annex II and Part 2 of Annex III.
+> Where a substance is included in Part 3 of Annex VI, any supplemental hazard statements given therein for the substance shall be included in the supplemental information on the label.
+> 2.
+> A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
+> The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
+> 3.
+> The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
+> 4.
+> Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 853 characters omitted…]
+
+*after* (`02008R1272-20110419`)
+
+> Article 25
+> Supplemental information on the label
+> 1.
+> Statements shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous has the physical properties or health properties referred to in sections 1.1 and 1.2 of Annex II.
+> The statements shall be worded in accordance with sections 1.1 and 1.2 of Annex II and Part 2 of Annex III.
+> Where a substance is included in Part 3 of Annex VI, any supplemental hazard statements given therein for the substance shall be included in the supplemental information on the label.
+> 2.
+> A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
+> The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
+> 3.
+> The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
+> 4.
+> Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 568 characters omitted…]
 
 **MODIFIED · Art. 26 — Principles of precedence for hazard pictograms** · applies from: unchanged
 
@@ -7335,11 +7365,11 @@ The remainder of Article 26, including point (1)(1)(a) through (c) and paragraph
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-Several bridging-principle sub-sections (dilution, batching, concentration of highly hazardous mixtures, interpolation and substantially similar mixtures) were reworded to distinguish explicitly between 'tested' and 'untested' mixtures and their components, where the earlier text spoke only of mixtures and ingredients without that tested/untested distinction. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_I)
+Several bridging-principle provisions in section 1.1.3 (dilution, batching, concentration of highly hazardous mixtures, interpolation, and substantially similar mixtures) were reworded to distinguish 'tested' from 'untested' mixtures and components, a distinction not present in the earlier wording. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_I)
 
-Section 1.2.1 on label make-up was restructured: the pictogram shape, colour scheme, minimum pictogram area and label dimensions were reorganised into four numbered points and the dimension table now also sets minimum pictogram sizes, which the earlier three-point version and its dimension table did not include. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_I)
+Section 1.2.1 on dimensions and make-up of label elements was restructured and renumbered, adding a new table column for pictogram dimensions and a minimum pictogram size requirement that did not appear before. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_I)
 
-In the explosives part, the note on screening tests was expanded to add a further test sequence for organic substances with higher decomposition energy, the ANE classification flowchart text and outcome wording were revised, and the soluble-packaging exemption in 1.5.2.2 now also refers to points 1.5.2.1.2(b) and 1.5.2.1.3(b), none of which appeared in the earlier text; the material shown is cut off before the full extent of further differences can be seen. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_I)
+Section 1.5.2.1.3 now also allows omission of the signal word, and section 1.5.2.2(b) now cross-references 1.5.2.1.2(b) and 1.5.2.1.3(b) in addition to 1.5.2.1.1(b); the explosives classification flowcharts and notes in sections 2.1.4.1 through 2.1.4.3 were also revised with additional decision steps and a longer note on decomposition energy testing exceptions, though the text here is truncated before the full extent of later changes can be seen. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_I)
 
 *before* (`02008R1272-20101201`)
 
@@ -7409,7 +7439,7 @@ In the explosives part, the note on screening tests was expanded to add a furthe
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance wi […truncated by emendrix: 302856 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance wi […truncated by emendrix: 302770 characters omitted…]
 
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
@@ -7497,15 +7527,15 @@ Section 3.2.2.1 changes the aerosol exemption wording from referring to extremel
 
 **MODIFIED · Annex III — LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS** · applies from: unchanged
 
-*within* `AN III SCT 1`, `AN III SCT 1 PTA (a)`, `AN III SCT 1 PTA (b)`, `AN III SCT 3` · *amended by* `32011R0286`
+*within* `AN III SCT 1`, `AN III SCT 1 PTA (a)`, `AN III SCT 1 PTA (b)`, `AN III SCT 2`, `AN III SCT 3` · *amended by* `32011R0286`
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-Section 1 now states that hazard statements are applied in accordance with Parts 2, 3, 4 and 5 of Annex I, rather than only Parts 2, 3 and 4. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III) [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III)
+The introductory text of Part 1 now says hazard statements are applied in accordance with Parts 2, 3, 4 and 5 of Annex I, adding a reference to Part 5 that was not present before. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III)
 
-The revised section 1 adds new text allowing suppliers to use combined hazard statements when selecting statements under Articles 21 and 27, sets out precedence principles under Article 27 including new points (a) and (b) on omitting H400 where H410 is assigned and omitting H318 where H314 is assigned, and adds a sentence on using the combined hazard statements in Table 1.2 to indicate route of administration or exposure. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III)
+New wording has been added stating that suppliers may use combined hazard statements provided for in the Annex when selecting hazard statements under Articles 21 and 27, and setting out precedence principles allowing H400 to be omitted where H410 is assigned and H318 to be omitted where H314 is assigned, plus a note that combined hazard statements in Table 1.2 may be used to indicate the route of administration or exposure. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III)
 
-The remainder of the text shown, including the hazard statement tables, is truncated in both versions, so no further comparison can be made beyond what is visible. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III)
+A sentence present in the earlier text noting that the UN codification system for GHS hazard statements was still under discussion and that amendments might be needed has been removed from Table 1.1. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III)
 
 *before* (`02008R1272-20101201`)
 
@@ -7651,11 +7681,7 @@ The remainder of the text shown, including the hazard statement tables, is trunc
 > Hazard statements for physical hazards
 >
 >
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
->
->
 > H200
->
 > Language
 > 2.1 — Explosives, Unstable explosives
 >
@@ -7696,7 +7722,22 @@ The remainder of the text shown, including the hazard statement tables, is trunc
 > Nestabili sprādzienbīstami materiāli.
 >
 > LT
-> Nestabilios sprog […truncated by emendrix: 160326 characters omitted…]
+> Nestabilios sprogios medžiagos.
+>
+> HU
+> Instabil robbanóanyagok.
+>
+> MT
+> Splussivi instabbli.
+>
+> NL
+> Instabiele ontplofbare stof.
+>
+> PL
+> Materiały wybuchowe niestabilne.
+>
+> PT
+> Explosivo […truncated by emendrix: 158923 characters omitted…]
 
 **MODIFIED · Annex IV — LIST OF PRECAUTIONARY STATEMENTS** · applies from: unchanged
 
@@ -7704,11 +7745,11 @@ The remainder of the text shown, including the hazard statement tables, is trunc
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-The hazard-category entries for several codes were expanded to add "1A, 1B" alongside the existing category "1" for respiratory sensitisation and skin sensitisation, affecting statements such as P261, P272, P285, P302 through P313, P321, P332 through P342, P352, P363, P501 and related combination codes. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV)
+Several hazard-category columns were expanded to add the sub-categories 1A and 1B alongside the existing category 1 entries for respiratory and skin sensitisation, affecting statements such as P261, P272, P285, P302, P304, P311, P313, P321, P333, P341, P342, P352, P363, P501 and related combined statements. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV)
 
-The labelling for the aquatic environment hazard class was changed from "chronic aquatic hazard" to "long-term aquatic hazard" in the entries for P273, P391 and P501, and the eye-damage category description under P280 was changed from "Serious eye damage/eye irritation" to "Severe eye damage". [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV)
+The aquatic environment hazard class label was changed from "chronic aquatic hazard" to "long-term aquatic hazard" in the entries for P273, P391 and P501. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV)
 
-A new code, P502, was added to the disposal table with the text "Refer to manufacturer/supplier for information on recovery/recycling" applied to the hazardous-to-the-ozone-layer hazard class, category 1. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV)
+A new entry, P502, was added to the disposal table linking the hazardous-to-the-ozone-layer category 1 to a statement referring to the manufacturer or supplier for recovery or recycling information, whereas that hazard class previously appeared only within the P501 entry; some entries also had blank table rows removed without altering their wording, and "POISON CENTER" was changed to "POISON CENTRE" in P311 and P342 + P311. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV)
 
 *before* (`02008R1272-20101201`)
 
@@ -7881,7 +7922,7 @@ A new code, P502, was added to the disposal table with the text "Refer to manufa
 > Reproductive toxicity (section 3.7)
 > 1A, 1B, 2
 > P210
-> Keep away from heat/sparks/open fl […truncated by emendrix: 224618 characters omitted…]
+> Keep away from heat/sparks/open fl […truncated by emendrix: 224572 characters omitted…]
 
 **MODIFIED · Annex V — HAZARD PICTOGRAMS** · applies from: unchanged
 
@@ -8049,17 +8090,17 @@ A new Part 4, headed additional hazards, is added with an exclamation mark picto
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
-*within* `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.1 SCT 1.1.2.1.1`, `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.3`, `AN VI SCT 3` · *amended by* `32011R0286`
+*within* `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.1 SCT 1.1.2.1.1`, `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.3`, `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.1`, `AN VI SCT 1 SCT 1.1 SCT 1.1.4 SCT 1.1.4.4`, `AN VI SCT 3` · *amended by* `32011R0286`
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-Table entries: 0 added, 81 amended (58 only in spacing, dash forms or accents), 0 removed: Index No 016-011-00-9, Index No 017-002-00-2, Index No 024-003-00-1, Index No 024-005-00-2, Index No 028-002-00-7, Index No 033-002-00-5, Index No 048-001-00-5, Index No 050-005-00-7, Index No 050-006-00-2, Index No 050-007-00-8 and 71 more
+Table entries: 0 added, 1554 amended (57 only in spacing, dash forms or accents), 0 removed: Index No 016-011-00-9, Index No 017-002-00-2, Index No 024-003-00-1, Index No 024-005-00-2, Index No 028-002-00-7, Index No 028-013-00-7, Index No 028-015-00-8, Index No 028-016-00-3, Index No 028-017-00-9, Index No 028-018-00-4 and 1544 more
 
-The Table 1.1 entries for respiratory and skin sensitisation were widened from a single category label to include sub-categories 1A and 1B, and the ozone-layer hazard class code was changed from a bare class label to include category 1. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI)
+The hazard class and category code table changes the sensitisation entries from single codes (Resp. Sens. 1 and Skin Sens. 1) to ranges covering sub-categories (Resp. Sens. 1, 1A, 1B and Skin Sens. 1, 1A, 1B), and the ozone layer code changes from "Ozone" to "Ozone 1". [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI)
 
-Section 1.1.2.3 was expanded to add detailed rules on listing and using M-factors, including how to record separate M-factors for Aquatic Acute 1 and Aquatic Chronic 1 and how a single listed M-factor is to be used by a manufacturer, importer or downstream user, replacing the shorter prior wording on this point. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI)
+The paragraph on specific concentration limits and M-factors is rewritten to add rules for cases where separate M-factors exist for Aquatic Acute 1 and Aquatic Chronic 1, and for cases where a single M-factor applies to both, before covering the case where no M-factor is given, and it now refers to setting and use of M-factors rather than only setting them. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI)
 
-Section 3 no longer states that Table 3.1 and Table 3.2 are listed in separate Volumes IIIa and IIIb, instead simply describing them as lists of harmonised classification and labelling of hazardous substances. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI)
+Notes H (both Table 3.1 and Table 3.2 versions) are removed from the list of notes relating to identification, classification and labelling of substances, and the introductory text to Part 3 no longer refers to the tables being listed in separate Volumes IIIa and IIIb. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI)
 
 *before* (`02008R1272-20101201`)
 
@@ -8081,7 +8122,7 @@ Section 3 no longer states that Table 3.1 and Table 3.2 are listed in separate V
 >
 >
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1968671 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1964683 characters omitted…]
 
 *after* (`02008R1272-20110419`)
 
@@ -8103,7 +8144,7 @@ Section 3 no longer states that Table 3.1 and Table 3.2 are listed in separate V
 >
 >
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1968927 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1961776 characters omitted…]
 
 **MODIFIED · Annex VII — Translation table from classification under Directive 67/548/EEC to classification under this Regulation** · applies from: unchanged
 
