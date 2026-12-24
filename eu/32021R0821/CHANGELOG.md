@@ -247,21 +247,26 @@ The text is truncated beyond this point, so any further differences in the remai
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+**MODIFIED · Annex I — LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN I`, `AN I PO 4`, `AN I PTA (k)` · *dates* +2008-07-06 · *amended by* `32023R0996`
 
-General Note 4 on chemicals now says the list applies to chemicals of the same structural formula including hydrates, isotopically-labelled forms, or all possible stereoisomers, whereas the earlier text referred only to hydrates. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
+In the general note on chemicals listed by name and CAS number, the parenthetical example of chemical forms covered regardless of name or CAS number was expanded from just hydrates to also include isotopically-labelled forms and all possible stereoisomers. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
 
-The category reference for the defined term "Missiles" now includes category 2 in addition to the categories already listed. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
+The category heading for Category 2 had a space inserted before the dash, changing "Category 2" from "Part IV- Category 2" to "Part IV - Category 2". [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
 
-A minor formatting change also appears in the Contents list, where the spacing around a hyphen in the Category 2 entry differs between the two versions, and the notation for a negative exponent in the "Bias" (accelerometer) definition is rendered with a different minus-sign character. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
+The definition of "Missiles" was changed by adding category reference 2 to its list of category numbers, and the text was truncated before any further differences could be observed. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
 
 *before* (`02021R0821-20230112`)
 
 > ANNEX I
 > LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION
-> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Grouphttps://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)http://mtcr.info/, the Nuclear Suppliers Group (NSG)http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangementhttp://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)https://www.opcw.org/chemical-weapons-convention.
+> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Group
+> https://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)
+> http://mtcr.info/, the Nuclear Suppliers Group (NSG)
+> http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangement
+> http://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)
+> https://www.opcw.org/chemical-weapons-convention.
 > CONTENTS
 > Part I General Notes, Acronyms and Abbreviations, and Definitions
 > Part II - Category 0 Nuclear materials, facilities and equipment
@@ -278,13 +283,18 @@ A minor formatting change also appears in the Contents list, where the spacing a
 > General Notes, Acronyms and Abbreviations, and Definitions
 > GENERAL NOTES TO ANNEX I
 > 1. For control of goods which are designed or modified for military use, see the relevant list(s) of controls on military goods maintained by individual EU Member States. References in this Annex that state "SEE ALSO MILITARY GOODS CONTROLS" refer to the same lists.
-> 2. The object of the controls contained in this Annex should not be defeated by the export […truncated by emendrix: 576414 characters omitted…]
+> 2. The object of the controls contained in this Annex should not be defeated by the ex […truncated by emendrix: 576427 characters omitted…]
 
 *after* (`02021R0821-20230526`)
 
 > ANNEX I
 > LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION
-> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Grouphttps://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)http://mtcr.info/, the Nuclear Suppliers Group (NSG)http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangementhttp://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)https://www.opcw.org/chemical-weapons-convention.
+> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Group
+> https://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)
+> http://mtcr.info/, the Nuclear Suppliers Group (NSG)
+> http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangement
+> http://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)
+> https://www.opcw.org/chemical-weapons-convention.
 > CONTENTS
 > Part I General Notes, Acronyms and Abbreviations, and Definitions
 > Part II - Category 0 Nuclear materials, facilities and equipment
@@ -301,7 +311,7 @@ A minor formatting change also appears in the Contents list, where the spacing a
 > General Notes, Acronyms and Abbreviations, and Definitions
 > GENERAL NOTES TO ANNEX I
 > 1. For control of goods which are designed or modified for military use, see the relevant list(s) of controls on military goods maintained by individual EU Member States. References in this Annex that state "SEE ALSO MILITARY GOODS CONTROLS" refer to the same lists.
-> 2. The object of the controls contained in this Annex should not be defeated by the export […truncated by emendrix: 576464 characters omitted…]
+> 2. The object of the controls contained in this Annex should not be defeated by the e […truncated by emendrix: 576477 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02021R0821-20230526 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02021R0821-20230112 -->
