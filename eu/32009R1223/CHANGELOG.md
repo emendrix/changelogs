@@ -3656,11 +3656,11 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1379
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 2a
 
-Entry 2a for thioglycolic acid and its salts was rewritten to split the product category into four sub-items (a) hair waving or straightening products with general and professional use concentrations, (b) depilatories, (c) other hair rinse-off products, and (d) products intended for eyelash waving, whereas the earlier version organised the same substance under three sub-items (a) hair products, (b) depilatories, and (c) hair rinse-off products without a separate eyelash-waving category. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150810#anx_III)
+Entry 2a for thioglycolic acid and its salts was restructured, expanding the product categories from hair products, depilatories and hair rinse-off products into hair waving or straightening products, depilatories, other hair rinse-off products, and a newly added category for products intended for eyelash waving. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150810#anx_III)
 
-The conditions-of-use and warnings text accompanying entry 2a was also reworded, adding a reference to sub-item (d) and changing the wording around avoiding eye contact, rinsing eyes, and the labelling instructions distinguishing general use from professional use. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150810#anx_III)
+The conditions-of-use and warning text for entry 2a was also rewritten, adding a warning about rinsing eyes immediately if the product contacts them and reorganising which lettered sub-items the warnings and labelling obligations apply to. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150810#anx_III)
 
-The remainder of the visible Annex III text, including entries 2b through 67 and the introductory notes, is unchanged between the two versions, and both texts are truncated before the entry could be compared further. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150810#anx_III)
+The remainder of Annex III shown in the two texts is unchanged, and the texts are truncated before the full extent of the entry can be compared further. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150810#anx_III)
 
 *before* (`02009R1223-20150716`)
 
@@ -3669,7 +3669,6 @@ The remainder of the visible Annex III text, including entries 2b through 67 and
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -3680,7 +3679,10 @@ The remainder of the visible Annex III text, including entries 2b through 67 and
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 136200 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 135963 characters omitted…]
 
 *after* (`02009R1223-20150810`)
 
@@ -3689,7 +3691,6 @@ The remainder of the visible Annex III text, including entries 2b through 67 and
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -3700,7 +3701,10 @@ The remainder of the visible Annex III text, including entries 2b through 67 and
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 136432 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 136195 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20150810 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20150716 -->
