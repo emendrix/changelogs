@@ -3547,7 +3547,7 @@ The visible text is truncated before the end of Table 3, so further differences 
 
 *within* `AN VI SCT 3` · *amended by* `32020R1182`
 
-Table entries: 37 added, 21 amended, 0 removed: Index No 007-004-00-1, Index No 007-030-00-3, Index No 014-018-00-1, Index No 014-048-00-5, Index No 014-049-00-0, Index No 014-050-00-6, Index No 015-134-00-5, Index No 015-181-00-1, Index No 016-098-00-3, Index No 029-024-00-X and 48 more
+Table entries: 37 added, 21 amended, 2 removed: Index No 007-004-00-1, Index No 007-030-00-3, Index No 014-018-00-1, Index No 014-048-00-5, Index No 014-049-00-0, Index No 014-050-00-6, Index No 015-134-00-5, Index No 015-181-00-1, Index No 016-098-00-3, Index No 029-024-00-X and 50 more
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
@@ -3562,7 +3562,7 @@ Table entries: 37 added, 21 amended, 0 removed: Index No 007-004-00-1, Index No 
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2006697 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1076940 characters omitted…]
 
 *after* (`02008R1272-20220301`)
 
@@ -3575,7 +3575,7 @@ Table entries: 37 added, 21 amended, 0 removed: Index No 007-004-00-1, Index No 
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2017101 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1087132 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20220301 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20211001 -->
