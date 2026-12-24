@@ -528,22 +528,51 @@ It also directs ESMA to publish the submitted individual credit ratings on a web
 ### `02009R1060-20130620` → `02009R1060-20140523`
 
 - **Act** `eu:32009R1060` · **In force** 2014-05-23 · **Detected** 2026-08-13
-- **Touched** 1 provisions — 0 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 73 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 69 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20130620` · `v2` = `02009R1060-20140523`
 
 ---
 
-**MODIFIED · Art. 2** · applies from: unknown
+**MODIFIED · Art. 2 — Scope** · applies from: unchanged
 
-*amended by* `32014L0051`
+*within* `AR 2 PA 3` · *amended by* `32014L0051`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 3, which required a credit rating agency to apply for registration under this Regulation as a condition for being recognised as an External Credit Assessment Institution unless it only issued the credit ratings referred to in paragraph 2, has been removed. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20140523#art_2)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02009R1060-20130620`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 2
+> Scope
+> 1. This Regulation applies to credit ratings issued by credit rating agencies registered in the Union and which are disclosed publicly or distributed by subscription.
+> 2. This Regulation does not apply to:
+> (a) private credit ratings produced pursuant to an individual order and provided exclusively to the person who placed the order and which are not intended for public disclosure or distribution by subscription;
+> (b) credit scores, credit scoring systems or similar assessments related to obligations arising from consumer, commercial or industrial relationships;
+> (c) credit ratings produced by export credit agencies in accordance with point 1.3 of Part 1 of Annex VI to Directive 2006/48/EC; or
+> (d) credit ratings produced by the central banks and which:
+> (i) are not paid for by the rated entity;
+> (ii) are not disclosed to the public;
+> (iii) are issued in accordance with the principles, standards and procedures which ensure the adequate integrity and independence of credit rating activities as provided for by this Regulation; and
+> (iv) do not relate to financial instruments issued by the respective central banks’ Member States.
+> 3. A credit rating agency shall apply for registration under this Regulation as a condition for being recognised as an External Credit Assessment Institution (ECAI) in accordance with Part 2 of Annex VI to Directive 2006/48/EC, unless it only issues the credit ratings referred to in paragraph 2.
+> 4. In order to ensure the uniform application of pa […truncated by emendrix: 511 characters omitted…]
+
+*after* (`02009R1060-20140523`)
+
+> Article 2
+> Scope
+> 1. This Regulation applies to credit ratings issued by credit rating agencies registered in the Union and which are disclosed publicly or distributed by subscription.
+> 2. This Regulation does not apply to:
+> (a) private credit ratings produced pursuant to an individual order and provided exclusively to the person who placed the order and which are not intended for public disclosure or distribution by subscription;
+> (b) credit scores, credit scoring systems or similar assessments related to obligations arising from consumer, commercial or industrial relationships;
+> (c) credit ratings produced by export credit agencies in accordance with point 1.3 of Part 1 of Annex VI to Directive 2006/48/EC; or
+> (d) credit ratings produced by the central banks and which:
+> (i) are not paid for by the rated entity;
+> (ii) are not disclosed to the public;
+> (iii) are issued in accordance with the principles, standards and procedures which ensure the adequate integrity and independence of credit rating activities as provided for by this Regulation; and
+> (iv) do not relate to financial instruments issued by the respective central banks’ Member States.
+> 4. In order to ensure the uniform application of paragraph 2(d), the Commission may, upon submission of a request by a Member State, in accordance with the regulatory procedure referred to in Article 38(3) and in accordance with paragraph 2(d) of this Article, adopt a decision stating that a central bank falls within the scope of that point and t […truncated by emendrix: 214 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1060-20140523 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1060-20130620 -->
