@@ -21907,7 +21907,7 @@ The paragraphs describing the Commission's reporting duty by 31 December 2015 an
 ### `02013R0575-20191225` → `02013R0575-20200627`
 
 - **Act** `eu:32013R0575` · **In force** 2020-06-27 · **Detected** 2026-08-13
-- **Touched** 16 provisions — 16 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 16 provisions — 16 substantive · 0 date-only · 0 with no text · **4 disputed**
 - **Diff** 5 inserted · 10 modified · 1 deleted · 0 renumbered · 0 deferred · 621 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20191225` · `v2` = `02013R0575-20200627`
@@ -22091,8 +22091,6 @@ The reference to a 0% risk weight being assigned under Article 495(2) has been r
 **DELETED · Art. 467 — Unrealised losses measured at fair value** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32020R0873`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
 Article 467, which set out a phased derogation from Article 35 allowing institutions to include only a percentage of unrealised losses on fair-valued assets or liabilities in Common Equity Tier 1 calculations between 1 January 2014 and 31 December 2017, along with the applicable percentage ranges and the related treatment for certain central government exposures, no longer appears in the text. [Art. 467, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_467)
 
