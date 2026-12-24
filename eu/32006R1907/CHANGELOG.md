@@ -5376,7 +5376,7 @@ The portions of Appendix 1, Appendix 2 and Appendix 4 that are flagged as differ
 ### `02006R1907-20081012` → `02006R1907-20090120`
 
 - **Act** `eu:32006R1907` · **In force** 2009-01-20 · **Detected** 2026-08-13
-- **Touched** 45 provisions — 45 substantive · 0 date-only · 0 with no text · **37 disputed**
+- **Touched** 45 provisions — 45 substantive · 0 date-only · 0 with no text · **32 disputed**
 - **Diff** 0 inserted · 40 modified · 5 deleted · 0 renumbered · 0 deferred · 113 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20081012` · `v2` = `02006R1907-20090120`
@@ -6339,7 +6339,7 @@ The only change is the replacement of the word "preparations" with "mixtures" wh
 
 **DELETED · Art. 112 — Scope** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32008R1272`
 
 Article 112, which set out the scope of this Title as covering substances subject to registration and certain substances meeting dangerous-classification criteria under Directive 67/548/EEC placed on the market alone or in a preparation above specified concentration limits, no longer appears in the later version. [Art. 112, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_112)
 
@@ -6353,7 +6353,7 @@ Article 112, which set out the scope of this Title as covering substances subjec
 
 **DELETED · Art. 113 — Obligation to notify the Agency** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32008R1272`
 
 Article 113, which set out an obligation for manufacturers, producers of articles or importers to notify the Agency of specified substance identity, classification, labelling and concentration-limit information for inclusion in the inventory, along with provisions on reconciling differing entries and updating the notified information, is no longer present in the later text. [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_113)
 
@@ -6373,7 +6373,7 @@ Article 113, which set out an obligation for manufacturers, producers of article
 
 **DELETED · Art. 114 — Classification and labelling inventory** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32008R1272`
 
 The provision establishing and describing the classification and labelling inventory, including the Agency's duties to maintain the database, grant access to data, and record supplementary information against each entry, no longer appears in the text. [Art. 114, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_114)
 
@@ -6391,7 +6391,7 @@ The provision establishing and describing the classification and labelling inven
 
 **DELETED · Art. 115 — Harmonisation of classification and labelling** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32008R1272`
 
 The provision setting out a process for harmonised classification and labelling of substances, including the role of Member State competent authorities in submitting proposals and the Committee for Risk Assessment in adopting an opinion before a Commission decision, no longer appears in the later version of the text. [Art. 115, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_115)
 
@@ -6404,7 +6404,7 @@ The provision setting out a process for harmonised classification and labelling 
 
 **DELETED · Art. 116 — Transitional arrangements** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32008R1272`
 
 Article 116, which stated that the obligations set out in Article 113 would apply from 1 December 2010, no longer appears in the text. [Art. 116, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#art_116)
 
