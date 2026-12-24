@@ -291,7 +291,7 @@ Paragraph 2 no longer lists the five specific aspects on services (points (a) to
 ### `02014R0654-20140627` → `02014R0654-20151105`
 
 - **Act** `eu:32014R0654` · **In force** 2015-11-05 · **Detected** 2026-08-15
-- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 0 modified · 1 deleted · 0 renumbered · 0 deferred · 11 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02014R0654-20140627` · `v2` = `02014R0654-20151105`
@@ -301,8 +301,6 @@ Paragraph 2 no longer lists the five specific aspects on services (points (a) to
 **DELETED · Art. 11 — Amendments to other acts** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32015R1843`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED
 
 The provision that amended Article 13(2) of Regulation (EC) No 3286/94, inserting a reference to acting under Article 207 of the Treaty on the Functioning of the European Union and to Regulation (EU) No 654/2014 or other applicable procedures, no longer appears in the text. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0654-20140627#art_11)
 

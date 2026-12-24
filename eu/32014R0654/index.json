@@ -38,7 +38,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0654-20151105",
@@ -48,16 +49,16 @@
         "2015-11-05"
       ],
       "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "schema_version": "1.4",
       "path": "eu/32014R0654/changes/02014R0654-20151105.json",
-      "sha256": "23837ccacafd1fd7e39d5d467d8ae9f875f8c61b2043cd78fc8d8acb17ba9b8f",
+      "sha256": "cc86b573717d93b261a76c49292257e530166e169a20477fa0661c6bc93bb782",
       "diff_only": false,
       "counts": {
         "touched": 1,
         "substantive": 1,
         "date_only": 0,
         "textless": 0,
-        "disputed": 1,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 0
       },
@@ -73,11 +74,16 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0654-20140627",
@@ -106,7 +112,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {
@@ -183,8 +190,8 @@
         "version": "02014R0654-20151105",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "kind_mismatch",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
