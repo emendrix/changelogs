@@ -266,12 +266,91 @@ The provision also sets conditions on when the multiplier cannot be used, requir
 ### `02013R0575-20260101` → `02013R0575-20260626`
 
 - **Act** `eu:32013R0575` · **In force** not stated · **Detected** 2026-08-26
-- **Touched** 0 provisions — 0 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 0 modified · 0 deleted · 0 renumbered · 0 deferred · 790 unchanged
+- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Diff** 0 inserted · 0 modified · 4 deleted · 0 renumbered · 0 deferred · 741 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20260101` · `v2` = `02013R0575-20260626`
 
 ---
+
+**DELETED · Art. 95 — Own funds requirements for investment firms with limited authorisation to provide investment services** · applies from: unknown (a deleted provision has no application date to move)
+
+*amended by* `32019R2033`
+
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, the instruction parse says MODIFIED
+
+The provision setting out own funds requirements for investment firms with limited authorisation to provide investment services, including the calculation methods and competent authority discretion previously found in Article 95, no longer appears in the later version of the text. [Art. 95, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_95)
+
+*before* (`02013R0575-20260101`)
+
+> Article 95
+> Own funds requirements for investment firms with limited authorisation to provide investment services
+> 1. For the purposes of Article 92(3), investment firms that are not authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2004/39/EC shall use the calculation of the total risk exposure amount specified in paragraph 2.
+> 2. Investment firms referred to in paragraph 1 of this Article and firms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC shall calculate the total risk exposure amount as the higher of the following:
+> (a) the sum of the items referred to in Article 92(4), points (a) to (e) and point (g), after applying Article 92(6);
+> (b) 12,5 multiplied by the amount specified in Article 97.
+> Firms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC shall meet the requirements in Article 92(1) and (2) based on the total risk exposure amount referred to in the first subparagraph.
+> Competent authorities may set the own funds requirements for firms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC as the own funds requirements that would b […truncated by emendrix: 340 characters omitted…]
+
+**DELETED · Art. 96 — Own funds requirements for investment firms which hold initial capital as laid down in Article 28(2) of Directive 2013/36/EU** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, not by the instruction parse
+
+Article 96, which set out the method for calculating total risk exposure amounts for investment firms holding initial capital under Article 28(2) of Directive 2013/36/EU, no longer appears in the text. [Art. 96, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_96)
+
+The provisions describing the two categories of qualifying investment firms, the calculation formula combining Article 92(4) items with the Article 97 amount, and the cross-reference to operational risk rules in Directive 2013/36/EU have all been removed along with it. [Art. 96, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_96)
+
+*before* (`02013R0575-20260101`)
+
+> Article 96
+> Own funds requirements for investment firms which hold initial capital as laid down in Article 28(2) of Directive 2013/36/EU
+> 1. For the purposes of Article 92(3), the following categories of investment firm which hold initial capital in accordance with Article 28(2) of Directive 2013/36/EU shall use the calculation of the total risk exposure amount specified in paragraph 2 of this Article:
+> (a) investment firms that deal on own account only for the purpose of fulfilling or executing a client order or for the purpose of gaining entrance to a clearing and settlement system or a recognised exchange when acting in an agency capacity or executing a client order;
+> (b) investment firms that meet all the following conditions:
+> (i) they do not hold client money or securities;
+> (ii) they undertake only dealing on own account;
+> (iii) they have no external customers;
+> (iv) their execution and settlement transactions take place under the responsibility of a clearing institution and are guaranteed by that clearing institution.
+> 2. For investment firms referred to in paragraph 1, total risk exposure amount shall be calculated as the sum of the following:
+> (a) Article 92(4), points (a) to (e) and point (g), after applying Article 92(6);
+> (b) the amount referred to in Article 97 multiplied by 12,5.
+> 3. Investment firms referred to in paragraph 1 are subject to all other provisions regarding operational risk laid down in Title VII, Chapter 3, Section II, Sub-section 1 of Directive 2013/36/EU.
+
+**DELETED · Art. 97 — Own Funds based on Fixed Overheads** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, not by the instruction parse
+
+Article 97, which set out an own funds requirement based on one quarter of fixed overheads for certain investment firms, along with provisions for competent authority adjustment and the development of related regulatory technical standards, no longer appears in the text. [Art. 97, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_97)
+
+*before* (`02013R0575-20260101`)
+
+> Article 97
+> Own Funds based on Fixed Overheads
+> 1. In accordance with Articles 95 and 96, an investment firm and firms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC shall hold eligible capital of at least one quarter of the fixed overheads of the preceding year.
+> 2. Where there is a change in the business of an investment firm since the preceding year that the competent authority considers to be material, the competent authority may adjust the requirement laid down in paragraph 1.
+> 3. Where an investment firm has not completed business for one year, starting from the day it starts up, an investment firm shall hold eligible capital of at least one quarter of the fixed overheads projected in its business plan, except where the competent authority requires the business plan to be adjusted.
+> 4. EBA in consultation with ESMA shall develop draft regulatory technical standards to specify in greater detail the following:
+> (a) the calculation of the requirement to hold eligible capital of at least one quarter of the fixed overheads of the previous year;
+> (b) the conditions for the adjustment by the competent authority of the requirement to hold eligible capital of at least one quarter of the fixed overheads of the previous year;
+> (c) the calculation of projected fixed overheads in the case of an investment firm that has not completed business for one year.
+> EBA shall s […truncated by emendrix: 272 characters omitted…]
+
+**DELETED · Art. 98 — Own funds for investment firms on a consolidated basis** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, not by the instruction parse
+
+Article 98, which set out how a parent investment firm in a group without credit institutions must apply Article 92 on a consolidated basis, including which total risk exposure amount calculation and own funds basis to use, no longer appears in the text. [Art. 98, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_98)
+
+*before* (`02013R0575-20260101`)
+
+> Article 98
+> Own funds for investment firms on a consolidated basis
+> 1. In the case of the investment firms referred to in Article 95(1) in a group, where that group does not include credit institutions, a parent investment firm in a Member State shall apply Article 92 at a consolidated level as follows:
+> (a) using the calculation of total risk exposure amount specified in Article 95(2);
+> (b) own funds calculated on the basis of the consolidated situation of the parent investment firm or that of the financial holding company or mixed financial holding company, as applicable.
+> 2. In the case of investment firms referred to in Article 96(1) in a group, where that group does not include credit institutions, a parent investment firm in a Member State and an investment firm controlled by a financial holding company or mixed financial holding company shall apply Article 92 on a consolidated basis as follows:
+> (a) it shall use the calculation of total risk exposure amount specified in Article 96(2);
+> (b) it shall use own funds calculated on the basis of the consolidated situation of the parent investment firm or that of the financial holding company or mixed financial holding company, as applicable, and in compliance with Chapter 2 of Title II of Part One.
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02013R0575-20260626 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02013R0575-20260101 -->

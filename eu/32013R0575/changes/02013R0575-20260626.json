@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -14,23 +14,347 @@
   "summary": {
     "inserted": 0,
     "modified": 0,
-    "deleted": 0,
+    "deleted": 4,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 0,
-    "unchanged_units": 790,
-    "disputed": 0
+    "touched_units": 4,
+    "unchanged_units": 741,
+    "disputed": 4
   },
   "counts": {
-    "touched": 0,
-    "substantive": 0,
+    "touched": 4,
+    "substantive": 4,
     "date_only": 0,
     "textless": 0,
-    "disputed": 0,
+    "disputed": 4,
     "quoted": 0,
     "unexplained": 0
   },
-  "changes": [],
+  "changes": [
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20260101",
+          "location": "AR 95"
+        },
+        "heading": "Own funds requirements for investment firms with limited authorisation to provide investment services",
+        "before": "Article 95\nOwn funds requirements for investment firms with limited authorisation to provide investment services\n1. For the purposes of Article 92(3), investment firms that are not authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2004/39/EC shall use the calculation of the total risk exposure amount specified in paragraph 2.\n2. Investment firms referred to in paragraph 1 of this Article and firms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC shall calculate the total risk exposure amount as the higher of the following:\n(a) the sum of the items referred to in Article 92(4), points (a) to (e) and point (g), after applying Article 92(6);\n(b) 12,5 multiplied by the amount specified in Article 97.\nFirms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC shall meet the requirements in Article 92(1) and (2) based on the total risk exposure amount referred to in the first subparagraph.\nCompetent authorities may set the own funds requirements for firms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC as the own funds requirements that would be binding on those firms according to the national transposition measures in force on 31 December 2013 for Directives 2006/49/EC and 2006/48/EC.\n3. Investment firms referred to in paragraph 1 are subject to all other provisions regarding operational risk laid down in Title VII, Chapter 2, Section II, Sub-section 2 of Directive 2013/36/EU.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R2033",
+            "display_name": "Regulation (EU) 2019/2033 of the European Parliament and of the Council of 27 November 2019 on the prudential requirements of investment firms and amending Regulations (EU) No 1093/2010, (EU) No 575/2013, (EU) No 600/2014 and (EU) No 806/2014 (Text with EEA relevance)"
+          }
+        ],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "unavailable",
+            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "observed",
+            "detail": "AR 062 (14)",
+            "change_types": [
+              "MODIFIED"
+            ]
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "kind_mismatch"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out own funds requirements for investment firms with limited authorisation to provide investment services, including the calculation methods and competent authority discretion previously found in Article 95, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20260101",
+                "location": "AR 95"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_95",
+              "label": "Art. 95, 02013R0575-20260101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20260101",
+          "location": "AR 96"
+        },
+        "heading": "Own funds requirements for investment firms which hold initial capital as laid down in Article 28(2) of Directive 2013/36/EU",
+        "before": "Article 96\nOwn funds requirements for investment firms which hold initial capital as laid down in Article 28(2) of Directive 2013/36/EU\n1. For the purposes of Article 92(3), the following categories of investment firm which hold initial capital in accordance with Article 28(2) of Directive 2013/36/EU shall use the calculation of the total risk exposure amount specified in paragraph 2 of this Article:\n(a) investment firms that deal on own account only for the purpose of fulfilling or executing a client order or for the purpose of gaining entrance to a clearing and settlement system or a recognised exchange when acting in an agency capacity or executing a client order;\n(b) investment firms that meet all the following conditions:\n(i) they do not hold client money or securities;\n(ii) they undertake only dealing on own account;\n(iii) they have no external customers;\n(iv) their execution and settlement transactions take place under the responsibility of a clearing institution and are guaranteed by that clearing institution.\n2. For investment firms referred to in paragraph 1, total risk exposure amount shall be calculated as the sum of the following:\n(a) Article 92(4), points (a) to (e) and point (g), after applying Article 92(6);\n(b) the amount referred to in Article 97 multiplied by 12,5.\n3. Investment firms referred to in paragraph 1 are subject to all other provisions regarding operational risk laid down in Title VII, Chapter 3, Section II, Sub-section 1 of Directive 2013/36/EU.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "unavailable",
+            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R2033, 0.962 of its instruction clauses read, 56 dated outside the window, 0 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 96, which set out the method for calculating total risk exposure amounts for investment firms holding initial capital under Article 28(2) of Directive 2013/36/EU, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20260101",
+                "location": "AR 96"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_96",
+              "label": "Art. 96, 02013R0575-20260101"
+            }
+          ]
+        },
+        {
+          "text": "The provisions describing the two categories of qualifying investment firms, the calculation formula combining Article 92(4) items with the Article 97 amount, and the cross-reference to operational risk rules in Directive 2013/36/EU have all been removed along with it.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20260101",
+                "location": "AR 96"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_96",
+              "label": "Art. 96, 02013R0575-20260101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20260101",
+          "location": "AR 97"
+        },
+        "heading": "Own Funds based on Fixed Overheads",
+        "before": "Article 97\nOwn Funds based on Fixed Overheads\n1. In accordance with Articles 95 and 96, an investment firm and firms referred to in point (2)(c) of Article 4(1) that provide the investment services and activities listed in points (2) and (4) of Section A of Annex I to Directive 2004/39/EC shall hold eligible capital of at least one quarter of the fixed overheads of the preceding year.\n2. Where there is a change in the business of an investment firm since the preceding year that the competent authority considers to be material, the competent authority may adjust the requirement laid down in paragraph 1.\n3. Where an investment firm has not completed business for one year, starting from the day it starts up, an investment firm shall hold eligible capital of at least one quarter of the fixed overheads projected in its business plan, except where the competent authority requires the business plan to be adjusted.\n4. EBA in consultation with ESMA shall develop draft regulatory technical standards to specify in greater detail the following:\n(a) the calculation of the requirement to hold eligible capital of at least one quarter of the fixed overheads of the previous year;\n(b) the conditions for the adjustment by the competent authority of the requirement to hold eligible capital of at least one quarter of the fixed overheads of the previous year;\n(c) the calculation of projected fixed overheads in the case of an investment firm that has not completed business for one year.\nEBA shall submit those draft regulatory technical standards to the Commission by 1 March 2014.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "unavailable",
+            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R2033, 0.962 of its instruction clauses read, 56 dated outside the window, 0 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 97, which set out an own funds requirement based on one quarter of fixed overheads for certain investment firms, along with provisions for competent authority adjustment and the development of related regulatory technical standards, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20260101",
+                "location": "AR 97"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_97",
+              "label": "Art. 97, 02013R0575-20260101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20260101",
+          "location": "AR 98"
+        },
+        "heading": "Own funds for investment firms on a consolidated basis",
+        "before": "Article 98\nOwn funds for investment firms on a consolidated basis\n1. In the case of the investment firms referred to in Article 95(1) in a group, where that group does not include credit institutions, a parent investment firm in a Member State shall apply Article 92 at a consolidated level as follows:\n(a) using the calculation of total risk exposure amount specified in Article 95(2);\n(b) own funds calculated on the basis of the consolidated situation of the parent investment firm or that of the financial holding company or mixed financial holding company, as applicable.\n2. In the case of investment firms referred to in Article 96(1) in a group, where that group does not include credit institutions, a parent investment firm in a Member State and an investment firm controlled by a financial holding company or mixed financial holding company shall apply Article 92 on a consolidated basis as follows:\n(a) it shall use the calculation of total risk exposure amount specified in Article 96(2);\n(b) it shall use own funds calculated on the basis of the consolidated situation of the parent investment firm or that of the financial holding company or mixed financial holding company, as applicable, and in compliance with Chapter 2 of Title II of Part One.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "unavailable",
+            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R2033, 0.962 of its instruction clauses read, 56 dated outside the window, 0 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 98, which set out how a parent investment firm in a group without credit institutions must apply Article 92 on a consolidated basis, including which total risk exposure amount calculation and own funds basis to use, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20260101",
+                "location": "AR 98"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_98",
+              "label": "Art. 98, 02013R0575-20260101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    }
+  ],
   "corroboration": {
     "act": {
       "corpus": "eu",
@@ -43,7 +367,12 @@
       {
         "signal": "structural_diff",
         "available": true,
-        "units": [],
+        "units": [
+          "AR 95",
+          "AR 96",
+          "AR 97",
+          "AR 98"
+        ],
         "note": null,
         "claims": []
       },
@@ -80,20 +409,96 @@
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 0,
+        "left_units": 4,
         "right_units": 1,
-        "shared": 0,
-        "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "kind_mismatches": 0
+        "shared": 1,
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4,
+        "kind_mismatches": 1
       }
     ],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "unit": "AR 95",
+        "reason": "signals disagree on the kind of change",
+        "observed_by": [
+          "structural_diff",
+          "instruction_parse"
+        ],
+        "absent_from": [],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
+          [
+            "instruction_parse",
+            [
+              "MODIFIED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 96",
+        "reason": "seen by structural_diff, not by instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 97",
+        "reason": "seen by structural_diff, not by instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 98",
+        "reason": "seen by structural_diff, not by instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      }
+    ],
     "metadata_only_units": [],
-    "instruction_only_units": [
-      "AR 95"
-    ]
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -155,7 +560,42 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 4,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 11621,
+        "output_tokens": 665,
+        "requests": 4,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 95",
+      "occurrence": 0,
+      "digest": "sha256:ae4602d41daa10ea5c35167cdd7b40bf3af409f3b1c5d1bbcd0cf55dad660e2b"
+    },
+    {
+      "location": "AR 96",
+      "occurrence": 0,
+      "digest": "sha256:99a8612854383b2a7845fa2054e6c686d3678ed2bef01db65cfd94ad3c644e5d"
+    },
+    {
+      "location": "AR 97",
+      "occurrence": 0,
+      "digest": "sha256:e7b43f138cc7dd4873ad36a975853c4c423c57849b462ad36a7e69db1468fb3b"
+    },
+    {
+      "location": "AR 98",
+      "occurrence": 0,
+      "digest": "sha256:7882904b74c0c9d31253597e174eb37ec0a0853f5b0578458f7b985310769e92"
+    }
+  ]
 }
