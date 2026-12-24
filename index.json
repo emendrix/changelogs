@@ -382,15 +382,15 @@
       "key": "32014R0910",
       "title": "Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23 July 2014 on electronic identification and trust services for electronic transactions in the internal market and repealing Directive 1999/93/EC",
       "index": "eu/32014R0910/index.json",
-      "index_sha256": "7c797369763a3bac8b05e921bbce039c33b45f369a3390794a9c71dba22fb4a8",
+      "index_sha256": "c2f014841418fc26a992a613504684457751647e8cd4f182e126d69a2db18952",
       "events": 2,
       "changes": 82,
       "provisions": 80,
-      "disputed": 48,
+      "disputed": 42,
       "newest_version": "02014R0910-20241018",
       "newest_in_force": "2024-10-18",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-11-18"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",

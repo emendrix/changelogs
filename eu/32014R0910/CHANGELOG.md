@@ -102,9 +102,9 @@ All other wording in these paragraphs, including the references to Article 24(4b
 ### `32014R0910` → `02014R0910-20240520`
 
 - **Act** `eu:32014R0910` · **In force** 2024-05-20 · **Detected** 2026-08-12
-- **Touched** 79 provisions — 71 substantive · 0 date-only · 8 with no text · **45 disputed**
-- **Diff** 36 inserted · 41 modified · 2 deleted · 0 renumbered · 0 deferred · 21 unchanged
-- **Gate** 0 sentences quoted verbatim · 8 changes shipped without an explanation
+- **Touched** 79 provisions — 79 substantive · 0 date-only · 0 with no text · **39 disputed**
+- **Diff** 36 inserted · 41 modified · 2 deleted · 0 renumbered · 0 deferred · 13 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32014R0910` · `v2` = `02014R0910-20240520`
 
 ---
@@ -504,13 +504,13 @@ It also requires Member States to put in place technical and organisational meas
 
 **MODIFIED · Art. 12 — Interoperability** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 12`, `AR 12 PA 3 ALN 1 PTA (c)`, `AR 12 PA 4 ALN 1 PTA (d)`, `AR 12 PA 5 ALN 1`, `AR 12 PA 5 ALN 1 PTA (a)`, `AR 12 PA 5 ALN 1 PTA (b)`, `AR 12 PA 6 ALN 1`, `AR 12 PA 6 ALN 1 PTA (a)`, `AR 12 PA 6 ALN 1 PTA (b)`, `AR 12 PA 6 ALN 1 PTA (c)`, `AR 12 PA 6 ALN 1 PTA (d)`, `AR 12 PA 8 ALN 1` · *dates* -2015-09-18 +2025-03-18 +2025-09-18 · *amended by* `32024R1183`
+*within* `AR 12`, `AR 12 PA 3 ALN 1 PTA (c)`, `AR 12 PA 3 ALN 1 PTA (d)`, `AR 12 PA 4 ALN 1 PTA (d)`, `AR 12 PA 5 ALN 1`, `AR 12 PA 5 ALN 1 PTA (a)`, `AR 12 PA 5 ALN 1 PTA (b)`, `AR 12 PA 6 ALN 1`, `AR 12 PA 6 ALN 1 PTA (a)`, `AR 12 PA 6 ALN 1 PTA (b)`, `AR 12 PA 6 ALN 1 PTA (c)`, `AR 12 PA 6 ALN 1 PTA (d)`, `AR 12 PA 8 ALN 1`, `AR 12 PA 7` · *dates* -2015-03-18 -2015-09-18 +2025-03-18 +2025-09-18 · *amended by* `32024R1183`
 
-The article's heading is shortened from "Cooperation and interoperability" to "Interoperability", and the privacy-by-design criterion in paragraph 3 is reworded to refer to privacy and security by design. [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_12) [Art. 12, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12)
+The heading was shortened from "Cooperation and interoperability" to simply "Interoperability", and paragraph 3's criteria dropped the separate reference to Directive 95/46/EC, merging privacy by design with security by design into a single point (c). [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_12) [Art. 12, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12)
 
-Paragraph 4's description of the minimum set of person identification data is expanded to also cover a natural person representing another natural person or a legal person, and paragraphs 5 and 6, which previously listed cooperation and security duties for Member States, are replaced with a duty for Member States to carry out peer reviews of notified schemes and a new deadline of 18 March 2025 for the Commission to adopt implementing acts on procedural arrangements for those peer reviews. [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_12) [Art. 12, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12)
+Paragraph 4(d)'s reference to the minimum set of person identification data was expanded to cover data necessary to uniquely represent a natural or legal person, or a natural person representing another natural person or a legal person, rather than just uniquely representing a natural or legal person. [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_12) [Art. 12, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12)
 
-Paragraph 8's deadline for the Commission to adopt implementing acts on the interoperability framework is changed from 18 September 2015 to 18 September 2025, and that paragraph now also states directly that such implementing acts shall be adopted under the examination procedure referred to in Article 48(2). [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_12) [Art. 12, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12)
+Former paragraphs 5 and 6 on Member State cooperation and its components were replaced by a single paragraph 5 requiring peer reviews of notified electronic identification schemes under Article 9(1)(a), and paragraph 7's 18 March 2015 deadline for procedural arrangements was replaced by a paragraph 6 deadline of 18 March 2025 tied to those peer reviews, while paragraph 8's deadline moved from 18 September 2015 to 18 September 2025. [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_12) [Art. 12, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12)
 
 *before* (`32014R0910`)
 
@@ -544,7 +544,6 @@ Paragraph 8's deadline for the Commission to adopt implementing acts on the inte
 > (a) it aims to be technology neutral and does not discriminate between any specific national technical solutions for electronic identification within a Member State;
 > (b) it follows European and international standards, where possible;
 > (c) it facilitates the implementation of privacy and security by design.
-> (d) it ensures that personal data is processed in accordance with Directive 95/46/EC.
 > 4. The interoperability framework shall consist of:
 > (a) a reference to minimum technical requirements related to the assurance levels under Article 8;
 > (b) a mapping of national assurance levels of notified electronic identification schemes to the assurance levels under Article 8;
@@ -553,7 +552,7 @@ Paragraph 8's deadline for the Commission to adopt implementing acts on the inte
 > (e) rules of procedure;
 > (f) arrangements for dispute resolution; and
 > (g) common operational security standards.
-> 5. Member States shall carry out peer reviews of the electronic identification schemes that […truncated by emendrix: 1504 characters omitted…]
+> 5. Member States shall carry out peer reviews of the electronic identification schemes that fall within the scope of this Regulation and that are to be notified pursuant to Artic […truncated by emendrix: 1111 characters omitted…]
 
 **INSERTED · Art. 12a — Certification of electronic identification schemes** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -699,25 +698,44 @@ Two new paragraphs have been added: paragraph 2 requires Member States to ensure
 > (b) where the trust service provider is a legal person, EUR 5000000 or 1 % of the total worldwide annual turnover of the undertaking to which the trust service provider belonged in the financial year preceding the year in which the infringement occurred, whichever is higher.
 > 3. Depending on the legal system of the Member States, the rules on administrative fines may be applied in such a manner that the fine is initiated by the competent supervisory body and imposed by competent national courts. The application of such rules in those Member States shall ensure that those legal remedies are effective and have an equivalent e […truncated by emendrix: 74 characters omitted…]
 
-**DELETED · Art. 17** · applies from: unknown
+**DELETED · Art. 17 — Supervisory body** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Article 17, which set out the designation, powers, and reporting duties of the national supervisory body for trust service providers, has been removed in its entirety and no longer appears in the text. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_17)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`32014R0910`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 17
+> Supervisory body
+> 1. Member States shall designate a supervisory body established in their territory or, upon mutual agreement with another Member State, a supervisory body established in that other Member State. That body shall be responsible for supervisory tasks in the designating Member State.
+> Supervisory bodies shall be given the necessary powers and adequate resources for the exercise of their tasks.
+> 2. Member States shall notify to the Commission the names and the addresses of their respective designated supervisory bodies.
+> 3. The role of the supervisory body shall be the following:
+> (a) to supervise qualified trust service providers established in the territory of the designating Member State to ensure, through ex ante and ex post supervisory activities, that those qualified trust service providers and the qualified trust services that they provide meet the requirements laid down in this Regulation;
+> (b) to take action if necessary, in relation to non-qualified trust service providers established in the territory of the designating Member State, through ex post supervisory activities, when informed that those non-qualified trust service providers or the trust services they provide allegedly do not meet the requirements laid down in this Regulation.
+> 4. For the purposes of paragraph 3 and subject to the limitations provided therein, the tasks of the supervisory body shall include in particular:
+> (a) to cooperate with other supervisory bodies and provide them with […truncated by emendrix: 2290 characters omitted…]
 
-**DELETED · Art. 18** · applies from: unknown
+**DELETED · Art. 18 — Mutual assistance** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 18, which set out rules on mutual assistance between supervisory bodies, including cooperation on good practice, grounds for refusing a request for assistance, and the possibility for Member States to authorise joint investigations, has been removed entirely and no longer appears in the text. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_18)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`32014R0910`)
+
+> Article 18
+> Mutual assistance
+> 1. Supervisory bodies shall cooperate with a view to exchanging good practice.
+> A supervisory body shall, upon receipt of a justified request from another supervisory body, provide that body with assistance so that the activities of supervisory bodies can be carried out in a consistent manner. Mutual assistance may cover, in particular, information requests and supervisory measures, such as requests to carry out inspections related to the conformity assessment reports as referred to in Articles 20 and 21.
+> 2. A supervisory body to which a request for assistance is addressed may refuse that request on any of the following grounds:
+> (a) the supervisory body is not competent to provide the requested assistance;
+> (b) the requested assistance is not proportionate to supervisory activities of the supervisory body carried out in accordance with Article 17;
+> (c) providing the requested assistance would be incompatible with this Regulation.
+> 3. Where appropriate, Member States may authorise their respective supervisory bodies to carry out joint investigations in which staff from other Member States’ supervisory bodies is involved. The arrangements and procedures for such joint actions shall be agreed upon and established by the Member States concerned in accordance with their national law.
 
 **INSERTED · Art. 19a — Requirements for non-qualified trust service providers** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -799,13 +817,13 @@ Paragraph 4 now sets a deadline of 21 May 2025 for the Commission to establish, 
 
 **MODIFIED · Art. 24 — Requirements for qualified trust service providers** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 24 PA 1 ALN 1`, `AR 24 PA 1 ALN 2`, `AR 24 PA 1a`, `AR 24 PA 1b`, `AR 24 PA 1c`, `AR 24 PA 2 ALN 1 PTA (a)`, `AR 24 PA 2 ALN 1 PTA (d)`, `AR 24 PA 2 ALN 1 PTA (e)`, `AR 24 PA 2 ALN 1 PTA (fa)`, `AR 24 PA 2 ALN 1 PTA (fb)`, `AR 24 PA 2 ALN 1 PTA (g)`, `AR 24 PA 2 ALN 1 PTA (h)`, `AR 24 PA 2 ALN 1 PTA (i)`, `AR 24 PA 2 ALN 2`, `AR 24 PA 4a`, `AR 24 PA 4b`, `AR 24 PA 5 ALN 1` · *dates* +2025-05-21 · *amended by* `32024R1183`
+*within* `AR 24 PA 1 ALN 1`, `AR 24 PA 1 ALN 2`, `AR 24 PA 1a`, `AR 24 PA 1b`, `AR 24 PA 1c`, `AR 24 PA 2 ALN 1 PTA (a)`, `AR 24 PA 2 ALN 1 PTA (d)`, `AR 24 PA 2 ALN 1 PTA (e)`, `AR 24 PA 2 ALN 1 PTA (fa)`, `AR 24 PA 2 ALN 1 PTA (fb)`, `AR 24 PA 2 ALN 1 PTA (g)`, `AR 24 PA 2 ALN 1 PTA (h)`, `AR 24 PA 2 ALN 1 PTA (i)`, `AR 24 PA 2 ALN 1 PTA (j)`, `AR 24 PA 2 ALN 2`, `AR 24 PA 4a`, `AR 24 PA 4b`, `AR 24 PA 5 ALN 1` · *dates* +2025-05-21 · *amended by* `32024R1183`
 
-The identity and attribute verification requirement now covers qualified electronic attestations of attributes as well as qualified certificates, and the single verification method previously set out in paragraph 1 has been split into separate new paragraphs 1a, 1b and 1c covering identity verification, attribute verification, and Commission implementing acts on standards, respectively, with references to the European Digital Identity Wallet and assurance level high replacing the prior list of methods. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_24)
+The identity-verification provision now also covers qualified electronic attestations of attributes, and the single method list in the earlier text is replaced by separate paragraphs on verifying identity and verifying attributes, each listing methods such as the European Digital Identity Wallet, notified electronic identification, qualified certificates, physical presence, or other confirmed methods, with a further paragraph requiring the Commission to adopt implementing acts on reference standards and procedures by 21 May 2025. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_24)
 
-Paragraph 2 adds new obligations on notification timing before changes or cessation of service, on managing operational risks and notifying security breaches (new points fa and fb), broadens the anti-forgery point to cover misappropriation and unauthorised deletion or alteration of data, and updates the termination-plan cross-reference from Article 17(4) to Article 46b(4), while adding a new subparagraph on supervisory body requests for further information and timelines for verifying notified changes. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_24)
+The list of obligations for qualified trust service providers in paragraph 2 is expanded and altered, adding notice periods for changes or cessation of service, broadened disclosure duties, new risk-management and incident-notification duties referencing Directive (EU) 2022/2555, an expanded anti-forgery/anti-misappropriation duty, a changed retention-period wording, and a changed cross-reference for the termination plan, while also adding a new subparagraph on supervisory body information requests and verification timelines. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_24)
 
-New paragraphs 4a and 4b extend the revocation-information rules to qualified electronic attestations of attributes and empower the Commission to adopt delegated acts on additional risk-management measures, and paragraph 5 is rewritten to require the Commission, by 21 May 2025, to establish standards, specifications and procedures for the paragraph 2 requirements rather than merely reference numbers of standards for points (e) and (f). [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_24)
+New paragraphs extend the revocation rules in paragraphs 3 and 4 to qualified electronic attestations of attributes, empower the Commission to adopt delegated acts on additional risk-management measures, and replace the prior implementing-act provision on trustworthy systems standards with a new implementing-act requirement, due by 21 May 2025, covering the paragraph 2 requirements. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_24)
 
 *before* (`32014R0910`)
 
@@ -830,7 +848,7 @@ New paragraphs 4a and 4b extend the revocation-information rules to qualified el
 > (b) by means of a certificate of a qualified electronic signature or of a qualified electronic seal, issued in compliance with point (a), (c) or (d);
 > (c) by using other identification methods which ensure the identification of the person with a high level of confidence, the conformity of which shall be confirmed by a conformity assessment body;
 > (d) through the physical presence of the natural person or of an authorised representative of the legal person, by means of appropriate evidence and procedures, in accordance with national law.
-> 1b. The verification of the […truncated by emendrix: 7315 characters omitted…]
+> 1b. The verification of the […truncated by emendrix: 7230 characters omitted…]
 
 **INSERTED · Art. 24a — Recognition of qualified trust services** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -851,15 +869,28 @@ Each paragraph states that a qualified service or device issued, certified, or p
 > 3. A qualified certificate for electronic signatures, a qualified certificate for electronic seals, a qualified trust service for the management of remote qualified electronic signature creation devices and a qualified trust service for the management of remote qualified electronic seal creation devices provided in one Member State shall be recognised, respectively, as a qualified certificate for electronic signatures, a qualified certificate for electronic seals, a qualified trust service for the management of remote qualified electronic signature creation devices and a qualified trust service for the management of remote qualified electronic seal creation devices in all other Member States.
 > 4. A qualified validation service for qualified electronic signatures and a qualified validation service for qualified electronic seals provid […truncated by emendrix: 1601 characters omitted…]
 
-**MODIFIED · Art. 25** · applies from: unknown
+**MODIFIED · Art. 25 — Legal effects of electronic signatures** · applies from: unchanged
 
-*amended by* `32024R1183`
+*within* `AR 25 PA 3` · *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 3, which stated that a qualified electronic signature based on a qualified certificate issued in one Member State shall be recognised as a qualified electronic signature in all other Member States, has been removed from Article 25. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_25)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining paragraphs 1 and 2 are unchanged in wording. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_25)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`32014R0910`)
+
+> Article 25
+> Legal effects of electronic signatures
+> 1. An electronic signature shall not be denied legal effect and admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements for qualified electronic signatures.
+> 2. A qualified electronic signature shall have the equivalent legal effect of a handwritten signature.
+> 3. A qualified electronic signature based on a qualified certificate issued in one Member State shall be recognised as a qualified electronic signature in all other Member States.
+
+*after* (`02014R0910-20240520`)
+
+> Article 25
+> Legal effects of electronic signatures
+> 1. An electronic signature shall not be denied legal effect and admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements for qualified electronic signatures.
+> 2. A qualified electronic signature shall have the equivalent legal effect of a handwritten signature.
 
 **MODIFIED · Art. 26 — Requirements for advanced electronic signatures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -892,15 +923,31 @@ A new paragraph 2 has been added, providing that the Commission shall by 21 May 
 > (d) it is linked to the data signed therewith in such a way that any subsequent change in the data is detectable.
 > 2. By 21 May 2026, the Commission shall assess whether it is necessary to adopt implementing acts to establish a list of reference standards and, where necessary, establish specifications and procedures for advanced electronic signatures. On the basis of that assessment, the Commission may adopt such implementing acts. Compliance with the requirements for advanced electronic signatures shall be presumed where an advanced electronic signature complies with the standards, specifications and procedures. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
-**MODIFIED · Art. 27** · applies from: unknown
+**MODIFIED · Art. 27 — Electronic signatures in public services** · applies from: unchanged
 
-*amended by* `32024R1183`
+*within* `AR 27 PA 4` · *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 4, which had allowed the Commission to establish by implementing acts reference numbers of standards for advanced electronic signatures and set a presumption of compliance when such standards were met, has been removed entirely. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_27)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining paragraphs 1, 2, 3 and 5 are unchanged in wording. [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_27)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`32014R0910`)
+
+> Article 27
+> Electronic signatures in public services
+> 1. If a Member State requires an advanced electronic signature to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic signatures, advanced electronic signatures based on a qualified certificate for electronic signatures, and qualified electronic signatures in at least the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 2. If a Member State requires an advanced electronic signature based on a qualified certificate to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic signatures based on a qualified certificate and qualified electronic signatures in at least the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 3. Member States shall not request for cross-border use in an online service offered by a public sector body an electronic signature at a higher security level than the qualified electronic signature.
+> 4. The Commission may, by means of implementing acts, establish reference numbers of standards for advanced electronic signatures. Compliance with the requirements for advanced electronic signatures referred to in paragraphs 1 and 2 of this Article and in Article 26 shall be presumed when an advanced electronic signature meets those standards. Those implementing acts shall be adopted in accordance with […truncated by emendrix: 442 characters omitted…]
+
+*after* (`02014R0910-20240520`)
+
+> Article 27
+> Electronic signatures in public services
+> 1. If a Member State requires an advanced electronic signature to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic signatures, advanced electronic signatures based on a qualified certificate for electronic signatures, and qualified electronic signatures in at least the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 2. If a Member State requires an advanced electronic signature based on a qualified certificate to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic signatures based on a qualified certificate and qualified electronic signatures in at least the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 3. Member States shall not request for cross-border use in an online service offered by a public sector body an electronic signature at a higher security level than the qualified electronic signature.
+> 5. By 18 September 2015, and taking into account existing practices, standards and Union legal acts, the Commission shall, by means of implementing acts, define reference formats of advanced electronic signatures or reference methods where alternative formats are used. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
 **MODIFIED · Art. 28 — Qualified certificates for electronic signatures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1149,15 +1196,26 @@ Paragraph 2 itself now requires the Commission to establish, by 21 May 2025, a l
 > 1a. Compliance with the requirements laid down in paragraph 1 shall be presumed where the arrangements for the qualified preservation service for qualified electronic signatures complies with the standards, specifications and procedures referred to in paragraph 2.
 > 2. By 21 May 2025, the Commission shall, by means of implementing acts, establish a list of reference standards and, where necessary, establish specifications and procedures for the qualified preservation service for qualified electronic signatures. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
-**MODIFIED · Art. 35** · applies from: unknown
+**MODIFIED · Art. 35 — Legal effects of electronic seals** · applies from: unchanged
 
-*amended by* `32024R1183`
+*within* `AR 35 PA 3` · *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 3, which stated that a qualified electronic seal based on a qualified certificate issued in one Member State is recognised as a qualified electronic seal in all other Member States, has been removed. [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_35) [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_35)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`32014R0910`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 35
+> Legal effects of electronic seals
+> 1. An electronic seal shall not be denied legal effect and admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements for qualified electronic seals.
+> 2. A qualified electronic seal shall enjoy the presumption of integrity of the data and of correctness of the origin of that data to which the qualified electronic seal is linked.
+> 3. A qualified electronic seal based on a qualified certificate issued in one Member State shall be recognised as a qualified electronic seal in all other Member States.
+
+*after* (`02014R0910-20240520`)
+
+> Article 35
+> Legal effects of electronic seals
+> 1. An electronic seal shall not be denied legal effect and admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements for qualified electronic seals.
+> 2. A qualified electronic seal shall enjoy the presumption of integrity of the data and of correctness of the origin of that data to which the qualified electronic seal is linked.
 
 **MODIFIED · Art. 36 — Requirements for advanced electronic seals** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1188,15 +1246,31 @@ A new paragraph 2 is added requiring the Commission to assess by 21 May 2026 whe
 > (d) it is linked to the data to which it relates in such a way that any subsequent change in the data is detectable.
 > 2. By 21 May 2026, the Commission shall assess whether it is necessary to adopt implementing acts to establish a list of reference standards and, where necessary, establish specifications and procedures for advanced electronic seals. On the basis of that assessment, the Commission may adopt such implementing acts. Compliance with the requirements for advanced electronic seals shall be presumed where an advanced electronic seal complies with those standards, specifications and procedures. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
-**MODIFIED · Art. 37** · applies from: unknown
+**MODIFIED · Art. 37 — Electronic seals in public services** · applies from: unchanged
 
-*amended by* `32024R1183`
+*within* `AR 37 PA 4` · *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 4, which allowed the Commission to establish reference numbers of standards for advanced electronic seals by implementing acts and set out a presumption of compliance when such standards were met, has been removed entirely. [Art. 37, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_37) [Art. 37, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_37)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining paragraphs 1, 2, 3 and 5 are unchanged in wording. [Art. 37, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_37)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`32014R0910`)
+
+> Article 37
+> Electronic seals in public services
+> 1. If a Member State requires an advanced electronic seal in order to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic seals, advanced electronic seals based on a qualified certificate for electronic seals and qualified electronic seals at least in the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 2. If a Member State requires an advanced electronic seal based on a qualified certificate in order to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic seals based on a qualified certificate and qualified electronic seal at least in the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 3. Member States shall not request for the cross-border use in an online service offered by a public sector body an electronic seal at a higher security level than the qualified electronic seal.
+> 4. The Commission may, by means of implementing acts, establish reference numbers of standards for advanced electronic seals. Compliance with the requirements for advanced electronic seals referred to in paragraphs 1 and 2 of this Article and Article 36 shall be presumed when an advanced electronic seal meets those standards. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48( […truncated by emendrix: 391 characters omitted…]
+
+*after* (`02014R0910-20240520`)
+
+> Article 37
+> Electronic seals in public services
+> 1. If a Member State requires an advanced electronic seal in order to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic seals, advanced electronic seals based on a qualified certificate for electronic seals and qualified electronic seals at least in the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 2. If a Member State requires an advanced electronic seal based on a qualified certificate in order to use an online service offered by, or on behalf of, a public sector body, that Member State shall recognise advanced electronic seals based on a qualified certificate and qualified electronic seal at least in the formats or using methods defined in the implementing acts referred to in paragraph 5.
+> 3. Member States shall not request for the cross-border use in an online service offered by a public sector body an electronic seal at a higher security level than the qualified electronic seal.
+> 5. By 18 September 2015, and taking into account existing practices, standards and legal acts of the Union, the Commission shall, by means of implementing acts, define reference formats of advanced electronic seals or reference methods where alternative formats are used. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
 **MODIFIED · Art. 38 — Qualified certificates for electronic seals** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1262,15 +1336,26 @@ The new article states that Article 32a applies mutatis mutandis to this validat
 > Requirements for the validation of advanced electronic seals based on qualified certificates
 > Article 32a shall apply mutatis mutandis to the validation of advanced electronic seals based on qualified certificates.
 
-**MODIFIED · Art. 41** · applies from: unknown
+**MODIFIED · Art. 41 — Legal effect of electronic time stamps** · applies from: unchanged
 
-*amended by* `32024R1183`
+*within* `AR 41 PA 3` · *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 3, which stated that a qualified electronic time stamp issued in one Member State is recognised as a qualified electronic time stamp in all Member States, has been removed. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_41) [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_41)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`32014R0910`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 41
+> Legal effect of electronic time stamps
+> 1. An electronic time stamp shall not be denied legal effect and admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements of the qualified electronic time stamp.
+> 2. A qualified electronic time stamp shall enjoy the presumption of the accuracy of the date and the time it indicates and the integrity of the data to which the date and time are bound.
+> 3. A qualified electronic time stamp issued in one Member State shall be recognised as a qualified electronic time stamp in all Member States.
+
+*after* (`02014R0910-20240520`)
+
+> Article 41
+> Legal effect of electronic time stamps
+> 1. An electronic time stamp shall not be denied legal effect and admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements of the qualified electronic time stamp.
+> 2. A qualified electronic time stamp shall enjoy the presumption of the accuracy of the date and the time it indicates and the integrity of the data to which the date and time are bound.
 
 **MODIFIED · Art. 42 — Requirements for qualified electronic time stamps** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1804,7 +1889,7 @@ Paragraph 3 no longer concerns a certification-service-provider's submission of 
 > 3. The management of remote qualified electronic signature and seal creation devices by qualified trust service providers other than qualified trust service providers providing qualified trust services for the management of remote qualified electronic signature and seal creation devices in accordance with Articles 29a and 39a may be carried out without the need to obtain the qualified status for the provision of these management services until 21 May 2026.
 > 4. Qualified trust service providers that have been granted their qualified status under this Regulation before 20 May 2024 shall submit a conformity assessment report to the supervisory body proving compliance with Article 24(1), (1a) and (1b) as soon as possible and in any event by 21 May 2026.
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — REQUIREMENTS FOR QUALIFIED CERTIFICATES FOR ELECTRONIC SIGNATURES** · applies from: unchanged
 
 *within* `AN I PTA (i)` · *amended by* `32024R1183`
 
@@ -1848,17 +1933,42 @@ Point (i) now refers to the information or the location of the services that can
 > (i) the information or the location of the services that can be used to enquire about the validity status of the qualified certificate;
 > (j) where the electronic signature creation data […truncated by emendrix: 204 characters omitted…]
 
-**MODIFIED · Annex II** · applies from: unknown
+**MODIFIED · Annex II — REQUIREMENTS FOR QUALIFIED ELECTRONIC SIGNATURE CREATION DEVICES** · applies from: unchanged
 
-*amended by* `32024R1183`
+*within* `AN II PO 3`, `AN II PO 4` · *amended by* `32024R1183`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The revised text removes point 3, which had stated that only a qualified trust service provider may generate or manage electronic signature creation data on behalf of the signatory. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_II)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+It also removes point 4, which had set out the conditions under which qualified trust service providers could duplicate such data for back-up purposes. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_II)
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+*before* (`32014R0910`)
+
+> ANNEX II
+> REQUIREMENTS FOR QUALIFIED ELECTRONIC SIGNATURE CREATION DEVICES
+> 1. Qualified electronic signature creation devices shall ensure, by appropriate technical and procedural means, that at least:
+> (a) the confidentiality of the electronic signature creation data used for electronic signature creation is reasonably assured;
+> (b) the electronic signature creation data used for electronic signature creation can practically occur only once;
+> (c) the electronic signature creation data used for electronic signature creation cannot, with reasonable assurance, be derived and the electronic signature is reliably protected against forgery using currently available technology;
+> (d) the electronic signature creation data used for electronic signature creation can be reliably protected by the legitimate signatory against use by others.
+> 2. Qualified electronic signature creation devices shall not alter the data to be signed or prevent such data from being presented to the signatory prior to signing.
+> 3. Generating or managing electronic signature creation data on behalf of the signatory may only be done by a qualified trust service provider.
+> 4. Without prejudice to point (d) of point 1, qualified trust service providers managing electronic signature creation data on behalf of the signatory may duplicate the electronic signature creation data only for back-up purposes provided the following requirements are met:
+> (a) the security of the duplicated datasets must be at the same level as for th […truncated by emendrix: 131 characters omitted…]
+
+*after* (`02014R0910-20240520`)
+
+> ANNEX II
+> REQUIREMENTS FOR QUALIFIED ELECTRONIC SIGNATURE CREATION DEVICES
+> 1. Qualified electronic signature creation devices shall ensure, by appropriate technical and procedural means, that at least:
+> (a) the confidentiality of the electronic signature creation data used for electronic signature creation is reasonably assured;
+> (b) the electronic signature creation data used for electronic signature creation can practically occur only once;
+> (c) the electronic signature creation data used for electronic signature creation cannot, with reasonable assurance, be derived and the electronic signature is reliably protected against forgery using currently available technology;
+> (d) the electronic signature creation data used for electronic signature creation can be reliably protected by the legitimate signatory against use by others.
+> 2. Qualified electronic signature creation devices shall not alter the data to be signed or prevent such data from being presented to the signatory prior to signing.
+
+**MODIFIED · Annex III — REQUIREMENTS FOR QUALIFIED CERTIFICATES FOR ELECTRONIC SEALS** · applies from: unchanged
 
 *within* `AN III PTA (i)` · *amended by* `32024R1183`
 
@@ -1902,7 +2012,7 @@ Point (i) now refers to the information or the location of the services usable t
 > (i) the information or the location of the services that can be used to enquire about the validity status of the qualified certificate;
 > (j) where the electronic seal creation data related to […truncated by emendrix: 183 characters omitted…]
 
-**MODIFIED · Annex IV — ANNEX IV** · applies from: unchanged
+**MODIFIED · Annex IV — REQUIREMENTS FOR QUALIFIED CERTIFICATES FOR WEBSITE AUTHENTICATION** · applies from: unchanged
 
 *within* `AN IV PTA (c)`, `AN IV PTA (ca)`, `AN IV PTA (j)` · *amended by* `32024R1183`
 
