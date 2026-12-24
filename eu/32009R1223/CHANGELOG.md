@@ -402,22 +402,50 @@ Table entries: 0 added, 2 amended, 0 removed: Reference number 157, Reference nu
 ### `02009R1223-20240424` → `02009R1223-20250501`
 
 - **Act** `eu:32009R1223` · **In force** 2025-05-01 · **Detected** 2026-08-13
-- **Touched** 1 provisions — 0 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 50 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 49 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20240424` · `v2` = `02009R1223-20250501`
 
 ---
 
-**MODIFIED · Annex VI** · applies from: unknown
+**MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
-*amended by* `32024R0996`
+*within* `AN VI` · *amended by* `32024R0996`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Table entries: 0 added, 0 amended, 1 removed: Reference number 18
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The table entry numbered 18, covering 3-(4-Methylbenzylidene) camphor/Enzacamene (4-Methylbenzylidene Camphor), has been removed entirely from the list. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240424#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20250501#anx_VI)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02009R1223-20240424`)
+
+> ANNEX VI
+> LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS
+> Not required if concentration is 0,5 % or less and when it is used only for product protection purposes.
+> For use as a colorant, see Annex IV, No 143.
+> In case of combined use of zinc oxide and zinc oxide (nano), the sum shall not exceed the limit given in column g.
+> In case of combined use of Titanium Dioxide and Titanium Dioxide (nano), the sum shall not exceed the limit given in column g.
+> In case of combined use of Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano), the sum shall not exceed the limit given in column g.
+> However, cosmetic products containing that substance and complying with the restrictions set out in Regulation (EC) No 1223/2009 as applicable on 27 July 2022 may be placed on the Union market until 28 January 2023 and be made available on the Union market until 28 July 2023.
+> Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.
+> From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 July 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.
+> In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %.
+> Reference nu […truncated by emendrix: 9157 characters omitted…]
+
+*after* (`02009R1223-20250501`)
+
+> ANNEX VI
+> LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS
+> Not required if concentration is 0,5 % or less and when it is used only for product protection purposes.
+> For use as a colorant, see Annex IV, No 143.
+> In case of combined use of zinc oxide and zinc oxide (nano), the sum shall not exceed the limit given in column g.
+> In case of combined use of Titanium Dioxide and Titanium Dioxide (nano), the sum shall not exceed the limit given in column g.
+> In case of combined use of Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano), the sum shall not exceed the limit given in column g.
+> However, cosmetic products containing that substance and complying with the restrictions set out in Regulation (EC) No 1223/2009 as applicable on 27 July 2022 may be placed on the Union market until 28 January 2023 and be made available on the Union market until 28 July 2023.
+> Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.
+> From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 July 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.
+> In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %.
+> Reference nu […truncated by emendrix: 9040 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20250501 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20240424 -->
