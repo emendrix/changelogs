@@ -20963,22 +20963,22 @@ In point 7, the reference to the risk-weight chapter was reworded from "Chapter 
 ### `02013R0575-20200627` → `02013R0575-20201228`
 
 - **Act** `eu:32013R0575` · **In force** 2020-12-28 · **Detected** 2026-08-13
-- **Touched** 8 provisions — 7 substantive · 0 date-only · 1 with no text · **3 disputed**
-- **Diff** 0 inserted · 8 modified · 0 deleted · 0 renumbered · 0 deferred · 637 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Diff** 0 inserted · 7 modified · 1 deleted · 0 renumbered · 0 deferred · 628 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20200627` · `v2` = `02013R0575-20201228`
 
 ---
 
 **MODIFIED · Art. 11 — General treatment** · applies from: unchanged
 
-*within* `AR 11 PA 1 ALN 1`, `AR 11 PA 2 ALN 1`, `AR 11 PA 2 ALN 1 PTA (a)`, `AR 11 PA 2 ALN 1 PTA (b)`, `AR 11 PA 2 ALN 1 PTA (c)`, `AR 11 PA 2 ALN 2`, `AR 11 PA 4 ALN 1`, `AR 11 PA 4 ALN 2`, `AR 11 PA 5 ALN 1`, `AR 11 PA 5 ALN 2`, `AR 11 PA 6` · *amended by* `32019R0876`
+*within* `AR 11 PA 1 ALN 1`, `AR 11 PA 2 ALN 1`, `AR 11 PA 2 ALN 1 PTA (a)`, `AR 11 PA 2 ALN 1 PTA (b)`, `AR 11 PA 2 ALN 1 PTA (c)`, `AR 11 PA 2 ALN 2`, `AR 11 PA 4 ALN 1`, `AR 11 PA 4 ALN 2`, `AR 11 PA 5 ALN 1`, `AR 11 PA 5 ALN 2`, `AR 11 PA 6`, `AR 11 PA 3` · *amended by* `32019R0876`
 
-Paragraph 1 now references Parts Two, Three, Four, Seven and Seven A instead of Parts Two to Four and Part Seven, and adds an exception for point (d) of Article 430(1). [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11)
+Paragraph 1 now extends consolidated-basis compliance to Parts Two, Three, Four, Seven and Seven A, adds an exception for point (d) of Article 430(1), and otherwise tightens the wording slightly. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11)
 
-Paragraph 2, which previously addressed institutions controlled by a parent financial holding company or mixed financial holding company and their consolidated obligations under Parts Two to Four and Part Seven, has been replaced with new wording extending the terms institution, parent institution in a Member State, EU parent institution and parent undertaking to certain financial holding companies, mixed financial holding companies and designated institutions or entities described in points (a), (b) and (c), together with rules on whose consolidated situation applies to the undertakings in points (b) and (c). [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11)
+Paragraph 2 is rewritten to no longer address institutions controlled by a financial holding company directly, instead defining when the terms institution, parent institution, EU parent institution and parent undertaking also refer to certain approved or designated financial holding companies, mixed financial holding companies or institutions under Article 21a of Directive 2013/36/EU, with new points (a) to (c) and consolidated-situation rules for those cases, while the former paragraph 3 on investment firm groups is removed from its prior position and paragraph 4 is replaced with a provision on EU parent institutions and liquidity sub-groups referencing Article 430(1), Article 8 and Directive 2014/65/EU instead of Directive 2004/39/EC. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11)
 
-Paragraph 4, formerly concerned with the central body under Article 10, is now a new provision on EU parent institutions complying with Part Six and point (d) of Article 430(1) on a consolidated basis, including a liquidity sub-group rule, while the former paragraph 4 content on the central body now appears as paragraph 5 with an added reference to Chapter 2 of Regulation (EU) 2017/2402, and the former paragraph 5 on structurally separated institutions now appears as paragraph 6 with its obligation extended to Parts Two to Eight and its reference to "structurally separated institutions" changed to "an institution". [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11)
+Paragraph 4 on central bodies becomes paragraph 5 and now also references Chapter 2 of Regulation (EU) 2017/2402, and the former paragraph 5 on structurally separated institutions becomes paragraph 6, now referring to requiring an institution to comply with Parts Two to Eight rather than naming structurally separated institutions and Parts Two to Four and Six to Eight. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11)
 
 *before* (`02013R0575-20200627`)
 
@@ -20997,17 +20997,21 @@ Paragraph 4, formerly concerned with the central body under Article 10, is now a
 > 2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:
 > (a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;
 > (b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;
-> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 4804 characters omitted…]
+> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 3856 characters omitted…]
 
-**MODIFIED · Art. 12** · applies from: unknown
+**DELETED · Art. 12 — Financial holding company or mixed financial holding company with both a subsidiary credit institution and a subsidiary investment firm** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R0876`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 12, which set out that when a financial holding company or mixed financial holding company had both a subsidiary credit institution and a subsidiary investment firm, the requirements applying on the consolidated basis of that holding company applied to the credit institution, no longer appears in the text. [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_12)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20200627`)
+
+> Article 12
+> Financial holding company or mixed financial holding company with both a subsidiary credit institution and a subsidiary investment firm
+> Where a financial holding company or a mixed financial holding company has at least one credit institution and one investment firm as subsidiaries, the requirements that apply on the basis of the consolidated situation of the financial holding company or of the mixed financial holding company shall apply to the credit institution.
 
 **MODIFIED · Art. 18 — Methods of prudential consolidation** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -21132,15 +21136,13 @@ The Council's rejection conditions in paragraph 4 are reduced from five to four 
 
 **MODIFIED · Art. 493 — Transitional provisions for large exposures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 493 PA 1 ALN 1` · *dates* -1993-05-10 +2004-04-21 +2021-06-26 · *amended by* `32019R0876`
+*within* `AR 493 PA 1 ALN 1`, `AR 493 PA 2` · *dates* -1993-05-10 -2015-12-31 +2004-04-21 +2021-06-26 · *amended by* `32019R0876`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
-Paragraph 1 now opens with a fixed end date, stating the exemption for large-exposures rules applies until 26 June 2021, replacing the earlier wording that tied the exemption's end to 31 December 2020 or the entry into force of amendments under paragraph 2, whichever came first. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_493)
+Paragraph 1 now sets a fixed end date of 26 June 2021 for the large-exposures exemption, replacing the earlier wording that tied the exemption's expiry to 31 December 2020 or the entry into force of amendments under paragraph 2, and it references the financial instruments list in Directive 2014/65/EU, including a new point (11), together with the definition of Directive 2004/39/EC instead of Council Directive 93/22/EEC of 10 May 1993. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_493)
 
-The list of financial instrument points referenced from Annex I, Section C is expanded to include point (11) in addition to points (5), (6), (7), (9) and (10), and the reference shifts to citing Directive 2014/65/EU for those points while separately identifying Directive 2004/39/EC, dated 21 April 2004, as the directive that did not apply on 31 December 2006. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_493)
-
-The earlier text's footnote reference to Council Directive 93/22/EEC of 10 May 1993 is removed and replaced by a footnote identifying Directive 2004/39/EC of the European Parliament and of the Council, including its full title and its repeal of Directive 93/22/EEC. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_493)
+Paragraph 2, which required the Commission to report to the European Parliament and the Council by 31 December 2015 on prudential supervision of certain investment firms and on possible amendments to Directive 2004/39/EC, has been removed entirely. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_493)
 
 *before* (`02013R0575-20200627`)
 
@@ -21158,9 +21160,9 @@ The earlier text's footnote reference to Council Directive 93/22/EEC of 10 May 1
 > Transitional provisions for large exposures
 > 1. Until 26 June 2021, the provisions on large exposures as laid down in Articles 387 to 403 of this Regulation shall not apply to investment firms, the main business of which consists exclusively of the provision of investment services or activities in relation to the financial instruments set out in points (5), (6), (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU and to which Directive 2004/39/EC of the European Parliament and of the Council
 > Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments amending Council Directives 85/611/EEC and 93/6/EEC and Directive 2000/12/EC of the European Parliament and of the Council and repealing Council Directive 93/22/EEC (OJ L 145, 30.4.2004, p. 1). did not apply on 31 December 2006.
-> 2. By 31 December 2015, the Commission shall, on the basis of public consultations and in the light of discussions with the competent authorities, report to the European Parliament and the Council on:
-> (a) an appropriate regime for the prudential supervision of investment firms whose main business consists exclusively of the provision of investment services or activities in relation to the commodity derivatives or derivatives contracts set out in points 5, 6, 7, 9 and 10 of Section C of Annex I to Directive 2004/39/EC;
-> (b) the desirability of amending Directive 2004/39/EC to create a further category of investment fi […truncated by emendrix: 7111 characters omitted…]
+> 3. By way of derogation from Article 400(2) and (3), Member States may, for a transitional period until the entry into force of any legal act following the review in accordance with Article 507, but not after 31 December 2028, fully or partially exempt the following exposures from the application of Article 395(1):
+> (a) covered bonds falling within Article 129(1), (3) and (6);
+> (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those region […truncated by emendrix: 6145 characters omitted…]
 
 **MODIFIED · Art. 498 — Exemption for Commodities dealers** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
