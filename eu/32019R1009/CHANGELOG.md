@@ -76,7 +76,7 @@ The remainder of the text shown is otherwise identical between the two versions,
 ### `02019R1009-20241120` → `02019R1009-20251230`
 
 - **Act** `eu:32019R1009` · **In force** not stated · **Detected** 2026-09-04
-- **Touched** 3 provisions — 3 substantive · 0 date-only · **0 disputed**
+- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
 - **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02019R1009-20241120` · `v2` = `02019R1009-20251230`
@@ -149,11 +149,11 @@ The remainder of the text shown is otherwise identical between the two versions,
 > 1. An EU fertilising product may contain substances and mixtures, except
 > The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 77480 characters omitted…]
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — Labelling requirements** · applies from: unchanged
 
 *within* `AN III PO 7 PTA (b)`
 
-In point 7(b), the reference to the requirements of Part II, section CMC 1, point 1(f) of Annex II was narrowed from listing sub-points (i), (ii), (iii) or (iv) to citing point 1(f) as a whole. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20251230#anx_III)
+In point 7(b), the reference to Part II, section CMC 1, point 1(f)(i), (ii), (iii) or (iv) of Annex II has been shortened to a reference to Part II, section CMC 1, point 1(f) of that Annex, dropping the sub-point letters (i) to (iv). [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20251230#anx_III)
 
 *before* (`02019R1009-20241120`)
 
@@ -170,7 +170,7 @@ In point 7(b), the reference to the requirements of Part II, section CMC 1, poin
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (fa) for products belonging to PFC 3 containing a polymer referred to in Part II, section CMC 9, point 1a, of Annex II:
-> (a) the time period following use during which the s […truncated by emendrix: 47648 characters omitted…]
+> (a) the time period following use during which the s […truncated by emendrix: 46339 characters omitted…]
 
 *after* (`02019R1009-20251230`)
 
@@ -187,7 +187,7 @@ In point 7(b), the reference to the requirements of Part II, section CMC 1, poin
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (fa) for products belonging to PFC 3 containing a polymer referred to in Part II, section CMC 9, point 1a, of Annex II:
-> (a) the time period following use during which the s […truncated by emendrix: 47624 characters omitted…]
+> (a) the time period following use during which the s […truncated by emendrix: 46315 characters omitted…]
 
 **MODIFIED · Annex IV — ANNEX IV** · applies from: unchanged
 
