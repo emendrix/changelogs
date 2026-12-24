@@ -570,7 +570,7 @@ The rest of Article 40, including the existing sentence on Directive 97/9/EC rep
 ### `02010R1095-20140523` → `02010R1095-20200101`
 
 - **Act** `eu:32010R1095` · **In force** 2020-01-01 · **Detected** 2026-08-13
-- **Touched** 68 provisions — 68 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Touched** 68 provisions — 68 substantive · 0 date-only · 0 with no text · **4 disputed**
 - **Diff** 12 inserted · 54 modified · 2 deleted · 0 renumbered · 0 deferred · 26 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1095-20140523` · `v2` = `02010R1095-20200101`
@@ -1383,8 +1383,6 @@ New paragraphs 4, 5 and 6 are added covering cooperation with competent authorit
 
 *amended by* `32019R2175`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
-
 Article 34, titled "Other tasks," which allowed the Authority to issue opinions to the European Parliament, Council and Commission and to issue opinions on certain prudential assessments of mergers and acquisitions, no longer appears in the later version of the text. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_34)
 
 *before* (`02010R1095-20140523`)
@@ -1852,8 +1850,6 @@ In the first paragraph, the phrase referring to instructions from 'any governmen
 **DELETED · Art. 50 — Report** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
 Article 50, which set out the Chairperson's obligations to make statements to the European Parliament and to submit a written report on the Authority's main activities, has been removed entirely and no longer appears in the text. [Art. 50, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_50)
 
