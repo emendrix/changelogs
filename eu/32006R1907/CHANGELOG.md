@@ -16,7 +16,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 - **Act** `eu:32006R1907` · **In force** not stated · **Detected** 2026-09-11
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20260511` · `v2` = `02006R1907-20260622`
 
