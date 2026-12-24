@@ -185,11 +185,11 @@ The text describing this new entry is cut off before its conditions are fully sh
 
 Table entries: 1 added, 0 amended, 0 removed: "Chlorpyrifos"
 
-The later version adds a new substance entry for Chlorpyrifos, listing its CAS number 2921-88-2 and EC number 220-864-4, at the end of Part A before Part B. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I)
+The table in Part A now includes a new entry for Chlorpyrifos, listing its CAS number 2921-88-2 and EC number 220-864-4, which was not present before. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I)
 
-This new entry states that, for that entry, point (b) of Article 4(1) applies to concentrations of chlorpyrifos equal to or below 0,01 mg/kg (0,000001 % by weight) where present in substances, mixtures or articles. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I)
+This new entry specifies that Article 4(1), point (b), applies to concentrations of chlorpyrifos equal to or below 0,01 mg/kg (0,000001 % by weight) where it is present in substances, mixtures or articles. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I)
 
-No such entry for chlorpyrifos appears in the earlier version of Annex I. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260101#anx_I)
+No other wording in Part A or Part B of the Annex was altered between the two versions. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I)
 
 *before* (`02019R1021-20260101`)
 
@@ -199,10 +199,10 @@ No such entry for chlorpyrifos appears in the earlier version of Annex I. [Annex
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive) (OJ L 263, 9.10.2007, p.1).
 > Regulation (EC) No 216/2008 of the European Parliament and of the Council of 20 February 2008 on common rules in the field of civil aviation and establishing a European Aviation Safety Agency, and repealing Council Directive 91/670/EEC, Regulation (EC) No 1592/2002 and Directive 2004/36/EC (OJ L 79, 19.3.2008, p. 1).
-> Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 36026 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been replaced by chlorine atoms.
+> Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regul […truncated by emendrix: 33346 characters omitted…]
 
 *after* (`02019R1021-20260930`)
 
@@ -212,10 +212,10 @@ No such entry for chlorpyrifos appears in the earlier version of Annex I. [Annex
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive) (OJ L 263, 9.10.2007, p.1).
 > Regulation (EC) No 216/2008 of the European Parliament and of the Council of 20 February 2008 on common rules in the field of civil aviation and establishing a European Aviation Safety Agency, and repealing Council Directive 91/670/EEC, Regulation (EC) No 1592/2002 and Directive 2004/36/EC (OJ L 79, 19.3.2008, p. 1).
-> Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 36274 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been replaced by chlorine atoms.
+> Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regul […truncated by emendrix: 33594 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20260930 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20260101 -->
