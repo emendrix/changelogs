@@ -1097,9 +1097,9 @@ All other wording, entries, substance identifications, concentration limits and 
 
 Table entries: none changed.
 
-Paragraph 2 of the preamble changes the required warning wording from "contains formaldehyde" to "releases formaldehyde", and changes the labelling trigger from a formaldehyde concentration exceeding 0,05 % to a total released formaldehyde concentration exceeding 0,001 % (10 ppm), now applying irrespective of whether one or more formaldehyde-releasing substances are present. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_V)
+Point 2 of the preamble changes the required label warning from "contains formaldehyde" to "releases formaldehyde" and lowers the stated threshold for triggering that warning from a formaldehyde concentration exceeding 0,05 % to a released formaldehyde concentration exceeding 0,001 % (10 ppm), adding that this applies irrespective of whether the finished product contains one or more formaldehyde-releasing substances. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_V)
 
-A new sentence is added after paragraph 2 stating that finished products containing the substances referred to in that paragraph which comply with the Regulation as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and made available on the Union market until 31 July 2026. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_V)
+A new sentence is added stating that finished products containing such substances which comply with the Regulation as applicable on 30 July 2022 may continue to be placed on the Union market until 31 July 2024 and made available on the Union market until 31 July 2026. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_V)
 
 *before* (`02009R1223-20220301`)
 
@@ -1112,8 +1112,6 @@ A new sentence is added after paragraph 2 stating that finished products contain
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
 > For other uses than preservatives, see Annex III, entry No 45.
@@ -1122,7 +1120,9 @@ A new sentence is added after paragraph 2 stating that finished products contain
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on a lar […truncated by emendrix: 14714 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, see Annex III, entry No 197.
+> For use other than as a preservative, […truncated by emendrix: 13987 characters omitted…]
 
 *after* (`02009R1223-20220731`)
 
@@ -1136,11 +1136,12 @@ A new sentence is added after paragraph 2 stating that finished products contain
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 15142 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 14415 characters omitted…]
 
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1148,11 +1149,11 @@ A new sentence is added after paragraph 2 stating that finished products contain
 
 Table entries: 0 added, 2 amended, 0 removed: Reference number 4, Reference number 10
 
-A transitional statement was added allowing cosmetic products containing the substance and complying with the Regulation as it applied on 27 July 2022 to remain on the Union market until 28 January 2023 and to be made available until 28 July 2023, together with a new statement that Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI)
+A transitional note was added stating that cosmetic products containing the substance and complying with the rules applicable on 27 July 2022 may continue to be placed on the Union market until 28 January 2023 and made available until 28 July 2023. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI)
 
-The entry for Oxybenzone (Benzophenone-3) was changed from a single maximum concentration and warning to separate maximum concentrations and conditions for face, hand and lip products, for body products, and for other products, each with its own percentage limit and wording on use as a UV filter versus product protection. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI)
+A new instruction was added requiring that Benzophenone, where present as an impurity and/or degradation product of Octocrylene, be kept at trace level. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI)
 
-The entry for Octocrylene was changed from a single 10% maximum concentration to separate maximum concentrations of 9% for propellant spray products and 10% for other products. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI)
+The entries for Benzophenone-3 (reference 4) and Octocrylene (reference 10) were restructured to set out separate maximum concentrations and usage conditions by product type, including face, hand, lip, body, propellant and pump spray categories, with specific percentage limits and warning text for each category, replacing the single maximum concentration and warning previously given for each substance. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220731#anx_VI)
 
 *before* (`02009R1223-20220301`)
 
@@ -1168,7 +1169,7 @@ The entry for Octocrylene was changed from a single 10% maximum concentration to
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 7209 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 7137 characters omitted…]
 
 *after* (`02009R1223-20220731`)
 
@@ -1184,7 +1185,7 @@ The entry for Octocrylene was changed from a single 10% maximum concentration to
 > Reference number Substance identification Conditions Wording of conditions of use and warnings
 > Chemical name/INN/XAN Name of Common Ingredients Glossary CAS number EC number Product type, body parts Maximum concentration in ready for use preparation Other
 > a b c d e f g h i
-> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 8072 characters omitted…]
+> 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalat […truncated by emendrix: 8000 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20220731 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20220301 -->
