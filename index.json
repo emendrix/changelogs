@@ -22,15 +22,15 @@
       "key": "32008R0765",
       "title": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)",
       "index": "eu/32008R0765/index.json",
-      "index_sha256": "eb13fc6b799f598762c309d28d69dc54fcd5aa87f2b40bdccd72c27eccf292de",
+      "index_sha256": "c626e54d6c063a82ec82648f24053357b5990137bc15e59c142ca8bc9b192486",
       "events": 1,
-      "changes": 3,
-      "provisions": 3,
-      "disputed": 3,
+      "changes": 18,
+      "provisions": 18,
+      "disputed": 18,
       "newest_version": "02008R0765-20210716",
       "newest_in_force": "2021-07-16",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",

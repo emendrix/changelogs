@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -16,21 +16,21 @@
   "summary": {
     "inserted": 0,
     "modified": 3,
-    "deleted": 0,
+    "deleted": 15,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 3,
-    "unchanged_units": 45,
-    "disputed": 3
+    "touched_units": 18,
+    "unchanged_units": 28,
+    "disputed": 18
   },
   "counts": {
-    "touched": 3,
-    "substantive": 1,
+    "touched": 18,
+    "substantive": 18,
     "date_only": 0,
-    "textless": 2,
-    "disputed": 3,
+    "textless": 0,
+    "disputed": 18,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 0
   },
   "changes": [
     {
@@ -45,11 +45,15 @@
           "version": "02008R0765-20210716",
           "location": "AR 1"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Subject matter and scope",
+        "before": "Article 1\nSubject matter and scope\n1. This Regulation lays down rules on the organisation and operation of accreditation of conformity assessment bodies performing conformity assessment activities.\n2. This Regulation provides a framework for the market surveillance of products to ensure that those products fulfil requirements providing a high level of protection of public interests, such as health and safety in general, health and safety at the workplace, the protection of consumers, protection of the environment and security.\n3. This Regulation provides a framework for controls on products from third countries.\n4. This Regulation lays down the general principles of the CE marking.",
+        "after": "Article 1\nSubject matter and scope\n1. This Regulation lays down rules on the organisation and operation of accreditation of conformity assessment bodies performing conformity assessment activities.\n4. This Regulation lays down the general principles of the CE marking.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 1 PA 2",
+          "AR 1 PA 3"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -61,14 +65,15 @@
         "dates_added": [],
         "in_force": "2021-07-16",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -84,13 +89,78 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "instruction_silent"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The paragraph stating that the Regulation provides a framework for the market surveillance of products to ensure a high level of protection of public interests has been removed.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 1"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_1",
+              "label": "Art. 1, 32008R0765"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "02008R0765-20210716",
+                "location": "AR 1"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R0765-20210716#art_1",
+              "label": "Art. 1, 02008R0765-20210716"
+            }
+          ]
+        },
+        {
+          "text": "The paragraph stating that the Regulation provides a framework for controls on products from third countries has also been removed, leaving only the paragraphs on accreditation and CE marking.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 1"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_1",
+              "label": "Art. 1, 32008R0765"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "02008R0765-20210716",
+                "location": "AR 1"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R0765-20210716#art_1",
+              "label": "Art. 1, 02008R0765-20210716"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -104,11 +174,20 @@
           "version": "02008R0765-20210716",
           "location": "AR 2"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Definitions",
+        "before": "Article 2\nDefinitions\nFor the purposes of this Regulation the following definitions shall apply:\n1. making available on the market shall mean any supply of a product for distribution, consumption or use on the Community market in the course of a commercial activity, whether in return for payment or free of charge;\n2. placing on the market shall mean the first making available of a product on the Community market;\n3. manufacturer shall mean any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under his name or trademark;\n4. authorised representative shall mean any natural or legal person established within the Community who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks with regard to the latter's obligations under the relevant Community legislation;\n5. importer shall mean any natural or legal person established within the Community who places a product from a third country on the Community market;\n6. distributor shall mean any natural or legal person in the supply chain, other than the manufacturer or the importer, who makes a product available on the market;\n7. economic operators shall mean the manufacturer, the authorised representative, the importer and the distributor;\n8. technical specification shall mean a document that prescribes technical requirements to be fulfilled by a product, process or service;\n9. harmonised standard shall mean a standard adopted by one of the European standardisation bodies listed in Annex I to Directive 98/34/EC of the European Parliament and of the Council of 22 June 1998 laying down a procedure for the provision of information in the field of technical standards and regulations and of rules on Information Society services\nOJ L 204, 21.7.1998, p. 37. Directive as last amended by Council Directive 2006/96/EC (OJ L 363, 20.12.2006, p. 81). on the basis of a request made by the Commission in accordance with Article 6 of that Directive;\n10. accreditation shall mean an attestation by a national accreditation body that a conformity assessment body meets the requirements set by harmonised standards and, where applicable, any additional requirements including those set out in relevant sectoral schemes, to carry out a specific conformity assessment activity;\n11. national accreditation body shall mean the sole body in a Member State that performs accreditation with authority derived from the State;\n12. conformity assessment shall mean the process demonstrating whether specified requirements relating to a product, process, service, system, person or body have been fulfilled;\n13. conformity assessment body shall mean a body that performs conformity assessment activities including calibration, testing, certification and inspection;\n14. recall shall mean any measure aimed at achieving the return of a product that has already been made available to the end user;\n15. withdrawal shall mean any measure aimed at preventing a product in the supply chain from being made available on the market;\n16. peer evaluation shall mean a process for the assessment of a national accreditation body by other national accreditation bodies, carried out in accordance with the requirements of this Regulation, and, where applicable, additional sectoral technical specifications;\n17. market surveillance shall mean the activities carried out and measures taken by public authorities to ensure that products comply with the requirements set out in the relevant Community harmonisation legislation and do not endanger health, safety or any other aspect of public interest protection;\n18. market surveillance authority shall mean an authority of a Member State responsible for carrying out market surveillance on its territory;\n19. release for free circulation shall mean the procedure laid down in Article 79 of Council Regulation (EEC) No 2913/92 of 12 October 1992 establishing the Community Customs Code\nOJ L 302, 19.10.1992, p. 1. Regulation as last amended by Regulation (EC) No 1791/2006 (OJ L 363, 20.12.2006, p. 1).;\n20. CE marking shall mean a marking by which the manufacturer indicates that the product is in conformity with the applicable requirements set out in Community harmonisation legislation providing for its affixing;\n21. Community harmonisation legislation shall mean any Community legislation harmonising the conditions for the marketing of products.",
+        "after": "Article 2\nDefinitions\nFor the purposes of this Regulation the following definitions shall apply:\n3. manufacturer shall mean any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under his name or trademark;\n4. authorised representative shall mean any natural or legal person established within the Community who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks with regard to the latter's obligations under the relevant Community legislation;\n5. importer shall mean any natural or legal person established within the Community who places a product from a third country on the Community market;\n6. distributor shall mean any natural or legal person in the supply chain, other than the manufacturer or the importer, who makes a product available on the market;\n7. economic operators shall mean the manufacturer, the authorised representative, the importer and the distributor;\n8. technical specification shall mean a document that prescribes technical requirements to be fulfilled by a product, process or service;\n9. harmonised standard shall mean a standard adopted by one of the European standardisation bodies listed in Annex I to Directive 98/34/EC of the European Parliament and of the Council of 22 June 1998 laying down a procedure for the provision of information in the field of technical standards and regulations and of rules on Information Society services\nOJ L 204, 21.7.1998, p. 37. Directive as last amended by Council Directive 2006/96/EC (OJ L 363, 20.12.2006, p. 81). on the basis of a request made by the Commission in accordance with Article 6 of that Directive;\n10. accreditation shall mean an attestation by a national accreditation body that a conformity assessment body meets the requirements set by harmonised standards and, where applicable, any additional requirements including those set out in relevant sectoral schemes, to carry out a specific conformity assessment activity;\n11. national accreditation body shall mean the sole body in a Member State that performs accreditation with authority derived from the State;\n12. conformity assessment shall mean the process demonstrating whether specified requirements relating to a product, process, service, system, person or body have been fulfilled;\n13. conformity assessment body shall mean a body that performs conformity assessment activities including calibration, testing, certification and inspection;\n16. peer evaluation shall mean a process for the assessment of a national accreditation body by other national accreditation bodies, carried out in accordance with the requirements of this Regulation, and, where applicable, additional sectoral technical specifications;\n20. CE marking shall mean a marking by which the manufacturer indicates that the product is in conformity with the applicable requirements set out in Community harmonisation legislation providing for its affixing;\n21. Community harmonisation legislation shall mean any Community legislation harmonising the conditions for the marketing of products.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 2 ALN 1 PO 1",
+          "AR 2 ALN 1 PO 2",
+          "AR 2 ALN 1 PO 14",
+          "AR 2 ALN 1 PO 15",
+          "AR 2 ALN 1 PO 17",
+          "AR 2 ALN 1 PO 18",
+          "AR 2 ALN 1 PO 19"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -116,18 +195,22 @@
             "display_name": null
           }
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "1992-10-12"
+        ],
         "dates_added": [],
         "in_force": "2021-07-16",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -143,13 +226,1207 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "instruction_silent"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The definitions for points 1, 2, 14, 15, 17, 18 and 19 — covering making available on the market, placing on the market, recall, withdrawal, market surveillance, market surveillance authority, and release for free circulation — no longer appear in the article.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 2"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_2",
+              "label": "Art. 2, 32008R0765"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "02008R0765-20210716",
+                "location": "AR 2"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R0765-20210716#art_2",
+              "label": "Art. 2, 02008R0765-20210716"
+            }
+          ]
+        },
+        {
+          "text": "The remaining definitions, numbered 3 through 13, 16, 20 and 21, are retained with the same wording in both versions.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 2"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_2",
+              "label": "Art. 2, 32008R0765"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "02008R0765-20210716",
+                "location": "AR 2"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R0765-20210716#art_2",
+              "label": "Art. 2, 02008R0765-20210716"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 15"
+        },
+        "heading": "Scope",
+        "before": "Article 15\nScope\n1. Articles 16 to 26 shall apply to products covered by Community harmonisation legislation.\n2. Each of the provisions of Articles 16 to 26 shall apply in so far as there are no specific provisions with the same objective in Community harmonisation legislation.\n3. The application of this Regulation shall not prevent market surveillance authorities from taking more specific measures as provided for in Directive 2001/95/EC.\n4. For the purposes of Articles 16 to 26, a product shall mean a substance, preparation or good produced through a manufacturing process other than food, feed, living plants and animals, products of human origin and products of plants and animals relating directly to their future reproduction.\n5. Articles 27, 28 and 29 shall apply to all products covered by Community legislation in so far as other Community legislation does not contain specific provisions relating to the organisation of border controls.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 15, which had set out the scope of Articles 16 to 26 and defined the term 'product' for their purposes, along with rules on border controls under Articles 27 to 29, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 15"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_15",
+              "label": "Art. 15, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 16"
+        },
+        "heading": "General requirements",
+        "before": "Article 16\nGeneral requirements\n1. Member States shall organise and carry out market surveillance as provided for in this Chapter.\n2. Market surveillance shall ensure that products covered by Community harmonisation legislation which, when used in accordance with their intended purpose or under conditions which can be reasonably foreseen and when properly installed and maintained, are liable to compromise the health or safety of users, or which otherwise do not conform to applicable requirements set out in Community harmonisation legislation are withdrawn or their being made available on the market is prohibited or restricted and that the public, the Commission and the other Member States are informed accordingly.\n3. National market surveillance infrastructures and programmes shall ensure that effective measures can be taken in relation to any product category subject to Community harmonisation legislation.\n4. Market surveillance shall cover products assembled or manufactured for the manufacturer's own use where Community harmonisation legislation provides that its provisions shall apply to such products.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 16, which set out general requirements for Member States to organise and carry out market surveillance, including ensuring withdrawal, prohibition or restriction of non-conforming products and informing the public, Commission and other Member States, as well as provisions on national surveillance infrastructure and coverage of self-manufactured products, no longer appears in the later text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 16"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_16",
+              "label": "Art. 16, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 17"
+        },
+        "heading": "Information obligations",
+        "before": "Article 17\nInformation obligations\n1. Member States shall inform the Commission of their market surveillance authorities and their areas of competence. The Commission shall transmit that information to the other Member States.\n2. Member States shall ensure that the public is aware of the existence, responsibilities and identity of national market surveillance authorities, and of how those authorities may be contacted.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision requiring Member States to inform the Commission of their market surveillance authorities and areas of competence, and to make the public aware of those authorities and how to contact them, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 17"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_17",
+              "label": "Art. 17, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 18"
+        },
+        "heading": "Obligations of the Member States as regards organisation",
+        "before": "Article 18\nObligations of the Member States as regards organisation\n1. Member States shall establish appropriate communication and coordination mechanisms between their market surveillance authorities.\n2. Member States shall establish adequate procedures in order to:\n(a) follow up complaints or reports on issues relating to risks arising in connection with products subject to Community harmonisation legislation;\n(b) monitor accidents and harm to health which are suspected to have been caused by those products;\n(c) verify that corrective action has been taken; and\n(d) follow up scientific and technical knowledge concerning safety issues.\n3. Member States shall entrust market surveillance authorities with the powers, resources and knowledge necessary for the proper performance of their tasks.\n4. Member States shall ensure that market surveillance authorities exercise their powers in accordance with the principle of proportionality.\n5. Member States shall establish, implement and periodically update their market surveillance programmes. Member States shall draw up either a general market surveillance programme or sector specific programmes, covering the sectors in which they conduct market surveillance, communicate those programmes to the other Member States and the Commission and make them available to the public, by way of electronic communication and, where appropriate, by other means. The first such communication shall be effected by 1 January 2010. Subsequent updates of the programmes shall be made public in the same manner. Member States may cooperate with all relevant stakeholders to those ends.\n6. Member States shall periodically review and assess the functioning of their surveillance activities. Such reviews and assessments shall be carried out at least every fourth year and the results thereof shall be communicated to the other Member States and the Commission and be made available to the public, by way of electronic communication and, where appropriate, by other means.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 18, which set out obligations for Member States regarding communication and coordination between market surveillance authorities, procedures for following up complaints and monitoring accidents, resourcing of authorities, proportionality in exercising powers, and the establishment, publication and periodic review of market surveillance programmes, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 18"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_18",
+              "label": "Art. 18, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 19"
+        },
+        "heading": "Market surveillance measures",
+        "before": "Article 19\nMarket surveillance measures\n1. Market surveillance authorities shall perform appropriate checks on the characteristics of products on an adequate scale, by means of documentary checks and, where appropriate, physical and laboratory checks on the basis of adequate samples. When doing so they shall take account of established principles of risk assessment, complaints and other information.\nMarket surveillance authorities may require economic operators to make such documentation and information available as appear to them to be necessary for the purpose of carrying out their activities, and, where it is necessary and justified, enter the premises of economic operators and take the necessary samples of products. They may destroy or otherwise render inoperable products presenting a serious risk where they deem it necessary.\nWhere economic operators present test reports or certificates attesting conformity issued by an accredited conformity assessment body, market surveillance authorities shall take due account of such reports or certificates.\n2. Market surveillance authorities shall take appropriate measures to alert users within their territories within an adequate timeframe of hazards they have identified relating to any product so as to reduce the risk of injury or other damage.\nThey shall cooperate with economic operators regarding actions which could prevent or reduce risks caused by products made available by those operators.\n3. Where the market surveillance authorities of one Member State decide to withdraw a product manufactured in another Member State, they shall inform the economic operator concerned at the address indicated on the product in question or in the documentation accompanying that product.\n4. Market surveillance authorities shall carry out their duties independently, impartially and without bias.\n5. Market surveillance authorities shall observe confidentiality where necessary in order to protect commercial secrets or to preserve personal data pursuant to national legislation, subject to the requirement that information be made public under this Regulation to the fullest extent necessary in order to protect the interests of users in the Community.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out market surveillance measures, including authorities' powers to carry out checks, require documentation, enter premises, destroy non-compliant products, alert users to hazards, cooperate with economic operators, notify authorities in other Member States, and observe confidentiality, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 19"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_19",
+              "label": "Art. 19, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 20"
+        },
+        "heading": "Products presenting a serious risk",
+        "before": "Article 20\nProducts presenting a serious risk\n1. Member States shall ensure that products which present a serious risk requiring rapid intervention, including a serious risk the effects of which are not immediate, are recalled, withdrawn or that their being made available on their market is prohibited, and that the Commission is informed without delay thereof, in accordance with Article 22.\n2. The decision whether or not a product represents a serious risk shall be based on an appropriate risk assessment which takes account of the nature of the hazard and the likelihood of its occurrence. The feasibility of obtaining higher levels of safety or the availability of other products presenting a lesser degree of risk shall not constitute grounds for considering that a product presents a serious risk.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision defining serious-risk products, including the obligation to ensure recall, withdrawal or prohibition of such products and the criteria for assessing whether a product presents a serious risk, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 20"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_20",
+              "label": "Art. 20, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 21"
+        },
+        "heading": "Restrictive measures",
+        "before": "Article 21\nRestrictive measures\n1. Member States shall ensure that any measure taken, pursuant to the relevant Community harmonisation legislation, to prohibit or restrict the product's being made available on the market, to withdraw it from the market or to recall it, is proportionate and states the exact grounds on which it is based.\n2. Such measures shall be communicated without delay to the relevant economic operator, which shall at the same time be informed of the remedies available under the law of the Member State concerned and of the time limits to which such remedies are subject.\n3. Prior to the adoption of a measure referred to in paragraph 1, the economic operator concerned shall be given the opportunity to be heard within an appropriate period of not less than 10 days, unless such consultation is not possible because of the urgency of the measure to be taken, as justified by health or safety requirements or other grounds relating to the public interests covered by the relevant Community harmonisation legislation. If action has been taken without the operator's being heard, the operator shall be given the opportunity to be heard as soon as possible and the action taken shall be reviewed promptly thereafter.\n4. Any measure referred to in paragraph 1 shall be promptly withdrawn or amended upon the economic operator's demonstrating that he has taken effective action.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 21, which set out requirements that restrictive measures be proportionate, give exact grounds, be communicated to the economic operator with information on remedies and time limits, allow the operator an opportunity to be heard, and be withdrawn or amended once effective action is demonstrated, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 21"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_21",
+              "label": "Art. 21, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 22"
+        },
+        "heading": "Exchange of information — Community Rapid Information System",
+        "before": "Article 22\nExchange of information — Community Rapid Information System\n1. Where a Member State takes or intends to take a measure in accordance with Article 20 and considers that the reasons which prompted the measure or the effects of the measure go beyond its territory, it shall immediately notify the Commission of that measure, in accordance with paragraph 4 of this Article. It shall also inform the Commission without delay of the modification or withdrawal of any such measure.\n2. If a product presenting a serious risk has been made available on the market, Member States shall notify the Commission of any voluntary measures taken and communicated by an economic operator.\n3. The information provided in accordance with paragraphs 1 and 2 shall include all available details, in particular the data necessary for the identification of the product, the origin and the supply chain of the product, the related risk, the nature and the duration of the national measure taken and any voluntary measures taken by economic operators.\n4. For the purposes of paragraphs 1, 2 and 3, the market surveillance and information exchange system provided for in Article 12 of Directive 2001/95/EC shall be used. Paragraphs 2, 3 and 4 of Article 12 of that Directive shall apply mutatis mutandis.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 22, which set out obligations for Member States to notify the Commission of national measures and voluntary measures concerning products presenting a serious risk, and to use the market surveillance and information exchange system referred to in Directive 2001/95/EC, no longer appears in the later version.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 22"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_22",
+              "label": "Art. 22, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 23"
+        },
+        "heading": "General information support system",
+        "before": "Article 23\nGeneral information support system\n1. The Commission shall develop and maintain a general archiving and exchange of information system, using electronic means, on issues relating to market surveillance activities, programmes and related information on non-compliance with Community harmonisation legislation. The system shall appropriately reflect notifications and information provided under Article 22.\n2. For the purposes of paragraph 1, Member States shall provide the Commission with information at their disposal and not already provided under Article 22 on products presenting a risk regarding, in particular, identification of risks, results of testing carried out, provisional restrictive measures taken, contacts with the economic operators concerned and justification for action or inaction.\n3. Without prejudice to Article 19(5) or to national legislation in the area of confidentiality, the safeguarding of confidentiality with regard to the information content shall be ensured. The protection of confidentiality shall not prevent the dissemination to market surveillance authorities of information relevant to ensuring the effectiveness of market surveillance activities.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 23, which set out the Commission's obligation to develop and maintain a general information archiving and exchange system on market surveillance activities, non-compliance, and related risk data, along with Member States' obligation to supply supplementary risk information and confidentiality safeguards, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 23"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_23",
+              "label": "Art. 23, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 24"
+        },
+        "heading": "Principles of cooperation between the Member States and the Commission",
+        "before": "Article 24\nPrinciples of cooperation between the Member States and the Commission\n1. Member States shall ensure efficient cooperation and exchange of information between their market surveillance authorities and those of the other Member States and between their own authorities and the Commission and the relevant Community agencies regarding their market surveillance programmes and all issues relating to products presenting risks.\n2. For the purposes of paragraph 1, the market surveillance authorities of one Member State shall give the market surveillance authorities of other Member States assistance on an adequate scale by supplying information or documentation, by carrying out appropriate investigations or any other appropriate measure and by participating in investigations initiated in other Member States.\n3. The Commission shall collect and organise such data on national market surveillance measures as will enable it to fulfil its obligations.\n4. Any information provided by an economic operator under Article 21(3) or otherwise shall be included when the reporting Member State notifies other Member States and the Commission of its findings and actions. Any subsequent information shall be clearly identified as relating to the information already provided.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out principles of cooperation between Member States and the Commission on market surveillance, including information exchange, mutual assistance, data collection by the Commission, and handling of economic operator information, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 24"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_24",
+              "label": "Art. 24, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 25"
+        },
+        "heading": "Sharing of resources",
+        "before": "Article 25\nSharing of resources\n1. Market surveillance initiatives designed to share resources and expertise between the competent authorities of the Member States may be set up by the Commission or the Member States concerned. Such initiatives shall be coordinated by the Commission.\n2. For the purposes of paragraph 1, the Commission shall, in cooperation with the Member States:\n(a) develop and organise training programmes and exchanges of national officials;\n(b) develop, organise and set up programmes for the exchange of experience, information and best practice, programmes and actions for common projects, information campaigns, joint visit programmes and the consequent sharing of resources.\n3. Member States shall ensure that their competent authorities participate fully in the activities referred to in paragraph 2, where appropriate.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 25, which set out provisions on sharing of resources among Member State competent authorities and the Commission, including coordination of market surveillance initiatives, training programmes, and exchange of experience and best practice, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 25"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_25",
+              "label": "Art. 25, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 26"
+        },
+        "heading": "Cooperation with the competent authorities of third countries",
+        "before": "Article 26\nCooperation with the competent authorities of third countries\n1. Market surveillance authorities may cooperate with the competent authorities of third countries with a view to exchanging information and technical support, promoting and facilitating access to European systems and promoting activities relating to conformity assessment, market surveillance and accreditation.\nThe Commission shall, in cooperation with Member States, develop appropriate programmes for that purpose.\n2. Cooperation with the competent authorities of third countries shall take the form of, inter alia, the activities referred to in Article 25(2). Member States shall ensure that their competent authorities participate fully in those activities.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out cooperation between market surveillance authorities and the competent authorities of third countries, including the Commission's role in developing programmes for that purpose, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 26"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_26",
+              "label": "Art. 26, 32008R0765"
+            }
+          ]
+        },
+        {
+          "text": "The related provision describing the form such cooperation would take and Member States' obligation to ensure full participation of their competent authorities has also been removed.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 26"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_26",
+              "label": "Art. 26, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 27"
+        },
+        "heading": "Controls of products entering the Community market",
+        "before": "Article 27\nControls of products entering the Community market\n1. The authorities of the Member States in charge of the control of products entering the Community market shall have the powers and resources necessary for the proper performance of their tasks. They shall carry out appropriate checks on the characteristics of products on an adequate scale, in accordance with the principles set out in Article 19(1), before those products are released for free circulation.\n2. Where in a Member State more than one authority is responsible for market surveillance or external border controls, those authorities shall cooperate with each other, by sharing information relevant to their functions and otherwise as appropriate.\n3. The authorities in charge of external border controls shall suspend release of a product for free circulation on the Community market when any of the following findings are made in the course of the checks referred to in paragraph 1:\n(a) the product displays characteristics which give cause to believe that the product, when properly installed, maintained and used, presents a serious risk to health, safety, the environment or any other public interest referred to in Article 1;\n(b) the product is not accompanied by the written or electronic documentation required by the relevant Community harmonisation legislation or is not marked in accordance with that legislation;\n(c) the CE marking has been affixed to the product in a false or misleading manner.\nThe authorities in charge of external border controls shall immediately notify the market surveillance authorities of any such suspension.\n4. In the case of perishable products, the authorities in charge of external border controls shall, as far as possible, seek to ensure that any requirements they may impose with regard to the storage of products or the parking of vehicles used for transport are not incompatible with the preservation of those products.\n5. For the purposes of this Section, Article 24 shall apply in respect of authorities in charge of external border controls, without prejudice to the application of Community law providing for more specific systems of cooperation between those authorities.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out powers, cooperation duties, and suspension rules for authorities controlling products entering the Community market has been removed entirely, with no replacement text in its place.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 27"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_27",
+              "label": "Art. 27, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 28"
+        },
+        "heading": "Release of products",
+        "before": "Article 28\nRelease of products\n1. A product the release of which has been suspended by the authorities in charge of external border controls pursuant to Article 27 shall be released if, within three working days of the suspension of release, those authorities have not been notified of any action taken by the market surveillance authorities, and provided that all the other requirements and formalities pertaining to such release have been fulfilled.\n2. Where the market surveillance authorities find that the product in question does not present a serious risk to health and safety or cannot be regarded as being in breach of Community harmonisation legislation, that product shall be released, provided that all the other requirements and formalities pertaining to such release have been fulfilled.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 28, which set out the conditions under which a product whose release had been suspended at the external border would be released, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 28"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_28",
+              "label": "Art. 28, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32008R0765",
+            "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+          },
+          "version": "32008R0765",
+          "location": "AR 29"
+        },
+        "heading": "National measures",
+        "before": "Article 29\nNational measures\n1. Where the market surveillance authorities find that a product presents a serious risk, they shall take measures to prohibit that product from being placed on the market and shall require the authorities in charge of external border controls to include the following endorsement on the commercial invoice accompanying the product and on any other relevant accompanying document or, where data processing is carried out electronically, in the data-processing system itself:\nDangerous product — release for free circulation not authorised — Regulation (EC) No 765/2008.\n2. Where the market surveillance authorities find that a product does not comply with Community harmonisation legislation, they shall take appropriate action, which may, if necessary, include prohibiting the product's being placed on the market.\nWhere placing on the market is prohibited pursuant to the first subparagraph, the market surveillance authorities shall require the authorities in charge of external border controls not to release the product for free circulation and to include the following endorsement on the commercial invoice accompanying the product and on any other relevant accompanying document or, where data processing is carried out electronically, in the data-processing system itself:\nProduct not in conformity — release for free circulation not authorised — Regulation (EC) No 765/2008.\n3. Where that product is subsequently declared for a customs procedure other than release for free circulation and provided that the market surveillance authorities do not object, the endorsements set out in paragraphs 1 and 2 shall also be included, under the same conditions, on the documents used in connection with that procedure.\n4. Member States' authorities may destroy or otherwise render inoperable products presenting a serious risk where they deem it necessary and proportionate.\n5. Market surveillance authorities shall provide authorities in charge of external border controls with information on product categories in which a serious risk or non-compliance within the meaning of paragraphs 1 and 2 has been identified.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "31 annotations in (the act itself, 2021-07-16]; 17 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "absent",
+            "detail": "32019R1020, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 29, which set out procedures for market surveillance authorities to prohibit the placing on the market of products found to present a serious risk or to be non-compliant, to instruct border control authorities on endorsements for accompanying documents, and to allow destruction of dangerous products, has been removed in its entirety.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R0765",
+                  "display_name": "Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 (Text with EEA relevance)"
+                },
+                "version": "32008R0765",
+                "location": "AR 29"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_29",
+              "label": "Art. 29, 32008R0765"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -165,13 +1442,16 @@
         },
         "heading": "Activities eligible for Community financing",
         "before": "Article 32\nActivities eligible for Community financing\n1. The Community may finance the following activities in connection with the application of this Regulation:\n(a) the production and revision of sectoral accreditation schemes referred to in Article 13(3);\n(b) the activities of the secretariat of the body recognised under Article 14, such as the coordination of accreditation activities, the processing of technical work linked to the operation of the peer evaluation system, the provision of interested parties with information and the participation of the body in the activities of international organisations in the field of accreditation;\n(c) the drawing up and updating of contributions to guidelines in the fields of accreditation, notification to the Commission of conformity assessment bodies, conformity assessment and market surveillance;\n(d) inter-comparison activities linked to the operation of safeguard clauses;\n(e) the making available to the Commission of technical expertise for the purpose of assisting the Commission in its implementation of market surveillance administrative cooperation, including the financing of administrative cooperation groups, market surveillance decisions and safeguard clause cases;\n(f) the performance of preliminary or ancillary work in connection with the implementation of the conformity assessment, metrology, accreditation and market surveillance activities linked to the implementation of Community legislation, such as studies, programmes, evaluations, guidelines, comparative analyses, mutual joint visits, research work, the development and maintenance of databases, training activities, laboratory work, proficiency testing, inter-laboratory tests and conformity assessment work, as well as European market surveillance campaigns and similar activities;\n(g) activities carried out under programmes of technical assistance, cooperation with third countries and the promotion and enhancement of European conformity assessment, market surveillance and accreditation policies and systems among interested parties in the Community and at international level.\n2. The activities referred to in paragraph 1(a) shall be eligible for Community financing only if the Committee set up by Article 5 of Directive 98/34/EC has been consulted on the requests to be submitted to the body recognised under Article 14 of this Regulation.",
-        "after": "Article 32\nActivities eligible for Community financing\n1. The Community may finance the following activities in connection with the application of this Regulation:\n(a) the production and revision of sectoral accreditation schemes referred to in Article 13(3);\n(b) the activities of the secretariat of the body recognised under Article 14, such as the coordination of accreditation activities, the processing of technical work linked to the operation of the peer evaluation system, the provision of interested parties with information and the participation of the body in the activities of international organisations in the field of accreditation;\n(c) the drawing up and updating of contributions to guidelines in the fields of accreditation, notification to the Commission of conformity assessment bodies and conformity assessment;\n(d) inter-comparison activities linked to the operation of safeguard clauses;\n(e) the making available to the Commission of technical expertise for the purpose of assisting the Commission in its implementation of market surveillance administrative cooperation, including the financing of administrative cooperation groups, market surveillance decisions and safeguard clause cases;\n(f) the performance of preliminary or ancillary work in connection with the implementation of the conformity assessment, metrology and accreditation activities linked to the implementation of Community legislation, such as studies, programmes, evaluations, guidelines, comparative analyses, mutual joint visits, research work, the development and maintenance of databases, training activities, laboratory work, proficiency testing, inter-laboratory tests and conformity assessment work;\n(g) activities carried out under programmes of technical assistance, cooperation with third countries and the promotion and enhancement of European conformity assessment and accreditation policies and systems among interested parties in the Community and at international level.\n2. The activities referred to in paragraph 1(a) shall be eligible for Community financing only if the Committee set up by Article 5 of Directive 98/34/EC has been consulted on the requests to be submitted to the body recognised under Article 14 of this Regulation.",
+        "after": "Article 32\nActivities eligible for Community financing\n1. The Community may finance the following activities in connection with the application of this Regulation:\n(a) the production and revision of sectoral accreditation schemes referred to in Article 13(3);\n(b) the activities of the secretariat of the body recognised under Article 14, such as the coordination of accreditation activities, the processing of technical work linked to the operation of the peer evaluation system, the provision of interested parties with information and the participation of the body in the activities of international organisations in the field of accreditation;\n(c) the drawing up and updating of contributions to guidelines in the fields of accreditation, notification to the Commission of conformity assessment bodies and conformity assessment;\n(f) the performance of preliminary or ancillary work in connection with the implementation of the conformity assessment, metrology and accreditation activities linked to the implementation of Community legislation, such as studies, programmes, evaluations, guidelines, comparative analyses, mutual joint visits, research work, the development and maintenance of databases, training activities, laboratory work, proficiency testing, inter-laboratory tests and conformity assessment work;\n(g) activities carried out under programmes of technical assistance, cooperation with third countries and the promotion and enhancement of European conformity assessment and accreditation policies and systems among interested parties in the Community and at international level.\n2. The activities referred to in paragraph 1(a) shall be eligible for Community financing only if the Committee set up by Article 5 of Directive 98/34/EC has been consulted on the requests to be submitted to the body recognised under Article 14 of this Regulation.",
         "previous_location": null,
         "changed_within": [
           "AR 32 PA 1 ALN 1 PTA (c)",
           "AR 32 PA 1 ALN 1 PTA (f)",
-          "AR 32 PA 1 ALN 1 PTA (g)"
+          "AR 32 PA 1 ALN 1 PTA (g)",
+          "AR 32 PA 1 ALN 1 PTA (d)",
+          "AR 32 PA 1 ALN 1 PTA (e)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -212,7 +1492,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "In point (c), the phrase covering conformity assessment and market surveillance has been shortened to refer only to conformity assessment, dropping the reference to market surveillance.",
+          "text": "Point (c) no longer refers to market surveillance, mentioning only conformity assessment alongside accreditation and notification to the Commission of conformity assessment bodies.",
           "fallback": false,
           "citations": [
             {
@@ -244,7 +1524,7 @@
           ]
         },
         {
-          "text": "In point (f), the list of activities linked to Community legislation no longer includes market surveillance among the named fields, and the closing reference to European market surveillance campaigns and similar activities has been removed.",
+          "text": "Points (d) and (e), which previously covered inter-comparison activities linked to safeguard clauses and the provision of technical expertise for market surveillance administrative cooperation, are no longer present.",
           "fallback": false,
           "citations": [
             {
@@ -276,7 +1556,7 @@
           ]
         },
         {
-          "text": "In point (g), the reference to promotion and enhancement of policies and systems no longer mentions market surveillance, listing only conformity assessment and accreditation.",
+          "text": "Point (f) drops the reference to market surveillance activities and removes the mention of European market surveillance campaigns and similar activities, and point (g) likewise removes the reference to market surveillance among the listed policies and systems.",
           "fallback": false,
           "citations": [
             {
@@ -326,6 +1606,23 @@
         "signal": "structural_diff",
         "available": true,
         "units": [
+          "AR 1",
+          "AR 2",
+          "AR 15",
+          "AR 16",
+          "AR 17",
+          "AR 18",
+          "AR 19",
+          "AR 20",
+          "AR 21",
+          "AR 22",
+          "AR 23",
+          "AR 24",
+          "AR 25",
+          "AR 26",
+          "AR 27",
+          "AR 28",
+          "AR 29",
           "AR 32"
         ],
         "note": null,
@@ -523,18 +1820,18 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 1,
+        "left_units": 18,
         "right_units": 3,
-        "shared": 1,
-        "precision": 1.0,
-        "recall": 0.3333333333333333,
-        "f1": 0.5,
+        "shared": 3,
+        "precision": 0.16666666666666666,
+        "recall": 1.0,
+        "f1": 0.2857142857142857,
         "kind_mismatches": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 1,
+        "left_units": 18,
         "right_units": 1,
         "shared": 0,
         "precision": 0.0,
@@ -557,15 +1854,21 @@
     "disagreements": [
       {
         "unit": "AR 1",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata"
         ],
         "absent_from": [
-          "structural_diff",
           "instruction_parse"
         ],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "MODIFIED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -576,19 +1879,310 @@
       },
       {
         "unit": "AR 2",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata"
         ],
         "absent_from": [
-          "structural_diff",
           "instruction_parse"
         ],
         "kinds": [
           [
+            "structural_diff",
+            [
+              "MODIFIED"
+            ]
+          ],
+          [
             "corpus_metadata",
             [
               "MODIFIED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 15",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 16",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 17",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 18",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 19",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 20",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 21",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 22",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 23",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 24",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 25",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 26",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 27",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 28",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 29",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata",
+          "instruction_parse"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
             ]
           ]
         ]
@@ -619,10 +2213,7 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 1",
-      "AR 2"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": [
       "AN III"
     ]
@@ -701,7 +2292,112 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 18,
+      "repaired": 18,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 56583,
+        "output_tokens": 3405,
+        "requests": 19,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 1",
+      "occurrence": 0,
+      "digest": "sha256:40a2a6a094821eb0c6c002aee8367da534d10e35c018a32da82d585c4e5a8729"
+    },
+    {
+      "location": "AR 2",
+      "occurrence": 0,
+      "digest": "sha256:b9703b0403fd98db9826dd5b66e7867abd129460d9a8cc01c78eb8e69512dbec"
+    },
+    {
+      "location": "AR 15",
+      "occurrence": 0,
+      "digest": "sha256:64e5406c2b7a4badc5ca976edd6514e3be4b6f8517deb6fc917205047a955e40"
+    },
+    {
+      "location": "AR 16",
+      "occurrence": 0,
+      "digest": "sha256:7bf3a75b4eb16fbf877ea0636c610b7bae8e57bb0e7435b001289ebb6b9bcc4e"
+    },
+    {
+      "location": "AR 17",
+      "occurrence": 0,
+      "digest": "sha256:b8cbc7f183e111a7c4c29b362c6f09be8555608fa00ca2bf389ae3a2bef89226"
+    },
+    {
+      "location": "AR 18",
+      "occurrence": 0,
+      "digest": "sha256:82a5f774dfdeeff36e8d12743d418854e4ece7f3f1aba096a62f830086373d61"
+    },
+    {
+      "location": "AR 19",
+      "occurrence": 0,
+      "digest": "sha256:55bd0633132fd7eb918ec8e2d7a4a27cfd44c86de9c14a783e1973d8852514d1"
+    },
+    {
+      "location": "AR 20",
+      "occurrence": 0,
+      "digest": "sha256:050d7b89c6bfc60df1482889522a2e5ca8f12fd68c7020d6168b188677e56aee"
+    },
+    {
+      "location": "AR 21",
+      "occurrence": 0,
+      "digest": "sha256:9c1a93dfce3c5787e8dcf07b5e506e1f3f42c6bc8468a76680f7a61c44903097"
+    },
+    {
+      "location": "AR 22",
+      "occurrence": 0,
+      "digest": "sha256:004185fc2951e162dbddc5b8e0e9744eb10671757150d8f8df3c619e941ec913"
+    },
+    {
+      "location": "AR 23",
+      "occurrence": 0,
+      "digest": "sha256:76f872683018b14e8a7848d16eee19865943af921b8fe81df729f7be7a66019f"
+    },
+    {
+      "location": "AR 24",
+      "occurrence": 0,
+      "digest": "sha256:80a15b0d469a953e770ed901b46da243d0c3c0ededd2cbf5e1078255fa6e6dc1"
+    },
+    {
+      "location": "AR 25",
+      "occurrence": 0,
+      "digest": "sha256:6cb0b33258f468866136f83ebaa1ee490e2fdb524370ad697b73cf0a8f528ecc"
+    },
+    {
+      "location": "AR 26",
+      "occurrence": 0,
+      "digest": "sha256:9f547386320aa6b264857760e526fef34ef4aecd0c3e9a7885147653254f4d8d"
+    },
+    {
+      "location": "AR 27",
+      "occurrence": 0,
+      "digest": "sha256:ebdd6a5f4ddfd61cf3eb73a059f130bb098b18e5a3f0a700b2c88a426f3f800d"
+    },
+    {
+      "location": "AR 28",
+      "occurrence": 0,
+      "digest": "sha256:2147d8d58f2ddfeb93536a37bf08f21e81bd2a3b5bebdbd3affacd91ced02330"
+    },
+    {
+      "location": "AR 29",
+      "occurrence": 0,
+      "digest": "sha256:d975943352d63e827218308924d1b02e7cbece85cdca3f45e32ada2ae1fc79ab"
+    },
+    {
+      "location": "AR 32",
+      "occurrence": 0,
+      "digest": "sha256:f512b7c7e9e6891e9aca7aab813aab2f7f143108be7ddca09b77a6180f596372"
+    }
+  ]
 }
