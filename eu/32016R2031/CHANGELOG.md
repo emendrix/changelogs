@@ -648,7 +648,7 @@ Paragraph 6's list of provisions under which a delegated act is subject to the t
 ### `32016R2031` → `02016R2031-20191214`
 
 - **Act** `eu:32016R2031` · **In force** 2019-12-14 · **Detected** 2026-09-04
-- **Touched** 17 provisions — 17 substantive · 0 date-only · 0 with no text · **17 disputed**
+- **Touched** 17 provisions — 17 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 17 modified · 0 deleted · 0 renumbered · 0 deferred · 105 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32016R2031` · `v2` = `02016R2031-20191214`
@@ -658,8 +658,6 @@ Paragraph 6's list of provisions under which a delegated act is subject to the t
 **MODIFIED · Art. 2 — Definitions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 2 ALN 1 PO 6` · *dates* +2017-03-15 · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The definition of competent authority in point (6) was changed from a self-contained description naming the central authority or authorities of a Member State or third country responsible for organising official controls and other official activities, to a cross-reference pointing to the definition of competent authorities in Article 3(3) of Regulation (EU) 2017/625. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_2)
 
@@ -717,8 +715,6 @@ The later text also adds the full title and Official Journal citation details of
 
 *within* `AR 10 ALN 1`, `AR 10 ALN 2`, `AR 10 ALN 3`, `AR 10 ALN 4` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The provision now states that the required diagnosis must come from an official laboratory as referred to in Article 37 of Regulation (EU) 2017/625, rather than from an official laboratory designated by the competent authority under conditions set out in Union legislation on official controls, and this reference to the diagnosis basis has been merged into the first paragraph rather than being stated as a separate paragraph. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_10)
 
 The phrase describing where the pest was previously not known to be present now reads "the respective Member State" instead of "its Member State," and the confirmation duty is phrased as confirming whether the pest is present "or not" rather than simply confirming presence. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_10)
@@ -746,8 +742,6 @@ The paragraph on phytosanitary measures pending confirmation now refers to "the 
 
 *within* `AR 11 ALN 2` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The word describing the notification changed from singular to plural, and the reference identifying the single authority was changed from a general reference to Union legislation on official controls to a specific citation of Article 4(2) of Regulation (EU) 2017/625. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_11)
 
 *before* (`32016R2031`)
@@ -773,8 +767,6 @@ The word describing the notification changed from singular to plural, and the re
 **MODIFIED · Art. 25 — Contingency plans for priority pests** · applies from: unchanged
 
 *within* `AR 25 PA 2 ALN 1 PTA (a)` · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Point (a) now describes the trigger for the contingency plan as a confirmed or suspected presence of the priority pest, rather than an officially confirmed or suspected presence. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_25)
 
@@ -803,8 +795,6 @@ Point (a) also adds cross-references identifying the other public authorities as
 **MODIFIED · Art. 41 — Plants, plant products and other objects subject to special and equivalent requirements** · applies from: unchanged
 
 *within* `AR 41 PA 4 ALN 1` · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 In Article 41(4), the reference to a violation of paragraph 1 is clarified to specify paragraph 1 of this Article. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_41) [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_41)
 
@@ -836,8 +826,6 @@ The wording referring to the necessary measures under Union legislation on offic
 
 *within* `AR 44 PA 2 ALN 1` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The provision now specifies that the Commission's investigations in the third country are carried out in accordance with Article 120 of Regulation (EU) 2017/625, and adds a reference to paragraph 1 as being of this Article. [Art. 44, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_44)
 
 The prior sentence stating that such investigations shall comply with requirements for Commission investigations as referred to in Union legislation on official controls has been removed. [Art. 44, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_44)
@@ -865,8 +853,6 @@ The prior sentence stating that such investigations shall comply with requiremen
 **MODIFIED · Art. 49 — Temporary measures concerning plants, plant products and other objects likely to pose newly identified pest risks or other suspected phytosanitary risks** · applies from: unchanged
 
 *within* `AR 49 PA 6 ALN 3` · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The third subparagraph now specifies the cross-references as Article 103 and paragraph 2 'of this Regulation' and 'of this Article' respectively, where the earlier text simply referred to Article 103 and paragraph 2 without that qualifying phrase. [Art. 49, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_49) [Art. 49, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_49)
 
@@ -902,8 +888,6 @@ The reference to measures taken on the plants, plant products or other objects c
 
 *within* `AR 76 PA 4 ALN 1`, `AR 76 PA 4 ALN 2`, `AR 76 PA 5 ALN 1` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The sentence on informing Member States and operators through the electronic notification system now adds a cross-reference to point (a) of Article 132 of Regulation (EU) 2017/625. [Art. 76, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_76)
 
 The wording on the Commission's delegated act power is rephrased slightly, now describing the acts as supplementing this Regulation concerning the conditions for acceptance, rather than supplementing the conditions for acceptance directly. [Art. 76, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_76) [Art. 76, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_76)
@@ -938,8 +922,6 @@ The provision on electronic phytosanitary certificates no longer refers to a com
 
 *within* `AR 77 PA 1 ALN 1` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The phrase describing that the certificate no longer accompanies the plants, plant products or other objects was reworded without changing its meaning. [Art. 77, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_77) [Art. 77, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_77)
 
 The reference for the measures the competent authority must take was changed from a general mention of Union legislation on official controls to a specific reference to Article 66(3) of Regulation (EU) 2017/625. [Art. 77, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_77) [Art. 77, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_77)
@@ -967,8 +949,6 @@ The reference for the measures the competent authority must take was changed fro
 **MODIFIED · Art. 91 — Pest risk management plans** · applies from: unchanged
 
 *within* `AR 91 PA 1 ALN 2` · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The only change is in paragraph 1, where the sentence about authorised operators implementing an approved pest risk management plan possibly being subject to inspections with a reduced frequency now adds a cross-reference to point (b) of Article 22(3) of Regulation (EU) 2017/625. [Art. 91, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_91) [Art. 91, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_91)
 
@@ -1009,8 +989,6 @@ Paragraph 2 remains textually identical between the two versions. [Art. 91, v1](
 
 *within* `AR 94 PA 1 ALN 1` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The provision now specifies that the internal cross-references to Articles 87, 79(1), 80(1), 85 and 86 refer to this Regulation, and it replaces the earlier reference to checks by means of official controls at the border control post with a reference to checks under Article 49(1) of Regulation (EU) 2017/625. [Art. 94, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_94) [Art. 94, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_94)
 
 *before* (`32016R2031`)
@@ -1034,8 +1012,6 @@ The provision now specifies that the internal cross-references to Articles 87, 7
 **MODIFIED · Art. 100 — Phytosanitary certificate for export from the Union** · applies from: unchanged
 
 *within* `AR 100 PA 5 ALN 1` · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The only textual change is in paragraph 5, where the phrase describing the system through which electronic phytosanitary certificates for export are provided is changed from a description of a computerised information management system for official controls at Union level to a reference to the IMSOC. [Art. 100, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_100) [Art. 100, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_100)
 
@@ -1066,8 +1042,6 @@ The only textual change is in paragraph 5, where the phrase describing the syste
 **MODIFIED · Art. 101 — Phytosanitary certificate for re-export from the Union** · applies from: unchanged
 
 *within* `AR 101 PA 6 ALN 1` · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Paragraph 6 now refers to electronic phytosanitary certificates for re-export being provided through, or in electronic exchange with, the IMSOC, replacing the earlier wording that described a computerised information management system for official controls at Union level. [Art. 101, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_101) [Art. 101, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_101)
 
@@ -1101,8 +1075,6 @@ Paragraph 6 now refers to electronic phytosanitary certificates for re-export be
 
 *within* `AR 102 PA 4 ALN 1` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 In paragraph 4, the reference to a computerised information management system for official controls at Union level has been replaced with a reference to the IMSOC. [Art. 102, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_102) [Art. 102, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_102)
 
 *before* (`32016R2031`)
@@ -1133,8 +1105,6 @@ In paragraph 4, the reference to a computerised information management system fo
 
 *within* `AR 103 ALN 2` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The second sentence of the provision changes its reference from a computerised information management system for official controls at Union level to the IMSOC. [Art. 103, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_103) [Art. 103, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_103)
 
 *before* (`32016R2031`)
@@ -1154,8 +1124,6 @@ The second sentence of the provision changes its reference from a computerised i
 **MODIFIED · Art. 109 — Repeals** · applies from: unchanged
 
 *within* `AR 109 PA 1 ALN 1`, `AR 109 PA 1 ALN 1 PTA (a)`, `AR 109 PA 1 ALN 1 PTA (b)`, `AR 109 PA 1 ALN 1 PTA (c)`, `AR 109 PA 1 ALN 1 PTA (d)`, `AR 109 PA 1 ALN 1 PTA (e)`, `AR 109 PA 1 ALN 1 PTA (f)`, `AR 109 PA 1 ALN 1 PTA (g)`, `AR 109 PA 1 ALN 1 PTA (h)`, `AR 109 PA 1 ALN 1 PTA (i)`, `AR 109 PA 1 ALN 1 PTA (j)`, `AR 109 PA 1 ALN 1 PTA (k)`, `AR 109 PA 1 ALN 1 PTA (l)` · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Paragraph 1 no longer lists specific exempted provisions of Directive 2000/29/EC through points (a) to (l); instead it states that the repeal of that Directive is without prejudice to Article 165(2), (3) and (4) of Regulation (EU) 2017/625. [Art. 109, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R2031#art_109) [Art. 109, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R2031-20191214#art_109)
 

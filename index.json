@@ -577,15 +577,15 @@
       "key": "32016R2031",
       "title": "Regulation (EU) 2016/2031 of the European Parliament of the Council of 26 October 2016 on protective measures against pests of plants, amending Regulations (EU) No 228/2013, (EU) No 652/2014 and (EU) No 1143/2014 of the European Parliament and of the Council and repealing Council Directives 69/464/EEC, 74/647/EEC, 93/85/EEC, 98/57/EC, 2000/29/EC, 2006/91/EC and 2007/33/EC",
       "index": "eu/32016R2031/index.json",
-      "index_sha256": "2ecc86c93be91d0ac6f85e7bacb8921e1550287cc40ac08a7a22919f3e5da10f",
+      "index_sha256": "7ae5a81c1a1eb05ba1d6df71c1ce370eef26ae996cdfff59dc11317ef11ccbee",
       "events": 3,
       "changes": 38,
       "provisions": 34,
-      "disputed": 17,
+      "disputed": 1,
       "newest_version": "02016R2031-20260706",
       "newest_in_force": "2026-07-06",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
