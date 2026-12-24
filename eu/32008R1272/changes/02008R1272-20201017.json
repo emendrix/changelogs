@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -111,7 +111,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R0521 R; 32019R0521 M; 32019R0521 J; 32019R0521 A",
+            "detail": "32019R0521 J; 32019R0521 R; 32019R0521 M; 32019R0521 A",
             "change_types": [
               "MODIFIED"
             ]
@@ -277,7 +277,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R0521 M; 32019R0521 R; 32019R0521 A",
+            "detail": "32019R0521 M; 32019R0521 A; 32019R0521 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -406,7 +406,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R0521 R; 32019R0521 A; 32019R0521 J",
+            "detail": "32019R0521 R; 32019R0521 J; 32019R0521 A",
             "change_types": [
               "MODIFIED"
             ]
@@ -542,7 +542,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R0521 J; 32019R0521 R",
+            "detail": "32019R0521 R; 32019R0521 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -983,7 +983,8 @@
           "AN VI"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -999,7 +1000,117 @@
         "note": "74 annotations in (2020-05-01, 2020-10-17]",
         "claims": [
           {
-            "location": "AN I PRT 3 SCT 3.3.1.1",
+            "location": "AN II PRT I SCT 1.1.4",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.17",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.9.3.4.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.10.3.3 SECTION 3.10.3.3.1.1",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN II PRT I SCT 1.1.3",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.4.2",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN II PRT I SCT 1.1.5",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.4 SECTION 2.2.4.3",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.4.1.2",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.4.2.1.3.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.3 TABL 2.2.3",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1021,18 +1132,7 @@
             }
           },
           {
-            "location": "AN I PRT 3 SCT 3.10.3.3.1.2",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.1.2.1 TABL 3.1.1 TEXT",
+            "location": "AN I PRT 2 SCT 2.2.3 FIGURE 2.2.1",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1043,10 +1143,10 @@
             }
           },
           {
-            "location": "AN II PRT I SCT 1.1.4",
+            "location": "AN I PRT 3 SCT 3.3.1.1",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
-            "source": "32019R0521 M",
+            "source": "32019R0521 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32019R0521",
@@ -1054,7 +1154,95 @@
             }
           },
           {
-            "location": "AN II PRT II SCT 2.10 TIRE 3",
+            "location": "AN I PRT 1 SCT 1.1.3.7",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.1.4.3 TEXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.5.2.3.5",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN II PRT I SCT 1.1.1",
+            "change_type": "DELETED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN IV TAB 6.2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.1.1.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.8.3.4 SECTION 3.8.3.4.6",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.7.2.2",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN IV TAB 6.5 TXT",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1066,6 +1254,72 @@
           },
           {
             "location": "AN I PRT 2 SCT 2.1.4.3 PT (c) TABL 2.1.3",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN VI PRT 1 TAB 1.1 TEXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.8.1.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.4 SECTION 2.2.4.2",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.5.1.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.1.2.1 P 1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.3 TEXT",
             "change_type": "INSERTED",
             "in_force": "2020-10-17",
             "source": "32019R0521 J",
@@ -1109,51 +1363,7 @@
             }
           },
           {
-            "location": "AN I PRT 2 SCT 2.6.4.2",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.1.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.4.2.1.3.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.5.1.2",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN V PRT 1 SCT 1.2 TEXT",
+            "location": "AN IV TAB 6.5 TXT",
             "change_type": "INSERTED",
             "in_force": "2020-10-17",
             "source": "32019R0521 J",
@@ -1164,238 +1374,7 @@
             }
           },
           {
-            "location": "AN II PRT I SCT 1.1.5",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.8.3.4 SECTION 3.8.3.4.6",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.3 TABL 2.2.3",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.2.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.4 SECTION 2.2.4.2",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.6.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.10.1.3",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.3 FIGURE 2.2.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.4 SECTION 2.2.4.3",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.5.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN II PRT I SCT 1.1.3",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.12.2.1 TABL 2.12.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.4.3.3.2 TABL 3.4.6 NOTE 1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN III PRT 2 TAB 2.1 TEXT",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 A",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.8.3.4.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN IV TAB 6.4 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.17",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.5.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.2.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN II PRT I SCT 1.1.1",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 A",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN III PRT 1 TAB 1.1 TEXT",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 4 SCT 4.1.3.5.5.3.1",
+            "location": "AN I PRT 3 SCT 3.7.1.1",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1417,7 +1396,7 @@
             }
           },
           {
-            "location": "AN I PRT 2 SCT 2.2.4 SECTION 2.2.4.1",
+            "location": "AN IV TAB 6.4 TXT",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1428,304 +1407,7 @@
             }
           },
           {
-            "location": "AN I PRT 3 SCT 3.4.1.2",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.1.4.1 FIGURE 2.1.3",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.1.2.2 PT (f)",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.9.3.4.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 1 SCT 1.3.2.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN IV TAB 6.2 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.1.2.1 P 1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.3 TEXT",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.1.4.3 PT (c)",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.3 FIGURE 2.2.2",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 A",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.2.2",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.5.2.3.5",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2 TEXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.4.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN V PRT 1 SCT 1.2 TEXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.2.4.2",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN VI PRT 1 TAB 1.1 TEXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN II PRT I SCT 1.1.6",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 1 SCT 1.1.3.7",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.8.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 3 SCT 3.7.1.1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.1.4.3 TEXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN IV PA 1",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN IV TAB 6.5 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN VI PRT 1 TAB 1.1 TEXT",
-            "change_type": "INSERTED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.7.2.2",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN IV TAB 6.3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2020-10-17",
-            "source": "32019R0521 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R0521",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 2 SCT 2.1.4.1 L 3",
+            "location": "AN I PRT 4 SCT 4.1.3.5.5.3.1",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1747,10 +1429,87 @@
             }
           },
           {
-            "location": "AN I PRT 3 SCT 3.10.3.3 SECTION 3.10.3.3.1.1",
+            "location": "AN V PRT 1 SCT 1.2 TEXT",
             "change_type": "INSERTED",
             "in_force": "2020-10-17",
             "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.10.1.3",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN VI PRT 1 TAB 1.1 TEXT",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.2.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN IV TAB 6.3 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.4.1.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.1.2.1 TABL 3.1.1 TEXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.7.2.5.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32019R0521",
@@ -1769,10 +1528,10 @@
             }
           },
           {
-            "location": "AN IV TAB 6.5 TXT",
-            "change_type": "INSERTED",
+            "location": "AN II PRT I SCT 1.1.6",
+            "change_type": "MODIFIED",
             "in_force": "2020-10-17",
-            "source": "32019R0521 J",
+            "source": "32019R0521 M",
             "amending_act": {
               "corpus": "eu",
               "key": "32019R0521",
@@ -1780,7 +1539,62 @@
             }
           },
           {
-            "location": "AN I PRT 3 SCT 3.7.2.5.1",
+            "location": "AN I PRT 2 SCT 2.2 TEXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.1.2.2 PT (f)",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN IV TAB 6.1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.6.4.2",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.8.3.4.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN II PRT II SCT 2.10 TIRE 3",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1802,7 +1616,194 @@
             }
           },
           {
-            "location": "AN IV TAB 6.1 TXT",
+            "location": "AN V PRT 1 SCT 1.2 TEXT",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.3 FIGURE 2.2.2",
+            "change_type": "DELETED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN IV PA 1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.4 SECTION 2.2.4.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 1 SCT 1.3.2.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.1.4.1 FIGURE 2.1.3",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.1.4.3 PT (c)",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.4.3.3.2 TABL 3.4.6 NOTE 1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.12.2.1 TABL 2.12.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.2.2.2",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.5.1.2",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.10.3.3.1.2",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN III PRT 1 TAB 1.1 TEXT",
+            "change_type": "INSERTED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN III PRT 2 TAB 2.1 TEXT",
+            "change_type": "DELETED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.2.1.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.6.1.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 3 SCT 3.5.1.1",
+            "change_type": "MODIFIED",
+            "in_force": "2020-10-17",
+            "source": "32019R0521 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0521",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 SCT 2.1.4.1 L 3",
             "change_type": "MODIFIED",
             "in_force": "2020-10-17",
             "source": "32019R0521 R",
@@ -1812,14 +1813,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "32019R0521, 0.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed, nothing claimed in this window, so this signal has no reading of it",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1832,12 +1835,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1927,6 +1932,20 @@
         "schema_repairs": 3
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 6,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
