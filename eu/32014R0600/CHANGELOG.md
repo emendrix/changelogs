@@ -157,9 +157,9 @@ Paragraph 3 rephrases the description of the order data ESMA must specify, chang
 ### `02014R0600-20240109` → `02014R0600-20240328`
 
 - **Act** `eu:32014R0600` · **In force** 2024-03-28 · **Detected** 2026-08-13
-- **Touched** 52 provisions — 50 substantive · 0 date-only · 2 with no text · **2 disputed**
-- **Diff** 12 inserted · 38 modified · 2 deleted · 0 renumbered · 0 deferred · 45 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 52 provisions — 52 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Diff** 12 inserted · 38 modified · 2 deleted · 0 renumbered · 0 deferred · 43 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02014R0600-20240109` · `v2` = `02014R0600-20240328`
 
 ---
@@ -288,13 +288,13 @@ In paragraph 6(a), the list of matters ESMA's draft regulatory technical standar
 
 **MODIFIED · Art. 5 — Volume cap** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 5`, `AR 5 PA 1 ALN 1`, `AR 5 PA 1 ALN 1 PTA (a)`, `AR 5 PA 1 ALN 1 PTA (b)`, `AR 5 PA 1 ALN 2`, `AR 5 PA 4 ALN 1`, `AR 5 PA 7 ALN 1`, `AR 5 PA 7 ALN 1 PTA (a)`, `AR 5 PA 7 ALN 1 PTA (b)`, `AR 5 PA 8 ALN 1`, `AR 5 PA 9 ALN 1`, `AR 5 PA 9 ALN 2`, `AR 5 PA 9 ALN 3`, `AR 5 PA 10` · *dates* -2015-07-03 -2017-01-03 +2025-03-29 +2025-09-29 +2027-09-29 · *amended by* `32024R0791`
+*within* `AR 5`, `AR 5 PA 1 ALN 1`, `AR 5 PA 1 ALN 1 PTA (a)`, `AR 5 PA 1 ALN 1 PTA (b)`, `AR 5 PA 1 ALN 2`, `AR 5 PA 4 ALN 1`, `AR 5 PA 7 ALN 1`, `AR 5 PA 7 ALN 1 PTA (a)`, `AR 5 PA 7 ALN 1 PTA (b)`, `AR 5 PA 8 ALN 1`, `AR 5 PA 9 ALN 1`, `AR 5 PA 9 ALN 2`, `AR 5 PA 9 ALN 3`, `AR 5 PA 10`, `AR 5 PA 2`, `AR 5 PA 3`, `AR 5 PA 5`, `AR 5 PA 6` · *dates* -2015-07-03 -2017-01-03 +2025-03-29 +2025-09-29 +2027-09-29 · *amended by* `32024R0791`
 
-The dual volume cap mechanism, with separate 4% per-venue and 8% Union-wide thresholds and a six-month suspension period, is replaced by a single 7% Union-wide threshold applied to the double volume cap waiver, with suspension decided by trading venues themselves for a period of three months. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_5)
+The dual-cap structure of a 4% per-venue limit and an 8% Union-wide limit, along with the separate suspension mechanisms for each threshold, is replaced by a single 7% Union-wide limit on trading under the waiver in Article 4(1)(a), with trading venues themselves suspending use of that waiver for three months based on ESMA's published data. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_5)
 
-The ESMA publication cycle changes from monthly reporting within five working days to quarterly reporting (end of March, June, September and December) within seven working days, and the monitoring start date, the regulatory technical standards submission deadline, and the delegation of power provisions are updated with new dates and a new supplementing power, while a new paragraph 10 adds a recurring ESMA reporting and Commission delegated-act mechanism for adjusting the volume-cap threshold. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_5)
+The provisions on interim warning reports at 3.75% and 7.75% thresholds, and the waiver referred to in Article 4(1)(b)(i), are no longer present, and the obligation on trading venue operators is narrowed to identifying trades under the remaining waiver without the prior requirement to ensure the permitted percentage is not exceeded. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_5)
 
-References throughout to the waivers in Article 4(1)(a) and 4(1)(b)(i) are narrowed to refer only to the waiver in Article 4(1), point (a), and the operators' obligation in paragraph 7 is simplified to identifying trades under that single waiver without the separate percentage-compliance obligation. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_5)
+The dates for ESMA's regulatory technical standards submission, the start of the monitoring period, and ESMA's new periodic reporting obligation on the volume-cap threshold are changed to 29 March 2025, 29 September 2025, and 29 September 2027 respectively, replacing the earlier dates of 3 July 2015 and 3 January 2017, and a new paragraph empowers the Commission to adopt delegated acts adjusting the threshold. [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_5) [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_5)
 
 *before* (`02014R0600-20240109`)
 
@@ -311,19 +311,19 @@ References throughout to the waivers in Article 4(1)(a) and 4(1)(b)(i) are narro
 > Article 5
 > Volume cap
 > 1. Trading venues shall suspend their use of the waiver referred to in Article 4(1), point (a), where the percentage of trading in a financial instrument in the Union carried out under that waiver exceeds 7 % of the total volume of trading in that financial instrument in the Union. Trading venues shall base their decision to suspend the use of that waiver on the data published by ESMA in accordance with paragraph 4 of this Article, and shall take such decision within two working days of the publication of those data and for a period of three months.
-> 2. When the percentage of trading in a financial instrument carried out on a trading venue under the waivers has exceeded the limit referred to in paragraph 1(a), the competent authority that authorised the use of those waivers by that venue shall within two working days suspend their use on that venue in that financial instrument based on the data published by ESMA referred to in paragraph 4, for a period of six months.
-> 3. When the percentage of trading in a financial instrument carried out on all trading venues across the Union under those waivers has exceeded the limit referred to in paragraph 1(b), all competent authorities shall within two working days suspend the use of those waivers across the Union for a period of six months.
-> 4. ESMA shall publish within seven working days of the end of March, June, September and December of each calendar year the total volume of trading in the Union per financial inst […truncated by emendrix: 3484 characters omitted…]
+> 4. ESMA shall publish within seven working days of the end of March, June, September and December of each calendar year the total volume of trading in the Union per financial instrument in the previous 12 months, the percentages of trading in each financial instrument carried out across the Union under the waiver referred to in Article 4(1), point (a), and the methodology that is used to derive those percentages of trading in each financial instrument.
+> 7. In order to ensure a reliable basis for monitoring the trading taking place under the waiver referred to in Article 4(1), point (a), and for determining whether the limit referred to in paragraph 1 has been exceeded, operators of trading venues shall have in place systems and procedures to enable the identification of all trades which have taken place on their venue under that waiver.
+> 8. The period for the publication of trading data by ESMA, and for which tr […truncated by emendrix: 1564 characters omitted…]
 
 **MODIFIED · Art. 8 — Pre-trade transparency requirements for trading venues in respect of bonds, structured finance products and emission allowances** · applies from: unchanged
 
-*within* `AR 8`, `AR 8 PA 1 ALN 1`, `AR 8 PA 2 ALN 1` · *amended by* `32024R0791`
+*within* `AR 8`, `AR 8 PA 1 ALN 1`, `AR 8 PA 2 ALN 1`, `AR 8 PA 3`, `AR 8 PA 4` · *amended by* `32024R0791`
 
-The heading and the body of Article 8 no longer refer to derivatives, so the pre-trade transparency obligation in paragraph 1 now covers only bonds, structured finance products and emission allowances, dropping the earlier references to derivatives, package orders, actionable indications of interest, and the exemption for non-financial counterparties' risk-reducing derivative transactions. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_8)
+The heading and paragraph 1 no longer refer to derivatives, now covering only bonds, structured finance products and emission allowances, and the pre-trade transparency obligation is restricted to market operators and investment firms applying a central limit order book or a periodic auction trading system. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_8)
 
-Paragraph 1 now specifies that the obligation applies only when a central limit order book or a periodic auction trading system is used, a qualification absent from the earlier text. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_8)
+The provisions on package orders, actionable indications of interest, and the exemption for certain non-financial counterparty derivative transactions have been removed from paragraph 1. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_8)
 
-Paragraph 2 no longer lists order-book, quote-driven, hybrid, periodic auction trading and voice trading systems as examples of trading systems for which the transparency requirements must be calibrated, referring instead only to different types of trading systems generally. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_8)
+Paragraph 2 no longer lists order-book, quote-driven, hybrid, periodic auction and voice trading systems, and former paragraphs 3 and 4, which addressed access to transparency arrangements and waivers under Article 9(1)(b), are no longer present in the text shown. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_8)
 
 *before* (`02014R0600-20240109`)
 
@@ -339,8 +339,6 @@ Paragraph 2 no longer lists order-book, quote-driven, hybrid, periodic auction t
 > Pre-trade transparency requirements for trading venues in respect of bonds, structured finance products and emission allowances
 > 1. When applying a central limit order book or a periodic auction trading system, market operators and investment firms operating a trading venue shall make public current bid and offer prices and the depth of trading interests at those prices which are advertised through their systems in respect of bonds, structured finance products and emission allowances. Those market operators and investment firms shall make that information available to the public on a continuous basis during normal trading hours.
 > 2. The transparency requirements referred to in paragraph 1 shall be calibrated for different types of trading systems.
-> 3. Market operators and investment firms operating a trading venue shall give access, on reasonable commercial terms and on a non-discriminatory basis, to the arrangements they employ for making public the information referred to in paragraph 1 to investment firms which are obliged to publish their quotes in bonds, structured finance products, emission allowances and derivatives pursuant to Article 18.
-> 4. Market operators and investment firms operating a trading venue shall, where a waiver is granted in accordance with Article 9(1)(b), make public at least indicative pre-trade bid and offer prices which are close to the price of the trading interests advertised through their systems in bonds, structured finance products, emi […truncated by emendrix: 390 characters omitted…]
 
 **INSERTED · Art. 8a — Pre-trade transparency requirements for trading venues in respect of derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -378,13 +376,13 @@ The article requires that current bid and offer prices and the depth of trading 
 
 **MODIFIED · Art. 9 — Waivers for bonds, structured finance products, emission allowances, derivatives and package orders** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 9`, `AR 9 PA 1 ALN 1`, `AR 9 PA 1 ALN 1 PTA (c)`, `AR 9 PA 1 ALN 1 PTA (e) PTI (ii)`, `AR 9 PA 2a ALN 1`, `AR 9 PA 3 ALN 1`, `AR 9 PA 4 ALN 1`, `AR 9 PA 4 ALN 3`, `AR 9 PA 5 ALN 1 PTA (b)`, `AR 9 PA 5 ALN 1 PTA (e)`, `AR 9 PA 5 ALN 1 PTA (f)`, `AR 9 PA 5 ALN 2`, `AR 9 PA 5 ALN 3` · *dates* -2015-07-03 +2025-03-29 · *amended by* `32024R0791`
+*within* `AR 9`, `AR 9 PA 1 ALN 1`, `AR 9 PA 1 ALN 1 PTA (c)`, `AR 9 PA 1 ALN 1 PTA (e) PTI (ii)`, `AR 9 PA 1 ALN 1 PTA (e) PTI (iii)`, `AR 9 PA 1 ALN 1 PTA (b)`, `AR 9 PA 2a ALN 1`, `AR 9 PA 3 ALN 1`, `AR 9 PA 4 ALN 1`, `AR 9 PA 4 ALN 3`, `AR 9 PA 5 ALN 1 PTA (b)`, `AR 9 PA 5 ALN 1 PTA (e)`, `AR 9 PA 5 ALN 1 PTA (f)`, `AR 9 PA 5 ALN 1 PTA (d)`, `AR 9 PA 5 ALN 2`, `AR 9 PA 5 ALN 3` · *dates* -2015-07-03 +2025-03-29 · *amended by* `32024R0791`
 
-The heading changed from referring generally to non-equity instruments to specifically naming bonds, structured finance products, emission allowances, derivatives and package orders, and the waiver obligation in paragraph 1 now also references Article 8a(1) and (2) and Article 8b(1) alongside Article 8(1). [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_9)
+The heading no longer refers only to non-equity instruments but now names bonds, structured finance products, emission allowances, derivatives and package orders, and the waiver obligations in paragraph 1 now also reference Article 8a(1) and (2) and Article 8b(1) alongside Article 8(1). [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_9)
 
-Paragraph 1(c) now limits the derivatives waiver to OTC derivatives not subject to the trading obligation and for which there is no liquid market, paragraph 2a now refers to Article 8b(1) instead of Article 8(1), paragraph 3 now allows withdrawal on request by ESMA in addition to competent authorities, and paragraph 4 adds notification to and publication by ESMA of temporary suspensions. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_9)
+Point (b) on actionable indications of interest and point (e)(iii) on package orders fully executed on request-for-quote or voice systems have been removed, point (c) now specifies OTC derivatives without a liquid market, paragraph 2a and paragraph 3 now reference Article 8b(1) and allow ESMA to request withdrawal, and paragraph 4 adds notification and publication duties for ESMA regarding suspensions. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_9)
 
-Paragraph 5(b) drops the reference to indicative pre-trade bid and offer prices and adds cross-references to Article 8a and Article 8b, a new point (f) on central limit order books and periodic auction trading systems is added, the deadline for submitting draft regulatory technical standards is changed from 3 July 2015 to 29 March 2025, and the Commission's delegated power is now described as supplementing the Regulation. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_9)
+In paragraph 5, point (b) drops the reference to indicative pre-trade quotes and adds cross-references to Article 8a and Article 8b, point (d) on size specific to the instrument is removed, a new point (f) on central limit order books and periodic auction systems is added, and the submission deadline for regulatory technical standards changes from 3 July 2015 to 29 March 2025, with the Commission's delegated power now described as supplementing the Regulation. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_9)
 
 *before* (`02014R0600-20240109`)
 
@@ -407,13 +405,12 @@ Paragraph 5(b) drops the reference to indicative pre-trade bid and offer prices 
 > Waivers for bonds, structured finance products, emission allowances, derivatives and package orders
 > 1. Competent authorities shall be able to waive the obligation for market operators and investment firms operating a trading venue to make public the information referred to in Article 8(1), Article 8a(1) and (2) and Article 8b(1) for:
 > (a) orders that are large in scale compared with normal market size and orders held in an order management facility of the trading venue pending disclosure;
-> (b) actionable indications of interest in request-for-quote and voice trading systems that are above a size specific to the financial instrument, which would expose liquidity providers to undue risk and takes into account whether the relevant market participants are retail or wholesale investors;
 > (c) OTC derivatives which are not subject to the trading obligation as referred to in Article 28 and for which there is not a liquid market, and other financial instruments for which there is not a liquid market;
 > (d) orders for the purpose of executing an exchange for physical;
 > (e) package orders that meet one of the following conditions:
 > (i) at least one of its components is a financial instrument for which there is not a liquid market, unless there is a liquid market for the package order as a whole;
 > (ii) at least one of its components is large in scale compared with the normal market size, unless there is a liquid market for the package order as a whole.
-> (iii) all of its components are e […truncated by emendrix: 6697 characters omitted…]
+> 2. Before granting a waiver in accordance with paragraph 1, competent authorities shall notify ESMA and other competent authorities of the intended use of each individual waiver and provide an explanation regarding their functioning. Notification of the intention to grant a waiver shall be made not less than four months before th […truncated by emendrix: 5484 characters omitted…]
 
 **MODIFIED · Art. 10 — Post-trade transparency requirements for trading venues in respect of bonds, structured finance products, emission allowances and derivatives** · applies from: unchanged
 
@@ -656,33 +653,47 @@ Paragraph 2 replaces the prior reference to the application of tick sizes not pr
 > 1. Systematic internalisers’ quotes, price improvements on those quotes and execution prices shall comply with the tick sizes set in accordance with Article 49 of Directive 2014/65/EU.
 > 2. The requirements laid down in Article 15(2) of this Regulation and in Article 49 of Directive 2014/65/EU shall not prevent systematic internalisers from matching orders at midpoint within the current bid and offer prices.
 
-**DELETED · Art. 18** · applies from: unknown
+**DELETED · Art. 18 — Obligation for systematic internalisers to make public firm quotes in respect of bonds, structured finance products, emission allowances and derivatives** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R0791`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+The entire provision setting out obligations for systematic internalisers to make public firm quotes in respect of bonds, structured finance products, emission allowances and derivatives has been removed, including all of its rules on quote publication, updating and withdrawal, client access, transaction commitments, size limits, pricing conditions and package orders. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_18)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02014R0600-20240109`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 18
+> Obligation for systematic internalisers to make public firm quotes in respect of bonds, structured finance products, emission allowances and derivatives
+> 1. Investment firms shall make public firm quotes in respect of bonds, structured finance products, emission allowances and derivatives traded on a trading venue for which they are systematic internalisers and for which there is a liquid market when the following conditions are fulfilled:
+> (a) they are prompted for a quote by a client of the systematic internaliser;
+> (b) they agree to provide a quote.
+> 2. In relation to bonds, structured finance products, emission allowances and derivatives traded on a trading venue for which there is not a liquid market, systematic internalisers shall disclose quotes to their clients on request if they agree to provide a quote. That obligation may be waived where the conditions specified in Article 9(1) are met.
+> 3. Systematic internalisers may update their quotes at any time. They may withdraw their quotes under exceptional market conditions.
+> 4. Member States shall require that firms that meet the definition of systematic internaliser notify their competent authority. Such notification shall be transmitted to ESMA. ESMA shall establish a list of all systematic internalisers in the Union.
+> 5. Systematic internalisers shall make the firm quotes published in accordance with paragraph 1 available to their other clients. Notwithstanding, they shall be allowed to decide, on the basis of the […truncated by emendrix: 2357 characters omitted…]
 
-**DELETED · Art. 19** · applies from: unknown
+**DELETED · Art. 19 — Monitoring by ESMA** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R0791`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 19, which set out rules for competent authorities and ESMA to monitor the application of Article 18 on quote sizes and reasonable commercial basis, and which required ESMA to report to the Commission and empowered the Commission to adopt delegated acts on these matters, has been removed entirely and no longer appears in the text. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_19)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02014R0600-20240109`)
+
+> Article 19
+> Monitoring by ESMA
+> 1. Competent authorities and ESMA shall monitor the application of Article 18 regarding the sizes at which quotes are made available to clients of the investment firm and to other market participants relative to other trading activity of the firm, and the degree to which the quotes reflect prevailing market conditions in relation to transactions in the same or similar financial instruments on a trading venue. By 3 January 2020, ESMA shall submit a report to the Commission on the application of Article 18. In the event of significant quoting and trading activity just beyond the threshold referred to in Article 18(6) or outside prevailing market conditions, ESMA shall submit a report to the Commission before that date.
+> 2. The Commission shall adopt delegated acts in accordance with Article 50 specifying the sizes referred to in Article 18(6) at which a firm shall enter into transactions with any other client to whom the quote is made available. The size specific to the financial instrument shall be determined in accordance with the criteria set in Article 9(5)(d).
+> 3. The Commission shall adopt delegated acts in accordance with Article 50 clarifying what constitutes a reasonable commercial basis to make quotes public as referred to in Article 18(8).
 
 **MODIFIED · Art. 20 — Post-trade disclosure by investment firms, including systematic internalisers, in respect of shares, depositary receipts, ETFs, certificates and other similar financial instruments** · applies from: unchanged
 
-*within* `AR 20 PA 1a`, `AR 20 PA 3 ALN 1 PTA (b)` · *amended by* `32024R0791`
+*within* `AR 20 PA 1a`, `AR 20 PA 3 ALN 1 PTA (b)`, `AR 20 PA 3 ALN 1 PTA (c)` · *amended by* `32024R0791`
 
-A new paragraph 1a has been added stating that each individual transaction is to be made public once through a single APA. [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_20)
+A new paragraph 1a was added stating that each individual transaction is to be made public once through a single APA. [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_20)
 
-In point (b) of paragraph 3, the semicolon that previously ended the point has been replaced with a full stop. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_20)
+Point (c) of paragraph 3, which had specified which party must make a transaction public when both parties are investment firms, was removed, leaving paragraph 3 with only points (a) and (b). [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_20)
 
 *before* (`02014R0600-20240109`)
 
@@ -701,17 +712,17 @@ In point (b) of paragraph 3, the semicolon that previously ended the point has b
 > 1a. Each individual transaction shall be made public once through a single APA.
 > 2. The information which is made public in accordance with paragraph 1 of this Article and the time-limits within which it is published shall comply with the requirements adopted pursuant to Article 6, including the regulatory technical standards adopted in accordance with Article 7(2)(a). Where the measures adopted pursuant to Article 7 provide for deferred publication for certain categories of transaction in shares, depositary receipts, ETFs, certificates and other similar financial instruments traded on a trading venue, that possibility shall also apply to those transactions when undertaken outside trading venues.
 > 3. ESMA shall develop draft regulatory technical standards to specify the following:
-> (a) identifiers for the different types of transactions published under this Article, distinguishing between those determined by factors linked pr […truncated by emendrix: 836 characters omitted…]
+> (a) identifiers for the different types of transactions published under this Article, distinguishing between those determined by factors linked pr […truncated by emendrix: 677 characters omitted…]
 
 **MODIFIED · Art. 21 — Post-trade disclosure by investment firms in respect of bonds, structured finance products, emission allowances and derivatives** · applies from: unchanged
 
-*within* `AR 21`, `AR 21 PA 1 ALN 1`, `AR 21 PA 3 ALN 1`, `AR 21 PA 4 ALN 1`, `AR 21 PA 4 ALN 2`, `AR 21 PA 4a`, `AR 21 PA 5 ALN 1`, `AR 21 PA 5 ALN 1 PTA (b)` · *amended by* `32024R0791`
+*within* `AR 21`, `AR 21 PA 1 ALN 1`, `AR 21 PA 3 ALN 1`, `AR 21 PA 4 ALN 1`, `AR 21 PA 4 ALN 2`, `AR 21 PA 4a`, `AR 21 PA 5 ALN 1`, `AR 21 PA 5 ALN 1 PTA (b)`, `AR 21 PA 5 ALN 1 PTA (c)` · *amended by* `32024R0791`
 
-The heading and Article 21(1) drop the reference to systematic internalisers and to derivatives generally, instead scoping the transaction types to bonds, structured finance products and emission allowances traded on a trading venue plus OTC derivatives as referred to in Article 8a(2). [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_21)
+The heading and the text of paragraph 1 no longer refer to systematic internalisers, and the scope of paragraph 1 now covers bonds, structured finance products and emission allowances traded on a trading venue, together with OTC derivatives as referred to in Article 8a(2), rather than derivatives traded on a trading venue. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_21)
 
-Paragraph 3 now cross-references Article 11(4), points (a) and (b), together with Article 11a(3), points (a) and (b), instead of only Article 11(4)(a) and (b), and paragraph 5's introductory reference to publication requirements now points to Article 27g rather than Article 64 of Directive 2014/65/EU. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_21)
+Paragraph 3's cross-reference now points to Article 11(4), points (a) and (b), and to Article 11a(3), points (a) and (b), instead of only Article 11(4)(a) and (b). [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_21)
 
-The former single paragraph 4, which set out detailed deferred-publication and suspension arrangements under Article 11, has been replaced by two shorter paragraphs, 4 and the newly added 4a, which separately allow deferred publication of price or volume for bonds, structured finance products and emission allowances under Article 11 and for OTC derivatives under Article 8a(2) under Article 11a. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_21)
+The former single paragraph 4 on deferred and aggregated publication and suspension of obligations has been replaced by a shorter paragraph 4 limited to bonds, structured finance products and emission allowances allowing deferral under Article 11, and a new paragraph 4a allowing deferral for OTC derivatives under Article 8a(2) on the conditions of Article 11a; paragraph 5 now references Article 27g instead of Article 64 of Directive 2014/65/EU and drops the former point (c) on which party must publish a transaction. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_21)
 
 *before* (`02014R0600-20240109`)
 
@@ -731,7 +742,7 @@ The former single paragraph 4, which set out detailed deferred-publication and s
 > 3. The information which is made public in accordance with paragraph 1 and the time-limits within which it is published shall comply with the requirements adopted pursuant to Article 10, including the regulatory technical standards adopted pursuant to Article 11(4), points (a) and (b), and Article 11a(3), points (a) and (b).
 > 4. With regard to bonds, structured finance products and emission allowances traded on a trading venue, investment firms may defer the publication of the price or volume on the same conditions as laid down in Article 11.
 > 4a. With regard to OTC derivatives as referred to in Article 8a(2), investment firms may defer the publication of the price or volume on the same conditions as laid down in Article 11a.
-> 5. ESMA shall develop draft regulatory technical standards in such a way as to enable the publication of information required pursuant to Article 27g to s […truncated by emendrix: 1021 characters omitted…]
+> 5. ESMA shall develop draft regulatory technical standards in such a way as to enable the publication of information required pursuant to Article 27g to s […truncated by emendrix: 862 characters omitted…]
 
 **INSERTED · Art. 21a — Designated publishing entities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -899,13 +910,13 @@ Paragraph 3 now directs ESMA to specify both the details and the formats of the 
 
 **MODIFIED · Art. 26 — Obligation to report transactions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 26 PA 1 ALN 2`, `AR 26 PA 1 ALN 2 PTA (a)`, `AR 26 PA 1 ALN 2 PTA (b)`, `AR 26 PA 1 ALN 2 PTA (c)`, `AR 26 PA 1 ALN 2 PTA (d)`, `AR 26 PA 1 ALN 3`, `AR 26 PA 2 ALN 1 PTA (a)`, `AR 26 PA 2 ALN 1 PTA (b)`, `AR 26 PA 2 ALN 1 PTA (c)`, `AR 26 PA 2 ALN 1 PTA (d)`, `AR 26 PA 2 ALN 2`, `AR 26 PA 3 ALN 1`, `AR 26 PA 3 ALN 2`, `AR 26 PA 5 ALN 1`, `AR 26 PA 8 ALN 1`, `AR 26 PA 8 ALN 2`, `AR 26 PA 9 ALN 1 PTA (c)`, `AR 26 PA 9 ALN 1 PTA (e)`, `AR 26 PA 9 ALN 1 PTA (h)`, `AR 26 PA 9 ALN 1 PTA (i)`, `AR 26 PA 9 ALN 1 PTA (j)`, `AR 26 PA 9 ALN 1 PTA (k)`, `AR 26 PA 9 ALN 2`, `AR 26 PA 9 ALN 3`, `AR 26 PA 9 ALN 4`, `AR 26 PA 11` · *dates* -2015-07-03 +2025-09-29 +2028-03-29 · *amended by* `32024R0791`
+*within* `AR 26 PA 1 ALN 2`, `AR 26 PA 1 ALN 2 PTA (a)`, `AR 26 PA 1 ALN 2 PTA (b)`, `AR 26 PA 1 ALN 2 PTA (c)`, `AR 26 PA 1 ALN 2 PTA (d)`, `AR 26 PA 1 ALN 3`, `AR 26 PA 2 ALN 1 PTA (a)`, `AR 26 PA 2 ALN 1 PTA (b)`, `AR 26 PA 2 ALN 1 PTA (c)`, `AR 26 PA 2 ALN 1 PTA (d)`, `AR 26 PA 2 ALN 2`, `AR 26 PA 3 ALN 1`, `AR 26 PA 3 ALN 2`, `AR 26 PA 5 ALN 1`, `AR 26 PA 8 ALN 1`, `AR 26 PA 8 ALN 2`, `AR 26 PA 9 ALN 1 PTA (c)`, `AR 26 PA 9 ALN 1 PTA (e)`, `AR 26 PA 9 ALN 1 PTA (h)`, `AR 26 PA 9 ALN 1 PTA (i)`, `AR 26 PA 9 ALN 1 PTA (j)`, `AR 26 PA 9 ALN 1 PTA (k)`, `AR 26 PA 9 ALN 1 PTA (d)`, `AR 26 PA 9 ALN 2`, `AR 26 PA 9 ALN 3`, `AR 26 PA 9 ALN 4`, `AR 26 PA 11` · *dates* -2015-07-03 +2025-09-29 +2028-03-29 · *amended by* `32024R0791`
 
-Paragraph 1 now names four distinct categories of competent authorities that must also receive transaction information, rather than referring only to the authority of the most relevant market in terms of liquidity, and it is that competent authority, rather than 'the competent authorities' generally, that is now said to forward information to ESMA. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_26)
+Paragraph 1 now lists four specific categories of competent authorities who must receive the transaction information through the arrangements established under Article 85 of Directive 2014/65/EU, rather than referring only to the competent authority of the most relevant market in terms of liquidity, and the obligation to pass information to ESMA is now attributed to the competent authority referred to in the first subparagraph rather than to competent authorities generally. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_26) [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_26)
 
-Paragraph 2 restructures the categories of instruments covered, adding an explicit exception for OTC derivatives not referred to in Article 8a(2) unless traded on a trading venue, and adding a new point (d) covering OTC derivatives referred to in Article 8a(2); paragraph 3 replaces the reference to identifying 'clients' with identifying 'parties' and adds effective dates and a designation of the entity subject to the reporting obligation, dropping the prior short-sale designation language, and paragraph 5 now refers to 'any member, participant or user' instead of 'a firm' not subject to the Regulation. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_26)
+Paragraph 2 restructures the categories of financial instruments covered, adding an explicit exception for OTC derivatives not referred to in Article 8a(2) and a new point (d) covering OTC derivatives referred to in Article 8a(2), and paragraph 3 replaces references to clients with references to parties, adds effective dates and a designation identifying the entity subject to the reporting obligation, drops the short-sale designation, and adds a requirement for a transaction identification code for trades made at a trading venue. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_26) [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_26)
 
-Paragraph 8 now opens with new rules on which competent authority receives branch transaction reports before restating the host/home Member State transmission rule, paragraph 9 adds new points (j) and (k) on linking transactions and reporting dates, changes the RTS submission deadline from 3 July 2015 to 29 September 2025, and a new paragraph 11 requires ESMA to submit a report to the Commission by 29 March 2028 on integration and streamlining of transaction reporting. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_26) [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_26)
+A new paragraph 8 sentence assigns branch-related reporting duties between home Member State authorities and third-country branch authorities, paragraph 9 reorders and amends the regulatory technical standards to be developed (including new points (j) and (k) and removal of earlier point (d) and (e) wording), changes the submission deadline from 3 July 2015 to 29 September 2025, and adds a new paragraph 11 requiring ESMA to submit a report to the Commission by 29 March 2028 on integration and streamlining of transaction reporting. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_26) [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_26)
 
 *before* (`02014R0600-20240109`)
 
@@ -933,7 +944,7 @@ Paragraph 8 now opens with new rules on which competent authority receives branc
 > (d) the competent authority responsible for the supervision of the trading venues used.
 > The competent authority referred to in the first subparagraph shall without undue delay make available to ESMA any information reported in accordance with this Article.
 > 2. The obligation laid down in paragraph 1 shall apply to:
-> (a) financial instruments which are admitted to trading or traded on a trading venue or for which a request for admission to trading has been made, irrespective of whether such transactions are carried out on the trading venue, with the exception of transactions in OTC derivatives other than those referred in Article 8a(2), to which the oblig […truncated by emendrix: 11123 characters omitted…]
+> (a) financial instruments which are admitted to trading or traded on a trading venue or for which a request for admission to trading has been made, irrespective of whether such transactions are carried out on the trading venue, with the exception of transactions in OTC derivatives other than those referred in Article 8a(2), to which the oblig […truncated by emendrix: 11019 characters omitted…]
 
 **MODIFIED · Art. 27 — Obligation to supply financial instrument reference data** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1101,13 +1112,11 @@ Paragraph 4 now states that ESMA, or the national competent authority where rele
 
 **MODIFIED · Art. 27g — Organisational requirements for APAs** · applies from: unchanged
 
-*within* `AR 27g PA 4a`, `AR 27g PA 4b` · *amended by* `32024R0791`
+*within* `AR 27g PA 4a`, `AR 27g PA 4b`, `AR 27g PA 7` · *amended by* `32024R0791`
 
-Two new paragraphs, 4a and 4b, have been inserted after paragraph 4. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_27g)
+Two new paragraphs, 4a and 4b, have been inserted: 4a addresses an APA's requirements for access to its services and the disclosure of prices and fees for data reporting services, and 4b requires an APA to keep business records available to the relevant competent authority or ESMA for at least five years. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_27g)
 
-Paragraph 4a requires an APA to have objective, non-discriminatory and publicly disclosed requirements for access to its services by undertakings subject to the transparency requirements in Article 20(1) and Article 21(1), and to publicly disclose prices and fees for its data reporting services separately by service, including discounts, rebates and conditions for benefiting from them, while allowing reporting entities to access specific services separately. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_27g)
-
-Paragraph 4b states that an APA shall keep records relating to its business at the disposal of the relevant competent authority or ESMA for at least five years. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_27g)
+Former paragraph 7, which empowered the Commission to adopt delegated acts specifying what constitutes a reasonable commercial basis, has been removed, with the text proceeding directly from paragraph 6 to paragraph 8. [Art. 27g, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_27g) [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_27g)
 
 *before* (`02014R0600-20240109`)
 
@@ -1139,7 +1148,7 @@ Paragraph 4b states that an APA shall keep records relating to its business at t
 > (f) the price notation of the transaction;
 > (g) the code for the trading venue the transaction was executed on, or where the transaction was executed via a systematic internaliser the code SI or otherwise the code OTC;
 > (h) if applicable, an indicator that the transaction was subject to specific conditions.
-> 3. An APA shall operate and maintain effective administrative arrangements designed to prevent conflicts of interest with its clients. In particular, an APA who is also a market operator or investment firm shall treat all information c […truncated by emendrix: 2817 characters omitted…]
+> 3. An APA shall operate and maintain effective administrative arrangements designed to prevent conflicts of interest with its clients. In particular, an APA who is also a market operator or investment firm shall treat all information c […truncated by emendrix: 2558 characters omitted…]
 
 **MODIFIED · Art. 27h — Organisational requirements for CTPs** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1233,13 +1242,13 @@ Paragraph 4b states that an ARM keeps records relating to its business at the di
 
 **MODIFIED · Art. 28 — Obligation to trade on regulated markets, MTFs or OTFs** · applies from: unchanged
 
-*within* `AR 28 PA 1 ALN 1`, `AR 28 PA 2a`, `AR 28 PA 4 ALN 3 PTA (b)` · *amended by* `32024R0791`
+*within* `AR 28 PA 1 ALN 1`, `AR 28 PA 2 ALN 1`, `AR 28 PA 2a`, `AR 28 PA 4 ALN 3 PTA (b)` · *amended by* `32024R0791`
 
-Paragraph 1 now identifies the counterparties covered by referring to those subject to the clearing obligation under Title II of Regulation (EU) No 648/2012, replacing the earlier wording that separately defined financial counterparties, intragroup transactions, and non-financial counterparties meeting the Article 10(1)(b) conditions and excluded transitional-provision transactions. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_28)
+Paragraph 1 now identifies the covered counterparties simply as financial and non-financial counterparties that are subject to the clearing obligation under Title II of Regulation (EU) No 648/2012, removing the earlier detailed references to Article 2(8), Article 10(1)(b), intragroup transactions under Article 3, and the transitional provisions under Article 89 of that Regulation. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_28)
 
-A new paragraph 2a states that transactions in derivatives exempt from or not subject to the clearing obligation under Title II of Regulation (EU) No 648/2012 are not subject to the trading obligation, a provision absent from the earlier text. [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_28)
+The former paragraph 2 text on third-country entities and the direct, substantial and foreseeable effect test has been removed, with paragraph 2 now containing only the ESMA monitoring duty, and a new paragraph 2a has been added stating that transactions in derivatives exempt from or not subject to the clearing obligation under Title II of Regulation (EU) No 648/2012 are not subject to the trading obligation. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_28)
 
-In paragraph 4(3)(b), the wording describing what trading venue rules must ensure to be capable of being traded fairly, orderly and efficiently now refers to derivatives instead of financial instruments admitted to trading, and drops the earlier phrase about rules regarding admission of financial instruments to trading. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_28)
+In paragraph 4(3)(b), the reference to admission rules for financial instruments has been narrowed to refer to derivatives, with the words "regarding admission of financial instruments to trading" removed. [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_28)
 
 *before* (`02014R0600-20240109`)
 
@@ -1261,17 +1270,18 @@ In paragraph 4(3)(b), the wording describing what trading venue rules must ensur
 > (b) MTFs;
 > (c) OTFs; or
 > (d) third-country trading venues, provided that the Commission has adopted a decision in accordance with paragraph 4 and provided that the third country provides for an effective equivalent system for the recognition of trading venues authorised under Directive 2014/65/EU to admit to trading or trade derivatives declared subject to a trading obligation in that third country on a non-exclusive basis.
-> 2. The trading obligation shall also apply to counterparties referred to in paragraph 1 which enter into derivatives transactions pertaining to a class of derivatives that has been declared subject to the trading obligation with third-country financial institutions or other third-country entities that would be subject to the clearing obligation if they were established in the Union. The trading obligation shall also apply to third-country entities that would be subject to the clearing obligation if they were establis […truncated by emendrix: 3804 characters omitted…]
+> 2. ESMA shall regularly monitor the activity in derivatives which have not been declared subject to the trading obligation as described in paragraph 1 in order to identify cases where a particular class of contracts may pose systemic risk and to prevent regulatory arbitrage between derivative transactions subject to the trading obligation and derivative transactions which are not subject to the trading obligation.
+> 2a. Transactions in derivatives that are exempt from or not subject to the clearing obligation under Tit […truncated by emendrix: 2924 characters omitted…]
 
 **MODIFIED · Art. 31 — Post-trade risk reduction services** · applies from: unchanged
 
-*within* `AR 31`, `AR 31 PA 1 ALN 1`, `AR 31 PA 3 ALN 1`, `AR 31 PA 4 ALN 1`, `AR 31 PA 4 ALN 1 PTA (a)`, `AR 31 PA 4 ALN 1 PTA (b)` · *amended by* `32024R0791`
+*within* `AR 31`, `AR 31 PA 1 ALN 1`, `AR 31 PA 3 ALN 1`, `AR 31 PA 4 ALN 1`, `AR 31 PA 4 ALN 1 PTA (a)`, `AR 31 PA 4 ALN 1 PTA (b)`, `AR 31 PA 2` · *amended by* `32024R0791`
 
-The heading and paragraph 1 change from covering only portfolio compression to covering transactions in OTC derivatives formed and established as a result of post-trade risk reduction services, and the list of exempted obligations is revised to reference Articles 8a, 10 and 21, the trading obligation in Article 28, and the best-execution obligation in Article 27 of Directive 2014/65/EU, replacing the earlier reference to Articles 8, 10, 18 and 21 and Article 1(6) of that Directive. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_31)
+The provision's heading and subject matter changed from Portfolio Compression to Post-trade risk reduction services, and paragraph 1 now exempts transactions in OTC derivatives formed through post-trade risk reduction services from the transparency requirements in Articles 8a, 10 and 21, the trading obligation in Article 28, and the best execution obligation in Article 27 of Directive 2014/65/EU, rather than exempting portfolio compression activity from best execution, transparency obligations under Articles 8, 10, 18 and 21, and Article 1(6) of that Directive. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_31)
 
-Paragraph 3 now applies to providers of post-trade risk reduction services and limits the record-keeping duty to transactions referred to in paragraph 1 that are not already recorded or reported under Regulation (EU) No 648/2012, replacing the earlier broader duty to record all portfolio compressions organised or participated in. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_31)
+The former paragraph 2 requiring public disclosure of portfolio compression volumes and timing through an APA has been removed, and the record-keeping duty in paragraph 3 now applies to transactions referred to in paragraph 1 that are not already recorded or reported under Regulation (EU) No 648/2012, rather than to all portfolio compressions organised or participated in. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_31)
 
-Paragraph 4's delegation to the Commission is reworded so that the specified matters become post-trade risk reduction services for the purposes of paragraph 1 and the transactions to be recorded under paragraph 3, replacing the earlier reference to elements of portfolio compression and information to be published under paragraph 2. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_31)
+Paragraph 4's delegation to the Commission now specifies post-trade risk reduction services for paragraph 1 and the transactions to be recorded under paragraph 3, replacing the prior specification of the elements of portfolio compression and the information to be published under the former paragraph 2. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_31)
 
 *before* (`02014R0600-20240109`)
 
@@ -1290,7 +1300,6 @@ Paragraph 4's delegation to the Commission is reworded so that the specified mat
 > Article 31
 > Post-trade risk reduction services
 > 1. The transparency requirements laid down in Articles 8a, 10 and 21 of this Regulation, the trading obligation laid down in Article 28 of this Regulation and the obligation to execute orders on terms most favourable to the client laid down in Article 27 of Directive 2014/65/EU shall not apply to transactions in OTC derivatives that are formed and established as a result of post-trade risk reduction services.
-> 2. Investment firms and market operators providing portfolio compression shall make public through an APA the volumes of transactions subject to portfolio compressions and the time they were concluded within the time limits specified in Article 10.
 > 3. Investment firms and market operators that are providers of post-trade risk reduction services shall keep complete and accurate records of the transactions referred to in paragraph 1 of this Article that are not already recorded or reported in accordance with Regulation (EU) No 648/2012. Those investment firms and market operators shall make those records available to the relevant competent authority or ESMA promptly upon request.
 > 4. The Commission is empowered to adopt delegated acts in accordance with Article 50 to supplement this Regulation by specifying:
 > (a) post-trade risk reduction services for the purposes of paragraph 1;
@@ -1352,13 +1361,13 @@ The new provision also sets out procedures for consulting ESMA, extending the su
 
 **MODIFIED · Art. 35 — Non-discriminatory access to a CCP** · applies from: unchanged
 
-*within* `AR 35 PA 1 ALN 1`, `AR 35 PA 3 ALN 1`, `AR 35 PA 4 ALN 1`, `AR 35 PA 4 ALN 1 PTA (a)`, `AR 35 PA 4 ALN 1 PTA (b)` · *amended by* `32024R0791`
+*within* `AR 35 PA 1 ALN 1`, `AR 35 PA 3 ALN 1`, `AR 35 PA 4 ALN 1`, `AR 35 PA 4 ALN 1 PTA (a)`, `AR 35 PA 4 ALN 1 PTA (b)`, `AR 35 PA 4 ALN 2`, `AR 35 PA 4 ALN 3`, `AR 35 PA 4 ALN 4` · *amended by* `32024R0791`
 
-Paragraph 1 now adds a new sentence stating that the non-discriminatory access requirement does not apply to exchange-traded derivatives, and rephrases the following clause to say the CCP shall ensure non-discriminatory treatment rather than describing this as a general consequence of the first sentence. [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_35)
+Paragraph 1 now adds a new subparagraph stating that the non-discriminatory access requirement does not apply to exchange-traded derivatives, and restructures the lead-in to the list of non-discriminatory treatment items as a separate sentence. [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_35) [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_35)
 
-Paragraph 3 changes the timing reference for the CCP's written response from separate three-month and six-month deadlines tied to instrument type to a single three-month period counted from receipt of the request, and adjusts related wording on denial conditions, notice of denial, and forwarding of the response to the trading venue's competent authority. [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_35) [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_35)
+Paragraph 3 removes the previous separate three-month and six-month response deadlines for transferable securities/money market instruments versus exchange-traded derivatives, replacing them with a single three-month deadline running from receipt of the access request, and adjusts the wording on reasons and notification to the trading venue's competent authority. [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_35) [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_35)
 
-Paragraph 4 removes the former condition in point (a) about interoperability arrangements for non-OTC derivatives, leaving only the condition that access would not threaten smooth and orderly market functioning or adversely affect systemic risk, while the subsequent subparagraph still refers to "point (a) of the first subparagraph." [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_35) [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_35)
+Paragraph 4 removes the former conditions limiting the grant of access, including the prior requirement that access not require an interoperability arrangement for certain derivatives and the related provisions on interoperability consent and ESMA notification, leaving only the condition on smooth and orderly market functioning and systemic risk, while the rule on competent authority refusal decisions is retained. [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_35) [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_35)
 
 *before* (`02014R0600-20240109`)
 
@@ -1381,17 +1390,17 @@ Paragraph 4 removes the former condition in point (a) about interoperability arr
 > (a) collateral requirements and netting of economically equivalent contracts, where the inclusion of such contracts in the close-out and other netting procedures of a CCP based on the applicable insolvency law would not endanger the smooth and orderly functioning, the validity or enforceability of such procedures; and
 > (b) cross-margining with correlated contracts cleared by the same CCP under a risk model that complies with Article 41 of Regulation (EU) No 648/2012.
 > A CCP may require that the trading venue comply with the operational and technical requirements established by the CCP including the risk management requirements. The requirement in this paragraph does not apply to any derivative contract that is already subject to the access obligations under Article 7 of Regulation (EU) No 648/2012.
-> A CCP is not bound by this Article if it is connected by close links to a trading venue which […truncated by emendrix: 5780 characters omitted…]
+> A CCP is not bound by this Article if it is connected by close links to a trading venue which […truncated by emendrix: 4943 characters omitted…]
 
 **MODIFIED · Art. 36 — Non-discriminatory access to a trading venue** · applies from: unchanged
 
-*within* `AR 36 PA 1 ALN 1`, `AR 36 PA 1 ALN 1 PTA (a)`, `AR 36 PA 1 ALN 1 PTA (b)`, `AR 36 PA 3 ALN 1`, `AR 36 PA 4 ALN 1`, `AR 36 PA 4 ALN 1 PTA (a)`, `AR 36 PA 4 ALN 1 PTA (b)`, `AR 36 PA 6 ALN 1 PTA (c)` · *amended by* `32024R0791`
+*within* `AR 36 PA 1 ALN 1`, `AR 36 PA 1 ALN 1 PTA (a)`, `AR 36 PA 1 ALN 1 PTA (b)`, `AR 36 PA 3 ALN 1`, `AR 36 PA 4 ALN 1`, `AR 36 PA 4 ALN 1 PTA (a)`, `AR 36 PA 4 ALN 1 PTA (b)`, `AR 36 PA 4 ALN 2`, `AR 36 PA 4 ALN 3`, `AR 36 PA 4 ALN 4`, `AR 36 PA 6 ALN 1 PTA (c)`, `AR 36 PA 6 ALN 1 PTA (d)`, `AR 36 PA 5` · *amended by* `32024R0791`
 
-Paragraph 1 now excludes exchange-traded derivatives from the trade feed access requirement in addition to the existing exclusion for derivative contracts already covered by Article 8 of Regulation (EU) No 648/2012, with the two exclusions listed as separate points. [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_36)
+The exemption in paragraph 1 from the trade-feed access duty now lists two separate carve-outs, splitting the prior single exemption for derivative contracts already covered by Article 8 of Regulation (EU) No 648/2012 into a point (a), and adding a new point (b) excluding exchange-traded derivatives entirely from the access obligation. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_36)
 
-Paragraph 3 removes the separate six-month response period for exchange-traded derivatives, ties the three-month response deadline to receipt of the request under paragraph 2, and rewords the denial, notification, and access-provision language without changing its substance. [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_36)
+Paragraph 3's response deadline wording was tightened to run from receipt of the request referred to in paragraph 2, and paragraph 4 was rewritten to drop the separate interoperability-based condition (a) and the related interoperability, ESMA-notification and consent text, leaving only the smooth-and-orderly-functioning and systemic-risk condition. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_36)
 
-Paragraph 4 drops the former condition in point (a) that access not require an interoperability arrangement for non-OTC derivatives, leaving only the smooth-and-orderly-functioning and systemic risk conditions for granting access, and paragraph 6 point (c) now ends with a full stop instead of a semicolon. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_36)
+Former paragraph 5 on the exchange-traded derivatives opt-out and threshold calculation, and the related point (d) in paragraph 6 on notification procedure, were removed entirely, and paragraph 6 now lists only three specification points instead of four. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_36)
 
 *before* (`02014R0600-20240109`)
 
@@ -1411,7 +1420,7 @@ Paragraph 4 drops the former condition in point (a) that access not require an i
 > (b) exchange-traded derivatives.
 > A trading venue is not bound by this Article if it is connected by close links to a CCP which has given notification that it is availing of the transitional arrangements under Article 35(5).
 > 2. A request to access a trading venue by a CCP shall be formally submitted to a trading venue, its relevant competent authority and the competent authority of the CCP.
-> 3. The trading venue shall provide a written response to the CCP within three months of receiving the request referred to in paragraph 2, either permitting access, provided that the relevant competent authority has granted access pursuant to paragraph 4, or denying access. The trading venue may deny a request for access subject to the conditions laid down in paragraph 6, point (a). Where a trading venue denies access, it shall provide full reasons in its response and inform its competent authori […truncated by emendrix: 4953 characters omitted…]
+> 3. The trading venue shall provide a written response to the CCP within three months of receiving the request referred to in paragraph 2, either permitting access, provided that the relevant competent authority has granted access pursuant to paragraph 4, or denying access. The trading venue may deny a request for access subject to the conditions laid down in paragraph 6, point (a). Where a trading venue denies access, it shall provide full reasons in its response and inform its competent authori […truncated by emendrix: 2072 characters omitted…]
 
 **MODIFIED · Art. 38 — Access for third-country CCPs and trading venues** · applies from: unchanged
 
@@ -1556,13 +1565,13 @@ In paragraph 5 the conjunctions linking the listed articles were changed from "a
 
 **MODIFIED · Art. 52 — Reports and review** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 52 PA 14 ALN 1`, `AR 52 PA 14 ALN 2`, `AR 52 PA 14 ALN 3`, `AR 52 PA 14a`, `AR 52 PA 14b`, `AR 52 PA 14c`, `AR 52 PA 15 ALN 1`, `AR 52 PA 15 ALN 1 PTA (e)`, `AR 52 PA 15 ALN 1 PTA (g)`, `AR 52 PA 15 ALN 1 PTA (h)` · *dates* -2018-07-18 -2019-09-03 -2021-09-03 +2025-03-29 +2026-06-30 +2028-03-29 · *amended by* `32024R0791`
+*within* `AR 52 PA 14 ALN 1`, `AR 52 PA 14 ALN 2`, `AR 52 PA 14 ALN 3`, `AR 52 PA 14a`, `AR 52 PA 14b`, `AR 52 PA 14c`, `AR 52 PA 15 ALN 1`, `AR 52 PA 15 ALN 1 PTA (e)`, `AR 52 PA 15 ALN 1 PTA (g)`, `AR 52 PA 15 ALN 1 PTA (h)`, `AR 52 PA 15 ALN 1 PTA (a)`, `AR 52 PA 15 ALN 1 PTA (b)`, `AR 52 PA 15 ALN 1 PTA (c)`, `AR 52 PA 15 ALN 1 PTA (d)`, `AR 52 PA 15 ALN 1 PTA (f)`, `AR 52 PA 11`, `AR 52 PA 12`, `AR 52 PA 13` · *dates* -2016-07-03 -2018-01-03 -2018-07-18 -2019-09-03 -2020-12-31 -2021-09-03 +2025-03-29 +2026-06-30 +2028-03-29 · *amended by* `32024R0791`
 
-Paragraph 14 no longer sets deadlines for Commission reports on the consolidated tape by 3 September 2019 and 2021, and instead requires ESMA, working with the expert stakeholder group under Article 22b(2), to assess by 30 June 2026 the market demand and impact of the consolidated tape for shares and ETFs and to report to the Commission on adding features such as a market identifier code, with the Commission then to submit a legislative proposal where appropriate. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_52) [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_52)
+Paragraphs 11, 12 and 13 of the earlier text, which set deadlines running from 2016 to 2020 for reports on exchange-traded derivatives exclusions and on ESMA staffing needs, have been removed. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_52)
 
-New paragraphs 14a, 14b and 14c have been added, covering a post-authorisation report on consolidated tape criteria, a 29 March 2025 Commission assessment on extending Article 26 reporting duties to AIFMs and management companies with an associated delegated-act power, and a 29 March 2028 ESMA report on the appropriateness of the Article 5(1) volume cap. [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_52)
+A new paragraph 14 on ESMA's assessment of market demand for the consolidated tape by 30 June 2026 has replaced the former paragraph 14 on consolidated-tape reports tied to 2019 and 2021 dates, and new paragraphs 14a, 14b and 14c have been added covering a post-authorisation report to the European Parliament and Council, a 29 March 2025 assessment on extending Article 26 to AIFMs and management companies, and a 29 March 2028 ESMA report on the volume cap in Article 5(1). [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_52)
 
-Paragraph 15 removes the earlier condition tying the delegated-act power to initiation of the procedure in former paragraph 14, rewords point (e) to refer to core market data and regulatory data rather than post-trade information, and replaces points (g) and (h) so they refer to a CTP no longer meeting selection criteria and to continuation where no new entity is authorised through the selection procedure, rather than to public-procurement tender conditions. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_52) [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_52)
+Paragraph 15 has been rewritten so the delegated-act power to supplement the Regulation is no longer conditioned on the procedure described in a prior paragraph 14, and the list of specified measures now contains only points (e), (g) and (h), with points (e), (g) and (h) themselves reworded to refer to core market data and regulatory data and to a CTP that no longer fulfils selection criteria or continues absent a new authorised entity, while former points (a) through (d) and (f) are absent. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_52) [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_52)
 
 *before* (`02014R0600-20240109`)
 
@@ -1588,15 +1597,15 @@ Paragraph 15 removes the earlier condition tying the delegated-act power to init
 > (c) the impact on the depth of liquidity on lit order books;
 > (d) the impact on competition and on investors within the Union;
 > (e) the impact on trading of shares of small and mid-cap companies;
-> (f) developments at international level […truncated by emendrix: 10317 characters omitted…]
+> (f) developments at international level […truncated by emendrix: 7960 characters omitted…]
 
 **MODIFIED · Art. 54 — Transitional provisions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 54 PA 3` · *dates* +2024-03-28 · *amended by* `32024R0791`
+*within* `AR 54 PA 3`, `AR 54 PA 2` · *dates* -2022-06-22 -2023-07-03 +2024-03-28 · *amended by* `32024R0791`
 
-A new paragraph 3 has been added stating that provisions of delegated acts adopted under Regulation (EU) No 600/2014 as applicable before 28 March 2024 continue to apply until the date of application of the delegated acts adopted under that Regulation as applicable from that date. [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_54)
+Paragraph 2, which allowed CCPs or trading venues to apply before 22 June 2022 for transitional arrangements concerning exchange-traded derivatives, with a transitional period running until 3 July 2023, has been removed entirely. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_54)
 
-Paragraphs 1 and 2 remain unchanged between the two versions. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_54)
+A new paragraph 3 has been added stating that provisions of delegated acts adopted under Regulation (EU) No 600/2014 as applicable before 28 March 2024 continue to apply until the delegated acts applicable from that date become applicable. [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240328#art_54)
 
 *before* (`02014R0600-20240109`)
 
@@ -1610,7 +1619,7 @@ Paragraphs 1 and 2 remain unchanged between the two versions. [Art. 54, v1](http
 > Article 54
 > Transitional provisions
 > 1. Third‐country firms may continue to provide services and activities in Member States, in accordance with national regimes, until three years after the adoption by the Commission of a decision in relation to the relevant third country in accordance with Article 47. Services and activities not covered by such a decision may continue to be provided in accordance with national regime.
-> 2. If the Commission concludes that there is no need to exclude exchange-traded derivatives from the scope of Articles 35 and 36 in accordance with Article 52(12), a CCP or a trading venue may, before 22 June 2022, apply to its competent authority for permission to avail itself of transitional arrangements. The competent authority, taking into account the risks to the orderly functioning of the relevant CCP or trading venue resulting from the application of the access rights under Article 35 or 36 as regards exchange-traded derivatives, may decide that Article 35 or 36 does not apply to the relevant CCP or trading venue, respectively, in respect of exchange-traded derivatives, for a transitional period until 3 July 2023. Where the competent authority decides to approve such a transitional period, the CCP or trading venue shall not benefit from the access rights under Article 35 or 36 as regards exchange-traded derivatives for the duration of the transitional period. The competent authority shall notify ESMA and, in the case of a CCP, the college of competent aut […truncated by emendrix: 912 characters omitted…]
+> 3. The provisions of the delegated acts adopted pursuant to Regulation (EU) No 600/2014 as applicable before 28 March 2024 shall continue to apply until the date of application of the delegated acts adopted pursuant to Regulation (EU) No 600/2014 as applicable from that date.
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02014R0600-20240328 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02014R0600-20240109 -->
