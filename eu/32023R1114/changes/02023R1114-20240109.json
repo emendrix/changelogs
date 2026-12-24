@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 45 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -139,6 +140,7 @@
         "changed_within": [
           "AR 81 PA 15 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -226,6 +228,7 @@
         "changed_within": [
           "AR 92 PA 2 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -327,9 +330,10 @@
         },
         "heading": "Accessibility of information on the European single access point",
         "before": null,
-        "after": "Article 110a\nAccessibility of information on the European single access point\n1. From 10 January 2030, when making public any information referred to in Article 88(1) of this Regulation, the issuer, offeror or person seeking admission to trading shall submit that information at the same time to the relevant collection body referred to in paragraph 3 of this Article for the purpose of making it accessible on the European single access point (ESAP) established under Regulation (EU) 2023/2859 of the European Parliament and of the CouncilRegulation (EU) 2023/2859 of the European Parliament and of the Council of 13 December 2023 establishing a European single access point providing centralised access to publicly available information of relevance to financial services, capital markets and sustainability (OJ L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj)..\nThat information shall comply with the following requirements:\n(a) be submitted in a data extractable format as defined in Article 2, point (3), of Regulation (EU) 2023/2859 or, where required by Union law, in a machine-readable format, as defined in Article 2, point (4), of that Regulation;\n(b) be accompanied by the following metadata:\n(i) all the names of the issuer, offeror or person seeking admission to trading to which the information relates;\n(ii) for legal persons, the legal entity identifier of the issuer, offeror or person seeking admission to trading, as specified pursuant to Article 7(4), point (b), of Regulation (EU) 2023/2859;\n(iii) for legal persons, the size, by category, of the issuer, offeror or person seeking admission to trading, as specified pursuant to Article 7(4), point (d), of that Regulation;\n(iv) the type of information, as classified pursuant to Article 7(4), point (c), of that Regulation;\n(v) an indication of whether the information contains personal data.\n2. For the purposes of paragraph 1, point (b)(ii), the issuer, offeror or person seeking admission to trading shall obtain a legal entity identifier.\n3. By 9 January 2030, for the purpose of making the information referred to in paragraph 1 of this Article accessible on ESAP, Member States shall designate at least one collection body as defined in Article 2, point (2), of Regulation (EU) 2023/2859 and notify ESMA thereof.\n4. From 10 January 2030, the information referred to in Articles 109 and 110 of this Regulation shall be made accessible on ESAP. For that purpose, the collection body as defined in Article 2, point (2), of Regulation (EU) 2023/2859 shall be ESMA.\nThat information shall comply with the following requirements:\n(a) be submitted in a machine-readable format as defined in Article 2, point (3), of Regulation (EU) 2023/2859;\n(b) be accompanied by the following metadata:\n(i) all the names of the issuer of asset-referenced tokens, issuer of e-money tokens and crypto-asset service provider to which the information relates;\n(ii) where available, the legal entity identifier of the issuer of asset-referenced tokens, issuer of e-money tokens and crypto-asset service provider, as specified pursuant to Article 7(4), point (b), of that Regulation;\n(iii) the type of information, as classified pursuant to Article 7(4), point (c), of that Regulation;\n(iv) an indication of whether the information contains personal data.\n5. For the purpose of ensuring the efficient collection and management of information submitted in accordance with paragraph 1, ESMA shall develop draft implementing technical standards to specify:\n(a) any other metadata to accompany the information;\n(b) the structuring of data in the information;\n(c) for which information a machine-readable format is required and, in such cases, which machine-readable format is to be used.\nFor the purposes of point (c), ESMA shall assess the advantages and disadvantages of different machine-readable formats and conduct appropriate field tests.\nESMA shall submit those draft implementing technical standards to the Commission.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n6. Where necessary, ESMA shall adopt guidelines for entities to ensure that the metadata submitted in accordance with paragraph 5, first subparagraph, point (a), are correct.",
+        "after": "Article 110a\nAccessibility of information on the European single access point\n1. From 10 January 2030, when making public any information referred to in Article 88(1) of this Regulation, the issuer, offeror or person seeking admission to trading shall submit that information at the same time to the relevant collection body referred to in paragraph 3 of this Article for the purpose of making it accessible on the European single access point (ESAP) established under Regulation (EU) 2023/2859 of the European Parliament and of the Council\nRegulation (EU) 2023/2859 of the European Parliament and of the Council of 13 December 2023 establishing a European single access point providing centralised access to publicly available information of relevance to financial services, capital markets and sustainability (OJ L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj)..\nThat information shall comply with the following requirements:\n(a) be submitted in a data extractable format as defined in Article 2, point (3), of Regulation (EU) 2023/2859 or, where required by Union law, in a machine-readable format, as defined in Article 2, point (4), of that Regulation;\n(b) be accompanied by the following metadata:\n(i) all the names of the issuer, offeror or person seeking admission to trading to which the information relates;\n(ii) for legal persons, the legal entity identifier of the issuer, offeror or person seeking admission to trading, as specified pursuant to Article 7(4), point (b), of Regulation (EU) 2023/2859;\n(iii) for legal persons, the size, by category, of the issuer, offeror or person seeking admission to trading, as specified pursuant to Article 7(4), point (d), of that Regulation;\n(iv) the type of information, as classified pursuant to Article 7(4), point (c), of that Regulation;\n(v) an indication of whether the information contains personal data.\n2. For the purposes of paragraph 1, point (b)(ii), the issuer, offeror or person seeking admission to trading shall obtain a legal entity identifier.\n3. By 9 January 2030, for the purpose of making the information referred to in paragraph 1 of this Article accessible on ESAP, Member States shall designate at least one collection body as defined in Article 2, point (2), of Regulation (EU) 2023/2859 and notify ESMA thereof.\n4. From 10 January 2030, the information referred to in Articles 109 and 110 of this Regulation shall be made accessible on ESAP. For that purpose, the collection body as defined in Article 2, point (2), of Regulation (EU) 2023/2859 shall be ESMA.\nThat information shall comply with the following requirements:\n(a) be submitted in a machine-readable format as defined in Article 2, point (3), of Regulation (EU) 2023/2859;\n(b) be accompanied by the following metadata:\n(i) all the names of the issuer of asset-referenced tokens, issuer of e-money tokens and crypto-asset service provider to which the information relates;\n(ii) where available, the legal entity identifier of the issuer of asset-referenced tokens, issuer of e-money tokens and crypto-asset service provider, as specified pursuant to Article 7(4), point (b), of that Regulation;\n(iii) the type of information, as classified pursuant to Article 7(4), point (c), of that Regulation;\n(iv) an indication of whether the information contains personal data.\n5. For the purpose of ensuring the efficient collection and management of information submitted in accordance with paragraph 1, ESMA shall develop draft implementing technical standards to specify:\n(a) any other metadata to accompany the information;\n(b) the structuring of data in the information;\n(c) for which information a machine-readable format is required and, in such cases, which machine-readable format is to be used.\nFor the purposes of point (c), ESMA shall assess the advantages and disadvantages of different machine-readable formats and conduct appropriate field tests.\nESMA shall submit those draft implementing technical standards to the Commission.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n6. Where necessary, ESMA shall adopt guidelines for entities to ensure that the metadata submitted in accordance with paragraph 5, first subparagraph, point (a), are correct.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -371,26 +375,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "This is a newly inserted article setting out requirements for making information accessible through the European single access point (ESAP), covering submission by issuers, offerors and persons seeking admission to trading, designation of collection bodies by Member States, ESMA's role as collection body for certain information, and the development of implementing technical standards and guidelines.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32023R1114",
-                  "display_name": "Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023 on markets in crypto-assets, and amending Regulations (EU) No 1093/2010 and (EU) No 1095/2010 and Directives 2013/36/EU and (EU) 2019/1937 (Text with EEA relevance)"
-                },
-                "version": "02023R1114-20240109",
-                "location": "AR 110a"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_110a",
-              "label": "Art. 110a, 02023R1114-20240109"
-            }
-          ]
-        },
-        {
-          "text": "The text specifies that certain obligations, such as submitting information to a collection body and making information under Articles 109 and 110 accessible on ESAP, apply from 10 January 2030, while Member States are to designate a collection body and notify ESMA by 9 January 2030.",
+          "text": "This is a newly inserted provision setting out requirements for making information accessible on the European single access point (ESAP), including submission obligations for issuers, offerors and persons seeking admission to trading, designation of collection bodies by Member States, accessibility of information referred to in Articles 109 and 110 via ESMA as collection body, and mandates for ESMA to develop implementing technical standards and guidelines.",
           "fallback": false,
           "citations": [
             {
@@ -432,6 +417,7 @@
         "changed_within": [
           "AR 111 PA 1 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -719,7 +705,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 3795,
+        "output_tokens": 198,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 110a",
+      "occurrence": 0,
+      "digest": "sha256:49f17d039924b943b16615ddb5fbfb74b2540e018596c4bda3a5de4c08fc5aec"
+    }
+  ]
 }

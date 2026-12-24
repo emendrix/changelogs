@@ -116,20 +116,19 @@ Paragraph 3 remains textually identical between the two versions. [Art. 92, v1](
 
 *amended by* `32023R2869`
 
-This is a newly inserted article setting out requirements for making information accessible through the European single access point (ESAP), covering submission by issuers, offerors and persons seeking admission to trading, designation of collection bodies by Member States, ESMA's role as collection body for certain information, and the development of implementing technical standards and guidelines. [Art. 110a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_110a)
-
-The text specifies that certain obligations, such as submitting information to a collection body and making information under Articles 109 and 110 accessible on ESAP, apply from 10 January 2030, while Member States are to designate a collection body and notify ESMA by 9 January 2030. [Art. 110a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_110a)
+This is a newly inserted provision setting out requirements for making information accessible on the European single access point (ESAP), including submission obligations for issuers, offerors and persons seeking admission to trading, designation of collection bodies by Member States, accessibility of information referred to in Articles 109 and 110 via ESMA as collection body, and mandates for ESMA to develop implementing technical standards and guidelines. [Art. 110a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_110a)
 
 *after* (`02023R1114-20240109`)
 
 > Article 110a
 > Accessibility of information on the European single access point
-> 1. From 10 January 2030, when making public any information referred to in Article 88(1) of this Regulation, the issuer, offeror or person seeking admission to trading shall submit that information at the same time to the relevant collection body referred to in paragraph 3 of this Article for the purpose of making it accessible on the European single access point (ESAP) established under Regulation (EU) 2023/2859 of the European Parliament and of the CouncilRegulation (EU) 2023/2859 of the European Parliament and of the Council of 13 December 2023 establishing a European single access point providing centralised access to publicly available information of relevance to financial services, capital markets and sustainability (OJ L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj)..
+> 1. From 10 January 2030, when making public any information referred to in Article 88(1) of this Regulation, the issuer, offeror or person seeking admission to trading shall submit that information at the same time to the relevant collection body referred to in paragraph 3 of this Article for the purpose of making it accessible on the European single access point (ESAP) established under Regulation (EU) 2023/2859 of the European Parliament and of the Council
+> Regulation (EU) 2023/2859 of the European Parliament and of the Council of 13 December 2023 establishing a European single access point providing centralised access to publicly available information of relevance to financial services, capital markets and sustainability (OJ L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj)..
 > That information shall comply with the following requirements:
 > (a) be submitted in a data extractable format as defined in Article 2, point (3), of Regulation (EU) 2023/2859 or, where required by Union law, in a machine-readable format, as defined in Article 2, point (4), of that Regulation;
 > (b) be accompanied by the following metadata:
 > (i) all the names of the issuer, offeror or person seeking admission to trading to which the information relates;
-> (ii) for legal persons, the legal entity identifier of the issuer, offeror or person seeking admission to trading, as specified pursuant to Article 7(4), po […truncated by emendrix: 2875 characters omitted…]
+> (ii) for legal persons, the legal entity identifier of the issuer, offeror or person seeking admission to trading, as specified pursuant to Article 7(4), p […truncated by emendrix: 2876 characters omitted…]
 
 **MODIFIED · Art. 111 — Administrative penalties and other administrative measures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
