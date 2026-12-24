@@ -1008,9 +1008,11 @@ The later text adds a new point 10 to the PFOA entry, setting a concentration th
 
 Table entries: 1 added, 1 amended, 0 removed: "Dicofol", "Perfluorooctane sulfonic acid and its derivatives (PFOS)"
 
-The PFOS entry's point 4 changed from an open-ended derogation for mist suppressant use in non-decorative hard chromium (VI) plating with four-yearly Member State progress reports, to a derogation for that same use running only until 7 September 2025, paired with a requirement for Member States using PFOS to report to the Commission by 7 September 2024 and justify continued need, and a Commission review by 7 September 2025 of whether to prolong the derogation for up to five years. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200704#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I)
+The PFOS entry's point 4 on mist suppressant use for non-decorative hard chromium (VI) plating in closed loop systems now sets an end date of 7 September 2025 for that manufacturing and placing on the market, and replaces the prior four-yearly progress reporting requirement with a requirement that Member States where PFOS is used report to the Commission by 7 September 2024 and justify the continuing need, with the Commission reviewing a possible prolongation of up to five years by 7 September 2025. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200704#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I)
 
-A new line item for Dicofol, with CAS number 115-32-2, EC number 204-082-0 and no specific exemption listed, was added at the end of Part A before the Part B heading. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I)
+The separate paragraph that previously set out criteria for phasing out PFOS uses and continuing derogations only for essential uses lacking safer alternatives has been removed from the PFOS entry. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200704#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I)
+
+A new substance entry for Dicofol, with CAS number 115-32-2, EC number 204-082-0 and the specification "None", has been added to Part A after the PFOA entry. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I)
 
 *before* (`02019R1021-20200704`)
 
@@ -1036,7 +1038,7 @@ A new line item for Dicofol, with CAS number 115-32-2, EC number 204-082-0 and n
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21753 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21153 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20200907 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20200704 -->
