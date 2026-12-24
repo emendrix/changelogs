@@ -488,9 +488,11 @@ The PFOS entry's points 1 and 2 have been rewritten so that the limit for PFOS a
 
 Table entries: 1 added, 0 amended, 0 removed: "Dechlorane Plus"
 
-The later text adds a new Part A entry for Dechlorane Plus, identified by its CAS and EC numbers and covering its syn- and anti-isomers, which was not present in the earlier text. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20251015#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20250804#anx_I)
+The later version adds a new substance entry for Dechlorane Plus, including its syn- and anti-isomers, with associated CAS and EC numbers, that did not appear in the earlier version of Annex I. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20251015#anx_I)
 
-The new entry sets a concentration limit of 1000 mg/kg until 15 April 2028 dropping to 1 mg/kg after that date, lists derogations for uses such as aerospace, space and defence, medical imaging, radiotherapy devices, and various spare parts and repairs running until dates including 26 February 2030 and 31 December 2043, requires a Commission assessment of certain exemptions by 1 April 2028, and addresses continued use of articles and spare parts already in use. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20251015#anx_I)
+This new entry sets concentration limits that change from 1000 mg/kg to 1 mg/kg after 15 April 2028, lists derogations for aerospace, medical imaging, radiotherapy and various spare-parts uses running until 26 February 2030 or the end of service life, requires a Commission assessment of possible prolongation by 1 April 2028, and allows continued use of articles and certain spare parts already placed on the market before the relevant exemption deadlines, including a reference to 31 December 2043. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20251015#anx_I)
+
+No corresponding Dechlorane Plus entry, with its limits, exemptions or dates, exists in the earlier text of the Annex. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20250804#anx_I)
 
 *before* (`02019R1021-20250804`)
 
@@ -503,7 +505,7 @@ The new entry sets a concentration limit of 1000 mg/kg until 15 April 2028 dropp
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 28851 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 26339 characters omitted…]
 
 *after* (`02019R1021-20251015`)
 
@@ -516,7 +518,7 @@ The new entry sets a concentration limit of 1000 mg/kg until 15 April 2028 dropp
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 31196 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 28684 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20251015 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20250804 -->
