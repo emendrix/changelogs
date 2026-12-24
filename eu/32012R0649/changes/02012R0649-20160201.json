@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -929,7 +929,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32015R2229 J; 32015R2229 R; 32015R2229 A",
+            "detail": "32015R2229 A; 32015R2229 J; 32015R2229 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -1037,7 +1037,8 @@
           "AN I"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1048,21 +1049,10 @@
         "note": "10 annotations in (2014-12-01, 2016-02-01]",
         "claims": [
           {
-            "location": "AN I P 2 FOOTNOTE",
-            "change_type": "INSERTED",
+            "location": "AN I P 1 TXT",
+            "change_type": "DELETED",
             "in_force": "2015-12-23",
-            "source": "32015R2229 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32015R2229",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I P 2 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2015-12-23",
-            "source": "32015R2229 R",
+            "source": "32015R2229 A",
             "amending_act": {
               "corpus": "eu",
               "key": "32015R2229",
@@ -1081,18 +1071,7 @@
             }
           },
           {
-            "location": "AN I P 1 TXT",
-            "change_type": "INSERTED",
-            "in_force": "2015-12-23",
-            "source": "32015R2229 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32015R2229",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I P 3 TXT",
+            "location": "AN I P 2 TXT",
             "change_type": "INSERTED",
             "in_force": "2015-12-23",
             "source": "32015R2229 J",
@@ -1114,6 +1093,39 @@
             }
           },
           {
+            "location": "AN I P 1 TXT",
+            "change_type": "INSERTED",
+            "in_force": "2015-12-23",
+            "source": "32015R2229 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32015R2229",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I P 3 TXT",
+            "change_type": "INSERTED",
+            "in_force": "2015-12-23",
+            "source": "32015R2229 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32015R2229",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I P 2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2015-12-23",
+            "source": "32015R2229 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32015R2229",
+              "display_name": null
+            }
+          },
+          {
             "location": "AN I P 3 TXT",
             "change_type": "MODIFIED",
             "in_force": "2015-12-23",
@@ -1125,10 +1137,10 @@
             }
           },
           {
-            "location": "AN I P 1 TXT",
+            "location": "AN I P 2 FOOTNOTE",
             "change_type": "INSERTED",
             "in_force": "2015-12-23",
-            "source": "32015R2229 A",
+            "source": "32015R2229 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32015R2229",
@@ -1145,26 +1157,17 @@
               "key": "32015R2229",
               "display_name": null
             }
-          },
-          {
-            "location": "AN I P 2 TXT",
-            "change_type": "INSERTED",
-            "in_force": "2015-12-23",
-            "source": "32015R2229 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32015R2229",
-              "display_name": null
-            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "32015R2229, 0.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed, nothing claimed in this window, so this signal has no reading of it",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1177,12 +1180,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1272,6 +1277,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
