@@ -265,8 +265,8 @@ The provision also sets conditions on when the multiplier cannot be used, requir
 ## Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements […]
 ### `02013R0575-20260101` → `02013R0575-20260626`
 
-- **Act** `eu:32013R0575` · **In force** not stated · **Detected** 2026-08-26
-- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Act** `eu:32013R0575` · **In force** 2026-06-26 · **Detected** 2026-08-26
+- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 0 modified · 4 deleted · 0 renumbered · 0 deferred · 741 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20260101` · `v2` = `02013R0575-20260626`
@@ -276,8 +276,6 @@ The provision also sets conditions on when the multiplier cannot be used, requir
 **DELETED · Art. 95 — Own funds requirements for investment firms with limited authorisation to provide investment services** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2033`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, the instruction parse says MODIFIED
 
 The provision setting out own funds requirements for investment firms with limited authorisation to provide investment services, including the calculation methods and competent authority discretion previously found in Article 95, no longer appears in the later version of the text. [Art. 95, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_95)
 
@@ -294,7 +292,7 @@ The provision setting out own funds requirements for investment firms with limit
 
 **DELETED · Art. 96 — Own funds requirements for investment firms which hold initial capital as laid down in Article 28(2) of Directive 2013/36/EU** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, not by the instruction parse
+*amended by* `32019R2033`
 
 Article 96, which set out the method for calculating total risk exposure amounts for investment firms holding initial capital under Article 28(2) of Directive 2013/36/EU, no longer appears in the text. [Art. 96, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_96)
 
@@ -318,7 +316,7 @@ The provisions describing the two categories of qualifying investment firms, the
 
 **DELETED · Art. 97 — Own Funds based on Fixed Overheads** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, not by the instruction parse
+*amended by* `32019R2033`
 
 Article 97, which set out an own funds requirement based on one quarter of fixed overheads for certain investment firms, along with provisions for competent authority adjustment and the development of related regulatory technical standards, no longer appears in the text. [Art. 97, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_97)
 
@@ -337,7 +335,7 @@ Article 97, which set out an own funds requirement based on one quarter of fixed
 
 **DELETED · Art. 98 — Own funds for investment firms on a consolidated basis** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, not by the instruction parse
+*amended by* `32019R2033`
 
 Article 98, which set out how a parent investment firm in a group without credit institutions must apply Article 92 on a consolidated basis, including which total risk exposure amount calculation and own funds basis to use, no longer appears in the text. [Art. 98, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20260101#art_98)
 

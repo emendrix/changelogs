@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -9,7 +9,9 @@
   "from_version": "02013R0575-20260101",
   "to_version": "02013R0575-20260626",
   "detected_on": "2026-08-26",
-  "in_force": [],
+  "in_force": [
+    "2026-06-26"
+  ],
   "diff_only": false,
   "summary": {
     "inserted": 0,
@@ -19,14 +21,14 @@
     "deferred": 0,
     "touched_units": 4,
     "unchanged_units": 741,
-    "disputed": 4
+    "disputed": 0
   },
   "counts": {
     "touched": 4,
     "substantive": 4,
     "date_only": 0,
     "textless": 0,
-    "disputed": 4,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -53,12 +55,12 @@
           {
             "corpus": "eu",
             "key": "32019R2033",
-            "display_name": "Regulation (EU) 2019/2033 of the European Parliament and of the Council of 27 November 2019 on the prudential requirements of investment firms and amending Regulations (EU) No 1093/2010, (EU) No 575/2013, (EU) No 600/2014 and (EU) No 806/2014 (Text with EEA relevance)"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-06-26",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -72,20 +74,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "unavailable",
-            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32019R2033 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
             "detail": "AR 062 (14)",
             "change_types": [
-              "MODIFIED"
+              "DELETED"
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -131,10 +135,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R2033",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-06-26",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -148,18 +158,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "unavailable",
-            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32019R2033 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32019R2033, 0.962 of its instruction clauses read, 56 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 062 (14)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -224,10 +238,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R2033",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-06-26",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -241,18 +261,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "unavailable",
-            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32019R2033 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32019R2033, 0.962 of its instruction clauses read, 56 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 062 (14)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -298,10 +322,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R2033",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-06-26",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -315,18 +345,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "unavailable",
-            "detail": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32019R2033 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32019R2033, 0.962 of its instruction clauses read, 56 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 062 (14)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -374,25 +408,131 @@
           "AR 98"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
-        "available": false,
-        "units": [],
-        "note": "5 annotations in (2026-01-01, 2026-06-26]; 5 annotations named a part, chapter, title or recital and are not counted as units",
-        "claims": []
+        "available": true,
+        "units": [
+          "AR 95",
+          "AR 96",
+          "AR 97",
+          "AR 98"
+        ],
+        "note": "5 annotations in (2026-01-01, 2026-06-26]",
+        "claims": [
+          {
+            "location": "AR 98",
+            "change_type": "DELETED",
+            "in_force": "2026-06-26",
+            "source": "32019R2033 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 95",
+            "change_type": "DELETED",
+            "in_force": "2026-06-26",
+            "source": "32019R2033 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 97",
+            "change_type": "DELETED",
+            "in_force": "2026-06-26",
+            "source": "32019R2033 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 96",
+            "change_type": "DELETED",
+            "in_force": "2026-06-26",
+            "source": "32019R2033 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "PRT 3 TIS I CHA 1 SECTION 2",
+            "members": [
+              "AR 95",
+              "AR 96",
+              "AR 97",
+              "AR 98"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2026-06-26",
+            "source": "32019R2033 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": null
+            }
+          }
+        ]
       },
       {
         "signal": "instruction_parse",
         "available": true,
         "units": [
-          "AR 95"
+          "AR 95",
+          "AR 96",
+          "AR 97",
+          "AR 98"
         ],
         "note": "32019R2033, 0.962 of its instruction clauses read, 56 dated outside the window, 0 undated and claimed",
         "claims": [
           {
-            "location": "AR 95 SCT 2",
+            "location": "AR 95",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 062 (14)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": "Regulation (EU) 2019/2033 of the European Parliament and of the Council of 27 November 2019 on the prudential requirements of investment firms and amending Regulations (EU) No 1093/2010, (EU) No 575/2013, (EU) No 600/2014 and (EU) No 806/2014 (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 96",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 062 (14)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": "Regulation (EU) 2019/2033 of the European Parliament and of the Council of 27 November 2019 on the prudential requirements of investment firms and amending Regulations (EU) No 1093/2010, (EU) No 575/2013, (EU) No 600/2014 and (EU) No 806/2014 (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 97",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 062 (14)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2033",
+              "display_name": "Regulation (EU) 2019/2033 of the European Parliament and of the Council of 27 November 2019 on the prudential requirements of investment firms and amending Regulations (EU) No 1093/2010, (EU) No 575/2013, (EU) No 600/2014 and (EU) No 806/2014 (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 98",
             "change_type": "DELETED",
             "in_force": null,
             "source": "AR 062 (14)",
@@ -402,103 +542,52 @@
               "display_name": "Regulation (EU) 2019/2033 of the European Parliament and of the Council of 27 November 2019 on the prudential requirements of investment firms and amending Regulations (EU) No 1093/2010, (EU) No 575/2013, (EU) No 600/2014 and (EU) No 806/2014 (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
+        "right": "corpus_metadata",
+        "left_units": 4,
+        "right_units": 4,
+        "shared": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
+      },
+      {
+        "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 4,
-        "right_units": 1,
-        "shared": 1,
-        "precision": 0.25,
+        "right_units": 4,
+        "shared": 4,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.4,
-        "kind_mismatches": 1
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
+      },
+      {
+        "left": "corpus_metadata",
+        "right": "instruction_parse",
+        "left_units": 4,
+        "right_units": 4,
+        "shared": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 95",
-        "reason": "signals disagree on the kind of change",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 96",
-        "reason": "seen by structural_diff, not by instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 97",
-        "reason": "seen by structural_diff, not by instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 98",
-        "reason": "seen by structural_diff, not by instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -574,6 +663,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 4,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
