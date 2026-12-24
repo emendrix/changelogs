@@ -2718,9 +2718,9 @@ Annex VI, which listed the per-country, per-year budgetary limits for support pr
 ### `02013R1308-20201229` → `02013R1308-20211207`
 
 - **Act** `eu:32013R1308` · **In force** 2021-01-01, 2021-12-07 · **Detected** 2026-09-04
-- **Touched** 104 provisions — 104 substantive · 0 date-only · 0 with no text · **41 disputed**
-- **Diff** 8 inserted · 59 modified · 37 deleted · 0 renumbered · 0 deferred · 148 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Touched** 105 provisions — 104 substantive · 0 date-only · 1 with no text · **8 disputed**
+- **Diff** 9 inserted · 59 modified · 37 deleted · 0 renumbered · 0 deferred · 148 unchanged
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20201229` · `v2` = `02013R1308-20211207`
 
 ---
@@ -2923,8 +2923,6 @@ Point (b) of the list of eligible products now includes table olives alongside o
 
 *within* `AR 23 PA 11 ALN 1` · *amended by* `32021R2117`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 In the list of environmental benefits Member States may encourage under paragraph 11, the after text adds a reference to sustainable packaging alongside local or regional purchasing, organic products and short supply chains. [Art. 23, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_23) [Art. 23, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_23)
 
 *before* (`02013R1308-20201229`)
@@ -2962,8 +2960,6 @@ In the list of environmental benefits Member States may encourage under paragrap
 **MODIFIED · Art. 23a — Financing provisions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 23a PA 1 ALN 1`, `AR 23a PA 1 ALN 1 PTA (a)`, `AR 23a PA 1 ALN 1 PTA (b)`, `AR 23a PA 1 ALN 2`, `AR 23a PA 2 ALN 3`, `AR 23a PA 4 ALN 1` · *dates* -2017-08-01 · *amended by* `32021R2117`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 The overall annual funding ceiling in paragraph 1 is changed from EUR 250 million to EUR 220804135, with the sub-limits for school fruit and vegetables and for school milk changed from EUR 150 million and EUR 100 million to EUR 130608466 and EUR 90195669 respectively. [Art. 23a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_23a) [Art. 23a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_23a)
 
@@ -3754,8 +3750,6 @@ Point (d)(i) on bottle shapes has been expanded to also cover the conditions of 
 
 *amended by* `32021R2117`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 124, which stated that the Section applied until the end of the 2016/2017 marketing year except for Articles 125 and 126, no longer appears in the later version of the text. [Art. 124, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_124)
 
 *before* (`02013R1308-20201229`)
@@ -3767,8 +3761,6 @@ Article 124, which stated that the Section applied until the end of the 2016/201
 **MODIFIED · Art. 125 — Sugar sector agreements** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 125 PA 3 ALN 1` · *dates* -2017-10-01 · *amended by* `32021R2117`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Paragraph 3 no longer contains the opening phrase specifying that the conformity requirement applies from 1 October 2017, leaving the sentence to state simply that agreements within the trade shall conform to the purchase terms laid down in Annex X. [Art. 125, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_125) [Art. 125, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_125)
 
@@ -3802,8 +3794,6 @@ Paragraph 3 no longer contains the opening phrase specifying that the conformity
 
 *amended by* `32021R2117`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 127, which set out rules on delivery contracts for sugar beet including purchase terms, the distinction between quota and out-of-quota sugar, reporting obligations to Member States, minimum pricing requirements, and the possibility of trade agreements derogating from these rules, no longer appears in the later version of the text. [Art. 127, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_127)
 
 *before* (`02013R1308-20201229`)
@@ -3824,7 +3814,7 @@ Article 127, which set out rules on delivery contracts for sugar beet including 
 
 **DELETED · Art. 128 — Production charge** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 The provision that previously levied a production charge on sugar, isoglucose and inulin syrup quotas held by producing undertakings, and that assigned the Council the task of fixing that charge under Article 43(3) TFEU, has been removed entirely. [Art. 128, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_128)
 
@@ -3837,7 +3827,7 @@ The provision that previously levied a production charge on sugar, isoglucose an
 
 **DELETED · Art. 129 — Production refund** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 129, which allowed a production refund on certain sugar sector products when surplus or imported sugar, isoglucose or inulin syrup was not available at a price matching the world price, and which assigned the Council the task of fixing that refund, no longer appears in the later version of the text. [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_129)
 
@@ -3850,7 +3840,7 @@ Article 129, which allowed a production refund on certain sugar sector products 
 
 **DELETED · Art. 130 — Withdrawal of sugar** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 The provision setting out rules for withdrawing sugar from the market, including the withdrawal threshold, storage obligations, treatment of withdrawn quantities, and the related minimum price rules for beet growers, no longer appears in this version of the text. [Art. 130, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_130)
 
@@ -3865,7 +3855,7 @@ The provision setting out rules for withdrawing sugar from the market, including
 
 **DELETED · Art. 131 — Temporary market management mechanism** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 131, which set out a temporary market management mechanism allowing the Commission to adopt implementing acts to ensure sugar supply, adjust duties on imported raw sugar, and determine quantities of out-of-quota and imported raw sugar for release onto the Union market, no longer appears in the later version of the text. [Art. 131, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_131)
 
@@ -3880,7 +3870,7 @@ Article 131, which set out a temporary market management mechanism allowing the 
 
 **DELETED · Art. 132 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 132, which empowered the Commission to adopt delegated acts on purchase terms and delivery contracts for the sugar sector, updating beet purchase terms in Annex XI, and criteria for allocating beet quantities among sellers under pre-sowing contracts, no longer appears in the later text. [Art. 132, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_132)
 
@@ -3895,7 +3885,7 @@ Article 132, which empowered the Commission to adopt delegated acts on purchase 
 
 **DELETED · Art. 133 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 133, which authorized the Commission to adopt implementing acts setting out the measures needed to apply the relevant subsection regarding procedures, content and technical criteria, and which specified that such acts be adopted under the examination procedure referred to in Article 229(2), no longer appears in the text. [Art. 133, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_133)
 
@@ -3908,7 +3898,7 @@ Article 133, which authorized the Commission to adopt implementing acts setting 
 
 **DELETED · Art. 134 — Quotas in the sugar sector** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 134, which set out the sugar, isoglucose and inulin syrup quota system and the surplus levy for quantities exceeding a producer's quota, no longer appears in the text. [Art. 134, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_134)
 
@@ -3921,7 +3911,7 @@ Article 134, which set out the sugar, isoglucose and inulin syrup quota system a
 
 **DELETED · Art. 135 — Minimum beet price** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 135, which set out that the minimum price for quota beet was to be fixed by the Council under Article 43(3) TFEU, no longer appears in the later version of the text. [Art. 135, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_135)
 
@@ -3933,7 +3923,7 @@ Article 135, which set out that the minimum price for quota beet was to be fixed
 
 **DELETED · Art. 136 — Quota allocation** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 136, which set out how sugar, isoglucose and inulin syrup production quotas were fixed at national or regional level and allocated to individual approved undertakings, including rules for undertakings with multiple production units, no longer appears in the text. [Art. 136, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_136)
 
@@ -3948,7 +3938,7 @@ Article 136, which set out how sugar, isoglucose and inulin syrup production quo
 
 **DELETED · Art. 137 — Approved undertakings** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 137, which had set out the conditions for Member States to approve undertakings producing sugar, isoglucose or inulin syrup, along with the reporting obligations those approved undertakings owed to the Member State where harvesting or refining took place, no longer appears in the later version of the text. [Art. 137, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_137)
 
@@ -3967,7 +3957,7 @@ Article 137, which had set out the conditions for Member States to approve under
 
 **DELETED · Art. 138 — National quota reallocation and reduction of quotas** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 The provision that allowed a Member State to reduce an undertaking's sugar or isoglucose quota by up to 10 percent using objective, non-discriminatory criteria, to transfer quotas between undertakings under Annex XIII while considering the interests of beet and cane growers, and to reallocate reduced quantities to undertakings on its territory has been removed entirely. [Art. 138, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_138)
 
@@ -3981,7 +3971,7 @@ The provision that allowed a Member State to reduce an undertaking's sugar or is
 
 **DELETED · Art. 139 — Out-of-quota production** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 The provision setting out rules for out-of-quota production of sugar, isoglucose or inulin syrup, including its uses, carry-forward, export limits and surplus levy, no longer appears in this version of the text. [Art. 139, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_139)
 
@@ -4002,7 +3992,7 @@ The provision setting out rules for out-of-quota production of sugar, isoglucose
 
 **DELETED · Art. 140 — Industrial sugar** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 140, which set out the conditions under which industrial sugar, industrial isoglucose or industrial inulin syrup had to be reserved for producing certain listed products, and which empowered the Commission to adopt delegated acts establishing that product list, no longer appears in the later version of the text. [Art. 140, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_140)
 
@@ -4021,7 +4011,7 @@ Article 140, which set out the conditions under which industrial sugar, industri
 
 **DELETED · Art. 141 — Carry-forward of surplus sugar** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 The provision setting out rules for undertakings to carry forward surplus sugar, isoglucose or inulin syrup production into the next marketing year, including notification deadlines, storage obligations and retroactive adjustment rules, has been removed in its entirety. [Art. 141, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_141)
 
@@ -4041,7 +4031,7 @@ The provision setting out rules for undertakings to carry forward surplus sugar,
 
 **DELETED · Art. 142 — Surplus levy** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 142, which set out rules on the surplus levy on sugar, isoglucose and inulin syrup quantities, no longer appears in this version of the text. [Art. 142, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_142)
 
@@ -4058,7 +4048,7 @@ Article 142, which set out rules on the surplus levy on sugar, isoglucose and in
 
 **DELETED · Art. 143 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 143, which had set out delegated powers for the Commission covering approval and penalty rules for undertakings, sugar sector terminology and sales conditions for outermost regions, and carry-forward of sugar quantities, no longer appears in the later version of the text. [Art. 143, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_143)
 
@@ -4072,7 +4062,7 @@ Article 143, which had set out delegated powers for the Commission covering appr
 
 **DELETED · Art. 144 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 144, which had set out implementing powers for the Commission to adopt rules concerning approved undertakings, sugar quota matters, outermost region supply arrangements, and related procedural details, no longer appears in the text. [Art. 144, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_144)
 
@@ -4690,8 +4680,6 @@ No replacement text for this article is present in the later version. [Art. 193,
 
 *amended by* `32021R2117`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added, empowering the Commission to adopt delegated acts establishing rules for suspending import duties, in whole or in part, on molasses falling within CN Code 1703. [Art. 193a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_193a)
 
 It further allows the Commission, applying those rules, to adopt implementing acts suspending such import duties in whole or in part without using the procedure referred to in Article 229(2) or (3). [Art. 193a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_193a)
@@ -4706,8 +4694,6 @@ It further allows the Commission, applying those rules, to adopt implementing ac
 **DELETED · Art. 196 — Scope** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32021R2117`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 196, which set out the scope and conditions for export refunds covering the difference between world market quotations or prices and Union prices for products such as cereals, rice, sugar, beef and veal, milk and milk products, pigmeat, eggs and poultrymeat, no longer appears in the later version of the text. [Art. 196, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_196)
 
@@ -4734,7 +4720,7 @@ The provisions on refunds for processed goods and the fixing of the refund at EU
 
 **DELETED · Art. 197 — Export refund distribution** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 197, which set out the criteria for allocating quantities eligible for export refunds, no longer appears in the later version of the text. [Art. 197, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_197)
 
@@ -4748,7 +4734,7 @@ Article 197, which set out the criteria for allocating quantities eligible for e
 
 **DELETED · Art. 198 — Export refund fixation** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 198, which set out rules on export refund fixation, including that the same refunds apply to the same products across the Union with possible variation by destination, and that refund-fixing measures are taken by the Council under Article 43(3) TFEU, no longer appears in the later version of the text. [Art. 198, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_198)
 
@@ -4761,7 +4747,7 @@ Article 198, which set out rules on export refund fixation, including that the s
 
 **DELETED · Art. 199 — Granting of export refund** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 199, which set out the conditions for granting export refunds on licensed exports, including the licence requirement, the applicable refund rate and the proof required for payment, no longer appears in the later version of the text. [Art. 199, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_199)
 
@@ -4779,7 +4765,7 @@ Article 199, which set out the conditions for granting export refunds on license
 
 **DELETED · Art. 200 — Export refunds for live animals in the beef and veal sector** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 This article, which made the granting and payment of export refunds for live animals in the beef and veal sector conditional on compliance with Union animal welfare requirements, including those for protection of animals during transport, no longer appears in the text. [Art. 200, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_200)
 
@@ -4791,7 +4777,7 @@ This article, which made the granting and payment of export refunds for live ani
 
 **DELETED · Art. 201 — Export limits** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 201, which set out export limits tied to volume commitments under international agreements and addressed the effect of the end of a reference period on export licence validity under WTO Agreement on Agriculture obligations, no longer appears in the text. [Art. 201, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_201)
 
@@ -4804,7 +4790,7 @@ Article 201, which set out export limits tied to volume commitments under intern
 
 **DELETED · Art. 202 — Delegated powers** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 202, which had set out delegated powers for the Commission covering export refund securities, export licence thresholds and exemptions, timing and advance payment rules, equal access to refunds, proof of exit and destination for differentiated refunds, animal welfare conditions, and sector-specific requirements, no longer appears in the text. [Art. 202, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_202)
 
@@ -4822,7 +4808,7 @@ Article 202, which had set out delegated powers for the Commission covering expo
 
 **DELETED · Art. 203 — Implementing powers in accordance with the examination procedure** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 203, which set out implementing powers for the Commission to adopt measures necessary for applying the relevant Chapter, including rules on redistribution of unallocated export quantities, recalculation of export refund payments, certain products, security procedures and amounts, and application of measures under Article 202(4), no longer appears in the text. [Art. 203, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_203)
 
@@ -4840,7 +4826,7 @@ Article 203, which set out implementing powers for the Commission to adopt measu
 
 **DELETED · Art. 204 — Other implementing powers** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32021R2117`
 
 Article 204, which allowed the Commission to adopt implementing acts on measures preventing abuse of flexibility under Article 199(2), on respecting volume commitments under Article 201, and on fixing coefficients for export refunds under Article 202(7), no longer appears in the text. [Art. 204, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_204)
 
@@ -5057,8 +5043,6 @@ The list of possible measures no longer mentions providing for export refunds an
 
 *within* `AR 220`, `AR 220 PA 1 ALN 1 PTA (a)`, `AR 220 PA 2 ALN 1`, `AR 220 PA 4 ALN 1` · *amended by* `32021R2117`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 The heading and paragraph 1(a) now refer to plant pests in addition to animal diseases, extending the reference to restrictions arising from measures combating the spread of plant pests alongside animal diseases. [Art. 220, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_220)
 
 Paragraph 2's list of sectors gains a new point covering fruit and vegetables, listed before beef and veal. [Art. 220, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_220)
@@ -5105,6 +5089,16 @@ Paragraph 4 now also allows the measures where the Member State has taken phytos
 > The Commission shall be empowered to adopt delegated acts in accordance with the urgency procedure referred to in Article 228, extending the list of products in the first two subparagraphs of this paragraph.
 > 3. The measures provided for in paragraph 1 shall be taken at the re […truncated by emendrix: 982 characters omitted…]
 
+**INSERTED · Art. 220a** · applies from: unknown
+
+*amended by* `32021R2117`
+
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+
+*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+
+*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+
 **INSERTED · Art. 222a — Union market observatories** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32021R2117`
@@ -5132,8 +5126,6 @@ It further states that the Commission may decide for which agricultural sectors 
 **INSERTED · Art. 222b — Commission reporting on market developments** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32021R2117`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 222b is added, requiring Union market observatories set up under Article 222a to identify threats of market disturbance in their reports, and requiring the Commission to regularly inform the European Parliament and the Council about the market situation for agricultural products, the causes of market disturbances, possible response measures, and the rationale for those measures. [Art. 222b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_222b)
 
