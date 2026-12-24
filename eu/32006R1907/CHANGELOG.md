@@ -3879,7 +3879,7 @@ In the shared provision applying to entries 28 to 30, the reference to the conce
 
 - **Act** `eu:32006R1907` · **In force** 2012-10-09 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20120605` · `v2` = `02006R1907-20121009`
 
@@ -3891,11 +3891,11 @@ In the shared provision applying to entries 28 to 30, the reference to the conce
 
 Table entries: 1 added, 1 amended, 0 removed: Entry 23, Entry 63
 
-An additional Official Journal reference (OJ L 326, 29.12.1969, p. 36) has been added to the list of citations at the top of the Annex. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
+A new Official Journal reference (OJ L 326, 29.12.1969, p. 36) has been added to the list of citations at the start of the Annex. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
 
-In entry 23, paragraph 1, the list of plastic materials covered by the cadmium restriction has been shortened, dropping the closing items covering high-density polyethylene (HDPE), acrylonitrile butadiene styrene (ABS) and poly(methyl methacrylate) (PMMA) that appeared in the earlier text, and the introductory wording changed from referring to mixtures and articles produced from such polymers generally to referring to the polymers listed. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120605#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
+In entry 23, paragraph 1, the list of plastic materials covered was shortened by removing high-density polyethylene (HDPE), acrylonitrile butadiene styrene (ABS) and poly(methyl methacrylate) (PMMA) from the enumerated polymers, and the introductory wording now refers to "the following synthetic organic polymers" with the placing-on-the-market sentence now referring back to "plastic material as listed above". [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120605#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
 
-A new subparagraph has been inserted at the end of entry 23, paragraph 1, stating that by 19 November 2012 the Commission shall ask the European Chemicals Agency to prepare a dossier under Annex XV to assess whether cadmium use in plastic materials not listed in the first subparagraph should be restricted; the remainder of the text is truncated beyond this point in both versions shown. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
+A new sentence was added to entry 23, paragraph 1, stating that by 19 November 2012 the Commission shall ask the European Chemicals Agency to prepare a dossier under Annex XV to assess whether cadmium use in plastic material other than that listed should be restricted; the remainder of the text is truncated beyond this point so no further differences can be described. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
 
 *before* (`02006R1907-20120605`)
 
@@ -3925,7 +3925,7 @@ A new subparagraph has been inserted at the end of entry 23, paragraph 1, statin
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Directive 1 […truncated by emendrix: 539673 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Directive 1 […truncated by emendrix: 489143 characters omitted…]
 
 *after* (`02006R1907-20121009`)
 
@@ -3956,7 +3956,7 @@ A new subparagraph has been inserted at the end of entry 23, paragraph 1, statin
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 541783 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 491253 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20121009 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20120605 -->
