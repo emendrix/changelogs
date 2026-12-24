@@ -316,21 +316,26 @@ A minor formatting change also appears in the Contents list, where the spacing a
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION** · applies from: unchanged
 
 *within* `AN I`, `AN I PTA (a)`, `AN I PTA (h)`, `AN I PTA (i)`, `AN I PTA (k)`, `AN I PTA (p)`, `AN I PTA (r)` · *amended by* `32023R0066`
 
-The list of acronyms and abbreviations gains new entries, including ECAD and GAAFET, that were not present before. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
+The acronyms and abbreviations list gains two new entries, ECAD (Electronic Computer-Aided Design) and GAAFET (Gate-All-Around Field-Effect Transistor), that were not present before. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
 
-A new defined term for "Gate-All-Around Field-Effect Transistor" (GAAFET) is added to the definitions section, together with a technical note on nanosheet, nanowire and surrounding gate transistor structures. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
+A new defined term for Gate-All-Around Field-Effect Transistor (GAAFET) is added to the definitions section, including an explanatory note on nanosheet, nanowire and surrounding gate transistor structures. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
 
-Several existing entries are lightly reworded, such as the "Diffusion bonding" definition dropping references to categories 8 and 9, the "Compensation systems" definition inserting the word "the" before "rigid body rotation noise", and cross-references in the "Magnetic Gradiometers" and "Intrinsic Magnetic Gradiometer" entries changing capitalisation, alongside minor spacing changes in numeric tolerances. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220505#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
+The entry for Diffusion bonding changes its listed category references, and minor formatting adjustments appear elsewhere, such as spacing in a numerical exponent and a plus/minus sign, along with small wording and capitalisation tweaks in cross-references like Magnetic Gradiometer and Intrinsic Magnetic Gradiometer. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220505#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
 
 *before* (`02021R0821-20220505`)
 
 > ANNEX I
 > LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION
-> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Grouphttps://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)http://mtcr.info/, the Nuclear Suppliers Group (NSG)http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangementhttp://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)https://www.opcw.org/chemical-weapons-convention.
+> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Group
+> https://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)
+> http://mtcr.info/, the Nuclear Suppliers Group (NSG)
+> http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangement
+> http://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)
+> https://www.opcw.org/chemical-weapons-convention.
 > CONTENTS
 > Part I General Notes, Acronyms and Abbreviations, and Definitions
 > Part II - Category 0 Nuclear materials, facilities and equipment
@@ -347,13 +352,18 @@ Several existing entries are lightly reworded, such as the "Diffusion bonding" d
 > General Notes, Acronyms and Abbreviations, and Definitions
 > GENERAL NOTES TO ANNEX I
 > 1. For control of goods which are designed or modified for military use, see the relevant list(s) of controls on military goods maintained by individual EU Member States. References in this Annex that state "SEE ALSO MILITARY GOODS CONTROLS" refer to the same lists.
-> 2. The object of the controls contained in this Annex should not be defeated by the export […truncated by emendrix: 574179 characters omitted…]
+> 2. The object of the controls contained in this Annex should not be defeated by the ex […truncated by emendrix: 574192 characters omitted…]
 
 *after* (`02021R0821-20230112`)
 
 > ANNEX I
 > LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION
-> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Grouphttps://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)http://mtcr.info/, the Nuclear Suppliers Group (NSG)http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangementhttp://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)https://www.opcw.org/chemical-weapons-convention.
+> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Group
+> https://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)
+> http://mtcr.info/, the Nuclear Suppliers Group (NSG)
+> http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangement
+> http://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)
+> https://www.opcw.org/chemical-weapons-convention.
 > CONTENTS
 > Part I General Notes, Acronyms and Abbreviations, and Definitions
 > Part II - Category 0 Nuclear materials, facilities and equipment
@@ -370,7 +380,7 @@ Several existing entries are lightly reworded, such as the "Diffusion bonding" d
 > General Notes, Acronyms and Abbreviations, and Definitions
 > GENERAL NOTES TO ANNEX I
 > 1. For control of goods which are designed or modified for military use, see the relevant list(s) of controls on military goods maintained by individual EU Member States. References in this Annex that state "SEE ALSO MILITARY GOODS CONTROLS" refer to the same lists.
-> 2. The object of the controls contained in this Annex should not be defeated by the export […truncated by emendrix: 576414 characters omitted…]
+> 2. The object of the controls contained in this Annex should not be defeated by the ex […truncated by emendrix: 576427 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02021R0821-20230112 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02021R0821-20220505 -->

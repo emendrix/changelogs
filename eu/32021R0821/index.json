@@ -185,10 +185,10 @@
       "in_force": [
         "2023-01-12"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32021R0821/changes/02021R0821-20230112.json",
-      "sha256": "80370d98380f035c620ff181bb1545859d1ce7ce07e81cc66d22050d8d0508d8",
+      "sha256": "4c4302ab80006065823d50c9135fd41fa1c9f41b69e859aa46e457d0ee41a7f6",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -207,9 +207,13 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     },
