@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,7 +20,7 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 8,
-    "unchanged_units": 92,
+    "unchanged_units": 90,
     "disputed": 0
   },
   "counts": {
@@ -53,6 +53,7 @@
           "AR 16a PA 1 ALN 2",
           "AR 16a PA 1 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -89,7 +90,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -181,7 +183,7 @@
           "location": "AR 29"
         },
         "heading": "Common supervisory culture",
-        "before": "Article 29\nCommon supervisory culture\n1. The Authority shall play an active role in building a common Union supervisory culture and consistent supervisory practices, as well as in ensuring uniform procedures and consistent approaches throughout the Union. The Authority shall carry out, at a minimum, the following activities:\n(a) providing opinions to competent authorities;\n(aa) establishing Union strategic supervisory priorities in accordance with Article 29a;\n(ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;\n(b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;\n(c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);\n(d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and\n(e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouraging competent authorities to intensify the use of secondment schemes and other tools; and\n(f) putting in place a monitoring system to assess material environmental, social and governance-related risks, taking into account the Paris Agreement to the United Nations Framework Convention on Climate Change.\n2. The Authority may, as appropriate, develop new practical instruments and convergence tools to promote common supervisory approaches and practices.\nFor the purpose of establishing a common supervisory culture, the Authority shall develop and maintain an up-to-date Union supervisory handbook on the supervision of financial institutions in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and the size of financial institutions and of markets. The Authority shall also develop and maintain an up-to-date Union resolution handbook on the resolution of financial institutions in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and the size of financial institutions and of markets. Both the Union supervisory handbook and the Union resolution handbook shall set out best practices and shall specify high-quality methodologies and processes.\nThe Authority shall, where appropriate, conduct open public consultations regarding the opinions referred to in point (a) of paragraph 1 and tools and instruments referred to in this paragraph. It shall also, where appropriate, analyse the related potential costs and benefits. Such consultations and analyses shall be proportionate in relation to the scope, nature and impact of the opinions or tools and instruments. The Authority shall, where appropriate, also request advice from the Banking Stakeholder Group referred to in Article 37.",
+        "before": "Article 29\nCommon supervisory culture\n1. The Authority shall play an active role in building a common Union supervisory culture and consistent supervisory practices, as well as in ensuring uniform procedures and consistent approaches throughout the Union. The Authority shall carry out, at a minimum, the following activities:\n(a) providing opinions to competent authorities;\n(aa) establishing Union strategic supervisory priorities in accordance with Article 29a;\n(ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;\n(b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;\n(c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);\n(d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;\n(e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouraging competent authorities to intensify the use of secondment schemes and other tools; and\n(f) putting in place a monitoring system to assess material environmental, social and governance-related risks, taking into account the Paris Agreement to the United Nations Framework Convention on Climate Change.\n2. The Authority may, as appropriate, develop new practical instruments and convergence tools to promote common supervisory approaches and practices.\nFor the purpose of establishing a common supervisory culture, the Authority shall develop and maintain an up-to-date Union supervisory handbook on the supervision of financial institutions in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and the size of financial institutions and of markets. The Authority shall also develop and maintain an up-to-date Union resolution handbook on the resolution of financial institutions in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and the size of financial institutions and of markets. Both the Union supervisory handbook and the Union resolution handbook shall set out best practices and shall specify high-quality methodologies and processes.\nThe Authority shall, where appropriate, conduct open public consultations regarding the opinions referred to in point (a) of paragraph 1 and tools and instruments referred to in this paragraph. It shall also, where appropriate, analyse the related potential costs and benefits. Such consultations and analyses shall be proportionate in relation to the scope, nature and impact of the opinions or tools and instruments. The Authority shall, where appropriate, also request advice from the Banking Stakeholder Group referred to in Article 37.",
         "after": "Article 29\nCommon supervisory culture\n1. The Authority shall play an active role in building a common Union supervisory culture and consistent supervisory practices, as well as in ensuring uniform procedures and consistent approaches throughout the Union. The Authority shall carry out, at a minimum, the following activities:\n(a) providing opinions to competent authorities;\n(aa) establishing Union strategic supervisory priorities in accordance with Article 29a;\n(ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;\n(b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;\n(c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);\n(d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate, including amendments to:\n(i) remove redundant or obsolete reporting and disclosure requirements, and minimise costs, while preserving data usability and quality;\n(ii) ensure proportionate and consistent reporting and disclosure requirements; and\n(iii) address regulatory gaps related to reporting and disclosure requirements;\n(e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouraging competent authorities to intensify the use of secondment schemes and other tools; and\n(f) putting in place a monitoring system to assess material environmental, social and governance-related risks, taking into account the Paris Agreement to the United Nations Framework Convention on Climate Change.\n2. The Authority may, as appropriate, develop new practical instruments and convergence tools to promote common supervisory approaches and practices.\nFor the purpose of establishing a common supervisory culture, the Authority shall develop and maintain an up-to-date Union supervisory handbook on the supervision of financial institutions in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and the size of financial institutions and of markets. The Authority shall also develop and maintain an up-to-date Union resolution handbook on the resolution of financial institutions in the Union, which duly takes into account the nature, scale and complexity of risks, business practices, business models and the size of financial institutions and of markets. Both the Union supervisory handbook and the Union resolution handbook shall set out best practices and shall specify high-quality methodologies and processes.\nThe Authority shall, where appropriate, conduct open public consultations regarding the opinions referred to in point (a) of paragraph 1 and tools and instruments referred to in this paragraph. It shall also, where appropriate, analyse the related potential costs and benefits. Such consultations and analyses shall be proportionate in relation to the scope, nature and impact of the opinions or tools and instruments. The Authority shall, where appropriate, also request advice from the Banking Stakeholder Group referred to in Article 37.",
         "previous_location": null,
         "changed_within": [
@@ -190,6 +192,7 @@
           "AR 29 PA 1 ALN 1 PTA (d) PTI (ii)",
           "AR 29 PA 1 ALN 1 PTA (d) PTI (iii)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -226,50 +229,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Point (d) now specifies three categories of amendments that proposals may include when reviewing the application of technical standards, guidelines and recommendations, where the earlier text referred only to proposing amendments generally.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32010R1093",
-                  "display_name": "Regulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC"
-                },
-                "version": "02010R1093-20251110",
-                "location": "AR 29"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29",
-              "label": "Art. 29, 02010R1093-20251110"
-            }
-          ]
-        },
-        {
-          "text": "The added subpoints cover amendments to remove redundant or obsolete reporting and disclosure requirements while preserving data usability and quality, to ensure proportionate and consistent reporting and disclosure requirements, and to address regulatory gaps related to reporting and disclosure requirements.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32010R1093",
-                  "display_name": "Regulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC"
-                },
-                "version": "02010R1093-20251110",
-                "location": "AR 29"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29",
-              "label": "Art. 29, 02010R1093-20251110"
-            }
-          ]
-        },
-        {
-          "text": "The prior version of point (d) contained no such itemised list.",
+          "text": "Point (d) of Article 29(1) now adds three specific categories of amendments that proposing amendments where appropriate may include, which were not listed in the earlier version.",
           "fallback": false,
           "citations": [
             {
@@ -284,6 +250,38 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20241230#art_29",
               "label": "Art. 29, 02010R1093-20241230"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1093",
+                  "display_name": "Regulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC"
+                },
+                "version": "02010R1093-20251110",
+                "location": "AR 29"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29",
+              "label": "Art. 29, 02010R1093-20251110"
+            }
+          ]
+        },
+        {
+          "text": "These added categories cover removing redundant or obsolete reporting and disclosure requirements while preserving data usability and quality, ensuring proportionate and consistent reporting and disclosure requirements, and addressing regulatory gaps related to reporting and disclosure requirements.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1093",
+                  "display_name": "Regulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC"
+                },
+                "version": "02010R1093-20251110",
+                "location": "AR 29"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29",
+              "label": "Art. 29, 02010R1093-20251110"
             }
           ]
         }
@@ -312,6 +310,7 @@
           "AR 30 PA 3 ALN 1 PTA (d)",
           "AR 30 PA 3 ALN 1 PTA (e)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -348,7 +347,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -414,6 +414,7 @@
         "changed_within": [
           "AR 35 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -450,7 +451,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -527,6 +529,7 @@
         "after": "Article 35a\nExchange of information between authorities and with other entities\n1. The Authority and the European Central Bank as referred to in Article 4, point (2)(i), shall share, on a regular or case-by-case basis, information that they obtained from financial institutions or the other authorities when carrying out their duties and that stems from the application and implementation of Union law, with the other authorities upon request, provided that the requesting authority is entitled to obtain that information from financial institutions or the other authorities pursuant to Union law.\n2. The Authority and the European Central Bank as referred to in Article 4, point (2)(i), shall request information from any of the other authorities that have obtained that information, instead of requesting it directly from financial institutions, provided that the Authority or the European Central Bank, as applicable, is entitled to obtain that information pursuant to Union law.\nThe first subparagraph of this paragraph shall be without prejudice to the powers of the Authority or the European Central Bank as referred to in Article 4, point (2)(i), to obtain the requested information from financial institutions where the other authority is unable to share the information, where urgent action is needed or where obtaining the information directly from financial institutions is necessary for the performance of the Authority’s or the European Central Bank’s tasks pursuant to Union law.\n3. A request to exchange information pursuant to paragraph 1 of this Article shall indicate the legal basis under Union law that entitles the requesting authority to obtain the information from financial institutions or the other authorities.\nThe requesting authority, the Authority and the European Central Bank as referred to in Article 4, point (2)(i), shall be subject to the obligations of professional secrecy and data protection laid down in Articles 70 and 71 of this Regulation, in Article 27 of Regulation (EU) No 1024/2013 and in sectoral legislation which apply to the sharing of information between the financial institution and the requesting authority, and between the financial institution and the Authority and the European Central Bank as referred to in Article 4, point (2)(i).\n4. Where either the Authority or the European Central Bank as referred to in Article 4, point (2)(i), exchanges information pursuant to paragraph 1 of this Article, it shall, without undue delay, inform each authority from which it obtained the information or each financial institution, if the information was obtained from financial institutions directly, about the exchange. In the case of recurring or periodic exchanges of information, the Authority or the European Central Bank as referred to in Article 4, point (2)(i), shall be obliged to inform the financial institution or the authority from which it obtained the information only once.\n5. By way of derogation from paragraph 4 of this Article, the Authority and the European Central Bank as referred to in Article 4, point (2)(i), shall not be obliged to inform the authority or the financial institution, as applicable, about the exchange of information where either of the following conditions is met:\n(a) the information has been anonymised in such a manner that it no longer relates to any identified or identifiable natural person and that the financial institution or other legal entities are no longer identifiable; or\n(b) the information has been modified, aggregated or treated by any other method of disclosure control to protect confidential information, including trade secrets, and to protect personal data through appropriate technical and organisational measures in accordance with Regulations (EU) 2016/679\nRegulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (OJ L 119, 4.5.2016, p. 1, ELI: http://data.europa.eu/eli/reg/2016/679/oj). and (EU) 2018/1725\nRegulation (EU) 2018/1725 of the European Parliament and of the Council of 23 October 2018 on the protection of natural persons with regard to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of such data, and repealing Regulation (EC) No 45/2001 and Decision No 1247/2002/EC (OJ L 295, 21.11.2018, p. 39, ELI: http://data.europa.eu/eli/reg/2018/1725/oj). of the European Parliament and of the Council.\n6. By way of derogation from paragraph 4 of this Article, the Authority and the European Central Bank as referred to in Article 4, point (2)(i), shall not inform the financial institution about the exchange of information if they determine, or are informed by the requesting authority, that doing so could compromise supervisory or resolution proceedings, actions or investigations.\n7. Paragraphs 1 to 6 of this Article shall also apply to information that the Authority and the European Central Bank as referred to in Article 4, point (2)(i), have received from a financial institution or the other authorities and upon which they have subsequently performed quality checks or which they have otherwise processed.\n8. To facilitate exchanges of information as referred to in paragraphs 1 to 7 of this Article, the Authority and the European Central Bank as referred to in Article 4, point (2)(i),and the other authorities may enter into memoranda of understanding regarding the arrangements for such exchanges. The memoranda of understanding may also specify arrangements for the sharing of resources for the collection and processing of shared information. The Commission may, after consulting the Authority and the European Central Bank as referred to in Article 4, point (2)(i), and the other authorities, develop guidance on the main elements of such memoranda of understanding.\n9. Paragraphs 1 to 8 of this Article shall be without prejudice to the protection of intellectual property rights and shall not prevent or restrict the exchange of information between the Authority or the European Central Bank as referred to in Article 4, point (2)(i), and the other authorities in accordance with other provisions of this Regulation or with other Union legislation.\nIn the event of a conflict between this Article and other provisions of this Regulation or other Union legislation that govern the exchange of information between the Authority or the European Central Bank as referred to in Article 4, point (2)(i), and the other authorities, such other provisions shall prevail.\n10. The Authority, the European Central Bank as referred to in Article 4, point (2)(i), and the competent authorities may, at their own discretion, grant access to information obtained when carrying out their duties for re-use by financial institutions, researchers and other entities that have a legitimate interest in that information for research and innovation purposes, provided that the Authority, the European Central Bank as referred to in Article 4, paragraph 2, point (i), or the competent authority granting the access, has ensured that all of the following conditions have been complied with:\n(a) the necessary measures have been taken to anonymise the information in a manner that prevents individual financial institutions, entities, data subjects and, where it is the Authority or the European Central Bank which grants access to the information, Member States from being identified;\n(b) the information has been modified, aggregated or treated by any other method of disclosure control to protect confidential information, including trade secrets or content covered by intellectual property rights.\nInformation received from any authority shall be shared pursuant to the first subparagraph only with the consent of the authority that initially obtained that information.\n11. By 11 November 2027, the Authority and the European Central Bank as referred to in Article 4, point (2)(i), shall, in close cooperation with competent authorities, report to the Commission on all legal obstacles in sectoral legislation that prevent them, in any way, from exchanging information with the other authorities or with other entities. The report may also address non-material, obsolete, duplicative or otherwise irrelevant reporting requirements. It may also include suggestions for improving consistency between reporting requirements for financial and non-financial entities. The report shall be updated on a regular basis, where necessary.\nTaking into account the report referred to in the first subparagraph, the protection of intellectual property rights and the obligations of professional secrecy and data protection, the Commission shall, where appropriate, submit to the European Parliament and to the Council a legislative proposal to remove such legal obstacles in sectoral legislation, to foster the exchange of information between authorities and with other entities.\n12. For the purposes of this Article, Article 35(4) and Article 70(3), other authorities means any of the following authorities:\n(a) the ESRB;\n(b) the European Supervisory Authority (European Insurance and Occupational Pensions Authority);\n(c) the European Supervisory Authority (European Securities and Markets Authority);\n(d) competent authorities, as defined in Article 4, point (2) of this Regulation;\n(e) competent authorities, as defined in Article 4, point (2), of Regulation (EU) No 1094/2010;\n(f) competent authorities, as defined in Article 4, point (3), of Regulation (EU) No 1095/2010;\n(g) the authorities composing the Single supervisory mechanism, as defined in Article 2, point (9), of Regulation (EU) No 1024/2013;\n(h) the Single Resolution Board (SRB), as established by Regulation (EU) No 806/2014;\n(i) resolution authorities, such as those referred to in Article 3(3) of Directive 2014/59/EU;\n(j) the Authority for Anti-Money Laundering and Countering the Financing of Terrorism (AMLA), as established by Regulation (EU) 2024/1620 of the European Parliament and of the Council\nRegulation (EU) 2024/1620 of the European Parliament and of the Council of 31 May 2024 establishing the Authority for Anti-Money Laundering and Countering the Financing of Terrorism and amending Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010 (OJ L, 2024/1620, 19.6.2024, ELI: http://data.europa.eu/eli/reg/2024/1620/oj).;\n(k) financial supervisors, as defined in Article 2, second subparagraph, point (1), of Directive (EU) 2024/1640 of the European Parliament and Council\nDirective (EU) 2024/1640 of the European Parliament and of the Council of 31 May 2024 on the mechanisms to be put in place by Member States for the prevention of the use of the financial system for the purposes of money laundering or terrorist financing, amending Directive (EU) 2019/1937, and amending and repealing Directive (EU) 2015/849 (OJ L, 2024/1640, 19.6.2024, ELI: http://data.europa.eu/eli/dir/2024/1640/oj)..\nFor the purposes of this Article, financial institution means financial institution as defined in Article 2, point (a), of Regulation (EU) No 1092/2010.\nBy way of derogation from the first subparagraph of this paragraph, where paragraphs 1 and 2 of this Article apply to the European Central Bank, as referred to in Article 4, point (2)(i), of this Regulation, other authorities means any of the authorities listed in the first subparagraph of this paragraph, except for national competent authorities that form part of the Single supervisory mechanism.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -564,7 +567,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -628,6 +632,7 @@
         "after": "Article 35b\nIntegrated reporting system\n1. By 11 November 2030, the ESAs, through the Joint Committee and in close cooperation with the ESRB, the European Central Bank, AMLA, the SRB, the competent authorities and other relevant stakeholders, shall prepare a report presenting options to enhance the efficiency of supervisory data collection in the Union. Building on the sectoral work of the ESAs to integrate reporting, that report shall provide a feasibility study, including an assessment of impacts, costs and benefits, of a cross-sectoral integrated reporting system and, based on that feasibility study, present a roadmap for the implementation.\nThe report referred to in the first subparagraph shall cover:\n(a) a common data dictionary, including a repository of reporting and disclosure requirements, ensuring consistency and clarity of reporting requirements and data standardisation; and\n(b) a data space for collecting and exchanging information.\nTaking into account the findings of the report referred to in the first subparagraph and following a thorough impact assessment, the Commission shall, where appropriate and necessary, submit to the European Parliament and to the Council a legislative proposal to ensure the financial, human and IT resources necessary for establishing the integrated reporting system.\n2. The ESAs, through the Joint Committee and in close cooperation with the ESRB, the European Central Bank, AMLA, the SRB and the competent authorities, shall promptly establish a permanent single contact point for entities to communicate duplicative, redundant or obsolete reporting and disclosure requirements.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -665,7 +670,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -750,6 +756,7 @@
         "changed_within": [
           "AR 54 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -786,7 +793,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -846,6 +854,7 @@
         "changed_within": [
           "AR 70 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -882,7 +891,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1215,7 +1225,8 @@
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1277,9 +1288,28 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 4509,
+        "output_tokens": 254,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
+    {
+      "location": "AR 29",
+      "occurrence": 0,
+      "digest": "sha256:0f47a70bb18777d2ed4ecf3c3ff0df1873f0cb8085e42dc41af0840cfb82d7f9"
+    },
     {
       "location": "AR 35a",
       "occurrence": 0,

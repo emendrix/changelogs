@@ -215,7 +215,7 @@ The prior text only stated that the Board of Supervisors may decide to admit obs
 
 - **Act** `eu:32010R1093` · **In force** 2025-11-10 · **Detected** 2026-08-13
 - **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 2 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 92 unchanged
+- **Diff** 2 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 90 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1093-20241230` · `v2` = `02010R1093-20251110`
 
@@ -255,11 +255,9 @@ Paragraphs 2 and 3, listed as differing sub-provisions, remain worded the same a
 
 *within* `AR 29 PA 1 ALN 1 PTA (d)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (i)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (ii)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (iii)` · *amended by* `32025R2088`
 
-Point (d) now specifies three categories of amendments that proposals may include when reviewing the application of technical standards, guidelines and recommendations, where the earlier text referred only to proposing amendments generally. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29)
+Point (d) of Article 29(1) now adds three specific categories of amendments that proposing amendments where appropriate may include, which were not listed in the earlier version. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20241230#art_29) [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29)
 
-The added subpoints cover amendments to remove redundant or obsolete reporting and disclosure requirements while preserving data usability and quality, to ensure proportionate and consistent reporting and disclosure requirements, and to address regulatory gaps related to reporting and disclosure requirements. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29)
-
-The prior version of point (d) contained no such itemised list. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20241230#art_29)
+These added categories cover removing redundant or obsolete reporting and disclosure requirements while preserving data usability and quality, ensuring proportionate and consistent reporting and disclosure requirements, and addressing regulatory gaps related to reporting and disclosure requirements. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_29)
 
 *before* (`02010R1093-20241230`)
 
@@ -271,8 +269,8 @@ The prior version of point (d) contained no such itemised list. [Art. 29, v1](ht
 > (ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;
 > (b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;
 > (c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);
-> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and
-> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encou […truncated by emendrix: 1831 characters omitted…]
+> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
+> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouragi […truncated by emendrix: 1827 characters omitted…]
 
 *after* (`02010R1093-20251110`)
 
