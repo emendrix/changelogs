@@ -16,7 +16,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 - **Act** `eu:32009R1060` · **In force** 2025-01-17 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 73 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 69 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20240109` · `v2` = `02009R1060-20250117`
 
@@ -26,9 +26,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AN I SCT A SCT 4` · *dates* +2022-12-14 · *amended by* `32022R2554`
 
-In Section A point 4, the reference to control and safeguard arrangements for information processing systems was replaced with a reference to arrangements for managing ICT systems in accordance with Regulation (EU) 2022/2554, with a footnote citing that Regulation. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20250117#anx_I)
+Section A point 4 previously required effective control and safeguard arrangements for information processing systems, while the revised text instead requires such arrangements for managing ICT systems in accordance with Regulation (EU) 2022/2554. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20240109#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20250117#anx_I)
 
-The rest of the point, concerning internal control mechanisms and decision-making procedures, remains worded as before. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20240109#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20250117#anx_I)
+The reference to Regulation (EU) 2022/2554 is accompanied by a footnote identifying it as the Regulation on digital operational resilience for the financial sector, which also amends several other EU regulations including Regulation (EC) No 1060/2009. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20250117#anx_I)
 
 *before* (`02009R1060-20240109`)
 
@@ -43,7 +43,7 @@ The rest of the point, concerning internal control mechanisms and decision-makin
 > 2. A credit rating agency shall be organised in a way that ensures that its business interest does not impair the independence or accuracy of the credit rating activities.
 > The senior management of a credit rating agency shall be of good repute and sufficiently skilled and experienced, and shall ensure the sound and prudent management of the credit rating agency.
 > At least one third, but no less than two, of the members of the administrative or supervisory board of a credit rating agency shall be independent members who are not involved in credit rating activities.
-> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 34420 characters omitted…]
+> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 33640 characters omitted…]
 
 *after* (`02009R1060-20250117`)
 
@@ -58,9 +58,9 @@ The rest of the point, concerning internal control mechanisms and decision-makin
 > 2. A credit rating agency shall be organised in a way that ensures that its business interest does not impair the independence or accuracy of the credit rating activities.
 > The senior management of a credit rating agency shall be of good repute and sufficiently skilled and experienced, and shall ensure the sound and prudent management of the credit rating agency.
 > At least one third, but no less than two, of the members of the administrative or supervisory board of a credit rating agency shall be independent members who are not involved in credit rating activities.
-> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 34798 characters omitted…]
+> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 34018 characters omitted…]
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — List of infringements referred to in Article 24(1) and Article 36a(1)** · applies from: unchanged
 
 *within* `AN III PO 12` · *amended by* `32022R2554`
 
