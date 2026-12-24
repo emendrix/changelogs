@@ -518,10 +518,10 @@
         "2016-06-13",
         "2016-07-26"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32013R1308/changes/02013R1308-20160726.json",
-      "sha256": "c4655d8107c595ac3f7e7439b137ea6adc7c9077ff4129c2983a1e5df4a684a8",
+      "sha256": "f5784973f79ac3668738505e285647fa93abaed74f4368b3d1b8a483aeb6aed7",
       "diff_only": false,
       "counts": {
         "touched": 4,
@@ -536,6 +536,10 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": false,
@@ -545,7 +549,15 @@
         "AN V"
       ],
       "instruction_only_units": [],
-      "group_only_units": []
+      "group_only_units": [
+        "AR 22",
+        "AR 23",
+        "AR 24",
+        "AR 25",
+        "AR 26",
+        "AR 27",
+        "AR 28"
+      ]
     },
     {
       "to_version": "02013R1308-20140101",

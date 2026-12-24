@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -51,6 +51,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -110,6 +111,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -169,6 +171,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -230,6 +233,7 @@
         "changed_within": [
           "AN X PO 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -329,7 +333,8 @@
           "AN X"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -340,24 +345,13 @@
           "AN V",
           "AN X"
         ],
-        "note": "6 annotations in (2014-01-01, 2016-07-26]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "6 annotations in (2014-01-01, 2016-07-26]",
         "claims": [
           {
-            "location": "AR 225 PO (e)",
-            "change_type": "INSERTED",
+            "location": "AR 217",
+            "change_type": "MODIFIED",
             "in_force": "2016-06-13",
-            "source": "32016R0791 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32016R0791",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 225 PO (f)",
-            "change_type": "INSERTED",
-            "in_force": "2016-06-13",
-            "source": "32016R0791 J",
+            "source": "32016R0791 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32016R0791",
@@ -376,10 +370,21 @@
             }
           },
           {
-            "location": "AR 217",
-            "change_type": "MODIFIED",
+            "location": "AR 225 PO (f)",
+            "change_type": "INSERTED",
             "in_force": "2016-06-13",
-            "source": "32016R0791 R",
+            "source": "32016R0791 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32016R0791",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 225 PO (e)",
+            "change_type": "INSERTED",
+            "in_force": "2016-06-13",
+            "source": "32016R0791 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32016R0791",
@@ -397,6 +402,28 @@
               "display_name": null
             }
           }
+        ],
+        "groups": [
+          {
+            "name": "P II TIT I CHA II SECTION 1",
+            "members": [
+              "AR 22",
+              "AR 23",
+              "AR 24",
+              "AR 25",
+              "AR 26",
+              "AR 27",
+              "AR 28"
+            ],
+            "change_type": null,
+            "in_force": "2016-06-13",
+            "source": "32016R0791 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32016R0791",
+              "display_name": null
+            }
+          }
         ]
       },
       {
@@ -404,7 +431,8 @@
         "available": false,
         "units": [],
         "note": "the window folds in 2 amending acts: 32016R0791, 32016R1166",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -417,7 +445,8 @@
         "precision": 1.0,
         "recall": 0.25,
         "f1": 0.4,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -481,7 +510,16 @@
       "AR 225",
       "AN V"
     ],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": [
+      "AR 22",
+      "AR 23",
+      "AR 24",
+      "AR 25",
+      "AR 26",
+      "AR 27",
+      "AR 28"
+    ]
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -521,6 +559,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 5,
       "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 4,
+      "repaired": 0,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
