@@ -468,11 +468,9 @@ Paragraph 4 is reworded so that continued availability on the market or putting 
 
 *within* `AR 122 ALN 1`, `AR 122 ALN 2` · *dates* -2025-05-27 · *amended by* `32023R0607`
 
-The cross-references to Article 120 have been broadened from paragraphs (3) and (4) to paragraphs (3) to (3e) and (4) in both the opening clause and the paragraph on continued application of the repealed Directives. [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230311#art_122) [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122)
+The cross-reference to Article 120 is expanded from covering only paragraphs (3) and (4) to covering paragraphs (3) to (3e) and (4), and this broader cross-reference appears both where the repeal exception is introduced and where continued application of the repealed Directives is addressed. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122)
 
-The paragraph on continued application of the Directives no longer specifies an end date of 27 May 2025, instead stating that those Directives continue to apply without stating a cut-off date. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122)
-
-That same paragraph also now refers to 'the first paragraph of this Article' rather than simply 'the first paragraph'. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122)
+The clause stating that the Directives continue to apply to devices referred to in Article 120 no longer specifies an end date of 27 May 2025, whereas the earlier text limited that continued application until that date. [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230311#art_122) [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122)
 
 *before* (`02017R0745-20230311`)
 
@@ -481,8 +479,8 @@ That same paragraph also now refers to 'the first paragraph of this Article' rat
 > Without prejudice to Articles 120(3) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:
 > Articles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
 > Article 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
-> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and
-> Article 14 […truncated by emendrix: 1187 characters omitted…]
+> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
+> Article 14(1) […truncated by emendrix: 1183 characters omitted…]
 
 *after* (`02017R0745-20230320`)
 
@@ -491,8 +489,8 @@ That same paragraph also now refers to 'the first paragraph of this Article' rat
 > Without prejudice to Article 120(3) to (3e) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:
 > Articles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
 > Article 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
-> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and
-> Art […truncated by emendrix: 1199 characters omitted…]
+> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
+> Article […truncated by emendrix: 1195 characters omitted…]
 
 **MODIFIED · Art. 123 — Entry into force and date of application** · applies from: unchanged
 

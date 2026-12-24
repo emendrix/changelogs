@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -63,6 +63,7 @@
           "AR 120 PA 3f",
           "AR 120 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -109,7 +110,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -214,13 +216,14 @@
           "location": "AR 122"
         },
         "heading": "Repeal",
-        "before": "Article 122\nRepeal\nWithout prejudice to Articles 120(3) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:\nArticles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and\nArticle 14(1) and (2), points (a) and (b) of Article 14a(1) and Article 16(5) of Directive 93/42/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and\nArticle 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC, which are repealed with effect from 24 April 2020.\nAs regards the devices referred to in Article 120 (3) and (4) of this Regulation, the Directives referred to in the first paragraph shall continue to apply until 27 May 2025 to the extent necessary for the application of those paragraphs.\nNotwithstanding the first paragraph, Regulations (EU) No 207/2012 and (EU) No 722/2012 shall remain in force and continue to apply unless and until repealed by implementing acts adopted by the Commission pursuant to this Regulation.\nReferences to the repealed Directives shall be understood as references to this Regulation and shall be read in accordance with the correlation table laid down in Annex XVII to this Regulation.",
-        "after": "Article 122\nRepeal\nWithout prejudice to Article 120(3) to (3e) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:\nArticles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and\nArticle 14(1) and (2), points (a) and (b) of Article 14a(1) and Article 16(5) of Directive 93/42/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and\nArticle 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC, which are repealed with effect from 24 April 2020.\nAs regards the devices referred to in Article 120(3) to (3e) and (4) of this Regulation, the Directives referred to in the first paragraph of this Article shall continue to apply to the extent necessary for the application of those paragraphs.\nNotwithstanding the first paragraph, Regulations (EU) No 207/2012 and (EU) No 722/2012 shall remain in force and continue to apply unless and until repealed by implementing acts adopted by the Commission pursuant to this Regulation.\nReferences to the repealed Directives shall be understood as references to this Regulation and shall be read in accordance with the correlation table laid down in Annex XVII to this Regulation.",
+        "before": "Article 122\nRepeal\nWithout prejudice to Articles 120(3) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:\nArticles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 14(1) and (2), points (a) and (b) of Article 14a(1) and Article 16(5) of Directive 93/42/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and\nArticle 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC, which are repealed with effect from 24 April 2020.\nAs regards the devices referred to in Article 120 (3) and (4) of this Regulation, the Directives referred to in the first paragraph shall continue to apply until 27 May 2025 to the extent necessary for the application of those paragraphs.\nNotwithstanding the first paragraph, Regulations (EU) No 207/2012 and (EU) No 722/2012 shall remain in force and continue to apply unless and until repealed by implementing acts adopted by the Commission pursuant to this Regulation.\nReferences to the repealed Directives shall be understood as references to this Regulation and shall be read in accordance with the correlation table laid down in Annex XVII to this Regulation.",
+        "after": "Article 122\nRepeal\nWithout prejudice to Article 120(3) to (3e) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:\nArticles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;\nArticle 14(1) and (2), points (a) and (b) of Article 14a(1) and Article 16(5) of Directive 93/42/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and\nArticle 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC, which are repealed with effect from 24 April 2020.\nAs regards the devices referred to in Article 120(3) to (3e) and (4) of this Regulation, the Directives referred to in the first paragraph of this Article shall continue to apply to the extent necessary for the application of those paragraphs.\nNotwithstanding the first paragraph, Regulations (EU) No 207/2012 and (EU) No 722/2012 shall remain in force and continue to apply unless and until repealed by implementing acts adopted by the Commission pursuant to this Regulation.\nReferences to the repealed Directives shall be understood as references to this Regulation and shall be read in accordance with the correlation table laid down in Annex XVII to this Regulation.",
         "previous_location": null,
         "changed_within": [
           "AR 122 ALN 1",
           "AR 122 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -260,12 +263,32 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The cross-references to Article 120 have been broadened from paragraphs (3) and (4) to paragraphs (3) to (3e) and (4) in both the opening clause and the paragraph on continued application of the repealed Directives.",
+          "text": "The cross-reference to Article 120 is expanded from covering only paragraphs (3) and (4) to covering paragraphs (3) to (3e) and (4), and this broader cross-reference appears both where the repeal exception is introduced and where continued application of the repealed Directives is addressed.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32017R0745",
+                  "display_name": "Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (Text with EEA relevance. )"
+                },
+                "version": "02017R0745-20230320",
+                "location": "AR 122"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122",
+              "label": "Art. 122, 02017R0745-20230320"
+            }
+          ]
+        },
+        {
+          "text": "The clause stating that the Directives continue to apply to devices referred to in Article 120 no longer specifies an end date of 27 May 2025, whereas the earlier text limited that continued application until that date.",
           "fallback": false,
           "citations": [
             {
@@ -281,44 +304,6 @@
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230311#art_122",
               "label": "Art. 122, 02017R0745-20230311"
             },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32017R0745",
-                  "display_name": "Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (Text with EEA relevance. )"
-                },
-                "version": "02017R0745-20230320",
-                "location": "AR 122"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122",
-              "label": "Art. 122, 02017R0745-20230320"
-            }
-          ]
-        },
-        {
-          "text": "The paragraph on continued application of the Directives no longer specifies an end date of 27 May 2025, instead stating that those Directives continue to apply without stating a cut-off date.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32017R0745",
-                  "display_name": "Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (Text with EEA relevance. )"
-                },
-                "version": "02017R0745-20230320",
-                "location": "AR 122"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122",
-              "label": "Art. 122, 02017R0745-20230320"
-            }
-          ]
-        },
-        {
-          "text": "That same paragraph also now refers to 'the first paragraph of this Article' rather than simply 'the first paragraph'.",
-          "fallback": false,
-          "citations": [
             {
               "ref": {
                 "act": {
@@ -358,6 +343,7 @@
         "changed_within": [
           "AR 123 PA 3 ALN 1 PTA (d)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -394,7 +380,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -636,7 +623,8 @@
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -712,7 +700,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 9279,
+        "output_tokens": 549,
+        "requests": 2,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 122",
+      "occurrence": 0,
+      "digest": "sha256:51c065f5fb5bfd09389654233cc436d808ba7b9cd52281ae9e478afa5d9531b0"
+    }
+  ]
 }
