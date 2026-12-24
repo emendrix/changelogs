@@ -12,25 +12,28 @@
       "in_force": [
         "2024-10-18"
       ],
-      "updated_on": "2026-11-18",
+      "updated_on": "2026-12-24",
       "schema_version": "1.3",
       "path": "eu/32014R0910/changes/02014R0910-20241018.json",
-      "sha256": "620f4c7623612e5a4ec6556b3b4495cb0f67005c7a784ba8e654bfb00f8cec55",
+      "sha256": "ce64c167aea323e29a634e2ee788a84762123dc1a67fa1ee1c2e6b61126e4692",
       "diff_only": false,
       "counts": {
         "touched": 3,
-        "substantive": 2,
+        "substantive": 3,
         "date_only": 0,
-        "textless": 1,
-        "disputed": 3,
+        "textless": 0,
+        "disputed": 2,
         "quoted": 0,
-        "unexplained": 1
+        "unexplained": 0
       },
-      "repairs": [],
-      "evidence": true,
-      "metadata_only_units": [
-        "AR 19"
+      "repairs": [
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
+        }
       ],
+      "evidence": true,
+      "metadata_only_units": [],
       "instruction_only_units": []
     },
     {
@@ -647,20 +650,20 @@
         "version": "02014R0910-20241018",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-10-18",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32022L2555"
         ],

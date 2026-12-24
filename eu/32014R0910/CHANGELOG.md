@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02014R0910-20240520` → `02014R0910-20241018`
 
 - **Act** `eu:32014R0910` · **In force** 2024-10-18 · **Detected** 2026-11-18
-- **Touched** 3 provisions — 2 substantive · 0 date-only · 1 with no text · **3 disputed**
-- **Diff** 0 inserted · 2 modified · 1 deleted · 0 renumbered · 0 deferred · 90 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Diff** 0 inserted · 2 modified · 1 deleted · 0 renumbered · 0 deferred · 87 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02014R0910-20240520` · `v2` = `02014R0910-20241018`
 
 ---
@@ -56,15 +56,20 @@ In paragraph 16, point (b), the word describing the privacy-preserving property 
 > 4. European Digital Identity Wallets shall enable the user, in a manner that is user-friendly, transparent, and traceable by the user, to:
 > (a) securely request, obtain, select, combine, store, delete, share and present, under the sole control of the user, person identification data and, where applicable, in combination with electronic attestations of attributes, to authenticate to relying parties online and, where appropriate, in offline mode, in order to access public and private services, wh […truncated by emendrix: 12074 characters omitted…]
 
-**DELETED · Art. 19** · applies from: unknown
+**DELETED · Art. 19 — Security requirements applicable to trust service providers** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32022L2555`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Article 19, which set out security requirement obligations for qualified and non-qualified trust service providers including risk-management measures, breach notification duties to supervisory bodies and affected persons, annual summary reporting to ENISA, and the possibility of implementing acts specifying these measures and procedures, has been removed in its entirety and no longer appears in the later version. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_19)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02014R0910-20240520`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 19
+> Security requirements applicable to trust service providers
+> 1. Qualified and non-qualified trust service providers shall take appropriate technical and organisational measures to manage the risks posed to the security of the trust services they provide. Having regard to the latest technological developments, those measures shall ensure that the level of security is commensurate to the degree of risk. In particular, measures shall be taken to prevent and minimise the impact of security incidents and inform stakeholders of the adverse effects of any such incidents.
+> 2. Qualified and non-qualified trust service providers shall, without undue delay but in any event within 24 hours after having become aware of it, notify the supervisory body and, where applicable, other relevant bodies, such as the competent national body for information security or the data protection authority, of any breach of security or loss of integrity that has a significant impact on the trust service provided or on the personal data maintained therein.
+> Where the breach of security or loss of integrity is likely to adversely affect a natural or legal person to whom the trusted service has been provided, the trust service provider shall also notify the natural or legal person of the breach of security or loss of integrity without undue delay.
+> Where appropriate, in particular if a breach of security or loss of integrity concerns two or more Member States, the notified supervisory body shall inform […truncated by emendrix: 788 characters omitted…]
 
 **MODIFIED · Art. 47 — Exercise of the delegation** · applies from: unchanged
 

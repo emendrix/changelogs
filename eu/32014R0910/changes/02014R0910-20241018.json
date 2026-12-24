@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 3,
-    "unchanged_units": 90,
-    "disputed": 3
+    "unchanged_units": 87,
+    "disputed": 2
   },
   "counts": {
     "touched": 3,
-    "substantive": 2,
+    "substantive": 3,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 3,
+    "textless": 0,
+    "disputed": 2,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
@@ -130,11 +130,11 @@
             "key": "32014R0910",
             "display_name": "Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23 July 2014 on electronic identification and trust services for electronic transactions in the internal market and repealing Directive 1999/93/EC"
           },
-          "version": "02014R0910-20241018",
+          "version": "02014R0910-20240520",
           "location": "AR 19"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Security requirements applicable to trust service providers",
+        "before": "Article 19\nSecurity requirements applicable to trust service providers\n1. Qualified and non-qualified trust service providers shall take appropriate technical and organisational measures to manage the risks posed to the security of the trust services they provide. Having regard to the latest technological developments, those measures shall ensure that the level of security is commensurate to the degree of risk. In particular, measures shall be taken to prevent and minimise the impact of security incidents and inform stakeholders of the adverse effects of any such incidents.\n2. Qualified and non-qualified trust service providers shall, without undue delay but in any event within 24 hours after having become aware of it, notify the supervisory body and, where applicable, other relevant bodies, such as the competent national body for information security or the data protection authority, of any breach of security or loss of integrity that has a significant impact on the trust service provided or on the personal data maintained therein.\nWhere the breach of security or loss of integrity is likely to adversely affect a natural or legal person to whom the trusted service has been provided, the trust service provider shall also notify the natural or legal person of the breach of security or loss of integrity without undue delay.\nWhere appropriate, in particular if a breach of security or loss of integrity concerns two or more Member States, the notified supervisory body shall inform the supervisory bodies in other Member States concerned and ENISA.\nThe notified supervisory body shall inform the public or require the trust service provider to do so, where it determines that disclosure of the breach of security or loss of integrity is in the public interest.\n3. The supervisory body shall provide ENISA once a year with a summary of notifications of breach of security and loss of integrity received from trust service providers.\n4. The Commission may, by means of implementing acts,:\n(a) further specify the measures referred to in paragraph 1; and\n(b) define the formats and procedures, including deadlines, applicable for the purpose of paragraph 2.\nThose implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).",
         "after": null,
         "previous_location": null,
         "changed_within": [],
@@ -151,13 +151,15 @@
         "in_force": "2024-10-18",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -174,14 +176,34 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 19, which set out security requirement obligations for qualified and non-qualified trust service providers including risk-management measures, breach notification duties to supervisory bodies and affected persons, annual summary reporting to ENISA, and the possibility of implementing acts specifying these measures and procedures, has been removed in its entirety and no longer appears in the later version.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0910",
+                  "display_name": "Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23 July 2014 on electronic identification and trust services for electronic transactions in the internal market and repealing Directive 1999/93/EC"
+                },
+                "version": "02014R0910-20240520",
+                "location": "AR 19"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_19",
+              "label": "Art. 19, 02014R0910-20240520"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -307,6 +329,7 @@
         "available": true,
         "units": [
           "AR 5a",
+          "AR 19",
           "AR 47"
         ],
         "note": null,
@@ -359,23 +382,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 2,
+        "left_units": 3,
         "right_units": 1,
-        "shared": 0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
+        "shared": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
         "kind_mismatches": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 2,
+        "left_units": 3,
         "right_units": 1,
-        "shared": 0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
+        "shared": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
         "kind_mismatches": 0
       },
       {
@@ -411,31 +434,6 @@
         ]
       },
       {
-        "unit": "AR 19",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 47",
         "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
@@ -455,9 +453,7 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 19"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": []
   },
   "explain": {
@@ -492,7 +488,22 @@
     "notes_dropped": 0,
     "coordinates_unsupported": 0
   },
-  "repairs": [],
+  "repairs": [
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 2988,
+        "output_tokens": 182,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
+    }
+  ],
   "evidence": [
     {
       "location": "AR 5a",
@@ -502,7 +513,7 @@
     {
       "location": "AR 19",
       "occurrence": 0,
-      "digest": "sha256:2838b0027693e902716701bdd62b9a7a134341dabbe386def0388468955caf3c"
+      "digest": "sha256:e2fefb3e20604921b5ebd491b4bda40b8334762c72333341a8f12e8685c745e4"
     },
     {
       "location": "AR 47",
