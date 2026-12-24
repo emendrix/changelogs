@@ -311,7 +311,7 @@ Point III now also requires delivery contracts to contain rules applicable in th
 
 - **Act** `eu:32013R1308` · **In force** 2026-08-18 · **Detected** 2026-09-16
 - **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **1 disputed**
-- **Diff** 0 inserted · 10 modified · 0 deleted · 0 renumbered · 0 deferred · 248 unchanged
+- **Diff** 0 inserted · 10 modified · 0 deleted · 0 renumbered · 0 deferred · 165 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20260318` · `v2` = `02013R1308-20260818`
 
@@ -361,11 +361,13 @@ Point (j) of Article 75(3) no longer excludes poultrymeat and spreadable fats fr
 
 **MODIFIED · Art. 78 — Definitions, designations and sales descriptions for certain sectors and products** · applies from: unchanged
 
-*within* `AR 78 PA 1 ALN 1 PTA (a)`, `AR 78 PA 3 ALN 2` · *amended by* `32026R1739`
+*within* `AR 78 PA 1 ALN 1 PTA (a)`, `AR 78 PA 1 ALN 1 PTA (d)`, `AR 78 PA 3 ALN 2` · *amended by* `32026R1739`
 
-Point (a) of paragraph 1 now covers all sectors producing edible parts of animals, naming beef and veal, pigmeat, sheepmeat and goatmeat, and poultrymeat as particular examples, whereas it previously named only beef and veal. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_78) [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_78)
+Point (a) of Article 78(1)(1) now covers all sectors producing edible parts of animals, naming beef and veal, pigmeat, sheepmeat and goatmeat, and poultrymeat as particular examples, whereas the earlier text listed only beef and veal in point (a) and poultrymeat separately in a distinct point (d). [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_78) [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_78)
 
-Paragraph 3 gains an added sentence empowering the Commission to adopt delegated acts under Article 227 granting derogations, in relation to Part Ia point 3 of Annex VII, allowing use of designations reserved for meat-derived products on other products whose nature is clear from established long-term use and does not cause consumer confusion. [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_78)
+The separate point (d) for poultrymeat present in the earlier text no longer appears as its own point in the later text. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_78) [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_78)
+
+A new paragraph has been added after the first paragraph of Article 78(3), empowering the Commission to adopt delegated acts under Article 227 supplementing the Regulation by granting derogations allowing use of designations reserved for meat-derived products for other products whose nature is clear due to established long-term use and causes no consumer confusion, specifically regarding Part Ia, point 3, of Annex VII. [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_78)
 
 *before* (`02013R1308-20260318`)
 
@@ -392,21 +394,22 @@ Paragraph 3 gains an added sentence empowering the Commission to adopt delegated
 > (a) all sectors in which edible parts of animals are produced and in particular the beef and veal, pigmeat, sheepmeat and goatmeat, and poultrymeat sectors;
 > (b) wine;
 > (c) milk and milk products intended for human consumption;
-> (d) poultrymeat;
 > (e) eggs;
 > (f) spreadable fats intended for human consumption; and
 > (g) olive oil and table olives.
 > 2. The definitions, designations or sales descriptions provided for in Annex VII may be used in the Union only for the marketing of a product which conforms to the corresponding requirements laid down in that Annex.
 > 3. The Commission shall be empowered to adopt delegated acts in accordance with Article 227 concerning the modifications, derogations or exemptions to the definitions and sales descriptions provided for in Annex VII. Those delegated acts shall be strictly limited to demonstrated needs resulting from evolving consumer demand, technical progress or the need for product innovation.
-> As regards Part Ia, point 3, of Annex VII, the Commission is empowered to adopt delegated acts in accordance with Article 227 supplementing this Regulation by granting derogations allowing the use of designations reserved for products derived from meat, for other prod […truncated by emendrix: 819 characters omitted…]
+> As regards Part Ia, point 3, of Annex VII, the Commission is empowered to adopt delegated acts in accordance with Article 227 supplementing this Regulation by granting derogations allowing the use of designations reserved for products derived from meat, for other products the exact na […truncated by emendrix: 802 characters omitted…]
 
 **MODIFIED · Art. 119 — Compulsory particulars** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 119 PA 6` · *dates* +2027-09-19 +2030-03-19
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-The later text adds a new paragraph 6 stating that Article 1, point (8) applies from 19 March 2030 and Article 1, point (10)(a) applies from 19 September 2027, a provision absent from the earlier version. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119)
+The after text adds a new paragraph 6 stating that Article 1, point (8), applies from 19 March 2030 and Article 1, point (10)(a), applies from 19 September 2027, a provision absent from the before text. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119)
+
+*Applicability:* Article 1, point (8), shall apply from 19 March 2030 and Article 1, point (10)(a), shall apply from 19 September 2027. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119)
 
 *before* (`02013R1308-20260318`)
 
@@ -422,7 +425,7 @@ The later text adds a new paragraph 6 stating that Article 1, point (8) applies 
 > (c) the actual alcoholic strength by volume;
 > (d) an indication of provenance;
 > (e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;
-> (f) an indication of the i […truncated by emendrix: 2983 characters omitted…]
+> (f) an indication of the i […truncated by emendrix: 2979 characters omitted…]
 
 *after* (`02013R1308-20260818`)
 
@@ -438,7 +441,7 @@ The later text adds a new paragraph 6 stating that Article 1, point (8) applies 
 > (c) the actual alcoholic strength by volume;
 > (d) an indication of provenance;
 > (e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;
-> (f) an indication of the i […truncated by emendrix: 3114 characters omitted…]
+> (f) an indication of the i […truncated by emendrix: 3110 characters omitted…]
 
 **MODIFIED · Art. 149 — Contractual negotiations in the milk and milk products sector** · applies from: unchanged
 
@@ -482,11 +485,11 @@ The punctuation at the end of points (c)(i) and (c)(ii) was also changed from co
 
 *within* `AR 152 PA 1 ALN 1 PTA (a)`, `AR 152 PA 1 ALN 1 PTA (b)`, `AR 152 PA 1 ALN 1 PTA (c) PTI (vi)`, `AR 152 PA 1a ALN 1`, `AR 152 PA 1b ALN 2` · *amended by* `32026R1739`
 
-Point (a) of paragraph 1(1) now specifies that producer organisations are controlled by farmer members producing agricultural products of the soil or of stockfarming, allows recognition covering one or more sectors listed in Article 1(2) provided all sector conditions are met, and permits Member States to allow such farmer control to be exercised through associations of farmers. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_152)
+The description of who controls and forms a producer organisation now specifies farmer members producing agricultural products of the soil or of stockfarming, adds that recognition may cover one or more of the listed sectors if the conditions are met for all of them, and allows Member States to let such control be exercised through associations of farmers meeting the same condition. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_152)
 
-Point (b) of paragraph 1(1) now requires that producer organisations be formed on the initiative of farmers producing agricultural products of the soil or of stockfarming, rather than simply on the initiative of producers, and point (c)(vi) now adds a reference to carrying out initiatives promoting short supply chains or the use of the optional terms referred to in Article 88a. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_152)
+The list of specific aims in point (c)(vi) now also includes carrying out initiatives promoting short supply chains or the use of the optional terms referred to in Article 88a. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_152)
 
-Paragraph 1a(1) now extends the derogation from Article 101(1) TFEU to producer organisations, including cooperatives or equivalent legal forms, that have applied for but not yet received recognition, subject to meeting the requirements of paragraph 1 and Article 154, and sets out a period during which such an organisation may use the derogation tied to the timing set in Article 154(4)(a) or a five-year period from the date the application was submitted, while paragraph 1b(2) adds new conditions allowing an association of producer organisations that does not itself meet certain conditions in paragraph 1a to still carry out the activities referred to in paragraph 1a if its members meet specified membership, exclusivity and volume-share conditions. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_152)
+Paragraph 1a now extends the derogation from Article 101(1) TFEU to producer organisations, including cooperatives or equivalent legal forms, that have applied for but not yet received recognition, subject to time limits tied to Article 154, and paragraph 1b adds conditions, including a 36% national production threshold, under which an association of producer organisations whose members comply with paragraph 1a may itself carry out the activities referred to there. [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_152) [Art. 152, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_152)
 
 *before* (`02013R1308-20260318`)
 
@@ -508,7 +511,7 @@ Paragraph 1a(1) now extends the derogation from Article 101(1) TFEU to producer 
 > (ii) concentration of supply and the placing on the market of the products produced by its members, including through direct marketing;
 > (iii) optimising production costs and returns on investments in response to environmental and animal welfare standards, and stabilising producer prices;
 > (iv) carrying out research and developing initiatives on sustainable production methods, innovative practices, economic competitiveness and market developments;
-> (v) promoting, and providin […truncated by emendrix: 5219 characters omitted…]
+> (v) promoting, and providin […truncated by emendrix: 4639 characters omitted…]
 
 *after* (`02013R1308-20260818`)
 
@@ -527,7 +530,7 @@ Paragraph 1a(1) now extends the derogation from Article 101(1) TFEU to producer 
 > (vii) joint procurement of inputs;
 > (viii) any other joint service activities pursuing one of the objectives listed in point (c) of this paragraph;
 > (c) pursue a specific aim which may include at least one of the following objectives:
-> (i) ens […truncated by emendrix: 7589 characters omitted…]
+> (i) ens […truncated by emendrix: 7009 characters omitted…]
 
 **MODIFIED · Art. 153 — Statutes of producer organisations** · applies from: unchanged
 
@@ -576,7 +579,7 @@ Paragraph 2a now speaks of members generally rather than producer members, exten
 
 *within* `AR 157 PA 1 ALN 1 PTA (c) PTI (xvii)` · *amended by* `32026R1739`
 
-A new point (xvii) is added to the list of objectives that interbranch organisations may pursue, covering the promotion of the use of the optional terms referred to in Article 88a. [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_157)
+A new point (xvii) has been added to the list of objectives that interbranch organisations may pursue, covering the promotion of the use of optional terms referred to in Article 88a. [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_157)
 
 *before* (`02013R1308-20260318`)
 
@@ -590,7 +593,7 @@ A new point (xvii) is added to the list of objectives that interbranch organisat
 > (ii) forecasting of production potential, and recording public market prices;
 > (iii) helping to coordinate better the way the products are placed on the market, in particular by means of research and market studies;
 > (iv) exploring potential export markets;
-> (v) without prejudice to Articles 148 and 168, drawing up standard forms of contract […truncated by emendrix: 6742 characters omitted…]
+> (v) without prejudice to Articles 148 and 168, drawing up standard forms of contract […truncated by emendrix: 3470 characters omitted…]
 
 *after* (`02013R1308-20260818`)
 
@@ -604,7 +607,7 @@ A new point (xvii) is added to the list of objectives that interbranch organisat
 > (ii) forecasting of production potential, and recording public market prices;
 > (iii) helping to coordinate better the way the products are placed on the market, in particular by means of research and market studies;
 > (iv) exploring potential export markets;
-> (v) without prejudice to Articles 148 and 168, drawing up standard forms of contract […truncated by emendrix: 6817 characters omitted…]
+> (v) without prejudice to Articles 148 and 168, drawing up standard forms of contract […truncated by emendrix: 3545 characters omitted…]
 
 **MODIFIED · Art. 210a — Vertical and horizontal initiatives for sustainability** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -640,9 +643,9 @@ Minor wording changes also appear in paragraph 6, such as rephrasing how the Com
 
 *within* `AR 222 PA 1 ALN 1`, `AR 222 PA 1 ALN 2`, `AR 222 PA 1 ALN 3`, `AR 222 PA 1 ALN 4` · *amended by* `32026R1739`
 
-A new subparagraph was added allowing the Commission, when it adopts implementing acts under the first subparagraph, to decide to make Union support from the agricultural reserve referred to in Article 16 of Regulation (EU) 2021/2116 available to the Member States concerned, with such support providing the means necessary for the operators concerned to implement the agreements and decisions without delay. [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_222)
+A new subparagraph is added after point (g) stating that where the Commission adopts such implementing acts, it may decide to make Union support from the agricultural reserve referred to in Article 16 of Regulation (EU) 2021/2116 available to the Member States concerned, with such financial support providing the means necessary for the operators concerned to implement the agreements and decisions without delay. [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_222)
 
-The provision on the implementing acts specifying the scope and duration of the derogation was reworded to also cover, where applicable, the amount of the agricultural reserve allocated to the Member State concerned under the newly added subparagraph, whereas the earlier text only referred to specifying the substantive and geographic scope and the period of the derogation. [Art. 222, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_222) [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_222)
+The paragraph describing what the Commission must specify in its implementing acts is reworded from specifying the substantive and geographic scope of the derogation to specifying the scope of the derogation, and it now also covers, where applicable, the amount of the agricultural reserve allocated to the Member State concerned under the new subparagraph. [Art. 222, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260318#art_222) [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_222)
 
 *before* (`02013R1308-20260318`)
 
@@ -657,7 +660,7 @@ The provision on the implementing acts specifying the scope and duration of the 
 > (f) joint purchasing of inputs necessary to combat the spread of pests and diseases in animals and plants in the Union or of inputs necessary to address the effects of natural disasters in the Union;
 > (g) temporary planning of production taking into account the specific nature of the production cycle.
 > The Commission shall specify in implementing acts the substantive and geographic scope of this derogation and, subject to paragraph 3, the period for which the derogation applies.
-> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 22 […truncated by emendrix: 643 characters omitted…]
+> Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 22 […truncated by emendrix: 371 characters omitted…]
 
 *after* (`02013R1308-20260818`)
 
@@ -671,7 +674,7 @@ The provision on the implementing acts specifying the scope and duration of the 
 > (e) agreements on quality requirements;
 > (f) joint purchasing of inputs necessary to combat the spread of pests and diseases in animals and plants in the Union or of inputs necessary to address the effects of natural disasters in the Union;
 > (g) temporary planning of production taking into account the specific nature of the production cycle.
-> Where the Commission adopts implementing acts in accordance with the first subparagraph of this paragraph, it may decide to make Union support from the agricultural reserve referred to in Article 16 of Regulation (EU) 2021/2116 available to the Member States concerned. Such financial suppor […truncated by emendrix: 1250 characters omitted…]
+> Where the Commission adopts implementing acts in accordance with the first subparagraph of this paragraph, it may decide to make Union support from the agricultural reserve referred to in Article 16 of Regulation (EU) 2021/2116 available to the Member States concerned. Such financial suppor […truncated by emendrix: 978 characters omitted…]
 
 **MODIFIED · Art. 222a — Union market observatories** · applies from: unchanged
 
