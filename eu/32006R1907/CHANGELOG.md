@@ -2951,7 +2951,7 @@ Table entries: 3 added, 0 amended, 0 removed: Index No 648-055-00-5, Index No 64
 
 - **Act** `eu:32006R1907` · **In force** 2016-03-08 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20160203` · `v2` = `02006R1907-20160308`
 
@@ -2963,11 +2963,11 @@ Table entries: 3 added, 0 amended, 0 removed: Index No 648-055-00-5, Index No 64
 
 Table entries: 0 added, 1 amended, 0 removed: Entry 23
 
-In entry 23, paragraph 2, the restriction on cadmium in paints was reworded from a simple prohibition on use to a prohibition on both use and placing on the market of paints under codes 3208 and 3209 with cadmium at or above 0,01 % by weight. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160203#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160308#anx_XVII)
+In entry 23, paragraph 2 on paints now sets out an explicit concentration threshold of 0.01% by weight (expressed as Cd metal) for the prohibition on use or placing on the market, referencing paint tariff codes 3208 and 3209 directly in the main sentence, whereas the earlier text simply stated that cadmium shall not be used in paints under those codes without stating that numeric threshold. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160203#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160308#anx_XVII)
 
-The following sentence on paints with a zinc content exceeding 10 % by weight was also adjusted to explicitly repeat the paint codes 3208 and 3209 that were previously stated once at the start of the paragraph. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160308#anx_XVII)
+The following sentence on paints exceeding 10% zinc content was correspondingly reworded to refer to paints with codes 3208 and 3209, rather than simply to paints, before restating the 0.1% by weight threshold. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160308#anx_XVII)
 
-The remainder of the visible text of Annex XVII, including the other numbered entries, appears unchanged between the two versions, and the text shown is truncated before any further differences can be seen. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160203#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160308#anx_XVII)
+The remainder of Annex XVII, including the other listed entries and their conditions, is unchanged between the two texts. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160203#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160308#anx_XVII)
 
 *before* (`02006R1907-20160203`)
 
@@ -2995,7 +2995,7 @@ The remainder of the visible text of Annex XVII, including the other numbered en
 > Conditions of restriction
 > 1. Polychlorinated terphenyls (PCTs) Shall not be placed on the market, or used:
 > as substances,
-> in mixtures, including waste oils, or in equipme […truncated by emendrix: 551818 characters omitted…]
+> in mixtures, including waste oils, or in equipme […truncated by emendrix: 499093 characters omitted…]
 
 *after* (`02006R1907-20160308`)
 
@@ -3023,7 +3023,7 @@ The remainder of the visible text of Annex XVII, including the other numbered en
 > Conditions of restriction
 > 1. Polychlorinated terphenyls (PCTs) Shall not be placed on the market, or used:
 > as substances,
-> in mixtures, including waste oils, or in equipme […truncated by emendrix: 551963 characters omitted…]
+> in mixtures, including waste oils, or in equipme […truncated by emendrix: 499238 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20160308 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20160203 -->
