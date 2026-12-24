@@ -378,22 +378,70 @@ Several existing entries are lightly reworded, such as the "Diffusion bonding" d
 ### `02021R0821-20220107` → `02021R0821-20220505`
 
 - **Act** `eu:32021R0821` · **In force** 2022-05-05 · **Detected** 2026-08-13
-- **Touched** 1 provisions — 0 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 38 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02021R0821-20220107` · `v2` = `02021R0821-20220505`
 
 ---
 
-**MODIFIED · Annex II** · applies from: unknown
+**MODIFIED · Annex II — UNION GENERAL EXPORT AUTHORISATIONS** · applies from: unchanged
 
-*amended by* `32022R0699`
+*within* `AN II` · *amended by* `32022R0699`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+In Section C (Export after repair/replacement) and Section D (Temporary export for exhibition or fair), the destinations lists no longer include Russia, whereas the earlier version listed Russia among the eligible destinations in both Parts 2. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220107#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220505#anx_II)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+In Section E (Telecommunications), Part 2's list of destinations no longer includes Russia, which was present in the earlier version. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220107#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220505#anx_II)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+The visible text is truncated before the end of the Annex, so any further differences beyond these destination list changes cannot be described. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220505#anx_II)
+
+*before* (`02021R0821-20220107`)
+
+> ANNEX II
+> UNION GENERAL EXPORT AUTHORISATIONS
+> The following sections set out the Union general export authorisations for certain exports.
+> A. EXPORTS TO AUSTRALIA, CANADA, ICELAND, JAPAN, NEW ZEALAND, NORWAY, SWITZERLAND, INCLUDING LIECHTENSTEIN, THE UNITED KINGDOM AND THE UNITED STATES
+> UNION GENERAL EXPORT AUTHORISATION No EU001
+> (referred to in point (d) of Article 12(1) of this Regulation)
+> Exports to Australia, Canada, Iceland, Japan, New Zealand, Norway, Switzerland, including Liechtenstein, the United Kingdom and the United States
+> Issuing authority: European Union
+> Part 1 – Items
+> This authorisation covers all dual-use items specified in any entry in Annex I, except those listed in Section I of this Annex.
+> Part 2 – Destinations
+> This authorisation is valid throughout the customs territory of the Union for exports to the following destinations:
+> Australia,
+> Canada,
+> Iceland,
+> Japan,
+> New Zealand,
+> Norway,
+> Switzerland, including Liechtenstein,
+> United Kingdom (without prejudice to the application of this Regulation to and in the United Kingdom in respect of Northern Ireland, in accordance with point 47 of Annex 2 to the Protocol on Ireland/Northern Ireland (the Protocol) annexed to the Agreement on the withdrawal of the United Kingdom of Great Britain and Northern Ireland from the European Union and the European Atomic Energy Community
+> Agreement on the withdrawal of the United Kingdom of Great Britain and Northern Ireland from the European Union and the European Atomic Energy Community […truncated by emendrix: 50048 characters omitted…]
+
+*after* (`02021R0821-20220505`)
+
+> ANNEX II
+> UNION GENERAL EXPORT AUTHORISATIONS
+> The following sections set out the Union general export authorisations for certain exports.
+> A. EXPORTS TO AUSTRALIA, CANADA, ICELAND, JAPAN, NEW ZEALAND, NORWAY, SWITZERLAND, INCLUDING LIECHTENSTEIN, THE UNITED KINGDOM AND THE UNITED STATES
+> UNION GENERAL EXPORT AUTHORISATION No EU001
+> (referred to in point (d) of Article 12(1) of this Regulation)
+> Exports to Australia, Canada, Iceland, Japan, New Zealand, Norway, Switzerland, including Liechtenstein, the United Kingdom and the United States
+> Issuing authority: European Union
+> Part 1 – Items
+> This authorisation covers all dual-use items specified in any entry in Annex I, except those listed in Section I of this Annex.
+> Part 2 – Destinations
+> This authorisation is valid throughout the customs territory of the Union for exports to the following destinations:
+> Australia,
+> Canada,
+> Iceland,
+> Japan,
+> New Zealand,
+> Norway,
+> Switzerland, including Liechtenstein,
+> United Kingdom (without prejudice to the application of this Regulation to and in the United Kingdom in respect of Northern Ireland, in accordance with point 47 of Annex 2 to the Protocol on Ireland/Northern Ireland (the Protocol) annexed to the Agreement on the withdrawal of the United Kingdom of Great Britain and Northern Ireland from the European Union and the European Atomic Energy Community
+> Agreement on the withdrawal of the United Kingdom of Great Britain and Northern Ireland from the European Union and the European Atomic Energy Community […truncated by emendrix: 50024 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02021R0821-20220505 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02021R0821-20220107 -->
