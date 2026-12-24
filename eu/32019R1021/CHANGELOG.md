@@ -688,11 +688,11 @@ No other wording in Part A or Part B of the Annex differs between the two texts 
 
 Table entries: 0 added, 1 amended, 0 removed: "Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds"
 
-In the PFOA entry, point 3's review-and-assessment deadline for the transported isolated intermediate exemption was changed from 5 July 2022 to 25 August 2023. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230610#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I)
+In the PFOA entry, point 3's review-and-assessment deadline for the exemption on transported isolated intermediates was changed from 5 July 2022 to 25 August 2023. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230610#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I)
 
-Point 4 was rewritten: the reference to Article 4(1), point (b) is now expressed differently, an end date of 18 August 2023 was added for the PTFE micropowder use, the previous 5 July 2022 review deadline sentence was removed, and a new final sentence was added limiting the 1 mg/kg threshold to manufacture, placing on the market and use of PFOA and its salts present in PTFE micropowders transported or treated to reduce PFOA concentration below 0,025 mg/kg. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230610#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I)
+Point 4 on PTFE micropowders now cites the concentration rule as Article 4(1), point (b), adds an end date of 18 August 2023 to the exemption for PTFE micropowders, removes the earlier 5 July 2022 review deadline, and adds a new sentence limiting the 1 mg/kg threshold to manufacture, placing on the market and use of PFOA and its salts present in PTFE micropowders that are transported or treated to bring PFOA concentrations below 0,025 mg/kg. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230610#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I)
 
-In point 5, the punctuation after subpoint (d) was changed from a semicolon to a full stop. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I)
+Point 5 of the PFOA entry no longer includes the sub-point on manufacture of PTFE and PVDF for gas filter membranes, water filter membranes, membranes for medical textiles, industrial waste heat exchanger equipment, and industrial sealants, which previously ran until 4 July 2023. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230610#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I)
 
 *before* (`02019R1021-20230610`)
 
@@ -705,7 +705,7 @@ In point 5, the punctuation after subpoint (d) was changed from a semicolon to a
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22573 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21973 characters omitted…]
 
 *after* (`02019R1021-20230818`)
 
@@ -718,7 +718,7 @@ In point 5, the punctuation after subpoint (d) was changed from a semicolon to a
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22836 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21828 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20230818 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20230610 -->
