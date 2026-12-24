@@ -566,7 +566,7 @@ The body of the Annex, including the numbered entries and their conditions of re
 
 - **Act** `eu:32006R1907` · **In force** 2023-08-06 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20230629` · `v2` = `02006R1907-20230806`
 
@@ -578,11 +578,9 @@ The body of the Annex, including the numbered entries and their conditions of re
 
 Table entries: 1 added, 0 amended, 0 removed: Entry 77
 
-The list of source directives and regulations cited in the introductory material of the Annex has been extended to include Regulation (EU) No 528/2012 of 22 May 2012 concerning the making available on the market and use of biocidal products, which does not appear in the earlier text. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
+The introductory list of referenced Union legal acts at the start of the Annex has been extended with an additional citation to Regulation (EU) No 528/2012 of 22 May 2012 on the making available on the market and use of biocidal products. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
 
-The remainder of the Annex, including the numbered entries and their conditions of restriction shown here, reads identically in both versions as far as the visible text extends. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230629#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
-
-Both the before and after texts are cut off before the end of entry 31's conditions, so any further differences beyond that point cannot be described. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
+No other change is visible within the visible portion of the restriction entries themselves between the two versions, as the remaining text supplied is truncated before any further difference can be confirmed. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230629#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
 
 *before* (`02006R1907-20230629`)
 
@@ -606,7 +604,7 @@ Both the before and after texts are cut off before the end of entry 31's conditi
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 621890 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 561183 characters omitted…]
 
 *after* (`02006R1907-20230806`)
 
@@ -630,7 +628,7 @@ Both the before and after texts are cut off before the end of entry 31's conditi
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 627329 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 566622 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20230806 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20230629 -->
