@@ -1438,9 +1438,9 @@ The introductory UV-filter cross-reference wording is also tightened, changing "
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 27
 
-In the entry for Titanium Dioxide (entry 27), the after text adds a new column (i) note stating that titanium dioxide in powder form containing 1% or more of particles with aerodynamic diameter of 10 micrometres or less is to be used in compliance with Annex III, No 321, and that for the product types under letter (c) of column (f) in Annex III, No 321, the maximum concentration in ready for use preparation given in column (g) of this entry applies. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_VI)
+Entry 27 for Titanium Dioxide now includes an added condition addressing titanium dioxide in powder form containing 1% or more of particles with an aerodynamic diameter of 10 micrometres or less, stating it is to be used in compliance with Annex III, No 321, and that for the product types under letter (c) of column (f) in that Annex III entry, the maximum concentration given in column (g) of this entry applies. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_VI)
 
-The corresponding entry 27 in the before text contains no such note in column (i) for Titanium Dioxide. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_VI)
+The earlier version of entry 27 contained no such text, listing only the substance identification and the 25% concentration limit without any reference to Annex III or to powder particle size. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_VI)
 
 *before* (`02009R1223-20210823`)
 
@@ -1456,7 +1456,7 @@ The corresponding entry 27 in the before text contains no such note in column (i
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 6885 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 6813 characters omitted…]
 
 *after* (`02009R1223-20211001`)
 
@@ -1472,7 +1472,7 @@ The corresponding entry 27 in the before text contains no such note in column (i
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 7209 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 7137 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20211001 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20210823 -->
