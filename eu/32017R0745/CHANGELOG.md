@@ -760,7 +760,7 @@ The dates of 26 May 2020 appearing throughout paragraphs 1, 3, 4, 5, 6, 10 and 1
 
 The general repeal date for Directives 90/385/EEC and 93/42/EEC was changed from 26 May 2020 to 26 May 2021. [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_122) [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20200424#art_122)
 
-A new fifth exception was added, providing that Article 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC are repealed with effect from 24 April 2020, and the word "and" was added at the end of the preceding exception to connect it to this new one. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20200424#art_122)
+The final bullet listing exceptions was replaced: instead of Article 14(1) and (2), points (a) and (b) of Article 14a(1) and Article 16(5) of Directive 93/42/EEC repealed 18 months after a later date under Article 123(3), the text now adds that provision as a separate bullet and introduces a new final exception for Article 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC, repealed with effect from 24 April 2020. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20200424#art_122)
 
 *before* (`02017R0745-20170505`)
 
@@ -779,8 +779,8 @@ A new fifth exception was added, providing that Article 9(9) of Directive 90/385
 > Without prejudice to Articles 120(3) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:
 > Articles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
 > Article 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
-> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and
-> Article 14 […truncated by emendrix: 1187 characters omitted…]
+> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
+> Article 14(1) […truncated by emendrix: 1183 characters omitted…]
 
 **MODIFIED · Art. 123 — Entry into force and date of application** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -850,7 +850,7 @@ A new point (j) was added stating that Article 59 shall apply from 24 April 2020
 > Article 86(2),
 > Articles 87 and […truncated by emendrix: 1557 characters omitted…]
 
-**DEFERRED · Annex IX — ANNEX IX** · applies from: 2021-05-26
+**DEFERRED · Annex IX — CONFORMITY ASSESSMENT BASED ON A QUALITY MANAGEMENT SYSTEM AND ON ASSESSMENT OF TECHNICAL DOCUMENTATION** · applies from: 2021-05-26
 
 *within* `AN IX SCT 5 SCT 5.1 PTA (h)` · *dates* -2020-05-26 +2021-05-26 · *amended by* `32020R0561`
 

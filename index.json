@@ -607,7 +607,7 @@
       "key": "32017R0745",
       "title": "Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (Text with EEA relevance. )",
       "index": "eu/32017R0745/index.json",
-      "index_sha256": "653e3e891e381caeb4b39919d7d13b81f16bb9a92e336d1cc9e79d8ab11b4d3b",
+      "index_sha256": "3c1114abe1f38460806868b9d9e8ef6493db1196144ab219f277a836539c5d09",
       "events": 9,
       "changes": 39,
       "provisions": 27,
@@ -615,7 +615,7 @@
       "newest_version": "02017R0745-20261109",
       "newest_in_force": "2026-11-09",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-10-28"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
