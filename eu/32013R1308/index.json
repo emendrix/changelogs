@@ -190,10 +190,10 @@
       "in_force": [
         "2023-12-08"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32013R1308/changes/02013R1308-20231208.json",
-      "sha256": "1789b88c80e1157e5e0a66f8f05e4d4bf237ed5f6ba4caa366581ab5bbd813a0",
+      "sha256": "e4fe22e16b41da8955e98d7452630325e444cf67ca7764448db71d90fa30a814",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -212,9 +212,13 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     },
@@ -1900,6 +1904,7 @@
         ],
         "changed_within": [
           "AR 119 PA 1 ALN 1 PTA (a) PTI (ii)",
+          "AR 119 PA 1 ALN 1 PTA (f)",
           "AR 119 PA 1 ALN 1 PTA (g)",
           "AR 119 PA 1 ALN 1 PTA (h)",
           "AR 119 PA 1 ALN 1 PTA (i)",

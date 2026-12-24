@@ -1628,7 +1628,7 @@ A new paragraph 3 has been added stating that Article 113a does not apply to app
 
 - **Act** `eu:32013R1308` · **In force** 2023-12-08 · **Detected** 2026-09-04
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 256 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 182 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20230101` · `v2` = `02013R1308-20231208`
 
@@ -1636,13 +1636,13 @@ A new paragraph 3 has been added stating that Article 113a does not apply to app
 
 **MODIFIED · Art. 119 — Compulsory particulars** · applies from: unchanged
 
-*within* `AR 119 PA 1 ALN 1 PTA (a) PTI (ii)`, `AR 119 PA 1 ALN 1 PTA (g)`, `AR 119 PA 1 ALN 1 PTA (h)`, `AR 119 PA 1 ALN 1 PTA (i)`, `AR 119 PA 1 ALN 1 PTA (j)`, `AR 119 PA 4`, `AR 119 PA 5` · *amended by* `32021R2117`
+*within* `AR 119 PA 1 ALN 1 PTA (a) PTI (ii)`, `AR 119 PA 1 ALN 1 PTA (f)`, `AR 119 PA 1 ALN 1 PTA (g)`, `AR 119 PA 1 ALN 1 PTA (h)`, `AR 119 PA 1 ALN 1 PTA (i)`, `AR 119 PA 1 ALN 1 PTA (j)`, `AR 119 PA 4`, `AR 119 PA 5` · *amended by* `32021R2117`
 
-The list of compulsory particulars in paragraph 1 has been extended with new points requiring a nutrition declaration, a list of ingredients, and, for de-alcoholised or partially de-alcoholised grapevine products below 10% actual alcoholic strength, a date of minimum durability, each referencing corresponding provisions of Regulation (EU) No 1169/2011. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_119)
+Point (f) and point (g) of paragraph 1 are now separated by semicolons and continued into new points rather than ending the list, and three new compulsory particulars are added: a nutrition declaration under point (h), a list of ingredients under point (i), and a date of minimum durability for certain de-alcoholised grapevine products under point (j), each referencing specific provisions of Regulation (EU) No 1169/2011. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_119)
 
-Two new paragraphs, 4 and 5, have been added allowing derogations from the new nutrition declaration and ingredient list requirements, permitting the energy value or the full list of ingredients to be provided by electronic means under specified conditions, including restrictions on combining them with marketing content and on collecting or tracking user data. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_119)
+Two new paragraphs, 4 and 5, are added allowing the nutrition declaration and the list of ingredients to be limited on the package itself with the fuller information made available by electronic means, subject to conditions including a bar on collecting or tracking user data and on mixing this information with sales or marketing content, and paragraph 5 further specifies how allergen information must be indicated directly on the package. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_119)
 
-The earlier version of the provision contained only points (a) through (g) in paragraph 1 and did not include any paragraphs 4 or 5. [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_119)
+The earlier version in force before this amendment contained none of these additions and ended paragraph 1 at point (g) and paragraph 3 at point (b). [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#art_119)
 
 *before* (`02013R1308-20230101`)
 
@@ -1674,7 +1674,7 @@ The earlier version of the provision contained only points (a) through (g) in pa
 > (c) the actual alcoholic strength by volume;
 > (d) an indication of provenance;
 > (e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;
-> (f) an indication of the i […truncated by emendrix: 2983 characters omitted…]
+> (f) an indication of the i […truncated by emendrix: 2979 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02013R1308-20231208 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02013R1308-20230101 -->

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,7 +20,7 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 1,
-    "unchanged_units": 256,
+    "unchanged_units": 182,
     "disputed": 0
   },
   "counts": {
@@ -47,10 +47,11 @@
         },
         "heading": "Compulsory particulars",
         "before": "Article 119\nCompulsory particulars\n1. Labelling and presentation of the products referred to in points 1 to 11, 13, 15 and 16 of Part II of Annex VII marketed in the Union or for export shall contain the following compulsory particulars:\n(a) the designation for the category of the grapevine product in accordance with Annex VII, Part II. For grapevine products categories defined under Annex VII, Part II, points (1) and points (4) to (9), where such products have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E, the designation of the category shall be accompanied by:\n(i) the term de-alcoholised if the actual alcoholic strength of the product is no more than 0,5 % by volume; or\n(ii) the term partially de-alcoholised if the actual alcoholic strength of the product is above 0,5 % by volume and is below the minimum actual alcoholic strength of the category before de-alcoholisation.\n(b) for wines with a protected designation of origin or a protected geographical indication:\n(i) the term \"protected designation of origin\" or \"protected geographical indication\"; and\n(ii) the name of the protected designation of origin or the protected geographical indication;\n(c) the actual alcoholic strength by volume;\n(d) an indication of provenance;\n(e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;\n(f) an indication of the importer in the case of imported wines; and\n(g) in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, an indication of the sugar content.\n2. By way of derogation from paragraph 1, point (a), for grapevine products other than those which have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E, the reference to the category of the grapevine product may be omitted for wines whose labels include the name of a protected designation of origin or protected geographical indication.\n3. By way of derogation from point (b) of paragraph 1, the reference to the terms \"protected designation of origin\" or \"protected geographical indication\" may be omitted in the following cases:\n(a) where a traditional term in accordance with point (a) of Article 112 is displayed on the label in accordance with the product specification referred to in Article 94(2);\n(b) in exceptional and duly justified circumstances to be determined by the Commission by means of delegated acts adopted in accordance with Article 227 in order to ensure compliance with existing labelling practices.",
-        "after": "Article 119\nCompulsory particulars\n1. Labelling and presentation of the products referred to in points 1 to 11, 13, 15 and 16 of Part II of Annex VII marketed in the Union or for export shall contain the following compulsory particulars:\n(a) the designation for the category of the grapevine product in accordance with Annex VII, Part II. For grapevine products categories defined under Annex VII, Part II, points (1) and points (4) to (9), where such products have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E, the designation of the category shall be accompanied by:\n(i) the term de-alcoholised if the actual alcoholic strength of the product is no more than 0,5 % by volume; or\n(ii) the term partially de-alcoholised if the actual alcoholic strength of the product is above 0,5 % by volume and is below the minimum actual alcoholic strength of the category before de-alcoholisation;\n(b) for wines with a protected designation of origin or a protected geographical indication:\n(i) the term \"protected designation of origin\" or \"protected geographical indication\"; and\n(ii) the name of the protected designation of origin or the protected geographical indication;\n(c) the actual alcoholic strength by volume;\n(d) an indication of provenance;\n(e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;\n(f) an indication of the importer in the case of imported wines; and\n(g) in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, an indication of the sugar content;\n(h) the nutrition declaration pursuant to Article 9(1), point (l), of Regulation (EU) No 1169/2011;\n(i) the list of ingredients pursuant to Article 9(1), point (b), of Regulation (EU) No 1169/2011; and\n(j) in the case of grapevine products which have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E and that have an actual alcoholic strength by volume of less than 10 %, the date of minimum durability pursuant to Article 9(1), point (f), of Regulation (EU) No 1169/2011.\n2. By way of derogation from paragraph 1, point (a), for grapevine products other than those which have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E, the reference to the category of the grapevine product may be omitted for wines whose labels include the name of a protected designation of origin or protected geographical indication.\n3. By way of derogation from point (b) of paragraph 1, the reference to the terms \"protected designation of origin\" or \"protected geographical indication\" may be omitted in the following cases:\n(a) where a traditional term in accordance with point (a) of Article 112 is displayed on the label in accordance with the product specification referred to in Article 94(2);\n(b) in exceptional and duly justified circumstances to be determined by the Commission by means of delegated acts adopted in accordance with Article 227 in order to ensure compliance with existing labelling practices.\n4. By way of derogation from paragraph 1, point (h), the nutrition declaration on the package or on a label attached thereto may be limited to the energy value, which may be expressed by using the symbol E for energy. In such cases, the full nutrition declaration shall be provided by electronic means identified on the package or on a label attached thereto. That nutrition declaration shall not be displayed with other information intended for sales or marketing purposes and no user data shall be collected or tracked.\n5. By way of derogation from paragraph 1, point (i), the list of ingredients may be provided by electronic means identified on the package or on a label attached thereto. In such cases, the following requirements apply:\n(a) no user data shall be collected or tracked;\n(b) the list of ingredients shall not be displayed with other information intended for sales or marketing purposes; and\n(c) the indication of the particulars referred to in Article 9(1), point (c), of Regulation (EU) No 1169/2011 shall appear directly on the package or on a label attached thereto.\nThe indication referred to in the first subparagraph, point (c), of this paragraph shall comprise the word contains followed by the name of the substance or product as listed in Annex II to Regulation (EU) No 1169/2011.",
+        "after": "Article 119\nCompulsory particulars\n1. Labelling and presentation of the products referred to in points 1 to 11, 13, 15 and 16 of Part II of Annex VII marketed in the Union or for export shall contain the following compulsory particulars:\n(a) the designation for the category of the grapevine product in accordance with Annex VII, Part II. For grapevine products categories defined under Annex VII, Part II, points (1) and points (4) to (9), where such products have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E, the designation of the category shall be accompanied by:\n(i) the term de-alcoholised if the actual alcoholic strength of the product is no more than 0,5 % by volume; or\n(ii) the term partially de-alcoholised if the actual alcoholic strength of the product is above 0,5 % by volume and is below the minimum actual alcoholic strength of the category before de-alcoholisation;\n(b) for wines with a protected designation of origin or a protected geographical indication:\n(i) the term \"protected designation of origin\" or \"protected geographical indication\"; and\n(ii) the name of the protected designation of origin or the protected geographical indication;\n(c) the actual alcoholic strength by volume;\n(d) an indication of provenance;\n(e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;\n(f) an indication of the importer in the case of imported wines;\n(g) in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, an indication of the sugar content;\n(h) the nutrition declaration pursuant to Article 9(1), point (l), of Regulation (EU) No 1169/2011;\n(i) the list of ingredients pursuant to Article 9(1), point (b), of Regulation (EU) No 1169/2011; and\n(j) in the case of grapevine products which have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E and that have an actual alcoholic strength by volume of less than 10 %, the date of minimum durability pursuant to Article 9(1), point (f), of Regulation (EU) No 1169/2011.\n2. By way of derogation from paragraph 1, point (a), for grapevine products other than those which have undergone a de-alcoholisation treatment in accordance with Annex VIII, Part I, Section E, the reference to the category of the grapevine product may be omitted for wines whose labels include the name of a protected designation of origin or protected geographical indication.\n3. By way of derogation from point (b) of paragraph 1, the reference to the terms \"protected designation of origin\" or \"protected geographical indication\" may be omitted in the following cases:\n(a) where a traditional term in accordance with point (a) of Article 112 is displayed on the label in accordance with the product specification referred to in Article 94(2);\n(b) in exceptional and duly justified circumstances to be determined by the Commission by means of delegated acts adopted in accordance with Article 227 in order to ensure compliance with existing labelling practices.\n4. By way of derogation from paragraph 1, point (h), the nutrition declaration on the package or on a label attached thereto may be limited to the energy value, which may be expressed by using the symbol E for energy. In such cases, the full nutrition declaration shall be provided by electronic means identified on the package or on a label attached thereto. That nutrition declaration shall not be displayed with other information intended for sales or marketing purposes and no user data shall be collected or tracked.\n5. By way of derogation from paragraph 1, point (i), the list of ingredients may be provided by electronic means identified on the package or on a label attached thereto. In such cases, the following requirements apply:\n(a) no user data shall be collected or tracked;\n(b) the list of ingredients shall not be displayed with other information intended for sales or marketing purposes; and\n(c) the indication of the particulars referred to in Article 9(1), point (c), of Regulation (EU) No 1169/2011 shall appear directly on the package or on a label attached thereto.\nThe indication referred to in the first subparagraph, point (c), of this paragraph shall comprise the word contains followed by the name of the substance or product as listed in Annex II to Regulation (EU) No 1169/2011.",
         "previous_location": null,
         "changed_within": [
           "AR 119 PA 1 ALN 1 PTA (a) PTI (ii)",
+          "AR 119 PA 1 ALN 1 PTA (f)",
           "AR 119 PA 1 ALN 1 PTA (g)",
           "AR 119 PA 1 ALN 1 PTA (h)",
           "AR 119 PA 1 ALN 1 PTA (i)",
@@ -58,6 +59,7 @@
           "AR 119 PA 4",
           "AR 119 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -94,12 +96,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The list of compulsory particulars in paragraph 1 has been extended with new points requiring a nutrition declaration, a list of ingredients, and, for de-alcoholised or partially de-alcoholised grapevine products below 10% actual alcoholic strength, a date of minimum durability, each referencing corresponding provisions of Regulation (EU) No 1169/2011.",
+          "text": "Point (f) and point (g) of paragraph 1 are now separated by semicolons and continued into new points rather than ending the list, and three new compulsory particulars are added: a nutrition declaration under point (h), a list of ingredients under point (i), and a date of minimum durability for certain de-alcoholised grapevine products under point (j), each referencing specific provisions of Regulation (EU) No 1169/2011.",
           "fallback": false,
           "citations": [
             {
@@ -118,7 +121,7 @@
           ]
         },
         {
-          "text": "Two new paragraphs, 4 and 5, have been added allowing derogations from the new nutrition declaration and ingredient list requirements, permitting the energy value or the full list of ingredients to be provided by electronic means under specified conditions, including restrictions on combining them with marketing content and on collecting or tracking user data.",
+          "text": "Two new paragraphs, 4 and 5, are added allowing the nutrition declaration and the list of ingredients to be limited on the package itself with the fuller information made available by electronic means, subject to conditions including a bar on collecting or tracking user data and on mixing this information with sales or marketing content, and paragraph 5 further specifies how allergen information must be indicated directly on the package.",
           "fallback": false,
           "citations": [
             {
@@ -137,7 +140,7 @@
           ]
         },
         {
-          "text": "The earlier version of the provision contained only points (a) through (g) in paragraph 1 and did not include any paragraphs 4 or 5.",
+          "text": "The earlier version in force before this amendment contained none of these additions and ended paragraph 1 at point (g) and paragraph 3 at point (b).",
           "fallback": false,
           "citations": [
             {
@@ -324,7 +327,8 @@
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -386,7 +390,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 4812,
+        "output_tokens": 434,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 119",
+      "occurrence": 0,
+      "digest": "sha256:44202417f8db01c16e57b37328ddd0a039824e07a3cdc4283b4900414a4d7f44"
+    }
+  ]
 }
