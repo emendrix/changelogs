@@ -22515,7 +22515,7 @@ In paragraph 1, the word describing the entities subject to the reporting requir
 ### `02013R0575-20190426` → `02013R0575-20190627`
 
 - **Act** `eu:32013R0575` · **In force** 2019-06-27 · **Detected** 2026-08-13
-- **Touched** 161 provisions — 161 substantive · 0 date-only · 0 with no text · **84 disputed**
+- **Touched** 161 provisions — 161 substantive · 0 date-only · 0 with no text · **14 disputed**
 - **Diff** 101 inserted · 61 modified · 0 deleted · 0 renumbered · 0 deferred · 477 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20190426` · `v2` = `02013R0575-20190627`
@@ -24160,9 +24160,9 @@ Paragraph 9 allows the ESRB, in close cooperation with EBA and by means of recom
 
 **MODIFIED · Art. 277 — Transactions with a linear risk profile** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 277 PA 5` · *dates* +2019-12-28
+*within* `AR 277 PA 5` · *dates* +2019-12-28 · *amended by* `32019R0876`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 A new paragraph 5 is added requiring EBA to develop draft regulatory technical standards specifying the method for identifying transactions with only one material risk driver and the method for identifying transactions with more than one material risk driver and the most material of those drivers for purposes of paragraph 3. [Art. 277, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_277)
 
@@ -24194,7 +24194,9 @@ Paragraphs 1 through 4 remain unchanged between the two versions. [Art. 277, v1]
 
 **INSERTED · Art. 279a — Supervisory delta** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0876`
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 This is a new provision, Article 279a, setting out a numbered paragraph 3 that directs EBA to draft regulatory technical standards covering the formula for the supervisory delta of call and put options mapped to the interest rate risk category and the method for determining whether a transaction is a long or short position in the primary or most material risk driver for transactions referred to in Article 277(3). [Art. 279a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_279a)
 
@@ -24212,9 +24214,9 @@ The text also states that EBA is to submit those draft standards to the Commissi
 
 **MODIFIED · Art. 325 — Approaches for calculating the own funds requirements for market risk** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 325`, `AR 325 PA 1 ALN 1`, `AR 325 PA 1 ALN 1 PTA (a)`, `AR 325 PA 1 ALN 1 PTA (b)`, `AR 325 PA 2 ALN 1`, `AR 325 PA 2 ALN 1 PTA (a)`, `AR 325 PA 2 ALN 1 PTA (b)`, `AR 325 PA 2 ALN 1 PTA (c)`, `AR 325 PA 3 ALN 1`, `AR 325 PA 3 ALN 1 PTA (a)`, `AR 325 PA 3 ALN 1 PTA (b)`, `AR 325 PA 3 ALN 1 PTA (c)`, `AR 325 PA 4`, `AR 325 PA 5`, `AR 325 PA 6`, `AR 325 PA 7`, `AR 325 PA 8`, `AR 325 PA 9` · *dates* +2020-09-28
+*within* `AR 325`, `AR 325 PA 1 ALN 1`, `AR 325 PA 1 ALN 1 PTA (a)`, `AR 325 PA 1 ALN 1 PTA (b)`, `AR 325 PA 2 ALN 1`, `AR 325 PA 2 ALN 1 PTA (a)`, `AR 325 PA 2 ALN 1 PTA (b)`, `AR 325 PA 2 ALN 1 PTA (c)`, `AR 325 PA 3 ALN 1`, `AR 325 PA 3 ALN 1 PTA (a)`, `AR 325 PA 3 ALN 1 PTA (b)`, `AR 325 PA 3 ALN 1 PTA (c)`, `AR 325 PA 4`, `AR 325 PA 5`, `AR 325 PA 6`, `AR 325 PA 7`, `AR 325 PA 8`, `AR 325 PA 9` · *dates* +2020-09-28 · *amended by* `32019R0876`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The article's heading and entire substance changed from allowances for offsetting positions between institutions or undertakings for consolidated own funds calculations to a description of approaches for calculating own funds requirements for market risk. [Art. 325, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_325) [Art. 325, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325)
 
@@ -24252,7 +24254,9 @@ The later text states that EBA shall submit its draft regulatory technical stand
 
 **INSERTED · Art. 325a — Exemptions from specific reporting requirements for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0876`
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 A new Article 325a has been added, setting out conditions under which an institution is exempted from the market risk reporting requirement in Article 430b, based on the size of its on- and off-balance-sheet business subject to market risk relative to total assets and a fixed euro threshold. [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -24274,7 +24278,9 @@ It also states that an institution eligible for the treatment in Article 94 is e
 
 **INSERTED · Art. 325b — Permission for consolidated requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0876`
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 This provision is new, introducing a permission allowing institutions to offset positions in one institution or undertaking against positions in another institution or undertaking solely for calculating net positions and own funds requirements on a consolidated basis. [Art. 325b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -24297,8 +24303,6 @@ The text sets out conditions competent authorities must find met before granting
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 325c is a new provision setting out that the alternative standardised approach described in this Chapter is to be used only for the reporting requirement laid down in Article 430b(1). [Art. 325c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325c)
 
 It further sets out that institutions calculate own funds requirements for market risk under this approach, for portfolios of trading book or non-trading book positions subject to foreign exchange or commodity risk, as the sum of three components: a sensitivities-based method requirement, a default risk requirement applicable only to certain trading book positions, and a residual risk requirement applicable only to certain trading book positions. [Art. 325c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325c)
@@ -24316,8 +24320,6 @@ It further sets out that institutions calculate own funds requirements for marke
 **INSERTED · Art. 325d — Definitions** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 325d has been added, setting out definitions for the purposes of this Chapter, including risk class, sensitivity, and bucket. [Art. 325d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325d)
 
@@ -24343,8 +24345,6 @@ The risk class definition lists seven categories covering general interest rate 
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This article is entirely new, setting out that institutions calculate the own funds requirement for market risk under the sensitivities-based method by aggregating own funds requirements for delta, vega and curvature risk. [Art. 325e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325e)
 
 It further specifies that positions in instruments with optionality are subject to all three of these requirements, while positions in instruments without optionality are subject only to the delta risk requirement, and it defines which instruments count as having optionality and which do not. [Art. 325e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325e)
@@ -24365,8 +24365,6 @@ It further specifies that positions in instruments with optionality are subject 
 **INSERTED · Art. 325f — Own funds requirements for delta and vega risks** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out a multi-step process for institutions to calculate own funds requirements for delta and vega risks, covering identification of risk factors, calculation of sensitivities, assignment to buckets, netting, weighting, and aggregation formulas. [Art. 325f, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325f)
 
@@ -24396,8 +24394,6 @@ The article defines the formulas and variables used at each stage, including wei
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added and sets out that institutions calculate own funds requirements for curvature risk in accordance with a delegated act referred to in Article 461a. [Art. 325g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325g)
 
 *after* (`02013R0575-20190627`)
@@ -24409,8 +24405,6 @@ This provision is newly added and sets out that institutions calculate own funds
 **INSERTED · Art. 325h — Aggregation of risk-class specific own funds requirements for delta, vega and curvature risks** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 325h has been added, setting out a process by which institutions aggregate risk-class specific own funds requirements for delta, vega and curvature risks across three correlation scenarios (medium, high, and low correlations), and taking the highest of the three resulting scenario-specific totals as the own funds requirement under the sensitivities-based method. [Art. 325h, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325h)
 
@@ -24430,8 +24424,6 @@ A new Article 325h has been added, setting out a process by which institutions a
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly added provision requiring institutions to treat index instruments and multi-underlying options according to the delegated act referred to in Article 461a. [Art. 325i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325i)
 
 *after* (`02013R0575-20190627`)
@@ -24444,8 +24436,6 @@ This is a newly added provision requiring institutions to treat index instrument
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is new, adding Article 325j on the treatment of collective investment undertakings, which states that institutions shall treat such undertakings in accordance with a delegated act referred to in Article 461a. [Art. 325j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325j)
 
 *after* (`02013R0575-20190627`)
@@ -24457,8 +24447,6 @@ This provision is new, adding Article 325j on the treatment of collective invest
 **INSERTED · Art. 325k — Underwriting positions** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly added article setting out a process institutions may use to calculate own funds requirements for market risk on underwriting positions in debt or equity instruments. [Art. 325k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325k)
 
@@ -24484,8 +24472,6 @@ It specifies a table of multiplying factors keyed to business days since an inst
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out how general interest rate risk factors, including inflation risk and cross-currency basis risk, are to be bucketed by currency and mapped to specified maturities for delta, vega and curvature calculations under the sensitivities-based method. [Art. 325l, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325l)
 
 It also specifies how institutions are to derive risk-free rates, treat sovereign debt instruments, calculate sensitivities to inflation and cross-currency basis vectors, and apply curvature risk formulas, with no curvature own funds requirement for inflation or cross-currency basis risks. [Art. 325l, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325l)
@@ -24504,8 +24490,6 @@ It also specifies how institutions are to derive risk-free rates, treat sovereig
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly inserted, setting out how institutions determine delta, vega and curvature credit spread risk factors for non-securitisation instruments. [Art. 325m, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325m)
 
 It specifies the maturities and bucketing used for issuer credit spread rates and their implied volatilities, and describes how vectors with differing numbers of components for the same issuer are to be treated as a single risk factor for curvature risk purposes. [Art. 325m, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325m)
@@ -24521,8 +24505,6 @@ It specifies the maturities and bucketing used for issuer credit spread rates an
 **INSERTED · Art. 325n — Credit spread risk factors for securitisation** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly added article setting out credit spread risk factors for securitisation positions, distinguishing between positions included in the ACTP and those that are not. [Art. 325n, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325n)
 
@@ -24546,8 +24528,6 @@ It also specifies that the applicable risk-weighting buckets for ACTP securitisa
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 325o is a new provision setting out equity risk factors, covering delta, vega and curvature risk for equity positions. [Art. 325o, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325o)
 
 It defines buckets for equity risk factors, specifies equity spot prices and equity repo rates as delta risk factors with a method for calculating sensitivities, sets implied volatility maturities for vega risk, and states that equity spot prices are the curvature risk factors while repo rates carry no vega or curvature own funds requirements. [Art. 325o, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325o)
@@ -24567,8 +24547,6 @@ It defines buckets for equity risk factors, specifies equity spot prices and equ
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This article is newly added and sets out how commodity risk factors are defined for delta, vega and curvature purposes under the own funds framework. [Art. 325p, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325p)
 
 It specifies the sector buckets, the commodity spot price maturities and conditions for treating two commodity prices as the same risk factor, the implied volatility maturities for vega risk, and the vector-based treatment of curvature risk by commodity type. [Art. 325p, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325p)
@@ -24585,8 +24563,6 @@ It specifies the sector buckets, the commodity spot price maturities and conditi
 **INSERTED · Art. 325q — Foreign exchange risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly added provision setting out foreign exchange risk factors, defining foreign exchange delta risk factors as the spot exchange rates between an instrument's currency and the institution's reporting currency, with one bucket per currency pair holding a single risk factor and net sensitivity. [Art. 325q, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325q)
 
@@ -24606,8 +24582,6 @@ It also states that institutions are not required to distinguish between onshore
 **INSERTED · Art. 325r — Delta risk sensitivities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted provision setting out formulas by which institutions are to calculate delta risk sensitivities for general interest rate risk, credit spread risk, equity risk, commodity risk, and foreign exchange risk. [Art. 325r, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325r)
 
@@ -24653,8 +24627,6 @@ It defines the specific variables and pricing functions used in each calculation
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added, setting out a formula and rules for institutions to calculate the vega risk sensitivity of an option to a given implied-volatility risk factor. [Art. 325s, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325s)
 
 It also specifies mapping treatment for vega risk factors with a maturity dimension when the option lacks a maturity, and for options without a strike or barrier or with multiple strikes or barriers, in both cases subjecting the options to the residual risks add-on. [Art. 325s, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325s)
@@ -24683,8 +24655,6 @@ It further states that vega risk is not to be calculated for certain securitisat
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This article is newly added and sets out requirements for how institutions must derive and calculate sensitivities used in market risk own funds calculations, including default assumptions for delta and vega risk sensitivities and conditions under which alternative sensitivity definitions may be used with competent authority permission. [Art. 325t, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325t)
 
 *after* (`02013R0575-20190627`)
@@ -24701,8 +24671,6 @@ This article is newly added and sets out requirements for how institutions must 
 **INSERTED · Art. 325u — Own funds requirements for residual risks** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a new article introducing an additional own funds requirement for institutions holding instruments considered exposed to residual risks, covering exotic underlyings and instruments bearing other residual risks, calculated as a percentage of gross notional amounts, with exemptions for exchange-listed instruments, centrally clearable instruments, and perfectly offsetting positions. [Art. 325u, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325u)
 
@@ -24724,8 +24692,6 @@ The article also directs EBA to develop regulatory technical standards defining 
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added, setting out definitions for terms such as short exposure, long exposure, gross and net jump-to-default amounts, loss given default, and default risk weight, all applicable to a Section on default risk. [Art. 325v, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325v)
 
 It also states that own funds requirements for default risk apply to debt and equity instruments, related derivatives, and derivatives affected by third-party obligor default, with institutions calculating these requirements separately for non-securitisations, non-ACTP securitisations, and ACTP securitisations before summing the three components. [Art. 325v, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325v)
@@ -24746,8 +24712,6 @@ It also states that own funds requirements for default risk apply to debt and eq
 **INSERTED · Art. 325w — Gross jump-to-default amounts** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 325w is a newly added provision setting out formulas and rules for institutions to calculate gross jump-to-default (JTD) amounts for long and short exposures to debt and equity instruments, including prescribed loss-given-default percentages and treatment of derivative instruments. [Art. 325w, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325w)
 
@@ -24782,8 +24746,6 @@ It also directs the European Banking Authority to develop draft regulatory techn
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 325x is new text setting out how institutions calculate net jump-to-default amounts by offsetting gross JTD amounts of short and long exposures to the same obligor, subject to seniority conditions. [Art. 325x, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325x)
 
 It further specifies rules distinguishing full and partial offsetting based on maturity, treatment of gross JTD amounts when no offsetting is possible, and how maturities of derivative contracts and cash equity exposures are to be treated for these calculations. [Art. 325x, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325x)
@@ -24802,8 +24764,6 @@ It further specifies rules distinguishing full and partial offsetting based on m
 **INSERTED · Art. 325y — Calculation of the own funds requirements for the default risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out how the own funds requirement for default risk is calculated, including a table of default risk weights by credit quality step, treatment of exposures that would receive a 0% risk weight under the Standardised Approach, allocation of weighted net JTD amounts into corporate, sovereign, and local government/municipality buckets, a formula for aggregating weighted net JTD amounts within each bucket accounting for a hedging benefit ratio, and a rule that the final default risk requirement for non-securitisations is the simple sum of the bucket-level requirements. [Art. 325y, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325y)
 
@@ -24841,8 +24801,6 @@ This is a newly inserted article setting out how the own funds requirement for d
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added and sets out how gross and net jump-to-default amounts for securitisation exposures are to be determined, including rules on offsetting between exposures sharing the same underlying asset pool and tranche, and on using decomposed or combined exposures for that offsetting. [Art. 325z, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325z)
 
 It also states that the maturity rules of Article 325x apply to both the existing securitisation exposures and to any exposures used through decomposition or combination, with the relevant maturities being those of the securitisation tranches. [Art. 325z, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325z)
@@ -24860,8 +24818,6 @@ It also states that the maturity rules of Article 325x apply to both the existin
 **INSERTED · Art. 325aa — Calculation of the own funds requirement for the default risk for securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out rules for calculating the own funds requirement for default risk on securitisation exposures, covering net JTD amount multipliers, maturity assumptions, fair value caps, bucket assignment across asset classes and regions, and the aggregation and summation methods used to reach the final requirement. [Art. 325aa, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -24882,8 +24838,6 @@ This is a newly inserted article setting out rules for calculating the own funds
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 325ab is new text setting out the scope of default risk own funds requirements for the ACTP, covering securitisation exposures, non-securitisation hedges, and the treatment of diversification between these categories. [Art. 325ab, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It also states that for traded non-securitisation credit and equity derivatives, jump-to-default amounts for individual constituents are determined using a look-through approach. [Art. 325ab, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -24898,8 +24852,6 @@ It also states that for traded non-securitisation credit and equity derivatives,
 **INSERTED · Art. 325ac — Jump-to-default amounts for the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out definitions and rules for calculating jump-to-default amounts for the Alternative Correlation Trading Portfolio, including terms such as decomposition, replication, and decomposition with a valuation model. [Art. 325ac, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -24923,8 +24875,6 @@ It specifies how gross JTD amounts for securitisation and non-securitisation exp
 **INSERTED · Art. 325ad — Calculation of the own funds requirements for the default risk for the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is entirely new text, setting out a method for calculating own funds requirements for default risk for the ACTP by multiplying net JTD amounts by specified default risk weights, assigning risk-weighted amounts to buckets, aggregating them with a formula that nets long and short positions using a hedging-benefit ratio, and then combining bucket-level results into an overall requirement. [Art. 325ad, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -24956,8 +24906,6 @@ This article is entirely new text, setting out a method for calculating own fund
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new Article 325ae sets out risk weights for general interest rate risk, listing maturities and corresponding buckets in Table 3 and stating that for currencies outside the most liquid currency sub-category the risk weights of risk-free rate sensitivities are to be specified in a delegated act referred to in Article 461a. [Art. 325ae, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It also states that a common risk weight for inflation sensitivities and for cross currency basis risk factors is to be specified in that same delegated act, and that for the most liquid currency sub-category and the institution's domestic currency the risk weights are the Table 3 values divided by the square root of two. [Art. 325ae, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -24986,8 +24934,6 @@ It also states that a common risk weight for inflation sensitivities and for cro
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This article is entirely new text, setting out five paragraphs of correlation parameters to apply within a bucket for general interest rate risk sensitivities, covering combinations of same or different curves, same or different maturities, inflation risk factors, and cross-currency basis risk factors. [Art. 325af, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It specifies fixed correlation values such as 99,90%, 40% and 0% for particular pairings, and a formula involving maturities and a 3% parameter for sensitivities on the same curve with differing maturities. [Art. 325af, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25011,8 +24957,6 @@ It specifies fixed correlation values such as 99,90%, 40% and 0% for particular 
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly introduced and sets out two aggregation parameters for combining general interest rate risk factors across different buckets. [Art. 325ag, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It specifies a gamma value of 50% for aggregating risk factors from different buckets generally, and a gamma value of 80% specifically for aggregating a currency-based interest rate risk factor referred to in Article 325av(3) with an interest rate risk factor based on the euro. [Art. 325ag, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25027,8 +24971,6 @@ It specifies a gamma value of 50% for aggregating risk factors from different bu
 **INSERTED · Art. 325ah — Risk weights for credit spread risk for non-securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted provision setting out risk weights for credit spread risk sensitivities for non-securitisations, applying the same risk weight across all listed maturities within each bucket of Table 4, with buckets differentiated by credit quality step and sector. [Art. 325ah, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -25057,8 +24999,6 @@ It also sets out how institutions are to assign a risk exposure to a sector, req
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly inserted and sets out how the correlation parameter between two sensitivities within the same credit spread risk bucket for non-securitisations is calculated, combining separate name, tenor and basis factors with fixed percentages applied when the relevant elements are not identical. [Art. 325ai, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It also states that these correlation parameters do not apply to bucket 18, for which the capital requirement under the delta risk aggregation formula is instead defined as the sum of the absolute values of the net weighted sensitivities allocated to that bucket. [Art. 325ai, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25078,8 +25018,6 @@ It also states that these correlation parameters do not apply to bucket 18, for 
 **INSERTED · Art. 325aj — Correlations across buckets for credit spread risk for non-securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is entirely new, setting out a formula for the correlation parameter γbc used when aggregating sensitivities across different buckets for credit spread risk on non-securitisations, combining a rating-based factor and a sector-based factor. [Art. 325aj, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -25109,8 +25047,6 @@ It specifies that the rating factor equals 1 when both buckets share the same cr
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article that sets out risk weights for credit spread risk sensitivities applicable to securitisations included in the ACTP, specifying that the weights are uniform across the listed maturities within each of the eighteen buckets defined in Table 6. [Art. 325ak, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 The buckets in Table 6 assign risk weights by combining credit quality step ranges with sector categories such as central governments, regional and local authorities, financial sector entities, various industry groupings, and covered bonds issued in Member States or third countries. [Art. 325ak, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25138,8 +25074,6 @@ The buckets in Table 6 assign risk weights by combining credit quality step rang
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new provision sets out how the delta risk correlation ρkl for securitisations included in the ACTP is to be derived by reference to Article 325ai, with a fixed basis correlation of 1 when two sensitivities relate to the same curves and 99.00% otherwise. [Art. 325al, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It also states that the correlation γbc for this purpose is to be derived in accordance with Article 325aj. [Art. 325al, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25154,8 +25088,6 @@ It also states that the correlation γbc for this purpose is to be derived in ac
 **INSERTED · Art. 325m — Risk weights for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This provision, setting out risk weights for credit spread risk for securitisations not included in the ACTP, appears as new text establishing a Table 7 of bucket numbers, credit quality steps and sectors with associated risk weights applicable across five specified maturities. [Art. 325m, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325m)
 
@@ -25199,8 +25131,6 @@ It also sets out, in a second paragraph, how institutions are to assign a risk e
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly added article setting out how the correlation parameter between two sensitivities in the same bucket is calculated for credit spread risk on securitisations not included in the ACTP, combining a tranche factor, a tenor factor and a basis factor. [Art. 325an, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It also states that these correlation parameters do not apply to bucket 25, for which the own funds requirement under the delta risk aggregation formula is instead the sum of the absolute values of the net weighted sensitivities allocated to that bucket. [Art. 325an, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25221,8 +25151,6 @@ It also states that these correlation parameters do not apply to bucket 25, for 
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new provision sets the cross-bucket correlation parameter for credit spread risk on securitisations not included in the ACTP at 0%. [Art. 325ao, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It also specifies that the own funds requirement for bucket 25 is added directly to the overall risk class level capital, without recognising diversification or hedging effects with any other bucket. [Art. 325ao, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25237,8 +25165,6 @@ It also specifies that the own funds requirement for bucket 25 is added directly
 **INSERTED · Art. 325ap — Risk weights for equity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This provision is entirely new, introducing Article 325ap which sets out risk weights for equity and equity repo rate risk sensitivities, organized into eleven buckets in Table 8 based on market capitalisation, economy type, and sector. [Art. 325ap, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -25269,8 +25195,6 @@ It further specifies that the definitions of small and large market capitalisati
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is entirely new, setting out intra-bucket correlation parameters for equity risk that did not previously exist in the regulation. [Art. 325aq, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It specifies fixed correlation values between sensitivities to equity spot prices and equity repo rates depending on whether they relate to the same or different equity issuer name and on the market capitalisation and economy category of the bucket, and it provides a separate summation-based capital requirement formula for bucket 11. [Art. 325aq, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25292,8 +25216,6 @@ It specifies fixed correlation values between sensitivities to equity spot price
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 325ar is a new provision setting out the correlation parameter γbc used to aggregate sensitivities between different buckets for equity risk. [Art. 325ar, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It specifies that this parameter is set at 15% when the two buckets in question fall within buckets 1 to 10. [Art. 325ar, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25307,8 +25229,6 @@ It specifies that this parameter is set at 15% when the two buckets in question 
 **INSERTED · Art. 325as — Risk weights for commodity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 325as is added, setting out that risk weights for sensitivities to commodity risk factors are to be specified for each bucket in a Table 9, with the values to follow from a delegated act referred to in Article 461a. [Art. 325as, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -25336,8 +25256,6 @@ The article lists eleven numbered buckets with names covering categories such as
 **INSERTED · Art. 325at — Intra-bucket correlations for commodity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This new provision sets out how correlation parameters between sensitivities within the same commodity risk bucket are to be calculated, combining separate factors for commodity identity, tenor, and delivery location basis. [Art. 325at, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -25376,8 +25294,6 @@ It also sets out a table of fixed intra-bucket correlation values for eleven nam
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new provision setting the cross-bucket correlation parameter γbc used when aggregating commodity risk sensitivities, fixing it at 20% when both buckets are among numbers 1 to 10 and at 0% when either bucket is bucket number 11. [Art. 325au, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 *after* (`02013R0575-20190627`)
@@ -25391,8 +25307,6 @@ This is a new provision setting the cross-bucket correlation parameter γbc used
 **INSERTED · Art. 325av — Risk weights for foreign exchange risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This provision is entirely new, introducing Article 325av which sets out rules for risk weights applicable to foreign exchange risk sensitivities, including a general rule tied to a delegated act and special rules for currency pairs involving the euro and ERM II currencies. [Art. 325av, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -25414,8 +25328,6 @@ It further specifies distinct risk-weight treatments for the most liquid currenc
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added and sets a uniform correlation parameter of 60% to be applied when aggregating sensitivities to foreign exchange risk factors. [Art. 325aw, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 *after* (`02013R0575-20190627`)
@@ -25427,8 +25339,6 @@ This provision is newly added and sets a uniform correlation parameter of 60% to
 **INSERTED · Art. 325ax — Vega and curvature risk weights** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is newly added and sets out rules for determining vega and curvature risk weights, including a formula linking a vega risk factor's weight to its presumed liquidity horizon and a fixed value of 55% for RWσ. [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
@@ -25463,8 +25373,6 @@ It also specifies that delta buckets and delta risk weights are to be used as th
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out how correlation parameters for vega and curvature risk are to be determined within the standardised approach. [Art. 325ay, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It specifies formulas for vega correlations within a bucket for GIRR and for other risk classes, states that the same delta correlation parameters apply across buckets within a risk class, provides that no diversification or hedging benefit is recognised between vega and delta risk factors so their charges are summed, and defines curvature risk correlations as the square of the corresponding delta correlations. [Art. 325ay, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25488,8 +25396,6 @@ It specifies formulas for vega correlations within a bucket for GIRR and for oth
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is entirely new text, setting out rules for the alternative internal model approach and the conditions under which competent authorities grant or withdraw permission for institutions to use alternative internal models for market risk own funds requirements. [Art. 325az, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 It covers matters such as the criteria trading desks must meet, notification duties when a trading desk ceases to qualify, derogations for extraordinary circumstances, and mandates for EBA to develop regulatory technical standards on materiality assessments and extraordinary-circumstance conditions. [Art. 325az, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -25510,8 +25416,6 @@ It covers matters such as the criteria trading desks must meet, notification dut
 **INSERTED · Art. 325ba — Own funds requirements when using alternative internal models** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted provision setting out how an institution using an alternative internal model must calculate own funds requirements for the pool of positions assigned to trading desks with the relevant permission, based on the higher of two sets of expected shortfall and stress scenario risk measure calculations. [Art. 325ba, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -25535,8 +25439,6 @@ It also adds a separate own funds requirement for institutions holding traded de
 **INSERTED · Art. 325bb — Expected shortfall risk measure** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out a formula and method for institutions to calculate an expected shortfall risk measure across broad risk factor categories, using unconstrained and partial expected shortfall components combined with a supervisory correlation factor of 50%. [Art. 325bb, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -25573,8 +25475,6 @@ It specifies that scenarios of future shocks apply only to the specific set of m
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new provision setting out how institutions must calculate the partial expected shortfall measures referenced elsewhere, including the required frequency, confidence interval, formula, and liquidity-horizon table. [Art. 325bc, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It further specifies distinct calibration and risk-factor-subset requirements for each of the specific partial expected shortfall measures (stressed, reduced, and full sets), including conditions for reverting to another approach and rules on maintaining unshocked risk factor values. [Art. 325bc, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25606,8 +25506,6 @@ It further specifies distinct calibration and risk-factor-subset requirements fo
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision, Article 325bd on Liquidity horizons, is entirely new text with no prior counterpart, setting out rules for mapping trading-desk risk factors to broad categories and sub-categories of risk factors and their associated liquidity horizons, including a Table 2 listing those categories and horizon lengths. [Art. 325bd, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It also specifies a formula for calculating an effective liquidity horizon for modellable risk factors, a rule on mapping euro/ERM II currency pairs, a monthly verification requirement, and a mandate for EBA to develop draft regulatory technical standards on mapping methodology and definitions, to be submitted to the Commission by 28 March 2020. [Art. 325bd, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25626,8 +25524,6 @@ It also specifies a formula for calculating an effective liquidity horizon for m
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly added article setting out how institutions assess whether risk factors of positions on their permitted or pending trading desks are modellable, requiring own funds calculations under Article 325bk for factors found not modellable, and directing EBA to draft regulatory technical standards on the assessment criteria and frequency, to be submitted to the Commission by 28 March 2020. [Art. 325be, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 *after* (`02013R0575-20190627`)
@@ -25643,8 +25539,6 @@ This is a newly added article setting out how institutions assess whether risk f
 **INSERTED · Art. 325bf — Regulatory back-testing requirements and multiplication factors** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a new provision setting out regulatory back-testing requirements and multiplication factors for trading desks using alternative internal models, defining overshootings, back-testing counting methods, the compliance thresholds over the most recent 250 business days, the calculation of the multiplication factor with its add-on table, competent authority monitoring and notification duties, a derogation for non-modellable risk factors, and a mandate for EBA to develop draft regulatory technical standards. [Art. 325bf, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -25666,8 +25560,6 @@ The text specifies that EBA must submit those draft regulatory technical standar
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly added article setting out a profit and loss (P&L) attribution requirement for an institution's trading desks, defining when such a desk meets that requirement and what the requirement is meant to ensure. [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It also directs EBA to draft regulatory technical standards covering the closeness criteria, consequences of non-compliance, frequency of performance, technical elements, and aggregation methods, and states a submission deadline of 28 March 2020 along with a delegation of power to the Commission to adopt those standards. [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25688,8 +25580,6 @@ It also directs EBA to draft regulatory technical standards covering the closene
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 325bh is new text, setting out requirements that an internal risk-measurement model used to calculate own funds requirements for market risk must meet, covering risk-factor capture, yield-curve modelling, foreign exchange and commodity treatment, proxy use, and volatility risk for optionality. [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It also states conditions under which institutions may use empirical correlations across broad categories of risk factors, and directs the EBA to issue guidelines by 28 September 2020 on criteria for data inputs in the risk-measurement model referred to in Article 325bc. [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25707,8 +25597,6 @@ It also states conditions under which institutions may use empirical correlation
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly added article setting out qualitative requirements for internal risk-measurement models used to calculate market risk capital requirements, covering integration into daily risk management, an independent risk control unit, senior management involvement, staffing, internal policies, model accuracy, stress testing, and independent review. [Art. 325bi, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It also adds a paragraph specifying the scope of the annual review of the overall risk management process, and a further provision requiring institutions to update the techniques and practices used for their internal risk-measurement models to reflect evolving techniques and best practices. [Art. 325bi, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25725,8 +25613,6 @@ It also adds a paragraph specifying the scope of the annual review of the overal
 **INSERTED · Art. 325bj — Internal validation** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 325bj is a new provision requiring institutions to have processes ensuring that internal risk-measurement models used under this Chapter are validated by suitably qualified parties independent of the model's development process, so as to confirm the models are conceptually sound and capture all material risks. [Art. 325bj, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -25749,8 +25635,6 @@ It specifies that such validation must occur both when a model is first develope
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 325bk is a newly added provision defining the stress scenario risk measure for a non-modellable risk factor as the loss incurred on positions subject to foreign exchange or commodity risk when an extreme future shock scenario is applied to that factor. [Art. 325bk, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It requires institutions to develop extreme shock scenarios for non-modellable risk factors to the satisfaction of competent authorities, and directs EBA to draft regulatory technical standards covering how such scenarios are developed and applied, a regulatory fallback scenario per broad sub-category from Article 325bd's Table 2, conditions for calculating the measure across more than one risk factor, and aggregation methods, with submission to the Commission by 28 September 2020. [Art. 325bk, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25771,8 +25655,6 @@ It requires institutions to develop extreme shock scenarios for non-modellable r
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article that sets out which positions of an institution fall within the scope of the internal default risk model, requiring an own funds requirement for default risk for positions assigned to permitted trading desks that contain a risk factor mapped to equity or credit spread risk factor categories, calculated using that internal model. [Art. 325bl, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It also requires that for each such position an institution identify one issuer of traded debt or equity instruments related to at least one risk factor. [Art. 325bl, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25788,8 +25670,6 @@ It also requires that for each such position an institution identify one issuer 
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is entirely new, setting out that competent authorities shall grant an institution permission to use an internal default risk model to calculate own funds requirements for trading book positions assigned to a trading desk that meets specified requirements. [Art. 325bm, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It also adds that where a trading desk holding at least one such position does not meet those requirements, the own funds requirements for market risk for all positions on that desk are to be calculated using the approach set out in Chapter 1a. [Art. 325bm, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25804,8 +25684,6 @@ It also adds that where a trading desk holding at least one such position does n
 **INSERTED · Art. 325bn — Own funds requirements for default risk using an internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a new article setting out how institutions calculate own funds requirements for default risk using an internal default risk model, covering the value-at-risk measure, the definition of potential loss, the determination of default correlations, and the one-year constant position assumption. [Art. 325bn, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -25825,8 +25703,6 @@ It also specifies that this calculation must be performed at least weekly, and p
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out rules on how institutions may incorporate and recognise hedges within an internal default risk model, including netting of positions in the same financial instrument and limited recognition of hedging or diversification effects across different instruments, securities or issuers. [Art. 325bo, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
 It also requires institutions to capture material risks arising between a hedging instrument and the hedged instrument over the period up to a one-year horizon and basis risks from differences such as product type, seniority, ratings, maturity and vintage, and to recognise a hedging instrument only to the extent it can be maintained as an obligor approaches a credit event or other event. [Art. 325bo, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
@@ -25842,8 +25718,6 @@ It also requires institutions to capture material risks arising between a hedgin
 **INSERTED · Art. 325bp — Particular requirements for an internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out detailed requirements for an institution's internal default risk model, covering how issuer defaults and their correlations must be modelled, how default probabilities and losses given default are to be estimated and floored, how nonlinear positions and economic-cycle effects must be reflected, and what independent review, documentation and concentration analysis institutions must perform. [Art. 325bp, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -26077,7 +25951,7 @@ A comma was added after "application" in the first sentence of paragraph 5, comp
 
 *within* `AR 430`, `AR 430 PA 7`, `AR 430 PA 8` · *dates* +2014-04-16 +2020-06-28 +2021-06-28 · *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says MODIFIED, corpus metadata says MODIFIED, the instruction parse says INSERTED
 
 The article's heading changes from a general reporting requirement heading to one specifically covering reporting on prudential requirements and financial information. [Art. 430, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_430) [Art. 430, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_430)
 
@@ -26112,8 +25986,6 @@ Paragraph 8 further directs that EBA's report classify institutions by size and 
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out specific reporting requirements for market risk, covering institutions' calculations under the alternative standardised approach and, later, the alternative internal model approach, as well as rules on combining the two approaches and a mandate for EBA to develop implementing technical standards on reporting templates. [Art. 430b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_430b)
 
 *after* (`02013R0575-20190627`)
@@ -26127,8 +25999,6 @@ This is a newly inserted article setting out specific reporting requirements for
 **INSERTED · Art. 430c — Feasibility report on the integrated reporting system** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 430c is added, requiring EBA to prepare a feasibility report on developing a consistent and integrated system for collecting statistical, resolution and prudential data, and to report its findings to the Commission by 28 June 2020. [Art. 430c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_430c)
 
@@ -26149,9 +26019,9 @@ It further states that within one year of that report's presentation, the Commis
 
 **MODIFIED · Art. 432 — Non-material, proprietary or confidential information** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 432 PA 1 ALN 1`, `AR 432 PA 1 ALN 2`, `AR 432 PA 1 ALN 3`, `AR 432 PA 2 ALN 1`, `AR 432 PA 2 ALN 2`, `AR 432 PA 2 ALN 3`, `AR 432 PA 2 ALN 4` · *dates* -2014-12-31
+*within* `AR 432 PA 1 ALN 1`, `AR 432 PA 1 ALN 2`, `AR 432 PA 1 ALN 3`, `AR 432 PA 2 ALN 1`, `AR 432 PA 2 ALN 2`, `AR 432 PA 2 ALN 3`, `AR 432 PA 2 ALN 4` · *dates* -2014-12-31 · *amended by* `32019R0876`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The paragraph 1 exemption now covers disclosures listed in both Titles II and III, rather than only Title II, and the EBA guideline deadline of 31 December 2014 has been removed from both paragraph 1 and paragraph 2. [Art. 432, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_432) [Art. 432, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_432)
 
@@ -26181,7 +26051,9 @@ Paragraph 2's wording on proprietary and confidential information has been rephr
 
 **INSERTED · Art. 434a — Uniform disclosure formats** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0876`
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 This new article requires EBA to develop draft implementing technical standards setting out uniform disclosure formats and instructions for the disclosures required under Titles II and III, and it directs EBA to submit those drafts to the Commission by 28 June 2020. [Art. 434a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_434a)
 
@@ -26480,8 +26352,6 @@ The waiver applies as a derogation from Article 430 and is described as covering
 
 *amended by* `32019R0876`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new article added to the regulation, setting out that EBA, after consulting the ESRB, is to assess whether a dedicated prudential treatment of exposures linked to environmental and/or social objectives is warranted, covering risk-comparison methodologies, criteria for physical and transition risks, and potential effects on financial stability and bank lending. [Art. 501c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_501c)
 
 It further states that EBA is to submit a report on its findings to the European Parliament, the Council and the Commission, and that the Commission may then submit a legislative proposal to the European Parliament and the Council based on that report. [Art. 501c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_501c)
@@ -26682,8 +26552,6 @@ It further provides that, by 30 June 2020, the Commission is to submit a report,
 **INSERTED · Art. 519c — Compliance tool** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly added article establishing a Compliance tool, requiring EBA to develop an electronic tool intended to help institutions comply with the Regulation, Directive 2013/36/EU, and related regulatory technical standards, implementing technical standards, guidelines and templates. [Art. 519c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_519c)
 
