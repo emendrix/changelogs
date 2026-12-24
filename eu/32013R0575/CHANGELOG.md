@@ -14823,9 +14823,9 @@ The rest of the paragraph, including the percentage figures and the 28 June 2025
 ### `02013R0575-20201228` → `02013R0575-20210629`
 
 - **Act** `eu:32013R0575` · **In force** 2021-04-10, 2021-06-26, 2021-06-28 · **Detected** 2026-08-13
-- **Touched** 224 provisions — 214 substantive · 0 date-only · 10 with no text · **122 disputed**
-- **Diff** 85 inserted · 139 modified · 0 deleted · 0 renumbered · 0 deferred · 513 unchanged
-- **Gate** 0 sentences quoted verbatim · 10 changes shipped without an explanation
+- **Touched** 227 provisions — 223 substantive · 0 date-only · 4 with no text · **123 disputed**
+- **Diff** 83 inserted · 137 modified · 7 deleted · 0 renumbered · 0 deferred · 495 unchanged
+- **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20201228` · `v2` = `02013R0575-20210629`
 
 ---
@@ -14862,13 +14862,13 @@ Paragraphs 1 through 4, covering the powers and procedures of competent authorit
 
 **MODIFIED · Art. 4 — Definitions** · applies from: unchanged
 
-*within* `AR 4 PA 1 ALN 1 PO 1`, `AR 4 PA 1 ALN 1 PO 1 PTA (a)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b)`, `AR 4 PA 1 ALN 1 PO 2`, `AR 4 PA 1 ALN 1 PO 2 PTA (a)`, `AR 4 PA 1 ALN 1 PO 2 PTA (b)`, `AR 4 PA 1 ALN 1 PO 2 PTA (c)`, `AR 4 PA 1 ALN 1 PO 3`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 29a`, `AR 4 PA 1 ALN 1 PO 29b`, `AR 4 PA 1 ALN 1 PO 51`, `AR 4 PA 1 ALN 1 PO 60`, `AR 4 PA 1 ALN 1 PO 72 PTA (a)`, `AR 4 PA 1 ALN 1 PO 149`, `AR 4 PA 1 ALN 1 PO 150` · *amended by* `32019R0876`, `32019R2033`
+*within* `AR 4 PA 1 ALN 1 PO 1`, `AR 4 PA 1 ALN 1 PO 1 PTA (a)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b)`, `AR 4 PA 1 ALN 1 PO 2`, `AR 4 PA 1 ALN 1 PO 2 PTA (a)`, `AR 4 PA 1 ALN 1 PO 2 PTA (b)`, `AR 4 PA 1 ALN 1 PO 2 PTA (c)`, `AR 4 PA 1 ALN 1 PO 3`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 29a`, `AR 4 PA 1 ALN 1 PO 29b`, `AR 4 PA 1 ALN 1 PO 51`, `AR 4 PA 1 ALN 1 PO 60`, `AR 4 PA 1 ALN 1 PO 72 PTA (a)`, `AR 4 PA 1 ALN 1 PO 149`, `AR 4 PA 1 ALN 1 PO 150`, `AR 4 PA 1 ALN 1 PO 4` · *amended by* `32019R0876`, `32019R2033`
 
-The definition of credit institution now sets out two alternative branches, adding a second category covering undertakings carrying out dealing on own account or underwriting activities under Directive 2014/65/EU that meet specified consolidated asset thresholds of EUR 30 billion, subject to exclusions for commodity and emission allowance dealers, collective investment undertakings and insurance undertakings, whereas the prior text defined the term only by reference to taking deposits and granting credit. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
+The definition of credit institution now covers not only an undertaking that takes deposits or repayable funds and grants credit for its own account, but also an undertaking that carries out dealing-on-own-account or underwriting/placing activities under points 3 and 6 of Section A of Annex I to Directive 2014/65/EU, subject to asset-size thresholds and group-level aggregation rules and exclusions for commodity and emission allowance dealers, collective investment undertakings and insurance undertakings. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
 
-The definitions of investment firm and institution are reworded to reference Directive 2014/65/EU and Article 8 and Article 8a(3) of Directive 2013/36/EU respectively, replacing the prior cross-references to Directive 2004/39/EC and the earlier general institution definition. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
+The definitions of investment firm and institution are reworded to reference Directive 2014/65/EU and Article 8/8a of Directive 2013/36/EU instead of Directive 2004/39/EC, and the financial institution definition now expressly includes investment firms and investment holding companies and refers to a payment institution within the meaning of, rather than as defined in a specific article of, Directive (EU) 2015/2366. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
 
-Several other definitions are altered, including financial institution now expressly listing investment firms and investment holding companies, initial capital and cash assimilated instrument now referring to investment firms as well as institutions, and recognised exchange dropping its separate footnoted citation of Directive 2014/65/EU, while other listed sub-provisions such as points 29a, 29b, 60 and 72 are correspondingly reworded to match these changes; the remainder of the provision beyond point 135 is cut off in the text provided. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
+Several other entries are also altered, including the cash assimilated instrument definition which now also covers instruments issued by an investment firm, the initial capital definition which drops the separate reference to Title IV of Directive 2013/36/EU for investment firms, and the parent investment firm and EU parent investment firm definitions which now refer to a parent undertaking and EU parent undertaking rather than a parent institution and EU parent institution; the remainder of the provision beyond this point is truncated and cannot be described further. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
 
 *before* (`02013R0575-20201228`)
 
@@ -14894,7 +14894,7 @@ Several other definitions are altered, including financial institution now expre
 > Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)., where one of the following applies, but the undertaking is not a commodity and emission allowance dealer, a collective investment undertaking or an insurance undertaking:
 > (i) the total value of the consolidated assets of the undertaking is equal to or exceeds EUR 30 billion;
 > (ii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in that group that individually have total assets of less than EUR 30 billion and that carry out any of the activities referred to in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU is equal to or exceeds EUR 30 billion; or
-> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46237 characters omitted…]
+> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 45764 characters omitted…]
 
 **MODIFIED · Art. 6 — General principles** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -15009,9 +15009,9 @@ A new Article 10a has been added, providing that investment firms are to be trea
 
 *within* `AR 11 PA 4 ALN 1`, `AR 11 PA 4 ALN 2` · *amended by* `32019R2033`
 
-In paragraph 4, the sentence allowing competent authorities to exempt EU parent institutions that belong to groups comprising only investment firms from Part Six and point (d) of Article 430(1) compliance on a consolidated basis, pending the Commission's report under Article 508(2), has been removed. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_11)
+The first subparagraph of paragraph 4 no longer contains the sentence allowing competent authorities to exempt EU parent institutions from complying with Part Six and point (d) of Article 430(1) on a consolidated basis, pending the Commission report referred to in Article 508(2), in cases where the group comprises only investment firms. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_11)
 
-The second subparagraph of paragraph 4 otherwise retains the same wording on liquidity sub-groups complying with Part Six and point (d) of Article 430(1), with only the addition of the words "of this Regulation" after the reference to point (d) of Article 430(1). [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_11)
+The second subparagraph's wording is otherwise unchanged, aside from minor punctuation differences in the hyphenation of "liquidity sub-group". [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_11)
 
 *before* (`02013R0575-20201228`)
 
@@ -15021,7 +15021,7 @@ The second subparagraph of paragraph 4 otherwise retains the same wording on liq
 > 2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:
 > (a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;
 > (b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;
-> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 4804 characters omitted…]
+> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 3856 characters omitted…]
 
 *after* (`02013R0575-20210629`)
 
@@ -15031,15 +15031,15 @@ The second subparagraph of paragraph 4 otherwise retains the same wording on liq
 > 2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:
 > (a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;
 > (b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;
-> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 4425 characters omitted…]
+> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 3477 characters omitted…]
 
-**MODIFIED · Art. 15 — Derogation from the application of own funds requirements on a consolidated basis for groups of investment firms** · applies from: unchanged
+**DELETED · Art. 15 — Derogation from the application of own funds requirements on a consolidated basis for groups of investment firms** · applies from: unknown (a deleted provision has no application date to move)
 
-*within* `AR 15 PA 1 ALN 1` · *amended by* `32019R0876`, `32019R2033`
+*amended by* `32019R0876`, `32019R2033`
 
-The scope of what the consolidating supervisor may waive on a consolidated basis now also explicitly names the associated reporting requirements in Part Seven A, alongside Part Three and Chapter 4 of Title VII of Directive 2013/36/EU. [Art. 15, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_15)
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED/MODIFIED
 
-The revised text also adds an exception carving out point (d) of Article 430(1) of the Regulation from the waiver, a carve-out that was not present before. [Art. 15, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_15) [Art. 15, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_15)
+The provision setting out when a consolidating supervisor could waive, on a case-by-case basis, the application of consolidated own funds requirements for groups of investment firms, along with its listed conditions and the alternative lower-capital waiver option, no longer appears in the text. [Art. 15, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_15)
 
 *before* (`02013R0575-20201228`)
 
@@ -15052,24 +15052,13 @@ The revised text also adds an exception carving out point (d) of Article 430(1) 
 > (d) any financial holding company which is the parent financial holding company in a Member State of any investment firm in the group holds at least enough capital, defined here as the sum of the items referred to in Articles 26(1), 51(1) and 62(1), to cover the sum of the following:
 > (i) the sum of the full book value of any holdings, subordinated claims and instruments referred to in Article 36(1)(h) and (i), Article 56(1)(c) and (d), and Article 66(1)(c) and (d) in investment firms, financial institutions, asset management companies a […truncated by emendrix: 1505 characters omitted…]
 
-*after* (`02013R0575-20210629`)
+**DELETED · Art. 16 — Derogation from the application of the leverage ratio requirements on a consolidated basis for groups of investment firms** · applies from: unknown (a deleted provision has no application date to move)
 
-> Article 15
-> Derogation from the application of own funds requirements on a consolidated basis for groups of investment firms
-> 1. The consolidating supervisor may waive, on a case-by-case basis, the application of Part Three, the associated reporting requirements in Part Seven A of this Regulation, and Chapter 4 of Title VII of Directive 2013/36/EU, with the exception of point (d) of Article 430(1) of this Regulation on a consolidated basis, provided that the following conditions exist:
-> (a) each EU investment firm in the group uses the alternative calculation of total risk exposure amount referred to in Article 95(2) or 96(2);
-> (b) all investment firms in the group fall within the categories in Article 95(1) or 96(1);
-> (c) each EU investment firm in the group meets the requirements imposed in Article 95 or 96 on an individual basis and at the same time deducts from its Common Equity Tier 1 items any contingent liability in favour of investment firms, financial institutions, asset management companies and ancillary services undertakings, which would otherwise be consolidated;
-> (d) any financial holding company which is the parent financial holding company in a Member State of any investment firm in the group holds at least enough capital, defined here as the sum of the items referred to in Articles 26(1), 51(1) and 62(1), to cover the sum of the following:
-> (i) the sum of the full book value of any holdings, subordinated claims and instruments referred to in Article 36(1)(h) and (i), […truncated by emendrix: 1634 characters omitted…]
+*amended by* `32019R0876`, `32019R2033`
 
-**MODIFIED · Art. 16 — Derogation from the application of the leverage ratio requirements on a consolidated basis for groups of investment firms** · applies from: unchanged
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED/MODIFIED
 
-*within* `AR 16 ALN 1` · *amended by* `32019R0876`, `32019R2033`
-
-The provision now adds a reference to the associated leverage ratio reporting requirements in Part Seven A, alongside the existing reference to Part Seven, as requirements the parent investment firm may choose not to apply on a consolidated basis. [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_16)
-
-The prior version referred only to the requirements laid down in Part Seven, without mentioning Part Seven A. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_16)
+The provision allowing a group of investment firms whose entities are all individually exempt under Article 6(5) to opt out of applying Part Seven requirements on a consolidated basis has been removed, and no replacement text appears in its place. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_16)
 
 *before* (`02013R0575-20201228`)
 
@@ -15077,21 +15066,21 @@ The prior version referred only to the requirements laid down in Part Seven, wit
 > Derogation from the application of the leverage ratio requirements on a consolidated basis for groups of investment firms
 > Where all entities in a group of investment firms, including the parent entity, are investment firms that are exempt from the application of the requirements laid down in Part Seven on an individual basis in accordance with Article 6(5), the parent investment firm may choose not to apply the requirements laid down in Part Seven on a consolidated basis.
 
-*after* (`02013R0575-20210629`)
-
-> Article 16
-> Derogation from the application of the leverage ratio requirements on a consolidated basis for groups of investment firms
-> Where all entities in a group of investment firms, including the parent entity, are investment firms that are exempt from the application of the requirements laid down in Part Seven on an individual basis in accordance with Article 6(5), the parent investment firm may choose not to apply the requirements laid down in Part Seven and the associated leverage ratio reporting requirements in Part Seven A on a consolidated basis.
-
-**INSERTED · Art. 17** · applies from: unknown
+**DELETED · Art. 17 — Supervision of investment firms waived from the application of own funds requirements on a consolidated basis** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2033`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 17, which set out notification duties for investment firms under a consolidated own funds waiver and required competent authorities to monitor group-wide risks and apply Part Eight requirements on an individual basis, no longer appears in the text. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_17)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20201228`)
+
+> Article 17
+> Supervision of investment firms waived from the application of own funds requirements on a consolidated basis
+> 1. Investment firms in a group which has been granted the waiver provided for in Article 15 shall notify the competent authorities of the risks which could undermine their financial positions, including those associated with the composition and sources of their own funds, internal capital and funding.
+> 2. Where the competent authorities responsible for the prudential supervision of the investment firm waive the obligation of supervision on a consolidated basis as provided for in Article 15, they shall take other appropriate measures to monitor the risks, in particular large exposures, of the whole group, including any undertakings not located in a Member State.
+> 3. Where the competent authorities responsible for the prudential supervision of the investment firm waive the application of own funds requirements on a consolidated basis as provided for in Article 15, the requirements of Part Eight shall apply on an individual basis.
 
 **MODIFIED · Art. 22 — Sub-consolidation in case of entities in third countries** · applies from: unchanged
 
@@ -15381,13 +15370,15 @@ Point (c) of paragraph 3 is narrowed to cover only market risk for activities su
 > (i) market risk as determined in accordance with Title IV of this Part, excluding the approaches set out in Chapters 1a and 1b of that Title;
 > (ii) large exposures exceeding the […truncated by emendrix: 1775 characters omitted…]
 
-**MODIFIED · Art. 93 — Initial capital requirement on going concern** · applies from: unchanged
+**MODIFIED · Art. 93 — Initial capital requirement on going concern** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 93 PA 4 ALN 1`, `AR 93 PA 5 ALN 1`, `AR 93 PA 6 ALN 1` · *amended by* `32019R2033`
+*within* `AR 93 PA 4 ALN 1`, `AR 93 PA 5 ALN 1`, `AR 93 PA 6 ALN 1`, `AR 93 PA 3` · *dates* -1993-03-15 -1995-12-31 · *amended by* `32019R2033`
 
-Paragraphs 4 and 5 now refer only to the category described in paragraph 2, removing the earlier reference to paragraph 3. [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_93) [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_93)
+Paragraph 3, which covered authorised investment firms and firms formerly covered by Article 6 of Directive 2006/49/EC existing before 31 December 1995 and the calculation of a reference level under Council Directive 93/6/EEC of 15 March 1993, has been removed entirely. [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_93) [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_93)
 
-Paragraph 6 now states that the provisions in paragraphs 2, 4 and 5 shall not apply, rather than the provisions in paragraphs 2 to 5, and rephrases the condition in paragraph 1 as needing to "be met" instead of "is met". [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_93) [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_93)
+The references in paragraphs 4 and 5 to institutions falling within the category referred to in paragraph 2 or 3 now refer only to paragraph 2. [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_93) [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_93)
+
+Paragraph 6 now states that the provisions laid down in paragraphs 2, 4 and 5 shall not apply, instead of referring to paragraphs 2 to 5, and its wording on the solvency requirement being met has been slightly reworded. [Art. 93, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_93) [Art. 93, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_93)
 
 *before* (`02013R0575-20201228`)
 
@@ -15405,9 +15396,9 @@ Paragraph 6 now states that the provisions in paragraphs 2, 4 and 5 shall not ap
 > Initial capital requirement on going concern
 > 1. The own funds of an institution may not fall below the amount of initial capital required at the time of its authorisation.
 > 2. Credit institutions that were already in existence on 1 January 1993, the amount of own funds of which do not attain the amount of initial capital required may continue to carry out their activities. In that event, the amount of own funds of those institutions may not fall below the highest level reached with effect from 22 December 1989.
-> 3. Authorised investment firms and firms that were covered by Article 6 of Directive 2006/49/EC which were in existence before 31 December 1995, the amount of own funds of which do not attain the amount of initial capital required may continue to carry out their activities. The own funds of such firms or investment firms shall not fall below the highest reference level calculated after the date of notification contained in Council Directive 93/6/EEC of 15 March 1993 on the capital adequacy of investments firms and credit institutions
-> OJ L 141, 11.6.1993, p. 1.. That reference level shall be the average daily level of own funds calculated over a six month period preceding the date of calculation. It shall be calculated every six months in respect of the corresponding preceding period.
-> 4. Where control of an institution falling within the category referred to in paragraph 2 is taken by a natural or legal person other than the person who controlled the instituti […truncated by emendrix: 674 characters omitted…]
+> 4. Where control of an institution falling within the category referred to in paragraph 2 is taken by a natural or legal person other than the person who controlled the institution previously, the amount of own funds of that institution shall attain the amount of initial capital required.
+> 5. Where there is a merger of two or more institutions falling within the category referred to in paragraph 2, the amount of own funds of the institution resulting from the merger shall not fall below the total own funds of the merged institutions at the time of the merger, as long as the amount of initial capital required has not been attained.
+> 6. Where competent authorities consider it necessary to ensure the solvency of an institution that the requirement laid down in paragraph 1 be met, the provisions laid down in paragraphs 2, 4 and 5 shall not apply.
 
 **MODIFIED · Art. 94 — Derogation for small trading book business** · applies from: unchanged
 
@@ -15442,6 +15433,53 @@ The notification and cessation regime was also changed, moving from a single not
 > (a) for the contracts listed in point 1 of Annex II, contracts relating to equities which are referred to in point 3 of that Annex and credit derivatives, institutions may exempt those positions from the own funds requirement referred to in point (b) of Article 92(3);
 > (b) for trading book positions other than those referred to in point (a) of this paragraph, institutions may replace the own funds requirement referred to in point (b) of Article 92(3) with the requirement calculated in accordance with point (a) of Article 92(3).
 > 3. Institutions shall calculate the size of their on- and off-balance-sheet trading book business on the basis of data as of the last day of each month for the purposes of paragraph 1 in accordance with the following requirem […truncated by emendrix: 2701 characters omitted…]
+
+**DELETED · Art. 99 — Reporting on own funds requirements and financial information** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision setting out institutions' reporting obligations on own funds requirements and financial information, including semi-annual reporting, the scope of financial information to be reported, and the related EBA implementing technical standards, no longer appears in the later version of the text. [Art. 99, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_99)
+
+*before* (`02013R0575-20201228`)
+
+> Article 99
+> Reporting on own funds requirements and financial information
+> 1. Reporting by institutions to the competent authorities on the obligations laid down in Article 92 shall be carried out at least on a semi-annual basis.
+> 2. Institutions subject to Article 4 of Regulation (EC) No 1606/2002 and credit institutions other than those referred to in Article 4 of that Regulation that prepare their consolidated accounts in conformity with the international accounting standards adopted in accordance with the procedure laid down in Article 6(2) of that Regulation, shall also report financial information.
+> 3. Competent authorities may require those credit institutions applying international accounting standards as applicable under Regulation (EC) No 1606/2002 for the reporting of own funds on a consolidated basis pursuant to Article 24(2) of this Regulation to also report financial information as laid down in paragraph 2 of this Article.
+> 4. The financial information referred to in paragraphs 2 and 3 shall be reported to the extent this is necessary to obtain a comprehensive view of the risk profile of an institution's activities and a view on the systemic risks posed by institutions to the financial sector or the real economy in accordance with Regulation (EU) No 1093/2010.
+> 5. EBA shall develop draft implementing technical standards to specify the uniform formats, frequencies, dates of reporting, definitions and the IT solutions to be applied in the Union for the reporting referre […truncated by emendrix: 1918 characters omitted…]
+
+**DELETED · Art. 100 — Additional reporting requirements** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 100, which required institutions to report to competent authorities the level, at least in aggregate terms, of their repurchase agreements, securities lending and all forms of encumbrance of assets, and which required EBA to include this information in the implementing technical standards on reporting referred to in Article 99(5), no longer appears in the later version. [Art. 100, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_100)
+
+*before* (`02013R0575-20201228`)
+
+> Article 100
+> Additional reporting requirements
+> Institutions shall report to the competent authorities the level, at least in aggregate terms, of their repurchase agreements, securities lending and all forms of encumbrance of assets.
+> EBA shall include this information in the implementing technical standards on reporting referred to in Article 99(5).
+
+**DELETED · Art. 101 — Specific reporting obligations** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 101, which set out specific semi-annual reporting obligations on institutions regarding residential and commercial immovable property exposures and losses, along with related publication duties for competent authorities and EBA implementing technical standards, no longer appears in the later version of the text. [Art. 101, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_101)
+
+*before* (`02013R0575-20201228`)
+
+> Article 101
+> Specific reporting obligations
+> 1. Institutions shall report on a semi-annual basis the following data to the competent authorities for each national immovable property market to which they are exposed:
+> (a) losses stemming from exposures for which an institution has recognised residential property as collateral, up to the lower of the pledged amount and 80 % of the market value or 80 % of the mortgage lending value unless otherwise decided under Article 124(2);
+> (b) overall losses stemming from exposures for which an institution has recognised residential property as collateral, up to the part of the exposure treated as fully secured by residential property in accordance with Article 124(1);
+> (c) the exposure value of all outstanding exposures for which an institution has recognised residential property as collateral limited to the part treated as fully secured by residential property in accordance with Article 124(1);
+> (d) losses stemming from exposures for which an institution has recognised immovable commercial property as collateral, up to the lower of the pledged amount and 50 % of the market value or 60 % of the mortgage lending value unless otherwise decided under Article 124(2);
+> (e) overall losses stemming from exposures for which an institution has recognised immovable commercial property as collateral, up to the part of the exposure treated as fully secured by immovable commercial property in accordance with Article 124(1).
+> (f) the exposure value of all outs […truncated by emendrix: 1768 characters omitted…]
 
 **MODIFIED · Art. 102 — Requirements for the trading book** · applies from: unchanged
 
@@ -15512,15 +15550,33 @@ Within the requirements carried over into paragraph 2, the wording is adjusted t
 > (f) the extent to which the institution can, and is required to, actively manage the risks of positions within its trading operation;
 > (g) the extent to which the institution may reclassify risk or positions between the non-trading and trading books and the requirements for such reclassifications as referred to in Article 104a. […truncated by emendrix: 1738 characters omitted…]
 
-**MODIFIED · Art. 104** · applies from: unknown
+**MODIFIED · Art. 104 — Inclusion in the trading book** · applies from: unchanged
 
-*amended by* `32019R0876`
+*within* `AR 104 PA 2` · *amended by* `32019R0876`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+The provision no longer contains paragraph 2, which previously set out the requirement for institutions to have clearly defined policies and procedures for the overall management of the trading book, including the list of matters such policies had to address. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_104)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining text, paragraph 1 on determining which positions to include in the trading book, is unchanged between the two versions. [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_104)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20201228`)
+
+> Article 104
+> Inclusion in the trading book
+> 1. Institutions shall have in place clearly defined policies and procedures for determining which position to include in the trading book for the purposes of calculating their capital requirements, in accordance with the requirements set out in Article 102 and the definition of trading book in accordance with point (86) of Article 4(1), taking into account the institution's risk management capabilities and practices. The institution shall fully document its compliance with these policies and procedures and shall subject them to periodic internal audit.
+> 2. Institutions shall have in place clearly defined policies and procedures for the overall management of the trading book. These policies and procedures shall at least address:
+> (a) the activities the institution considers to be trading and as constituting part of the trading book for own funds requirement purposes;
+> (b) the extent to which a position can be marked-to-market daily by reference to an active, liquid two-way market;
+> (c) for positions that are marked-to-model, the extent to which the institution can:
+> (i) identify all material risks of the position;
+> (ii) hedge all material risks of the position with instruments for which an active, liquid two-way market exists;
+> (iii) derive reliable estimates for the key assumptions and parameters used in the model;
+> (d) the extent to which the institution can, and is required to, generate valuations for the position that can be validated exte […truncated by emendrix: 498 characters omitted…]
+
+*after* (`02013R0575-20210629`)
+
+> Article 104
+> Inclusion in the trading book
+> 1. Institutions shall have in place clearly defined policies and procedures for determining which position to include in the trading book for the purposes of calculating their capital requirements, in accordance with the requirements set out in Article 102 and the definition of trading book in accordance with point (86) of Article 4(1), taking into account the institution's risk management capabilities and practices. The institution shall fully document its compliance with these policies and procedures and shall subject them to periodic internal audit.
 
 **MODIFIED · Art. 105 — Requirements for prudent valuation** · applies from: unchanged
 
@@ -17207,15 +17263,36 @@ All the specific calculation rules, formulas, tables and cross-references to Art
 > Effects of recognition of netting as risk-reducing
 > Netting for the purposes of Sections 3 to 6 shall be recognised as set out in those Sections.
 
-**MODIFIED · Art. 299** · applies from: unknown
+**MODIFIED · Art. 299 — Items in the trading book** · applies from: unchanged
 
-*amended by* `32019R0876`
+*within* `AR 299 PA 2 ALN 1 PTA (a)` · *amended by* `32019R0876`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Point (a), which set out the percentages applied to the nominal amount of total return swap and credit default swap credit derivatives to derive potential future credit exposure, along with its related subpoints and the provisions on nth-to-default credit derivatives, has been removed entirely. [Art. 299, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_299) [Art. 299, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_299)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining points (b) through (h) are unchanged in wording. [Art. 299, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_299)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20201228`)
+
+> Article 299
+> Items in the trading book
+> 1. For the purposes of the application of this Article, Annex II shall include a reference to derivative instruments for the transfer of credit risk as mentioned in point (8) of Section C of Annex I to Directive 2004/39/EC.
+> 2. When calculating risk-weighted exposure amounts for counterparty risk of items in the trading book, institutions shall comply with the following principles:
+> (a) in the case of total return swap credit derivatives and credit default swap credit derivatives, to obtain a figure for potential future credit exposure under the method set out in Section 3, the nominal amount of the instrument shall be multiplied by the following percentages:
+> (i) 5 %, where the reference obligation is one that, if it gave rise to a direct exposure of the institution, would be a qualifying item for the purposes of Part Three, Title IV, Chapter 2;
+> (ii) 10 %, where the reference obligation is one that, if it gave rise to a direct exposure of the institution, would not be a qualifying item for the purposes of Part Three, Title IV, Chapter 2.
+> In the case of an institution whose exposure arising from a credit default swap represents a long position in the underlying, the percentage for potential future credit exposure may be 0 %, unless the credit default swap is subject to close-out upon the insolvency of the entity whose exposure arising from the swap represents a short position in the underlying, even though the underlying has not defaulted.
+> W […truncated by emendrix: 3264 characters omitted…]
+
+*after* (`02013R0575-20210629`)
+
+> Article 299
+> Items in the trading book
+> 1. For the purposes of the application of this Article, Annex II shall include a reference to derivative instruments for the transfer of credit risk as mentioned in point (8) of Section C of Annex I to Directive 2004/39/EC.
+> 2. When calculating risk-weighted exposure amounts for counterparty risk of items in the trading book, institutions shall comply with the following principles:
+> (b) institutions shall not use the Financial Collateral Simple Method set out in Article 222 for the recognition of the effects of financial collateral;
+> (c) in the case of repurchase transactions and securities or commodities lending or borrowing transactions booked in the trading book, institutions may recognise as eligible collateral all financial instruments and commodities that are eligible to be included in the trading book;
+> (d) for exposures arising from OTC derivative instruments booked in the trading book, institutions may recognise commodities that are eligible to be included in the trading book as eligible collateral;
+> (e) for the purposes of calculating volatility adjustments where such financial instruments or commodities which are not eligible under Chapter 4 are lent, sold or provided, or borrowed, purchased or received by way of collateral or otherwise under such a transaction, and an institution is using the Supervisory Volatility Adjustments Approach under Section 3 of Chapter 4, institutions shall treat such instruments and commodities in the sa […truncated by emendrix: 1775 characters omitted…]
 
 **MODIFIED · Art. 300 — Definitions** · applies from: unchanged
 
@@ -17451,13 +17528,13 @@ A new point (c) was added requiring calculation of the own funds requirement for
 
 **MODIFIED · Art. 308 — Own funds requirements for pre-funded contributions to the default fund of a QCCP** · applies from: unchanged
 
-*within* `AR 308 PA 2 ALN 1`, `AR 308 PA 3 ALN 1`, `AR 308 PA 3 ALN 1 PTA (a)`, `AR 308 PA 3 ALN 1 PTA (b)`, `AR 308 PA 3 ALN 1 PTA (c)` · *amended by* `32019R0876`
+*within* `AR 308 PA 2 ALN 1`, `AR 308 PA 3 ALN 1`, `AR 308 PA 3 ALN 1 PTA (a)`, `AR 308 PA 3 ALN 1 PTA (b)`, `AR 308 PA 3 ALN 1 PTA (c)`, `AR 308 PA 4`, `AR 308 PA 5` · *amended by* `32019R0876`
 
-Paragraph 2 replaces the earlier concentration-factor based formula, which referenced beta, N, DFCM and KCM, with a new formula defining Ki as the greater of a KCCP/DFCCP-scaled term and a fixed percentage of DFi, accompanied by a new set of variable definitions including references to Article 50c of Regulation (EU) No 648/2012. [Art. 308, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_308) [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_308)
+The formula for calculating an institution's own funds requirement for its pre-funded contribution to a QCCP default fund has been replaced with a simpler expression based on a maximum of a ratio involving KCCP, DFi, DFCCP and DFCM, and 2% of DFi, with the defined terms now referencing Article 50c of Regulation (EU) No 648/2012. [Art. 308, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_308) [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_308)
 
-Paragraph 3, which previously set out three separate KCM calculation formulas depending on whether KCCP was below, within, or above certain thresholds involving DFCCP, DF* and capital factors c1, c2 and mu, is replaced by a new paragraph 3 stating that risk-weighted exposure amounts are calculated as the own funds requirement from paragraph 2 multiplied by 12,5. [Art. 308, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_308) [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_308)
+The separate paragraph 3 setting out three alternative calculations of KCM depending on whether KCCP is less than, between, or greater than DFCCP and DF*, together with the associated capital factors c1, c2 and mu, and the paragraph 5 rule on c1 when KCCP equals zero, have been removed entirely. [Art. 308, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_308) [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_308)
 
-The former paragraph 4 on risk-weighted exposure amounts remains present in the after text but is now duplicated by the new paragraph 3, and paragraph 5 still refers to c1 and paragraph 3 even though the c1 variable no longer appears in the new paragraph 3 wording. [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_308)
+The provision on calculating risk-weighted exposure amounts for the purposes of Article 92(3), previously paragraph 4, is retained but renumbered as paragraph 3 and now refers to the own funds requirement calculated under the new paragraph 2 formula. [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_308)
 
 *before* (`02013R0575-20201228`)
 
@@ -17504,7 +17581,7 @@ The former paragraph 4 on risk-weighted exposure amounts remains present in the 
 > the pre-funded financial resources of the CCP communicated to the institution by the CCP in accordance with Article 50c of Regulation (EU) No 648/2012; and
 > DFCM
 > the sum of pre-funded contributions of all clearing members of the QCCP communicated to the institution by the QCCP in accordance with Article 50c of Regulation (EU) No 648/2012.
-> 3. An institution shall calculate the risk-weighted exposure amounts for exposures arising from that institution's pre-funded contribution to the default fund of a QCCP for the purposes of Article 92(3) as the own funds requirement, calculated in accordance with paragraph 2 of t […truncated by emendrix: 432 characters omitted…]
+> 3. An institution shall calculate the risk-weighted exposure amounts for exposures arising from that institution's pre-funded contribution to the default fund of a QCCP for the purposes of Article 92(3) as the own funds requirement, calculated in accordance with paragraph 2 of t […truncated by emendrix: 32 characters omitted…]
 
 **MODIFIED · Art. 309 — Own funds requirements for pre-funded contributions to the default fund of a non-qualifying CCP and for unfunded contributions to a non-qualifying CCP** · applies from: unchanged
 
@@ -17725,15 +17802,20 @@ The closing phrase was adjusted from "calculating own funds requirements for CVA
 > Alternative to using CVA methods for calculating own funds requirements
 > As an alternative to Article 384, for instruments referred to in Article 382 and subject to the prior consent of the competent authority, institutions using the Original Exposure Method as laid down in Article 282 may apply a multiplication factor of 10 to the resulting risk-weighted exposure amounts for counterparty credit risk for those exposures instead of calculating the own funds requirements for CVA risk.
 
-**INSERTED · Art. 388** · applies from: unknown
+**DELETED · Art. 388 — Negative Scope** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2033`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 388, which stated that this Part did not apply to certain investment firms meeting the criteria in Article 95(1) or Article 96(1), and did not apply to a group on a consolidated basis where that group only included such investment firms and ancillary companies and no credit institutions, no longer appears in the later version of the text. [Art. 388, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_388)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20201228`)
+
+> Article 388
+> Negative Scope
+> This Part shall not apply to investment firms that fulfil the criteria set out in Article 95(1) or Article 96(1).
+> This Part shall not apply to a group on the basis of its consolidated situation, if that group only includes investment firms referred to in Article 95(1) or Article 96(1) and ancillary companies and where that group does not include credit institutions.
 
 **MODIFIED · Art. 390 — Calculation of the exposure value** · applies from: unchanged
 
@@ -18232,13 +18314,13 @@ Paragraph 3 drops the sentence allowing competent authorities to continue collec
 
 **MODIFIED · Art. 416 — Reporting on liquid assets** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 416 PA 3 ALN 1 PTA (a)`, `AR 416 PA 3 ALN 1 PTA (b)`, `AR 416 PA 3 ALN 1 PTA (c)`, `AR 416 PA 3 ALN 1 PTA (d)`, `AR 416 PA 3 ALN 1 PTA (e)`, `AR 416 PA 3 ALN 2`, `AR 416 PA 3 ALN 3`, `AR 416 PA 5 ALN 1`, `AR 416 PA 5 ALN 2`, `AR 416 PA 5 ALN 3`, `AR 416 PA 5 ALN 4`, `AR 416 PA 6 ALN 1`, `AR 416 PA 6 ALN 2` · *dates* -2014-01-01 -2014-03-31 · *amended by* `32019R0876`
+*within* `AR 416 PA 3 ALN 1 PTA (a)`, `AR 416 PA 3 ALN 1 PTA (b)`, `AR 416 PA 3 ALN 1 PTA (c)`, `AR 416 PA 3 ALN 1 PTA (d)`, `AR 416 PA 3 ALN 1 PTA (e)`, `AR 416 PA 3 ALN 2`, `AR 416 PA 3 ALN 3`, `AR 416 PA 5 ALN 1`, `AR 416 PA 5 ALN 2`, `AR 416 PA 5 ALN 3`, `AR 416 PA 5 ALN 4`, `AR 416 PA 6 ALN 1`, `AR 416 PA 6 ALN 2`, `AR 416 PA 7` · *dates* -2014-01-01 -2014-03-31 · *amended by* `32019R0876`
 
-Paragraph 3's list of conditions was rewritten: point (a) now allows uncommitted credit lines when a pool is operated by a central bank, points (a) through (c) were reworded, and the former point (e) on eligibility as central bank collateral was removed, leaving the listed-exchange or tradability condition as the remaining point (d), with the following exemption clause now referring only to points (c) and (d) instead of (c), (d) and (e). [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_416)
+Paragraph 3's list of conditions was shortened: the former five conditions (a) to (e) were consolidated into four, with the prior point (d) on central bank eligibility removed and its wording on committed credit lines broadened to also cover uncommitted lines where the pool is operated by a central bank. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_416)
 
-The former third subparagraph of paragraph 3 on currencies with a narrow definition of central bank eligibility, and the whole of former paragraph 5 on EBA implementing technical standards for listing qualifying currencies, including the 31 March 2014 submission deadline and the 1 January 2014 transitional reference, have been deleted. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_416)
+The exceptions in the final subparagraph of paragraph 3 were narrowed from referring to points (c), (d) and (e) to referring only to points (c) and (d), and the separate subparagraph excusing the central bank eligibility condition for certain third-country currencies was deleted. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_416)
 
-Former paragraphs 6 and 7 on CIU treatment and on ceasing eligibility were renumbered as paragraphs 5 and 6, with the EUR 500 million CIU cap now also expressed as an equivalent amount in domestic currency and the eligibility-cessation wording changed to refer to ceasing to comply with the requirement for liquid assets set out in the Article, while the text as shown still also contains a further paragraph 7 repeating the prior 30-day rule with a cross-reference to paragraph 6. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_416)
+The former paragraph 5 on EBA's implementing technical standards and the related 2014 deadline and transitional treatment was removed entirely, causing the old paragraphs 6 and 7 on CIU shares and expired liquid assets to be renumbered as paragraphs 5 and 6, with paragraph 6 also rephrased to refer to ceasing to comply with the requirement for liquid assets set out in the Article rather than ceasing to be eligible in the stock of liquid assets. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_416)
 
 *before* (`02013R0575-20201228`)
 
@@ -18268,7 +18350,7 @@ Former paragraphs 6 and 7 on CIU treatment and on ceasing eligibility were renum
 > (iii) the Bank for International Settlements, the International Monetary Fund, the Commission and multilateral development banks;
 > (iv) the European Financial Stability Facility and the European Stability Mechanism;
 > (d) transferable assets that are of high liquidity and credit quality;
-> (e) standby credit facilities granted by central banks with […truncated by emendrix: 7192 characters omitted…]
+> (e) standby credit facilities granted by central banks with […truncated by emendrix: 6716 characters omitted…]
 
 **MODIFIED · Art. 419 — Currencies with constraints on the availability of liquid assets** · applies from: unchanged
 
@@ -18421,7 +18503,7 @@ The same point also changed the reference to who may withdraw and request paymen
 
 **DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED
 
-This new article sets out how the net stable funding ratio applies on a consolidated basis, covering the treatment of assets, off-balance-sheet items, liabilities, own funds and liquid assets of third-country subsidiaries whose national law imposes different stable funding factors, and the consolidated treatment of certain investment firms within a group. [Art. 428a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
+A new Article 428a has been added, setting out rules for applying the net stable funding ratio on a consolidated basis under Article 11(4), covering treatment of third-country subsidiaries' assets, liabilities, own funds and liquid asset recognition where those subsidiaries are subject to different stable funding or liquidity coverage factors under their national law. [Art. 428a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
 *after* (`02013R0575-20210629`)
 
@@ -18431,7 +18513,6 @@ This new article sets out how the net stable funding ratio applies on a consolid
 > (a) the assets and off-balance-sheet items of a subsidiary having its head office in a third country which are subject to required stable funding factors under the net stable funding requirement set out in the national law of that third country that are higher than those specified in Chapter 4 shall be subject to consolidation in accordance with the higher factors specified in the national law of that third country;
 > (b) the liabilities and own funds of a subsidiary having its head office in a third country which are subject to available stable funding factors under the net stable funding requirement set out in the national law of that third country that are lower than those specified in Chapter 3 shall be subject to consolidation in accordance with the lower factors specified in the national law of that third country;
 > (c) third-country assets which meet the requirements laid down in the delegated act referred to in Article 460(1) and which are held by a subsidiary having its head office in a third country shall not be recognised as liquid assets for consolidation purposes where they do not qualify as liquid assets under the national law of that third country which sets out the liquidity coverage requirement.
-> (d) investment firms that are not subject to this Title pursua […truncated by emendrix: 278 characters omitted…]
 
 **INSERTED · Art. 428b — The net stable funding ratio** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -20541,11 +20622,13 @@ In points (d)(i), (d)(ii) and (d)(iii), the phrase referring to measures "as per
 
 **MODIFIED · Art. 456 — Delegated acts** · applies from: unchanged
 
-*within* `AR 456 PA 1 ALN 1 PTA (g)`, `AR 456 PA 1 ALN 1 PTA (j)`, `AR 456 PA 1 ALN 1 PTA (k)` · *amended by* `32019R0876`, `32019R2033`
+*within* `AR 456 PA 1 ALN 1 PTA (j)`, `AR 456 PA 1 ALN 1 PTA (k)`, `AR 456 PA 1 ALN 1 PTA (f)`, `AR 456 PA 1 ALN 1 PTA (g)` · *amended by* `32019R0876`, `32019R2033`
 
-Point (g) ends with a semicolon instead of a full stop, and point (j) likewise now ends with a semicolon rather than a full stop, aligning their punctuation with the rest of the list. [Art. 456, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_456) [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_456)
+Points (f) and (g), which previously empowered delegated acts adjusting the investment firm categories in Article 95(1) and Article 96(1) and clarifying the requirement in Article 97, have been removed. [Art. 456, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_456) [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_456)
 
-A new point (k) is added, empowering the Commission to adopt delegated acts amending the disclosure requirements laid down in Titles II and III of Part Eight to take account of developments or amendments of the international standards on disclosure. [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_456)
+A new point (k) has been added, empowering delegated acts amending the disclosure requirements laid down in Titles II and III of Part Eight to take account of developments or amendments of the international standards on disclosure. [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_456)
+
+Point (j), concerning amendment of the leverage ratio capital and exposure measures, is retained with the same wording, now followed directly by the new point (k). [Art. 456, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_456) [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_456)
 
 *before* (`02013R0575-20201228`)
 
@@ -20572,10 +20655,9 @@ A new point (k) is added, empowering the Commission to adopt delegated acts amen
 > (c) amendment of the list of exposure classes in Articles 112 and 147 in order to take account of developments on financial markets;
 > (d) the amount specified in point (c) of Article 123, Article 147(5)(a), Article 153(4) and Article 162(4), to take into account the effects of inflation;
 > (e) the list and classification of the off-balance sheet items in Annexes I and II, in order to take account of developments on financial markets;
-> (f) adjustment of the categories of investment firms in Article 95(1) and Article 96(1) to take account of developments on financial markets;
-> (g) clarification of the requirement laid down in Article 97 to ensure uniform application of this Regulation;
 > (h) amendment of the own funds requirements as set out in Articles 301 to 311 of this Regulation and Articles 50a to 50d of Regulation (EU) No 648/2012 to take account of developments or amendments of the international standards for exposures to a central counterparty;
-> (i) clarification of the […truncated by emendrix: 1290 characters omitted…]
+> (i) clarification of the terms referred to in the exemptions provided for in Article 400;
+> (j) amendment of the capital measure and the total exposure measure of the leverage ratio referred to in Article 429(2) in order to correct any shortcomings discovered on the basis of the […truncated by emendrix: 1037 characters omitted…]
 
 **MODIFIED · Art. 457 — Technical adjustments and corrections** · applies from: unchanged
 
@@ -20619,9 +20701,9 @@ The closing phrase was also changed from referring to Union legislation to refer
 
 *within* `AR 493 PA 3 ALN 1 PTA (c)` · *amended by* `32019R0876`, `32019R2033`
 
-Point (c) of paragraph 3 now adds 'qualifying holdings' to the list of an institution's own subsidiaries covered by the exemption, alongside participations or other kinds of holdings. [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_493)
+Point (c) of Article 493(3) now also includes an institution's own subsidiaries' qualifying holdings among the exposures covered by the parent-subsidiary exemption, alongside the previously listed participations and other kinds of holdings. [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_493)
 
-The point also changes punctuation, replacing the period before the sentence on exposures that do not meet those criteria with a semicolon, without altering the wording of that sentence. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_493)
+The sentence stating that exposures not meeting those criteria are treated as exposures to a third party is now joined to the preceding text with a semicolon rather than being set off as a separate sentence, with no other wording change in that part. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_493)
 
 *before* (`02013R0575-20201228`)
 
@@ -20629,9 +20711,9 @@ The point also changes punctuation, replacing the period before the sentence on 
 > Transitional provisions for large exposures
 > 1. Until 26 June 2021, the provisions on large exposures as laid down in Articles 387 to 403 of this Regulation shall not apply to investment firms, the main business of which consists exclusively of the provision of investment services or activities in relation to the financial instruments set out in points (5), (6), (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU and to which Directive 2004/39/EC of the European Parliament and of the Council
 > Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments amending Council Directives 85/611/EEC and 93/6/EEC and Directive 2000/12/EC of the European Parliament and of the Council and repealing Council Directive 93/22/EEC (OJ L 145, 30.4.2004, p. 1). did not apply on 31 December 2006.
-> 2. By 31 December 2015, the Commission shall, on the basis of public consultations and in the light of discussions with the competent authorities, report to the European Parliament and the Council on:
-> (a) an appropriate regime for the prudential supervision of investment firms whose main business consists exclusively of the provision of investment services or activities in relation to the commodity derivatives or derivatives contracts set out in points 5, 6, 7, 9 and 10 of Section C of Annex I to Directive 2004/39/EC;
-> (b) the desirability of amending Directive 2004/39/EC to create a further category of investment fi […truncated by emendrix: 7111 characters omitted…]
+> 3. By way of derogation from Article 400(2) and (3), Member States may, for a transitional period until the entry into force of any legal act following the review in accordance with Article 507, but not after 31 December 2028, fully or partially exempt the following exposures from the application of Article 395(1):
+> (a) covered bonds falling within Article 129(1), (3) and (6);
+> (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those region […truncated by emendrix: 6145 characters omitted…]
 
 *after* (`02013R0575-20210629`)
 
@@ -20639,9 +20721,9 @@ The point also changes punctuation, replacing the period before the sentence on 
 > Transitional provisions for large exposures
 > 1. Until 26 June 2021, the provisions on large exposures as laid down in Articles 387 to 403 of this Regulation shall not apply to investment firms, the main business of which consists exclusively of the provision of investment services or activities in relation to the financial instruments set out in points (5), (6), (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU and to which Directive 2004/39/EC of the European Parliament and of the Council
 > Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments amending Council Directives 85/611/EEC and 93/6/EEC and Directive 2000/12/EC of the European Parliament and of the Council and repealing Council Directive 93/22/EEC (OJ L 145, 30.4.2004, p. 1). did not apply on 31 December 2006.
-> 2. By 31 December 2015, the Commission shall, on the basis of public consultations and in the light of discussions with the competent authorities, report to the European Parliament and the Council on:
-> (a) an appropriate regime for the prudential supervision of investment firms whose main business consists exclusively of the provision of investment services or activities in relation to the commodity derivatives or derivatives contracts set out in points 5, 6, 7, 9 and 10 of Section C of Annex I to Directive 2004/39/EC;
-> (b) the desirability of amending Directive 2004/39/EC to create a further category of investment fi […truncated by emendrix: 7135 characters omitted…]
+> 3. By way of derogation from Article 400(2) and (3), Member States may, for a transitional period until the entry into force of any legal act following the review in accordance with Article 507, but not after 31 December 2028, fully or partially exempt the following exposures from the application of Article 395(1):
+> (a) covered bonds falling within Article 129(1), (3) and (6);
+> (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those region […truncated by emendrix: 6169 characters omitted…]
 
 **INSERTED · Art. 494c — Grandfathering of senior securitisation positions** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -20667,15 +20749,30 @@ A new Article 494c is added, allowing an originator institution to calculate ris
 
 *No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
-**MODIFIED · Art. 499** · applies from: unknown
+**MODIFIED · Art. 499 — Leverage** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*amended by* `32019R0876`
+*within* `AR 499 PA 3` · *dates* -2017-12-31 · *amended by* `32019R0876`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Paragraph 3, which allowed competent authorities to permit institutions to calculate the end-of-quarter leverage ratio during the period from 1 January 2014 to 31 December 2017 where data quality concerns existed, has been removed entirely. [Art. 499, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_499) [Art. 499, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_499)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20201228`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 499
+> Leverage
+> 1. By way of derogation from Articles 429 and 430, during the period between 1 January 2014 and 31 December 2021, institutions shall calculate and report the leverage ratio by using both of the following as the capital measure:
+> (a) Tier 1 capital;
+> (b) Tier 1 capital, subject to the derogations laid down in Chapters 1 and 2 of this Title.
+> 2. By way of derogation from Article 451(1), institutions may choose whether to disclose the information on the leverage ratio based on either just one or both of the definitions of the capital measure specified in points (a) and (b) of paragraph 1 of this Article. Where institutions change their decision on which leverage ratio to disclose, the first disclosure that occurs after such change shall contain a reconciliation of the information on all leverage ratios disclosed up to the moment of the change.
+> 3. By way of derogation from Article 429(2), during the period from 1 January 2014 to 31 December 2017, competent authorities may permit institutions to calculate the end-of-quarter leverage ratio where they consider that institutions may not have data of sufficiently good quality to calculate a leverage ratio that is an arithmetic mean of the monthly leverage ratios over a quarter.
+
+*after* (`02013R0575-20210629`)
+
+> Article 499
+> Leverage
+> 1. By way of derogation from Articles 429 and 430, during the period between 1 January 2014 and 31 December 2021, institutions shall calculate and report the leverage ratio by using both of the following as the capital measure:
+> (a) Tier 1 capital;
+> (b) Tier 1 capital, subject to the derogations laid down in Chapters 1 and 2 of this Title.
+> 2. By way of derogation from Article 451(1), institutions may choose whether to disclose the information on the leverage ratio based on either just one or both of the definitions of the capital measure specified in points (a) and (b) of paragraph 1 of this Article. Where institutions change their decision on which leverage ratio to disclose, the first disclosure that occurs after such change shall contain a reconciliation of the information on all leverage ratios disclosed up to the moment of the change.
 
 **MODIFIED · Art. 501** · applies from: unknown
 
@@ -20754,15 +20851,25 @@ It also requires the Commission, by 10 April 2023 and based on that EBA report, 
 > 1. EBA shall monitor the application of Article 269a and shall evaluate the regulatory capital treatment of NPE securitisations having regard to the state of the market for NPEs in general and the state of NPE securitisation market in particular, and submit a report on its findings to the Commission by 10 October 2022.
 > 2. By 10 April 2023, the Commission shall, on the basis of the report referred to in paragraph 1 of this Article, submit a report to the European Parliament and to the Council on the application of Article 269a. The Commission’s report shall, where appropriate, be accompanied by a legislative proposal.
 
-**MODIFIED · Art. 508** · applies from: unknown
+**MODIFIED · Art. 508 — Level of application** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*amended by* `32019R2033`
+*within* `AR 508 PA 2`, `AR 508 PA 3` · *dates* -2015-12-31 · *amended by* `32019R2033`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Paragraphs 2 and 3 of Article 508, which concerned Commission reporting on the liquidity coverage requirement for investment firms and on a prudential supervision regime for investment firms, have been removed, leaving only paragraph 1 in place. [Art. 508, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_508) [Art. 508, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_508)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20201228`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 508
+> Level of application
+> 1. By 31 December 2014, the Commission shall review, and report on, the application of Part One, Title II, and Article 113(6) and (7) and shall submit that report to the European Parliament and the Council, together with a legislative proposal, if appropriate.
+> 2. By 31 December 2015, the Commission shall report on whether and how the liquidity coverage requirement laid down in Part Six should apply to investment firms and shall, after consulting EBA, submit that report to the European Parliament and to the Council, together with a legislative proposal, if appropriate.
+> 3. By 31 December 2015, the Commission shall, after consulting EBA and ESMA and in the light of discussions with the competent authorities, report to the European Parliament and to the Council on an appropriate regime for the prudential supervision of investment firms and of firms referred to in points (2)(b) and (c) of Article 4(1). Where appropriate the report shall be followed by a legislative proposal.
+
+*after* (`02013R0575-20210629`)
+
+> Article 508
+> Level of application
+> 1. By 31 December 2014, the Commission shall review, and report on, the application of Part One, Title II, and Article 113(6) and (7) and shall submit that report to the European Parliament and the Council, together with a legislative proposal, if appropriate.
 
 **MODIFIED · Art. 514 — Method for the calculation of the exposure value of derivative transactions** · applies from: unchanged
 
@@ -20787,11 +20894,11 @@ Paragraph 1, which requires EBA to report to the Commission by 28 June 2023, rem
 
 **MODIFIED · Art. 519a — Reporting and review** · applies from: unchanged
 
-*within* `AR 519a ALN 1 PTA (d)`, `AR 519a ALN 1 PTA (e)` · *amended by* `32021R0558`
+*within* `AR 519a ALN 1 PTA (c)`, `AR 519a ALN 1 PTA (d)`, `AR 519a ALN 1 PTA (e)` · *amended by* `32021R0558`
 
-Point (d) now ends with a semicolon and the word 'and' instead of a full stop, connecting it to a newly added point (e). [Art. 519a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_519a)
+Point (c) no longer ends with "and" after the mention of a possible maximum exposure limit for securitisations, since that connector is moved to the end of point (d) instead. [Art. 519a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_519a) [Art. 519a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_519a)
 
-The new point (e) adds an item to the assessment list concerning how environmental sustainability criteria could be integrated into the securitisation framework, including for exposures to NPE securitisations. [Art. 519a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_519a)
+A new point (e) is added requiring the report to assess how environmental sustainability criteria could be integrated into the securitisation framework, including for exposures to NPE securitisations. [Art. 519a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_519a)
 
 *before* (`02013R0575-20201228`)
 
@@ -20811,11 +20918,11 @@ The new point (e) adds an item to the assessment list concerning how environment
 > By 1 January 2022, the Commission shall report to the European Parliament and the Council on the application of the provisions in Chapter 5 of Title II of Part Three in the light of developments in securitisation markets, including from a macroprudential and economic perspective. That report shall, if appropriate, be accompanied by a legislative proposal and shall, in particular, assess the following points:
 > (a) the impact of the hierarchy of methods set out in Article 254 and of the calculation of the risk-weighted exposure amounts of securitisation positions set out in Articles 258 to 266 on issuance and investment activity by institutions in securitisation markets in the Union;
 > (b) the effects on the financial stability of the Union and Member States, with a particular focus on potential immovable property market speculation and increased interconnection between financial institutions;
-> (c) what measures would be warranted to reduce and counter any negative effects of securitisation on financial stability while preserving its positive effect on financing, including the possible introduction of a maximum limit on exposure to securitisations; and
+> (c) what measures would be warranted to reduce and counter any negative effects of securitisation on financial stability while preserving its positive effect on financing, including the possible introduction of a maximum limit on exposure to securitisations;
 > (d) the effects on the ability of financial institutions to provide a sustainable and stable funding channel to the real economy, with particular attention to SMEs; and
-> (e) how environmental sustainability criteria could be integrated into the securitisation framework, including for exposures to NPE […truncated by emendrix: 178 characters omitted…]
+> (e) how environmental sustainability criteria could be integrated into the securitisation framework, including for exposures to NPE secu […truncated by emendrix: 174 characters omitted…]
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — Classification of off-balance sheet items** · applies from: unchanged
 
 *within* `AN I PO 1 PTA (d)` · *amended by* `32019R2033`
 
@@ -20877,7 +20984,7 @@ In point 1(d), the phrase referring to bills not bearing the name of another ins
 > (i) documentary credits in which underlying shipment acts as collateral and other self-liquidating transactions;
 > (ii) warran […truncated by emendrix: 1579 characters omitted…]
 
-**MODIFIED · Annex II — ANNEX II** · applies from: unchanged
+**MODIFIED · Annex II — Types of derivatives** · applies from: unchanged
 
 *within* `AN II PO 1 PTA (e)`, `AN II PO 2 PTA (d)`, `AN II PO 3` · *amended by* `32019R0876`
 
@@ -20925,7 +21032,7 @@ Point 3 now refers to points (4) to (7), (9), (10) and (11) of Section C of Anne
 > (f) contracts of a nature similar to (a) to (e) concerning gold.
 > 3. Contracts of a nature similar to those in points 1(a) to (e) and 2(a) to (d) of this Annex concerning other reference items or indices. This includes as a minimum all instruments specified in points (4) to (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU not otherwise included in point 1 or 2 of this Annex.
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — Items subject to supplementary reporting of liquid assets** · applies from: unchanged
 
 *within* `AN III PO 3 PTA (b)`, `AN III PO 5 PTA (b)`, `AN III PO 6 PTA (a)`, `AN III PO 7`, `AN III PO 11` · *amended by* `32019R2033`
 
