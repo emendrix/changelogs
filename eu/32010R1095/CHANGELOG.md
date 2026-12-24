@@ -324,7 +324,7 @@ The prior text only allowed the Board of Supervisors to decide to admit observer
 
 - **Act** `eu:32010R1095` · **In force** 2024-12-24 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **2 disputed**
-- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 91 unchanged
+- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 89 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1095-20220812` · `v2` = `02010R1095-20241230`
 
@@ -363,9 +363,9 @@ The description of persons to whom those acts apply, alongside firms providing i
 
 *within* `AR 9 PA 1 ALN 1 PTA (e)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-In point (e) of Article 9(1)(1), the trailing word "and" that followed the semicolon has been removed, leaving the list punctuation adjusted with no wording change to the substance of the point. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20220812#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20241230#art_9)
+The only visible change is punctuation: point (e) now ends with a semicolon instead of a semicolon followed by "and". [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20220812#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20241230#art_9)
 
 *before* (`02010R1095-20220812`)
 
@@ -376,12 +376,12 @@ In point (e) of Article 9(1)(1), the trailing word "and" that followed the semic
 > (aa) undertaking in-depth thematic reviews of market conduct, building a common understanding of markets practices in order to identify potential problems and analyse their impact;
 > (ab) developing retail risk indicators for the timely identification of potential causes of consumer and investor harm;
 > (b) reviewing and coordinating financial literacy and education initiatives by the competent authorities;
-> (c) developing training standards for the industry; and
+> (c) developing training standards for the industry;
 > (d) contributing to the development of common disclosure rules;
 > (e) contributing to a level playing field in the internal market where consumers and other users of financial services have fair access to financial services and products; and
 > (f) coordinating mystery shopping activities of competent authorities, if applicable.
 > 2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the safety and soundness of markets, and convergence and effectiveness of regulatory and supervisory practices.
-> 3. The Authority may also iss […truncated by emendrix: 2762 characters omitted…]
+> 3. The Authority may also issue w […truncated by emendrix: 2758 characters omitted…]
 
 *after* (`02010R1095-20241230`)
 
@@ -392,20 +392,20 @@ In point (e) of Article 9(1)(1), the trailing word "and" that followed the semic
 > (aa) undertaking in-depth thematic reviews of market conduct, building a common understanding of markets practices in order to identify potential problems and analyse their impact;
 > (ab) developing retail risk indicators for the timely identification of potential causes of consumer and investor harm;
 > (b) reviewing and coordinating financial literacy and education initiatives by the competent authorities;
-> (c) developing training standards for the industry; and
+> (c) developing training standards for the industry;
 > (d) contributing to the development of common disclosure rules;
 > (e) contributing to a level playing field in the internal market where consumers and other users of financial services have fair access to financial services and products;
 > (f) coordinating mystery shopping activities of competent authorities, if applicable.
 > 2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the safety and soundness of markets, and convergence and effectiveness of regulatory and supervisory practices.
-> 3. The Authority may also issue w […truncated by emendrix: 2758 characters omitted…]
+> 3. The Authority may also issue warni […truncated by emendrix: 2754 characters omitted…]
 
 **MODIFIED · Art. 29 — Common supervisory culture** · applies from: unchanged
 
 *within* `AR 29 PA 1 ALN 1 PTA (e)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The only textual difference is the removal of the trailing word "and" at the end of point (e), which in the earlier version connected it to point (f). [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20220812#art_29) [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20241230#art_29)
+The only visible difference is that point (e) no longer ends with the word "and" after listing the training programme and secondment activities. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20220812#art_29) [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20241230#art_29)
 
 *before* (`02010R1095-20220812`)
 
@@ -417,8 +417,8 @@ The only textual difference is the removal of the trailing word "and" at the end
 > (ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;
 > (b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;
 > (c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);
-> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and
-> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encou […truncated by emendrix: 1575 characters omitted…]
+> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
+> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouragi […truncated by emendrix: 1571 characters omitted…]
 
 *after* (`02010R1095-20241230`)
 
@@ -430,8 +430,8 @@ The only textual difference is the removal of the trailing word "and" at the end
 > (ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;
 > (b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;
 > (c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);
-> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and
-> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encou […truncated by emendrix: 1571 characters omitted…]
+> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
+> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouragi […truncated by emendrix: 1567 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02010R1095-20241230 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02010R1095-20220812 -->
