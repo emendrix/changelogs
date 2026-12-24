@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32008R0765` → `02008R0765-20210716`
 
 - **Act** `eu:32008R0765` · **In force** 2021-07-16 · **Detected** 2026-09-04
-- **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **18 disputed**
+- **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 15 deleted · 0 renumbered · 0 deferred · 28 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32008R0765` · `v2` = `02008R0765-20210716`
@@ -25,8 +25,6 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 **MODIFIED · Art. 1 — Subject matter and scope** · applies from: unchanged
 
 *within* `AR 1 PA 2`, `AR 1 PA 3` · *amended by* `32019R1020`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The paragraph stating that the Regulation provides a framework for the market surveillance of products to ensure a high level of protection of public interests has been removed. [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_1) [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R0765-20210716#art_1)
 
@@ -51,8 +49,6 @@ The paragraph stating that the Regulation provides a framework for controls on p
 **MODIFIED · Art. 2 — Definitions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 2 ALN 1 PO 1`, `AR 2 ALN 1 PO 2`, `AR 2 ALN 1 PO 14`, `AR 2 ALN 1 PO 15`, `AR 2 ALN 1 PO 17`, `AR 2 ALN 1 PO 18`, `AR 2 ALN 1 PO 19` · *dates* -1992-10-12 · *amended by* `32019R1020`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The definitions for points 1, 2, 14, 15, 17, 18 and 19 — covering making available on the market, placing on the market, recall, withdrawal, market surveillance, market surveillance authority, and release for free circulation — no longer appear in the article. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R0765-20210716#art_2)
 
@@ -89,7 +85,7 @@ The remaining definitions, numbered 3 through 13, 16, 20 and 21, are retained wi
 
 **DELETED · Art. 15 — Scope** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 15, which had set out the scope of Articles 16 to 26 and defined the term 'product' for their purposes, along with rules on border controls under Articles 27 to 29, no longer appears in the text. [Art. 15, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_15)
 
@@ -105,7 +101,7 @@ Article 15, which had set out the scope of Articles 16 to 26 and defined the ter
 
 **DELETED · Art. 16 — General requirements** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 16, which set out general requirements for Member States to organise and carry out market surveillance, including ensuring withdrawal, prohibition or restriction of non-conforming products and informing the public, Commission and other Member States, as well as provisions on national surveillance infrastructure and coverage of self-manufactured products, no longer appears in the later text. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_16)
 
@@ -120,7 +116,7 @@ Article 16, which set out general requirements for Member States to organise and
 
 **DELETED · Art. 17 — Information obligations** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 The provision requiring Member States to inform the Commission of their market surveillance authorities and areas of competence, and to make the public aware of those authorities and how to contact them, no longer appears in the text. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_17)
 
@@ -133,7 +129,7 @@ The provision requiring Member States to inform the Commission of their market s
 
 **DELETED · Art. 18 — Obligations of the Member States as regards organisation** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 18, which set out obligations for Member States regarding communication and coordination between market surveillance authorities, procedures for following up complaints and monitoring accidents, resourcing of authorities, proportionality in exercising powers, and the establishment, publication and periodic review of market surveillance programmes, no longer appears in the later version of the text. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_18)
 
@@ -153,7 +149,7 @@ Article 18, which set out obligations for Member States regarding communication 
 
 **DELETED · Art. 19 — Market surveillance measures** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 The provision setting out market surveillance measures, including authorities' powers to carry out checks, require documentation, enter premises, destroy non-compliant products, alert users to hazards, cooperate with economic operators, notify authorities in other Member States, and observe confidentiality, no longer appears in the later version of the text. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_19)
 
@@ -170,7 +166,7 @@ The provision setting out market surveillance measures, including authorities' p
 
 **DELETED · Art. 20 — Products presenting a serious risk** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 The provision defining serious-risk products, including the obligation to ensure recall, withdrawal or prohibition of such products and the criteria for assessing whether a product presents a serious risk, no longer appears in the later version of the text. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_20)
 
@@ -183,7 +179,7 @@ The provision defining serious-risk products, including the obligation to ensure
 
 **DELETED · Art. 21 — Restrictive measures** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 21, which set out requirements that restrictive measures be proportionate, give exact grounds, be communicated to the economic operator with information on remedies and time limits, allow the operator an opportunity to be heard, and be withdrawn or amended once effective action is demonstrated, no longer appears in the text. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_21)
 
@@ -198,7 +194,7 @@ Article 21, which set out requirements that restrictive measures be proportionat
 
 **DELETED · Art. 22 — Exchange of information — Community Rapid Information System** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 22, which set out obligations for Member States to notify the Commission of national measures and voluntary measures concerning products presenting a serious risk, and to use the market surveillance and information exchange system referred to in Directive 2001/95/EC, no longer appears in the later version. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_22)
 
@@ -213,7 +209,7 @@ Article 22, which set out obligations for Member States to notify the Commission
 
 **DELETED · Art. 23 — General information support system** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 23, which set out the Commission's obligation to develop and maintain a general information archiving and exchange system on market surveillance activities, non-compliance, and related risk data, along with Member States' obligation to supply supplementary risk information and confidentiality safeguards, no longer appears in the later version of the text. [Art. 23, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_23)
 
@@ -227,7 +223,7 @@ Article 23, which set out the Commission's obligation to develop and maintain a 
 
 **DELETED · Art. 24 — Principles of cooperation between the Member States and the Commission** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 The provision setting out principles of cooperation between Member States and the Commission on market surveillance, including information exchange, mutual assistance, data collection by the Commission, and handling of economic operator information, no longer appears in the later version of the text. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_24)
 
@@ -242,7 +238,7 @@ The provision setting out principles of cooperation between Member States and th
 
 **DELETED · Art. 25 — Sharing of resources** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 25, which set out provisions on sharing of resources among Member State competent authorities and the Commission, including coordination of market surveillance initiatives, training programmes, and exchange of experience and best practice, no longer appears in the text. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_25)
 
@@ -258,7 +254,7 @@ Article 25, which set out provisions on sharing of resources among Member State 
 
 **DELETED · Art. 26 — Cooperation with the competent authorities of third countries** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 The provision setting out cooperation between market surveillance authorities and the competent authorities of third countries, including the Commission's role in developing programmes for that purpose, no longer appears in the text. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_26)
 
@@ -274,7 +270,7 @@ The related provision describing the form such cooperation would take and Member
 
 **DELETED · Art. 27 — Controls of products entering the Community market** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 The provision setting out powers, cooperation duties, and suspension rules for authorities controlling products entering the Community market has been removed entirely, with no replacement text in its place. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_27)
 
@@ -292,7 +288,7 @@ The provision setting out powers, cooperation duties, and suspension rules for a
 
 **DELETED · Art. 28 — Release of products** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 28, which set out the conditions under which a product whose release had been suspended at the external border would be released, no longer appears in the later version of the text. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_28)
 
@@ -305,7 +301,7 @@ Article 28, which set out the conditions under which a product whose release had
 
 **DELETED · Art. 29 — National measures** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R1020`
 
 Article 29, which set out procedures for market surveillance authorities to prohibit the placing on the market of products found to present a serious risk or to be non-compliant, to instruct border control authorities on endorsements for accompanying documents, and to allow destruction of dangerous products, has been removed in its entirety. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_29)
 
@@ -323,8 +319,6 @@ Article 29, which set out procedures for market surveillance authorities to proh
 **MODIFIED · Art. 32 — Activities eligible for Community financing** · applies from: unchanged
 
 *within* `AR 32 PA 1 ALN 1 PTA (c)`, `AR 32 PA 1 ALN 1 PTA (f)`, `AR 32 PA 1 ALN 1 PTA (g)`, `AR 32 PA 1 ALN 1 PTA (d)`, `AR 32 PA 1 ALN 1 PTA (e)` · *amended by* `32019R1020`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Point (c) no longer refers to market surveillance, mentioning only conformity assessment alongside accreditation and notification to the Commission of conformity assessment bodies. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0765#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R0765-20210716#art_32)
 
