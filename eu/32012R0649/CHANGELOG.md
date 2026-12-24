@@ -430,13 +430,13 @@ Part 3 additionally gained a new entry for bis(pentabromophenyl) ether (decabrom
 
 *within* `AN I` · *amended by* `32022R0643`
 
-Table entries: 65 added, 342 amended, 40 removed: "1,1,1,2-Tetrachloroethane", "1,1,1-Trichloroethane", "1,1,2,2-Tetrachloroethane", "1,1,2-Trichloroethane", "1,2-Dibromoethane (Ethylene dibromide)", "1,2-Dichloroethane (ethylene dichloride)", "1,3-Dichloropropene", "1,3-Dichloropropene (cis) ((Z)-1,3-dichloropropene)", "2,4,5-T and its salts and esters", "2,4-Dinitrotoluene (2,4-DNT)" and 437 more
+Table entries: 66 added, 341 amended, 28 removed: "1,1,1,2-Tetrachloroethane", "1,1,1-Trichloroethane", "1,1,2,2-Tetrachloroethane", "1,1,2-Trichloroethane", "1,2-Dibromoethane (Ethylene dibromide)", "1,2-Dichloroethane (ethylene dichloride)", "1,3-Dichloropropene", "1,3-Dichloropropene (cis) ((Z)-1,3-dichloropropene)", "2,4,5-T and its salts and esters", "2,4-Dinitrotoluene (2,4-DNT)" and 425 more
 
-The updated Annex I list adds numerous newly listed chemicals in Parts 1, 2 and 3, including entries such as 2,4-Dinitrotoluene, 4,4'-Diaminodiphenylmethane, Beta-cyfluthrin, Bis(pentabromophenyl) ether, Bromoxynil, Chlorpyrifos, Chlorpyrifos-methyl, Empenthrin, Epoxiconazole, Fenamiphos, Mancozeb, Mecoprop, Mercury, Methiocarb, Perfluorooctanoic acid (PFOA) and its salts, Thiacloprid, Thiophanate-methyl and Benalaxyl. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20220701#anx_I)
+The chemical list in Part 1, Part 2 and Part 3 has been substantially revised, with numerous entries updated to new or additional CN/HS codes, added EC numbers, and several chemicals added (such as Chlorpyrifos, Chlorpyrifos-methyl, Thiacloprid, Mancozeb, Mercury, Perfluorooctanoic acid, and Bis(pentabromophenyl) ether) alongside wording and cross-reference adjustments in the introductory notes. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20220701#anx_I)
 
-Many existing entries have revised CAS, EC (formerly Einecs) and CN or HS code values, and several substance names and cross-references have been reworded, such as the description of the conditions in Article 8(6) and the naming of 1,3-Dichloropropene (cis). [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20220701#anx_I)
+Several substance names and nomenclature details were also altered, for instance 1,2-Dibromoethane and 1,2-Dichloroethane now carry different CN codes, and the cross-reference to Article 8(6) has been reformatted without changing its substance. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20220701#anx_I)
 
-Some substances present in the earlier list, such as several PCB, octabromodiphenyl ether and pentabromodiphenyl ether entries and asbestos sub-entries, are restructured with different code groupings and headings in the later list. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20220701#anx_I)
+The Part 3 table also shows revised HS codes throughout, including new ex-prefixed codes for substances like Aldrin, Chlordane, DDT and the tributyltin compounds group. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20220701#anx_I)
 
 *before* (`02012R0649-20200901`)
 
@@ -451,8 +451,7 @@ Some substances present in the earlier list, such as several PCB, octabromodiphe
 > Sub-category: p(1) — pesticide in the group of plant protection products, p(2) — other pesticide including biocides. i(1) — industrial chemical for professional use and i(2) — industrial chemical for public use.
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
-> This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 31009 characters omitted…]
+> Except motor fuels subject to Directive 98/70/EC of the European Parliament and of the Council of 13 October 1998 relating to the quality of petrol and diesel fuels […truncated by emendrix: 29863 characters omitted…]
 
 *after* (`02012R0649-20220701`)
 
@@ -470,7 +469,7 @@ Some substances present in the earlier list, such as several PCB, octabromodiphe
 > This entry does not affect the existing entry for 1,3-Dichloropropene (cis) (CAS No 10061-01-5).
 > Except motor fuels subject to Directive […truncated by emendrix: 33396 characters omitted…]
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+**MODIFIED · Annex V — Chemicals and articles subject to export ban** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN V` · *dates* +2000-09-18 +2007-10-03 +2009-11-30 +2011-06-08 +2019-06-20 · *amended by* `32022R0643`
 
