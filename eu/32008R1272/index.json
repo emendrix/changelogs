@@ -68,7 +68,8 @@
         "AR 54",
         "AR 54a",
         "AR 61"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20260701",
@@ -127,7 +128,8 @@
         "AR 54",
         "AR 54a",
         "AR 61"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20260501",
@@ -172,7 +174,8 @@
       "metadata_only_units": [
         "AN IV"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20250901",
@@ -215,7 +218,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20250201",
@@ -258,7 +262,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20241210",
@@ -304,7 +309,8 @@
       "instruction_only_units": [
         "AR 34a",
         "AR 34b"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20231201",
@@ -347,7 +353,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20230731",
@@ -390,7 +397,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20230420",
@@ -437,7 +445,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20221217",
@@ -480,7 +489,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20220301",
@@ -523,7 +533,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20211001",
@@ -563,7 +574,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20210510",
@@ -606,7 +618,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20201114",
@@ -637,7 +650,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20201028",
@@ -674,7 +688,8 @@
       "metadata_only_units": [
         "AN I"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20201017",
@@ -717,7 +732,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20200501",
@@ -760,7 +776,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20200101",
@@ -799,7 +816,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20191201",
@@ -834,7 +852,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20190726",
@@ -873,7 +892,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20181201",
@@ -920,7 +940,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20180301",
@@ -969,7 +990,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20170601",
@@ -1020,7 +1042,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20170101",
@@ -1030,9 +1053,9 @@
         "2016-07-04"
       ],
       "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "schema_version": "1.4",
       "path": "eu/32008R1272/changes/02008R1272-20170101.json",
-      "sha256": "f22c4edb065e6de5b4e152bdbf47d905e4382c03ac6c96bbbce47854e8eee9b3",
+      "sha256": "ea77088b6bdab6cb4e31778a63ebcfb1234b5ed6c369533cd567bba23a833c85",
       "diff_only": false,
       "counts": {
         "touched": 8,
@@ -1059,6 +1082,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
@@ -1068,7 +1095,8 @@
         "AN V",
         "AN VII"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20160401",
@@ -1109,7 +1137,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20160101",
@@ -1146,7 +1175,8 @@
       "metadata_only_units": [
         "AN VI"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20150601",
@@ -1186,7 +1216,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20150101",
@@ -1223,7 +1254,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20131201",
@@ -1285,7 +1317,8 @@
         "AN V",
         "AN VII"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20110419",
@@ -1336,7 +1369,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02008R1272-20101201",
@@ -1386,7 +1420,8 @@
       "instruction_only_units": [
         "AN II",
         "AN V"
-      ]
+      ],
+      "group_only_units": []
     }
   ],
   "provisions": {
