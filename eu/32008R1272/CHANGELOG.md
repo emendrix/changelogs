@@ -382,7 +382,7 @@ Part C section 1.4 and the standard formula tables in Part D now include a stand
 ### `02008R1272-20260501` → `02008R1272-20260701`
 
 - **Act** `eu:32008R1272` · **In force** 2026-07-01 · **Detected** 2026-09-04
-- **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **7 disputed**
+- **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **5 disputed**
 - **Diff** 3 inserted · 15 modified · 0 deleted · 0 renumbered · 0 deferred · 59 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20260501` · `v2` = `02008R1272-20260701`
@@ -679,8 +679,6 @@ Paragraph 1b sets out requirements for a data carrier linking to a digital label
 
 *amended by* `32024R2865`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article establishing that label elements for substances and mixtures under Article 17 must be provided in physical form, with an option to also provide them digitally. [Art. 34a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#art_34a)
 
 It further permits suppliers to provide the label elements set out in section 1.6 of Annex I in digital form only, subject to an obligation to supply those elements by alternative means on request or when the digital label is temporarily unavailable, and independently of a purchase and free of charge. [Art. 34a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#art_34a)
@@ -699,8 +697,6 @@ It also states that where information is provided through a digital label, the r
 **INSERTED · Art. 34b — Requirements for digital labelling** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2865`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This new article sets out general rules and technical requirements that a digital label must satisfy when a supplier affixes or prints a data carrier linking to it under Article 31(1b), covering matters such as grouping of label elements, searchability, minimum accessibility duration, free access, accessibility for vulnerable groups, click-limits, technology compatibility, and language choice. [Art. 34b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#art_34b)
 
