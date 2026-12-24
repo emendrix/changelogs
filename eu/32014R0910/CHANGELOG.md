@@ -107,7 +107,7 @@ All other wording in these paragraphs, including the references to Article 24(4b
 ### `32014R0910` → `02014R0910-20240520`
 
 - **Act** `eu:32014R0910` · **In force** 2024-05-20 · **Detected** 2026-08-12
-- **Touched** 79 provisions — 79 substantive · 0 date-only · 0 with no text · **39 disputed**
+- **Touched** 79 provisions — 79 substantive · 0 date-only · 0 with no text · **11 disputed**
 - **Diff** 36 inserted · 41 modified · 2 deleted · 0 renumbered · 0 deferred · 13 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32014R0910` · `v2` = `02014R0910-20240520`
@@ -231,8 +231,6 @@ The remaining text, formerly paragraph 2, now adds an exception for specific rul
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This entry adds a new Article 5a on European Digital Identity Wallets, which did not previously exist in the legislation. [Art. 5a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5a)
 
 The new article sets out obligations for Member States to provide such Wallets, describes how they may be provided, what functionalities and technical requirements they must meet, and rules on data protection, accessibility, revocation, voluntariness of use, and related implementing acts. [Art. 5a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5a)
@@ -255,8 +253,6 @@ It further requires the Commission to adopt implementing acts by 21 November 202
 **INSERTED · Art. 5b — European Digital Identity Wallet-Relying Parties** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is new, establishing registration, disclosure, and identification requirements for relying parties that intend to use European Digital Identity Wallets. [Art. 5b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5b)
 
@@ -282,8 +278,6 @@ It sets out obligations covering registration in the Member State of establishme
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out a certification framework for European Digital Identity Wallets, covering conformity assessment by designated bodies, cybersecurity certification schemes, national certification schemes, certification validity and renewal, personal data processing certification, Commission implementing acts, communication of assessment body details, and delegated acts on assessment criteria. [Art. 5c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5c)
 
 The text specifies that the Commission's implementing acts establishing reference standards and certification specifications are to be adopted by 21 November 2024. [Art. 5c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5c)
@@ -300,8 +294,6 @@ The text specifies that the Commission's implementing acts establishing referenc
 **INSERTED · Art. 5d — Publication of a list of certified European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 5d is a newly inserted provision setting out obligations for Member States to inform the Commission and the Cooperation Group about certified European Digital Identity Wallets, including cancellations, and specifying the categories of information to be provided. [Art. 5d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5d)
 
@@ -326,8 +318,6 @@ It further describes the Commission's role in establishing, publishing and maint
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 5e is a newly inserted provision setting out obligations for Member States when European Digital Identity Wallets, their validation mechanisms, or the underlying electronic identification scheme are breached or partly compromised, including suspension, withdrawal, notification, re-establishment and revocation of validity. [Art. 5e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5e)
 
 It also directs the Commission to publish corresponding amendments to the list referred to in Article 5d and to adopt implementing acts establishing reference standards and, where necessary, specifications and procedures for the measures described. [Art. 5e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5e)
@@ -345,8 +335,6 @@ It also directs the Commission to publish corresponding amendments to the list r
 **INSERTED · Art. 5f — Cross-border reliance on European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 5f is a newly added provision setting out obligations for public sector bodies, certain private relying parties, and providers of very large online platforms to accept European Digital Identity Wallets for authentication purposes, along with related Commission tasks on codes of conduct and assessment of wallet demand and usability. [Art. 5f, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5f)
 
@@ -563,8 +551,6 @@ Former paragraphs 5 and 6 on Member State cooperation and its components were re
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out that conformity of notified electronic identification schemes with the Regulation's cybersecurity requirements, including those tied to assurance levels under Article 8(2), is to be certified by conformity assessment bodies designated by Member States. [Art. 12a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12a)
 
 The new text specifies that such certification is carried out under a cybersecurity certification scheme under Regulation (EU) 2019/881, is valid for up to five years subject to biennial vulnerability assessments with cancellation if a vulnerability is not remedied within three months, allows Member States to request additional information, exempts certified schemes from the peer review process referred to in Article 12(5), and requires Member States to communicate the names and addresses of the relevant conformity assessment bodies to the Commission. [Art. 12a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12a)
@@ -582,8 +568,6 @@ The new text specifies that such certification is carried out under a cybersecur
 **INSERTED · Art. 12b — Access to hardware and software features** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12b is a newly added provision addressing access to hardware and software features, covering providers of European Digital Identity Wallets and issuers of notified electronic identification means that act as business users of gatekeeper core platform services under Regulation (EU) 2022/1925. [Art. 12b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_12b)
 
@@ -746,8 +730,6 @@ Article 18, which set out rules on mutual assistance between supervisory bodies,
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new article setting out obligations for non-qualified trust service providers, including maintaining policies to manage risks around registration, onboarding, procedural checks and management of trust services, and notifying supervisory bodies, affected individuals, the public where relevant, and other competent authorities of significant security breaches or disruptions within 24 hours of becoming aware of them. [Art. 19a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_19a)
 
 It also directs the Commission to adopt implementing acts establishing reference standards and, where needed, specifications and procedures for the risk-management requirement, with compliance presumed where those standards are met. [Art. 19a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_19a)
@@ -858,8 +840,6 @@ New paragraphs extend the revocation rules in paragraphs 3 and 4 to qualified el
 **INSERTED · Art. 24a — Recognition of qualified trust services** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 24a establishes cross-border recognition among Member States for a range of qualified trust services, including qualified electronic signatures, seals, signature and seal creation devices, validation and preservation services, time stamps, website authentication certificates, electronic registered delivery services, electronic attestation of attributes, electronic archiving services, and electronic ledgers. [Art. 24a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_24a)
 
@@ -1329,8 +1309,6 @@ This provision is newly added and states that Article 29a applies mutatis mutand
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 40a has been added, setting out requirements for validating advanced electronic seals based on qualified certificates. [Art. 40a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_40a)
 
 The new article states that Article 32a applies mutatis mutandis to this validation process. [Art. 40a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_40a)
@@ -1475,8 +1453,6 @@ A new Article 45a is added setting out cybersecurity precautionary measures for 
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 45b is added that addresses electronic attestation of attributes, stating that such attestations shall not be denied legal effect or admissibility as evidence solely because they are electronic or do not meet the requirements for qualified electronic attestations of attributes. [Art. 45b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45b)
 
 The new article further states that a qualified electronic attestation of attributes, and attestations issued by or on behalf of a public sector body responsible for an authentic source, shall have the same legal effect as lawfully issued paper attestations, and that an attestation issued by or on behalf of such a body in one Member State shall be recognised as such an attestation in all Member States. [Art. 45b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45b)
@@ -1493,8 +1469,6 @@ The new article further states that a qualified electronic attestation of attrib
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 45c is added, stating that where national law requires electronic identification using an electronic identification means and authentication to access a public sector body's online service, person identification data in an electronic attestation of attributes cannot substitute for that electronic identification and authentication unless a Member State specifically allows it. [Art. 45c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45c)
 
 The new provision further states that when a Member State does allow such use, qualified electronic attestations of attributes issued by other Member States must also be accepted. [Art. 45c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45c)
@@ -1508,8 +1482,6 @@ The new provision further states that when a Member State does allow such use, q
 **INSERTED · Art. 45d — Requirements for qualified electronic attestation of attributes** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted provision setting requirements for qualified electronic attestation of attributes, covering compliance with Annex V, the evaluation of that compliance, a bar on additional mandatory requirements, the effect of revocation on validity, and a Commission mandate to adopt implementing acts establishing reference standards, specifications and procedures. [Art. 45d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45d)
 
@@ -1531,8 +1503,6 @@ The text itself states that the Commission is to adopt those implementing acts b
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new article requiring Member States to ensure that, within 24 months of the entry into force of the implementing acts referred to in Articles 5a(23) and 5c(6), measures are taken so that qualified trust service providers of electronic attestations of attributes can verify at least the attributes listed in Annex VI against authentic sources in the public sector, at the request of the user, in accordance with Union or national law. [Art. 45e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45e)
 
 It also requires the Commission, by 21 November 2024, to adopt implementing acts establishing a list of reference standards and, where necessary, specifications and procedures for the attribute catalogue, attestation schemes, and verification procedures, consistent with the implementing acts on the European Digital Identity Wallet under Article 5a(23) and adopted under the examination procedure of Article 48(2). [Art. 45e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45e)
@@ -1547,8 +1517,6 @@ It also requires the Commission, by 21 November 2024, to adopt implementing acts
 **INSERTED · Art. 45f — Requirements for electronic attestation of attributes issued by or on behalf of a public sector body responsible for an authentic source** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 45f sets out requirements that an electronic attestation of attributes issued by or on behalf of a public sector body responsible for an authentic source must meet, including compliance with Annex VII and specific content in the supporting qualified certificate. [Art. 45f, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45f)
 
@@ -1571,8 +1539,6 @@ The new article also addresses the reliability of issuing public sector bodies, 
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 45g is a new provision requiring providers of electronic attestations of attributes to let European Digital Identity Wallet users request, obtain, store and manage such attestations regardless of the Member State providing the wallet. [Art. 45g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45g)
 
 It further states that providers of qualified electronic attestations of attributes are to provide an interface with European Digital Identity Wallets provided in accordance with Article 5a. [Art. 45g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45g)
@@ -1587,8 +1553,6 @@ It further states that providers of qualified electronic attestations of attribu
 **INSERTED · Art. 45h — Additional rules for the provision of electronic attestation of attributes services** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out rules for providers of qualified and non-qualified electronic attestation of attributes services, requiring that personal data tied to those services not be combined with personal data from other services offered by the provider or its commercial partners. [Art. 45h, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45h)
 
@@ -1606,8 +1570,6 @@ It further states that such personal data must be kept logically separate from o
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 45i has been added establishing that electronic data and documents preserved using an electronic archiving service cannot be denied legal effect or admissibility as evidence merely because they are electronic or because the service used is not a qualified one. [Art. 45i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45i)
 
 The new provision also states that data and documents preserved using a qualified electronic archiving service benefit from a presumption of integrity and of origin for the duration of the preservation period by the qualified trust service provider. [Art. 45i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45i)
@@ -1622,8 +1584,6 @@ The new provision also states that data and documents preserved using a qualifie
 **INSERTED · Art. 45j — Requirements for qualified electronic archiving services** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 45j is a new provision setting out requirements that qualified electronic archiving services must meet, covering who provides them, how durability, legibility, integrity and origin accuracy are maintained, safeguards against loss or alteration, and an automated report confirming the presumption of integrity of retrieved data. [Art. 45j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45j)
 
@@ -1645,8 +1605,6 @@ It also requires that report to be delivered reliably and efficiently and to bea
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article stating that an electronic ledger cannot be denied legal effect or use as evidence in legal proceedings merely because it is electronic or fails to meet qualified electronic ledger requirements. [Art. 45k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45k)
 
 It also states that data records held in a qualified electronic ledger benefit from a presumption of unique, accurate, sequential chronological ordering and of integrity. [Art. 45k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45k)
@@ -1661,8 +1619,6 @@ It also states that data records held in a qualified electronic ledger benefit f
 **INSERTED · Art. 45l — Requirements for qualified electronic ledgers** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a new article setting out requirements that qualified electronic ledgers must meet, including that they be created and managed by one or more qualified trust service providers, establish the origin of data records, ensure unique sequential chronological ordering of records, and make any subsequent change to recorded data immediately detectable. [Art. 45l, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_45l)
 
@@ -1683,8 +1639,6 @@ It also provides that compliance with those requirements is presumed where a led
 **INSERTED · Art. 46a — Supervision of the European Digital Identity Wallet Framework** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article establishing supervision of the European Digital Identity Wallet Framework, requiring Member States to designate one or more supervisory bodies with powers and resources to oversee wallet providers, and setting out those bodies' notification duties, tasks, cooperation obligations, powers to require remedies or suspension of wallet provision, and annual reporting to the Commission. [Art. 46a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_46a)
 
@@ -1707,8 +1661,6 @@ The text also directs the Commission to adopt implementing acts establishing for
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 46b is a wholly new provision setting out requirements for Member States to designate a supervisory body for trust services, defining its resourcing, notification to the Commission, role, tasks, optional trust infrastructure function, annual reporting duty, and a deadline for the Commission to adopt related guidelines and implementing acts. [Art. 46b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_46b)
 
 It did not exist in the earlier version of the text. [Art. 46b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_46b)
@@ -1728,8 +1680,6 @@ It did not exist in the earlier version of the text. [Art. 46b, v2](https://eur-
 
 *amended by* `32024R1183`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly added and requires each Member State to designate a single point of contact for trust services, European Digital Identity Wallets and notified electronic identification schemes. [Art. 46c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_46c)
 
 It sets out that this contact point liaises to facilitate cross-border cooperation among supervisory bodies and, where appropriate, with the Commission, ENISA and other national competent authorities, and requires publication and notification to the Commission of its name and address, with the Commission then publishing a list of all such contact points. [Art. 46c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_46c)
@@ -1746,8 +1696,6 @@ It sets out that this contact point liaises to facilitate cross-border cooperati
 **INSERTED · Art. 46d — Mutual assistance** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 46d is a newly added provision setting out mutual assistance arrangements among supervisory bodies designated under Articles 46a and 46b, including seeking assistance through the Cooperation Group, informing and consulting one another, requesting supervisory or enforcement measures, and carrying out joint investigations. [Art. 46d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_46d)
 
@@ -1768,8 +1716,6 @@ The provision also lists grounds on which a supervisory body may refuse a reques
 **INSERTED · Art. 46e — The European Digital Identity Cooperation Group** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted provision establishing the European Digital Identity Cooperation Group, setting out its composition, chairing arrangement, observer participation, and a list of tasks covering cooperation on digital identity wallets, electronic identification and trust services. [Art. 46e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_46e)
 
@@ -1819,8 +1765,6 @@ In the earlier version these same paragraphs referred only to Article 30(4). [Ar
 **INSERTED · Art. 48a — Reporting requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 48a is a new provision requiring Member States to collect statistics on the functioning of European Digital Identity Wallets and qualified trust services provided in their territory, covering items such as wallet holder numbers, accepting services, complaints and incidents, and security breaches. [Art. 48a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_48a)
 
