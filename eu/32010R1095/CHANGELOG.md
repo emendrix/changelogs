@@ -16,7 +16,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 - **Act** `eu:32010R1095` · **In force** 2025-11-10 · **Detected** 2026-08-13
 - **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 2 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 88 unchanged
+- **Diff** 2 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 86 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1095-20250701` · `v2` = `02010R1095-20251110`
 
@@ -55,11 +55,9 @@ Paragraphs 2 and 3, listed as differing, are unchanged in wording between the tw
 
 *within* `AR 29 PA 1 ALN 1 PTA (d)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (i)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (ii)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (iii)` · *amended by* `32025R2088`
 
-Point (d) of Article 29(1) now adds three specific categories of amendments that reviewing activity may propose, whereas before it only referred generally to proposing amendments where appropriate. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20251110#art_29)
+Point (d) of Article 29(1) now adds that proposed amendments to technical standards, guidelines and recommendations may include amendments to remove redundant or obsolete reporting and disclosure requirements while minimising costs and preserving data usability and quality, to ensure proportionate and consistent reporting and disclosure requirements, and to address regulatory gaps related to reporting and disclosure requirements. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20251110#art_29)
 
-These added categories cover removing redundant or obsolete reporting and disclosure requirements while minimising costs and preserving data usability and quality, ensuring proportionate and consistent reporting and disclosure requirements, and addressing regulatory gaps related to reporting and disclosure requirements. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20251110#art_29)
-
-The earlier version of point (d) contained no such subdivisions, ending simply with the phrase about proposing amendments where appropriate. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20250701#art_29)
+The earlier version of point (d) ended after referring to proposing amendments where appropriate, without these three new sub-points. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20250701#art_29)
 
 *before* (`02010R1095-20250701`)
 
@@ -71,8 +69,8 @@ The earlier version of point (d) contained no such subdivisions, ending simply w
 > (ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;
 > (b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;
 > (c) contributing to developing high-quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);
-> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and
-> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encou […truncated by emendrix: 1571 characters omitted…]
+> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
+> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouragi […truncated by emendrix: 1567 characters omitted…]
 
 *after* (`02010R1095-20251110`)
 
@@ -183,7 +181,7 @@ The new article further requires the ESAs, together with the same bodies, to pro
 
 *within* `AR 54 PA 2 ALN 1` · *amended by* `32025R2088`
 
-The list of matters on which the Joint Committee cooperates now includes an additional item covering reporting and disclosure requirements and the collection of information from financial market participants, added after the reference to advice by the Committee under Article 1(6). [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20251110#art_54)
+The list of matters on which the Joint Committee cooperates with the other two European Supervisory Authorities has had a new item added, covering reporting and disclosure requirements and the collection of information from financial market participants, while the preceding item on advice from the Committee established under Article 1(6) now ends with a comma rather than a full stop. [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20251110#art_54) [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20250701#art_54)
 
 *before* (`02010R1095-20250701`)
 
@@ -199,8 +197,8 @@ The list of matters on which the Joint Committee cooperates now includes an addi
 > information and best practice exchange with the ESRB and the other ESAs,
 > retail financial services and consumer and investor protection issues,
 > advice by the Committee established in accordance with Article 1(6).
-> 2a. The Joint Committee may assist the Commission in assessing the conditions and the technical specifications and procedures for ensuring secure and efficient inter-connection of the centralised automated mechanisms pursuant to the report referred in Article 32a(5) of Directive (EU) 2015/849 as well as in the effective interconnection of the national registers under that Directive.
-> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adeq […truncated by emendrix: 239 characters omitted…]
+> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resources to administrative, infrastructure and operational expenses.
+> 4. In the event that a financial market participant reaches across different sectors, the Joint Committee shall resolve disagreements in accordance with Article 56.
 
 *after* (`02010R1095-20251110`)
 
@@ -217,8 +215,8 @@ The list of matters on which the Joint Committee cooperates now includes an addi
 > retail financial services and consumer and investor protection issues,
 > advice by the Committee established in accordance with Article 1(6),
 > reporting and disclosure requirements and the collection of information from financial market participants.
-> 2a. The Joint Committee may assist the Commission in assessing the conditions and the technical specifications and procedures for ensuring secure and efficient inter-connection of the centralised automated mechanisms pursuant to the report referred in Article 32a(5) of Directive (EU) 2015/849 as well as in the effective interconnection of the national registers under that Directive.
-> 3. The Joint Committee shall have a dedicat […truncated by emendrix: 347 characters omitted…]
+> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resources to administrative, infrastructure and operational expenses.
+> 4. In the event that a financial market participant reaches across different sectors, the Joint Committee shall resolve disagreements in accordance with Article 56.
 
 **MODIFIED · Art. 70 — Obligation of professional secrecy** · applies from: unchanged
 
