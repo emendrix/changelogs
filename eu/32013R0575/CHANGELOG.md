@@ -11763,9 +11763,9 @@ It also states that an internal hedge using an equity derivative only qualifies 
 ### `02013R0575-20220708` → `02013R0575-20230101`
 
 - **Act** `eu:32013R0575` · **In force** 2022-11-14 · **Detected** 2026-08-13
-- **Touched** 7 provisions — 6 substantive · 0 date-only · 1 with no text · **3 disputed**
-- **Diff** 1 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 722 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Diff** 1 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 704 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20220708` · `v2` = `02013R0575-20230101`
 
 ---
@@ -11774,9 +11774,9 @@ It also states that an internal hedge using an equity derivative only qualifies 
 
 *within* `AR 4 PA 1 ALN 1 PO 130a` · *amended by* `32022R2036`
 
-A new definition, point (130a), has been inserted after point (130), defining "relevant third-country authority" by reference to Article 2(1), point (90), of Directive 2014/59/EU. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20230101#art_4)
+A new definition, point (130a), has been inserted after point (130), defining relevant third-country authority by reference to the definition of third-country authority in point (90) of Article 2(1) of Directive 2014/59/EU. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20230101#art_4)
 
-This entry does not appear in the earlier version of Article 4(1)(1), which moves directly from the definition of resolution authority in point (130) to the definition of resolution entity in point (131). [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_4)
+The before text did not contain this point (130a) definition. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_4)
 
 *before* (`02013R0575-20220708`)
 
@@ -11789,7 +11789,7 @@ This entry does not appear in the earlier version of Article 4(1)(1), which move
 > Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)., where one of the following applies, but the undertaking is not a commodity and emission allowance dealer, a collective investment undertaking or an insurance undertaking:
 > (i) the total value of the consolidated assets of the undertaking is equal to or exceeds EUR 30 billion;
 > (ii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in that group that individually have total assets of less than EUR 30 billion and that carry out any of the activities referred to in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU is equal to or exceeds EUR 30 billion; or
-> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46237 characters omitted…]
+> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 45764 characters omitted…]
 
 *after* (`02013R0575-20230101`)
 
@@ -11802,7 +11802,7 @@ This entry does not appear in the earlier version of Article 4(1)(1), which move
 > Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)., where one of the following applies, but the undertaking is not a commodity and emission allowance dealer, a collective investment undertaking or an insurance undertaking:
 > (i) the total value of the consolidated assets of the undertaking is equal to or exceeds EUR 30 billion;
 > (ii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in that group that individually have total assets of less than EUR 30 billion and that carry out any of the activities referred to in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU is equal to or exceeds EUR 30 billion; or
-> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46374 characters omitted…]
+> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 45901 characters omitted…]
 
 **MODIFIED · Art. 12a — Consolidated calculation for G-SIIs with multiple resolution entities** · applies from: unchanged
 
@@ -11946,15 +11946,37 @@ The before text contains no equivalent paragraph 1a, moving directly from paragr
 > Where a G-SII does not meet at the same time the leverage ratio buffer requirement and the combined buffer requirement as defined in point (6) of Article 128 of Directive 2013/36/EU, it shall be subject to the higher of the capital conservation requirements in accordance with Articles 141 and 141b of that Directive.
 > 2. Institutions sh […truncated by emendrix: 2962 characters omitted…]
 
-**MODIFIED · Art. 92a** · applies from: unknown
+**MODIFIED · Art. 92a — Requirements for own funds and eligible liabilities for G-SIIs** · applies from: unchanged
 
-*amended by* `32022R2036`
+*within* `AR 92a PA 3` · *amended by* `32022R2036`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 3, which addressed the situation where the aggregate of requirements under point (a) of paragraph 1 applied to each resolution entity of the same G-SII exceeds the requirement calculated under Article 12a and allowed the resolution authority of the EU parent institution to act under Article 45d(4) or 45h(2) of Directive 2014/59/EU, has been removed entirely. [Art. 92a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_92a) [Art. 92a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20230101#art_92a)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining text of paragraphs 1 and 2 is unchanged between the two versions. [Art. 92a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_92a) [Art. 92a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20230101#art_92a)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20220708`)
+
+> Article 92a
+> Requirements for own funds and eligible liabilities for G-SIIs
+> 1. Subject to Articles 93 and 94 and to the exceptions set out in paragraph 2 of this Article, institutions identified as resolution entities and that are G-SII entities shall at all times satisfy the following requirements for own funds and eligible liabilities:
+> (a) a risk-based ratio of 18 %, representing the own funds and eligible liabilities of the institution expressed as a percentage of the total risk exposure amount calculated in accordance with Article 92(3) and (4);
+> (b) a non-risk-based ratio of 6,75 %, representing the own funds and eligible liabilities of the institution expressed as a percentage of the total exposure measure referred to in Article 429(4).
+> 2. The requirements laid down in paragraph 1 shall not apply in the following cases:
+> (a) within the three years following the date on which the institution or the group of which the institution is part has been identified as a G-SII;
+> (b) within the two years following the date on which the resolution authority has applied the bail-in tool in accordance with Directive 2014/59/EU;
+> (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution entity witho […truncated by emendrix: 533 characters omitted…]
+
+*after* (`02013R0575-20230101`)
+
+> Article 92a
+> Requirements for own funds and eligible liabilities for G-SIIs
+> 1. Subject to Articles 93 and 94 and to the exceptions set out in paragraph 2 of this Article, institutions identified as resolution entities and that are G-SII entities shall at all times satisfy the following requirements for own funds and eligible liabilities:
+> (a) a risk-based ratio of 18 %, representing the own funds and eligible liabilities of the institution expressed as a percentage of the total risk exposure amount calculated in accordance with Article 92(3) and (4);
+> (b) a non-risk-based ratio of 6,75 %, representing the own funds and eligible liabilities of the institution expressed as a percentage of the total exposure measure referred to in Article 429(4).
+> 2. The requirements laid down in paragraph 1 shall not apply in the following cases:
+> (a) within the three years following the date on which the institution or the group of which the institution is part has been identified as a G-SII;
+> (b) within the two years following the date on which the resolution authority has applied the bail-in tool in accordance with Directive 2014/59/EU;
+> (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution entity witho […truncated by emendrix: 39 characters omitted…]
 
 **INSERTED · Art. 477a — Deductions from eligible liabilities items** · applies from: unknown (an inserted provision states its own application date only in prose)
 
