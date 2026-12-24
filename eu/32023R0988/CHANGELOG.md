@@ -72,11 +72,11 @@ The prior version of this exclusion list did not mention Chapter IIa. [Art. 2, v
 
 *within* `AR 3 ALN 1 PO 28`, `AR 3 ALN 1 PO 29`, `AR 3 ALN 1 PO 30` · *dates* +2024-10-09 · *amended by* `32024R2748`
 
-The list of definitions gains two new entries after the existing definition of antiques, adding terms for crisis-relevant goods and internal market emergency mode. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0988-20260529#art_3)
+The list of definitions in Article 3 has been extended with two new entries following the existing definition of antiques. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0988-20260529#art_3)
 
-Both new terms are defined by cross-reference to specific points of Article 3 of Regulation (EU) 2024/2747 rather than by wording original to this Article. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0988-20260529#art_3)
+A new point (29) defines crisis-relevant goods by reference to Article 3, point (6), of Regulation (EU) 2024/2747, and a new point (30) defines internal market emergency mode by reference to Article 3, point (3), of the same Regulation. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0988-20260529#art_3)
 
-The prior version of the article ended with the definition of antiques and contained no equivalent entries. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0988#art_3)
+The earlier version of Article 3 ended with the definition of antiques at point (28) and contained no equivalent entries. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0988#art_3)
 
 *before* (`32023R0988`)
 
@@ -89,7 +89,7 @@ The prior version of the article ended with the definition of antiques and conta
 > (4) risk means the combination of the probability of an occurrence of a hazard causing harm and the degree of severity of that harm;
 > (5) serious risk means a risk which, based on a risk assessment and taking into account the normal and foreseeable use of the product, is considered to require rapid intervention by the market surveillance authorities, including cases where the effects of the risk are not immediate;
 > (6) making available on the market means any supply of a product for distribution, consumption or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge;
-> (7) placing on the market means the first maki […truncated by emendrix: 4670 characters omitted…]
+> (7) placing on the market means the first maki […truncated by emendrix: 4672 characters omitted…]
 
 *after* (`02023R0988-20260529`)
 
@@ -102,7 +102,7 @@ The prior version of the article ended with the definition of antiques and conta
 > (4) risk means the combination of the probability of an occurrence of a hazard causing harm and the degree of severity of that harm;
 > (5) serious risk means a risk which, based on a risk assessment and taking into account the normal and foreseeable use of the product, is considered to require rapid intervention by the market surveillance authorities, including cases where the effects of the risk are not immediate;
 > (6) making available on the market means any supply of a product for distribution, consumption or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge;
-> (7) placing on the market means the first maki […truncated by emendrix: 5362 characters omitted…]
+> (7) placing on the market means the first maki […truncated by emendrix: 5365 characters omitted…]
 
 **INSERTED · Art. 8a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
 
