@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -53,6 +53,7 @@
           "AR 74 PA 14 ALN 1",
           "AR 74 PA 14 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -93,7 +94,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -167,7 +169,7 @@
         },
         "heading": "Transitional provisions",
         "before": "Article 110\nTransitional provisions\n1. From 26 May 2022, any publication of a notification in respect of a notified body in accordance with Directive 98/79/EC shall become void.\n2. Certificates issued by notified bodies in accordance with Directive 98/79/EC prior to 25 May 2017 shall remain valid until the end of the period indicated on the certificate, except for certificates issued in accordance with Annex VI to Directive 98/79/EC which shall become void at the latest on 27 May 2025.\nCertificates issued by notified bodies in accordance with Directive 98/79/EC from 25 May 2017 shall become void by 27 May 2025.\n3. By way of derogation from Article 5 of this Regulation, the devices referred to in the second and third subparagraphs of this paragraph may be placed on the market or put into service until the dates set out in those subparagraphs, provided that, from the date of application of this Regulation, those devices continue to comply with Directive 98/79/EC, and provided that there are no significant changes in the design and intended purpose of those devices.\nDevices with a certificate that was issued in accordance with Directive 98/79/EC and which is valid by virtue of paragraph 2 of this Article may be placed on the market or put into service until 26 May 2025.\nDevices for which the conformity assessment procedure pursuant to Directive 98/79/EC did not require the involvement of a notified body, for which a declaration of conformity was drawn up prior to 26 May 2022 in accordance with that Directive, and for which the conformity assessment procedure pursuant to this Regulation requires the involvement of a notified body, may be placed on the market or put into service until the following dates:\n(a) 26 May 2025, for class D devices;\n(b) 26 May 2026, for class C devices;\n(c) 26 May 2027, for class B devices;\n(d) 26 May 2027, for class A devices placed on the market in sterile condition.\nBy way of derogation from the first subparagraph of this paragraph, the requirements of this Regulation relating to post-market surveillance, market surveillance, vigilance, registration of economic operators and of devices shall apply to devices referred to in the second and third subparagraphs of this paragraph, instead of the corresponding requirements in Directive 98/79/EC.\nWithout prejudice to Chapter IV and paragraph 1 of this Article, the notified body that issued the certificate referred to in the second subparagraph of this paragraph shall continue to be responsible for the appropriate surveillance in respect of all applicable requirements relating to the devices it has certified.\n4. Devices lawfully placed on the market pursuant to Directive 98/79/EC prior to 26 May 2022, and devices lawfully placed on the market from 26 May 2022 pursuant to paragraph 3 of this Article may continue to be made available on the market or put into service.\n5. By way of derogation from Directive 98/79/EC, devices which comply with this Regulation may be placed on the market before 26 May 2022.\n6. By way of derogation from Directive 98/79/EC, conformity assessment bodies which comply with this Regulation may be designated and notified prior to 26 May 2022. Notified bodies which are designated and notified in accordance with this Regulation may carry out the conformity assessment procedures laid down in this Regulation and issue certificates in accordance with this Regulation prior to 26 May 2022.\n7. As regards devices subject to the procedures laid down in Article 48(3) and (4), paragraph 5 of this Article applies provided that the necessary appointments to the MDCG and expert panels and of EU reference laboratories have been made.\n8. By way of derogation from Article 10, points (a) and (b) of Article 12(1) and Article 15(5) of Directive 98/79/EC, manufacturers, authorised representatives, importers and notified bodies which, during the period starting on the later of the dates referred to in point (f) of Article 113(3) and ending 18 months later, comply with Articles 26(3), 28(1) and 51(5) of this Regulation shall be considered to comply with the laws and regulations adopted by Member States in accordance with Article 10, points (a) and (b) of Article 12(1) and Article 15(5) of Directive 98/79/EC as specified in Decision 2010/227/EU.\n9. Authorisations granted by the competent authorities of the Member States in accordance with Article 9(12) of Directive 98/79/EC shall keep the validity indicated in the authorisation.\n10. Until the Commission has designated, pursuant to Article 24(2), issuing entities, GS1, HIBCC and ICCBBA shall be considered to be designated issuing entities.",
-        "after": "Article 110\nTransitional provisions\n1. From 26 May 2022, any publication of a notification in respect of a notified body in accordance with Directive 98/79/EC shall become void.\n2. Certificates issued by notified bodies in accordance with Directive 98/79/EC prior to 25 May 2017 shall remain valid until the end of the period indicated on the certificate, except for certificates issued in accordance with Annex VI to Directive 98/79/EC which shall become void at the latest on 27 May 2025.\nCertificates issued by notified bodies in accordance with Directive 98/79/EC from 25 May 2017 that were still valid on 26 May 2022 and that have not been withdrawn thereafter shall continue to remain valid after the end of the period indicated on the certificate until 31 December 2027. Certificates issued by notified bodies in accordance with that Directive from 25 May 2017 that were still valid on 26 May 2022 and that have expired before 9 July 2024 shall be considered to be valid until 31 December 2027 only if one of the following conditions is fulfilled:\n(a) before the date of expiry of the certificate, the manufacturer and a notified body have signed a written agreement in accordance with Section 4.3, second subparagraph, of Annex VII to this Regulation for the conformity assessment in respect of the device covered by the expired certificate or in respect of a device intended to substitute that device;\n(b) a competent authority of a Member State has granted a derogation from the applicable conformity assessment procedure in accordance with Article 54(1) of this Regulation or has required the manufacturer, in accordance with Article 92(1) of this Regulation, to carry out the applicable conformity assessment procedure.\n3. By way of derogation from Article 5 and provided the conditions set out in paragraph 3c of this Article are met, devices referred to in paragraphs 3a and 3b of this Article may be placed on the market or put into service until the dates set out in those paragraphs.\n3a. Devices which have a certificate that was issued in accordance with Directive 98/79/EC and that is valid by virtue of paragraph 2 of this Article may be placed on the market or put into service until 31 December 2027.\n3b. Devices for which the conformity assessment procedure pursuant to Directive 98/79/EC did not require the involvement of a notified body, for which a declaration of conformity was drawn up prior to 26 May 2022 in accordance with that Directive, and for which the conformity assessment procedure pursuant to this Regulation requires the involvement of a notified body, may be placed on the market or put into service until the following dates:\n(a) 31 December 2027, for class D devices;\n(b) 31 December 2028, for class C devices;\n(c) 31 December 2029, for class B devices and for class A devices placed on the market in sterile condition.\n3c. Devices referred to in paragraphs 3a and 3b of this Article may be placed on the market or put into service until the dates referred to in those paragraphs only if the following conditions are met:\n(a) those devices continue to comply with Directive 98/79/EC;\n(b) there are no significant changes in the design and intended purpose;\n(c) the devices do not present an unacceptable risk to the health or safety of patients, users or other persons, or to other aspects of the protection of public health;\n(d) no later than 26 May 2025, the manufacturer has put in place a quality management system in accordance with Article 10(8);\n(e) the manufacturer or the authorised representative has lodged a formal application with a notified body in accordance with Section 4.3, first subparagraph, of Annex VII for conformity assessment in respect of a device referred to in paragraph 3a or 3b of this Article or in respect of a device intended to substitute that device, no later than:\n(i) 26 May 2025, for devices referred to in paragraph 3a and paragraph 3b, point (a), of this Article;\n(ii) 26 May 2026, for devices referred to in paragraph 3b, point (b), of this Article;\n(iii) 26 May 2027, for devices referred to in paragraph 3b, point (c), of this Article;\n(f) the notified body and the manufacturer have signed a written agreement in accordance with Section 4.3, second subparagraph, of Annex VII no later than:\n(i) 26 September 2025, for devices referred to in paragraph 3a and paragraph 3b, point (a), of this Article;\n(ii) 26 September 2026, for devices referred to in paragraph 3b, point (b), of this Article;\n(iii) 26 September 2027, for devices referred to in paragraph 3b, point (c), of this Article.\n3d. By way of derogation from paragraph 3 of this Article, the requirements of this Regulation relating to post-market surveillance, market surveillance, vigilance, and to the registration of economic operators and of devices shall apply to devices referred to in paragraphs 3a and 3b of this Article, instead of the corresponding requirements in Directive 98/79/EC.\n3e. Without prejudice to Chapter IV and paragraph 1 of this Article, the notified body that issued the certificate referred to in paragraph 3a of this Article shall continue to be responsible for the appropriate surveillance in respect of the applicable requirements relating to the devices it has certified, unless the manufacturer has agreed with a notified body designated in accordance with Article 38 that the latter shall carry out such surveillance.\nNo later than 26 September 2025, the notified body that has signed the written agreement referred to in paragraph 3c, point (f), of this Article shall become responsible for the surveillance in respect of the devices covered by the written agreement. Where the written agreement covers a device intended to substitute a device which has a certificate that was issued in accordance with Directive 98/79/EC, the surveillance shall be conducted in respect of the device that is being substituted.\nThe arrangements for the transfer of the surveillance from the notified body that issued the certificate to the notified body designated in accordance with Article 38 shall be clearly defined in an agreement between the manufacturer and the notified body designated in accordance with Article 38 and, where practicable, the notified body that issued the certificate. The notified body designated in accordance with Article 38 shall not be responsible for conformity assessment activities carried out by the notified body that issued the certificate.\n4. Devices lawfully placed on the market pursuant to Directive 98/79/EC prior to 26 May 2022, and devices lawfully placed on the market from 26 May 2022 pursuant to paragraph 3 of this Article may continue to be made available on the market or put into service.\n5. By way of derogation from Directive 98/79/EC, devices which comply with this Regulation may be placed on the market before 26 May 2022.\n6. By way of derogation from Directive 98/79/EC, conformity assessment bodies which comply with this Regulation may be designated and notified prior to 26 May 2022. Notified bodies which are designated and notified in accordance with this Regulation may carry out the conformity assessment procedures laid down in this Regulation and issue certificates in accordance with this Regulation prior to 26 May 2022.\n7. As regards devices subject to the procedures laid down in Article 48(3) and (4), paragraph 5 of this Article applies provided that the necessary appointments to the MDCG and expert panels and of EU reference laboratories have been made.\n8. By way of derogation from Article 10, points (a) and (b) of Article 12(1) and Article 15(5) of Directive 98/79/EC, manufacturers, authorised representatives, importers and notified bodies which, during the period starting on the later of the dates referred to in point (f) of Article 113(3) and ending 18 months later, comply with Articles 26(3), 28(1) and 51(5) of this Regulation shall be considered to comply with the laws and regulations adopted by Member States in accordance with Article 10, points (a) and (b) of Article 12(1) and Article 15(5) of Directive 98/79/EC as specified in Decision 2010/227/EU.\n9. Authorisations granted by the competent authorities of the Member States in accordance with Article 9(12) of Directive 98/79/EC shall keep the validity indicated in the authorisation.\n10. Until the Commission has designated, pursuant to Article 24(2), issuing entities, GS1, HIBCC and ICCBBA shall be considered to be designated issuing entities.\n11. Article 10a shall also apply to devices referred to in paragraphs 3a and 3b of this Article.",
+        "after": "Article 110\nTransitional provisions\n1. From 26 May 2022, any publication of a notification in respect of a notified body in accordance with Directive 98/79/EC shall become void.\n2. Certificates issued by notified bodies in accordance with Directive 98/79/EC prior to 25 May 2017 shall remain valid until the end of the period indicated on the certificate, except for certificates issued in accordance with Annex VI to Directive 98/79/EC which shall become void at the latest on 27 May 2025.\nCertificates issued by notified bodies in accordance with Directive 98/79/EC from 25 May 2017 that were still valid on 26 May 2022 and that have not been withdrawn thereafter shall continue to remain valid after the end of the period indicated on the certificate until 31 December 2027. Certificates issued by notified bodies in accordance with that Directive from 25 May 2017 that were still valid on 26 May 2022 and that have expired before 9 July 2024 shall be considered to be valid until 31 December 2027 only if one of the following conditions is fulfilled:\n(a) before the date of expiry of the certificate, the manufacturer and a notified body have signed a written agreement in accordance with Section 4.3, second subparagraph, of Annex VII to this Regulation for the conformity assessment in respect of the device covered by the expired certificate or in respect of a device intended to substitute that device;\n(b) a competent authority of a Member State has granted a derogation from the applicable conformity assessment procedure in accordance with Article 54(1) of this Regulation or has required the manufacturer, in accordance with Article 92(1) of this Regulation, to carry out the applicable conformity assessment procedure.\n3. By way of derogation from Article 5 and provided the conditions set out in paragraph 3c of this Article are met, devices referred to in paragraphs 3a and 3b of this Article may be placed on the market or put into service until the dates set out in those paragraphs.\n3a. Devices which have a certificate that was issued in accordance with Directive 98/79/EC and that is valid by virtue of paragraph 2 of this Article may be placed on the market or put into service until 31 December 2027.\n3b. Devices for which the conformity assessment procedure pursuant to Directive 98/79/EC did not require the involvement of a notified body, for which a declaration of conformity was drawn up prior to 26 May 2022 in accordance with that Directive, and for which the conformity assessment procedure pursuant to this Regulation requires the involvement of a notified body, may be placed on the market or put into service until the following dates:\n(a) 31 December 2027, for class D devices;\n(b) 31 December 2028, for class C devices;\n(c) 31 December 2029, for class B devices and for class A devices placed on the market in sterile condition.\n3c. Devices referred to in paragraphs 3a and 3b of this Article may be placed on the market or put into service until the dates referred to in those paragraphs only if the following conditions are met:\n(a) those devices continue to comply with Directive 98/79/EC;\n(b) there are no significant changes in the design and intended purpose;\n(c) the devices do not present an unacceptable risk to the health or safety of patients, users or other persons, or to other aspects of the protection of public health;\n(d) no later than 26 May 2025, the manufacturer has put in place a quality management system in accordance with Article 10(8);\n(e) the manufacturer or the authorised representative has lodged a formal application with a notified body in accordance with Section 4.3, first subparagraph, of Annex VII for conformity assessment in respect of a device referred to in paragraph 3a or 3b of this Article or in respect of a device intended to substitute that device, no later than:\n(i) 26 May 2025, for devices referred to in paragraph 3a and paragraph 3b, point (a), of this Article;\n(ii) 26 May 2026, for devices referred to in paragraph 3b, point (b), of this Article;\n(iii) 26 May 2027, for devices referred to in paragraph 3b, point (c), of this Article;\n(f) the notified body and the manufacturer have signed a written agreement in accordance with Section 4.3, second subparagraph, of Annex VII no later than:\n(i) 26 September 2025, for devices referred to in paragraph 3a and paragraph 3b, point (a), of this Article;\n(ii) 26 September 2026, for devices referred to in paragraph 3b, point (b), of this Article;\n(iii) 26 September 2027, for devices referred to in paragraph 3b, point (c), of this Article.\n3d. By way of derogation from paragraph 3 of this Article, the requirements of this Regulation relating to post-market surveillance, market surveillance, vigilance, and to the registration of economic operators and of devices shall apply to devices referred to in paragraphs 3a and 3b of this Article, instead of the corresponding requirements in Directive 98/79/EC.\n3e. Without prejudice to Chapter IV and paragraph 1 of this Article, the notified body that issued the certificate referred to in paragraph 3a of this Article shall continue to be responsible for the appropriate surveillance in respect of the applicable requirements relating to the devices it has certified, unless the manufacturer has agreed with a notified body designated in accordance with Article 38 that the latter shall carry out such surveillance.\nNo later than 26 September 2025, the notified body that has signed the written agreement referred to in paragraph 3c, point (f), of this Article shall become responsible for the surveillance in respect of the devices covered by the written agreement. Where the written agreement covers a device intended to substitute a device which has a certificate that was issued in accordance with Directive 98/79/EC, the surveillance shall be conducted in respect of the device that is being substituted.\nThe arrangements for the transfer of the surveillance from the notified body that issued the certificate to the notified body designated in accordance with Article 38 shall be clearly defined in an agreement between the manufacturer and the notified body designated in accordance with Article 38 and, where practicable, the notified body that issued the certificate. The notified body designated in accordance with Article 38 shall not be responsible for conformity assessment activities carried out by the notified body that issued the certificate.\n4. Devices lawfully placed on the market pursuant to Directive 98/79/EC prior to 26 May 2022, and devices lawfully placed on the market from 26 May 2022 pursuant to paragraph 3 of this Article may continue to be made available on the market or put into service.\n5. By way of derogation from Directive 98/79/EC, devices which comply with this Regulation may be placed on the market before 26 May 2022.\n6. By way of derogation from Directive 98/79/EC, conformity assessment bodies which comply with this Regulation may be designated and notified prior to 26 May 2022. Notified bodies which are designated and notified in accordance with this Regulation may carry out the conformity assessment procedures laid down in this Regulation and issue certificates in accordance with this Regulation prior to 26 May 2022.\n7. As regards devices subject to the procedures laid down in Article 48(3) and (4), paragraph 5 of this Article applies provided that the necessary appointments to the MDCG and expert panels and of EU reference laboratories have been made.\n9. Authorisations granted by the competent authorities of the Member States in accordance with Article 9(12) of Directive 98/79/EC shall keep the validity indicated in the authorisation.\n10. Until the Commission has designated, pursuant to Article 24(2), issuing entities, GS1, HIBCC and ICCBBA shall be considered to be designated issuing entities.\n11. Article 10a shall also apply to devices referred to in paragraphs 3a and 3b of this Article.",
         "previous_location": null,
         "changed_within": [
           "AR 110 PA 2 ALN 2",
@@ -183,8 +185,10 @@
           "AR 110 PA 3c",
           "AR 110 PA 3d",
           "AR 110 PA 3e",
-          "AR 110 PA 11"
+          "AR 110 PA 11",
+          "AR 110 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -230,12 +234,32 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 2's second subparagraph now extends validity of certificates issued from 25 May 2017 that were still valid on 26 May 2022 and not withdrawn afterwards through 31 December 2027, and adds conditions for certificates that had already expired before 9 July 2024, requiring either a signed conformity-assessment agreement or a competent authority derogation or requirement under Articles 54(1) or 92(1), where the prior text simply set a 27 May 2025 void date.",
+          "text": "The provision replaces the earlier validity rules for certificates issued from 25 May 2017 and the single paragraph 3 derogation with an expanded structure of new paragraphs 3a through 3e, extending certificate validity and placing-on-market dates to 31 December 2027, 2028 and 2029 for different device classes and adding detailed conditions including quality management system deadlines, formal application deadlines, and written agreement deadlines running through 2025, 2026 and 2027.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32017R0746",
+                  "display_name": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )"
+                },
+                "version": "02017R0746-20240709",
+                "location": "AR 110"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110",
+              "label": "Art. 110, 02017R0746-20240709"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 8, which previously addressed a transitional compliance period for manufacturers, authorised representatives, importers and notified bodies under Directive 98/79/EC, no longer appears, while a new paragraph 11 has been added stating that Article 10a also applies to devices referred to in paragraphs 3a and 3b.",
           "fallback": false,
           "citations": [
             {
@@ -267,39 +291,7 @@
           ]
         },
         {
-          "text": "Former paragraph 3, which allowed continued placement on the market under conditions listed directly within it and used dates in 2025-2027, has been split into new paragraphs 3, 3a, 3b, 3c, 3d and 3e, moving the device categories, the conditions, and the surveillance-responsibility text into separate numbered paragraphs and changing the applicable dates to 31 December 2027, 2028 and 2029 along with new intermediate deadlines in 2025, 2026 and 2027.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32017R0746",
-                  "display_name": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )"
-                },
-                "version": "02017R0746-20230320",
-                "location": "AR 110"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_110",
-              "label": "Art. 110, 02017R0746-20230320"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32017R0746",
-                  "display_name": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )"
-                },
-                "version": "02017R0746-20240709",
-                "location": "AR 110"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110",
-              "label": "Art. 110, 02017R0746-20240709"
-            }
-          ]
-        },
-        {
-          "text": "A new paragraph 11 has been added stating that Article 10a also applies to the devices referred to in paragraphs 3a and 3b.",
+          "text": "The surveillance responsibility language in what was the final subparagraph of former paragraph 3 has also been reworded and expanded, now allowing transfer of surveillance responsibility to a notified body designated under Article 38 and describing the arrangements for that transfer.",
           "fallback": false,
           "citations": [
             {
@@ -344,6 +336,7 @@
           "AR 112 ALN 1 PTA (b)",
           "AR 112 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -380,7 +373,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -486,7 +480,7 @@
         },
         "heading": "Entry into force and date of application",
         "before": "Article 113\nEntry into force and date of application\n1. This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n2. It shall apply from 26 May 2022.\n3. By way of derogation from paragraph 2:\n(a) Articles 26(3) and 51(5) shall apply from 18 months after the later of the dates referred to in point (f);\n(b) Articles 31 to 46 and Article 96 shall apply from 26 November 2017. However, from that date until 26 May 2022 the obligations on notified bodies pursuant to Articles 31 to 46 shall apply only to those bodies which submit an application for designation in accordance with Article 34;\n(c) Article 97 shall apply from 26 May 2018;\n(d) Article 100 shall apply from 25 November 2020;\n(e) for class D devices, Article 24(4) shall apply from 26 May 2023. For class B and class C devices Article 24(4) shall apply from 26 May 2025. For class A devices Article 24(4) shall apply from 26 May 2027;\n(f) without prejudice to the obligations on the Commission pursuant to Article 34 of Regulation (EU) 2017/745, where, due to circumstances that could not reasonably have been foreseen when drafting the plan referred to in Article 34(1) of that Regulation, Eudamed is not fully functional on 26 May 2022, the obligations and requirements that relate to Eudamed shall apply from the date corresponding to six months after the date of publication of the notice referred to in Article 34(3) of that Regulation. The provisions referred to in the preceding sentence are:\nArticle 26,\nArticle 28,\nArticle 29,\nthe second sentence of Article 36(2),\nArticle 38(10),\nArticle 39(2),\nthe second subparagraph of Article 40(12),\npoints (d) and (e) of Article 42(7),\nArticle 49(2),\nArticle 50(1),\nArticles 66 to 73,\nparagraphs 1 to 13 of Article 74,\nArticles 75 to 77,\nArticle 81(2),\nArticles 82 and 83,\nArticle 84(5) and (7) and the third subparagraph of Article 84(8),\nArticle 85,\nArticle 88(4), (7) and (8),\nArticle 90(2) and (4),\nthe last sentence of Article 92(2),\nArticle 94(4),\nthe second sentence of the first subparagraph of Article 110(3).\nUntil Eudamed is fully functional the corresponding provisions of Directive 98/79/EC shall continue to apply for the purpose of meeting the obligations laid down in the provisions listed in the first paragraph of this point regarding exchange of information including, and in particular, information regarding performance studies, vigilance reporting, registration of devices and economic operators, and certificate notifications.\n(g) the procedure set out in Article 74 shall apply from 26 May 2029 without prejudice to Article 74(14);\n(h) Article 110(10) shall apply from 26 May 2019;\n(i) Article 5(5), points (b) and (c) and (e) to (i), shall apply from 26 May 2024;\n(j) Article 5(5), point (d), shall apply from 26 May 2028.",
-        "after": "Article 113\nEntry into force and date of application\n1. This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n2. It shall apply from 26 May 2022.\n3. By way of derogation from paragraph 2:\n(a) Articles 26(3) and 51(5) shall apply from 18 months after the later of the dates referred to in point (f);\n(b) Articles 31 to 46 and Article 96 shall apply from 26 November 2017. However, from that date until 26 May 2022 the obligations on notified bodies pursuant to Articles 31 to 46 shall apply only to those bodies which submit an application for designation in accordance with Article 34;\n(c) Article 97 shall apply from 26 May 2018;\n(d) Article 100 shall apply from 25 November 2020;\n(e) for class D devices, Article 24(4) shall apply from 26 May 2023. For class B and class C devices Article 24(4) shall apply from 26 May 2025. For class A devices Article 24(4) shall apply from 26 May 2027;\n(f) without prejudice to the obligations of the Commission pursuant to Article 34 of Regulation (EU) 2017/745, the obligations and requirements that relate to any of the electronic systems referred to in Article 30(2) of this Regulation shall apply from the date corresponding to 6 months from the date of publication of the notice referred to in Article 34(3) of Regulation (EU) 2017/745, informing that the relevant electronic system is functional and meets the functional specifications drawn up pursuant to Article 34(1) of that Regulation. The provisions referred to in the preceding sentence are:\nArticle 26,\nArticle 28,\nArticle 29,\nthe second sentence of Article 36(2),\nArticle 38(10),\nArticle 39(2),\nthe second subparagraph of Article 40(12),\npoints (d) and (e) of Article 42(7),\nArticle 49(2),\nArticle 50(1),\nArticle 51(5),\nArticles 66 to 73,\nArticle 74(1) to (13), without prejudice to Article 74(14),\nArticles 75 to 77,\nArticle 81(2),\nArticles 82 and 83,\nArticle 84(5) and (7) and the third subparagraph of Article 84(8),\nArticle 85,\nArticle 88(4), (7) and (8),\nArticle 90(2) and (4),\nthe last sentence of Article 92(2),\nArticle 94(4),\nArticle 110(3d).\nUntil the date of application of the provisions referred to in the first subparagraph of this point, the corresponding provisions of Directive 98/79/EC regarding information on vigilance reporting, performance studies, registration of devices and economic operators, and certificate notifications shall continue to apply.\n(fa) no later than 6 months from the date set out in point (f), first subparagraph, of this paragraph, manufacturers shall ensure that the information to be entered in Eudamed in accordance with Article 26 is entered in the electronic system referred to in Article 30(2), points (a) and (b), including regarding the following devices, provided that those devices are also placed on the market from the date set out in point (f), first subparagraph, of this paragraph:\n(i) devices for which the manufacturer has undertaken a conformity assessment in accordance with Article 48;\n(ii) devices placed on the market pursuant to Article 110(3), (3a) or (3b), unless the device, for which the manufacturer has undertaken a conformity assessment in accordance with Article 48, is already registered in Eudamed;\n(fb) no later than 12 months from the date set out in point (f), first subparagraph, of this paragraph, notified bodies shall ensure that the information to be entered in Eudamed in accordance with Article 51(5) is entered in the electronic system referred to in Article 30(2), point (d), including regarding devices referred to in point (fa)(i) of this paragraph; for those devices, only the latest relevant certificate and, where applicable, any subsequent decision taken by the notified body related to such certificate shall be entered;\n(fc) by way of derogation from point (f), first subparagraph, of this paragraph, the obligations to upload the summary of safety and performance in accordance with Article 29(1) and to notify competent authorities in accordance with Article 50(1), through the electronic system referred in Article 30(2), point (d), shall apply to devices referred to in point (fa) of this paragraph when the certificate is entered in Eudamed in accordance with point (fb) of this paragraph;\n(fd) without prejudice to point (f), first subparagraph, of this paragraph, when a manufacturer is to submit a PSUR in accordance with Article 81(2) of this Regulation, to report a serious incident or a field safety corrective action in accordance with Article 82 of this Regulation, or to submit a trend report in accordance with Article 83 of this Regulation through the electronic system referred to in Article 30(2), point (f), of this Regulation, it shall also register the device, which is the subject of the PSUR or the vigilance reporting, in the electronic system referred to in Article 30(2), points (a) and (b), of this Regulation, except if such device was placed on the market in accordance with Directive 98/79/EC;\n(g) the procedure set out in Article 74 shall apply from 26 May 2029 without prejudice to Article 74(14);\n(h) Article 110(10) shall apply from 26 May 2019;\n(i) Article 5(5), points (b) and (c) and (e) to (i), shall apply from 26 May 2024;\n(j) Article 5(5), point (d), shall apply from 31 December 2030.",
+        "after": "Article 113\nEntry into force and date of application\n1. This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n2. It shall apply from 26 May 2022.\n3. By way of derogation from paragraph 2:\n(b) Articles 31 to 46 and Article 96 shall apply from 26 November 2017. However, from that date until 26 May 2022 the obligations on notified bodies pursuant to Articles 31 to 46 shall apply only to those bodies which submit an application for designation in accordance with Article 34;\n(c) Article 97 shall apply from 26 May 2018;\n(d) Article 100 shall apply from 25 November 2020;\n(e) for class D devices, Article 24(4) shall apply from 26 May 2023. For class B and class C devices Article 24(4) shall apply from 26 May 2025. For class A devices Article 24(4) shall apply from 26 May 2027;\n(f) without prejudice to the obligations of the Commission pursuant to Article 34 of Regulation (EU) 2017/745, the obligations and requirements that relate to any of the electronic systems referred to in Article 30(2) of this Regulation shall apply from the date corresponding to 6 months from the date of publication of the notice referred to in Article 34(3) of Regulation (EU) 2017/745, informing that the relevant electronic system is functional and meets the functional specifications drawn up pursuant to Article 34(1) of that Regulation. The provisions referred to in the preceding sentence are:\nArticle 26,\nArticle 28,\nArticle 29,\nthe second sentence of Article 36(2),\nArticle 38(10),\nArticle 39(2),\nthe second subparagraph of Article 40(12),\npoints (d) and (e) of Article 42(7),\nArticle 49(2),\nArticle 50(1),\nArticle 51(5),\nArticles 66 to 73,\nArticle 74(1) to (13), without prejudice to Article 74(14),\nArticles 75 to 77,\nArticle 81(2),\nArticles 82 and 83,\nArticle 84(5) and (7) and the third subparagraph of Article 84(8),\nArticle 85,\nArticle 88(4), (7) and (8),\nArticle 90(2) and (4),\nthe last sentence of Article 92(2),\nArticle 94(4),\nArticle 110(3d).\nUntil the date of application of the provisions referred to in the first subparagraph of this point, the corresponding provisions of Directive 98/79/EC regarding information on vigilance reporting, performance studies, registration of devices and economic operators, and certificate notifications shall continue to apply.\n(fa) no later than 6 months from the date set out in point (f), first subparagraph, of this paragraph, manufacturers shall ensure that the information to be entered in Eudamed in accordance with Article 26 is entered in the electronic system referred to in Article 30(2), points (a) and (b), including regarding the following devices, provided that those devices are also placed on the market from the date set out in point (f), first subparagraph, of this paragraph:\n(i) devices for which the manufacturer has undertaken a conformity assessment in accordance with Article 48;\n(ii) devices placed on the market pursuant to Article 110(3), (3a) or (3b), unless the device, for which the manufacturer has undertaken a conformity assessment in accordance with Article 48, is already registered in Eudamed;\n(fb) no later than 12 months from the date set out in point (f), first subparagraph, of this paragraph, notified bodies shall ensure that the information to be entered in Eudamed in accordance with Article 51(5) is entered in the electronic system referred to in Article 30(2), point (d), including regarding devices referred to in point (fa)(i) of this paragraph; for those devices, only the latest relevant certificate and, where applicable, any subsequent decision taken by the notified body related to such certificate shall be entered;\n(fc) by way of derogation from point (f), first subparagraph, of this paragraph, the obligations to upload the summary of safety and performance in accordance with Article 29(1) and to notify competent authorities in accordance with Article 50(1), through the electronic system referred in Article 30(2), point (d), shall apply to devices referred to in point (fa) of this paragraph when the certificate is entered in Eudamed in accordance with point (fb) of this paragraph;\n(fd) without prejudice to point (f), first subparagraph, of this paragraph, when a manufacturer is to submit a PSUR in accordance with Article 81(2) of this Regulation, to report a serious incident or a field safety corrective action in accordance with Article 82 of this Regulation, or to submit a trend report in accordance with Article 83 of this Regulation through the electronic system referred to in Article 30(2), point (f), of this Regulation, it shall also register the device, which is the subject of the PSUR or the vigilance reporting, in the electronic system referred to in Article 30(2), points (a) and (b), of this Regulation, except if such device was placed on the market in accordance with Directive 98/79/EC;\n(h) Article 110(10) shall apply from 26 May 2019;\n(i) Article 5(5), points (b) and (c) and (e) to (i), shall apply from 26 May 2024;\n(j) Article 5(5), point (d), shall apply from 31 December 2030.",
         "previous_location": null,
         "changed_within": [
           "AR 113 PA 3 ALN 1 PTA (f)",
@@ -494,8 +488,11 @@
           "AR 113 PA 3 ALN 1 PTA (fb)",
           "AR 113 PA 3 ALN 1 PTA (fc)",
           "AR 113 PA 3 ALN 1 PTA (fd)",
-          "AR 113 PA 3 ALN 1 PTA (j)"
+          "AR 113 PA 3 ALN 1 PTA (j)",
+          "AR 113 PA 3 ALN 1 PTA (a)",
+          "AR 113 PA 3 ALN 1 PTA (g)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -504,7 +501,8 @@
           }
         ],
         "dates_removed": [
-          "2028-05-26"
+          "2028-05-26",
+          "2029-05-26"
         ],
         "dates_added": [
           "2030-12-31"
@@ -537,27 +535,15 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Point (f) is reworded to tie the application of the listed provisions to when the electronic systems referred to in Article 30(2) become functional, removing the earlier wording that conditioned this on Eudamed not being fully functional by 26 May 2022 due to unforeseen circumstances, and it now also lists Article 51(5), Article 74(1) to (13) without prejudice to Article 74(14), and Article 110(3d) among the affected provisions, replacing the prior reference to Article 74(1) to (13) and the second sentence of the first subparagraph of Article 110(3).",
+          "text": "Point (a), which had delayed the application of Articles 26(3) and 51(5), is removed, and point (g), which set 26 May 2029 as the application date for the Article 74 procedure, is also removed.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32017R0746",
-                  "display_name": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )"
-                },
-                "version": "02017R0746-20240709",
-                "location": "AR 113"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113",
-              "label": "Art. 113, 02017R0746-20240709"
-            },
             {
               "ref": {
                 "act": {
@@ -570,13 +556,7 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_113",
               "label": "Art. 113, 02017R0746-20230320"
-            }
-          ]
-        },
-        {
-          "text": "New points (fa), (fb), (fc) and (fd) are added, setting out obligations for manufacturers and notified bodies to enter information into the electronic system referred to in Article 30(2) within specified periods after the date set out in point (f), and imposing registration duties tied to PSUR submission and vigilance reporting under Articles 81(2), 82 and 83.",
-          "fallback": false,
-          "citations": [
+            },
             {
               "ref": {
                 "act": {
@@ -593,7 +573,39 @@
           ]
         },
         {
-          "text": "Point (j) changes the date from which Article 5(5), point (d), applies from 26 May 2028 to 31 December 2030.",
+          "text": "Point (f) is reworded to tie the staggered application of the listed provisions to the functionality notice for the electronic systems referred to in Article 30(2) rather than to Eudamed not being fully functional by 26 May 2022, and its list of affected provisions is expanded to include Article 51(5) and Article 110(3d) while Article 74 is narrowed to paragraphs 1 to 13 with an express reference to paragraph 14.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32017R0746",
+                  "display_name": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )"
+                },
+                "version": "02017R0746-20230320",
+                "location": "AR 113"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_113",
+              "label": "Art. 113, 02017R0746-20230320"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32017R0746",
+                  "display_name": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )"
+                },
+                "version": "02017R0746-20240709",
+                "location": "AR 113"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113",
+              "label": "Art. 113, 02017R0746-20240709"
+            }
+          ]
+        },
+        {
+          "text": "New points (fa), (fb), (fc) and (fd) are added setting further staggered obligations for manufacturers and notified bodies tied to the date in point (f), and point (j) now sets 31 December 2030, instead of 26 May 2028, as the date from which Article 5(5), point (d), applies.",
           "fallback": false,
           "citations": [
             {
@@ -608,19 +620,6 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113",
               "label": "Art. 113, 02017R0746-20240709"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32017R0746",
-                  "display_name": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )"
-                },
-                "version": "02017R0746-20230320",
-                "location": "AR 113"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_113",
-              "label": "Art. 113, 02017R0746-20230320"
             }
           ]
         }
@@ -1209,7 +1208,8 @@
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1257,7 +1257,32 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 19985,
+        "output_tokens": 1442,
+        "requests": 3,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 110",
+      "occurrence": 0,
+      "digest": "sha256:d7b9db041ccf4611a13f608600fceac8343437eec59fd4d97b671664a66b976c"
+    },
+    {
+      "location": "AR 113",
+      "occurrence": 0,
+      "digest": "sha256:836abda86a9c1cd4affe9c7ecdebce579c6a26daf706c116d769db4fba0d7257"
+    }
+  ]
 }

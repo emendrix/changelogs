@@ -84,13 +84,13 @@ The earlier fixed cut-off of 25 May 2029, before which the procedure applied onl
 
 **MODIFIED · Art. 110 — Transitional provisions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 110 PA 2 ALN 2`, `AR 110 PA 2 ALN 2 PTA (a)`, `AR 110 PA 2 ALN 2 PTA (b)`, `AR 110 PA 3 ALN 1`, `AR 110 PA 3 ALN 2`, `AR 110 PA 3 ALN 3`, `AR 110 PA 3 ALN 4`, `AR 110 PA 3 ALN 5`, `AR 110 PA 3a`, `AR 110 PA 3b`, `AR 110 PA 3c`, `AR 110 PA 3d`, `AR 110 PA 3e`, `AR 110 PA 11` · *dates* +2024-07-09 +2025-09-26 +2026-09-26 +2027-09-26 +2027-12-31 +2028-12-31 +2029-12-31 · *amended by* `32024R1860`
+*within* `AR 110 PA 2 ALN 2`, `AR 110 PA 2 ALN 2 PTA (a)`, `AR 110 PA 2 ALN 2 PTA (b)`, `AR 110 PA 3 ALN 1`, `AR 110 PA 3 ALN 2`, `AR 110 PA 3 ALN 3`, `AR 110 PA 3 ALN 4`, `AR 110 PA 3 ALN 5`, `AR 110 PA 3a`, `AR 110 PA 3b`, `AR 110 PA 3c`, `AR 110 PA 3d`, `AR 110 PA 3e`, `AR 110 PA 11`, `AR 110 PA 8` · *dates* +2024-07-09 +2025-09-26 +2026-09-26 +2027-09-26 +2027-12-31 +2028-12-31 +2029-12-31 · *amended by* `32024R1860`
 
-Paragraph 2's second subparagraph now extends validity of certificates issued from 25 May 2017 that were still valid on 26 May 2022 and not withdrawn afterwards through 31 December 2027, and adds conditions for certificates that had already expired before 9 July 2024, requiring either a signed conformity-assessment agreement or a competent authority derogation or requirement under Articles 54(1) or 92(1), where the prior text simply set a 27 May 2025 void date. [Art. 110, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_110) [Art. 110, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110)
+The provision replaces the earlier validity rules for certificates issued from 25 May 2017 and the single paragraph 3 derogation with an expanded structure of new paragraphs 3a through 3e, extending certificate validity and placing-on-market dates to 31 December 2027, 2028 and 2029 for different device classes and adding detailed conditions including quality management system deadlines, formal application deadlines, and written agreement deadlines running through 2025, 2026 and 2027. [Art. 110, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110)
 
-Former paragraph 3, which allowed continued placement on the market under conditions listed directly within it and used dates in 2025-2027, has been split into new paragraphs 3, 3a, 3b, 3c, 3d and 3e, moving the device categories, the conditions, and the surveillance-responsibility text into separate numbered paragraphs and changing the applicable dates to 31 December 2027, 2028 and 2029 along with new intermediate deadlines in 2025, 2026 and 2027. [Art. 110, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_110) [Art. 110, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110)
+Paragraph 8, which previously addressed a transitional compliance period for manufacturers, authorised representatives, importers and notified bodies under Directive 98/79/EC, no longer appears, while a new paragraph 11 has been added stating that Article 10a also applies to devices referred to in paragraphs 3a and 3b. [Art. 110, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_110) [Art. 110, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110)
 
-A new paragraph 11 has been added stating that Article 10a also applies to the devices referred to in paragraphs 3a and 3b. [Art. 110, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110)
+The surveillance responsibility language in what was the final subparagraph of former paragraph 3 has also been reworded and expanded, now allowing transfer of surveillance responsibility to a notified body designated under Article 38 and describing the arrangements for that transfer. [Art. 110, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_110)
 
 *before* (`02017R0746-20230320`)
 
@@ -111,7 +111,7 @@ A new paragraph 11 has been added stating that Article 10a also applies to the d
 > 2. Certificates issued by notified bodies in accordance with Directive 98/79/EC prior to 25 May 2017 shall remain valid until the end of the period indicated on the certificate, except for certificates issued in accordance with Annex VI to Directive 98/79/EC which shall become void at the latest on 27 May 2025.
 > Certificates issued by notified bodies in accordance with Directive 98/79/EC from 25 May 2017 that were still valid on 26 May 2022 and that have not been withdrawn thereafter shall continue to remain valid after the end of the period indicated on the certificate until 31 December 2027. Certificates issued by notified bodies in accordance with that Directive from 25 May 2017 that were still valid on 26 May 2022 and that have expired before 9 July 2024 shall be considered to be valid until 31 December 2027 only if one of the following conditions is fulfilled:
 > (a) before the date of expiry of the certificate, the manufacturer and a notified body have signed a written agreement in accordance with Section 4.3, second subparagraph, of Annex VII to this Regulation for the conformity assessment in respect of the device covered by the expired certificate or in respect of a device intended to substitute that device;
-> (b) a competent authority of a Member State has granted a derogation from the applicable […truncated by emendrix: 7055 characters omitted…]
+> (b) a competent authority of a Member State has granted a derogation from the applicable […truncated by emendrix: 6440 characters omitted…]
 
 **MODIFIED · Art. 112 — Repeal** · applies from: unchanged
 
@@ -144,13 +144,13 @@ Point (b) similarly rephrases the reference to Article 12(1), points (a) and (b)
 
 **MODIFIED · Art. 113 — Entry into force and date of application** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 113 PA 3 ALN 1 PTA (f)`, `AR 113 PA 3 ALN 1 PTA (fa)`, `AR 113 PA 3 ALN 1 PTA (fb)`, `AR 113 PA 3 ALN 1 PTA (fc)`, `AR 113 PA 3 ALN 1 PTA (fd)`, `AR 113 PA 3 ALN 1 PTA (j)` · *dates* -2028-05-26 +2030-12-31 · *amended by* `32024R1860`
+*within* `AR 113 PA 3 ALN 1 PTA (f)`, `AR 113 PA 3 ALN 1 PTA (fa)`, `AR 113 PA 3 ALN 1 PTA (fb)`, `AR 113 PA 3 ALN 1 PTA (fc)`, `AR 113 PA 3 ALN 1 PTA (fd)`, `AR 113 PA 3 ALN 1 PTA (j)`, `AR 113 PA 3 ALN 1 PTA (a)`, `AR 113 PA 3 ALN 1 PTA (g)` · *dates* -2028-05-26 -2029-05-26 +2030-12-31 · *amended by* `32024R1860`
 
-Point (f) is reworded to tie the application of the listed provisions to when the electronic systems referred to in Article 30(2) become functional, removing the earlier wording that conditioned this on Eudamed not being fully functional by 26 May 2022 due to unforeseen circumstances, and it now also lists Article 51(5), Article 74(1) to (13) without prejudice to Article 74(14), and Article 110(3d) among the affected provisions, replacing the prior reference to Article 74(1) to (13) and the second sentence of the first subparagraph of Article 110(3). [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113) [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_113)
+Point (a), which had delayed the application of Articles 26(3) and 51(5), is removed, and point (g), which set 26 May 2029 as the application date for the Article 74 procedure, is also removed. [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_113) [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113)
 
-New points (fa), (fb), (fc) and (fd) are added, setting out obligations for manufacturers and notified bodies to enter information into the electronic system referred to in Article 30(2) within specified periods after the date set out in point (f), and imposing registration duties tied to PSUR submission and vigilance reporting under Articles 81(2), 82 and 83. [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113)
+Point (f) is reworded to tie the staggered application of the listed provisions to the functionality notice for the electronic systems referred to in Article 30(2) rather than to Eudamed not being fully functional by 26 May 2022, and its list of affected provisions is expanded to include Article 51(5) and Article 110(3d) while Article 74 is narrowed to paragraphs 1 to 13 with an express reference to paragraph 14. [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_113) [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113)
 
-Point (j) changes the date from which Article 5(5), point (d), applies from 26 May 2028 to 31 December 2030. [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113) [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20230320#art_113)
+New points (fa), (fb), (fc) and (fd) are added setting further staggered obligations for manufacturers and notified bodies tied to the date in point (f), and point (j) now sets 31 December 2030, instead of 26 May 2028, as the date from which Article 5(5), point (d), applies. [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20240709#art_113)
 
 *before* (`02017R0746-20230320`)
 
@@ -173,12 +173,14 @@ Point (j) changes the date from which Article 5(5), point (d), applies from 26 M
 > 1. This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
 > 2. It shall apply from 26 May 2022.
 > 3. By way of derogation from paragraph 2:
-> (a) Articles 26(3) and 51(5) shall apply from 18 months after the later of the dates referred to in point (f);
 > (b) Articles 31 to 46 and Article 96 shall apply from 26 November 2017. However, from that date until 26 May 2022 the obligations on notified bodies pursuant to Articles 31 to 46 shall apply only to those bodies which submit an application for designation in accordance with Article 34;
 > (c) Article 97 shall apply from 26 May 2018;
 > (d) Article 100 shall apply from 25 November 2020;
 > (e) for class D devices, Article 24(4) shall apply from 26 May 2023. For class B and class C devices Article 24(4) shall apply from 26 May 2025. For class A devices Article 24(4) shall apply from 26 May 2027;
-> (f) without prejudice to the obligations of the Commission pursuant to Article 34 of Regulation (EU) 2017/745, the obligations and requirements that relate to any of the electronic systems referred to in Article 30(2) of this Regulation shall apply from the date corresponding to 6 months from the date of publication of the notice referred to in Article 34(3) of Regulation (EU) 2017/745, informing that the relevant electronic system is functional and meets the functional specifications drawn up pursuant to Article 34( […truncated by emendrix: 3814 characters omitted…]
+> (f) without prejudice to the obligations of the Commission pursuant to Article 34 of Regulation (EU) 2017/745, the obligations and requirements that relate to any of the electronic systems referred to in Article 30(2) of this Regulation shall apply from the date corresponding to 6 months from the date of publication of the notice referred to in Article 34(3) of Regulation (EU) 2017/745, informing that the relevant electronic system is functional and meets the functional specifications drawn up pursuant to Article 34(1) of that Regulation. The provisions referred to in the preceding sentence are:
+> Article 26,
+> Article 28,
+> Articl […truncated by emendrix: 3597 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02017R0746-20240709 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02017R0746-20230320 -->
