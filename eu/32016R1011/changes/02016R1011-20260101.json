@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -201,7 +201,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32025R0914 DEL; 32025R0914 R",
+            "detail": "32025R0914 R; 32025R0914 DEL",
             "change_types": [
               "MODIFIED"
             ]
@@ -1150,10 +1150,16 @@
           "AR 19 PA 2"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32025R0914",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -1166,8 +1172,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "82 annotations in (2025-01-17, 2026-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via TIS III CHA 3: 32025R0914 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1177,7 +1183,7 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1820,10 +1826,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32025R0914",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1837,9 +1849,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "82 annotations in (2025-01-17, 2026-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via TIS III CHA 6: 32025R0914 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "absent",
@@ -1848,7 +1862,7 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1928,7 +1942,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32025R0914 R; 32025R0914 J",
+            "detail": "32025R0914 J; 32025R0914 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -4174,7 +4188,8 @@
           "AR 54"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -4210,24 +4225,13 @@
           "AR 53",
           "AR 54"
         ],
-        "note": "82 annotations in (2025-01-17, 2026-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "82 annotations in (2025-01-17, 2026-01-01]",
         "claims": [
           {
-            "location": "AR 36 PA 1 PTA (b)",
+            "location": "AR 33 PA 4",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PTA (g)",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32025R0914",
@@ -4246,230 +4250,32 @@
             }
           },
           {
+            "location": "AR 29 PA 1",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 29 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 28 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 24a",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 33 PA 6",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 6",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29 TIT",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 33 PA 5",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 5 ALN 2 FR",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 13 PA 1 ALN 1 PTA (d)",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 51 PA 4c",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PTA (d)",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 18 ALN 2",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 33 PA 7",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 49 PA 3a FR 1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PTA (h)",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PTA (e)",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 3 PA 1 PO 27",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 49 PA 3 FR 1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 49 PA 6 FR 1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 11 PA 5 ALN 1 FR",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 PA 1a",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32025R0914",
@@ -4488,50 +4294,6 @@
             }
           },
           {
-            "location": "AR 27 PA 2a",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 33 PA 3",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 42 PA 1 PTA (a) TXT",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 PA 5 ALN 2",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 27 PA 2aa",
             "change_type": "INSERTED",
             "in_force": "2026-01-01",
@@ -4543,139 +4305,7 @@
             }
           },
           {
-            "location": "AR 49 PA 6a TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 32 PA 5 ALN 1",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29 PA 1b",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 13 PA 1 ALN 2",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 24",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 41 PA 1 PTA (k)",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 34 PA 1a",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 42 PA 2 PTA (g) PTI (i) TXT",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 13 PA 3 ALN 1 FR",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 49 PA 2 FR 2 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 33 PA 1 ALN 1 FR",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 19a PA 4",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 34 PA 3",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -4697,7 +4327,7 @@
             }
           },
           {
-            "location": "AR 3 PA 1 PO 24 PTA (a) PTI (ii)",
+            "location": "AR 27 PA 2a",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -4708,43 +4338,10 @@
             }
           },
           {
-            "location": "AR 16 PA 6",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29 PA 2",
+            "location": "AR 3 PA 1 PO 17 PTA (m)",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 3 PA 1 PO 24 PTA (a) PTI (iii)",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 51 PA 5 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32025R0914",
@@ -4763,51 +4360,7 @@
             }
           },
           {
-            "location": "AR 27 PA 2b",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 53 PA 1",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 11 PA 6",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 16 PA 5 ALN 2 FR",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PTA (i)",
+            "location": "AR 19a PA 4",
             "change_type": "INSERTED",
             "in_force": "2026-01-01",
             "source": "32025R0914 J",
@@ -4818,32 +4371,21 @@
             }
           },
           {
-            "location": "AR 18a",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29 PA 1",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 25 PA 10",
+            "location": "AR 51 PA 5 ALN",
             "change_type": "INSERTED",
             "in_force": "2026-01-01",
             "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 6",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
             "amending_act": {
               "corpus": "eu",
               "key": "32025R0914",
@@ -4862,29 +4404,7 @@
             }
           },
           {
-            "location": "AR 13 PA 4",
-            "change_type": "DELETED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 49 PA 2b TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 PA 3",
+            "location": "AR 48i PA 1 FR 1",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -4917,7 +4437,150 @@
             }
           },
           {
-            "location": "AR 41 PA 1 PTA (l)",
+            "location": "AR 34 PA 3",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 51 PA 4c",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 1 ALN 1 PTA (d)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 49 PA 6a TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 5 ALN 2 FR",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 48n",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 16 PA 5 ALN 2 FR",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2 PA 1a",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (b)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 49 PA 6 FR 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 29 PA 1b",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (e)",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 33 PA 3",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 41 PA 1 PTA (k)",
             "change_type": "INSERTED",
             "in_force": "2026-01-01",
             "source": "32025R0914 J",
@@ -4939,7 +4602,95 @@
             }
           },
           {
-            "location": "AR 48i PA 1 FR 1",
+            "location": "AR 54 PA 8",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 PA 1 PO 24 PTA (a) PTI (ii)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 11 PA 5 ALN 1 FR",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 33 PA 1 ALN 1 FR",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 PA 1 PO 24 PTA (a) PTI (iii)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 33 PA 6",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 49 PA 2 FR 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 32 PA 3",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 27 PA 2b",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -4961,7 +4712,7 @@
             }
           },
           {
-            "location": "AR 49 PA 2 FR 1 TXT",
+            "location": "AR 32 PA 5 ALN 2",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -4972,18 +4723,7 @@
             }
           },
           {
-            "location": "AR 3 PA 1 PO 17 PTA (m)",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 54 PA 8",
+            "location": "AR 24a",
             "change_type": "INSERTED",
             "in_force": "2026-01-01",
             "source": "32025R0914 J",
@@ -4994,7 +4734,205 @@
             }
           },
           {
-            "location": "AR 48n",
+            "location": "AR 49 PA 2 FR 2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 16 PA 6",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 33 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 PA 1 PO 27",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 42 PA 1 PTA (a) TXT",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2 PA 2 PTA (g)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 49 PA 3a FR 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 33 PA 5",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 42 PA 2 PTA (g) PTI (i) TXT",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 29 TIT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 41 PA 1 PTA (l)",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 34 PA 1a",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 4",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 49 PA 3 FR 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 53 PA 1",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 25 PA 10",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (d)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 18a",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 18 ALN 2",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -5016,40 +4954,7 @@
             }
           },
           {
-            "location": "AR 33 PA 4",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 PA 1b",
-            "change_type": "INSERTED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PTA (c)",
-            "change_type": "MODIFIED",
-            "in_force": "2026-01-01",
-            "source": "32025R0914 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32025R0914",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PTA (a)",
+            "location": "AR 33 PA 7",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -5071,7 +4976,7 @@
             }
           },
           {
-            "location": "AR 33 PA 2",
+            "location": "AR 32 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
@@ -5082,8 +4987,148 @@
             }
           },
           {
-            "location": "AR 2 PA 2 PTA (g)",
+            "location": "AR 2 PA 1b",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 11 PA 6",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (g)",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (c)",
             "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (i)",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 1 ALN 2",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 24",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (a)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 49 PA 2b TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PTA (h)",
+            "change_type": "INSERTED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 3 ALN 1 FR",
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "TIS III CHA 6",
+            "members": [
+              "AR 26"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2026-01-01",
+            "source": "32025R0914 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": null
+            }
+          },
+          {
+            "name": "TIS III CHA 3",
+            "members": [
+              "AR 19"
+            ],
+            "change_type": null,
             "in_force": "2026-01-01",
             "source": "32025R0914 R",
             "amending_act": {
@@ -5812,20 +5857,22 @@
               "display_name": "Regulation (EU) 2025/914 of the European Parliament and of the Council of 7 May 2025 amending Regulation (EU) 2016/1011 as regards the scope of the rules for benchmarks, the use in the Union of benchmarks provided by an administrator located in a third country, and certain reporting requirements (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 31,
+        "left_units": 29,
         "right_units": 29,
         "shared": 29,
-        "precision": 0.9354838709677419,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9666666666666666,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 2
       },
       {
         "left": "structural_diff",
@@ -5836,7 +5883,8 @@
         "precision": 0.9354838709677419,
         "recall": 1.0,
         "f1": 0.9666666666666666,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -5847,18 +5895,19 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
       {
         "unit": "AR 19",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
-          "structural_diff"
+          "structural_diff",
+          "corpus_metadata"
         ],
         "absent_from": [
-          "corpus_metadata",
           "instruction_parse"
         ],
         "kinds": [
@@ -5872,12 +5921,12 @@
       },
       {
         "unit": "AR 26",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
-          "structural_diff"
+          "structural_diff",
+          "corpus_metadata"
         ],
         "absent_from": [
-          "corpus_metadata",
           "instruction_parse"
         ],
         "kinds": [
@@ -5886,12 +5935,19 @@
             [
               "DELETED"
             ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "DELETED"
+            ]
           ]
         ]
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -6009,6 +6065,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 31,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

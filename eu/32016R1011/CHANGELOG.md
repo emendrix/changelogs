@@ -304,9 +304,9 @@ Paragraph 2 no longer sets a 31 December 2022 deadline for the public consultati
 
 **MODIFIED · Art. 19 — Commodity benchmarks based on contributed input data** · applies from: unchanged
 
-*within* `AR 19`, `AR 19 ALN 1`, `AR 19 PA 1`, `AR 19 PA 2`
+*within* `AR 19`, `AR 19 ALN 1`, `AR 19 PA 1`, `AR 19 PA 2` · *amended by* `32025R0914`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The article's heading changes from a general reference to commodity benchmarks to a narrower one covering commodity benchmarks based on contributed input data. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_19)
 
@@ -442,7 +442,9 @@ No such paragraph existed in the earlier version of the Article. [Art. 25, v1](h
 
 **DELETED · Art. 26 — Non-significant benchmarks** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32025R0914`
+
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 26, which set out rules allowing administrators to opt out of certain requirements for non-significant benchmarks and the related notification, compliance statement, review and technical standards provisions, is no longer present in the later version of the text. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_26)
 
