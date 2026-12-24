@@ -4216,13 +4216,13 @@ The text shown is truncated before the rest of the entries in Table 3, so any fu
 
 *within* `AN VI SCT 3` · *amended by* `32018R1480`
 
-Table entries: 16 added, 18 amended, 0 removed: Index No 006-044-00-7, Index No 015-101-00-5, Index No 016-096-00-2, Index No 017-011-00-1, Index No 025-002-00-9, Index No 603-180-00-4, Index No 604-014-00-3, Index No 604-016-00-4, Index No 604-090-00-8, Index No 604-094-00-X and 24 more
+Table entries: 16 added, 18 amended, 1 removed: Index No 006-044-00-7, Index No 015-101-00-5, Index No 016-096-00-2, Index No 017-011-00-1, Index No 025-002-00-9, Index No 603-180-00-4, Index No 604-014-00-3, Index No 604-016-00-4, Index No 604-090-00-8, Index No 604-094-00-X and 25 more
 
-The explanatory note above the Table 3 column headers was changed from a statement about a converted acute toxicity point estimate referencing Annex I Table 3.1.2 to a statement explaining that ATEs for oral and dermal exposure routes are expressed in mg/kg bodyweight. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
+The introductory note above Table 3 in Part 3 changed from a short explanation about converted acute toxicity point estimates to a note stating that ATEs for oral and dermal exposure routes are expressed in mg/kg bodyweight. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
 
-The table column heading was also altered, splitting the earlier single heading covering specific concentration limits, M-factors and Acute Toxicity Estimates into a heading for specific concentration limits, M-factors and ATEs together with a separate Notes heading. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
+The table header column was also reworded, with the specific concentration limits and M-factors column now explicitly including ATEs and the Notes label moved onto its own line. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
 
-The remainder of the visible text, including the substance entries themselves, is unchanged between the two versions, and both texts are truncated before any further differences could be observed. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
+Because the remainder of the table entries was truncated in the material provided, no further differences beyond this introductory and header text can be described. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
 
 *before* (`02008R1272-20200101`)
 
@@ -4235,7 +4235,7 @@ The remainder of the visible text, including the substance entries themselves, i
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1995697 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1066462 characters omitted…]
 
 *after* (`02008R1272-20200501`)
 
@@ -4248,7 +4248,7 @@ The remainder of the visible text, including the substance entries themselves, i
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2000767 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1071392 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20200501 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20200101 -->
