@@ -299,11 +299,11 @@ Entry 142 for Silver was changed from a general listing with no product type or 
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 7
 
-Entry 7 now covers Biphenyl-2-ol (o-Phenylphenol) together with a second substance, Sodium 2-biphenylate (Sodium o-Phenylphenate), adding its CAS and EC numbers alongside the original ones. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
+Entry 7 of the table now covers additional substance names and synonyms, adding Sodium 2-biphenylate and Sodium o-Phenylphenate alongside Biphenyl-2-ol and o-Phenylphenol, with a corresponding additional CAS and EC number for the sodium salt. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
 
-The product-type and body-part column is restated as rinse-off and leave-on categories with the same maximum concentrations as phenol, but a new condition sets a combined maximum concentration when both substances are used together in the same product. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20250901#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
+The product-type column changes from separate lettered rows for rinse-off and leave-on products with a single warning to a combined (a) rinse-off/(b) leave-on structure, and the conditions column adds a combined concentration limit when both substances are used together, plus new restrictions on oral use and inhalation exposure, replacing the prior single warning to avoid eye contact. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20250901#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
 
-The wording of conditions of use and warnings for entry 7 is expanded to add restrictions on lung-exposure applications and oral products, in addition to the existing warning to avoid contact with eyes. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
+All other entries in the list remain textually identical between the two versions. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20250901#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
 
 *before* (`02009R1223-20250901`)
 
@@ -317,11 +317,12 @@ The wording of conditions of use and warnings for entry 7 is expanded to add res
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 15955 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 15228 characters omitted…]
 
 *after* (`02009R1223-20260501`)
 
@@ -335,11 +336,12 @@ The wording of conditions of use and warnings for entry 7 is expanded to add res
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 16355 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 15628 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20260501 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20250901 -->
