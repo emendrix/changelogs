@@ -2930,9 +2930,9 @@ In paragraph 2, the description of the information a competent authority must pr
 ### `32010R1093` → `02010R1093-20131030`
 
 - **Act** `eu:32010R1093` · **In force** 2013-10-30 · **Detected** 2026-08-13
-- **Touched** 33 provisions — 31 substantive · 0 date-only · 2 with no text · **6 disputed**
-- **Diff** 4 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 31 provisions — 31 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Diff** 4 inserted · 27 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32010R1093` · `v2` = `02010R1093-20131030`
 
 ---
@@ -3229,21 +3229,11 @@ It also refers to the "Union acts" referred to in Article 1(2) instead of simply
 > 3.
 > If the competent authorities concerned fail to reach an agreement within the conciliation phase referred to in paragraph 2, the Authority may, in accordance with the procedure set out in the third and fourth subparagraph of Article 44(1) take a decision requiring them to take spe […truncated by emendrix: 1246 characters omitted…]
 
-**MODIFIED · Art. 20** · applies from: unknown
-
-*amended by* `32013R1022`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
 **INSERTED · Art. 20a — Convergence of supervisory review process** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32013R1022`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED, the instruction parse says INSERTED
 
 A new Article 20a has been added, giving the Authority a role in promoting convergence of the supervisory review and evaluation process in accordance with Directive 2013/36/EU, with the stated aim of bringing about strong supervisory standards in the Union. [Art. 20a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_20a)
 
@@ -3909,21 +3899,11 @@ The same new article states that expenses are to be recorded publicly in accorda
 > Expenses
 > The Chair shall make public meetings held and hospitality received. Expenses shall be recorded publicly in accordance with the Staff Regulations.
 
-**MODIFIED · Art. 52** · applies from: unknown
-
-*amended by* `32013R1022`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
 **INSERTED · Art. 52a — Expenses** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32013R1022`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED, the instruction parse says INSERTED
 
 A new Article 52a titled Expenses has been added, stating that the Executive Director shall make public meetings held and hospitality received. [Art. 52a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_52a)
 
@@ -4027,7 +4007,7 @@ In paragraph 3, the factors the Commission must take account of when drawing up 
 
 *amended by* `32013R1022`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED, the instruction parse says INSERTED
 
 A new Article 81a is added, titled Review of voting arrangements, under which the Commission is to review and report to the European Parliament, the European Council and the Council on how the voting arrangements set out in Articles 41 and 44 are operating, taking into account experience gained in applying the Regulation. [Art. 81a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_81a)
 

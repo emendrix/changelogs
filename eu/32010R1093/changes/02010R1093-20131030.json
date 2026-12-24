@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -15,22 +15,22 @@
   "diff_only": false,
   "summary": {
     "inserted": 4,
-    "modified": 29,
+    "modified": 27,
     "deleted": 0,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 33,
+    "touched_units": 31,
     "unchanged_units": 55,
-    "disputed": 6
+    "disputed": 4
   },
   "counts": {
-    "touched": 33,
+    "touched": 31,
     "substantive": 31,
     "date_only": 0,
-    "textless": 2,
-    "disputed": 6,
+    "textless": 0,
+    "disputed": 4,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 0
   },
   "changes": [
     {
@@ -81,7 +81,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32013R1022 J; 32013R1022 R",
+            "detail": "32013R1022 R; 32013R1022 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -230,7 +230,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32013R1022 J; 32013R1022 R",
+            "detail": "32013R1022 R; 32013R1022 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -1076,66 +1076,6 @@
     },
     {
       "change": {
-        "change_type": "MODIFIED",
-        "provision": {
-          "act": {
-            "corpus": "eu",
-            "key": "32010R1093",
-            "display_name": "Regulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC"
-          },
-          "version": "02010R1093-20131030",
-          "location": "AR 20"
-        },
-        "heading": null,
-        "before": null,
-        "after": null,
-        "previous_location": null,
-        "changed_within": [],
-        "table_entries": null,
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32013R1022",
-            "display_name": null
-          }
-        ],
-        "dates_removed": [],
-        "dates_added": [],
-        "in_force": "2013-10-30",
-        "applies_from": {
-          "kind": "unknown",
-          "reason": null
-        },
-        "signals": {
-          "structural_diff": {
-            "status": "absent",
-            "detail": "structural_diff",
-            "change_types": []
-          },
-          "corpus_metadata": {
-            "status": "observed",
-            "detail": "32013R1022 J",
-            "change_types": [
-              "MODIFIED"
-            ]
-          },
-          "instruction_parse": {
-            "status": "absent",
-            "detail": "32013R1022, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
-          }
-        },
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only"
-      },
-      "outcome": "unexplained",
-      "sentences": [],
-      "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
-    },
-    {
-      "change": {
         "change_type": "INSERTED",
         "provision": {
           "act": {
@@ -1156,12 +1096,12 @@
           {
             "corpus": "eu",
             "key": "32013R1022",
-            "display_name": "Regulation (EU) No 1022/2013 of the European Parliament and of the Council of 22 October 2013 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority) as regards the conferral of specific tasks on the European Central Bank pursuant to Council Regulation (EU) No 1024/2013"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2013-10-30",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -1175,9 +1115,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "54 annotations in (the act itself, 2013-10-30]",
-            "change_types": []
+            "status": "observed",
+            "detail": "32013R1022 J",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -1188,7 +1130,7 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -3475,7 +3417,7 @@
           },
           "corpus_metadata": {
             "status": "absent",
-            "detail": "54 annotations in (the act itself, 2013-10-30]",
+            "detail": "54 annotations in (the act itself, 2013-10-30]; 3 annotations named a lettered article this version does not hold",
             "change_types": []
           },
           "instruction_parse": {
@@ -3536,66 +3478,6 @@
     },
     {
       "change": {
-        "change_type": "MODIFIED",
-        "provision": {
-          "act": {
-            "corpus": "eu",
-            "key": "32010R1093",
-            "display_name": "Regulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC"
-          },
-          "version": "02010R1093-20131030",
-          "location": "AR 52"
-        },
-        "heading": null,
-        "before": null,
-        "after": null,
-        "previous_location": null,
-        "changed_within": [],
-        "table_entries": null,
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32013R1022",
-            "display_name": null
-          }
-        ],
-        "dates_removed": [],
-        "dates_added": [],
-        "in_force": "2013-10-30",
-        "applies_from": {
-          "kind": "unknown",
-          "reason": null
-        },
-        "signals": {
-          "structural_diff": {
-            "status": "absent",
-            "detail": "structural_diff",
-            "change_types": []
-          },
-          "corpus_metadata": {
-            "status": "observed",
-            "detail": "32013R1022 J",
-            "change_types": [
-              "MODIFIED"
-            ]
-          },
-          "instruction_parse": {
-            "status": "absent",
-            "detail": "32013R1022, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
-          }
-        },
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only"
-      },
-      "outcome": "unexplained",
-      "sentences": [],
-      "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
-    },
-    {
-      "change": {
         "change_type": "INSERTED",
         "provision": {
           "act": {
@@ -3616,12 +3498,12 @@
           {
             "corpus": "eu",
             "key": "32013R1022",
-            "display_name": "Regulation (EU) No 1022/2013 of the European Parliament and of the Council of 22 October 2013 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority) as regards the conferral of specific tasks on the European Central Bank pursuant to Council Regulation (EU) No 1024/2013"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2013-10-30",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -3635,9 +3517,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "54 annotations in (the act itself, 2013-10-30]",
-            "change_types": []
+            "status": "observed",
+            "detail": "32013R1022 J",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -3648,7 +3532,7 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -3871,7 +3755,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32013R1022 R; 32013R1022 J",
+            "detail": "32013R1022 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -3948,12 +3832,12 @@
           {
             "corpus": "eu",
             "key": "32013R1022",
-            "display_name": "Regulation (EU) No 1022/2013 of the European Parliament and of the Council of 22 October 2013 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority) as regards the conferral of specific tasks on the European Central Bank pursuant to Council Regulation (EU) No 1024/2013"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2013-10-30",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -3967,9 +3851,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "54 annotations in (the act itself, 2013-10-30]",
-            "change_types": []
+            "status": "observed",
+            "detail": "32013R1022 J",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -3980,7 +3866,7 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -4055,7 +3941,8 @@
           "AR 81a"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -4069,7 +3956,7 @@
           "AR 9",
           "AR 18",
           "AR 19",
-          "AR 20",
+          "AR 20a",
           "AR 21",
           "AR 22",
           "AR 25",
@@ -4087,138 +3974,18 @@
           "AR 44",
           "AR 45",
           "AR 47",
-          "AR 52",
+          "AR 52a",
           "AR 63",
-          "AR 81"
+          "AR 81",
+          "AR 81a"
         ],
-        "note": "54 annotations in (the act itself, 2013-10-30]",
+        "note": "54 annotations in (the act itself, 2013-10-30]; 3 annotations named a lettered article this version does not hold",
         "claims": [
           {
-            "location": "AR 4 2.i TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 27 2.1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 41 2 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 1 BI TXT",
+            "location": "AR 20a TXT",
             "change_type": "INSERTED",
             "in_force": "2013-10-30",
             "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 8 1.A TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 40 4.BIS TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 18 1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 40 1.D TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 31 2.B TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 25 1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 9 5.4 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 35 1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32013R1022",
@@ -4237,238 +4004,7 @@
             }
           },
           {
-            "location": "AR 32 3.TER TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 31 2.F TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 42 BI TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 2 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 8 1.L TXT",
-            "change_type": "DELETED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 47 4 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 45 1.3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 20 BI TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 37 1.2 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 8 1.C TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 81 3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 81 BI TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 3.BI TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 19 1.1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 30 3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 BI TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 4.3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 5.3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 31 2.E TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 31 2.D TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 21 1 TXT",
             "change_type": "MODIFIED",
             "in_force": "2013-10-30",
             "source": "32013R1022 R",
@@ -4490,17 +4026,6 @@
             }
           },
           {
-            "location": "AR 35 6.1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 2 2.F TXT",
             "change_type": "MODIFIED",
             "in_force": "2013-10-30",
@@ -4512,40 +4037,7 @@
             }
           },
           {
-            "location": "AR 1 2 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 41 3 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 22 1.BI TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 37 4.1 TXT",
+            "location": "AR 18 3 TXT",
             "change_type": "MODIFIED",
             "in_force": "2013-10-30",
             "source": "32013R1022 R",
@@ -4567,7 +4059,359 @@
             }
           },
           {
+            "location": "AR 4 2.i TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 81 3 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 1 2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 47 4 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 35 6.1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 41 3 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 35 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 8 1.L TXT",
+            "change_type": "DELETED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 25 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 19 1.1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2 BI TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 35 2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 32 3.TER TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 21 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 37 4.1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 18 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 22 1.BI TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 1 BI TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 63 7 TXT",
+            "change_type": "DELETED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 35 7.BI TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 42 BI TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 27 2.1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 52a TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 31 2.B TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 30 3 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 37 1.2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 21 2.1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 31 2.E TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 32 2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 32 3.BI TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 9 5.4 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 81a TXT",
             "change_type": "INSERTED",
             "in_force": "2013-10-30",
             "source": "32013R1022 J",
@@ -4589,10 +4433,10 @@
             }
           },
           {
-            "location": "AR 52 BI TXT",
-            "change_type": "INSERTED",
+            "location": "AR 36 4.3 TXT",
+            "change_type": "MODIFIED",
             "in_force": "2013-10-30",
-            "source": "32013R1022 J",
+            "source": "32013R1022 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32013R1022",
@@ -4600,18 +4444,7 @@
             }
           },
           {
-            "location": "AR 29 2 TXT",
-            "change_type": "INSERTED",
-            "in_force": "2013-10-30",
-            "source": "32013R1022 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32013R1022",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 35 2 TXT",
+            "location": "AR 8 1.C TXT",
             "change_type": "MODIFIED",
             "in_force": "2013-10-30",
             "source": "32013R1022 R",
@@ -4633,7 +4466,18 @@
             }
           },
           {
-            "location": "AR 18 3 TXT",
+            "location": "AR 40 4.BIS TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 40 1.D TXT",
             "change_type": "MODIFIED",
             "in_force": "2013-10-30",
             "source": "32013R1022 R",
@@ -4644,10 +4488,10 @@
             }
           },
           {
-            "location": "AR 63 7 TXT",
-            "change_type": "DELETED",
+            "location": "AR 31 2.F TXT",
+            "change_type": "MODIFIED",
             "in_force": "2013-10-30",
-            "source": "32013R1022 DEL",
+            "source": "32013R1022 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32013R1022",
@@ -4656,6 +4500,28 @@
           },
           {
             "location": "AR 1 5.2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 29 2 TXT",
+            "change_type": "INSERTED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 8 1.A TXT",
             "change_type": "MODIFIED",
             "in_force": "2013-10-30",
             "source": "32013R1022 R",
@@ -4677,7 +4543,29 @@
             }
           },
           {
-            "location": "AR 21 2.1 TXT",
+            "location": "AR 36 5.3 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 41 2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2013-10-30",
+            "source": "32013R1022 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R1022",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 45 1.3 TXT",
             "change_type": "MODIFIED",
             "in_force": "2013-10-30",
             "source": "32013R1022 R",
@@ -4687,7 +4575,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -5288,7 +5177,8 @@
               "display_name": "Regulation (EU) No 1022/2013 of the European Parliament and of the Council of 22 October 2013 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority) as regards the conferral of specific tasks on the European Central Bank pursuant to Council Regulation (EU) No 1024/2013"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -5296,12 +5186,13 @@
         "left": "structural_diff",
         "right": "corpus_metadata",
         "left_units": 31,
-        "right_units": 29,
-        "shared": 27,
-        "precision": 0.8709677419354839,
-        "recall": 0.9310344827586207,
-        "f1": 0.9,
-        "kind_mismatches": 0
+        "right_units": 30,
+        "shared": 30,
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1": 0.9836065573770492,
+        "kind_mismatches": 3,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -5312,55 +5203,43 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
-        "left_units": 29,
+        "left_units": 30,
         "right_units": 31,
-        "shared": 27,
-        "precision": 0.9310344827586207,
-        "recall": 0.8709677419354839,
-        "f1": 0.9,
-        "kind_mismatches": 0
+        "shared": 30,
+        "precision": 1.0,
+        "recall": 0.967741935483871,
+        "f1": 0.9836065573770492,
+        "kind_mismatches": 3,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
       {
-        "unit": "AR 20",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 20a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
           "structural_diff",
+          "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "MODIFIED"
             ]
           ],
           [
@@ -5397,39 +5276,25 @@
         ]
       },
       {
-        "unit": "AR 52",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 52a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
           "structural_diff",
+          "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "MODIFIED"
             ]
           ],
           [
@@ -5442,19 +5307,24 @@
       },
       {
         "unit": "AR 81a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
           "structural_diff",
+          "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "MODIFIED"
             ]
           ],
           [
@@ -5466,11 +5336,9 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 20",
-      "AR 52"
-    ],
-    "instruction_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -5546,6 +5414,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 33,
+      "repaired": 9,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
