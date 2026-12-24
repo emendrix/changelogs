@@ -217,10 +217,10 @@
       "in_force": [
         "2022-07-16"
       ],
-      "updated_on": "2026-09-04",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32019R1009/changes/02019R1009-20220716.json",
-      "sha256": "68805cc79d5d2e91994aecedd8d5145288ee09205d48b6cb34479034c79f85ab",
+      "sha256": "83bf142884de69f2aba4d8614093cfc0f85c6f9b525234c06a1f21f357663c78",
       "diff_only": false,
       "counts": {
         "touched": 4,
@@ -235,9 +235,13 @@
         {
           "kind": "explanations",
           "repaired_on": "2026-09-04"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     }
@@ -553,6 +557,7 @@
         "changed_within": [
           "AN II",
           "AN II PO 1 PTA (f)",
+          "AN II PO 1 PTA (g)",
           "AN II PO 1 PTA (h)",
           "AN II PO 1 PTA (i)",
           "AN II PO 1 PTA (j)",
@@ -565,6 +570,7 @@
           "AN II PTA (c) PTI (iii)",
           "AN II PTA (e)",
           "AN II PO 1a",
+          "AN II PTA (b)",
           "AN II PTI (iii)",
           "AN II PTA (g)",
           "AN II PTA (h)",
@@ -896,6 +902,7 @@
         ],
         "changed_within": [
           "AN IV",
+          "AN IV SCT 1 PTA (d)",
           "AN IV SCT 3",
           "AN IV PTA (g)",
           "AN IV PTA (j)",
