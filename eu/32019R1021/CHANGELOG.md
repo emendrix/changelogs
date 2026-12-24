@@ -957,11 +957,11 @@ The entry for Pentachlorophenol and its salts and esters, which previously carri
 
 Table entries: 0 added, 1 amended, 0 removed: "Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds"
 
-In point 3 of the PFOA entry, the earlier text referred to fluorochemicals with a carbon chain equal to or shorter than 6 atoms, while the later text specifies a perfluoro carbon chain equal to or shorter than 6 atoms. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210222#anx_I)
+In the PFOA entry, point 3 now refers to a perfluoro carbon chain equal to or shorter than 6 atoms, where it previously referred simply to a carbon chain of that length. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210222#anx_I)
 
-In point 4 of the PFOA entry, the earlier text limited the ionising irradiation process for producing PTFE micropowders to up to 400 kilograys, whereas the later text removes that dose limit and simply refers to ionising irradiation. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210222#anx_I)
+Point 4 of the same entry no longer limits the ionising irradiation process for producing PTFE micropowders to up to 400 kilograys, removing that dose qualifier. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20200907#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210222#anx_I)
 
-The later text adds a new point 10 to the PFOA entry, setting a concentration threshold of 2 mg/kg for PFOA, its salts and/or PFOA-related compounds in medical devices other than invasive and implantable devices, and stating that this exemption shall be reviewed and assessed by the Commission no later than 22 February 2023. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210222#anx_I)
+A new point 10 has been added to the PFOA entry setting a concentration threshold of 2 mg/kg for PFOA and its salts and/or PFOA-related compounds present in medical devices other than invasive and implantable devices, with review by the Commission stated as no later than 22 February 2023. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210222#anx_I)
 
 *before* (`02019R1021-20200907`)
 
@@ -974,7 +974,7 @@ The later text adds a new point 10 to the PFOA entry, setting a concentration th
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21753 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21153 characters omitted…]
 
 *after* (`02019R1021-20210222`)
 
@@ -987,7 +987,7 @@ The later text adds a new point 10 to the PFOA entry, setting a concentration th
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22122 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21522 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20210222 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20200907 -->
