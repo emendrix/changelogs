@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -27,6 +27,7 @@
     "touched": 2,
     "substantive": 2,
     "date_only": 0,
+    "textless": 0,
     "disputed": 0,
     "quoted": 0,
     "unexplained": 0
@@ -45,12 +46,13 @@
           "location": "AR 25"
         },
         "heading": "Supplemental information on the label",
-        "before": "Article 25\nSupplemental information on the label\n1. Statements shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous has the physical properties or health properties referred to in sections 1.1 and 1.2 of Annex II.\nThe statements shall be worded in accordance with sections 1.1 and 1.2 of Annex II and Part 2 of Annex III.\nWhere a substance is included in Part 3 of Annex VI, any supplemental hazard statements given therein for the substance shall be included in the supplemental information on the label.\n2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.\nThe statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.\n3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.\n4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that are inconsistent with the classification of that substance or mixture shall not appear on the label or packaging of any substance or mixture.\n5. Where a substance or mixture is classified in accordance with Part 5 of Annex I,\n(a) the hazard pictogram shall not be included on the label;\n(b) the signal words, hazard statements and precautionary statements shall be placed in the supplemental information section of the label.\n6. Where a mixture contains any substance classified as hazardous, it shall be labelled in accordance with Part 2 of Annex II.\nThe statements shall be worded in accordance with Part 3 of Annex III and shall be placed in the supplemental information section of the label.\nThe label shall also include the product identifier referred to in Article 18 and the name, address and telephone number of the supplier of the mixture.\n7. Where under Annex VIII the submitter creates a unique formula identifier, it shall be included in the supplemental information on the label in accordance with the provisions of Section 5 of Part A of that Annex.",
-        "after": "Article 25\nSupplemental information on the label\n1. Statements shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous has the physical properties or health properties referred to in sections 1.1 and 1.2 of Annex II.\nThe statements shall be worded in accordance with sections 1.1 and 1.2 of Annex II and Part 2 of Annex III.\nWhere a substance is included in Part 3 of Annex VI, any supplemental hazard statements given therein for the substance shall be included in the supplemental information on the label.\n2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.\nThe statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.\n3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.\n4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that are inconsistent with the classification of that substance or mixture shall not appear on the label or packaging of any substance or mixture.\n5. Where a substance or mixture is classified in accordance with Part 5 of Annex I,\n(a) the hazard pictogram shall not be included on the label;\n(b) the signal words, hazard statements and precautionary statements shall be placed in the supplemental information section of the label.\n6. Where a mixture contains any substance classified as hazardous, it shall be labelled in accordance with Part 2 of Annex II.\nThe statements shall be worded in accordance with Part 3 of Annex III and shall be placed in the supplemental information section of the label.\nThe label shall also include the product identifier referred to in Article 18 and the name, address and telephone number of the supplier of the mixture.\n7. Where under Annex VIII the submitter creates a unique formula identifier, it shall be included in the supplemental information on the label in accordance with the provisions of Section 5 of Part A of that Annex.\n8. In the case of a bespoke paint for which no submission in accordance with Annex VIII has been made and no corresponding unique formula identifier has been created, the unique formula identifiers of all the mixtures contained in the bespoke paint in a concentration exceeding 0,1 % which themselves are subject to notification under Article 45 shall be included in the supplemental information on the label of the bespoke paint, located together and listed in descending order of the mixtures’ concentration in the bespoke paint, in accordance with the provisions of Section 5 of Part A of Annex VIII.\nIn a case falling within the first subparagraph, where the concentration of a mixture with a unique formula identifier in the bespoke paint exceeds 5 %, the concentration of that mixture shall also be included in the supplemental information on the label of the bespoke paint next to its unique formula identifier, in accordance with Section 3.4 of Part B of Annex VIII.\nFor the purposes of this paragraph, bespoke paint means a paint that is formulated in limited amounts on a tailor-made basis for an individual consumer or professional user at the point of sale by tinting or colour mixing.",
+        "before": "Article 25\nSupplemental information on the label\n1. Statements shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous has the physical properties or health properties referred to in sections 1.1 and 1.2 of Annex II.\nThe statements shall be worded in accordance with sections 1.1 and 1.2 of Annex II and Part 2 of Annex III.\nWhere a substance is included in Part 3 of Annex VI, any supplemental hazard statements given therein for the substance shall be included in the supplemental information on the label.\n2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.\nThe statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.\n3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.\n4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that are inconsistent with the classification of that substance or mixture shall not appear on the label or packaging of any substance or mixture.\n6. Where a mixture contains any substance classified as hazardous, it shall be labelled in accordance with Part 2 of Annex II.\nThe statements shall be worded in accordance with Part 3 of Annex III and shall be placed in the supplemental information section of the label.\nThe label shall also include the product identifier referred to in Article 18 and the name, address and telephone number of the supplier of the mixture.\n7. Where under Annex VIII the submitter creates a unique formula identifier, it shall be included in the supplemental information on the label in accordance with the provisions of Section 5 of Part A of that Annex.",
+        "after": "Article 25\nSupplemental information on the label\n1. Statements shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous has the physical properties or health properties referred to in sections 1.1 and 1.2 of Annex II.\nThe statements shall be worded in accordance with sections 1.1 and 1.2 of Annex II and Part 2 of Annex III.\nWhere a substance is included in Part 3 of Annex VI, any supplemental hazard statements given therein for the substance shall be included in the supplemental information on the label.\n2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.\nThe statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.\n3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.\n4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that are inconsistent with the classification of that substance or mixture shall not appear on the label or packaging of any substance or mixture.\n6. Where a mixture contains any substance classified as hazardous, it shall be labelled in accordance with Part 2 of Annex II.\nThe statements shall be worded in accordance with Part 3 of Annex III and shall be placed in the supplemental information section of the label.\nThe label shall also include the product identifier referred to in Article 18 and the name, address and telephone number of the supplier of the mixture.\n7. Where under Annex VIII the submitter creates a unique formula identifier, it shall be included in the supplemental information on the label in accordance with the provisions of Section 5 of Part A of that Annex.\n8. In the case of a bespoke paint for which no submission in accordance with Annex VIII has been made and no corresponding unique formula identifier has been created, the unique formula identifiers of all the mixtures contained in the bespoke paint in a concentration exceeding 0,1 % which themselves are subject to notification under Article 45 shall be included in the supplemental information on the label of the bespoke paint, located together and listed in descending order of the mixtures’ concentration in the bespoke paint, in accordance with the provisions of Section 5 of Part A of Annex VIII.\nIn a case falling within the first subparagraph, where the concentration of a mixture with a unique formula identifier in the bespoke paint exceeds 5 %, the concentration of that mixture shall also be included in the supplemental information on the label of the bespoke paint next to its unique formula identifier, in accordance with Section 3.4 of Part B of Annex VIII.\nFor the purposes of this paragraph, bespoke paint means a paint that is formulated in limited amounts on a tailor-made basis for an individual consumer or professional user at the point of sale by tinting or colour mixing.",
         "previous_location": null,
         "changed_within": [
           "AR 25 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -85,12 +87,13 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "A new paragraph 8 has been added to Article 25, addressing bespoke paint for which no Annex VIII submission or unique formula identifier exists, requiring that the unique formula identifiers of mixtures contained in that paint above 0.1% concentration and subject to Article 45 notification be included together on the label in descending order of concentration.",
+          "text": "A new paragraph 8 has been added setting out requirements for bespoke paint, covering the inclusion of unique formula identifiers of mixtures contained in it at concentrations above 0.1% that are themselves subject to notification, their ordering by descending concentration, and the additional display of concentration figures for identifiers where the mixture's concentration exceeds 5%.",
           "fallback": false,
           "citations": [
             {
@@ -109,7 +112,7 @@
           ]
         },
         {
-          "text": "The new paragraph also states that where a mixture with a unique formula identifier exceeds 5% concentration in the bespoke paint, that concentration must be shown on the label next to the identifier, and it defines bespoke paint as paint tailor-made for an individual consumer or professional user by tinting or colour mixing at the point of sale.",
+          "text": "The new paragraph also defines bespoke paint as paint formulated in limited amounts on a tailor-made basis for an individual consumer or professional user at the point of sale through tinting or colour mixing.",
           "fallback": false,
           "citations": [
             {
@@ -128,7 +131,7 @@
           ]
         },
         {
-          "text": "No such paragraph 8 was present in the earlier version of Article 25, which ended at paragraph 7.",
+          "text": "All other paragraphs of Article 25, numbered 1 through 7, remain unchanged between the two versions.",
           "fallback": false,
           "citations": [
             {
@@ -143,6 +146,19 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201028#art_25",
               "label": "Art. 25, 02008R1272-20201028"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32008R1272",
+                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
+                },
+                "version": "02008R1272-20201114",
+                "location": "AR 25"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#art_25",
+              "label": "Art. 25, 02008R1272-20201114"
             }
           ]
         }
@@ -231,6 +247,7 @@
           "AN VIII SCT 4.1 PTA (c)",
           "AN VIII SCT 1.4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -265,7 +282,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -445,7 +463,8 @@
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -478,5 +497,28 @@
     "citations_rejected": 0,
     "notes_dropped": 0,
     "coordinates_unsupported": 0
-  }
+  },
+  "repairs": [
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 4129,
+        "output_tokens": 361,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
+    }
+  ],
+  "evidence": [
+    {
+      "location": "AR 25",
+      "occurrence": 0,
+      "digest": "sha256:3818d151020ce9c25b909e2ca66d00a7029a900b85e1b0cabbb1fc1e54795a74"
+    }
+  ]
 }

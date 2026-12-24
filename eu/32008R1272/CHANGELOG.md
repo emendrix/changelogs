@@ -3713,7 +3713,7 @@ In section 1.1.3.2, Notes 8 and 9 were changed from stating that the carcinogen 
 ### `02008R1272-20201028` → `02008R1272-20201114`
 
 - **Act** `eu:32008R1272` · **In force** 2020-11-14 · **Detected** 2026-09-04
-- **Touched** 2 provisions — 2 substantive · 0 date-only · **0 disputed**
+- **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 71 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20201028` · `v2` = `02008R1272-20201114`
@@ -3724,11 +3724,11 @@ In section 1.1.3.2, Notes 8 and 9 were changed from stating that the carcinogen 
 
 *within* `AR 25 PA 8` · *amended by* `32020R1676`
 
-A new paragraph 8 has been added to Article 25, addressing bespoke paint for which no Annex VIII submission or unique formula identifier exists, requiring that the unique formula identifiers of mixtures contained in that paint above 0.1% concentration and subject to Article 45 notification be included together on the label in descending order of concentration. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#art_25)
+A new paragraph 8 has been added setting out requirements for bespoke paint, covering the inclusion of unique formula identifiers of mixtures contained in it at concentrations above 0.1% that are themselves subject to notification, their ordering by descending concentration, and the additional display of concentration figures for identifiers where the mixture's concentration exceeds 5%. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#art_25)
 
-The new paragraph also states that where a mixture with a unique formula identifier exceeds 5% concentration in the bespoke paint, that concentration must be shown on the label next to the identifier, and it defines bespoke paint as paint tailor-made for an individual consumer or professional user by tinting or colour mixing at the point of sale. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#art_25)
+The new paragraph also defines bespoke paint as paint formulated in limited amounts on a tailor-made basis for an individual consumer or professional user at the point of sale through tinting or colour mixing. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#art_25)
 
-No such paragraph 8 was present in the earlier version of Article 25, which ended at paragraph 7. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201028#art_25)
+All other paragraphs of Article 25, numbered 1 through 7, remain unchanged between the two versions. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201028#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201114#art_25)
 
 *before* (`02008R1272-20201028`)
 
@@ -3740,7 +3740,7 @@ No such paragraph 8 was present in the earlier version of Article 25, which ende
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 1065 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 781 characters omitted…]
 
 *after* (`02008R1272-20201114`)
 
@@ -3752,7 +3752,7 @@ No such paragraph 8 was present in the earlier version of Article 25, which ende
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 2263 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 1979 characters omitted…]
 
 **MODIFIED · Annex VIII — HARMONISED INFORMATION RELATING TO EMERGENCY HEALTH RESPONSE AND PREVENTATIVE MEASURES** · applies from: unchanged
 
