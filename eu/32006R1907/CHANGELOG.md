@@ -4059,7 +4059,7 @@ Both versions are cut off before the end of the annex, so any substantive differ
 
 - **Act** `eu:32006R1907` · **In force** 2012-01-10, 2012-02-18 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 156 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20111210` · `v2` = `02006R1907-20120601`
 
@@ -4239,13 +4239,11 @@ The six entries already present in the earlier version are carried over with the
 
 *within* `AN XVII`, `AN XVII APP 1`, `AN XVII APP 2`, `AN XVII APP 4`, `AN XVII APP 5`, `AN XVII APP 6`, `AN XVII APP 11` · *dates* +2013-06-01 · *amended by* `32011R0494`, `32012R0109`
 
-Table entries: 383 added, 22 amended, 0 removed: Entry 28, Index No 028-003-00-2, Index No 028-006-00-9, Index No 028-007-00-4, Index No 028-008-00-X, Index No 028-009-00-5, Index No 028-010-00-0, Index No 028-011-00-6, Index No 028-012-00-1, Index No 028-013-00-7 and 395 more
+Table entries: 383 added, 22 amended, 4 removed: Entry 28, Index No 028-003-00-2, Index No 028-006-00-9, Index No 028-007-00-4, Index No 028-008-00-X, Index No 028-009-00-5, Index No 028-010-00-0, Index No 028-011-00-6, Index No 028-012-00-1, Index No 028-013-00-7 and 399 more
 
-A new derogation was added to the entries-28-to-30 conditions of restriction, exempting substances listed in Appendix 11, column 1, for the applications or uses listed in Appendix 11, column 2, with the derogation applying until any date specified in column 2 of that appendix. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII)
+The derogation list under entries 28 to 30 gains a new exception, adding point (e) which exempts substances listed in Appendix 11, column 1, for the applications or uses listed in column 2, with the derogation running until any date specified there. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII)
 
-This exemption did not appear among the derogations to paragraph 1 of the entries 28 to 30 conditions in the earlier text. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20111210#anx_XVII)
-
-The visible text is cut off before the rest of the differences across the listed appendices can be seen, so only this addition can be described. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII)
+Aside from this addition and accompanying formatting adjustments throughout the entries, the substantive wording of the restrictions and conditions shown remains the same between the two versions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20111210#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII)
 
 *before* (`02006R1907-20111210`)
 
@@ -4275,7 +4273,7 @@ The visible text is cut off before the rest of the differences across the listed
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Directive 1 […truncated by emendrix: 427803 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Directive 1 […truncated by emendrix: 377539 characters omitted…]
 
 *after* (`02006R1907-20120601`)
 
@@ -4316,7 +4314,7 @@ The visible text is cut off before the rest of the differences across the listed
 > EC No 200-831-0
 > Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Dir […truncated by emendrix: 540371 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Dir […truncated by emendrix: 489890 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20120601 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20090627 -->
