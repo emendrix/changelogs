@@ -4325,7 +4325,7 @@ The visible text is cut off before the rest of the differences across the listed
 
 - **Act** `eu:32006R1907` · **In force** 2009-06-27 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20090220` · `v2` = `02006R1907-20090627`
 
@@ -4335,13 +4335,13 @@ The visible text is cut off before the rest of the differences across the listed
 
 *within* `AN XVII`, `AN XVII APP 1`, `AN XVII APP 2`, `AN XVII APP 3`, `AN XVII APP 4`, `AN XVII APP 5`, `AN XVII APP 6`, `AN XVII APP 8`, `AN XVII APP 9`, `AN XVII APP 10` · *dates* -1975-05-20 -1985-10-01 -1986-06-30 -1987-07-23 -1991-12-12 -2007-06-15 -2008-01-01 -2008-12-31 +2002-03-18 +2003-05-26 +2003-07-17 +2004-08-15 +2006-12-27 +2007-09-05 +2007-09-30 +2007-10-03 +2008-06-27 +2009-04-03 +2009-10-03 +2010-06-27 +2010-12-27 +2011-06-01 +2011-06-27 +2014-07-01 · *amended by* `32009R0552`
 
-Table entries: 7 added, 40 amended, 2 removed: Entry 1, Entry 2, Entry 3, Entry 4, Entry 5, Entry 6, Entry 7, Entry 8, Entry 9, Entry 10 and 39 more
+Table entries: 7 added, 275 amended, 145 removed: Entry 1, Entry 2, Entry 3, Entry 4, Entry 5, Entry 6, Entry 7, Entry 8, Entry 9, Entry 10 and 417 more
 
-The annex's introductory material and footnote references have been replaced, adding a new export-related exemption statement and a different set of Official Journal citations in place of the earlier ones. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII)
+The annex's introductory material changed, replacing earlier footnoted Official Journal references and dates with a different set of Official Journal citations and adding a new general statement that restrictions on substances incorporated from Directive 76/769/EEC (entries 1 to 58) do not apply to storage, keeping, treatment, filling into containers, or transfer between containers for export, unless manufacture of the substance is prohibited. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII)
 
-Many individual entries, such as those for PCTs, vinyl chloride, benzene, asbestos, cadmium and several other substances, have had their restriction wording rephrased into a more uniform 'shall not be placed on the market, or used' structure, with numeric thresholds and cross-references updated and some entries gaining new sub-paragraphs or CAS/EC numbers. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII)
+Across numbered entries such as PCTs, vinyl chloride, benzene, asbestos, mercury, arsenic, organostannic compounds, cadmium, nickel, and others, the wording of the restriction conditions was substantially rewritten, with many provisions reformulated to state that substances, mixtures or articles "shall not be placed on the market, or used" rather than the earlier phrasing, and with new sub-paragraphs, derogations, and labelling obligations on suppliers added or altered, including a new entry 18a on mercury in measuring devices. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
 
-The appendices listed as differing (1 through 10, excluding 7) also change alongside the main annex text, though the visible material is truncated before the full extent of those appendix changes can be described. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII)
+Numerous identification numbers (CAS and EC/EINECS numbers), cross-references to other legislation, and numeric thresholds were also updated or corrected throughout the entries, and the provided text is truncated before the full extent of further changes, including those in the appendices, can be seen. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
 
 *before* (`02006R1907-20090220`)
 
@@ -4358,7 +4358,7 @@ The appendices listed as differing (1 through 10, excluding 7) also change along
 > (a) closed-system electrical equipment transformers, resistors and inductors;
 > (b) large condensers (≥ 1 kg total weight);
 > (c) small condensers;
-> (d) heat-transmitting fluids in closed-circu […truncated by emendrix: 406269 characters omitted…]
+> (d) heat-transmitting fluids in closed-circu […truncated by emendrix: 405772 characters omitted…]
 
 *after* (`02006R1907-20090627`)
 
@@ -4387,7 +4387,7 @@ The appendices listed as differing (1 through 10, excluding 7) also change along
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures, which are regarded as dangerous according to the definitions in Council Directive 67/548/E […truncated by emendrix: 416582 characters omitted…]
+> 3. Liquid substances or mixtures, which are regarded as dangerous according to the definitions in Council Directive 67/548/E […truncated by emendrix: 369696 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20090627 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20090220 -->
