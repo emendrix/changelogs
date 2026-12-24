@@ -1515,22 +1515,19 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1657
 
 *within* `AN III` · *dates* +2022-01-26 +2022-04-22 · *amended by* `32021R1099`, `32017R1410`
 
-Table entries: 1 added, 0 amended, 0 removed: Reference number 321
+Table entries: 1 added, 0 amended, 1 removed: Reference number 79, Reference number 321
 
-A new footnote sentence has been added stating that from 26 January 2022 hair dye and self-tanning products containing that substance and not complying with the restrictions shall not be placed on the Union market, and that from 22 April 2022 such products not complying with the restrictions shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III)
+The after text adds a new footnote stating that from 26 January 2022 hair dye and self-tanning products containing a particular substance that do not comply with the restrictions shall not be placed on the Union market, and from 22 April 2022 such non-complying products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III)
 
-This sentence does not appear among the footnotes in the earlier version of the Annex. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III)
+This footnote does not appear in the before text, which ends its list of general notes with the entry concerning products placed or made available from 3 June 2021 and 3 September 2021. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III)
 
-Both texts are truncated before the end of the substance table, so any further differences in the table entries beyond what is shown cannot be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III)
+Both texts are truncated before the end of the Annex's substance table, so no further differences beyond this added note can be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III)
 
 *before* (`02009R1223-20210617`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -1541,16 +1538,16 @@ Both texts are truncated before the end of the substance table, so any further d
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 165191 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The fr […truncated by emendrix: 162836 characters omitted…]
 
 *after* (`02009R1223-20210823`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -1561,7 +1558,10 @@ Both texts are truncated before the end of the substance table, so any further d
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 165692 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The fr […truncated by emendrix: 162986 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20210823 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20210617 -->
