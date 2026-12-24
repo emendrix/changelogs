@@ -3076,11 +3076,11 @@ Table entries: 39 added, 17 amended, 0 removed: Index No 014-001-00-9, Index No 
 
 Table entries: none changed.
 
-A new Note X has been added to the list of notes relating to the identification, classification and labelling of substances in section 1.1.3.1, describing classification based only on the properties of the part of the substance common to all substances in the entry, with the non-common part requiring separate evaluation for possibly more severe or broader classification. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20230731#anx_VI)
+A new Note X has been added to the list of notes relating to the identification, classification and labelling of substances in section 1.1.3.1, describing how classification for an entry based only on properties common to all substances in the entry must be evaluated against the properties of the non-common part to assess whether more severe or broader classifications apply. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20230731#anx_VI)
 
-Two new notes, Note 11 and Note 12, have been added to the list of notes relating to the classification and labelling of mixtures in section 1.1.3.2, both addressing when a mixture must be classified as a reproductive toxicant based on summed concentrations of relevant substances. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20230731#anx_VI)
+Two new notes, Note 11 and Note 12, have been added to the list of notes relating to the classification and labelling of mixtures in section 1.1.3.2, addressing when mixtures are to be classified as reproductive toxicants based on summed concentrations of boron compounds or of substances covered by the relevant entry. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20230731#anx_VI)
 
-The corresponding before text in section 1.1.3.1 ends with Note W and the before text in section 1.1.3.2 ends with Note 10, without these additional notes present. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20230420#anx_VI)
+The corresponding sections in the earlier text contained neither Note X nor Notes 11 and 12. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20230420#anx_VI)
 
 *before* (`02008R1272-20230420`)
 
@@ -3093,7 +3093,7 @@ The corresponding before text in section 1.1.3.1 ends with Note W and the before
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2024681 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1094589 characters omitted…]
 
 *after* (`02008R1272-20230731`)
 
@@ -3106,7 +3106,7 @@ The corresponding before text in section 1.1.3.1 ends with Note W and the before
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2025883 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1095791 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20230731 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20230420 -->
