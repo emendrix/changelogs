@@ -1968,20 +1968,17 @@ Table entries: 12 added, 0 amended, 0 removed: Reference number 1612, Reference 
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 98
 
-One footnote changes wording slightly, replacing "For use as a preservative, see Annex V, No. 3" with "For use as a preservative see Annex V, No 3", a minor punctuation adjustment. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
+One footnote sentence changed from stating that a restriction applies solely to products which might be used for children under 3 years of age and which remain in prolonged contact with the skin, to stating that it applies solely to products which might be used for children under 3 years of age, dropping the phrase about prolonged skin contact. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
 
-Another footnote is shortened by removing the clause about remaining in prolonged contact with the skin, so it now reads only that it is solely for products which might be used for children under 3 years of age. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
+A separate footnote also changed wording from "For use as a preservative, see Annex V, No 3" to "For use as a preservative see Annex V, No 3", removing the comma after "use". [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
 
-The remainder of the visible text, including the numbered substance entries, appears unchanged between the two versions, though both texts were truncated before the full annex could be compared. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
+Beyond these two footnote wording changes, the remainder of the visible Annex III text is identical between the two versions, and the text provided is truncated before the end of the entry list. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
 
 *before* (`02009R1223-20191218`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -1992,16 +1989,15 @@ The remainder of the visible text, including the numbered substance entries, app
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> Directive […truncated by emendrix: 159632 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maxim […truncated by emendrix: 157277 characters omitted…]
 
 *after* (`02009R1223-20200501`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -2012,7 +2008,10 @@ The remainder of the visible text, including the numbered substance entries, app
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 159768 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The fr […truncated by emendrix: 157413 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
@@ -2020,11 +2019,11 @@ The remainder of the visible text, including the numbered substance entries, app
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 3
 
-Entry 3, covering salicylic acid and its salts, is restructured so that salicylic acid itself is now listed on its own line with its own CAS and EC numbers, separated from the other salicylate salts, which are grouped on a second line with their own identifiers. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_V)
+Entry 3, covering salicylic acid and its salts, has been split into two separate rows, one for salicylic acid itself and one for the other listed salicylate salts and esters, each with its own CAS and EC numbers. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_V)
 
-The conditions and wording column for entry 3 now adds statements that salicylic acid is not to be used in products for children under 3 years of age, not to be used in oral products, and not to be used in applications that may lead to exposure of the end-user's lungs by inhalation, alongside the restriction that the other salicylate salts are not to be used in products for children under 3 years of age except for shampoos. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_V)
+The conditions and wording column for salicylic acid now adds restrictions on use in oral products and on applications that could expose the end user's lungs by inhalation, which were not present before. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_V)
 
-A minor wording change also occurs in the preamble note that previously read "For use other than as a preservative, see Annex III, No. 98," which now reads "For uses other than preservative, see Annex III, No 98." [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_V)
+A preamble footnote referencing Annex III entry 98 was reworded from describing use for a preservative to describing uses other than a preservative. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_V)
 
 *before* (`02009R1223-20191218`)
 
@@ -2037,7 +2036,6 @@ A minor wording change also occurs in the preamble note that previously read "Fo
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For use other than as a preservative, see Annex III, No. 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
 > For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
@@ -2047,7 +2045,8 @@ A minor wording change also occurs in the preamble note that previously read "Fo
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on […truncated by emendrix: 14299 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, […truncated by emendrix: 13789 characters omitted…]
 
 *after* (`02009R1223-20200501`)
 
@@ -2060,7 +2059,6 @@ A minor wording change also occurs in the preamble note that previously read "Fo
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
 > For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
@@ -2070,7 +2068,8 @@ A minor wording change also occurs in the preamble note that previously read "Fo
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on a lar […truncated by emendrix: 14548 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, see A […truncated by emendrix: 14038 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20200501 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20191218 -->
