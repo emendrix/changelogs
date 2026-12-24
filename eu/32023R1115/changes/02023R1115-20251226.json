@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 30,
-    "unchanged_units": 14,
-    "disputed": 6
+    "unchanged_units": 12,
+    "disputed": 5
   },
   "counts": {
     "touched": 30,
-    "substantive": 28,
+    "substantive": 30,
     "date_only": 0,
-    "textless": 2,
-    "disputed": 6,
+    "textless": 0,
+    "disputed": 5,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 0
   },
   "changes": [
     {
@@ -46,8 +46,8 @@
           "location": "AR 2"
         },
         "heading": "Definitions",
-        "before": "Article 2\nDefinitions\nFor the purposes of this Regulation, the following definitions apply:\n(1) relevant commodities means cattle, cocoa, coffee, oil palm, rubber, soya and wood;\n(2) relevant products means products listed in Annex I that contain, have been fed with or have been made using relevant commodities;\n(3) deforestation means the conversion of forest to agricultural use, whether human-induced or not;\n(4) forest means land spanning more than 0,5 hectares with trees higher than 5 metres and a canopy cover of more than 10 %, or trees able to reach those thresholds in situ, excluding land that is predominantly under agricultural or urban land use;\n(5) agricultural use means the use of land for the purpose of agriculture, including for agricultural plantations and set-aside agricultural areas, and for rearing livestock;\n(6) agricultural plantation means land with tree stands in agricultural production systems, such as fruit tree plantations, oil palm plantations, olive orchards and agroforestry systems where crops are grown under tree cover; it includes all plantations of relevant commodities other than wood; agricultural plantations are excluded from the definition of forest;\n(7) forest degradation means structural changes to forest cover, taking the form of the conversion of:\n(a) primary forests or naturally regenerating forests into plantation forests or into other wooded land; or\n(b) primary forests into planted forests;\n(8) primary forest means naturally regenerated forest of native tree species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed;\n(9) naturally regenerating forest means forest predominantly composed of trees established through natural regeneration; it includes any of the following:\n(a) forests for which it is not possible to distinguish whether planted or naturally regenerated;\n(b) forests with a mix of naturally regenerated native tree species and planted or seeded trees, and where the naturally regenerated trees are expected to constitute the major part of the growing stock at stand maturity;\n(c) coppice from trees originally established through natural regeneration;\n(d) naturally regenerated trees of introduced species;\n(10) planted forest means forest predominantly composed of trees established through planting and/or deliberate seeding, provided that the planted or seeded trees are expected to constitute more than 50 % of the growing stock at maturity; it includes coppice from trees that were originally planted or seeded;\n(11) plantation forest means a planted forest that is intensively managed and meets, at planting and stand maturity, all the following criteria: one or two species, even age class, and regular spacing; it includes short rotation plantations for wood, fibre and energy, and excludes forests planted for protection or ecosystem restoration, as well as forests established through planting or seeding, which at stand maturity resemble or will resemble naturally regenerating forests;\n(12) other wooded land means land not classified as forest spanning more than 0,5 hectares, with trees higher than 5 metres and a canopy cover of 5 to 10 %, or trees able to reach those thresholds in situ, or with a combined cover of shrubs, bushes and trees above 10 %, excluding land that is predominantly under agricultural or urban land use;\n(13) deforestation-free means:\n(a) that the relevant products contain, have been fed with or have been made using, relevant commodities that were produced on land that has not been subject to deforestation after 31 December, 2020; and\n(b) in the case of relevant products that contain or have been made using wood, that the wood has been harvested from the forest without inducing forest degradation after 31 December, 2020;\n(14) produced means grown, harvested, obtained from or raised on relevant plots of land or, as regards cattle, on establishments;\n(15) operator means any natural or legal person who, in the course of a commercial activity, places relevant products on the market or exports them;\n(16) placing on the market means the first making available of a relevant commodity or relevant product on the Union market;\n(17) trader means any person in the supply chain other than the operator who, in the course of a commercial activity, makes relevant products available on the market;\n(18) making available on the market means any supply of a relevant product for distribution, consumption or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge;\n(19) in the course of a commercial activity means for the purpose of processing, for distribution to commercial or non-commercial consumers, or for use in the business of the operator or trader itself;\n(20) person means a natural person, a legal person or any association of persons which is not a legal person, but which is recognised under Union or national law as having the capacity to perform legal acts;\n(21) person established in the Union means:\n(a) in the case of a natural person, any person whose place of residence is in the Union;\n(b) in the case of a legal person or an association of persons, any person whose registered office, central headquarters or a permanent business establishment is in the Union;\n(22) authorised representative means any natural or legal person established in the Union who, in accordance with Article 6, has received a written mandate from an operator or from a trader to act on its behalf in relation to specified tasks with regard to the operator’s or the trader’s obligations under this Regulation;\n(23) country of origin means a country or territory as referred to in Article 60 of Regulation (EU) No 952/2013;\n(24) country of production means the country or territory where the relevant commodity or the relevant commodity used in the production of, or contained in, a relevant product was produced;\n(25) non-compliant products means relevant products that do not comply with Article 3;\n(26) negligible risk means the level of risk that applies to relevant commodities and relevant products, where, on the basis of a full assessment of product-specific and general information, and, where necessary, of the application of the appropriate mitigation measures, those commodities or products show no cause for concern as being not in compliance with Article 3, point (a) or (b);\n(27) plot of land means land within a single real-estate property, as recognised by the law of the country of production, which enjoys sufficiently homogeneous conditions to allow an evaluation of the aggregate level of risk of deforestation and forest degradation associated with relevant commodities produced on that land;\n(28) geolocation means the geographical location of a plot of land described by means of latitude and longitude coordinates corresponding to at least one latitude and one longitude point and using at least six decimal digits; for plots of land of more than four hectares used for the production of the relevant commodities other than cattle, this shall be provided using polygons with sufficient latitude and longitude points to describe the perimeter of each plot of land;\n(29) establishment means any premises, structure, or, in the case of open-air farming, any environment or place, where livestock are kept, on a temporary or permanent basis;\n(30) micro, small and medium-sized enterprises or SMEs means micro, small and medium-sized undertakings as defined in Article 3 of Directive 2013/34/EU of the European Parliament and of the CouncilDirective 2013/34/EU of the European Parliament and of the Council of 26 June 2013 on the annual financial statements, consolidated financial statements and related reports of certain types of undertakings, amending Directive 2006/43/EC of the European Parliament and of the Council and repealing Council Directives 78/660/EEC and 83/349/EEC (OJ L 182, 29.6.2013, p. 19).;\n(31) substantiated concern means a duly reasoned claim based on objective and verifiable information regarding non-compliance with this Regulation and which could require the intervention of competent authorities;\n(32) competent authorities means the authorities designated under Article 14(1);\n(33) customs authorities means customs authorities as defined in Article 5, point (1), of Regulation (EU) No 952/2013;\n(34) customs territory means territory as defined in Article 4 of Regulation (EU) No 952/2013;\n(35) third country means a country or territory outside the customs territory of the Union;\n(36) release for free circulation means the procedure laid down in Article 201 of Regulation (EU) No 952/2013;\n(37) export means the procedure laid down in Article 269 of Regulation (EU) No 952/2013;\n(38) relevant products entering the market means relevant products from third countries placed under the customs procedure release for free circulation that are intended to be placed on the Union market and are not intended for private use or consumption within the customs territory of the Union;\n(39) relevant products leaving the market means relevant products placed under the customs procedure export;\n(40) relevant legislation of the country of production means the laws applicable in the country of production concerning the legal status of the area of production in terms of:\n(a) land use rights;\n(b) environmental protection;\n(c) forest-related rules, including forest management and biodiversity conservation, where directly related to wood harvesting;\n(d) third parties’ rights;\n(e) labour rights;\n(f) human rights protected under international law;\n(g) the principle of free, prior and informed consent (FPIC), including as set out in the UN Declaration on the Rights of Indigenous Peoples;\n(h) tax, anti-corruption, trade and customs regulations.",
-        "after": "Article 2\nDefinitions\nFor the purposes of this Regulation, the following definitions apply:\n(1) relevant commodities means cattle, cocoa, coffee, oil palm, rubber, soya and wood;\n(2) relevant products means products listed in Annex I that contain, have been fed with or have been made using relevant commodities;\n(3) deforestation means the conversion of forest to agricultural use, whether human-induced or not;\n(4) forest means land spanning more than 0,5 hectares with trees higher than 5 metres and a canopy cover of more than 10 %, or trees able to reach those thresholds in situ, excluding land that is predominantly under agricultural or urban land use;\n(5) agricultural use means the use of land for the purpose of agriculture, including for agricultural plantations and set-aside agricultural areas, and for rearing livestock;\n(6) agricultural plantation means land with tree stands in agricultural production systems, such as fruit tree plantations, oil palm plantations, olive orchards and agroforestry systems where crops are grown under tree cover; it includes all plantations of relevant commodities other than wood; agricultural plantations are excluded from the definition of forest;\n(7) forest degradation means structural changes to forest cover, taking the form of the conversion of:\n(a) primary forests or naturally regenerating forests into plantation forests or into other wooded land; or\n(b) primary forests into planted forests;\n(8) primary forest means naturally regenerated forest of native tree species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed;\n(9) naturally regenerating forest means forest predominantly composed of trees established through natural regeneration; it includes any of the following:\n(a) forests for which it is not possible to distinguish whether planted or naturally regenerated;\n(b) forests with a mix of naturally regenerated native tree species and planted or seeded trees, and where the naturally regenerated trees are expected to constitute the major part of the growing stock at stand maturity;\n(c) coppice from trees originally established through natural regeneration;\n(d) naturally regenerated trees of introduced species;\n(10) planted forest means forest predominantly composed of trees established through planting and/or deliberate seeding, provided that the planted or seeded trees are expected to constitute more than 50 % of the growing stock at maturity; it includes coppice from trees that were originally planted or seeded;\n(11) plantation forest means a planted forest that is intensively managed and meets, at planting and stand maturity, all the following criteria: one or two species, even age class, and regular spacing; it includes short rotation plantations for wood, fibre and energy, and excludes forests planted for protection or ecosystem restoration, as well as forests established through planting or seeding, which at stand maturity resemble or will resemble naturally regenerating forests;\n(12) other wooded land means land not classified as forest spanning more than 0,5 hectares, with trees higher than 5 metres and a canopy cover of 5 to 10 %, or trees able to reach those thresholds in situ, or with a combined cover of shrubs, bushes and trees above 10 %, excluding land that is predominantly under agricultural or urban land use;\n(13) deforestation-free means:\n(a) that the relevant products contain, have been fed with or have been made using, relevant commodities that were produced on land that has not been subject to deforestation after 31 December, 2020; and\n(b) in the case of relevant products that contain or have been made using wood, that the wood has been harvested from the forest without inducing forest degradation after 31 December, 2020;\n(14) produced means grown, harvested, obtained from or raised on relevant plots of land or, as regards cattle, on establishments;\n(15) operator means any natural or legal person who, in the course of a commercial activity, places relevant products on the market or exports them, excluding downstream operators;\n(15a) micro or small primary operator means an operator who is a natural person or a micro-undertaking or small undertaking, within the meaning of Article 3(1) and Article 3(2), first subparagraph, respectively, of Directive 2013/34/EU of the European Parliament and of the CouncilDirective 2013/34/EU of the European Parliament and of the Council of 26 June 2013 on the annual financial statements, consolidated financial statements and related reports of certain types of undertakings, amending Directive 2006/43/EC of the European Parliament and of the Council and repealing Council Directives 78/660/EEC and 83/349/EEC (OJ L 182, 29.6.2013, p. 19, ELI: http://data.europa.eu/eli/dir/2013/34/oj)., irrespective of its legal form, established in a country classified as low risk in accordance with Article 29 of this Regulation, and who, in the course of a commercial activity, places on the market or exports relevant products that this operator itself has grown, harvested, obtained from or raised on relevant plots of land, or, as regards cattle, on establishments located in that country; this includes operators who exceed the limits of at least two of the three criteria set out in Article 3(1) and (2), first subparagraph, of Directive 2013/34/EU but who can demonstrate that the parts of their balance sheet total, net turnover and average number of employees during the financial year, related to the relevant commodities and the relevant products, do not exceed the limits of at least two of three of those criteria;\n(15b) downstream operator means any natural or legal person who, in the course of a commercial activity, places on the market or exports relevant products made using relevant products, all of which are covered by a due diligence statement or by a simplified declaration;\n(16) placing on the market means the first making available of a relevant commodity or relevant product on the Union market;\n(17) trader means any person in the supply chain other than the operator or downstream operator who, in the course of a commercial activity, makes relevant products available on the market;\n(18) making available on the market means any supply of a relevant product for distribution, consumption or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge;\n(19) in the course of a commercial activity means for the purpose of processing, for distribution to commercial or non-commercial consumers, or for use in the business of the operator, downstream operator or trader itself;\n(20) person means a natural person, a legal person or any association of persons which is not a legal person, but which is recognised under Union or national law as having the capacity to perform legal acts;\n(21) person established in the Union means:\n(a) in the case of a natural person, any person whose place of residence is in the Union;\n(b) in the case of a legal person or an association of persons, any person whose registered office, central headquarters or a permanent business establishment is in the Union;\n(22) authorised representative means any natural or legal person established in the Union who, in accordance with Article 6, has received a written mandate from an operator to act on its behalf in relation to specified tasks with regard to the operator’s obligations under this Regulation;\n(23) country of origin means a country or territory as referred to in Article 60 of Regulation (EU) No 952/2013;\n(24) country of production means the country or territory where the relevant commodity or the relevant commodity used in the production of, or contained in, a relevant product was produced;\n(25) non-compliant products means relevant products that do not comply with Article 3;\n(26) negligible risk means the level of risk that applies to relevant commodities and relevant products, where, on the basis of a full assessment of product-specific and general information, and, where necessary, of the application of the appropriate mitigation measures, those commodities or products show no cause for concern as being not in compliance with Article 3, point (a) or (b);\n(27) plot of land means land within a single real-estate property, as recognised by the law of the country of production, which enjoys sufficiently homogeneous conditions to allow an evaluation of the aggregate level of risk of deforestation and forest degradation associated with relevant commodities produced on that land;\n(28) geolocation means the geographical location of a plot of land described by means of latitude and longitude coordinates corresponding to at least one latitude and one longitude point and using at least six decimal digits; for plots of land of more than four hectares used for the production of the relevant commodities other than cattle, this shall be provided using polygons with sufficient latitude and longitude points to describe the perimeter of each plot of land;\n(29) establishment means any premises, structure, or, in the case of open-air farming, any environment or place, where livestock are kept, on a temporary or permanent basis;\n(30) micro, small and medium-sized enterprises or SMEs means micro, small and medium-sized undertakings, irrespective of their legal form, within the meaning of Article 3(1), Article 3(2), first subparagraph, and Article 3(3), respectively, of Directive 2013/34/EU;\n(31) substantiated concern means a duly reasoned claim based on objective and verifiable information regarding non-compliance with this Regulation and which could require the intervention of competent authorities;\n(32) competent authorities means the authorities designated under Article 14(1);\n(33) customs authorities means customs authorities as defined in Article 5, point (1), of Regulation (EU) No 952/2013;\n(34) customs territory means territory as defined in Article 4 of Regulation (EU) No 952/2013;\n(35) third country means a country or territory outside the customs territory of the Union;\n(36) release for free circulation means the procedure laid down in Article 201 of Regulation (EU) No 952/2013;\n(37) export means the procedure laid down in Article 269 of Regulation (EU) No 952/2013;\n(38) relevant products entering the market means relevant products from third countries placed under the customs procedure release for free circulation that are intended to be placed on the Union market and are not intended for private use or consumption within the customs territory of the Union;\n(39) relevant products leaving the market means relevant products placed under the customs procedure export;\n(40) relevant legislation of the country of production means the laws applicable in the country of production concerning the legal status of the area of production in terms of:\n(a) land use rights;\n(b) environmental protection;\n(c) forest-related rules, including forest management and biodiversity conservation, where directly related to wood harvesting;\n(d) third parties’ rights;\n(e) labour rights;\n(f) human rights protected under international law;\n(g) the principle of free, prior and informed consent (FPIC), including as set out in the UN Declaration on the Rights of Indigenous Peoples;\n(h) tax, anti-corruption, trade and customs regulations.",
+        "before": "Article 2\nDefinitions\nFor the purposes of this Regulation, the following definitions apply:\n(1) relevant commodities means cattle, cocoa, coffee, oil palm, rubber, soya and wood;\n(2) relevant products means products listed in Annex I that contain, have been fed with or have been made using relevant commodities;\n(3) deforestation means the conversion of forest to agricultural use, whether human-induced or not;\n(4) forest means land spanning more than 0,5 hectares with trees higher than 5 metres and a canopy cover of more than 10 %, or trees able to reach those thresholds in situ, excluding land that is predominantly under agricultural or urban land use;\n(5) agricultural use means the use of land for the purpose of agriculture, including for agricultural plantations and set-aside agricultural areas, and for rearing livestock;\n(6) agricultural plantation means land with tree stands in agricultural production systems, such as fruit tree plantations, oil palm plantations, olive orchards and agroforestry systems where crops are grown under tree cover; it includes all plantations of relevant commodities other than wood; agricultural plantations are excluded from the definition of forest;\n(7) forest degradation means structural changes to forest cover, taking the form of the conversion of:\n(a) primary forests or naturally regenerating forests into plantation forests or into other wooded land; or\n(b) primary forests into planted forests;\n(8) primary forest means naturally regenerated forest of native tree species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed;\n(9) naturally regenerating forest means forest predominantly composed of trees established through natural regeneration; it includes any of the following:\n(a) forests for which it is not possible to distinguish whether planted or naturally regenerated;\n(b) forests with a mix of naturally regenerated native tree species and planted or seeded trees, and where the naturally regenerated trees are expected to constitute the major part of the growing stock at stand maturity;\n(c) coppice from trees originally established through natural regeneration;\n(d) naturally regenerated trees of introduced species;\n(10) planted forest means forest predominantly composed of trees established through planting and/or deliberate seeding, provided that the planted or seeded trees are expected to constitute more than 50 % of the growing stock at maturity; it includes coppice from trees that were originally planted or seeded;\n(11) plantation forest means a planted forest that is intensively managed and meets, at planting and stand maturity, all the following criteria: one or two species, even age class, and regular spacing; it includes short rotation plantations for wood, fibre and energy, and excludes forests planted for protection or ecosystem restoration, as well as forests established through planting or seeding, which at stand maturity resemble or will resemble naturally regenerating forests;\n(12) other wooded land means land not classified as forest spanning more than 0,5 hectares, with trees higher than 5 metres and a canopy cover of 5 to 10 %, or trees able to reach those thresholds in situ, or with a combined cover of shrubs, bushes and trees above 10 %, excluding land that is predominantly under agricultural or urban land use;\n(13) deforestation-free means:\n(a) that the relevant products contain, have been fed with or have been made using, relevant commodities that were produced on land that has not been subject to deforestation after 31 December, 2020; and\n(b) in the case of relevant products that contain or have been made using wood, that the wood has been harvested from the forest without inducing forest degradation after 31 December, 2020;\n(14) produced means grown, harvested, obtained from or raised on relevant plots of land or, as regards cattle, on establishments;\n(15) operator means any natural or legal person who, in the course of a commercial activity, places relevant products on the market or exports them;\n(16) placing on the market means the first making available of a relevant commodity or relevant product on the Union market;\n(17) trader means any person in the supply chain other than the operator who, in the course of a commercial activity, makes relevant products available on the market;\n(18) making available on the market means any supply of a relevant product for distribution, consumption or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge;\n(19) in the course of a commercial activity means for the purpose of processing, for distribution to commercial or non-commercial consumers, or for use in the business of the operator or trader itself;\n(20) person means a natural person, a legal person or any association of persons which is not a legal person, but which is recognised under Union or national law as having the capacity to perform legal acts;\n(21) person established in the Union means:\n(a) in the case of a natural person, any person whose place of residence is in the Union;\n(b) in the case of a legal person or an association of persons, any person whose registered office, central headquarters or a permanent business establishment is in the Union;\n(22) authorised representative means any natural or legal person established in the Union who, in accordance with Article 6, has received a written mandate from an operator or from a trader to act on its behalf in relation to specified tasks with regard to the operator’s or the trader’s obligations under this Regulation;\n(23) country of origin means a country or territory as referred to in Article 60 of Regulation (EU) No 952/2013;\n(24) country of production means the country or territory where the relevant commodity or the relevant commodity used in the production of, or contained in, a relevant product was produced;\n(25) non-compliant products means relevant products that do not comply with Article 3;\n(26) negligible risk means the level of risk that applies to relevant commodities and relevant products, where, on the basis of a full assessment of product-specific and general information, and, where necessary, of the application of the appropriate mitigation measures, those commodities or products show no cause for concern as being not in compliance with Article 3, point (a) or (b);\n(27) plot of land means land within a single real-estate property, as recognised by the law of the country of production, which enjoys sufficiently homogeneous conditions to allow an evaluation of the aggregate level of risk of deforestation and forest degradation associated with relevant commodities produced on that land;\n(28) geolocation means the geographical location of a plot of land described by means of latitude and longitude coordinates corresponding to at least one latitude and one longitude point and using at least six decimal digits; for plots of land of more than four hectares used for the production of the relevant commodities other than cattle, this shall be provided using polygons with sufficient latitude and longitude points to describe the perimeter of each plot of land;\n(29) establishment means any premises, structure, or, in the case of open-air farming, any environment or place, where livestock are kept, on a temporary or permanent basis;\n(30) micro, small and medium-sized enterprises or SMEs means micro, small and medium-sized undertakings as defined in Article 3 of Directive 2013/34/EU of the European Parliament and of the Council\nDirective 2013/34/EU of the European Parliament and of the Council of 26 June 2013 on the annual financial statements, consolidated financial statements and related reports of certain types of undertakings, amending Directive 2006/43/EC of the European Parliament and of the Council and repealing Council Directives 78/660/EEC and 83/349/EEC (OJ L 182, 29.6.2013, p. 19).;\n(31) substantiated concern means a duly reasoned claim based on objective and verifiable information regarding non-compliance with this Regulation and which could require the intervention of competent authorities;\n(32) competent authorities means the authorities designated under Article 14(1);\n(33) customs authorities means customs authorities as defined in Article 5, point (1), of Regulation (EU) No 952/2013;\n(34) customs territory means territory as defined in Article 4 of Regulation (EU) No 952/2013;\n(35) third country means a country or territory outside the customs territory of the Union;\n(36) release for free circulation means the procedure laid down in Article 201 of Regulation (EU) No 952/2013;\n(37) export means the procedure laid down in Article 269 of Regulation (EU) No 952/2013;\n(38) relevant products entering the market means relevant products from third countries placed under the customs procedure release for free circulation that are intended to be placed on the Union market and are not intended for private use or consumption within the customs territory of the Union;\n(39) relevant products leaving the market means relevant products placed under the customs procedure export;\n(40) relevant legislation of the country of production means the laws applicable in the country of production concerning the legal status of the area of production in terms of:\n(a) land use rights;\n(b) environmental protection;\n(c) forest-related rules, including forest management and biodiversity conservation, where directly related to wood harvesting;\n(d) third parties’ rights;\n(e) labour rights;\n(f) human rights protected under international law;\n(g) the principle of free, prior and informed consent (FPIC), including as set out in the UN Declaration on the Rights of Indigenous Peoples;\n(h) tax, anti-corruption, trade and customs regulations.",
+        "after": "Article 2\nDefinitions\nFor the purposes of this Regulation, the following definitions apply:\n(1) relevant commodities means cattle, cocoa, coffee, oil palm, rubber, soya and wood;\n(2) relevant products means products listed in Annex I that contain, have been fed with or have been made using relevant commodities;\n(3) deforestation means the conversion of forest to agricultural use, whether human-induced or not;\n(4) forest means land spanning more than 0,5 hectares with trees higher than 5 metres and a canopy cover of more than 10 %, or trees able to reach those thresholds in situ, excluding land that is predominantly under agricultural or urban land use;\n(5) agricultural use means the use of land for the purpose of agriculture, including for agricultural plantations and set-aside agricultural areas, and for rearing livestock;\n(6) agricultural plantation means land with tree stands in agricultural production systems, such as fruit tree plantations, oil palm plantations, olive orchards and agroforestry systems where crops are grown under tree cover; it includes all plantations of relevant commodities other than wood; agricultural plantations are excluded from the definition of forest;\n(7) forest degradation means structural changes to forest cover, taking the form of the conversion of:\n(a) primary forests or naturally regenerating forests into plantation forests or into other wooded land; or\n(b) primary forests into planted forests;\n(8) primary forest means naturally regenerated forest of native tree species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed;\n(9) naturally regenerating forest means forest predominantly composed of trees established through natural regeneration; it includes any of the following:\n(a) forests for which it is not possible to distinguish whether planted or naturally regenerated;\n(b) forests with a mix of naturally regenerated native tree species and planted or seeded trees, and where the naturally regenerated trees are expected to constitute the major part of the growing stock at stand maturity;\n(c) coppice from trees originally established through natural regeneration;\n(d) naturally regenerated trees of introduced species;\n(10) planted forest means forest predominantly composed of trees established through planting and/or deliberate seeding, provided that the planted or seeded trees are expected to constitute more than 50 % of the growing stock at maturity; it includes coppice from trees that were originally planted or seeded;\n(11) plantation forest means a planted forest that is intensively managed and meets, at planting and stand maturity, all the following criteria: one or two species, even age class, and regular spacing; it includes short rotation plantations for wood, fibre and energy, and excludes forests planted for protection or ecosystem restoration, as well as forests established through planting or seeding, which at stand maturity resemble or will resemble naturally regenerating forests;\n(12) other wooded land means land not classified as forest spanning more than 0,5 hectares, with trees higher than 5 metres and a canopy cover of 5 to 10 %, or trees able to reach those thresholds in situ, or with a combined cover of shrubs, bushes and trees above 10 %, excluding land that is predominantly under agricultural or urban land use;\n(13) deforestation-free means:\n(a) that the relevant products contain, have been fed with or have been made using, relevant commodities that were produced on land that has not been subject to deforestation after 31 December, 2020; and\n(b) in the case of relevant products that contain or have been made using wood, that the wood has been harvested from the forest without inducing forest degradation after 31 December, 2020;\n(14) produced means grown, harvested, obtained from or raised on relevant plots of land or, as regards cattle, on establishments;\n(15) operator means any natural or legal person who, in the course of a commercial activity, places relevant products on the market or exports them, excluding downstream operators;\n(15a) micro or small primary operator means an operator who is a natural person or a micro-undertaking or small undertaking, within the meaning of Article 3(1) and Article 3(2), first subparagraph, respectively, of Directive 2013/34/EU of the European Parliament and of the Council\nDirective 2013/34/EU of the European Parliament and of the Council of 26 June 2013 on the annual financial statements, consolidated financial statements and related reports of certain types of undertakings, amending Directive 2006/43/EC of the European Parliament and of the Council and repealing Council Directives 78/660/EEC and 83/349/EEC (OJ L 182, 29.6.2013, p. 19, ELI: http://data.europa.eu/eli/dir/2013/34/oj)., irrespective of its legal form, established in a country classified as low risk in accordance with Article 29 of this Regulation, and who, in the course of a commercial activity, places on the market or exports relevant products that this operator itself has grown, harvested, obtained from or raised on relevant plots of land, or, as regards cattle, on establishments located in that country; this includes operators who exceed the limits of at least two of the three criteria set out in Article 3(1) and (2), first subparagraph, of Directive 2013/34/EU but who can demonstrate that the parts of their balance sheet total, net turnover and average number of employees during the financial year, related to the relevant commodities and the relevant products, do not exceed the limits of at least two of three of those criteria;\n(15b) downstream operator means any natural or legal person who, in the course of a commercial activity, places on the market or exports relevant products made using relevant products, all of which are covered by a due diligence statement or by a simplified declaration;\n(16) placing on the market means the first making available of a relevant commodity or relevant product on the Union market;\n(17) trader means any person in the supply chain other than the operator or downstream operator who, in the course of a commercial activity, makes relevant products available on the market;\n(18) making available on the market means any supply of a relevant product for distribution, consumption or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge;\n(19) in the course of a commercial activity means for the purpose of processing, for distribution to commercial or non-commercial consumers, or for use in the business of the operator, downstream operator or trader itself;\n(20) person means a natural person, a legal person or any association of persons which is not a legal person, but which is recognised under Union or national law as having the capacity to perform legal acts;\n(21) person established in the Union means:\n(a) in the case of a natural person, any person whose place of residence is in the Union;\n(b) in the case of a legal person or an association of persons, any person whose registered office, central headquarters or a permanent business establishment is in the Union;\n(22) authorised representative means any natural or legal person established in the Union who, in accordance with Article 6, has received a written mandate from an operator to act on its behalf in relation to specified tasks with regard to the operator’s obligations under this Regulation;\n(23) country of origin means a country or territory as referred to in Article 60 of Regulation (EU) No 952/2013;\n(24) country of production means the country or territory where the relevant commodity or the relevant commodity used in the production of, or contained in, a relevant product was produced;\n(25) non-compliant products means relevant products that do not comply with Article 3;\n(26) negligible risk means the level of risk that applies to relevant commodities and relevant products, where, on the basis of a full assessment of product-specific and general information, and, where necessary, of the application of the appropriate mitigation measures, those commodities or products show no cause for concern as being not in compliance with Article 3, point (a) or (b);\n(27) plot of land means land within a single real-estate property, as recognised by the law of the country of production, which enjoys sufficiently homogeneous conditions to allow an evaluation of the aggregate level of risk of deforestation and forest degradation associated with relevant commodities produced on that land;\n(28) geolocation means the geographical location of a plot of land described by means of latitude and longitude coordinates corresponding to at least one latitude and one longitude point and using at least six decimal digits; for plots of land of more than four hectares used for the production of the relevant commodities other than cattle, this shall be provided using polygons with sufficient latitude and longitude points to describe the perimeter of each plot of land;\n(29) establishment means any premises, structure, or, in the case of open-air farming, any environment or place, where livestock are kept, on a temporary or permanent basis;\n(30) micro, small and medium-sized enterprises or SMEs means micro, small and medium-sized undertakings, irrespective of their legal form, within the meaning of Article 3(1), Article 3(2), first subparagraph, and Article 3(3), respectively, of Directive 2013/34/EU;\n(31) substantiated concern means a duly reasoned claim based on objective and verifiable information regarding non-compliance with this Regulation and which could require the intervention of competent authorities;\n(32) competent authorities means the authorities designated under Article 14(1);\n(33) customs authorities means customs authorities as defined in Article 5, point (1), of Regulation (EU) No 952/2013;\n(34) customs territory means territory as defined in Article 4 of Regulation (EU) No 952/2013;\n(35) third country means a country or territory outside the customs territory of the Union;\n(36) release for free circulation means the procedure laid down in Article 201 of Regulation (EU) No 952/2013;\n(37) export means the procedure laid down in Article 269 of Regulation (EU) No 952/2013;\n(38) relevant products entering the market means relevant products from third countries placed under the customs procedure release for free circulation that are intended to be placed on the Union market and are not intended for private use or consumption within the customs territory of the Union;\n(39) relevant products leaving the market means relevant products placed under the customs procedure export;\n(40) relevant legislation of the country of production means the laws applicable in the country of production concerning the legal status of the area of production in terms of:\n(a) land use rights;\n(b) environmental protection;\n(c) forest-related rules, including forest management and biodiversity conservation, where directly related to wood harvesting;\n(d) third parties’ rights;\n(e) labour rights;\n(f) human rights protected under international law;\n(g) the principle of free, prior and informed consent (FPIC), including as set out in the UN Declaration on the Rights of Indigenous Peoples;\n(h) tax, anti-corruption, trade and customs regulations.",
         "previous_location": null,
         "changed_within": [
           "AR 2 ALN 1 PO 15",
@@ -58,6 +58,7 @@
           "AR 2 ALN 1 PO 22",
           "AR 2 ALN 1 PO 30"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -100,7 +101,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The definition of operator now excludes downstream operators, and two new definitions are added: micro or small primary operator, covering natural persons or micro/small undertakings established in a low-risk country under Article 29 that place or export relevant products they themselves produced, and downstream operator, meaning a person who places or exports relevant products made using relevant products already covered by a due diligence statement or simplified declaration.",
+          "text": "The definition of operator now excludes downstream operators, and two new definitions are added for micro or small primary operator and for downstream operator, with the latter covering persons who place on the market or export relevant products made from relevant products that are all covered by a due diligence statement or simplified declaration.",
           "fallback": false,
           "citations": [
             {
@@ -119,7 +120,7 @@
           ]
         },
         {
-          "text": "The definitions of trader and of in the course of a commercial activity are revised to also reference downstream operators alongside operators and traders, while the definition of authorised representative is narrowed to refer only to operators, removing the earlier reference to traders.",
+          "text": "The definitions of trader and of in the course of a commercial activity are revised to also reference downstream operators alongside operators, and the definition of authorised representative drops its prior reference to traders and their obligations, naming only operators.",
           "fallback": false,
           "citations": [
             {
@@ -134,39 +135,13 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2",
               "label": "Art. 2, 02023R1115-20251226"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32023R1115",
-                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
-                },
-                "version": "02023R1115-20241226",
-                "location": "AR 2"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_2",
-              "label": "Art. 2, 02023R1115-20241226"
             }
           ]
         },
         {
-          "text": "The definition of micro, small and medium-sized enterprises is reworded to refer to undertakings irrespective of legal form and to cite Article 3(1), Article 3(2) first subparagraph, and Article 3(3) of Directive 2013/34/EU, rather than simply citing Article 3 of that Directive as before.",
+          "text": "The definition of micro, small and medium-sized enterprises is reworded to refer to undertakings irrespective of their legal form and to cite Article 3(1), Article 3(2) first subparagraph, and Article 3(3) of Directive 2013/34/EU, rather than simply Article 3 of that Directive as before.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32023R1115",
-                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
-                },
-                "version": "02023R1115-20251226",
-                "location": "AR 2"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2",
-              "label": "Art. 2, 02023R1115-20251226"
-            },
             {
               "ref": {
                 "act": {
@@ -179,6 +154,19 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_2",
               "label": "Art. 2, 02023R1115-20241226"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20251226",
+                "location": "AR 2"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2",
+              "label": "Art. 2, 02023R1115-20251226"
             }
           ]
         }
@@ -206,6 +194,7 @@
         "changed_within": [
           "AR 3 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -298,13 +287,17 @@
         },
         "heading": "Obligations of operators",
         "before": "Article 4\nObligations of operators\n1. Operators shall exercise due diligence in accordance with Article 8 prior to placing relevant products on the market or exporting them in order to prove that the relevant products comply with Article 3.\n2. Operators shall not place relevant products on the market or export them without prior submission of a due diligence statement. Operators who, on the basis of the due diligence exercised in accordance with Article 8, conclude that the relevant products comply with Article 3 shall, before placing the relevant products on the market or exporting them, make available a due diligence statement to the competent authorities through the information system referred to in Article 33. Such electronically available and transmittable due diligence statement shall contain the information set out in Annex II for the relevant products and a declaration by the operator that the operator exercised due diligence and that no or only a negligible risk was found.\n3. By making available the due diligence statement to competent authorities, the operator shall assume responsibility for the compliance of the relevant product with Article 3. Operators shall keep a record of the due diligence statements for five years from the date the statement is submitted through the information system referred to in Article 33.\n4. Operators shall not place relevant products on the market or export them where one or more of the following cases apply:\n(a) the relevant products are non-compliant;\n(b) the exercise of due diligence has revealed a non-negligible risk that the relevant products are non-compliant;\n(c) the operator was unable to fulfil the obligations referred to in paragraphs 1 and 2.\n5. Operators that obtain or are made aware of relevant new information, including substantiated concerns, indicating that a relevant product that they have placed on the market is at risk of not complying with this Regulation shall immediately inform the competent authorities of the Member States in which they placed the relevant product on the market, as well as traders to whom they supplied the relevant product. In the case of exports, the operators shall inform the competent authority of the Member State which is the country of production.\n6. Operators shall offer all necessary assistance to the competent authorities to facilitate the carrying out of the checks under Article 18, including access to premises and the making available of documentation and records.\n7. Operators shall communicate to operators and to traders further down the supply chain of the relevant products they placed on the market or exported all information necessary to demonstrate that due diligence was exercised and that no or only a negligible risk was found, including the reference numbers of the due diligence statements associated to those products.\n8. By way of derogation from paragraph 1 of this Article, operators that are SMEs (SME operators) shall not be required to exercise due diligence for relevant products contained in or made from relevant products that have already been subject to due diligence in accordance with paragraph 1 of this Article and for which a due diligence statement has already been submitted in accordance with Article 33. In such cases, SME operators shall provide the competent authorities with the reference number of the due diligence statement upon request. For parts of relevant products that have not been subject to due diligence, the SME operators shall exercise due diligence in accordance with paragraph 1 of this Article.\n9. Operators that are not SMEs (non-SME operators) may refer to due diligence statements that have already been submitted in accordance with Article 33 only after having ascertained that the due diligence relating to the relevant products contained in or made from the relevant products was exercised in accordance with paragraph 1 of this Article. They shall include the reference numbers of such due diligence statements that have already been submitted in accordance with Article 33 in the due diligence statements that they submit under paragraph 2 of this Article. For parts of relevant products that have not been subject to due diligence, non-SME operators shall exercise due diligence in accordance with paragraph 1 of this Article.\n10. Any operator referring to a due diligence statement that has already been submitted in accordance with Article 33 shall retain responsibility for the compliance of the relevant products with Article 3, including that no or only a negligible risk was found, prior to placing such relevant products on the market or exporting them.",
-        "after": "Article 4\nObligations of operators\n1. Operators shall exercise due diligence in accordance with Article 8 prior to placing relevant products on the market or exporting them in order to prove that the relevant products comply with Article 3.\n2. Operators shall not place relevant products on the market or export them without prior submission of a due diligence statement. Operators who, on the basis of the due diligence exercised in accordance with Article 8, conclude that the relevant products comply with Article 3 shall, before placing the relevant products on the market or exporting them, make available a due diligence statement to the competent authorities through the information system referred to in Article 33. Such electronically available and transmittable due diligence statement shall contain the information set out in Annex II for the relevant products and a declaration by the operator that the operator exercised due diligence and that no or only a negligible risk was found.\n3. By making the due diligence statement available to competent authorities or, in the case of micro or small primary operators, by submitting the simplified declaration referred to in Article 4a, the operator shall assume responsibility for the compliance of the relevant product with Article 3. Operators shall keep a record of the due diligence statements for five years from the date the statement is submitted through the information system referred to in Article 33.\n4. Operators shall not place relevant products on the market or export them where one or more of the following cases apply:\n(a) the relevant products are non-compliant;\n(b) the exercise of due diligence has revealed a non-negligible risk that the relevant products are non-compliant;\n(c) the operator was unable to fulfil the obligations referred to in paragraphs 1 and 2.\n5. Operators that obtain or are made aware of relevant new information, including substantiated concerns, indicating that a relevant product that they have placed on the market is at risk of not complying with this Regulation shall immediately inform the competent authorities of the Member States in which they placed the relevant product on the market, as well as downstream operators and traders to whom they supplied the relevant product. In the case of exports, the operators shall inform the competent authority of the Member State which is the country of production.\n6. Operators shall offer all necessary assistance to the competent authorities to facilitate the carrying out of the checks under Article 18, including access to premises and the making available of documentation and records.\n7. Operators shall communicate to downstream operators and to traders further down the supply chain of the relevant products they placed on the market or exported the reference numbers of the due diligence statements or, if applicable, the declaration identifiers associated to those products.\n8. By way of derogation from paragraph 1 of this Article, operators that are SMEs (SME operators) shall not be required to exercise due diligence for relevant products contained in or made from relevant products that have already been subject to due diligence in accordance with paragraph 1 of this Article and for which a due diligence statement has already been submitted in accordance with Article 33. In such cases, SME operators shall provide the competent authorities with the reference number of the due diligence statement upon request. For parts of relevant products that have not been subject to due diligence, the SME operators shall exercise due diligence in accordance with paragraph 1 of this Article.\n9. Operators that are not SMEs (non-SME operators) may refer to due diligence statements that have already been submitted in accordance with Article 33 only after having ascertained that the due diligence relating to the relevant products contained in or made from the relevant products was exercised in accordance with paragraph 1 of this Article. They shall include the reference numbers of such due diligence statements that have already been submitted in accordance with Article 33 in the due diligence statements that they submit under paragraph 2 of this Article. For parts of relevant products that have not been subject to due diligence, non-SME operators shall exercise due diligence in accordance with paragraph 1 of this Article.\n10. Any operator referring to a due diligence statement that has already been submitted in accordance with Article 33 shall retain responsibility for the compliance of the relevant products with Article 3, including that no or only a negligible risk was found, prior to placing such relevant products on the market or exporting them.",
+        "after": "Article 4\nObligations of operators\n1. Operators shall exercise due diligence in accordance with Article 8 prior to placing relevant products on the market or exporting them in order to prove that the relevant products comply with Article 3.\n2. Operators shall not place relevant products on the market or export them without prior submission of a due diligence statement. Operators who, on the basis of the due diligence exercised in accordance with Article 8, conclude that the relevant products comply with Article 3 shall, before placing the relevant products on the market or exporting them, make available a due diligence statement to the competent authorities through the information system referred to in Article 33. Such electronically available and transmittable due diligence statement shall contain the information set out in Annex II for the relevant products and a declaration by the operator that the operator exercised due diligence and that no or only a negligible risk was found.\n3. By making the due diligence statement available to competent authorities or, in the case of micro or small primary operators, by submitting the simplified declaration referred to in Article 4a, the operator shall assume responsibility for the compliance of the relevant product with Article 3. Operators shall keep a record of the due diligence statements for five years from the date the statement is submitted through the information system referred to in Article 33.\n4. Operators shall not place relevant products on the market or export them where one or more of the following cases apply:\n(a) the relevant products are non-compliant;\n(b) the exercise of due diligence has revealed a non-negligible risk that the relevant products are non-compliant;\n(c) the operator was unable to fulfil the obligations referred to in paragraphs 1 and 2.\n5. Operators that obtain or are made aware of relevant new information, including substantiated concerns, indicating that a relevant product that they have placed on the market is at risk of not complying with this Regulation shall immediately inform the competent authorities of the Member States in which they placed the relevant product on the market, as well as downstream operators and traders to whom they supplied the relevant product. In the case of exports, the operators shall inform the competent authority of the Member State which is the country of production.\n6. Operators shall offer all necessary assistance to the competent authorities to facilitate the carrying out of the checks under Article 18, including access to premises and the making available of documentation and records.\n7. Operators shall communicate to downstream operators and to traders further down the supply chain of the relevant products they placed on the market or exported the reference numbers of the due diligence statements or, if applicable, the declaration identifiers associated to those products.",
         "previous_location": null,
         "changed_within": [
           "AR 4 PA 3 ALN 1",
           "AR 4 PA 5 ALN 1",
-          "AR 4 PA 7 ALN 1"
+          "AR 4 PA 7 ALN 1",
+          "AR 4 PA 8",
+          "AR 4 PA 9",
+          "AR 4 PA 10"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -347,7 +340,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 3 now adds that responsibility can also be assumed by micro or small primary operators through submitting a simplified declaration referred to in Article 4a, alongside the existing route of making a due diligence statement available.",
+          "text": "Paragraph 3 now adds that, for micro or small primary operators, submitting a simplified declaration under Article 4a also triggers the operator's assumption of responsibility, as an alternative to making the due diligence statement available.",
           "fallback": false,
           "citations": [
             {
@@ -366,7 +359,7 @@
           ]
         },
         {
-          "text": "Paragraph 5 broadens the list of parties to be informed of relevant new information to include downstream operators, in addition to traders, to whom the product was supplied.",
+          "text": "Paragraph 5 now names downstream operators, in addition to traders, among those who must be informed of relevant new information about non-compliance risk.",
           "fallback": false,
           "citations": [
             {
@@ -385,7 +378,7 @@
           ]
         },
         {
-          "text": "Paragraph 7 changes the recipients of the required communication from operators and traders to downstream operators and traders, and changes what must be communicated from all information necessary to demonstrate due diligence to just the reference numbers of due diligence statements or, where applicable, declaration identifiers.",
+          "text": "Paragraph 7 now refers to communicating reference numbers of due diligence statements or declaration identifiers to downstream operators and traders, rather than the broader information about due diligence exercise previously required, and the text provided is truncated before paragraphs 8 through 10 can be compared.",
           "fallback": false,
           "citations": [
             {
@@ -438,6 +431,7 @@
         "after": "Article 4a\nSimplified regime for micro or small primary operators\n1. The obligations laid down in Article 4(2), Article 4(3), second sentence, and Article 4(4), point (c), shall not apply to micro or small primary operators.\n2. Micro or small primary operators shall submit a one-time simplified declaration in the information system referred to in Article 33 before placing relevant products on the market or exporting them. Those operators shall be assigned a declaration identifier after submitting their one-time simplified declaration.\n3. Micro or small primary operators shall provide the information set out in Annex III when submitting the simplified declaration in the information system referred to in Article 33. Those operators may update the information contained in their simplified declaration following any major changes to the information they provided.\n4. Where all information listed in Annex III is available in a system or database that exists under Union or Member State law, other than the information system referred to in Article 33, micro or small primary operators shall not be required to submit a one-time simplified declaration in accordance with paragraph 2 of this Article. Member States shall make that information per operator available in the information system referred to in Article 33. The micro or small primary operator shall place the relevant products on the Union market or export them only after having been assigned a declaration identifier.\n5. For micro or small primary operators, the geolocation referred to in Article 9(1), point (d), may be replaced by the postal address of all plots of land or the postal address of the establishment from which the relevant commodities that the relevant product contains, or has been made using, were produced.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -551,6 +545,7 @@
           "AR 5 PA 6 ALN 1",
           "AR 5 PA 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -701,6 +696,7 @@
           "AR 6 PA 2 ALN 1",
           "AR 6 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -860,6 +856,7 @@
         "changed_within": [
           "AR 8 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -951,13 +948,14 @@
           "location": "AR 9"
         },
         "heading": "Information requirements",
-        "before": "Article 9\nInformation requirements\n1. Operators shall collect information, documents and data which demonstrate that the relevant products comply with Article 3. For this purpose, the operator shall collect, organise and keep for five years from the date of the placing on the market or of the export of the relevant products the following information, accompanied by evidence, relating to each relevant product:\n(a) a description, including the trade name and type of the relevant products as well as, in the case of relevant products that contain or have been made using wood, the common name of the species and their full scientific name; the product description shall include the list of relevant commodities or relevant products contained therein or used to make those products;\n(b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement;\n(c) the country of production and, where relevant, parts thereof;\n(d) the geolocation of all plots of land where the relevant commodities that the relevant product contains, or has been made using, were produced, as well as the date or time range of production; where a relevant product contains or has been made with relevant commodities produced on different plots of land, the geolocation of all different plots of land shall be included; any deforestation or forest degradation on the given plots of land shall automatically disqualify all relevant commodities and relevant products from those plots of land from being placed or made available on the market or exported; for relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle were kept; for all other relevant products of Annex I, the geolocation shall refer to the plots of land;\n(e) the name, postal address and email address of any business or person from whom they have been supplied with the relevant products;\n(f) the name, postal address and email address of any business, operator or trader to whom the relevant products have been supplied;\n(g) adequately conclusive and verifiable information that the relevant products are deforestation-free;\n(h) adequately conclusive and verifiable information that the relevant commodities have been produced in accordance with the relevant legislation of the country of production, including any arrangement conferring the right to use the respective area for the purposes of the production of the relevant commodity.\n2. The operator shall make available to the competent authorities upon request the information, documents and data collected under this Article.",
-        "after": "Article 9\nInformation requirements\n1. Operators shall collect information, documents and data which demonstrate that the relevant products comply with Article 3. For this purpose, the operator shall collect, organise and keep for five years from the date of the placing on the market or of the export of the relevant products the following information, accompanied by evidence, relating to each relevant product:\n(a) a description, including the trade name and type of the relevant products as well as, in the case of relevant products that contain or have been made using wood, the common name of the species and their full scientific name; the product description shall include the list of relevant commodities or relevant products contained therein or used to make those products;\n(b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1, ELI: http://data.europa.eu/eli/reg/1987/2658/oj). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement or where provided as part of the simplified declaration;\n(c) the country of production and, where relevant, parts thereof;\n(d) the geolocation of all plots of land where the relevant commodities that the relevant product contains, or has been made using, were produced, as well as the date or time range of production; where a relevant product contains or has been made with relevant commodities produced on different plots of land, the geolocation of all different plots of land shall be included; any deforestation or forest degradation on the given plots of land shall automatically disqualify all relevant commodities and relevant products from those plots of land from being placed or made available on the market or exported; for relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle were kept; for all other relevant products of Annex I, the geolocation shall refer to the plots of land;\n(e) the name, postal address and email address of any business or person from whom they have been supplied with the relevant products;\n(f) the name, postal address and email address of any business, downstream operator or trader to whom the relevant products have been supplied;\n(g) adequately conclusive and verifiable information that the relevant products are deforestation-free;\n(h) adequately conclusive and verifiable information that the relevant commodities have been produced in accordance with the relevant legislation of the country of production, including any arrangement conferring the right to use the respective area for the purposes of the production of the relevant commodity.\n2. The operator shall make available to the competent authorities upon request the information, documents and data collected under this Article.",
+        "before": "Article 9\nInformation requirements\n1. Operators shall collect information, documents and data which demonstrate that the relevant products comply with Article 3. For this purpose, the operator shall collect, organise and keep for five years from the date of the placing on the market or of the export of the relevant products the following information, accompanied by evidence, relating to each relevant product:\n(a) a description, including the trade name and type of the relevant products as well as, in the case of relevant products that contain or have been made using wood, the common name of the species and their full scientific name; the product description shall include the list of relevant commodities or relevant products contained therein or used to make those products;\n(b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87\nCouncil Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement;\n(c) the country of production and, where relevant, parts thereof;\n(d) the geolocation of all plots of land where the relevant commodities that the relevant product contains, or has been made using, were produced, as well as the date or time range of production; where a relevant product contains or has been made with relevant commodities produced on different plots of land, the geolocation of all different plots of land shall be included; any deforestation or forest degradation on the given plots of land shall automatically disqualify all relevant commodities and relevant products from those plots of land from being placed or made available on the market or exported; for relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle were kept; for all other relevant products of Annex I, the geolocation shall refer to the plots of land;\n(e) the name, postal address and email address of any business or person from whom they have been supplied with the relevant products;\n(f) the name, postal address and email address of any business, operator or trader to whom the relevant products have been supplied;\n(g) adequately conclusive and verifiable information that the relevant products are deforestation-free;\n(h) adequately conclusive and verifiable information that the relevant commodities have been produced in accordance with the relevant legislation of the country of production, including any arrangement conferring the right to use the respective area for the purposes of the production of the relevant commodity.\n2. The operator shall make available to the competent authorities upon request the information, documents and data collected under this Article.",
+        "after": "Article 9\nInformation requirements\n1. Operators shall collect information, documents and data which demonstrate that the relevant products comply with Article 3. For this purpose, the operator shall collect, organise and keep for five years from the date of the placing on the market or of the export of the relevant products the following information, accompanied by evidence, relating to each relevant product:\n(a) a description, including the trade name and type of the relevant products as well as, in the case of relevant products that contain or have been made using wood, the common name of the species and their full scientific name; the product description shall include the list of relevant commodities or relevant products contained therein or used to make those products;\n(b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87\nCouncil Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1, ELI: http://data.europa.eu/eli/reg/1987/2658/oj). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement or where provided as part of the simplified declaration;\n(c) the country of production and, where relevant, parts thereof;\n(d) the geolocation of all plots of land where the relevant commodities that the relevant product contains, or has been made using, were produced, as well as the date or time range of production; where a relevant product contains or has been made with relevant commodities produced on different plots of land, the geolocation of all different plots of land shall be included; any deforestation or forest degradation on the given plots of land shall automatically disqualify all relevant commodities and relevant products from those plots of land from being placed or made available on the market or exported; for relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle were kept; for all other relevant products of Annex I, the geolocation shall refer to the plots of land;\n(e) the name, postal address and email address of any business or person from whom they have been supplied with the relevant products;\n(f) the name, postal address and email address of any business, downstream operator or trader to whom the relevant products have been supplied;\n(g) adequately conclusive and verifiable information that the relevant products are deforestation-free;\n(h) adequately conclusive and verifiable information that the relevant commodities have been produced in accordance with the relevant legislation of the country of production, including any arrangement conferring the right to use the respective area for the purposes of the production of the relevant commodity.\n2. The operator shall make available to the competent authorities upon request the information, documents and data collected under this Article.",
         "previous_location": null,
         "changed_within": [
           "AR 9 PA 1 ALN 1 PTA (b)",
           "AR 9 PA 1 ALN 1 PTA (f)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1000,7 +998,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Point (b) now adds that a supplementary unit is also applicable where it is provided as part of the simplified declaration, alongside the existing consistency condition, and the footnote reference to the Council Regulation gains an ELI hyperlink notation.",
+          "text": "In point (b), the footnote reference to the Council Regulation now includes an ELI hyperlink reference, and a supplementary unit is now also described as applicable where provided as part of the simplified declaration, in addition to the prior condition of consistent definition across subheadings.",
           "fallback": false,
           "citations": [
             {
@@ -1019,7 +1017,7 @@
           ]
         },
         {
-          "text": "Point (f) changes the recipient description from any business, operator or trader to any business, downstream operator or trader.",
+          "text": "In point (f), the recipient category to whom relevant products have been supplied now reads as a downstream operator rather than simply an operator.",
           "fallback": false,
           "citations": [
             {
@@ -1061,6 +1059,7 @@
         "changed_within": [
           "AR 12 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1148,6 +1147,7 @@
         "changed_within": [
           "AR 15 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1258,8 +1258,8 @@
           "location": "AR 16"
         },
         "heading": "Obligation to carry out checks",
-        "before": "Article 16\nObligation to carry out checks\n1. The competent authorities shall carry out checks within their territory to establish whether operators and traders established in the Union comply with this Regulation. The competent authorities shall carry out checks within their territory to establish whether the relevant products that the operator or trader has placed or intends to place on the market, has made available or intends to make available on the market or has exported or intends to export comply with this Regulation.\n2. The checks referred to in paragraph 1 of this Article shall be carried out in accordance with Articles 18 and 19.\n3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators or traders with this Regulation, risks of circumvention, and any other relevant information. The analysis of risks shall build on the information referred to in Articles 9 and 10 and may build on the information contained in the information system referred to in Article 33, and may be supported by other relevant sources such as monitoring data, risk profiles from international organisations, substantiated concerns submitted under Article 31, or the conclusions of Commission expert group meetings.\n4. The Commission shall, where appropriate, establish and regularly review and update indicative risk criteria at Union level, in accordance with paragraph 3, and communicate them to competent authorities.\n5. For the purposes of carrying out the checks referred to in paragraph 1, the competent authorities shall establish annual plans containing at least the following:\n(a) national risk criteria, established in accordance with paragraph 3, for the purpose of determining the checks that are necessary, which build upon any indicative risk criteria at Union level established by the Commission in accordance with paragraph 4, and systematically include risk criteria in relation to countries or parts thereof classified as high risk;\n(b) the selection of operators and traders to be checked; that selection is to be based on the national risk criteria referred to in point (a), using, inter alia, information contained in the information system referred to in Article 33 and electronic data-processing techniques; for each operator or trader to be checked, competent authorities may identify specific due diligence statements to be checked.\n6. The annual review of the plans by the competent authorities shall systematically build upon the results of the checks and the experience on implementation of the plans referred to in paragraph 5 in order to improve their effectiveness.\n7. Competent authorities shall communicate their plans of checks, as well as updates thereto, to other competent authorities and the Commission. Competent authorities shall exchange information on and coordinate the development and application of the risk criteria referred to in paragraph 5 with competent authorities of other Member States and with the Commission, in order to improve the effectiveness of the enforcement of this Regulation.\n8. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 3 % of the operators placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country of production or parts thereof classified as standard risk in accordance with Article 29.\n9. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 9 % of the operators placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities as well as 9 % of the quantity of each of the relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as high risk in accordance with Article 29.\n10. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 1 % of the operators placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as low risk in accordance with Article 29.\n11. The quantified objectives of checks to be carried out by competent authorities shall be met separately for each of the relevant commodities. The quantified objectives shall be calculated by reference to the total number of operators who placed or made available on the market or exported relevant products in the previous year, and to quantity, where applicable. Operators shall be considered as having been checked where the competent authority has checked the elements referred to in Article 18(1), points (a) and (b).\n12. Without prejudice to checks planned in advance pursuant to paragraph 5 of this Article, competent authorities shall carry out checks referred to in paragraph 1 of this Article when they obtain or are made aware of relevant information, including based on substantiated concerns submitted by third parties under Article 31, concerning a potential case of non-compliance with this Regulation.\n13. Checks shall be carried out without prior warning of the operator or trader, except where prior notification of the operator or trader is necessary in order to ensure the effectiveness of the checks.\n14. The competent authorities shall keep records of the checks, indicating in particular their nature and results, as well as on the measures taken in the event of non-compliance. Records of all checks shall be kept for at least 10 years.\n15. Records of checks carried out under this Regulation and reports of their results shall constitute environmental information for the purposes of Directive 2003/4/EC of the European Parliament and of the CouncilDirective 2003/4/EC of the European Parliament and of the Council of 28 January 2003 on public access to environmental information and repealing Council Directive 90/313/EEC (OJ L 41, 14.2.2003, p. 26). and shall be made available upon request.",
-        "after": "Article 16\nObligation to carry out checks\n1. The competent authorities shall carry out checks within their territory to establish whether operators, downstream operators and traders established in the Union comply with this Regulation. The competent authorities shall carry out checks within their territory to establish whether the relevant products that the operator, downstream operator or trader has placed or intends to place on the market, has made available or intends to make available on the market or has exported or intends to export comply with this Regulation.\n2. The checks referred to in paragraph 1 of this Article shall be carried out in accordance with Articles 18 and 19.\n3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators, downstream operators or traders with this Regulation, risks of circumvention, and any other relevant information. The analysis of risks shall build on the information referred to in Articles 9 and 10 and may build on the information contained in the information system referred to in Article 33, and may be supported by other relevant sources such as monitoring data, risk profiles from international organisations, substantiated concerns submitted under Article 31, or the conclusions of Commission expert group meetings.\n4. The Commission shall, where appropriate, establish and regularly review and update indicative risk criteria at Union level, in accordance with paragraph 3, and communicate them to competent authorities.\n5. For the purposes of carrying out the checks referred to in paragraph 1, the competent authorities shall establish annual plans containing at least the following:\n(a) national risk criteria, established in accordance with paragraph 3, for the purpose of determining the checks that are necessary, which build upon any indicative risk criteria at Union level established by the Commission in accordance with paragraph 4, and systematically include risk criteria in relation to countries or parts thereof classified as high risk;\n(b) the selection of operators, downstream operators and traders to be checked; that selection is to be based on the national risk criteria referred to in point (a), using, inter alia, information contained in the information system referred to in Article 33 and electronic data-processing techniques; for each operator, downstream operator or trader to be checked, competent authorities may identify specific due diligence statements to be checked.\n6. The annual review of the plans by the competent authorities shall systematically build upon the results of the checks and the experience on implementation of the plans referred to in paragraph 5 in order to improve their effectiveness.\n7. Competent authorities shall communicate their plans of checks, as well as updates thereto, to other competent authorities and the Commission. Competent authorities shall exchange information on and coordinate the development and application of the risk criteria referred to in paragraph 5 with competent authorities of other Member States and with the Commission, in order to improve the effectiveness of the enforcement of this Regulation.\n8. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 3 % of the operators, non-SME downstream operators and non-SME traders placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country of production or parts thereof classified as standard risk in accordance with Article 29.\n9. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 9 % of the operators, non-SME downstream operators and non-SME traders placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities as well as 9 % of the quantity of each of the relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as high risk in accordance with Article 29.\n10. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 1 % of the operators, non-SME downstream operators and non-SME traders placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as low risk in accordance with Article 29.\n11. The quantified objectives of checks to be carried out by competent authorities shall be met separately for each of the relevant commodities. The quantified objectives shall be calculated by reference to the total number of operators, non-SME downstream operators and non-SME traders who placed or made available on the market or exported relevant products in the previous year, and to quantity, where applicable. Operators shall be considered as having been checked where the competent authority has checked the elements referred to in Article 18(1), points (a) and (b). Downstream operators and traders shall be considered as having been checked where the competent authority has checked the elements referred to in Article 19(1).\n12. Without prejudice to checks planned in advance pursuant to paragraph 5 of this Article, competent authorities shall carry out checks referred to in paragraph 1 of this Article when they obtain or are made aware of relevant information, including based on substantiated concerns submitted by third parties under Article 31, concerning a potential case of non-compliance with this Regulation.\n13. Checks shall be carried out without prior warning of the operator, downstream operator or trader, except where prior notification of the operator, downstream operator or trader is necessary in order to ensure the effectiveness of the checks.\n14. The competent authorities shall keep records of the checks, indicating in particular their nature and results, as well as on the measures taken in the event of non-compliance. Records of all checks shall be kept for at least 10 years.\n15. Records of checks carried out under this Regulation and reports of their results shall constitute environmental information for the purposes of Directive 2003/4/EC of the European Parliament and of the CouncilDirective 2003/4/EC of the European Parliament and of the Council of 28 January 2003 on public access to environmental information and repealing Council Directive 90/313/EEC (OJ L 41, 14.2.2003, p. 26). and shall be made available upon request.",
+        "before": "Article 16\nObligation to carry out checks\n1. The competent authorities shall carry out checks within their territory to establish whether operators and traders established in the Union comply with this Regulation. The competent authorities shall carry out checks within their territory to establish whether the relevant products that the operator or trader has placed or intends to place on the market, has made available or intends to make available on the market or has exported or intends to export comply with this Regulation.\n2. The checks referred to in paragraph 1 of this Article shall be carried out in accordance with Articles 18 and 19.\n3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators or traders with this Regulation, risks of circumvention, and any other relevant information. The analysis of risks shall build on the information referred to in Articles 9 and 10 and may build on the information contained in the information system referred to in Article 33, and may be supported by other relevant sources such as monitoring data, risk profiles from international organisations, substantiated concerns submitted under Article 31, or the conclusions of Commission expert group meetings.\n4. The Commission shall, where appropriate, establish and regularly review and update indicative risk criteria at Union level, in accordance with paragraph 3, and communicate them to competent authorities.\n5. For the purposes of carrying out the checks referred to in paragraph 1, the competent authorities shall establish annual plans containing at least the following:\n(a) national risk criteria, established in accordance with paragraph 3, for the purpose of determining the checks that are necessary, which build upon any indicative risk criteria at Union level established by the Commission in accordance with paragraph 4, and systematically include risk criteria in relation to countries or parts thereof classified as high risk;\n(b) the selection of operators and traders to be checked; that selection is to be based on the national risk criteria referred to in point (a), using, inter alia, information contained in the information system referred to in Article 33 and electronic data-processing techniques; for each operator or trader to be checked, competent authorities may identify specific due diligence statements to be checked.\n6. The annual review of the plans by the competent authorities shall systematically build upon the results of the checks and the experience on implementation of the plans referred to in paragraph 5 in order to improve their effectiveness.\n7. Competent authorities shall communicate their plans of checks, as well as updates thereto, to other competent authorities and the Commission. Competent authorities shall exchange information on and coordinate the development and application of the risk criteria referred to in paragraph 5 with competent authorities of other Member States and with the Commission, in order to improve the effectiveness of the enforcement of this Regulation.\n8. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 3 % of the operators placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country of production or parts thereof classified as standard risk in accordance with Article 29.\n9. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 9 % of the operators placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities as well as 9 % of the quantity of each of the relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as high risk in accordance with Article 29.\n10. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 1 % of the operators placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as low risk in accordance with Article 29.\n11. The quantified objectives of checks to be carried out by competent authorities shall be met separately for each of the relevant commodities. The quantified objectives shall be calculated by reference to the total number of operators who placed or made available on the market or exported relevant products in the previous year, and to quantity, where applicable. Operators shall be considered as having been checked where the competent authority has checked the elements referred to in Article 18(1), points (a) and (b).\n12. Without prejudice to checks planned in advance pursuant to paragraph 5 of this Article, competent authorities shall carry out checks referred to in paragraph 1 of this Article when they obtain or are made aware of relevant information, including based on substantiated concerns submitted by third parties under Article 31, concerning a potential case of non-compliance with this Regulation.\n13. Checks shall be carried out without prior warning of the operator or trader, except where prior notification of the operator or trader is necessary in order to ensure the effectiveness of the checks.\n14. The competent authorities shall keep records of the checks, indicating in particular their nature and results, as well as on the measures taken in the event of non-compliance. Records of all checks shall be kept for at least 10 years.\n15. Records of checks carried out under this Regulation and reports of their results shall constitute environmental information for the purposes of Directive 2003/4/EC of the European Parliament and of the Council\nDirective 2003/4/EC of the European Parliament and of the Council of 28 January 2003 on public access to environmental information and repealing Council Directive 90/313/EEC (OJ L 41, 14.2.2003, p. 26). and shall be made available upon request.",
+        "after": "Article 16\nObligation to carry out checks\n1. The competent authorities shall carry out checks within their territory to establish whether operators, downstream operators and traders established in the Union comply with this Regulation. The competent authorities shall carry out checks within their territory to establish whether the relevant products that the operator, downstream operator or trader has placed or intends to place on the market, has made available or intends to make available on the market or has exported or intends to export comply with this Regulation.\n2. The checks referred to in paragraph 1 of this Article shall be carried out in accordance with Articles 18 and 19.\n3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators, downstream operators or traders with this Regulation, risks of circumvention, and any other relevant information. The analysis of risks shall build on the information referred to in Articles 9 and 10 and may build on the information contained in the information system referred to in Article 33, and may be supported by other relevant sources such as monitoring data, risk profiles from international organisations, substantiated concerns submitted under Article 31, or the conclusions of Commission expert group meetings.\n4. The Commission shall, where appropriate, establish and regularly review and update indicative risk criteria at Union level, in accordance with paragraph 3, and communicate them to competent authorities.\n5. For the purposes of carrying out the checks referred to in paragraph 1, the competent authorities shall establish annual plans containing at least the following:\n(a) national risk criteria, established in accordance with paragraph 3, for the purpose of determining the checks that are necessary, which build upon any indicative risk criteria at Union level established by the Commission in accordance with paragraph 4, and systematically include risk criteria in relation to countries or parts thereof classified as high risk;\n(b) the selection of operators, downstream operators and traders to be checked; that selection is to be based on the national risk criteria referred to in point (a), using, inter alia, information contained in the information system referred to in Article 33 and electronic data-processing techniques; for each operator, downstream operator or trader to be checked, competent authorities may identify specific due diligence statements to be checked.\n6. The annual review of the plans by the competent authorities shall systematically build upon the results of the checks and the experience on implementation of the plans referred to in paragraph 5 in order to improve their effectiveness.\n7. Competent authorities shall communicate their plans of checks, as well as updates thereto, to other competent authorities and the Commission. Competent authorities shall exchange information on and coordinate the development and application of the risk criteria referred to in paragraph 5 with competent authorities of other Member States and with the Commission, in order to improve the effectiveness of the enforcement of this Regulation.\n8. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 3 % of the operators, non-SME downstream operators and non-SME traders placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country of production or parts thereof classified as standard risk in accordance with Article 29.\n9. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 9 % of the operators, non-SME downstream operators and non-SME traders placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities as well as 9 % of the quantity of each of the relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as high risk in accordance with Article 29.\n10. Each Member State shall ensure that the annual checks carried out by its competent authorities pursuant to paragraph 1 of this Article cover at least 1 % of the operators, non-SME downstream operators and non-SME traders placing or making available on the market or exporting relevant products that contain or have been made using relevant commodities produced in a country or parts thereof classified as low risk in accordance with Article 29.\n11. The quantified objectives of checks to be carried out by competent authorities shall be met separately for each of the relevant commodities. The quantified objectives shall be calculated by reference to the total number of operators, non-SME downstream operators and non-SME traders who placed or made available on the market or exported relevant products in the previous year, and to quantity, where applicable. Operators shall be considered as having been checked where the competent authority has checked the elements referred to in Article 18(1), points (a) and (b). Downstream operators and traders shall be considered as having been checked where the competent authority has checked the elements referred to in Article 19(1).\n12. Without prejudice to checks planned in advance pursuant to paragraph 5 of this Article, competent authorities shall carry out checks referred to in paragraph 1 of this Article when they obtain or are made aware of relevant information, including based on substantiated concerns submitted by third parties under Article 31, concerning a potential case of non-compliance with this Regulation.\n13. Checks shall be carried out without prior warning of the operator, downstream operator or trader, except where prior notification of the operator, downstream operator or trader is necessary in order to ensure the effectiveness of the checks.\n14. The competent authorities shall keep records of the checks, indicating in particular their nature and results, as well as on the measures taken in the event of non-compliance. Records of all checks shall be kept for at least 10 years.\n15. Records of checks carried out under this Regulation and reports of their results shall constitute environmental information for the purposes of Directive 2003/4/EC of the European Parliament and of the Council\nDirective 2003/4/EC of the European Parliament and of the Council of 28 January 2003 on public access to environmental information and repealing Council Directive 90/313/EEC (OJ L 41, 14.2.2003, p. 26). and shall be made available upon request.",
         "previous_location": null,
         "changed_within": [
           "AR 16 PA 1 ALN 1",
@@ -1271,6 +1271,7 @@
           "AR 16 PA 11 ALN 1",
           "AR 16 PA 13 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1313,7 +1314,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Throughout Article 16, references that previously covered only operators and traders have been extended to also name downstream operators, including in the checks obligation, the risk criteria analysis, the annual plan selection provisions, and the no-prior-warning rule.",
+          "text": "The provision now explicitly adds references to downstream operators alongside operators and traders throughout the obligation to carry out checks, including in the description of who is checked, the risk criteria, the annual plans, and the prior-warning rule.",
           "fallback": false,
           "citations": [
             {
@@ -1332,7 +1333,7 @@
           ]
         },
         {
-          "text": "The percentage-based check coverage targets in paragraphs 8, 9 and 10, and the calculation basis in paragraph 11, now refer to non-SME downstream operators and non-SME traders alongside operators, rather than to operators and traders generally as before.",
+          "text": "The percentage thresholds in paragraphs 8, 9 and 10 are reworded so that the coverage targets apply to operators together with non-SME downstream operators and non-SME traders, rather than to operators alone as in the earlier text.",
           "fallback": false,
           "citations": [
             {
@@ -1364,7 +1365,7 @@
           ]
         },
         {
-          "text": "Paragraph 11 also adds a new sentence stating that downstream operators and traders are considered checked where the competent authority has checked the elements referred to in Article 19(1).",
+          "text": "Paragraph 11 adds a new sentence stating that downstream operators and traders are considered checked where the competent authority has checked the elements referred to in Article 19(1), in addition to the existing rule for operators referencing Article 18(1).",
           "fallback": false,
           "citations": [
             {
@@ -1409,6 +1410,7 @@
           "AR 18 PA 1 ALN 1 PTA (b)",
           "AR 18 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1527,6 +1529,7 @@
           "AR 19 PA 1 ALN 1",
           "AR 19 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1654,6 +1657,7 @@
         "changed_within": [
           "AR 20 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1739,6 +1743,7 @@
           "AR 21 PA 2 ALN 1",
           "AR 21 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1843,6 +1848,7 @@
           "AR 22 PA 1 ALN 1 PTA (b)",
           "AR 22 PA 1 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1949,6 +1955,7 @@
           "AR 24 PA 3 ALN 1",
           "AR 24 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2059,8 +2066,8 @@
           "location": "AR 25"
         },
         "heading": "Penalties",
-        "before": "Article 25\nPenalties\n1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the CouncilDirective 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.\n2. The penalties provided for in paragraph 1 shall be effective, proportionate and dissuasive. Those penalties shall include:\n(a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance with the calculation of aggregate turnover for undertakings laid down in Article 5(1) of Council Regulation (EC) No 139/2004Council Regulation (EC) No 139/2004 of 20 January 2004 on the control of concentrations between undertakings (the EC Merger Regulation) (OJ L 24, 29.1.2004, p. 1)., and shall be increased, where necessary, to exceed the potential economic benefit gained;\n(b) confiscation of the relevant products concerned from the operator and/or trader;\n(c) confiscation of revenues gained by the operator and/or trader from a transaction with the relevant products concerned;\n(d) temporary exclusion for a maximum period of 12 months from public procurement processes and from access to public funding, including tendering procedures, grants and concessions;\n(e) temporary prohibition from placing or making available on the market or exporting relevant commodities and relevant products, in the event of a serious infringement or of repeated infringements;\n(f) prohibition from exercising the simplified due diligence set out in Article 13 in the event of a serious infringement or of repeated infringements.\n3. Member States shall notify the Commission of final judgments against legal persons for infringements of this Regulation and the penalties imposed on them, within 30 days from the date on which the judgments become final, taking into account the relevant data protection rules. The Commission shall publish on its website a list of such judgments, which shall contain the following elements:\n(a) the name of the legal person;\n(b) the date of the final judgment;\n(c) a summary of the activities for which the legal person was found to have infringed this Regulation; and\n(d) the nature and, where financial, the amount of the penalty imposed.",
-        "after": "Article 25\nPenalties\n1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the CouncilDirective 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28, ELI: http://data.europa.eu/eli/dir/2008/99/oj)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators, downstream operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.\n2. The penalties provided for in paragraph 1 shall be effective, proportionate and dissuasive. Those penalties shall include:\n(a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s, downstream operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance with the calculation of aggregate turnover for undertakings laid down in Article 5(1) of Council Regulation (EC) No 139/2004Council Regulation (EC) No 139/2004 of 20 January 2004 on the control of concentrations between undertakings (the EC Merger Regulation) (OJ L 24, 29.1.2004, p. 1, ELI: http://data.europa.eu/eli/reg/2004/139/oj)., and shall be increased, where necessary, to exceed the potential economic benefit gained;\n(b) confiscation of the relevant products concerned from the operator, downstream operator and/or trader;\n(c) confiscation of revenues gained by the operator, downstream operator and/or trader from a transaction with the relevant products concerned;\n(d) temporary exclusion for a maximum period of 12 months from public procurement processes and from access to public funding, including tendering procedures, grants and concessions;\n(e) temporary prohibition from placing or making available on the market or exporting relevant commodities and relevant products, in the event of a serious infringement or of repeated infringements;\n(f) prohibition from exercising the simplified due diligence set out in Article 13 in the event of a serious infringement or of repeated infringements.\n3. Member States shall notify the Commission of final judgments against legal persons for infringements of this Regulation and the penalties imposed on them, within 30 days from the date on which the judgments become final, taking into account the relevant data protection rules. The Commission shall publish on its website a list of such judgments, which shall contain the following elements:\n(a) the name of the legal person;\n(b) the date of the final judgment;\n(c) a summary of the activities for which the legal person was found to have infringed this Regulation; and\n(d) the nature and, where financial, the amount of the penalty imposed.",
+        "before": "Article 25\nPenalties\n1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the Council\nDirective 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.\n2. The penalties provided for in paragraph 1 shall be effective, proportionate and dissuasive. Those penalties shall include:\n(a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance with the calculation of aggregate turnover for undertakings laid down in Article 5(1) of Council Regulation (EC) No 139/2004\nCouncil Regulation (EC) No 139/2004 of 20 January 2004 on the control of concentrations between undertakings (the EC Merger Regulation) (OJ L 24, 29.1.2004, p. 1)., and shall be increased, where necessary, to exceed the potential economic benefit gained;\n(b) confiscation of the relevant products concerned from the operator and/or trader;\n(c) confiscation of revenues gained by the operator and/or trader from a transaction with the relevant products concerned;\n(d) temporary exclusion for a maximum period of 12 months from public procurement processes and from access to public funding, including tendering procedures, grants and concessions;\n(e) temporary prohibition from placing or making available on the market or exporting relevant commodities and relevant products, in the event of a serious infringement or of repeated infringements;\n(f) prohibition from exercising the simplified due diligence set out in Article 13 in the event of a serious infringement or of repeated infringements.\n3. Member States shall notify the Commission of final judgments against legal persons for infringements of this Regulation and the penalties imposed on them, within 30 days from the date on which the judgments become final, taking into account the relevant data protection rules. The Commission shall publish on its website a list of such judgments, which shall contain the following elements:\n(a) the name of the legal person;\n(b) the date of the final judgment;\n(c) a summary of the activities for which the legal person was found to have infringed this Regulation; and\n(d) the nature and, where financial, the amount of the penalty imposed.",
+        "after": "Article 25\nPenalties\n1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the Council\nDirective 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28, ELI: http://data.europa.eu/eli/dir/2008/99/oj)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators, downstream operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.\n2. The penalties provided for in paragraph 1 shall be effective, proportionate and dissuasive. Those penalties shall include:\n(a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s, downstream operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance with the calculation of aggregate turnover for undertakings laid down in Article 5(1) of Council Regulation (EC) No 139/2004\nCouncil Regulation (EC) No 139/2004 of 20 January 2004 on the control of concentrations between undertakings (the EC Merger Regulation) (OJ L 24, 29.1.2004, p. 1, ELI: http://data.europa.eu/eli/reg/2004/139/oj)., and shall be increased, where necessary, to exceed the potential economic benefit gained;\n(b) confiscation of the relevant products concerned from the operator, downstream operator and/or trader;\n(c) confiscation of revenues gained by the operator, downstream operator and/or trader from a transaction with the relevant products concerned;\n(d) temporary exclusion for a maximum period of 12 months from public procurement processes and from access to public funding, including tendering procedures, grants and concessions;\n(e) temporary prohibition from placing or making available on the market or exporting relevant commodities and relevant products, in the event of a serious infringement or of repeated infringements;\n(f) prohibition from exercising the simplified due diligence set out in Article 13 in the event of a serious infringement or of repeated infringements.\n3. Member States shall notify the Commission of final judgments against legal persons for infringements of this Regulation and the penalties imposed on them, within 30 days from the date on which the judgments become final, taking into account the relevant data protection rules. The Commission shall publish on its website a list of such judgments, which shall contain the following elements:\n(a) the name of the legal person;\n(b) the date of the final judgment;\n(c) a summary of the activities for which the legal person was found to have infringed this Regulation; and\n(d) the nature and, where financial, the amount of the penalty imposed.",
         "previous_location": null,
         "changed_within": [
           "AR 25 PA 1 ALN 1",
@@ -2068,6 +2075,7 @@
           "AR 25 PA 2 ALN 1 PTA (b)",
           "AR 25 PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2110,60 +2118,9 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 now lists downstream operators alongside operators and traders as subject to the penalty rules Member States must lay down.",
+          "text": "The rule on penalties in Article 25(1) now refers to operators, downstream operators and traders, whereas the earlier text referred only to operators and traders.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32023R1115",
-                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
-                },
-                "version": "02023R1115-20251226",
-                "location": "AR 25"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25",
-              "label": "Art. 25, 02023R1115-20251226"
-            }
-          ]
-        },
-        {
-          "text": "In paragraph 2, the fine calculation in point (a) and the confiscation measures in points (b) and (c) likewise now refer to the downstream operator in addition to the operator and trader.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32023R1115",
-                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
-                },
-                "version": "02023R1115-20251226",
-                "location": "AR 25"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25",
-              "label": "Art. 25, 02023R1115-20251226"
-            }
-          ]
-        },
-        {
-          "text": "The citation of Directive 2008/99/EC and of Council Regulation (EC) No 139/2004 in paragraph 1 and paragraph 2(a) now each include an added ELI hyperlink reference that was not present before.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32023R1115",
-                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
-                },
-                "version": "02023R1115-20251226",
-                "location": "AR 25"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25",
-              "label": "Art. 25, 02023R1115-20251226"
-            },
             {
               "ref": {
                 "act": {
@@ -2176,6 +2133,70 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_25",
               "label": "Art. 25, 02023R1115-20241226"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20251226",
+                "location": "AR 25"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25",
+              "label": "Art. 25, 02023R1115-20251226"
+            }
+          ]
+        },
+        {
+          "text": "Correspondingly, the fine calculation in Article 25(2)(a) and the confiscation measures in Article 25(2)(b) and (c) now each add a reference to the downstream operator alongside the operator and trader.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20241226",
+                "location": "AR 25"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_25",
+              "label": "Art. 25, 02023R1115-20241226"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20251226",
+                "location": "AR 25"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25",
+              "label": "Art. 25, 02023R1115-20251226"
+            }
+          ]
+        },
+        {
+          "text": "The footnote citations for Directive 2008/99/EC and Council Regulation (EC) No 139/2004 also now include ELI web addresses that were not present before.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20251226",
+                "location": "AR 25"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25",
+              "label": "Art. 25, 02023R1115-20251226"
             }
           ]
         }
@@ -2204,6 +2225,7 @@
           "AR 26 PA 4 ALN 1",
           "AR 26 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2307,6 +2329,7 @@
         "changed_within": [
           "AR 27 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2404,13 +2427,14 @@
           "location": "AR 28"
         },
         "heading": "Electronic interface",
-        "before": "Article 28\nElectronic interface\n1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the CouncilRegulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 30 June 2028.\n2. The Commission shall develop an electronic interface in accordance with Article 12 of Regulation (EU) 2022/2399 to enable:\n(a) operators and traders to comply with the obligation to submit the due diligence statement of a relevant commodity or relevant product pursuant to Article 4 of this Regulation, by making it available through the national single window environment for customs referred to in Article 8 of Regulation (EU) 2022/2399 and receive feedback thereon from competent authorities; and\n(b) the transmission of that due diligence statement to the information system referred to in Article 33.\n3. The Commission shall adopt implementing acts specifying the details of implementation arrangements for paragraphs 1 and 2 of this Article and, in particular, defining the data, including their format, to be transmitted in accordance with paragraphs 1 and 2 of this Article. The implementing acts shall also clarify how any changes in the status assigned by competent authorities to due diligence statements in the information system referred to in Article 33 shall be notified immediately and automatically to the relevant customs authorities through the electronic interface referred to in paragraph 1 of this Article. The implementing acts may also determine that certain specific data available in the due diligence statement and necessary for activities of customs authorities, including surveillance and fight against fraud, are transmitted and registered in Union and national customs systems. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 36(2).",
-        "after": "Article 28\nElectronic interface\n1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the CouncilRegulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1, ELI: http://data.europa.eu/eli/reg/2022/2399/oj)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 1 December 2029.\n2. The Commission shall develop an electronic interface in accordance with Article 12 of Regulation (EU) 2022/2399 to enable:\n(a) operators to comply with the obligation to submit the due diligence statement of a relevant commodity or relevant product pursuant to Article 4 of this Regulation, by making it available through the national single window environment for customs referred to in Article 8 of Regulation (EU) 2022/2399 and receive feedback thereon from competent authorities; and\n(b) the transmission of that due diligence statement to the information system referred to in Article 33.\n3. The Commission shall adopt implementing acts specifying the details of implementation arrangements for paragraphs 1 and 2 of this Article and, in particular, defining the data, including their format, to be transmitted in accordance with paragraphs 1 and 2 of this Article. The implementing acts shall also clarify how any changes in the status assigned by competent authorities to due diligence statements in the information system referred to in Article 33 shall be notified immediately and automatically to the relevant customs authorities through the electronic interface referred to in paragraph 1 of this Article. The implementing acts may also determine that certain specific data available in the due diligence statement and necessary for activities of customs authorities, including surveillance and fight against fraud, are transmitted and registered in Union and national customs systems. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 36(2).",
+        "before": "Article 28\nElectronic interface\n1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the Council\nRegulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 30 June 2028.\n2. The Commission shall develop an electronic interface in accordance with Article 12 of Regulation (EU) 2022/2399 to enable:\n(a) operators and traders to comply with the obligation to submit the due diligence statement of a relevant commodity or relevant product pursuant to Article 4 of this Regulation, by making it available through the national single window environment for customs referred to in Article 8 of Regulation (EU) 2022/2399 and receive feedback thereon from competent authorities; and\n(b) the transmission of that due diligence statement to the information system referred to in Article 33.\n3. The Commission shall adopt implementing acts specifying the details of implementation arrangements for paragraphs 1 and 2 of this Article and, in particular, defining the data, including their format, to be transmitted in accordance with paragraphs 1 and 2 of this Article. The implementing acts shall also clarify how any changes in the status assigned by competent authorities to due diligence statements in the information system referred to in Article 33 shall be notified immediately and automatically to the relevant customs authorities through the electronic interface referred to in paragraph 1 of this Article. The implementing acts may also determine that certain specific data available in the due diligence statement and necessary for activities of customs authorities, including surveillance and fight against fraud, are transmitted and registered in Union and national customs systems. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 36(2).",
+        "after": "Article 28\nElectronic interface\n1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the Council\nRegulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1, ELI: http://data.europa.eu/eli/reg/2022/2399/oj)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 1 December 2029.\n2. The Commission shall develop an electronic interface in accordance with Article 12 of Regulation (EU) 2022/2399 to enable:\n(a) operators to comply with the obligation to submit the due diligence statement of a relevant commodity or relevant product pursuant to Article 4 of this Regulation, by making it available through the national single window environment for customs referred to in Article 8 of Regulation (EU) 2022/2399 and receive feedback thereon from competent authorities; and\n(b) the transmission of that due diligence statement to the information system referred to in Article 33.\n3. The Commission shall adopt implementing acts specifying the details of implementation arrangements for paragraphs 1 and 2 of this Article and, in particular, defining the data, including their format, to be transmitted in accordance with paragraphs 1 and 2 of this Article. The implementing acts shall also clarify how any changes in the status assigned by competent authorities to due diligence statements in the information system referred to in Article 33 shall be notified immediately and automatically to the relevant customs authorities through the electronic interface referred to in paragraph 1 of this Article. The implementing acts may also determine that certain specific data available in the due diligence statement and necessary for activities of customs authorities, including surveillance and fight against fraud, are transmitted and registered in Union and national customs systems. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 36(2).",
         "previous_location": null,
         "changed_within": [
           "AR 28 PA 1 ALN 1",
           "AR 28 PA 2 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2458,7 +2482,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The deadline for the electronic interface to be in place was changed from 30 June 2028 to 1 December 2029.",
+          "text": "The deadline for the electronic interface to be in place has been changed from 30 June 2028 to 1 December 2029.",
           "fallback": false,
           "citations": [
             {
@@ -2477,7 +2501,7 @@
           ]
         },
         {
-          "text": "In paragraph 2(a), the reference to who must be able to submit the due diligence statement was narrowed from operators and traders to operators only.",
+          "text": "In paragraph 2(a), the reference to who must comply with the due diligence statement obligation has been narrowed from operators and traders to operators only.",
           "fallback": false,
           "citations": [
             {
@@ -2496,7 +2520,7 @@
           ]
         },
         {
-          "text": "The citation to Regulation (EU) 2022/2399 in paragraph 1 was updated to include an ELI hyperlink reference alongside the existing Official Journal citation.",
+          "text": "The citation for Regulation (EU) 2022/2399 has been updated to include an ELI web link that was not present before.",
           "fallback": false,
           "citations": [
             {
@@ -2545,14 +2569,15 @@
           "location": "AR 31"
         },
         "heading": "Natural or legal persons’ substantiated concerns",
-        "before": "Article 31\nNatural or legal persons’ substantiated concerns\n1. Natural or legal persons may submit substantiated concerns to competent authorities when they consider that one or more operators or traders are not complying with this Regulation.\n2. Competent authorities shall, without undue delay, diligently and impartially assess the substantiated concerns, including whether the claims are well-founded, and take the necessary steps, including carrying out checks and conducting hearings of operators and traders, with a view to detecting potential non-compliance with this Regulation and, where appropriate, taking interim measures under Article 23 to prevent the placing or making available on the market and export of relevant products under investigation.\n3. Within 30 days of receiving a substantiated concern, if not otherwise stated in national law, the competent authority shall inform the persons referred to in paragraph 1, who submitted the substantiated concerns, of the follow-up given to the submission and shall provide the reasons for it.\n4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the CouncilDirective (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17)., Member States shall provide for measures to protect the identity of the natural or legal persons who submit substantiated concerns or who conduct investigations with the aim of verifying compliance by operators or traders with this Regulation.",
-        "after": "Article 31\nNatural or legal persons’ substantiated concerns\n1. Natural or legal persons may submit substantiated concerns to competent authorities when they consider that one or more operators, downstream operators or traders are not complying with this Regulation.\n2. Competent authorities shall, without undue delay, diligently and impartially assess the substantiated concerns, including whether the claims are well-founded, and take the necessary steps, including carrying out checks and conducting hearings of operators, downstream operators and traders, with a view to detecting potential non-compliance with this Regulation and, where appropriate, taking interim measures under Article 23 to prevent the placing or making available on the market and export of relevant products under investigation.\n3. Within 30 days of receiving a substantiated concern, if not otherwise stated in national law, the competent authority shall inform the persons referred to in paragraph 1, who submitted the substantiated concerns, of the follow-up given to the submission and shall provide the reasons for it.\n4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the CouncilDirective (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17, ELI: http://data.europa.eu/eli/dir/2019/1937/oj)., Member States shall provide for measures to protect the identity of the natural or legal persons who submit substantiated concerns or who conduct investigations with the aim of verifying compliance by operators, downstream operators or traders with this Regulation.",
+        "before": "Article 31\nNatural or legal persons’ substantiated concerns\n1. Natural or legal persons may submit substantiated concerns to competent authorities when they consider that one or more operators or traders are not complying with this Regulation.\n2. Competent authorities shall, without undue delay, diligently and impartially assess the substantiated concerns, including whether the claims are well-founded, and take the necessary steps, including carrying out checks and conducting hearings of operators and traders, with a view to detecting potential non-compliance with this Regulation and, where appropriate, taking interim measures under Article 23 to prevent the placing or making available on the market and export of relevant products under investigation.\n3. Within 30 days of receiving a substantiated concern, if not otherwise stated in national law, the competent authority shall inform the persons referred to in paragraph 1, who submitted the substantiated concerns, of the follow-up given to the submission and shall provide the reasons for it.\n4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the Council\nDirective (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17)., Member States shall provide for measures to protect the identity of the natural or legal persons who submit substantiated concerns or who conduct investigations with the aim of verifying compliance by operators or traders with this Regulation.",
+        "after": "Article 31\nNatural or legal persons’ substantiated concerns\n1. Natural or legal persons may submit substantiated concerns to competent authorities when they consider that one or more operators, downstream operators or traders are not complying with this Regulation.\n2. Competent authorities shall, without undue delay, diligently and impartially assess the substantiated concerns, including whether the claims are well-founded, and take the necessary steps, including carrying out checks and conducting hearings of operators, downstream operators and traders, with a view to detecting potential non-compliance with this Regulation and, where appropriate, taking interim measures under Article 23 to prevent the placing or making available on the market and export of relevant products under investigation.\n3. Within 30 days of receiving a substantiated concern, if not otherwise stated in national law, the competent authority shall inform the persons referred to in paragraph 1, who submitted the substantiated concerns, of the follow-up given to the submission and shall provide the reasons for it.\n4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the Council\nDirective (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17, ELI: http://data.europa.eu/eli/dir/2019/1937/oj)., Member States shall provide for measures to protect the identity of the natural or legal persons who submit substantiated concerns or who conduct investigations with the aim of verifying compliance by operators, downstream operators or traders with this Regulation.",
         "previous_location": null,
         "changed_within": [
           "AR 31 PA 1 ALN 1",
           "AR 31 PA 2 ALN 1",
           "AR 31 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2595,7 +2620,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraphs 1, 2 and 4 now add references to 'downstream operators' alongside operators and traders when describing who may be the subject of substantiated concerns, checks and hearings, and identity-protection measures.",
+          "text": "The provision now adds references to downstream operators alongside operators and traders in the description of who may be the subject of substantiated concerns, in the list of parties subject to checks and hearings, and in the list of parties whose compliance may be investigated for identity-protection purposes.",
           "fallback": false,
           "citations": [
             {
@@ -2614,7 +2639,7 @@
           ]
         },
         {
-          "text": "Paragraph 4 also adds an ELI hyperlink reference to the cited Directive (EU) 2019/1937, alongside its existing Official Journal citation.",
+          "text": "The footnote citing Directive (EU) 2019/1937 additionally includes an ELI hyperlink reference that was not present before.",
           "fallback": false,
           "citations": [
             {
@@ -2629,13 +2654,7 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_31",
               "label": "Art. 31, 02023R1115-20251226"
-            }
-          ]
-        },
-        {
-          "text": "Paragraph 3 is unchanged between the two versions.",
-          "fallback": false,
-          "citations": [
+            },
             {
               "ref": {
                 "act": {
@@ -2648,19 +2667,6 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_31",
               "label": "Art. 31, 02023R1115-20241226"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32023R1115",
-                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
-                },
-                "version": "02023R1115-20251226",
-                "location": "AR 31"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_31",
-              "label": "Art. 31, 02023R1115-20251226"
             }
           ]
         }
@@ -2697,6 +2703,7 @@
           "AR 33 PA 3 ALN 2",
           "AR 33 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2850,6 +2857,7 @@
           "AR 34 PA 5",
           "AR 34 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3008,6 +3016,7 @@
           "AR 35 PA 3 ALN 1",
           "AR 35 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3126,6 +3135,7 @@
           "AR 37 PA 2 ALN 1",
           "AR 37 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3256,6 +3266,7 @@
           "AR 38 PA 2 ALN 1",
           "AR 38 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3393,11 +3404,14 @@
           "version": "02023R1115-20251226",
           "location": "AN I"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Relevant commodities and relevant products as referred to in Article 1",
+        "before": "ANNEX I\nRelevant commodities and relevant products as referred to in Article 1\nThe following table lists goods as classified in the Combined Nomenclature set out in Annex I to Regulation (EEC) No 2658/87 that are referred to in Article 1 of this Regulation.\nExcept for by-products of a manufacturing process, where that process involved material that was not waste as defined in Article 3, point (1), of Directive 2008/98/EC, this Regulation does not apply to goods if they are produced entirely from material that has completed its lifecycle and would otherwise have been discarded as waste as defined in Article 3, point (1), of that Directive.\nRelevant commodity Relevant products\nCattle 010221, 010229 Live cattle\nex0201 Meat of cattle, fresh or chilled\nex0202 Meat of cattle, frozen\nex020610 Edible offal of cattle, fresh or chilled\nex020622 Edible cattle livers, frozen\nex020629 Edible cattle offal (excluding tongues and livers), frozen\nex160250 Other prepared or preserved meat, meat offal, blood, of cattle\nex4101 Raw hides and skins of cattle (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split\nex4104 Tanned or crust hides and skins of cattle, without hair on, whether or not split, but not further prepared\nex4107 Leather of cattle, further prepared after tanning or crusting, including parchment-dressed leather, without hair on, whether or not split, other than leather of heading 4114\nCocoa 1801 Cocoa beans, whole or broken, raw or roasted\n1802 Cocoa shells, husks, skins and other cocoa waste\n1803 Cocoa paste, whether or not defatted\n1804 Cocoa butter, fat and oil\n1805 Cocoa powder, not containing added sugar or other sweetening matter\n1806 Chocolate and other food preparations containing cocoa\nCoffee 0901 Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion\nOil palm 120710 Palm nuts and kernels\n1511 Palm oil and its fractions, whether or not refined, but not chemically modified\n151321 Crude palm kernel and babassu oil and fractions thereof, whether or not refined, but not chemically modified\n151329 Palm kernel and babassu oil and their fractions, whether or not refined, but not chemically modified (excluding crude oil)\n230660 Oilcake and other solid residues of palm nuts or kernels, whether or not ground or in the form of pellets, resulting from the extraction of palm nut or kernel fats or oils\nex290545 Glycerol, with a purity of 95 % or more (calculated on the weight of the dry product)\n291570 Palmitic acid, stearic acid, their salts and esters\n291590 Saturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding formic acid, acetic acid, mono-, di- or trichloroacetic acids, propionic acid, butanoic acids, pentanoic acids, palmitic acid, stearic acid, their salts and esters, and acetic anhydride)\n382311 Stearic acid, industrial\n382312 Oleic acid, industrial\n382319 Industrial monocarboxylic fatty acids; acid oils from refining (excluding stearic acid, oleic acid and tall oil fatty acids)\n382370 Industrial fatty alcohols\nRubber 4001 Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip\nex4005 Compounded rubber, unvulcanised, in primary forms or in plates, sheets or strip\nex4006 Unvulcanised rubber in other forms (e.g. rods, tubes and profile shapes) and articles (e.g. discs and rings)\nex4007 Vulcanised rubber thread and cord\nex4008 Plates, sheets, strips, rods and profile shapes, of vulcanised rubber other than hard rubber\nex4010 Conveyer or transmission belts or belting, of vulcanised rubber\nex4011 New pneumatic tyres, of rubber\nex4012 Retreaded or used pneumatic tyres of rubber; solid or cushion tyres, tyre treads and tyre flaps, of rubber\nex4013 Inner tubes, of rubber\nex4015 Articles of apparel and clothing accessories (including gloves, mittens and mitts), for all purposes, of vulcanised rubber other than hard rubber\nex4016 Other articles of vulcanised rubber other than hard rubber, not elsewhere specified in chapter 40\nex4017 Hard rubber (e.g. ebonite) in all forms including waste and scrap; articles of hard rubber\nSoya 1201 Soya beans, whether or not broken\n120810 Soya bean flour and meal\n1507 Soya-bean oil and its fractions, whether or not refined, but not chemically modified\n2304 Oilcake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of soya-bean oil\nWood 4401 Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms\n4402 Wood charcoal (including shell or nut charcoal), whether or not agglomerated\n4403 Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared\n4404 Hoopwood; split poles; piles, pickets and stakes of wood, pointed but not sawn lengthwise; wooden sticks, roughly trimmed but not turned, bent or otherwise worked, suitable for the manufacture of walking sticks, umbrellas, tool handles or the like; chipwood and the like\n4405 Wood wool; wood flour\n4406 Railway or tramway sleepers (cross-ties) of wood\n4407 Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm\n4408 Sheets for veneering (including those obtained by slicing laminated wood), for plywood or for other similar laminated wood and other wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness not exceeding 6 mm\n4409 Wood (including strips and friezes for parquet flooring, not assembled) continuously shaped (tongued, grooved, rebated, chamfered, V-jointed, beaded, moulded, rounded or the like) along any of its edges, ends or faces, whether or not planed, sanded or end-jointed\n4410 Particle board, oriented strand board (OSB) and similar board (for example, waferboard) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances\n4411 Fibreboard of wood or other ligneous materials, whether or not bonded with resins or other organic substances\n4412 Plywood, veneered panels and similar laminated wood\n4413 Densified wood, in blocks, plates, strips or profile shapes\n4414 Wooden frames for paintings, photographs, mirrors or similar objects\n4415 Packing cases, boxes, crates, drums and similar packings, of wood; cable-drums of wood; pallets, box pallets and other load boards, of wood;\npallet collars of wood\n(not including packing material used exclusively as packing material to support, protect or carry another product placed on the market)\n4416 Casks, barrels, vats, tubs and other coopers’ products and parts thereof, of wood, including staves\n4417 Tools, tool bodies, tool handles, broom or brush bodies and handles, of wood; boot or shoe lasts and trees, of wood\n4418 Builders’ joinery and carpentry of wood, including cellular wood panels, assembled flooring panels, shingles and shakes\n4419 Tableware and kitchenware, of wood\n4420 Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in Chapter 94\n4421 Other articles of wood\nPulp and paper of Chapters 47 and 48 of the Combined Nomenclature, with the exception of bamboo-based and recovered (waste and scrap) products\nex 49 Printed books, newspapers, pictures and other products of the printing industry, manuscripts, typescripts and plans, of paper\nex9401 Seats (other than those of heading 9402), whether or not convertible into beds, and parts thereof, of wood\n940330, 940340, 940350, 940360 and 940391 Wooden furniture, and parts thereof\n940610 Prefabricated buildings of wood",
+        "after": "ANNEX I\nRelevant commodities and relevant products as referred to in Article 1\nThe following table lists goods as classified in the Combined Nomenclature set out in Annex I to Regulation (EEC) No 2658/87 that are referred to in Article 1 of this Regulation.\nExcept for by-products of a manufacturing process, where that process involved material that was not waste as defined in Article 3, point (1), of Directive 2008/98/EC, this Regulation does not apply to goods if they are produced entirely from material that has completed its lifecycle and would otherwise have been discarded as waste as defined in Article 3, point (1), of that Directive.\nRelevant commodity Relevant products\nCattle 010221, 010229 Live cattle\nex0201 Meat of cattle, fresh or chilled\nex0202 Meat of cattle, frozen\nex020610 Edible offal of cattle, fresh or chilled\nex020622 Edible cattle livers, frozen\nex020629 Edible cattle offal (excluding tongues and livers), frozen\nex160250 Other prepared or preserved meat, meat offal, blood, of cattle\nex4101 Raw hides and skins of cattle (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split\nex4104 Tanned or crust hides and skins of cattle, without hair on, whether or not split, but not further prepared\nex4107 Leather of cattle, further prepared after tanning or crusting, including parchment-dressed leather, without hair on, whether or not split, other than leather of heading 4114\nCocoa 1801 Cocoa beans, whole or broken, raw or roasted\n1802 Cocoa shells, husks, skins and other cocoa waste\n1803 Cocoa paste, whether or not defatted\n1804 Cocoa butter, fat and oil\n1805 Cocoa powder, not containing added sugar or other sweetening matter\n1806 Chocolate and other food preparations containing cocoa\nCoffee 0901 Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion\nOil palm 120710 Palm nuts and kernels\n1511 Palm oil and its fractions, whether or not refined, but not chemically modified\n151321 Crude palm kernel and babassu oil and fractions thereof, whether or not refined, but not chemically modified\n151329 Palm kernel and babassu oil and their fractions, whether or not refined, but not chemically modified (excluding crude oil)\n230660 Oilcake and other solid residues of palm nuts or kernels, whether or not ground or in the form of pellets, resulting from the extraction of palm nut or kernel fats or oils\nex290545 Glycerol, with a purity of 95 % or more (calculated on the weight of the dry product)\n291570 Palmitic acid, stearic acid, their salts and esters\n291590 Saturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding formic acid, acetic acid, mono-, di- or trichloroacetic acids, propionic acid, butanoic acids, pentanoic acids, palmitic acid, stearic acid, their salts and esters, and acetic anhydride)\n382311 Stearic acid, industrial\n382312 Oleic acid, industrial\n382319 Industrial monocarboxylic fatty acids; acid oils from refining (excluding stearic acid, oleic acid and tall oil fatty acids)\n382370 Industrial fatty alcohols\nRubber 4001 Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip\nex4005 Compounded rubber, unvulcanised, in primary forms or in plates, sheets or strip\nex4006 Unvulcanised rubber in other forms (e.g. rods, tubes and profile shapes) and articles (e.g. discs and rings)\nex4007 Vulcanised rubber thread and cord\nex4008 Plates, sheets, strips, rods and profile shapes, of vulcanised rubber other than hard rubber\nex4010 Conveyer or transmission belts or belting, of vulcanised rubber\nex4011 New pneumatic tyres, of rubber\nex4012 Retreaded or used pneumatic tyres of rubber; solid or cushion tyres, tyre treads and tyre flaps, of rubber\nex4013 Inner tubes, of rubber\nex4015 Articles of apparel and clothing accessories (including gloves, mittens and mitts), for all purposes, of vulcanised rubber other than hard rubber\nex4016 Other articles of vulcanised rubber other than hard rubber, not elsewhere specified in chapter 40\nex4017 Hard rubber (e.g. ebonite) in all forms including waste and scrap; articles of hard rubber\nSoya 1201 Soya beans, whether or not broken\n120810 Soya bean flour and meal\n1507 Soya-bean oil and its fractions, whether or not refined, but not chemically modified\n2304 Oilcake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of soya-bean oil\nWood 4401 Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms\n4402 Wood charcoal (including shell or nut charcoal), whether or not agglomerated\n4403 Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared\n4404 Hoopwood; split poles; piles, pickets and stakes of wood, pointed but not sawn lengthwise; wooden sticks, roughly trimmed but not turned, bent or otherwise worked, suitable for the manufacture of walking sticks, umbrellas, tool handles or the like; chipwood and the like\n4405 Wood wool; wood flour\n4406 Railway or tramway sleepers (cross-ties) of wood\n4407 Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm\n4408 Sheets for veneering (including those obtained by slicing laminated wood), for plywood or for other similar laminated wood and other wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness not exceeding 6 mm\n4409 Wood (including strips and friezes for parquet flooring, not assembled) continuously shaped (tongued, grooved, rebated, chamfered, V-jointed, beaded, moulded, rounded or the like) along any of its edges, ends or faces, whether or not planed, sanded or end-jointed\n4410 Particle board, oriented strand board (OSB) and similar board (for example, waferboard) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances\n4411 Fibreboard of wood or other ligneous materials, whether or not bonded with resins or other organic substances\n4412 Plywood, veneered panels and similar laminated wood\n4413 Densified wood, in blocks, plates, strips or profile shapes\n4414 Wooden frames for paintings, photographs, mirrors or similar objects\n4415 Packing cases, boxes, crates, drums and similar packings, of wood; cable-drums of wood; pallets, box pallets and other load boards, of wood;\npallet collars of wood\n(not including packing material used exclusively as packing material to support, protect or carry another product placed on the market)\n4416 Casks, barrels, vats, tubs and other coopers’ products and parts thereof, of wood, including staves\n4417 Tools, tool bodies, tool handles, broom or brush bodies and handles, of wood; boot or shoe lasts and trees, of wood\n4418 Builders’ joinery and carpentry of wood, including cellular wood panels, assembled flooring panels, shingles and shakes\n4419 Tableware and kitchenware, of wood\n4420 Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in Chapter 94\n4421 Other articles of wood\nPulp and paper of Chapters 47 and 48 of the Combined Nomenclature, with the exception of bamboo-based and recovered (waste and scrap) products\nex9401 Seats (other than those of heading 9402), whether or not convertible into beds, and parts thereof, of wood\n940330, 940340, 940350, 940360 and 940391 Wooden furniture, and parts thereof\n940610 Prefabricated buildings of wood",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AN I"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3409,14 +3423,15 @@
         "dates_added": [],
         "in_force": "2025-12-26",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -3434,13 +3449,46 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "dispute_reason": "kind_mismatch"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Comparing the two texts line by line, the table of commodities, product codes and descriptions in Annex I is identical in both versions, except that the entry \"ex 49 Printed books, newspapers, pictures and other products of the printing industry, manuscripts, typescripts and plans, of paper\" present in the earlier text no longer appears in the later text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20241226",
+                "location": "AN I"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#anx_I",
+              "label": "Annex I, 02023R1115-20241226"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20251226",
+                "location": "AN I"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_I",
+              "label": "Annex I, 02023R1115-20251226"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -3454,11 +3502,14 @@
           "version": "02023R1115-20251226",
           "location": "AN II"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Due diligence statement",
+        "before": "ANNEX II\nDue diligence statement\nInformation to be contained in the due diligence statement in accordance with Article 4(2):\n1. Operator’s name, address and, in the event of relevant commodities and relevant products entering or leaving the market, the Economic Operators Registration and Identification (EORI) number in accordance with Article 9 of Regulation (EU) No 952/2013.\n2. Harmonised System code, free-text description, including the trade name as well as, where applicable, the full scientific name, and quantity of the relevant product that the operator intends to place on the market or export. For relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Regulation (EEC) No 2658/87 against the indicated Harmonised System code or, in all other cases, expressed in net mass specifying a percentage estimate or deviation or, where applicable, volume or number of items. A supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement.\n3. Country of production and the geolocation of all plots of land where the relevant commodities were produced. For relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle were kept. Where the relevant product contains or has been made using commodities produced in different plots of land, the geolocation of all plots of land shall be included in accordance with Article 9(1), point (d).\n4. For operators referring to an existing due diligence statement pursuant to Article 4(8) and (9), the reference number of such due diligence statement.\n5. The text: By submitting this due diligence statement the operator confirms that due diligence in accordance with Regulation (EU) 2023/1115 was carried out and that no or only a negligible risk was found that the relevant products do not comply with Article 3, point (a) or (b), of that Regulation..\n6. Signature in the following format:\nSigned for and on behalf of:\nDate:\nName and function: Signature:.",
+        "after": "ANNEX II\nDue diligence statement\nInformation to be contained in the due diligence statement in accordance with Article 4(2):\n1. Operator’s name, address and, in the event of relevant commodities and relevant products entering or leaving the market, the Economic Operators Registration and Identification (EORI) number in accordance with Article 9 of Regulation (EU) No 952/2013.\n2. Harmonised System code, free-text description, including the trade name as well as, where applicable, the full scientific name, and quantity of the relevant product that the operator intends to place on the market or export. For relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Regulation (EEC) No 2658/87 against the indicated Harmonised System code or, in all other cases, expressed in net mass specifying a percentage estimate or deviation or, where applicable, volume or number of items. A supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement.\n3. Country of production and the geolocation of all plots of land where the relevant commodities were produced. For relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle were kept. Where the relevant product contains or has been made using commodities produced in different plots of land, the geolocation of all plots of land shall be included in accordance with Article 9(1), point (d).\n5. The text: By submitting this due diligence statement the operator confirms that due diligence in accordance with Regulation (EU) 2023/1115 was carried out and that no or only a negligible risk was found that the relevant products do not comply with Article 3, point (a) or (b), of that Regulation..\n6. Signature in the following format:\nSigned for and on behalf of:\nDate:\nName and function: Signature:.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AN II PO 4"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3470,14 +3521,15 @@
         "dates_added": [],
         "in_force": "2025-12-26",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -3494,14 +3546,47 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Item 4, which in the earlier version covered the reference number for operators referring to an existing due diligence statement under Article 4(8) and (9), has been removed and no longer appears in the list.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20241226",
+                "location": "AN II"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#anx_II",
+              "label": "Annex II, 02023R1115-20241226"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R1115",
+                  "display_name": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)"
+                },
+                "version": "02023R1115-20251226",
+                "location": "AN II"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_II",
+              "label": "Annex II, 02023R1115-20251226"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -3520,6 +3605,7 @@
         "after": "ANNEX III\nSimplified declaration for micro or small primary operators\nInformation to be contained in the one-time simplified declaration for micro or small primary operators in accordance with Article 4a(3):\n1. Micro or small primary operator’s name, address and, in the event of relevant commodities and relevant products entering or leaving the market, the Economic Operators Registration and Identification (EORI) number in accordance with Article 9 of Regulation (EU) No 952/2013.\n2. Harmonised System code and free-text description of the relevant products, including the trade name, and the one-off estimated annual quantity of relevant products intended to be placed on the market or exported, expressed in net mass specifying a percentage estimate or deviation or, where applicable, volume or number of items. For relevant products entering or leaving the market, the estimated quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Regulation (EEC) No 2658/87 against the indicated Harmonised System code or, in all other cases, expressed in net mass specifying a percentage estimate or deviation or, where applicable, volume or number of items. A supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement.\n3. Country of production and the geolocation of all plots of land, or the postal address of the establishment or of all plots of land on which the micro or small primary operator produces relevant commodities. For relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the postal address or the geolocation shall refer to all the establishments where the cattle are kept. Where the relevant products are produced on different plots of land, the postal address or the geolocation of all plots of land shall be included in accordance with Article 9(1), point (d).\n4. The text: By this declaration, the micro or small primary operator confirms that it will exercise due diligence in accordance with Regulation (EU) 2023/1115 for the relevant products it places on the market or exports and that it will place them on the market or export them only if no or only a negligible risk is found that the relevant products do not comply with Article 3, point (a) or (b), of that Regulation..",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3625,6 +3711,8 @@
           "AR 35",
           "AR 37",
           "AR 38",
+          "AN I",
+          "AN II",
           "AN III"
         ],
         "note": null,
@@ -4929,24 +5017,24 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 28,
+        "left_units": 30,
         "right_units": 29,
-        "shared": 27,
-        "precision": 0.9642857142857143,
-        "recall": 0.9310344827586207,
-        "f1": 0.9473684210526316,
+        "shared": 29,
+        "precision": 0.9666666666666667,
+        "recall": 1.0,
+        "f1": 0.983050847457627,
         "kind_mismatches": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 28,
+        "left_units": 30,
         "right_units": 26,
-        "shared": 24,
-        "precision": 0.8571428571428571,
-        "recall": 0.9230769230769231,
-        "f1": 0.888888888888889,
-        "kind_mismatches": 0
+        "shared": 26,
+        "precision": 0.8666666666666667,
+        "recall": 1.0,
+        "f1": 0.9285714285714286,
+        "kind_mismatches": 1
       },
       {
         "left": "corpus_metadata",
@@ -5032,15 +5120,20 @@
       },
       {
         "unit": "AN I",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "structural_diff"
-        ],
+        "absent_from": [],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "MODIFIED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -5051,31 +5144,6 @@
             "instruction_parse",
             [
               "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN II",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
             ]
           ]
         ]
@@ -5106,10 +5174,7 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AN I",
-      "AN II"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": []
   },
   "explain": {
@@ -5200,7 +5265,67 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 9,
+      "repaired": 9,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 64067,
+        "output_tokens": 3427,
+        "requests": 12,
+        "schema_repairs": 3
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 2",
+      "occurrence": 0,
+      "digest": "sha256:3345c55a6fdf20d17d1ca32878dbe33e9e4a0da0670cab8cb8470ebd64c29381"
+    },
+    {
+      "location": "AR 4",
+      "occurrence": 0,
+      "digest": "sha256:e2283dcaa7294f0ff118b3c46ea7420cf6ade1269c39a0d711a974964ecfbf23"
+    },
+    {
+      "location": "AR 9",
+      "occurrence": 0,
+      "digest": "sha256:c547f81c13affa0a91ac406d818e99720638f13acaed7dad8cebb7c2e9e8ea2a"
+    },
+    {
+      "location": "AR 16",
+      "occurrence": 0,
+      "digest": "sha256:61803c5aebf90c6cd470ef1bb68628c7b4fc7fbeada38e0175e2f1be5e306499"
+    },
+    {
+      "location": "AR 25",
+      "occurrence": 0,
+      "digest": "sha256:fb68701e6c060a93a339f336ead64d6bbb1289e576176c2fc76c2348523c92e5"
+    },
+    {
+      "location": "AR 28",
+      "occurrence": 0,
+      "digest": "sha256:5708f35f1dd39c018d9854866ec158b6ef11d6a282d8de5cada064d959cb2d0d"
+    },
+    {
+      "location": "AR 31",
+      "occurrence": 0,
+      "digest": "sha256:a254806736f5eb87ca4edb53de7abd1912664263a28bd741f7e6fdf7c5497cf8"
+    },
+    {
+      "location": "AN I",
+      "occurrence": 0,
+      "digest": "sha256:81cfff4192a5fca8e6327eb433a42b082af640c7829de93e6c6d678d0ffd9323"
+    },
+    {
+      "location": "AN II",
+      "occurrence": 0,
+      "digest": "sha256:be0b4f98561a4e08e1248073178ebb8f090598c2afb84460d132400bff063986"
+    }
+  ]
 }

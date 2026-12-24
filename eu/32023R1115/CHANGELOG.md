@@ -67,9 +67,9 @@ The commodity tables are expanded with numerous new or restated CN/HS codes and 
 ### `02023R1115-20241226` → `02023R1115-20251226`
 
 - **Act** `eu:32023R1115` · **In force** 2025-12-26 · **Detected** 2026-08-12
-- **Touched** 30 provisions — 28 substantive · 0 date-only · 2 with no text · **6 disputed**
-- **Diff** 2 inserted · 28 modified · 0 deleted · 0 renumbered · 0 deferred · 14 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 30 provisions — 30 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Diff** 2 inserted · 28 modified · 0 deleted · 0 renumbered · 0 deferred · 12 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02023R1115-20241226` · `v2` = `02023R1115-20251226`
 
 ---
@@ -78,11 +78,11 @@ The commodity tables are expanded with numerous new or restated CN/HS codes and 
 
 *within* `AR 2 ALN 1 PO 15`, `AR 2 ALN 1 PO 15a`, `AR 2 ALN 1 PO 15b`, `AR 2 ALN 1 PO 17`, `AR 2 ALN 1 PO 19`, `AR 2 ALN 1 PO 22`, `AR 2 ALN 1 PO 30` · *amended by* `32025R2650`
 
-The definition of operator now excludes downstream operators, and two new definitions are added: micro or small primary operator, covering natural persons or micro/small undertakings established in a low-risk country under Article 29 that place or export relevant products they themselves produced, and downstream operator, meaning a person who places or exports relevant products made using relevant products already covered by a due diligence statement or simplified declaration. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2)
+The definition of operator now excludes downstream operators, and two new definitions are added for micro or small primary operator and for downstream operator, with the latter covering persons who place on the market or export relevant products made from relevant products that are all covered by a due diligence statement or simplified declaration. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2)
 
-The definitions of trader and of in the course of a commercial activity are revised to also reference downstream operators alongside operators and traders, while the definition of authorised representative is narrowed to refer only to operators, removing the earlier reference to traders. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2) [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_2)
+The definitions of trader and of in the course of a commercial activity are revised to also reference downstream operators alongside operators, and the definition of authorised representative drops its prior reference to traders and their obligations, naming only operators. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2)
 
-The definition of micro, small and medium-sized enterprises is reworded to refer to undertakings irrespective of legal form and to cite Article 3(1), Article 3(2) first subparagraph, and Article 3(3) of Directive 2013/34/EU, rather than simply citing Article 3 of that Directive as before. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2) [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_2)
+The definition of micro, small and medium-sized enterprises is reworded to refer to undertakings irrespective of their legal form and to cite Article 3(1), Article 3(2) first subparagraph, and Article 3(3) of Directive 2013/34/EU, rather than simply Article 3 of that Directive as before. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_2)
 
 *before* (`02023R1115-20241226`)
 
@@ -98,7 +98,7 @@ The definition of micro, small and medium-sized enterprises is reworded to refer
 > (7) forest degradation means structural changes to forest cover, taking the form of the conversion of:
 > (a) primary forests or naturally regenerating forests into plantation forests or into other wooded land; or
 > (b) primary forests into planted forests;
-> (8) primary forest means naturally regenerated […truncated by emendrix: 8344 characters omitted…]
+> (8) primary forest means naturally regenerated […truncated by emendrix: 8345 characters omitted…]
 
 *after* (`02023R1115-20251226`)
 
@@ -114,7 +114,7 @@ The definition of micro, small and medium-sized enterprises is reworded to refer
 > (7) forest degradation means structural changes to forest cover, taking the form of the conversion of:
 > (a) primary forests or naturally regenerating forests into plantation forests or into other wooded land; or
 > (b) primary forests into planted forests;
-> (8) primary forest means naturally regenerated […truncated by emendrix: 9883 characters omitted…]
+> (8) primary forest means naturally regenerated […truncated by emendrix: 9884 characters omitted…]
 
 **MODIFIED · Art. 3 — Prohibition** · applies from: unchanged
 
@@ -142,13 +142,13 @@ Point (c) of Article 3 now states that relevant commodities and products may be 
 
 **MODIFIED · Art. 4 — Obligations of operators** · applies from: unchanged
 
-*within* `AR 4 PA 3 ALN 1`, `AR 4 PA 5 ALN 1`, `AR 4 PA 7 ALN 1` · *amended by* `32025R2650`
+*within* `AR 4 PA 3 ALN 1`, `AR 4 PA 5 ALN 1`, `AR 4 PA 7 ALN 1`, `AR 4 PA 8`, `AR 4 PA 9`, `AR 4 PA 10` · *amended by* `32025R2650`
 
-Paragraph 3 now adds that responsibility can also be assumed by micro or small primary operators through submitting a simplified declaration referred to in Article 4a, alongside the existing route of making a due diligence statement available. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_4)
+Paragraph 3 now adds that, for micro or small primary operators, submitting a simplified declaration under Article 4a also triggers the operator's assumption of responsibility, as an alternative to making the due diligence statement available. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_4)
 
-Paragraph 5 broadens the list of parties to be informed of relevant new information to include downstream operators, in addition to traders, to whom the product was supplied. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_4)
+Paragraph 5 now names downstream operators, in addition to traders, among those who must be informed of relevant new information about non-compliance risk. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_4)
 
-Paragraph 7 changes the recipients of the required communication from operators and traders to downstream operators and traders, and changes what must be communicated from all information necessary to demonstrate due diligence to just the reference numbers of due diligence statements or, where applicable, declaration identifiers. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_4)
+Paragraph 7 now refers to communicating reference numbers of due diligence statements or declaration identifiers to downstream operators and traders, rather than the broader information about due diligence exercise previously required, and the text provided is truncated before paragraphs 8 through 10 can be compared. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_4)
 
 *before* (`02023R1115-20241226`)
 
@@ -167,7 +167,7 @@ Paragraph 7 changes the recipients of the required communication from operators 
 > 1. Operators shall exercise due diligence in accordance with Article 8 prior to placing relevant products on the market or exporting them in order to prove that the relevant products comply with Article 3.
 > 2. Operators shall not place relevant products on the market or export them without prior submission of a due diligence statement. Operators who, on the basis of the due diligence exercised in accordance with Article 8, conclude that the relevant products comply with Article 3 shall, before placing the relevant products on the market or exporting them, make available a due diligence statement to the competent authorities through the information system referred to in Article 33. Such electronically available and transmittable due diligence statement shall contain the information set out in Annex II for the relevant products and a declaration by the operator that the operator exercised due diligence and that no or only a negligible risk was found.
 > 3. By making the due diligence statement available to competent authorities or, in the case of micro or small primary operators, by submitting the simplified declaration referred to in Article 4a, the operator shall assume responsibility for the compliance of the relevant product with Article 3. Operators shall keep a record of the due diligence statements for five years from the date the statement is submitted through the information system referred to in Article 33.
-> 4. Operators shall not place r […truncated by emendrix: 3227 characters omitted…]
+> 4. Operators shall not place r […truncated by emendrix: 1436 characters omitted…]
 
 **INSERTED · Art. 4a — Simplified regime for micro or small primary operators** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -278,9 +278,9 @@ Paragraph 1 of Article 8 no longer refers to due diligence being exercised with 
 
 *within* `AR 9 PA 1 ALN 1 PTA (b)`, `AR 9 PA 1 ALN 1 PTA (f)` · *amended by* `32025R2650`
 
-Point (b) now adds that a supplementary unit is also applicable where it is provided as part of the simplified declaration, alongside the existing consistency condition, and the footnote reference to the Council Regulation gains an ELI hyperlink notation. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_9)
+In point (b), the footnote reference to the Council Regulation now includes an ELI hyperlink reference, and a supplementary unit is now also described as applicable where provided as part of the simplified declaration, in addition to the prior condition of consistent definition across subheadings. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_9)
 
-Point (f) changes the recipient description from any business, operator or trader to any business, downstream operator or trader. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_9)
+In point (f), the recipient category to whom relevant products have been supplied now reads as a downstream operator rather than simply an operator. [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_9)
 
 *before* (`02023R1115-20241226`)
 
@@ -288,7 +288,8 @@ Point (f) changes the recipient description from any business, operator or trade
 > Information requirements
 > 1. Operators shall collect information, documents and data which demonstrate that the relevant products comply with Article 3. For this purpose, the operator shall collect, organise and keep for five years from the date of the placing on the market or of the export of the relevant products the following information, accompanied by evidence, relating to each relevant product:
 > (a) a description, including the trade name and type of the relevant products as well as, in the case of relevant products that contain or have been made using wood, the common name of the species and their full scientific name; the product description shall include the list of relevant commodities or relevant products contained therein or used to make those products;
-> (b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referre […truncated by emendrix: 1857 characters omitted…]
+> (b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87
+> Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referr […truncated by emendrix: 1858 characters omitted…]
 
 *after* (`02023R1115-20251226`)
 
@@ -296,7 +297,8 @@ Point (f) changes the recipient description from any business, operator or trade
 > Information requirements
 > 1. Operators shall collect information, documents and data which demonstrate that the relevant products comply with Article 3. For this purpose, the operator shall collect, organise and keep for five years from the date of the placing on the market or of the export of the relevant products the following information, accompanied by evidence, relating to each relevant product:
 > (a) a description, including the trade name and type of the relevant products as well as, in the case of relevant products that contain or have been made using wood, the common name of the species and their full scientific name; the product description shall include the list of relevant commodities or relevant products contained therein or used to make those products;
-> (b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1, ELI: http://data.europa.eu/eli/reg/1987/2658/oj). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible sub […truncated by emendrix: 1973 characters omitted…]
+> (b) the quantity of the relevant products; for relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Council Regulation (EEC) No 2658/87
+> Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff (OJ L 256, 7.9.1987, p. 1, ELI: http://data.europa.eu/eli/reg/1987/2658/oj). against the indicated Harmonised System code, or, in all other cases, the quantity is to be expressed in net mass or, where applicable, volume or number of items; a supplementary unit is applicable where it is defined consistently for all possible su […truncated by emendrix: 1974 characters omitted…]
 
 **MODIFIED · Art. 12 — Establishment and maintenance of due diligence systems, reporting and record keeping** · applies from: unchanged
 
@@ -354,11 +356,11 @@ The rest of Article 15, including paragraphs 1 through 4, remains textually the 
 
 *within* `AR 16 PA 1 ALN 1`, `AR 16 PA 3 ALN 1`, `AR 16 PA 5 ALN 1 PTA (b)`, `AR 16 PA 8 ALN 1`, `AR 16 PA 9 ALN 1`, `AR 16 PA 10 ALN 1`, `AR 16 PA 11 ALN 1`, `AR 16 PA 13 ALN 1` · *amended by* `32025R2650`
 
-Throughout Article 16, references that previously covered only operators and traders have been extended to also name downstream operators, including in the checks obligation, the risk criteria analysis, the annual plan selection provisions, and the no-prior-warning rule. [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_16)
+The provision now explicitly adds references to downstream operators alongside operators and traders throughout the obligation to carry out checks, including in the description of who is checked, the risk criteria, the annual plans, and the prior-warning rule. [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_16)
 
-The percentage-based check coverage targets in paragraphs 8, 9 and 10, and the calculation basis in paragraph 11, now refer to non-SME downstream operators and non-SME traders alongside operators, rather than to operators and traders generally as before. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_16)
+The percentage thresholds in paragraphs 8, 9 and 10 are reworded so that the coverage targets apply to operators together with non-SME downstream operators and non-SME traders, rather than to operators alone as in the earlier text. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_16)
 
-Paragraph 11 also adds a new sentence stating that downstream operators and traders are considered checked where the competent authority has checked the elements referred to in Article 19(1). [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_16)
+Paragraph 11 adds a new sentence stating that downstream operators and traders are considered checked where the competent authority has checked the elements referred to in Article 19(1), in addition to the existing rule for operators referencing Article 18(1). [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_16)
 
 *before* (`02023R1115-20241226`)
 
@@ -366,7 +368,7 @@ Paragraph 11 also adds a new sentence stating that downstream operators and trad
 > Obligation to carry out checks
 > 1. The competent authorities shall carry out checks within their territory to establish whether operators and traders established in the Union comply with this Regulation. The competent authorities shall carry out checks within their territory to establish whether the relevant products that the operator or trader has placed or intends to place on the market, has made available or intends to make available on the market or has exported or intends to export comply with this Regulation.
 > 2. The checks referred to in paragraph 1 of this Article shall be carried out in accordance with Articles 18 and 19.
-> 3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators or traders with this Regulation, risks of circumvention, and any other relevant information. The analysis of risks shall build on the inform […truncated by emendrix: 5345 characters omitted…]
+> 3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators or traders with this Regulation, risks of circumvention, and any other relevant information. The analysis of risks shall build on the inform […truncated by emendrix: 5346 characters omitted…]
 
 *after* (`02023R1115-20251226`)
 
@@ -374,7 +376,7 @@ Paragraph 11 also adds a new sentence stating that downstream operators and trad
 > Obligation to carry out checks
 > 1. The competent authorities shall carry out checks within their territory to establish whether operators, downstream operators and traders established in the Union comply with this Regulation. The competent authorities shall carry out checks within their territory to establish whether the relevant products that the operator, downstream operator or trader has placed or intends to place on the market, has made available or intends to make available on the market or has exported or intends to export comply with this Regulation.
 > 2. The checks referred to in paragraph 1 of this Article shall be carried out in accordance with Articles 18 and 19.
-> 3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators, downstream operators or traders with this Regulation, risks of circumvention, and any other rele […truncated by emendrix: 5856 characters omitted…]
+> 3. The competent authorities shall use a risk-based approach to identify the checks to be carried out. Risk criteria shall be identified based on an analysis of risks of non-compliance with this Regulation, taking into account in particular the relevant commodities, the complexity and the length of supply chains, including whether mixing of relevant products is involved, and the stage of processing of the relevant product, whether the plots of land concerned are adjacent to forests, the assignment of risk to countries or parts thereof in accordance with Article 29, paying special attention to the situation of countries or parts thereof classified as high risk, the history of non-compliance of operators, downstream operators or traders with this Regulation, risks of circumvention, and any other rele […truncated by emendrix: 5857 characters omitted…]
 
 **MODIFIED · Art. 18 — Checks on operators** · applies from: unchanged
 
@@ -547,27 +549,29 @@ No other wording in these paragraphs was changed from the earlier version. [Art.
 
 *within* `AR 25 PA 1 ALN 1`, `AR 25 PA 2 ALN 1 PTA (a)`, `AR 25 PA 2 ALN 1 PTA (b)`, `AR 25 PA 2 ALN 1 PTA (c)` · *amended by* `32025R2650`
 
-Paragraph 1 now lists downstream operators alongside operators and traders as subject to the penalty rules Member States must lay down. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25)
+The rule on penalties in Article 25(1) now refers to operators, downstream operators and traders, whereas the earlier text referred only to operators and traders. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25)
 
-In paragraph 2, the fine calculation in point (a) and the confiscation measures in points (b) and (c) likewise now refer to the downstream operator in addition to the operator and trader. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25)
+Correspondingly, the fine calculation in Article 25(2)(a) and the confiscation measures in Article 25(2)(b) and (c) now each add a reference to the downstream operator alongside the operator and trader. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25)
 
-The citation of Directive 2008/99/EC and of Council Regulation (EC) No 139/2004 in paragraph 1 and paragraph 2(a) now each include an added ELI hyperlink reference that was not present before. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25) [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_25)
+The footnote citations for Directive 2008/99/EC and Council Regulation (EC) No 139/2004 also now include ELI web addresses that were not present before. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_25)
 
 *before* (`02023R1115-20241226`)
 
 > Article 25
 > Penalties
-> 1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the CouncilDirective 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.
+> 1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the Council
+> Directive 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.
 > 2. The penalties provided for in paragraph 1 shall be effective, proportionate and dissuasive. Those penalties shall include:
-> (a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance with the calculation of aggregate turnover for undertakings laid down in Article 5(1) of Counc […truncated by emendrix: 1670 characters omitted…]
+> (a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance with the calculation of aggregate turnover for undertakings laid down in Article 5(1) of Coun […truncated by emendrix: 1672 characters omitted…]
 
 *after* (`02023R1115-20251226`)
 
 > Article 25
 > Penalties
-> 1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the CouncilDirective 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28, ELI: http://data.europa.eu/eli/dir/2008/99/oj)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators, downstream operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.
+> 1. Without prejudice to the obligations of Member States under Directive 2008/99/EC of the European Parliament and of the Council
+> Directive 2008/99/EC of the European Parliament and of the Council of 19 November 2008 on the protection of the environment through criminal law (OJ L 328, 6.12.2008, p. 28, ELI: http://data.europa.eu/eli/dir/2008/99/oj)., Member States shall lay down rules on penalties applicable to infringements of this Regulation by operators, downstream operators and traders and shall take all measures necessary to ensure that they are implemented. Member States shall notify the Commission of those rules and of those measures and shall notify it, without delay, of any subsequent amendments affecting them.
 > 2. The penalties provided for in paragraph 1 shall be effective, proportionate and dissuasive. Those penalties shall include:
-> (a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s, downstream operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance wi […truncated by emendrix: 1852 characters omitted…]
+> (a) fines proportionate to the environmental damage and the value of the relevant commodities or relevant products concerned, calculating the level of such fines in such way as to ensure that they effectively deprive those responsible of the economic benefits derived from their infringements, and gradually increasing the level of such fines for repeated infringements; in the case of a legal person, the maximum amount of such a fine shall be at least 4 % of the operator’s, downstream operator’s or trader’s total annual Union-wide turnover in the financial year preceding the fining decision, calculated in accordance w […truncated by emendrix: 1854 characters omitted…]
 
 **MODIFIED · Art. 26 — Controls** · applies from: unchanged
 
@@ -629,41 +633,41 @@ In the earlier version this paragraph referred only to the operator, trader or a
 
 *within* `AR 28 PA 1 ALN 1`, `AR 28 PA 2 ALN 1 PTA (a)` · *dates* -2028-06-30 +2029-12-01 · *amended by* `32025R2650`
 
-The deadline for the electronic interface to be in place was changed from 30 June 2028 to 1 December 2029. [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_28)
+The deadline for the electronic interface to be in place has been changed from 30 June 2028 to 1 December 2029. [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_28)
 
-In paragraph 2(a), the reference to who must be able to submit the due diligence statement was narrowed from operators and traders to operators only. [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_28)
+In paragraph 2(a), the reference to who must comply with the due diligence statement obligation has been narrowed from operators and traders to operators only. [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_28)
 
-The citation to Regulation (EU) 2022/2399 in paragraph 1 was updated to include an ELI hyperlink reference alongside the existing Official Journal citation. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_28)
+The citation for Regulation (EU) 2022/2399 has been updated to include an ELI web link that was not present before. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_28)
 
 *before* (`02023R1115-20241226`)
 
 > Article 28
 > Electronic interface
-> 1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the CouncilRegulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 30 June 2028.
+> 1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the Council
+> Regulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 30 June 2028.
 > 2. The Commission shall develop an electronic interface in accordance with Article 12 of Regulation (EU) 2022/2399 to enable:
 > (a) operators and traders to comply with the obligation to submit the due diligence statement of a relevant commodity or relevant product pursuant to Article 4 of this Regulation, by making it available through the national single window environment for customs referred to in Article 8 of Regulation (EU) 2022/2399 and receive feedback thereon from competent authorities; and
 > (b) the transmission of that due diligence statement to the information system referred to in Article 33.
-> 3. The Commission shall adopt implementing acts specifying the details of implementation arrangements for paragra […truncated by emendrix: 905 characters omitted…]
+> 3. The Commission shall adopt implementing acts specifying the details of implementation arrangements for paragr […truncated by emendrix: 906 characters omitted…]
 
 *after* (`02023R1115-20251226`)
 
 > Article 28
 > Electronic interface
-> 1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the CouncilRegulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1, ELI: http://data.europa.eu/eli/reg/2022/2399/oj)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 1 December 2029.
+> 1. The Commission shall develop an electronic interface based on the European Union Single Window Environment for Customs, established by Regulation (EU) 2022/2399 of the European Parliament and of the Council
+> Regulation (EU) 2022/2399 of the European Parliament and of the Council of 23 November 2022 establishing the European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013 (OJ L 317, 9.12.2022, p. 1, ELI: http://data.europa.eu/eli/reg/2022/2399/oj)., to enable the transmission of data, in particular the notifications and requests referred to in Article 26(6) to (9) of this Regulation, between national customs systems and the information system referred to in Article 33 of this Regulation. This electronic interface shall be in place by 1 December 2029.
 > 2. The Commission shall develop an electronic interface in accordance with Article 12 of Regulation (EU) 2022/2399 to enable:
 > (a) operators to comply with the obligation to submit the due diligence statement of a relevant commodity or relevant product pursuant to Article 4 of this Regulation, by making it available through the national single window environment for customs referred to in Article 8 of Regulation (EU) 2022/2399 and receive feedback thereon from competent authorities; and
 > (b) the transmission of that due diligence statement to the information system referred to in Article 33.
-> 3. The Commission shall adopt implementing acts specifying the details of […truncated by emendrix: 945 characters omitted…]
+> 3. The Commission shall adopt implementing acts specifying the details o […truncated by emendrix: 946 characters omitted…]
 
 **MODIFIED · Art. 31 — Natural or legal persons’ substantiated concerns** · applies from: unchanged
 
 *within* `AR 31 PA 1 ALN 1`, `AR 31 PA 2 ALN 1`, `AR 31 PA 4 ALN 1` · *amended by* `32025R2650`
 
-Paragraphs 1, 2 and 4 now add references to 'downstream operators' alongside operators and traders when describing who may be the subject of substantiated concerns, checks and hearings, and identity-protection measures. [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_31)
+The provision now adds references to downstream operators alongside operators and traders in the description of who may be the subject of substantiated concerns, in the list of parties subject to checks and hearings, and in the list of parties whose compliance may be investigated for identity-protection purposes. [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_31)
 
-Paragraph 4 also adds an ELI hyperlink reference to the cited Directive (EU) 2019/1937, alongside its existing Official Journal citation. [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_31)
-
-Paragraph 3 is unchanged between the two versions. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_31)
+The footnote citing Directive (EU) 2019/1937 additionally includes an ELI hyperlink reference that was not present before. [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_31) [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_31)
 
 *before* (`02023R1115-20241226`)
 
@@ -672,7 +676,8 @@ Paragraph 3 is unchanged between the two versions. [Art. 31, v1](https://eur-lex
 > 1. Natural or legal persons may submit substantiated concerns to competent authorities when they consider that one or more operators or traders are not complying with this Regulation.
 > 2. Competent authorities shall, without undue delay, diligently and impartially assess the substantiated concerns, including whether the claims are well-founded, and take the necessary steps, including carrying out checks and conducting hearings of operators and traders, with a view to detecting potential non-compliance with this Regulation and, where appropriate, taking interim measures under Article 23 to prevent the placing or making available on the market and export of relevant products under investigation.
 > 3. Within 30 days of receiving a substantiated concern, if not otherwise stated in national law, the competent authority shall inform the persons referred to in paragraph 1, who submitted the substantiated concerns, of the follow-up given to the submission and shall provide the reasons for it.
-> 4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the CouncilDirective (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17)., Member States shall provide for measures to protect the identity of the natural or legal persons who submit substantiated concerns or who […truncated by emendrix: 106 characters omitted…]
+> 4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the Council
+> Directive (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17)., Member States shall provide for measures to protect the identity of the natural or legal persons who submit substantiated concerns or wh […truncated by emendrix: 107 characters omitted…]
 
 *after* (`02023R1115-20251226`)
 
@@ -681,7 +686,8 @@ Paragraph 3 is unchanged between the two versions. [Art. 31, v1](https://eur-lex
 > 1. Natural or legal persons may submit substantiated concerns to competent authorities when they consider that one or more operators, downstream operators or traders are not complying with this Regulation.
 > 2. Competent authorities shall, without undue delay, diligently and impartially assess the substantiated concerns, including whether the claims are well-founded, and take the necessary steps, including carrying out checks and conducting hearings of operators, downstream operators and traders, with a view to detecting potential non-compliance with this Regulation and, where appropriate, taking interim measures under Article 23 to prevent the placing or making available on the market and export of relevant products under investigation.
 > 3. Within 30 days of receiving a substantiated concern, if not otherwise stated in national law, the competent authority shall inform the persons referred to in paragraph 1, who submitted the substantiated concerns, of the follow-up given to the submission and shall provide the reasons for it.
-> 4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the CouncilDirective (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17, ELI: http://data.europa.eu/eli/dir/2019/1937/oj)., Member States shall provide for measures to […truncated by emendrix: 221 characters omitted…]
+> 4. Without prejudice to the obligations pursuant to Directive (EU) 2019/1937 of the European Parliament and of the Council
+> Directive (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law (OJ L 305, 26.11.2019, p. 17, ELI: http://data.europa.eu/eli/dir/2019/1937/oj)., Member States shall provide for measures to […truncated by emendrix: 222 characters omitted…]
 
 **MODIFIED · Art. 33 — Information system** · applies from: unchanged
 
@@ -832,25 +838,73 @@ Paragraph 3 has also been reworded to describe eligible operators as natural per
 > 2. Subject to paragraph 3 of this Article, Articles 3 to 13, Articles 16 to 24 and Articles 26, 31 and 32 shall apply from 30 December 2026.
 > 3. Except as regards the products covered by the Annex to Regulation (EU) No 995/2010, for operators, whether natural persons or micro- or small undertakings within the meaning of Article 3(1) or Article 3(2), first subparagraph, respectively, of Directive 2013/34/EU, irrespective of their legal form, who were established as such by 31 December 2024, the Articles referred to in paragraph 2 of this Article shall apply from 30 June 2027.
 
-**MODIFIED · Annex I** · applies from: unknown
+**MODIFIED · Annex I — Relevant commodities and relevant products as referred to in Article 1** · applies from: unchanged
 
-*amended by* `32025R2650`
+*within* `AN I` · *amended by* `32025R2650`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says MODIFIED, corpus metadata says MODIFIED, the instruction parse says DELETED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Comparing the two texts line by line, the table of commodities, product codes and descriptions in Annex I is identical in both versions, except that the entry "ex 49 Printed books, newspapers, pictures and other products of the printing industry, manuscripts, typescripts and plans, of paper" present in the earlier text no longer appears in the later text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_I)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02023R1115-20241226`)
 
-**MODIFIED · Annex II** · applies from: unknown
+> ANNEX I
+> Relevant commodities and relevant products as referred to in Article 1
+> The following table lists goods as classified in the Combined Nomenclature set out in Annex I to Regulation (EEC) No 2658/87 that are referred to in Article 1 of this Regulation.
+> Except for by-products of a manufacturing process, where that process involved material that was not waste as defined in Article 3, point (1), of Directive 2008/98/EC, this Regulation does not apply to goods if they are produced entirely from material that has completed its lifecycle and would otherwise have been discarded as waste as defined in Article 3, point (1), of that Directive.
+> Relevant commodity Relevant products
+> Cattle 010221, 010229 Live cattle
+> ex0201 Meat of cattle, fresh or chilled
+> ex0202 Meat of cattle, frozen
+> ex020610 Edible offal of cattle, fresh or chilled
+> ex020622 Edible cattle livers, frozen
+> ex020629 Edible cattle offal (excluding tongues and livers), frozen
+> ex160250 Other prepared or preserved meat, meat offal, blood, of cattle
+> ex4101 Raw hides and skins of cattle (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split
+> ex4104 Tanned or crust hides and skins of cattle, without hair on, whether or not split, but not further prepared
+> ex4107 Leather of cattle, further prepared after tanning or crusting, including parchment-dressed leather, without hair on, whether or not split, other than leather of heading 411 […truncated by emendrix: 6515 characters omitted…]
 
-*amended by* `32025R2650`
+*after* (`02023R1115-20251226`)
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+> ANNEX I
+> Relevant commodities and relevant products as referred to in Article 1
+> The following table lists goods as classified in the Combined Nomenclature set out in Annex I to Regulation (EEC) No 2658/87 that are referred to in Article 1 of this Regulation.
+> Except for by-products of a manufacturing process, where that process involved material that was not waste as defined in Article 3, point (1), of Directive 2008/98/EC, this Regulation does not apply to goods if they are produced entirely from material that has completed its lifecycle and would otherwise have been discarded as waste as defined in Article 3, point (1), of that Directive.
+> Relevant commodity Relevant products
+> Cattle 010221, 010229 Live cattle
+> ex0201 Meat of cattle, fresh or chilled
+> ex0202 Meat of cattle, frozen
+> ex020610 Edible offal of cattle, fresh or chilled
+> ex020622 Edible cattle livers, frozen
+> ex020629 Edible cattle offal (excluding tongues and livers), frozen
+> ex160250 Other prepared or preserved meat, meat offal, blood, of cattle
+> ex4101 Raw hides and skins of cattle (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split
+> ex4104 Tanned or crust hides and skins of cattle, without hair on, whether or not split, but not further prepared
+> ex4107 Leather of cattle, further prepared after tanning or crusting, including parchment-dressed leather, without hair on, whether or not split, other than leather of heading 411 […truncated by emendrix: 6383 characters omitted…]
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+**MODIFIED · Annex II — Due diligence statement** · applies from: unchanged
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*within* `AN II PO 4` · *amended by* `32025R2650`
+
+Item 4, which in the earlier version covered the reference number for operators referring to an existing due diligence statement under Article 4(8) and (9), has been removed and no longer appears in the list. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_II)
+
+*before* (`02023R1115-20241226`)
+
+> ANNEX II
+> Due diligence statement
+> Information to be contained in the due diligence statement in accordance with Article 4(2):
+> 1. Operator’s name, address and, in the event of relevant commodities and relevant products entering or leaving the market, the Economic Operators Registration and Identification (EORI) number in accordance with Article 9 of Regulation (EU) No 952/2013.
+> 2. Harmonised System code, free-text description, including the trade name as well as, where applicable, the full scientific name, and quantity of the relevant product that the operator intends to place on the market or export. For relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Regulation (EEC) No 2658/87 against the indicated Harmonised System code or, in all other cases, expressed in net mass specifying a percentage estimate or deviation or, where applicable, volume or number of items. A supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement.
+> 3. Country of production and the geolocation of all plots of land where the relevant commodities were produced. For relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle […truncated by emendrix: 778 characters omitted…]
+
+*after* (`02023R1115-20251226`)
+
+> ANNEX II
+> Due diligence statement
+> Information to be contained in the due diligence statement in accordance with Article 4(2):
+> 1. Operator’s name, address and, in the event of relevant commodities and relevant products entering or leaving the market, the Economic Operators Registration and Identification (EORI) number in accordance with Article 9 of Regulation (EU) No 952/2013.
+> 2. Harmonised System code, free-text description, including the trade name as well as, where applicable, the full scientific name, and quantity of the relevant product that the operator intends to place on the market or export. For relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Regulation (EEC) No 2658/87 against the indicated Harmonised System code or, in all other cases, expressed in net mass specifying a percentage estimate or deviation or, where applicable, volume or number of items. A supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement.
+> 3. Country of production and the geolocation of all plots of land where the relevant commodities were produced. For relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle […truncated by emendrix: 624 characters omitted…]
 
 **INSERTED · Annex III — Simplified declaration for micro or small primary operators** · applies from: unknown (an inserted provision states its own application date only in prose)
 
