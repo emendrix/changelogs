@@ -26180,8 +26180,8 @@ The new article also states that if an institution modifies the terms of such a 
 ### `02013R0575-20180101` → `02013R0575-20190101`
 
 - **Act** `eu:32013R0575` · **In force** 2019-01-01 · **Detected** 2026-08-13
-- **Touched** 48 provisions — 47 substantive · 0 date-only · 1 with no text · **36 disputed**
-- **Diff** 6 inserted · 42 modified · 0 deleted · 0 renumbered · 0 deferred · 487 unchanged
+- **Touched** 55 provisions — 54 substantive · 0 date-only · 1 with no text · **43 disputed**
+- **Diff** 6 inserted · 42 modified · 7 deleted · 0 renumbered · 0 deferred · 480 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20180101` · `v2` = `02013R0575-20190101`
 
@@ -26311,9 +26311,9 @@ The remaining wording now states that the risk weights of exposures in the baske
 
 **MODIFIED · Art. 142 — Definitions** · applies from: unchanged
 
-*within* `AR 142 PA 1 ALN 1 PO 7` · *amended by* `32017R2401`
+*within* `AR 142 PA 1 ALN 1 PO 7`, `AR 142 PA 1 ALN 1 PO 8` · *amended by* `32017R2401`
 
-In point (7) of Article 142(1), the punctuation mark ending the definition of facility grade was changed from a semicolon to a full stop. [Art. 142, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_142) [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_142)
+The definition of "servicer" that previously appeared as point (8) has been removed, and the preceding point (7) on "facility grade" now ends the list with a full stop instead of a semicolon. [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_142) [Art. 142, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_142)
 
 *before* (`02013R0575-20180101`)
 
@@ -26339,7 +26339,7 @@ In point (7) of Article 142(1), the punctuation mark ending the definition of fa
 > (4) large financial sector entity means any financial sector entity which meets the following conditions:
 > (a) its total assets, calculated on an individual or consolidated basis, are greater than or equal to a EUR 70 billion threshold, using the most recent audited financial statement or consolidated financial statement in order to determine asset size; and
 > (b) it is, or one of its subsidiaries is, subject to prudential regulation in the Union or to the laws of a third country which applies prudential supervisory and regulatory requirements at least equivalent to those applied in the Union;
-> (5) unregulated financial sector entity means an entity that is not a regulate […truncated by emendrix: 1398 characters omitted…]
+> (5) unregulated financial sector entity means an entity that is not a regulate […truncated by emendrix: 1266 characters omitted…]
 
 **MODIFIED · Art. 153 — Risk-weighted exposure amounts for exposures to corporates, institutions and central governments and central banks** · applies from: unchanged
 
@@ -27733,6 +27733,113 @@ The transitional provision in the earlier paragraph 4, which allowed separate su
 > In accordance with Article 16 of Regulation (EU) No 1093/2010, the EBA shall issue guidelines on the use of estimates of PD and LGD as inputs when those estimates are based on an IRC model.
 > 3. For securitisation positions that are subject to an additional risk weight in accordance with Article 247(6), 8 % of the total risk weight shall be applied.
 > 4. The institution shall sum its weighted positions resulting from the application of paragraphs 1, 2 and 3 regardless of whether they are long or short, in order to calculate its own funds requirement against spec […truncated by emendrix: 814 characters omitted…]
+
+**DELETED · Art. 404 — Scope of application** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 404, titled "Scope of application", no longer appears in this version of the regulation, having previously stated that Titles II and III applied to new securitisations issued on or after 1 January 2011 and, from 31 December 2014 onward, to existing securitisations where new underlying exposures were added or substituted after that date. [Art. 404, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_404)
+
+*before* (`02013R0575-20180101`)
+
+> Article 404
+> Scope of application
+> Titles II and III shall apply to new securitisations issued on or after 1 January 2011. Titles II and III shall, after 31 December 2014, apply to existing securitisations where new underlying exposures are added or substituted after that date.
+
+**DELETED · Art. 405 — Retained interest of the issuer** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 405, which set out requirements for an originator, sponsor or original lender to retain a material net economic interest of at least 5% in a securitisation, and specified the permitted forms of such retention along with exceptions for certain guaranteed exposures and index-based transactions, no longer appears in the later version of the text. [Art. 405, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_405)
+
+*before* (`02013R0575-20180101`)
+
+> Article 405
+> Retained interest of the issuer
+> 1. An institution, other than when acting as an originator, a sponsor or original lender, shall be exposed to the credit risk of a securitisation position in its trading book or non-trading book only if the originator, sponsor or original lender has explicitly disclosed to the institution that it will retain, on an ongoing basis, a material net economic interest which, in any event, shall not be less than 5 %.
+> Only any of the following qualifies as retention of a material net economic interest of not less than 5 %:
+> (a) retention of no less than 5 % of the nominal value of each of the tranches sold or transferred to the investors;
+> (b) in the case of securitisations of revolving exposures, retention of the originator's interest of no less than 5 % of the nominal value of the securitised exposures;
+> (c) retention of randomly selected exposures, equivalent to no less than 5 % of the nominal value of the securitised exposures, where such exposures would otherwise have been securitised in the securitisation, provided that the number of potentially securitised exposures is no less than 100 at origination;
+> (d) retention of the first loss tranche and, if necessary, other tranches having the same or a more severe risk profile than those transferred or sold to investors and not maturing any earlier than those transferred or sold to investors, so that the retention equals in total no less than 5 % of the nominal value of the securitised exposure […truncated by emendrix: 2367 characters omitted…]
+
+**DELETED · Art. 406 — Due diligence** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 406, which set out due diligence obligations including requirements to demonstrate understanding of securitisation positions, perform stress tests, and monitor underlying exposure performance on an ongoing basis, no longer appears in the later version of the text. [Art. 406, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_406)
+
+*before* (`02013R0575-20180101`)
+
+> Article 406
+> Due diligence
+> 1. Before becoming exposed to the risks of a securitisation, and as appropriate thereafter, institutions shall be able to demonstrate to the competent authorities for each of their individual securitisation positions, that they have a comprehensive and thorough understanding of and have implemented formal policies and procedures appropriate to their trading book and non-trading book and commensurate with the risk profile of their investments in securitised positions for analysing and recording:
+> (a) information disclosed under Article 405(1), by originators, sponsors or original lenders to specify the net economic interest that they maintain, on an ongoing basis, in the securitisation;
+> (b) the risk characteristics of the individual securitisation position;
+> (c) the risk characteristics of the exposures underlying the securitisation position;
+> (d) the reputation and loss experience in earlier securitisations of the originators or sponsors in the relevant exposure classes underlying the securitisation position;
+> (e) the statements and disclosures made by the originators or sponsors, or their agents or advisors, about their due diligence on the securitised exposures and, where applicable, on the quality of the collateral supporting the securitised exposures;
+> (f) where applicable, the methodologies and concepts on which the valuation of collateral supporting the securitised exposures is based and the policies adopted by the originator or sponsor to ensure th […truncated by emendrix: 2217 characters omitted…]
+
+**DELETED · Art. 407 — Additional risk weight** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision that imposed a proportionate additional risk weight on institutions failing to meet certain due diligence requirements, and that allowed competent authorities to reduce that weight where a securitisation exemption applied, no longer appears in the text. [Art. 407, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_407)
+
+*before* (`02013R0575-20180101`)
+
+> Article 407
+> Additional risk weight
+> Where an institution does not meet the requirements in Article 405, 406 or 409 in any material respect by reason of the negligence or omission of the institution, the competent authorities shall impose a proportionate additional risk weight of no less than 250 % of the risk weight (capped at 1250 %) which shall apply to the relevant securitisation positions in the manner specified in Article 245(6) or Article 337(3) respectively. The additional risk weight shall progressively increase with each subsequent infringement of the due diligence provisions.
+> The competent authorities shall take into account the exemptions for certain securitisations provided in Article 405(3) by reducing the risk weight it would otherwise impose under this Article in respect of a securitisation to which Article 405(3) applies.
+
+**DELETED · Art. 408 — Criteria for credit granting** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision setting out criteria for credit granting, which required sponsor and originator institutions to apply the same sound credit-granting criteria to exposures to be securitised as to exposures held in their own non-trading book, and which barred an originator institution from excluding securitised exposures from capital requirement calculations when those criteria were not met, no longer appears in the text. [Art. 408, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_408)
+
+*before* (`02013R0575-20180101`)
+
+> Article 408
+> Criteria for credit granting
+> Sponsor and originator institutions shall apply the same sound and well-defined criteria for credit-granting in accordance with the requirements of Article 79 of Directive 2013/36/EU to exposures to be securitised as they apply to exposures to be held in their own non-trading book. To this end the same processes for approving and, where relevant, amending, renewing and re-financing credits shall be applied by the originator and sponsor institutions.
+> Where the requirements referred to in the first subparagraph of this Article are not met, Article 245(1) shall not be applied by an originator institution and that originator institution shall not be allowed to exclude the securitised exposures from the calculation of its capital requirements under this Regulation.
+
+**DELETED · Art. 409 — Disclosure to investors** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 409, which required institutions acting as originator, sponsor or original lender to disclose to investors their retained net economic interest under Article 405 and required sponsor and originator institutions to give investors access to materially relevant data on credit quality, performance, cash flows and collateral of underlying exposures, is no longer present in the later version of the text. [Art. 409, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_409)
+
+*before* (`02013R0575-20180101`)
+
+> Article 409
+> Disclosure to investors
+> Institutions acting as an originator, a sponsor or original lender shall disclose to investors the level of their commitment under Article 405 to maintain a net economic interest in the securitisation. Sponsor and originator institutions shall ensure that prospective investors have readily available access to all materially relevant data on the credit quality and performance of the individual underlying exposures, cash flows and collateral supporting a securitisation exposure as well as such information that is necessary to conduct comprehensive and well informed stress tests on the cash flows and collateral values supporting the underlying exposures. For that purpose, materially relevant data shall be determined as at the date of the securitisation and where appropriate due to the nature of the securitisation thereafter.
+
+**DELETED · Art. 410 — Uniform condition of application** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 410, which required EBA to report annually to the Commission on measures taken by competent authorities to ensure compliance with Titles II and III, and which set out EBA's mandate to develop regulatory and implementing technical standards on retention, due diligence, and related requirements under Articles 405 to 409, no longer appears in the later version of the text. [Art. 410, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_410)
+
+*before* (`02013R0575-20180101`)
+
+> Article 410
+> Uniform condition of application
+> 1. EBA shall report to the Commission annually on measures taken by the competent authorities in order to ensure the compliance with the requirements of Titles II and III by institutions.
+> 2. EBA shall develop draft regulatory technical standards to specify in greater detail:
+> (a) the requirements in Articles 405 and 406 applying to institutions becoming exposed to the risk of a securitisation;
+> (b) the retention requirement, including the qualifying criteria for retaining a material net economic interest as referred to in Article 405 and the level of retention;
+> (c) the due diligence requirements in Article 406 for institutions becoming exposed to a securitisation position; and
+> (d) the requirements in Articles 408 and 409 applying to sponsor and originator institutions.
+> EBA shall submit those draft regulatory technical standards to the Commission by 1 January 2014.
+> Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU)No 1093/2010.
+> 3. EBA shall develop draft implementing technical standards to facilitate the convergence of supervisory practices with regard to the implementation of Article 407, including the measures to be taken in the case of breach of the due diligence and risk management obligations.
+> EBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.
+> Power is conferre […truncated by emendrix: 166 characters omitted…]
 
 **MODIFIED · Art. 457 — Technical adjustments and corrections** · applies from: unchanged
 

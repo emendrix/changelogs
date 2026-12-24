@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -16,19 +16,19 @@
   "summary": {
     "inserted": 6,
     "modified": 42,
-    "deleted": 0,
+    "deleted": 7,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 48,
-    "unchanged_units": 487,
-    "disputed": 36
+    "touched_units": 55,
+    "unchanged_units": 480,
+    "disputed": 43
   },
   "counts": {
-    "touched": 48,
-    "substantive": 47,
+    "touched": 55,
+    "substantive": 54,
     "date_only": 0,
     "textless": 1,
-    "disputed": 36,
+    "disputed": 43,
     "quoted": 0,
     "unexplained": 1
   },
@@ -65,6 +65,7 @@
           "AR 4 PA 1 ALN 1 PO 128",
           "AR 4 PA 1 ALN 1 PO 129"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -182,6 +183,7 @@
         "changed_within": [
           "AR 36 PA 1 ALN 1 PTA (k) PTI (ii)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -280,6 +282,7 @@
           "AR 109 PA 1",
           "AR 109 PA 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -407,6 +410,7 @@
         "changed_within": [
           "AR 134 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -516,11 +520,13 @@
         },
         "heading": "Definitions",
         "before": "Article 142\nDefinitions\n1. For the purposes of this Chapter, the following definitions shall apply:\n(1) rating system means all of the methods, processes, controls, data collection and IT systems that support the assessment of credit risk, the assignment of exposures to rating grades or pools, and the quantification of default and loss estimates that have been developed for a certain type of exposures;\n(2) type of exposures means a group of homogeneously managed exposures which are formed by a certain type of facilities and which may be limited to a single entity or a single sub-set of entities within a group provided that the same type of exposures is managed differently in other entities of the group;\n(3) business unit means any separate organisational or legal entities, business lines, geographical locations;\n(4) large financial sector entity means any financial sector entity which meets the following conditions:\n(a) its total assets, calculated on an individual or consolidated basis, are greater than or equal to a EUR 70 billion threshold, using the most recent audited financial statement or consolidated financial statement in order to determine asset size; and\n(b) it is, or one of its subsidiaries is, subject to prudential regulation in the Union or to the laws of a third country which applies prudential supervisory and regulatory requirements at least equivalent to those applied in the Union;\n(5) unregulated financial sector entity means an entity that is not a regulated financial sector entity but that performs, as its main business, one or more of the activities listed in Annex I to Directive 2013/36/EU or in Annex I to Directive 2004/39/EC;\n(6) obligor grade means a risk category within the obligor rating scale of a rating system, to which obligors are assigned on the basis of a specified and distinct set of rating criteria, from which estimates of probability of default (PD) are derived;\n(7) facility grade means a risk category within a rating system's facility scale, to which exposures are assigned on the basis of a specified and distinct set of rating criteria, from which own estimates of LGD are derived;\n(8) servicer means an entity that manages a pool of purchased receivables or the underlying credit exposures on a day-to-day basis.\n2. For the purposes of point (4)(b) of paragraph 1 of this Article, the Commission may adopt, by way of implementing acts, and subject to the examination procedure referred to in Article 464(2), a decision as to whether a third country applies supervisory and regulatory arrangements at least equivalent to those applied in the Union. In the absence of such a decision, until 1 January 2015, institutions may continue to apply the treatment set out in this paragraph to a third country where the relevant competent authorities had approved the third country as eligible for this treatment before 1 January 2014.",
-        "after": "Article 142\nDefinitions\n1. For the purposes of this Chapter, the following definitions shall apply:\n(1) rating system means all of the methods, processes, controls, data collection and IT systems that support the assessment of credit risk, the assignment of exposures to rating grades or pools, and the quantification of default and loss estimates that have been developed for a certain type of exposures;\n(2) type of exposures means a group of homogeneously managed exposures which are formed by a certain type of facilities and which may be limited to a single entity or a single sub-set of entities within a group provided that the same type of exposures is managed differently in other entities of the group;\n(3) business unit means any separate organisational or legal entities, business lines, geographical locations;\n(4) large financial sector entity means any financial sector entity which meets the following conditions:\n(a) its total assets, calculated on an individual or consolidated basis, are greater than or equal to a EUR 70 billion threshold, using the most recent audited financial statement or consolidated financial statement in order to determine asset size; and\n(b) it is, or one of its subsidiaries is, subject to prudential regulation in the Union or to the laws of a third country which applies prudential supervisory and regulatory requirements at least equivalent to those applied in the Union;\n(5) unregulated financial sector entity means an entity that is not a regulated financial sector entity but that performs, as its main business, one or more of the activities listed in Annex I to Directive 2013/36/EU or in Annex I to Directive 2004/39/EC;\n(6) obligor grade means a risk category within the obligor rating scale of a rating system, to which obligors are assigned on the basis of a specified and distinct set of rating criteria, from which estimates of probability of default (PD) are derived;\n(7) facility grade means a risk category within a rating system's facility scale, to which exposures are assigned on the basis of a specified and distinct set of rating criteria, from which own estimates of LGD are derived.\n(8) servicer means an entity that manages a pool of purchased receivables or the underlying credit exposures on a day-to-day basis.\n2. For the purposes of point (4)(b) of paragraph 1 of this Article, the Commission may adopt, by way of implementing acts, and subject to the examination procedure referred to in Article 464(2), a decision as to whether a third country applies supervisory and regulatory arrangements at least equivalent to those applied in the Union. In the absence of such a decision, until 1 January 2015, institutions may continue to apply the treatment set out in this paragraph to a third country where the relevant competent authorities had approved the third country as eligible for this treatment before 1 January 2014.",
+        "after": "Article 142\nDefinitions\n1. For the purposes of this Chapter, the following definitions shall apply:\n(1) rating system means all of the methods, processes, controls, data collection and IT systems that support the assessment of credit risk, the assignment of exposures to rating grades or pools, and the quantification of default and loss estimates that have been developed for a certain type of exposures;\n(2) type of exposures means a group of homogeneously managed exposures which are formed by a certain type of facilities and which may be limited to a single entity or a single sub-set of entities within a group provided that the same type of exposures is managed differently in other entities of the group;\n(3) business unit means any separate organisational or legal entities, business lines, geographical locations;\n(4) large financial sector entity means any financial sector entity which meets the following conditions:\n(a) its total assets, calculated on an individual or consolidated basis, are greater than or equal to a EUR 70 billion threshold, using the most recent audited financial statement or consolidated financial statement in order to determine asset size; and\n(b) it is, or one of its subsidiaries is, subject to prudential regulation in the Union or to the laws of a third country which applies prudential supervisory and regulatory requirements at least equivalent to those applied in the Union;\n(5) unregulated financial sector entity means an entity that is not a regulated financial sector entity but that performs, as its main business, one or more of the activities listed in Annex I to Directive 2013/36/EU or in Annex I to Directive 2004/39/EC;\n(6) obligor grade means a risk category within the obligor rating scale of a rating system, to which obligors are assigned on the basis of a specified and distinct set of rating criteria, from which estimates of probability of default (PD) are derived;\n(7) facility grade means a risk category within a rating system's facility scale, to which exposures are assigned on the basis of a specified and distinct set of rating criteria, from which own estimates of LGD are derived.\n2. For the purposes of point (4)(b) of paragraph 1 of this Article, the Commission may adopt, by way of implementing acts, and subject to the examination procedure referred to in Article 464(2), a decision as to whether a third country applies supervisory and regulatory arrangements at least equivalent to those applied in the Union. In the absence of such a decision, until 1 January 2015, institutions may continue to apply the treatment set out in this paragraph to a third country where the relevant competent authorities had approved the third country as eligible for this treatment before 1 January 2014.",
         "previous_location": null,
         "changed_within": [
-          "AR 142 PA 1 ALN 1 PO 7"
+          "AR 142 PA 1 ALN 1 PO 7",
+          "AR 142 PA 1 ALN 1 PO 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -561,22 +567,9 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "In point (7) of Article 142(1), the punctuation mark ending the definition of facility grade was changed from a semicolon to a full stop.",
+          "text": "The definition of \"servicer\" that previously appeared as point (8) has been removed, and the preceding point (7) on \"facility grade\" now ends the list with a full stop instead of a semicolon.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20180101",
-                "location": "AR 142"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_142",
-              "label": "Art. 142, 02013R0575-20180101"
-            },
             {
               "ref": {
                 "act": {
@@ -589,6 +582,19 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_142",
               "label": "Art. 142, 02013R0575-20190101"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 142"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_142",
+              "label": "Art. 142, 02013R0575-20180101"
             }
           ]
         }
@@ -617,6 +623,7 @@
           "AR 153 PA 7 ALN 1",
           "AR 153 PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -731,6 +738,7 @@
         "changed_within": [
           "AR 154 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -845,6 +853,7 @@
         "changed_within": [
           "AR 197 PA 1 ALN 1 PTA (h)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -978,6 +987,7 @@
           "AR 242 ALN 1 PO 18",
           "AR 242 ALN 1 PO 19"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1136,6 +1146,7 @@
           "AR 243 PA 5",
           "AR 243 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [
           "2017-12-31"
@@ -1292,6 +1303,7 @@
           "AR 244 PA 6 ALN 1 PTA (c)",
           "AR 244 PA 6 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [
           "2017-12-31"
@@ -1472,6 +1484,7 @@
           "AR 245 PA 6 ALN 1 PTA (c)",
           "AR 245 PA 6 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -1585,6 +1598,7 @@
           "AR 246 PA 2",
           "AR 246 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1701,6 +1715,7 @@
           "AR 247 PA 5",
           "AR 247 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1834,6 +1849,7 @@
           "AR 248 PA 2 ALN 4",
           "AR 248 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -1974,6 +1990,7 @@
           "AR 249 ALN 1",
           "AR 249 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2118,6 +2135,7 @@
           "AR 250 PA 5",
           "AR 250 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2242,6 +2260,7 @@
           "AR 251 ALN 2",
           "AR 251 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2383,6 +2402,7 @@
           "AR 252 ALN 1 PTA (a)",
           "AR 252 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2478,6 +2498,7 @@
           "AR 253 PA 1 ALN 1",
           "AR 253 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2625,6 +2646,7 @@
           "AR 254 PA 8",
           "AR 254 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -2782,6 +2804,7 @@
           "AR 255 PA 8",
           "AR 255 PA 9"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -2929,6 +2952,7 @@
           "AR 256 PA 8",
           "AR 256 PA 9"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3040,6 +3064,7 @@
           "AR 257 PA 4",
           "AR 257 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [
@@ -3153,6 +3178,7 @@
           "AR 258 ALN 1",
           "AR 258 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3292,6 +3318,7 @@
           "AR 259 PA 7",
           "AR 259 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3412,6 +3439,7 @@
           "AR 260",
           "AR 260 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3545,6 +3573,7 @@
           "AR 261 PA 2 ALN 4",
           "AR 261 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3701,6 +3730,7 @@
           "AR 262 PA 3",
           "AR 262 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3829,6 +3859,7 @@
           "AR 263 PA 7",
           "AR 263 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3963,6 +3994,7 @@
           "AR 264 PA 3 ALN 1 PTA (b)",
           "AR 264 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4125,6 +4157,7 @@
           "AR 265 PA 3 ALN 1",
           "AR 265 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4248,6 +4281,7 @@
           "AR 266 PA 3",
           "AR 266 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4372,6 +4406,7 @@
           "AR 267 PA 4",
           "AR 267 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4483,6 +4518,7 @@
           "AR 268 PA 4",
           "AR 268 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4613,6 +4649,7 @@
           "AR 269 PA 3 ALN 1",
           "AR 269 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4740,6 +4777,7 @@
           "AR 270 ALN 2",
           "AR 270 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [
           "2014-07-01"
@@ -4879,6 +4917,7 @@
         "after": "Article 270a\nAdditional risk weight\n1. Where an institution does not meet the requirements in Chapter 2 of Regulation (EU) 2017/2402 in any material respect by reason of negligence or omission by the institution, the competent authorities shall impose a proportionate additional risk weight of no less than 250 % of the risk weight, capped at 1250 %, which shall apply to the relevant securitisation positions in the manner specified in Article 247(6) or Article 337(3) of this Regulation respectively. The additional risk weight shall progressively increase with each subsequent infringement of the due diligence and risk management provisions. The competent authorities shall take into account the exemptions for certain securitisations provided for in Article 6(5)) of Regulation (EU) 2017/2402 by reducing the risk weight they would otherwise impose under this Article in respect of a securitisation to which Article 6(5) of Regulation (EU) 2017/2402 applies.\n2. The EBA shall develop draft implementing technical standards to facilitate the convergence of supervisory practices with regard to the implementation of paragraph 1, including the measures to be taken in the case of breach of the due diligence and risk management obligations. The EBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1093/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4971,6 +5010,7 @@
         "after": "Article 270b\nUse of credit assessments by ECAIs\nInstitutions may use only credit assessments to determine the risk weight of a securitisation position in accordance with this Chapter where the credit assessment has been issued or has been endorsed by an ECAI in accordance with Regulation (EC) No 1060/2009.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5044,6 +5084,7 @@
         "after": "Article 270c\nRequirements to be met by the credit assessments of ECAIs\nFor the purposes of calculating risk-weighted exposure amounts in accordance with Section 3, institutions shall only use a credit assessment of an ECAI where all of the following conditions are met:\n(a) there is no mismatch between the types of payments reflected in the credit assessment and the types of payments to which the institution is entitled under the contract giving rise to the securitisation position in question;\n(b) the ECAI publishes the credit assessments and information on loss and cash-flow analysis, sensitivity of ratings to changes in the underlying ratings assumptions, including the performance of underlying exposures, and on the procedures, methodologies, assumptions, and key elements underpinning the credit assessments in accordance with Regulation (EC) No 1060/2009. For the purposes of this point, information shall be considered as publicly available where it is published in accessible format. Information that is made available only to a limited number of entities shall not be considered as publicly available;\n(c) the credit assessments are included in the ECAI’s transition matrix;\n(d) the credit assessments are not based or partly based on unfunded support provided by the institution itself. Where a position is based or partly based on unfunded support, the institution shall consider that position as if it were unrated for the purposes of calculating risk-weighted exposure amounts for this position in accordance with Section 3;\n(e) the ECAI has committed to publishing explanations on how the performance of underlying exposures affects the credit assessment.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5136,6 +5177,7 @@
         "after": "Article 270d\nUse of credit assessments\n1. An institution may decide to nominate one or more ECAIs the credit assessments of which shall be used in the calculation of its risk-weighted exposure amounts under this Chapter (a nominated ECAI).\n2. An institution shall use the credit assessments of its securitisation positions in a consistent and non-selective manner and, for these purposes, shall comply with the following requirements:\n(a) an institution shall not use an ECAI’s credit assessments for its positions in some tranches and another ECAI’s credit assessments for its positions in other tranches within the same securitisation that may or may not be rated by the first ECAI;\n(b) where a position has two credit assessments by nominated ECAIs, the institution shall use the less favourable credit assessment;\n(c) where a position has three or more credit assessments by nominated ECAIs, the two most favourable credit assessments shall be used. Where the two most favourable assessments are different, the less favourable of the two shall be used;\n(d) an institution shall not actively solicit the withdrawal of less favourable ratings.\n3. Where the exposures underlying a securitisation benefit from full or partial eligible credit protection in accordance with Chapter 4, and the effect of such protection has been reflected in the credit assessment of a securitisation position by a nominated ECAI, the institution shall use the risk weight associated with that credit assessment. Where the credit protection referred to in this paragraph is not eligible under Chapter 4, the credit assessment shall not be recognised and the securitisation position shall be treated as unrated.\n4. Where a securitisation position benefits from eligible credit protection in accordance with Chapter 4 and the effect of such protection has been reflected in its credit assessment by a nominated ECAI, the institution shall treat the securitisation position as if it were unrated and calculate the risk-weighted exposure amounts in accordance with Chapter 4.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5228,6 +5270,7 @@
         "after": "Article 270e\nSecuritisation mapping\nThe EBA shall develop draft implementing technical standards to map in an objective and consistent manner the credit quality steps set out in this Chapter relative to the relevant credit assessments of all ECAIs. For the purposes of this Article, the EBA shall in particular:\n(a) differentiate between the relative degrees of risk expressed by each assessment;\n(b) consider quantitative factors, such as default or loss rates and the historical performance of credit assessments of each ECAI across different asset classes;\n(c) consider qualitative factors such as the range of transactions assessed by the ECAI, its methodology and the meaning of its credit assessments in particular whether such assessments take into account expected loss or first Euro loss, and timely payment of interests or ultimate payment of interests;\n(d) seek to ensure that securitisation positions to which the same risk weight is applied on the basis of the credit assessments of ECAIs are subject to equivalent degrees of credit risk.\nThe EBA shall submit those draft implementing technical standards to the Commission by 1 July 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1093/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5322,6 +5365,7 @@
         "changed_within": [
           "AR 276 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5439,6 +5483,7 @@
           "AR 337 PA 5 ALN 1",
           "AR 337 PA 5 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5584,6 +5629,524 @@
     },
     {
       "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20180101",
+          "location": "AR 404"
+        },
+        "heading": "Scope of application",
+        "before": "Article 404\nScope of application\nTitles II and III shall apply to new securitisations issued on or after 1 January 2011. Titles II and III shall, after 31 December 2014, apply to existing securitisations where new underlying exposures are added or substituted after that date.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "unavailable",
+            "detail": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 404, titled \"Scope of application\", no longer appears in this version of the regulation, having previously stated that Titles II and III applied to new securitisations issued on or after 1 January 2011 and, from 31 December 2014 onward, to existing securitisations where new underlying exposures were added or substituted after that date.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 404"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_404",
+              "label": "Art. 404, 02013R0575-20180101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20180101",
+          "location": "AR 405"
+        },
+        "heading": "Retained interest of the issuer",
+        "before": "Article 405\nRetained interest of the issuer\n1. An institution, other than when acting as an originator, a sponsor or original lender, shall be exposed to the credit risk of a securitisation position in its trading book or non-trading book only if the originator, sponsor or original lender has explicitly disclosed to the institution that it will retain, on an ongoing basis, a material net economic interest which, in any event, shall not be less than 5 %.\nOnly any of the following qualifies as retention of a material net economic interest of not less than 5 %:\n(a) retention of no less than 5 % of the nominal value of each of the tranches sold or transferred to the investors;\n(b) in the case of securitisations of revolving exposures, retention of the originator's interest of no less than 5 % of the nominal value of the securitised exposures;\n(c) retention of randomly selected exposures, equivalent to no less than 5 % of the nominal value of the securitised exposures, where such exposures would otherwise have been securitised in the securitisation, provided that the number of potentially securitised exposures is no less than 100 at origination;\n(d) retention of the first loss tranche and, if necessary, other tranches having the same or a more severe risk profile than those transferred or sold to investors and not maturing any earlier than those transferred or sold to investors, so that the retention equals in total no less than 5 % of the nominal value of the securitised exposures;\n(e) retention of a first loss exposure not less than 5 % of every securitised exposure in the securitisation.\nNet economic interest is measured at the origination and shall be maintained on an ongoing basis. The net economic interest, including retained positions, interest or exposures, shall not be subject to any credit risk mitigation or any short positions or any other hedge and shall not be sold. The net economic interest shall be determined by the notional value for off-balance sheet items.\nThere shall be no multiple applications of the retention requirements for any given securitisation.\n2. Where an EU parent credit institution, an EU financial holding company, an EU mixed financial holding company or one of its subsidiaries, as an originator or a sponsor, securitises exposures from several credit institutions, investment firms or other financial institutions which are included in the scope of supervision on a consolidated basis, the requirement referred to in paragraph 1 may be satisfied on the basis of the consolidated situation of the related EU parent credit institution, EU financial holding company, or EU mixed financial holding company.\nThe first subparagraph shall apply only where credit institutions, investment firms or financial institutions which created the securitised exposures have committed themselves to adhere to the requirements set out in Article 408 and deliver, in a timely manner, to the originator or sponsor and to the EU parent credit institution, EU financial holding company or EU mixed financial holding company the information needed to satisfy the requirements referred to in Article 409.\n3. Paragraph 1 shall not apply where the securitised exposures are exposures on or fully, unconditionally and irrevocably guaranteed by the following entities:\n(a) central governments or central banks;\n(b) regional governments, local authorities and public sector entities of Member States;\n(c) institutions to which a 50 % risk weight or less is assigned under Part Three, Title II, Chapter 2;\n(d) multilateral development banks.\n4. Paragraph 1 shall not apply to transactions based on a clear, transparent and accessible index, where the underlying reference entities are identical to those that make up an index of entities that is widely traded, or are other tradable securities other than securitisation positions.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "unavailable",
+            "detail": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 405, which set out requirements for an originator, sponsor or original lender to retain a material net economic interest of at least 5% in a securitisation, and specified the permitted forms of such retention along with exceptions for certain guaranteed exposures and index-based transactions, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 405"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_405",
+              "label": "Art. 405, 02013R0575-20180101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20180101",
+          "location": "AR 406"
+        },
+        "heading": "Due diligence",
+        "before": "Article 406\nDue diligence\n1. Before becoming exposed to the risks of a securitisation, and as appropriate thereafter, institutions shall be able to demonstrate to the competent authorities for each of their individual securitisation positions, that they have a comprehensive and thorough understanding of and have implemented formal policies and procedures appropriate to their trading book and non-trading book and commensurate with the risk profile of their investments in securitised positions for analysing and recording:\n(a) information disclosed under Article 405(1), by originators, sponsors or original lenders to specify the net economic interest that they maintain, on an ongoing basis, in the securitisation;\n(b) the risk characteristics of the individual securitisation position;\n(c) the risk characteristics of the exposures underlying the securitisation position;\n(d) the reputation and loss experience in earlier securitisations of the originators or sponsors in the relevant exposure classes underlying the securitisation position;\n(e) the statements and disclosures made by the originators or sponsors, or their agents or advisors, about their due diligence on the securitised exposures and, where applicable, on the quality of the collateral supporting the securitised exposures;\n(f) where applicable, the methodologies and concepts on which the valuation of collateral supporting the securitised exposures is based and the policies adopted by the originator or sponsor to ensure the independence of the valuer;\n(g) all the structural features of the securitisation that can materially impact the performance of the institution's securitisation position, such as the contractual waterfall and waterfall related triggers, credit enhancements, liquidity enhancements, market value triggers, and deal-specific definitions of default.\nInstitutions shall regularly perform their own stress tests appropriate to their securitisation positions. To this end, institutions may rely on financial models developed by an ECAI provided that institutions can demonstrate, when requested, that they took due care prior to investing to validate the relevant assumptions in and structuring of the models and to understand methodology, assumptions and results.\n2. Institutions, other than when acting as originators or sponsors or original lenders, shall establish formal procedures appropriate to their trading book and non-trading book and commensurate with the risk profile of their investments in securitised positions to monitor on an ongoing basis and in a timely manner performance information on the exposures underlying their securitisation positions. Where relevant, this shall include the exposure type, the percentage of loans more than 30, 60 and 90 days past due, default rates, prepayment rates, loans in foreclosure, collateral type and occupancy, and frequency distribution of credit scores or other measures of credit worthiness across underlying exposures, industry and geographical diversification, frequency distribution of loan to value ratios with band widths that facilitate adequate sensitivity analysis. Where the underlying exposures are themselves securitisation positions, institutions shall have the information set out in this subparagraph not only on the underlying securitisation tranches, such as the issuer name and credit quality, but also on the characteristics and performance of the pools underlying those securitisation tranches.\nInstitutions shall also apply the same standards of analysis to participations or underwritings in securitisation issues purchased from third parties whether such participations or underwritings are to be held on their trading or non-trading book.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "unavailable",
+            "detail": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 406, which set out due diligence obligations including requirements to demonstrate understanding of securitisation positions, perform stress tests, and monitor underlying exposure performance on an ongoing basis, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 406"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_406",
+              "label": "Art. 406, 02013R0575-20180101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20180101",
+          "location": "AR 407"
+        },
+        "heading": "Additional risk weight",
+        "before": "Article 407\nAdditional risk weight\nWhere an institution does not meet the requirements in Article 405, 406 or 409 in any material respect by reason of the negligence or omission of the institution, the competent authorities shall impose a proportionate additional risk weight of no less than 250 % of the risk weight (capped at 1250 %) which shall apply to the relevant securitisation positions in the manner specified in Article 245(6) or Article 337(3) respectively. The additional risk weight shall progressively increase with each subsequent infringement of the due diligence provisions.\nThe competent authorities shall take into account the exemptions for certain securitisations provided in Article 405(3) by reducing the risk weight it would otherwise impose under this Article in respect of a securitisation to which Article 405(3) applies.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "unavailable",
+            "detail": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision that imposed a proportionate additional risk weight on institutions failing to meet certain due diligence requirements, and that allowed competent authorities to reduce that weight where a securitisation exemption applied, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 407"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_407",
+              "label": "Art. 407, 02013R0575-20180101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20180101",
+          "location": "AR 408"
+        },
+        "heading": "Criteria for credit granting",
+        "before": "Article 408\nCriteria for credit granting\nSponsor and originator institutions shall apply the same sound and well-defined criteria for credit-granting in accordance with the requirements of Article 79 of Directive 2013/36/EU to exposures to be securitised as they apply to exposures to be held in their own non-trading book. To this end the same processes for approving and, where relevant, amending, renewing and re-financing credits shall be applied by the originator and sponsor institutions.\nWhere the requirements referred to in the first subparagraph of this Article are not met, Article 245(1) shall not be applied by an originator institution and that originator institution shall not be allowed to exclude the securitised exposures from the calculation of its capital requirements under this Regulation.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "unavailable",
+            "detail": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision setting out criteria for credit granting, which required sponsor and originator institutions to apply the same sound credit-granting criteria to exposures to be securitised as to exposures held in their own non-trading book, and which barred an originator institution from excluding securitised exposures from capital requirement calculations when those criteria were not met, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 408"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_408",
+              "label": "Art. 408, 02013R0575-20180101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20180101",
+          "location": "AR 409"
+        },
+        "heading": "Disclosure to investors",
+        "before": "Article 409\nDisclosure to investors\nInstitutions acting as an originator, a sponsor or original lender shall disclose to investors the level of their commitment under Article 405 to maintain a net economic interest in the securitisation. Sponsor and originator institutions shall ensure that prospective investors have readily available access to all materially relevant data on the credit quality and performance of the individual underlying exposures, cash flows and collateral supporting a securitisation exposure as well as such information that is necessary to conduct comprehensive and well informed stress tests on the cash flows and collateral values supporting the underlying exposures. For that purpose, materially relevant data shall be determined as at the date of the securitisation and where appropriate due to the nature of the securitisation thereafter.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "unavailable",
+            "detail": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 409, which required institutions acting as originator, sponsor or original lender to disclose to investors their retained net economic interest under Article 405 and required sponsor and originator institutions to give investors access to materially relevant data on credit quality, performance, cash flows and collateral of underlying exposures, is no longer present in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 409"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_409",
+              "label": "Art. 409, 02013R0575-20180101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
+        "change_type": "DELETED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32013R0575",
+            "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+          },
+          "version": "02013R0575-20180101",
+          "location": "AR 410"
+        },
+        "heading": "Uniform condition of application",
+        "before": "Article 410\nUniform condition of application\n1. EBA shall report to the Commission annually on measures taken by the competent authorities in order to ensure the compliance with the requirements of Titles II and III by institutions.\n2. EBA shall develop draft regulatory technical standards to specify in greater detail:\n(a) the requirements in Articles 405 and 406 applying to institutions becoming exposed to the risk of a securitisation;\n(b) the retention requirement, including the qualifying criteria for retaining a material net economic interest as referred to in Article 405 and the level of retention;\n(c) the due diligence requirements in Article 406 for institutions becoming exposed to a securitisation position; and\n(d) the requirements in Articles 408 and 409 applying to sponsor and originator institutions.\nEBA shall submit those draft regulatory technical standards to the Commission by 1 January 2014.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU)No 1093/2010.\n3. EBA shall develop draft implementing technical standards to facilitate the convergence of supervisory practices with regard to the implementation of Article 407, including the measures to be taken in the case of breach of the due diligence and risk management obligations.\nEBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1093/2010.",
+        "after": null,
+        "previous_location": null,
+        "changed_within": [],
+        "table_entries": null,
+        "amending_acts": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": null,
+        "applies_from": {
+          "kind": "unknown",
+          "reason": "a deleted provision has no application date to move"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "DELETED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "absent",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "change_types": []
+          },
+          "instruction_parse": {
+            "status": "unavailable",
+            "detail": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
+            "change_types": []
+          }
+        },
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 410, which required EBA to report annually to the Commission on measures taken by competent authorities to ensure compliance with Titles II and III, and which set out EBA's mandate to develop regulatory and implementing technical standards on retention, due diligence, and related requirements under Articles 405 to 409, no longer appears in the later version of the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20180101",
+                "location": "AR 410"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_410",
+              "label": "Art. 410, 02013R0575-20180101"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    },
+    {
+      "change": {
         "change_type": "MODIFIED",
         "provision": {
           "act": {
@@ -5601,6 +6164,7 @@
         "changed_within": [
           "AR 457 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5700,6 +6264,7 @@
           "AR 462 PA 5 ALN 1",
           "AR 462 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5821,6 +6386,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -5880,6 +6446,7 @@
         "after": "Article 519a\nReporting and review\nBy 1 January 2022, the Commission shall report to the European Parliament and the Council on the application of the provisions in Chapter 5 of Title II of Part Three in the light of developments in securitisation markets, including from a macroprudential and economic perspective. That report shall, if appropriate, be accompanied by a legislative proposal and shall, in particular, assess the following points:\n(a) the impact of the hierarchy of methods set out in Article 254 and of the calculation of the risk-weighted exposure amounts of securitisation positions set out in Articles 258 to 266 on issuance and investment activity by institutions in securitisation markets in the Union;\n(b) the effects on the financial stability of the Union and Member States, with a particular focus on potential immovable property market speculation and increased interconnection between financial institutions;\n(c) what measures would be warranted to reduce and counter any negative effects of securitisation on financial stability while preserving its positive effect on financing, including the possible introduction of a maximum limit on exposure to securitisations; and\n(d) the effects on the ability of financial institutions to provide a sustainable and stable funding channel to the real economy, with particular attention to SMEs.\nThe report shall also take into account regulatory developments in international fora, in particular those relating to international standards on securitisation.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6021,6 +6588,13 @@
           "AR 270e",
           "AR 276",
           "AR 337",
+          "AR 404",
+          "AR 405",
+          "AR 406",
+          "AR 407",
+          "AR 408",
+          "AR 409",
+          "AR 410",
           "AR 457",
           "AR 462",
           "AR 519a"
@@ -6304,12 +6878,12 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 47,
+        "left_units": 54,
         "right_units": 13,
         "shared": 12,
-        "precision": 0.2553191489361702,
+        "precision": 0.2222222222222222,
         "recall": 0.9230769230769231,
-        "f1": 0.4,
+        "f1": 0.35820895522388063,
         "kind_mismatches": 0
       }
     ],
@@ -6945,6 +7519,132 @@
         ]
       },
       {
+        "unit": "AR 404",
+        "reason": "seen by structural_diff, not by corpus_metadata",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 405",
+        "reason": "seen by structural_diff, not by corpus_metadata",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 406",
+        "reason": "seen by structural_diff, not by corpus_metadata",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 407",
+        "reason": "seen by structural_diff, not by corpus_metadata",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 408",
+        "reason": "seen by structural_diff, not by corpus_metadata",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 409",
+        "reason": "seen by structural_diff, not by corpus_metadata",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
+        "unit": "AR 410",
+        "reason": "seen by structural_diff, not by corpus_metadata",
+        "observed_by": [
+          "structural_diff"
+        ],
+        "absent_from": [
+          "corpus_metadata"
+        ],
+        "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ]
+        ]
+      },
+      {
         "unit": "AR 471",
         "reason": "seen by corpus_metadata, not by structural_diff",
         "observed_by": [
@@ -7056,6 +7756,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 8,
+      "repaired": 8,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 24260,
+        "output_tokens": 1310,
+        "requests": 8,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -7068,6 +7782,46 @@
       "location": "AR 36",
       "occurrence": 0,
       "digest": "sha256:d4fb4e8621384d1283432cb27b6c4c8f16f24f6802d2ad0fb98e3a3a1217ac7f"
+    },
+    {
+      "location": "AR 142",
+      "occurrence": 0,
+      "digest": "sha256:27e2d38bdacac8931f449bbc49e5363e95879d602d5b1fb25ca259b58155f11d"
+    },
+    {
+      "location": "AR 404",
+      "occurrence": 0,
+      "digest": "sha256:fabace7396177fa5b371d35b991100745362e351366855d34edabde1d8030390"
+    },
+    {
+      "location": "AR 405",
+      "occurrence": 0,
+      "digest": "sha256:906c598ad0cdda6853770327df08bba802ed020515d126e2a914e28a01da5a95"
+    },
+    {
+      "location": "AR 406",
+      "occurrence": 0,
+      "digest": "sha256:fef0392958d792b0924b5dffb449fb954c4d2b68c3099f1f774e172340a5fe90"
+    },
+    {
+      "location": "AR 407",
+      "occurrence": 0,
+      "digest": "sha256:a214631a809451d0b376db4b22d2370030ce43bd00238bd7b41f1af43e0f25b0"
+    },
+    {
+      "location": "AR 408",
+      "occurrence": 0,
+      "digest": "sha256:a6fa8a5795d970c3170f9220ceb822805bc9682879d85b6621059b1db45abb5f"
+    },
+    {
+      "location": "AR 409",
+      "occurrence": 0,
+      "digest": "sha256:c4bce2136257a6adb7bbda36efb8e2b6e0768c5d3895b6aa60facacc8048ac0d"
+    },
+    {
+      "location": "AR 410",
+      "occurrence": 0,
+      "digest": "sha256:2425d430b2e5c3dad4d3ca930cd34b572b0bbe38439054ddda28a8644d9e58b2"
     }
   ]
 }
