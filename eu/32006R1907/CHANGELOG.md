@@ -4396,7 +4396,7 @@ The appendices listed as differing (1 through 10, excluding 7) also change along
 
 - **Act** `eu:32006R1907` · **In force** 2009-02-20 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **2 disputed**
-- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 155 unchanged
+- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 150 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20090120` · `v2` = `02006R1907-20090220`
 
@@ -4517,9 +4517,9 @@ Section 3.3, which previously directed the Commission to adopt criteria defining
 
 Table entries: 0 added, 7 amended (7 only in spacing, dash forms or accents), 0 removed: Index No 649-087-00-2, Index No 649-088-00-8, Index No 649-089-00-3, Index No 649-087-00-2, Index No 649-089-00-3, Index No 649-087-00-2, Index No 649-089-00-3
 
-Both the before and after texts of Annex XVII are cut off before reaching the appendices, so the visible portions of the main table read identically apart from minor spacing and line-break differences. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
+Both versions presented here show the same entries, numbering and substantive wording for Annex XVII, with only differences in line breaks and spacing visible in this excerpt. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
 
-The sub-provisions said to differ, Appendix 1, Appendix 2 and Appendix 4, fall within the truncated part of both texts and are not shown here, so no specific wording change in them can be described from the material provided. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
+The portions of Appendix 1, Appendix 2 and Appendix 4 that are flagged as differing fall beyond the point at which both texts were cut off, so no comparison of their content can be made from what is shown. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
 
 *before* (`02006R1907-20090120`)
 
@@ -4547,7 +4547,7 @@ The sub-provisions said to differ, Appendix 1, Appendix 2 and Appendix 4, fall w
 >
 > (c) small condensers;
 >
-> (d) heat-transmitting fluids in clo […truncated by emendrix: 406799 characters omitted…]
+> (d) heat-transmitting fluids in clo […truncated by emendrix: 406300 characters omitted…]
 
 *after* (`02006R1907-20090220`)
 
@@ -4564,7 +4564,7 @@ The sub-provisions said to differ, Appendix 1, Appendix 2 and Appendix 4, fall w
 > (a) closed-system electrical equipment transformers, resistors and inductors;
 > (b) large condensers (≥ 1 kg total weight);
 > (c) small condensers;
-> (d) heat-transmitting fluids in closed-circu […truncated by emendrix: 406269 characters omitted…]
+> (d) heat-transmitting fluids in closed-circu […truncated by emendrix: 405772 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20090220 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20090120 -->
