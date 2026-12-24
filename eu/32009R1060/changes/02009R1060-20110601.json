@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -15,22 +15,22 @@
   "diff_only": false,
   "summary": {
     "inserted": 19,
-    "modified": 32,
+    "modified": 31,
     "deleted": 3,
     "renumbered": 0,
     "deferred": 0,
-    "touched_units": 54,
+    "touched_units": 53,
     "unchanged_units": 9,
-    "disputed": 35
+    "disputed": 13
   },
   "counts": {
-    "touched": 54,
+    "touched": 53,
     "substantive": 53,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 35,
+    "textless": 0,
+    "disputed": 13,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
@@ -1320,13 +1320,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (9)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1476,13 +1478,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (9)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1626,13 +1630,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (9)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1788,13 +1794,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (9)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1928,13 +1936,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (9)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2104,13 +2114,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (9)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2204,66 +2216,6 @@
     },
     {
       "change": {
-        "change_type": "MODIFIED",
-        "provision": {
-          "act": {
-            "corpus": "eu",
-            "key": "32009R1060",
-            "display_name": "Regulation (EC) No 1060/2009 of the European Parliament and of the Council of 16 September 2009 on credit rating agencies (Text with EEA relevance)"
-          },
-          "version": "02009R1060-20110601",
-          "location": "AR 22"
-        },
-        "heading": null,
-        "before": null,
-        "after": null,
-        "previous_location": null,
-        "changed_within": [],
-        "table_entries": null,
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32011R0513",
-            "display_name": null
-          }
-        ],
-        "dates_removed": [],
-        "dates_added": [],
-        "in_force": "2011-06-01",
-        "applies_from": {
-          "kind": "unknown",
-          "reason": null
-        },
-        "signals": {
-          "structural_diff": {
-            "status": "absent",
-            "detail": "structural_diff",
-            "change_types": []
-          },
-          "corpus_metadata": {
-            "status": "observed",
-            "detail": "32011R0513 J",
-            "change_types": [
-              "MODIFIED"
-            ]
-          },
-          "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
-          }
-        },
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only"
-      },
-      "outcome": "unexplained",
-      "sentences": [],
-      "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
-    },
-    {
-      "change": {
         "change_type": "INSERTED",
         "provision": {
           "act": {
@@ -2284,12 +2236,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2303,9 +2255,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -2315,8 +2269,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2547,10 +2501,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32011R0513",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2564,18 +2524,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 R",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -2621,10 +2585,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32011R0513",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2638,18 +2608,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 R",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -2733,10 +2707,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32011R0513",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2750,18 +2730,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 R",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -2826,10 +2810,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32011R0513",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2843,18 +2833,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 R",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -2919,10 +2913,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32011R0513",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2936,18 +2936,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 R",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -3039,13 +3043,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3195,13 +3201,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3279,10 +3287,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32011R0513",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -3296,18 +3310,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 R",
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -3386,13 +3404,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3515,13 +3535,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4610,7 +4632,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32011R0513 J; 32011R0513 R",
+            "detail": "32011R0513 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -4719,12 +4741,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -4738,9 +4760,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -4750,8 +4774,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4839,12 +4863,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -4858,9 +4882,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -4870,8 +4896,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4940,12 +4966,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -4959,9 +4985,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -4971,8 +4999,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5041,12 +5069,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5060,9 +5088,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -5072,8 +5102,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5161,12 +5191,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5180,9 +5210,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -5192,8 +5224,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5400,10 +5432,8 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32011R0513 J; 32011R0513 SU",
-            "change_types": [
-              "MODIFIED"
-            ]
+            "detail": "32011R0513 SU",
+            "change_types": []
           },
           "instruction_parse": {
             "status": "observed",
@@ -5477,12 +5507,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5496,9 +5526,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -5508,8 +5540,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5578,12 +5610,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5597,9 +5629,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -5609,8 +5643,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5679,12 +5713,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5698,9 +5732,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -5710,8 +5746,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5809,7 +5845,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32011R0513 R; 32011R0513 J; 32011R0513 SU",
+            "detail": "32011R0513 SU; 32011R0513 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -5918,12 +5954,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5937,9 +5973,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -5949,8 +5987,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6021,7 +6059,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32011R0513 R; 32011R0513 J",
+            "detail": "32011R0513 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -6117,12 +6155,12 @@
           {
             "corpus": "eu",
             "key": "32011R0513",
-            "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2011-06-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -6136,9 +6174,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32011R0513 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -6148,8 +6188,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6631,7 +6671,8 @@
           "AN IV"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -6652,10 +6693,16 @@
           "AR 19",
           "AR 20",
           "AR 21",
-          "AR 22",
+          "AR 22a",
           "AR 23",
+          "AR 23a",
+          "AR 23b",
+          "AR 23c",
+          "AR 23d",
+          "AR 23e",
           "AR 24",
           "AR 25",
+          "AR 25a",
           "AR 26",
           "AR 27",
           "AR 28",
@@ -6667,546 +6714,28 @@
           "AR 34",
           "AR 35",
           "AR 36",
+          "AR 36a",
+          "AR 36b",
+          "AR 36c",
+          "AR 36d",
+          "AR 36e",
           "AR 37",
           "AR 38",
+          "AR 38a",
+          "AR 38b",
+          "AR 38c",
           "AR 39",
+          "AR 39a",
           "AR 40",
+          "AR 40a",
           "AN I",
           "AN III",
           "AN IV"
         ],
-        "note": "69 annotations in (2009-12-07, 2011-06-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "69 annotations in (2009-12-07, 2011-06-01]",
         "claims": [
           {
-            "location": "AR 35",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 28",
-            "change_type": null,
-            "in_force": "2011-06-01",
-            "source": "32011R0513 SU",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 39 .3",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 20",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 14",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 L 3",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 11",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 SX",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 QQ",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 31",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 38 QT",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 34",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 BI",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 15",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 33",
-            "change_type": null,
-            "in_force": "2011-06-01",
-            "source": "32011R0513 SU",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 23 SX",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 24",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 38 .2",
-            "change_type": null,
-            "in_force": "2011-06-01",
-            "source": "32011R0513 SU",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN IV",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 17",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 16",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 40 L 3",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 L 1",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 27",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 25 BI",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 23",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 14",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 9",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 38 TR",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29",
-            "change_type": null,
-            "in_force": "2011-06-01",
-            "source": "32011R0513 SU",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 22 BI",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 38 BI",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 3 PTP)",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 3 PTQ)",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 M",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5",
-            "change_type": null,
-            "in_force": "2011-06-01",
-            "source": "32011R0513 SU",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 14",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 14 L 2",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 21",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 40 BI",
-            "change_type": "INSERTED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 L 2",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 37",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 23 BI",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7228,7 +6757,7 @@
             }
           },
           {
-            "location": "AN III",
+            "location": "AR 39a",
             "change_type": "INSERTED",
             "in_force": "2011-06-01",
             "source": "32011R0513 J",
@@ -7239,7 +6768,18 @@
             }
           },
           {
-            "location": "AR 36 QT",
+            "location": "AR 32",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36e",
             "change_type": "INSERTED",
             "in_force": "2011-06-01",
             "source": "32011R0513 J",
@@ -7250,7 +6790,7 @@
             }
           },
           {
-            "location": "AR 5 L 1",
+            "location": "AR 4 L 1",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7261,7 +6801,7 @@
             }
           },
           {
-            "location": "AR 18",
+            "location": "AR 5",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7272,21 +6812,10 @@
             }
           },
           {
-            "location": "AR 19",
+            "location": "AR 14 L 2",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32011R0513",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4",
-            "change_type": "MODIFIED",
-            "in_force": "2011-06-01",
-            "source": "32011R0513 M",
             "amending_act": {
               "corpus": "eu",
               "key": "32011R0513",
@@ -7305,7 +6834,29 @@
             }
           },
           {
-            "location": "AR 36 TR",
+            "location": "AR 20",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 PTQ)",
             "change_type": "INSERTED",
             "in_force": "2011-06-01",
             "source": "32011R0513 J",
@@ -7316,7 +6867,40 @@
             }
           },
           {
-            "location": "AR 3 PTR)",
+            "location": "AR 17",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 23b",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 38b",
             "change_type": "INSERTED",
             "in_force": "2011-06-01",
             "source": "32011R0513 J",
@@ -7327,7 +6911,7 @@
             }
           },
           {
-            "location": "AR 23 QQ",
+            "location": "AR 18",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7338,7 +6922,7 @@
             }
           },
           {
-            "location": "AR 26",
+            "location": "AR 36 L 2",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7349,7 +6933,7 @@
             }
           },
           {
-            "location": "AR 39 BI",
+            "location": "AR 36a",
             "change_type": "INSERTED",
             "in_force": "2011-06-01",
             "source": "32011R0513 J",
@@ -7360,7 +6944,7 @@
             }
           },
           {
-            "location": "AR 23 TR",
+            "location": "AR 14",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7371,7 +6955,29 @@
             }
           },
           {
-            "location": "AR 23 QT",
+            "location": "AR 40a",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 14",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7382,7 +6988,7 @@
             }
           },
           {
-            "location": "AR 39 .2",
+            "location": "AR 5",
             "change_type": null,
             "in_force": "2011-06-01",
             "source": "32011R0513 SU",
@@ -7393,7 +6999,7 @@
             }
           },
           {
-            "location": "AR 10",
+            "location": "AR 23c",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
@@ -7415,10 +7021,492 @@
             }
           },
           {
+            "location": "AR 3 PTP)",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 16",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 28",
+            "change_type": null,
+            "in_force": "2011-06-01",
+            "source": "32011R0513 SU",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 23d",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 11",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 21",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 31",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 23e",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 39 .2",
+            "change_type": null,
+            "in_force": "2011-06-01",
+            "source": "32011R0513 SU",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36b",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 35",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 26",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 L 3",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 38a",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 14",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 39 .3",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN III",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 25",
             "change_type": "MODIFIED",
             "in_force": "2011-06-01",
             "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 10",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 38 .2",
+            "change_type": null,
+            "in_force": "2011-06-01",
+            "source": "32011R0513 SU",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 33",
+            "change_type": null,
+            "in_force": "2011-06-01",
+            "source": "32011R0513 SU",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 15",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 24",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 9",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 38c",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36d",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36c",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN IV",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 29",
+            "change_type": null,
+            "in_force": "2011-06-01",
+            "source": "32011R0513 SU",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 23",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 PTR)",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 25a",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 19",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 23a",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 40 L 3",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 L 1",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 37",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 34",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I",
+            "change_type": "MODIFIED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 M",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 22a",
+            "change_type": "INSERTED",
+            "in_force": "2011-06-01",
+            "source": "32011R0513 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "TIT IV",
+            "members": [
+              "AR 36",
+              "AR 36a",
+              "AR 36b",
+              "AR 36c",
+              "AR 36d",
+              "AR 36e",
+              "AR 37",
+              "AR 38",
+              "AR 38a",
+              "AR 38b",
+              "AR 38c",
+              "AR 39",
+              "AR 39a",
+              "AR 40",
+              "AR 40a",
+              "AR 41"
+            ],
+            "change_type": null,
+            "in_force": "2011-06-01",
+            "source": "32011R0513 M",
             "amending_act": {
               "corpus": "eu",
               "key": "32011R0513",
@@ -7440,8 +7528,24 @@
           "AR 11",
           "AR 14",
           "AR 15",
+          "AR 16",
+          "AR 17",
+          "AR 18",
+          "AR 19",
+          "AR 20",
+          "AR 21",
           "AR 22a",
           "AR 23",
+          "AR 23a",
+          "AR 23b",
+          "AR 23c",
+          "AR 23d",
+          "AR 23e",
+          "AR 24",
+          "AR 25",
+          "AR 25a",
+          "AR 26",
+          "AR 27",
           "AR 28",
           "AR 30",
           "AR 33",
@@ -7676,6 +7780,72 @@
             }
           },
           {
+            "location": "AR 16",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (9)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 17",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (9)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 18",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (9)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 19",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (9)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 20",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (9)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 21",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (9)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
             "location": "AR 22a",
             "change_type": "INSERTED",
             "in_force": null,
@@ -7688,6 +7858,116 @@
           },
           {
             "location": "AR 23",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 23a",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 23b",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 23c",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 23d",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 23e",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 24",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 25",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 25a",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 26",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 27",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (11)",
@@ -7939,7 +8219,8 @@
               "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -7947,370 +8228,184 @@
         "left": "structural_diff",
         "right": "corpus_metadata",
         "left_units": 53,
-        "right_units": 37,
-        "shared": 36,
-        "precision": 0.6792452830188679,
-        "recall": 0.972972972972973,
-        "f1": 0.7999999999999999,
-        "kind_mismatches": 3
+        "right_units": 53,
+        "shared": 53,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 10,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 53,
-        "right_units": 32,
-        "shared": 30,
-        "precision": 0.5660377358490566,
-        "recall": 0.9375,
-        "f1": 0.7058823529411765,
-        "kind_mismatches": 0
+        "right_units": 48,
+        "shared": 46,
+        "precision": 0.8679245283018868,
+        "recall": 0.9583333333333334,
+        "f1": 0.910891089108911,
+        "kind_mismatches": 6,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
-        "left_units": 37,
-        "right_units": 32,
-        "shared": 19,
-        "precision": 0.5135135135135135,
-        "recall": 0.59375,
-        "f1": 0.5507246376811593,
-        "kind_mismatches": 2
+        "left_units": 53,
+        "right_units": 48,
+        "shared": 46,
+        "precision": 0.8679245283018868,
+        "recall": 0.9583333333333334,
+        "f1": 0.910891089108911,
+        "kind_mismatches": 3,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
       {
-        "unit": "AR 16",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
+        "unit": "AR 23a",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
           "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
+          "corpus_metadata",
           "instruction_parse"
         ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 17",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 18",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 19",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 20",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 21",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 22",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 22a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "MODIFIED"
             ]
           ],
           [
             "instruction_parse",
             [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 23a",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
+              "MODIFIED"
             ]
           ]
         ]
       },
       {
         "unit": "AR 23b",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "MODIFIED"
+            ]
+          ],
+          [
+            "instruction_parse",
+            [
+              "MODIFIED"
             ]
           ]
         ]
       },
       {
         "unit": "AR 23c",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "MODIFIED"
+            ]
+          ],
+          [
+            "instruction_parse",
+            [
+              "MODIFIED"
             ]
           ]
         ]
       },
       {
         "unit": "AR 23d",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
+            ]
+          ],
+          [
+            "corpus_metadata",
+            [
+              "MODIFIED"
+            ]
+          ],
+          [
+            "instruction_parse",
+            [
+              "MODIFIED"
             ]
           ]
         ]
       },
       {
         "unit": "AR 23e",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
             ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 24",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
           ],
           [
             "corpus_metadata",
             [
               "MODIFIED"
             ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 25",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
           ],
           [
-            "corpus_metadata",
+            "instruction_parse",
             [
               "MODIFIED"
             ]
@@ -8319,67 +8414,28 @@
       },
       {
         "unit": "AR 25a",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
             [
               "INSERTED"
             ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 26",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
           ],
           [
             "corpus_metadata",
             [
               "MODIFIED"
             ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 27",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
           ],
           [
-            "corpus_metadata",
+            "instruction_parse",
             [
               "MODIFIED"
             ]
@@ -8481,256 +8537,6 @@
         ]
       },
       {
-        "unit": "AR 36a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 36b",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 36c",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 36d",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 36e",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 38a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 38b",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 38c",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 39a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 40a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AN I",
         "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
@@ -8806,12 +8612,13 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 22"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": [
       "TIT",
       "AN II"
+    ],
+    "group_only_units": [
+      "AR 41"
     ]
   },
   "explain": {
@@ -8930,6 +8737,20 @@
         "schema_repairs": 2
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 54,
+      "repaired": 32,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
