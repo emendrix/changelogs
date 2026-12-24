@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 31,
     "unchanged_units": 496,
-    "disputed": 30
+    "disputed": 28
   },
   "counts": {
     "touched": 31,
     "substantive": 31,
     "date_only": 0,
     "textless": 0,
-    "disputed": 30,
+    "disputed": 28,
     "quoted": 0,
     "unexplained": 0
   },
@@ -54,6 +54,7 @@
           "AR 153 PA 1 ALN 1 PTI (iii)",
           "AR 153 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -80,7 +81,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -173,6 +175,7 @@
           "AR 154 PA 1 ALN 1 PTI (i)",
           "AR 154 PA 1 ALN 1 PTI (ii)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -199,7 +202,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -259,6 +263,7 @@
         "changed_within": [
           "AR 156 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -285,7 +290,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -346,6 +352,7 @@
           "AR 162 PA 2 ALN 1 PTA (a)",
           "AR 162 PA 2 ALN 1 PTA (g)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -372,7 +379,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -464,6 +472,7 @@
         "changed_within": [
           "AR 220 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -490,7 +499,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -569,6 +579,7 @@
         "changed_within": [
           "AR 221 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -595,7 +606,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -691,6 +703,7 @@
           "AR 223 PA 5 ALN 1",
           "AR 223 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -717,7 +730,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -809,6 +823,7 @@
         "changed_within": [
           "AR 225 PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -835,7 +850,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -927,6 +943,7 @@
         "changed_within": [
           "AR 226 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -953,7 +970,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1045,6 +1063,7 @@
         "changed_within": [
           "AR 228 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1071,7 +1090,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1163,6 +1183,7 @@
         "changed_within": [
           "AR 233 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1189,7 +1210,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1281,6 +1303,7 @@
         "changed_within": [
           "AR 235 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1307,7 +1330,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1400,6 +1424,7 @@
           "AR 239 PA 2 ALN 1",
           "AR 239 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1426,7 +1451,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1518,6 +1544,7 @@
         "changed_within": [
           "AR 250 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1544,7 +1571,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1636,6 +1664,7 @@
         "changed_within": [
           "AR 261 PA 1 ALN 7"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1662,7 +1691,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1755,6 +1785,7 @@
           "AR 262 PA 1 ALN 1",
           "AR 262 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1781,7 +1812,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1873,6 +1905,7 @@
         "changed_within": [
           "AR 276 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1899,7 +1932,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1992,6 +2026,7 @@
           "AR 280 PA 1 ALN 1 PTA (a) PTI (ii)",
           "AR 280 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2018,7 +2053,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2111,6 +2147,7 @@
           "AR 284 PA 5 ALN 1",
           "AR 284 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2137,7 +2174,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2229,6 +2267,7 @@
         "changed_within": [
           "AR 298 PA 1 ALN 1 PTA (c) PTI (ii)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2255,7 +2294,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2351,6 +2391,7 @@
           "AR 308 PA 3 ALN 1 PTA (b)",
           "AR 308 PA 3 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2377,7 +2418,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2469,6 +2511,7 @@
         "changed_within": [
           "AR 309 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2495,7 +2538,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2587,6 +2631,7 @@
         "changed_within": [
           "AR 310 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2613,7 +2658,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2673,6 +2719,7 @@
         "changed_within": [
           "AR 340 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2699,7 +2746,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2793,6 +2841,7 @@
           "AR 383 PA 2 ALN 1 PTA (b)",
           "AR 383 PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2819,7 +2868,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2911,6 +2961,7 @@
         "changed_within": [
           "AR 384 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2937,7 +2988,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3052,6 +3104,7 @@
           "AR 429 PA 13",
           "AR 429 PA 14"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3075,7 +3128,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32015R0062 J; 32015R0062 R",
+            "detail": "32015R0062 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -3086,7 +3139,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3208,7 +3262,13 @@
         "after": "Article 429a\nExposure value of derivatives\n1. Institutions shall determine the exposure value of contracts listed in Annex II and of credit derivatives, including those that are off-balance sheet, in accordance with the method set out in Article 274. Institutions shall apply Article 299(2)(a) for the determination of the potential future credit exposure for credit derivatives.\nWhen determining the potential future credit exposure of credit derivatives, institutions shall apply the principles laid down in Article 299(2)(a) to all their credit derivatives, not only those assigned to the trading book.\nIn determining the exposure value, institutions may take into account the effects of contracts for novation and other netting agreements in accordance with Article 295. Cross-product netting shall not apply. However, institutions may net within the product category referred to in point (25)(c) of Article 272 and credit derivatives when they are subject to a contractual cross-product netting agreement referred to in Article 295(c).\n2. Where the provision of collateral related to derivatives contracts reduces the amount of assets under the applicable accounting framework, institutions shall reverse that reduction.\n3. For the purposes of paragraph 1, institutions may deduct variation margin received in cash from the counterparty from the current replacement cost portion of the exposure value in so far as under the applicable accounting framework the variation margin has not already been recognised as a reduction of the exposure value and when all the following conditions are met:\n(a) for trades not cleared through a QCCP, the cash received by the recipient counterparty is not segregated;\n(b) the variation margin is calculated and exchanged on a daily basis based on mark-to-market valuation of derivatives positions;\n(c) the variation margin received in cash is in the same currency as the currency of settlement of the derivative contract;\n(d) the variation margin exchanged is the full amount that would be necessary to fully extinguish the mark-to-market exposure of the derivative subject to the threshold and minimum transfer amounts applicable to the counterparty;\n(e) the derivative contract and the variation margin between the institution and the counterparty to that contract are covered by a single netting agreement that the institution may treat as risk-reducing in accordance with Article 295.\nFor the purposes of point (c) of the first subparagraph, where the derivative contract is subject to a qualifying master netting agreement, the currency of settlement means any currency of settlement specified in the derivative contract, the governing qualifying master netting agreement or the credit support annex to the qualifying master netting agreement.\nWhere under the applicable accounting framework an institution recognises the variation margin paid in cash to the counterparty as a receivable asset, it may exclude that asset from the exposure measure provided that the conditions in points (a) to (e) are met.\n4. For the purposes of paragraph 3 the following shall apply:\n(a) the deduction of variation margin received shall be limited to the positive current replacement cost portion of the exposure value;\n(b) an institution shall not use variation margin received in cash to reduce the potential future credit exposure amount, including for the purposes of Article 298(1)(c)(ii);\n5. In addition to the treatment laid down in paragraph 1, for written credit derivatives institutions shall include in the exposure value the effective notional amounts referenced by the written credit derivatives reduced by any negative fair value changes that have been incorporated in Tier 1 capital with respect to the written credit derivative. The resulting exposure value may be further reduced by the effective notional amount of a purchased credit derivative on the same reference name provided that all the following conditions are met:\n(a) for single name credit derivatives, the credit derivatives purchased must be on a reference name which ranks pari passu with or is junior to the underlying reference obligation of the written credit derivative and a credit event on the senior reference asset would result in a credit event on the subordinated asset;\n(b) where an institution purchases protection on a pool of reference names, the purchased protection may offset sold protection on a pool of reference names only if the pool of reference entities and the level of subordination in both transactions are identical;\n(c) the remaining maturity of the credit derivative purchased is equal to or greater than the remaining maturity of the written credit derivative;\n(d) in determining the additional exposure value for written credit derivatives, the notional amount of the purchased credit derivative is reduced by any positive fair value change that has been incorporated in Tier 1 capital with respect to the credit derivative purchased;\n(e) for tranched products, the credit derivative purchased as protection is on a reference obligation which ranks equal to the underlying reference obligation of the written credit derivative.\nWhere the notional amount of a written credit derivative is not reduced by the notional amount of a purchased credit derivative, institutions may deduct the individual potential future exposure of that written credit derivative from the total potential future exposure determined according to paragraph 1 of this Article in conjunction with Article 274(2) or Article 299(2)(a) as applicable. In case that the potential future credit exposure shall be determined in conjunction with Article 298(1)(c)(ii), PCEgross may be reduced by the individual potential future exposure of written credit derivatives with no adjustment made to the NGR.\n6. Institutions shall not reduce the written credit derivative effective notional amount where they buy credit protection through a total return swap and record the net payments received as net income, but do not record any offsetting deterioration in the value of the written credit derivative reflected in Tier 1 capital.\n7. In case of purchased credit derivatives on a pool of reference entities, institutions may recognise a reduction according to paragraph 5 on written credit derivatives on individual reference names only if the protection purchased is economically equivalent to buying protection separately on each of the individual names in the pool. If an institution purchases a credit derivative on a pool of reference names, it may only recognise a reduction on a pool of written credit derivatives when the pool of reference entities and the level of subordination in both transactions are identical.\n8. By way of derogation from paragraph 1 of this Article, institutions may use the method set out in Article 275 to determine the exposure value of contracts listed in points 1 and 2 of Annex II only where they also use that method for determining the exposure value of those contracts for the purposes of meeting the own funds requirements set out in Article 92.\nWhen institutions apply the method set out in Article 275, they shall not reduce the exposure measure by the amount of variation margin received in cash.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32015R0062",
+            "display_name": null
+          },
           {
             "corpus": "eu",
             "key": "32018R0405",
@@ -3232,8 +3292,9 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32018R0405 R",
+            "detail": "32015R0062 J; 32018R0405 R",
             "change_types": [
+              "INSERTED",
               "MODIFIED"
             ]
           },
@@ -3243,7 +3304,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3307,7 +3369,13 @@
         "after": "Article 429b\nCounterparty credit risk add-on for repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions\n1. In addition to the exposure value of repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions including those that are off-balance sheet in accordance with Article 429(5), institutions shall include in the exposure measure an add-on for counterparty credit risk determined in accordance to paragraph 2 or 3 of this Article, as applicable.\n2. For the purposes of paragraph 1, for transactions with a counterparty which are not subject to a master netting agreement that meets the conditions laid down in Article 206 the add-on (Ei*)shall be determined on a transaction-by-transaction basis in accordance with the following formula:E*imax0, EiCi\nwhere:\nEi is the fair value of securities or cash lent to the counterparty under transaction i;\nCi is the fair value of cash or securities received from the counterparty under transaction i.\n3. For the purposes of paragraph 1, for transactions with a counterparty that are subject to a master netting agreement that meets the conditions laid down in Article 206, the add-on for those transactions (Ei*) shall be determined on an agreement-by-agreement basis in accordance with the following formula:E*imax0, iEiiCi\nwhere:\nEi is the fair value of securities or cash lent to the counterparty for the transactions subject to master netting agreement i;\nCi is the fair value of cash or securities received from the counterparty subject to master netting agreement i.\n4. By way of derogation from paragraph 1 of this Article, institutions may use the method set out in Article 222, subject to a 20 % floor for the applicable risk weight, to determine the add on for repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions including those that are off-balance sheet. Institutions may use this method only where they also use it for determining the exposure value of those transactions for the purpose of meeting the own funds requirements as set out in Article 92.\n5. Where sale accounting is achieved for a repurchase transaction under its applicable accounting framework, the institution shall reverse all sales-related accounting entries.\n6. Where an institution acts as an agent between two parties in repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions including those that are off-balance sheet, the following apply:\n(a) where the institution provides an indemnity or guarantee to a customer or counterparty limited to any difference between the value of the security or cash the customer has lent and the value of collateral the borrower has provided it shall only include in the exposure measure the add-on determined in accordance with paragraph 2 or 3, as applicable;\n(b) where the institution does not provide an indemnity or guarantee to any of the involved parties, the transaction shall not be included in the exposure measure;\n(c) where the institution is economically exposed to the underlying security or cash in the transaction beyond the exposure covered by the add-on, it shall include also in the exposure measure an exposure equal to the full amount of the security or cash.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32015R0062",
+            "display_name": null
+          },
           {
             "corpus": "eu",
             "key": "32018R0405",
@@ -3331,8 +3399,9 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32018R0405 R",
+            "detail": "32015R0062 J; 32018R0405 R",
             "change_types": [
+              "INSERTED",
               "MODIFIED"
             ]
           },
@@ -3342,7 +3411,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3427,6 +3497,7 @@
         "changed_within": [
           "AR 497 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3453,7 +3524,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3545,6 +3617,7 @@
         "changed_within": [
           "AR 520 ALN 1 PO 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3571,7 +3644,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3678,7 +3752,8 @@
           "AR 520"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -3691,13 +3766,35 @@
         "note": "5 annotations in (2013-06-28, 2015-01-18]",
         "claims": [
           {
-            "location": "AR 429b PA 4",
+            "location": "AR 429",
             "change_type": "MODIFIED",
             "in_force": "2015-01-18",
-            "source": "32018R0405 R",
+            "source": "32015R0062 R",
             "amending_act": {
               "corpus": "eu",
-              "key": "32018R0405",
+              "key": "32015R0062",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 429b",
+            "change_type": "INSERTED",
+            "in_force": "2015-01-18",
+            "source": "32015R0062 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32015R0062",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 429a",
+            "change_type": "INSERTED",
+            "in_force": "2015-01-18",
+            "source": "32015R0062 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32015R0062",
               "display_name": null
             }
           },
@@ -3713,46 +3810,26 @@
             }
           },
           {
-            "location": "AR 429 BI",
-            "change_type": "INSERTED",
-            "in_force": "2015-01-18",
-            "source": "32015R0062 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32015R0062",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 429",
+            "location": "AR 429b PA 4",
             "change_type": "MODIFIED",
             "in_force": "2015-01-18",
-            "source": "32015R0062 R",
+            "source": "32018R0405 R",
             "amending_act": {
               "corpus": "eu",
-              "key": "32015R0062",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 429 TR",
-            "change_type": "INSERTED",
-            "in_force": "2015-01-18",
-            "source": "32015R0062 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32015R0062",
+              "key": "32018R0405",
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "the window folds in 2 amending acts: 32018R0405, 32015R0062",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -3765,7 +3842,8 @@
         "precision": 0.0967741935483871,
         "recall": 1.0,
         "f1": 0.17647058823529413,
-        "kind_mismatches": 2
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -4238,52 +4316,6 @@
         ]
       },
       {
-        "unit": "AR 429a",
-        "reason": "signals disagree on the kind of change",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 429b",
-        "reason": "signals disagree on the kind of change",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 497",
         "reason": "seen by structural_diff, not by corpus_metadata",
         "observed_by": [
@@ -4320,7 +4352,9 @@
         ]
       }
     ],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -4396,6 +4430,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 31,
+      "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

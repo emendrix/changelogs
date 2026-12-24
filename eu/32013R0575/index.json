@@ -31,7 +31,8 @@
       "metadata_only_units": [
         "AR 495i-495v"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20260626",
@@ -68,7 +69,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20260101",
@@ -103,7 +105,8 @@
       ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20250629",
@@ -138,7 +141,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20250101",
@@ -189,7 +193,8 @@
         "AR 325bq",
         "AR 325s"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20240709",
@@ -441,7 +446,8 @@
         "SCT 4",
         "SCT 6",
         "AN I"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20240109",
@@ -473,7 +479,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20230628",
@@ -779,7 +786,8 @@
         "AR 519c",
         "TIT",
         "SCT 3"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20230101",
@@ -826,7 +834,8 @@
         "AR 113",
         "AR 151",
         "AR 429a"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20220708",
@@ -865,7 +874,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20220410",
@@ -899,7 +909,8 @@
       "metadata_only_units": [
         "AR 92"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20210930",
@@ -946,7 +957,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20210629",
@@ -1000,7 +1012,8 @@
         "AR 501",
         "AR 501a"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20201228",
@@ -1317,7 +1330,8 @@
         "AR 519c",
         "TIT",
         "SCT 3"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20200627",
@@ -1362,7 +1376,8 @@
       "metadata_only_units": [],
       "instruction_only_units": [
         "AR 429a"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20191225",
@@ -1393,7 +1408,8 @@
       ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20190627",
@@ -1563,7 +1579,8 @@
         "AR 499",
         "TIT",
         "SCT 3"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20190426",
@@ -1606,7 +1623,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20190101",
@@ -1655,7 +1673,8 @@
       "metadata_only_units": [
         "AR 471"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20180101",
@@ -1694,7 +1713,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20160719",
@@ -1729,7 +1749,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20150118",
@@ -1738,17 +1759,17 @@
       "in_force": [
         "2015-01-18"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32013R0575/changes/02013R0575-20150118.json",
-      "sha256": "35ba9b613d4452cc222af0355c587954370ea94c76ae3a52cad3467f11ce19d6",
+      "sha256": "0a5ed02795fcf699156557bd20610825a14e603463d91df3643e53c2eec5a878",
       "diff_only": false,
       "counts": {
         "touched": 31,
         "substantive": 31,
         "date_only": 0,
         "textless": 0,
-        "disputed": 30,
+        "disputed": 28,
         "quoted": 0,
         "unexplained": 0
       },
@@ -1764,11 +1785,16 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02013R0575-20130628",
@@ -1805,7 +1831,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {
@@ -27189,8 +27216,8 @@
         "version": "02013R0575-20150118",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "kind_mismatch",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -27204,6 +27231,7 @@
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
+          "32015R0062",
           "32018R0405"
         ],
         "changed_within": [],
@@ -27262,8 +27290,8 @@
         "version": "02013R0575-20150118",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "kind_mismatch",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -27277,6 +27305,7 @@
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
+          "32015R0062",
           "32018R0405"
         ],
         "changed_within": [],

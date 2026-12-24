@@ -29280,7 +29280,7 @@ All other text of paragraph 1 and the remainder of the article, including paragr
 ### `02013R0575-20130628` → `02013R0575-20150118`
 
 - **Act** `eu:32013R0575` · **In force** 2015-01-18 · **Detected** 2026-08-13
-- **Touched** 31 provisions — 31 substantive · 0 date-only · 0 with no text · **30 disputed**
+- **Touched** 31 provisions — 31 substantive · 0 date-only · 0 with no text · **28 disputed**
 - **Diff** 2 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 496 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20130628` · `v2` = `02013R0575-20150118`
@@ -29291,7 +29291,7 @@ All other text of paragraph 1 and the remainder of the article, including paragr
 
 *within* `AR 153 PA 1 ALN 1 PTI (ii)`, `AR 153 PA 1 ALN 1 PTI (iii)`, `AR 153 PA 4 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The mathematical formulae in points (ii) and (iii) of Article 153(1)(1) and in Article 153(4)(1) appear with altered spacing, punctuation and symbol formatting compared to the earlier version, though the same underlying variables and terms are present. [Art. 153, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_153) [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_153)
 
@@ -29354,7 +29354,7 @@ The surrounding numbering and paragraph layout are presented in a more condensed
 
 *within* `AR 154 PA 1 ALN 1 PTI (i)`, `AR 154 PA 1 ALN 1 PTI (ii)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formulae in points (i) and (ii) of Article 154(1) are rendered with different formatting, having lost spaces, punctuation and some mathematical symbols compared to the earlier version, though the underlying mathematical terms and variable definitions appear unchanged. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_154)
 
@@ -29415,7 +29415,7 @@ The formulae in points (i) and (ii) of Article 154(1) are rendered with differen
 
 *within* `AR 156 ALN 1 PTA (b)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula in point (b) for calculating the risk-weighted exposure amount of a residual value of leased assets is rendered without the multiplication dots between the terms "1t", "100 %" and "exposure value" in the later text, compared with the earlier text which used the "·" symbol between them. [Art. 156, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_156) [Art. 156, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_156)
 
@@ -29450,7 +29450,7 @@ The formula in point (b) for calculating the risk-weighted exposure amount of a 
 
 *within* `AR 162 PA 2 ALN 1 PTA (a)`, `AR 162 PA 2 ALN 1 PTA (g)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The mathematical formulas in point (a) and point (g) are rendered with different formatting and spacing between the earlier and later versions, without any wording change to the surrounding text. [Art. 162, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_162) [Art. 162, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_162)
 
@@ -29488,7 +29488,7 @@ Aside from these formatting differences in the formulas, the substantive text of
 
 *within* `AR 220 PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The text of the formula in paragraph 3 has lost its mathematical symbols and spacing, rendering the summation and variable notation as a run-together string rather than the previously formatted equation. [Art. 220, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_220)
 
@@ -29529,7 +29529,7 @@ Aside from this formatting change to the formula and minor removal of blank line
 
 *within* `AR 221 PA 6 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula for E* in paragraph 6 has changed formatting, with the earlier version presenting it as "E* = max0,Σi Ei – Σi Ci + potential change in value" and the later version rendering it as "E *max0,i Ei i Ci potential change in value", omitting the summation symbols and some spacing and operators. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_221)
 
@@ -29558,7 +29558,7 @@ Aside from this formatting difference in the formula, the surrounding text of pa
 
 *within* `AR 223 PA 2 ALN 1`, `AR 223 PA 3 ALN 1`, `AR 223 PA 3 ALN 2`, `AR 223 PA 5 ALN 1`, `AR 223 PA 7 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula notation in paragraphs 2, 3, 5 and 7 is rendered differently between the two versions, with spacing, symbols and line breaks around the CVA, EVA, E* and H equations changed, though the underlying variable definitions and surrounding text remain the same. [Art. 223, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_223) [Art. 223, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_223)
 
@@ -29605,7 +29605,7 @@ The paragraph numbering format also changes slightly, with paragraph markers suc
 
 *within* `AR 225 PA 2 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The two versions present the same substantive rules for Article 225, including the square root of time formula in point (c) of paragraph 2, with only formatting differences such as spacing and how the formula symbols are rendered. [Art. 225, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_225) [Art. 225, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_225)
 
@@ -29637,7 +29637,7 @@ The paragraph and point numbering and text throughout paragraphs 1, 2 and 3 othe
 
 *within* `AR 226 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The square-root-of-time formula for scaling up the volatility adjustment is rendered differently between the two texts, with the earlier version showing it with clearer mathematical notation and spacing while the later version presents the same variables run together without the formatting. [Art. 226, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_226) [Art. 226, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_226)
 
@@ -29678,7 +29678,7 @@ The surrounding descriptive text and the definitions of H, HM, NR, and TM remain
 
 *within* `AR 228 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula for LGD* in paragraph 2 is written without the multiplication and division symbols that appeared in the earlier version, showing the terms LGD, E* and E listed together rather than expressed as LGD multiplied by the ratio of E* to E. [Art. 228, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_228) [Art. 228, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_228)
 
@@ -29720,7 +29720,7 @@ The numbering style of paragraphs 1 and 2 also changed from a stand-alone numera
 
 *within* `AR 233 PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula in paragraph 3 for the foreign-exchange adjusted credit protection amount is rendered differently between the two texts, with the earlier version showing it as a spaced-out equation with a multiplication sign and the later version presenting the same symbols run together without the multiplication sign or minus sign spacing. [Art. 233, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_233) [Art. 233, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_233)
 
@@ -29770,7 +29770,7 @@ Aside from this formatting difference in the formula and the removal of blank li
 
 *within* `AR 235 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula in paragraph 1 is rendered without the multiplication and subtraction symbols that appeared in the earlier version, though the same variables E, GA, r and g are listed. [Art. 235, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_235) [Art. 235, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_235)
 
@@ -29818,7 +29818,7 @@ The paragraph numbering for 1, 2 and 3 is now run into the same line as the text
 
 *within* `AR 239 PA 2 ALN 1`, `AR 239 PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formatting of the formulas in paragraphs 2 and 3 was changed, with the earlier version's spaced-out mathematical notation replaced by a condensed run-together rendering of the same symbols. [Art. 239, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_239) [Art. 239, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_239)
 
@@ -29869,7 +29869,7 @@ The numbering style of paragraphs 1 through 3 also changed from a separate line 
 
 *within* `AR 250 ALN 1 PTA (b)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The wording of the formula for RW* under point (b) is presented differently, with the spacing and symbols of the equation reformatted rather than any of the defined terms or their meanings being altered. [Art. 250, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_250) [Art. 250, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_250)
 
@@ -29927,7 +29927,7 @@ The surrounding text of the article, including the introductory clause and point
 
 *within* `AR 261 PA 1 ALN 7`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The two texts present the same numbering, table values and formula content for Article 261(1), differing only in formatting such as paragraph numbering style, spacing of the table rows, and the rendering of the effective-number-of-exposures formula. [Art. 261, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_261) [Art. 261, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_261)
 
@@ -30053,7 +30053,7 @@ No wording change is visible in the risk weights, column assignments, or the cre
 
 *within* `AR 262 PA 1 ALN 1`, `AR 262 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The mathematical formulas in paragraph 1's definition of S[x] and in paragraph 2's definition of N are rendered with different spacing and formatting between the two versions, though the underlying symbols and structure remain the same. [Art. 262, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_262) [Art. 262, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_262)
 
@@ -30113,7 +30113,7 @@ The surrounding text of Article 262, including its headings, defined terms, and 
 
 *within* `AR 276 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formatting of the exposure value formula in paragraph 2 has changed, with spacing and mathematical symbols rendered differently, though the underlying formula components remain the same. [Art. 276, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_276) [Art. 276, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_276)
 
@@ -30206,7 +30206,7 @@ The numbering style of paragraphs 1, 2 and 3 has been tightened from a line-brea
 
 *within* `AR 280 PA 1 ALN 1 PTA (a) PTI (ii)`, `AR 280 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formatting of the mathematical expression for the delta equivalent notional value in point (a)(ii) of paragraph 1 has changed, with the multiplication symbol between the terms rendered differently. [Art. 280, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_280) [Art. 280, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_280)
 
@@ -30279,7 +30279,7 @@ The summation formula at the end of paragraph 2 has likewise changed in its symb
 
 *within* `AR 284 PA 5 ALN 1`, `AR 284 PA 6 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formulas in paragraphs 5 and 6 for calculating Effective EE and Effective EPE appear with altered spacing and formatting, such as the removal of subscript and summation notation markers, without any change to the surrounding words. [Art. 284, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_284) [Art. 284, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_284)
 
@@ -30322,7 +30322,7 @@ The numbering style of paragraphs throughout the article changes from a numeral 
 
 *within* `AR 298 PA 1 ALN 1 PTA (c) PTI (ii)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula shown for the reduced potential future credit exposure under point (c)(ii) is rendered with spacing and symbols altered, collapsing the earlier spaced-out equation into a compressed run of characters, while the same variables PCEred, PCEgross and NGR are still defined immediately below it. [Art. 298, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_298) [Art. 298, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_298)
 
@@ -30370,7 +30370,7 @@ Aside from this formatting change to the formula's presentation, the wording of 
 
 *within* `AR 308 PA 2 ALN 1`, `AR 308 PA 3 ALN 1`, `AR 308 PA 3 ALN 1 PTA (a)`, `AR 308 PA 3 ALN 1 PTA (b)`, `AR 308 PA 3 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formulas in paragraphs 2 and 3 are presented with different spacing and formatting between the summation and multiplication symbols and the variable names, but the same variables, terms, and mathematical structure appear in both versions. [Art. 308, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_308) [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_308)
 
@@ -30440,7 +30440,7 @@ The numbered paragraph markers in the before text appear on their own line while
 
 *within* `AR 309 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formatting of paragraph 1 changed from a numbered, line-broken layout to a single continuous paragraph, and the formula expression lost its explicit mathematical operators and equals sign, appearing instead as a run-together sequence of symbols. [Art. 309, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_309) [Art. 309, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_309)
 
@@ -30472,7 +30472,7 @@ Paragraphs 2 and 3 otherwise retain the same wording in both versions, differing
 
 *within* `AR 310 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formula for calculating the own funds requirement Ki has had its mathematical operators and equals sign removed, so the sequence of terms 8%, min, 2%, TEi, 1250%, DFi and 20% TEi now appears run together without the multiplication and equality symbols shown in the earlier text. [Art. 310, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_310) [Art. 310, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_310)
 
@@ -30492,7 +30492,7 @@ The formula for calculating the own funds requirement Ki has had its mathematica
 
 *within* `AR 340 PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formatting of the modified duration and duration formulas in paragraph 3 has changed, with the mathematical notation rendered differently and without the spacing and symbols used in the earlier version. [Art. 340, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_340) [Art. 340, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_340)
 
@@ -30549,7 +30549,7 @@ The numbered paragraph markers throughout the article now appear on the same lin
 
 *within* `AR 383 PA 1 ALN 3`, `AR 383 PA 2 ALN 1 PTA (b)`, `AR 383 PA 2 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formulae in paragraphs 1 and 2 for calculating own funds requirements for CVA risk have been reformatted, with mathematical symbols and operators rendered differently, though the underlying variables and structure described in the surrounding text remain the same. [Art. 383, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_383) [Art. 383, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_383)
 
@@ -30587,7 +30587,7 @@ The paragraph numbering style throughout Article 383 was changed so that numbere
 
 *within* `AR 384 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The discounting factor formulas for the notional amounts Bi and Bind now use maturity variables labelled Mihedge and Miind respectively, whereas the earlier text used Mi in both of those discounting factor expressions. [Art. 384, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_384) [Art. 384, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_384)
 
@@ -30679,9 +30679,7 @@ The rules for exposure values of derivatives, off-balance sheet items, and repur
 
 **INSERTED · Art. 429a — Exposure value of derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-*amended by* `32018R0405`
-
-**DISPUTED** — the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED
+*amended by* `32015R0062`, `32018R0405`
 
 This is a newly inserted provision setting out how institutions determine the exposure value of derivative contracts and credit derivatives, including rules on netting, variation margin treatment, and written and purchased credit derivatives. [Art. 429a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_429a)
 
@@ -30699,9 +30697,7 @@ It also permits, as a derogation, use of an alternative method for certain contr
 
 **INSERTED · Art. 429b — Counterparty credit risk add-on for repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-*amended by* `32018R0405`
-
-**DISPUTED** — the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED
+*amended by* `32015R0062`, `32018R0405`
 
 Article 429b is a new provision setting out a counterparty credit risk add-on that institutions must include in the exposure measure for repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions, including off-balance sheet versions of these. [Art. 429b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_429b)
 
@@ -30726,7 +30722,7 @@ It also addresses reversal of sale-accounting entries for repurchase transaction
 
 *within* `AR 497 PA 4 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The formatting of the numbered paragraph markers changed from a period-plus-line-break style to an inline period style, with no wording change to the substantive text of paragraphs 1 through 3. [Art. 497, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_497) [Art. 497, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_497)
 
@@ -30758,7 +30754,7 @@ In paragraph 4, the presentation of the Ki formula changed from a spaced express
 
 *within* `AR 520 ALN 1 PO 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 The wording of the inserted Chapter 4 provisions is essentially the same in both versions, but formatting and spacing of the KCCP, PCEred and DF formulas and their surrounding symbols have been altered, with mathematical operators and subscript markers removed or run together in the later text. [Art. 520, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_520) [Art. 520, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_520)
 
