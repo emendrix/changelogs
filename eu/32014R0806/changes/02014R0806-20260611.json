@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 3 PA 1 ALN 1 PO 24a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -168,6 +169,7 @@
         "changed_within": [
           "AR 4 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -303,6 +305,7 @@
         "changed_within": [
           "AR 5 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -424,6 +427,7 @@
           "AR 7 PA 5 ALN 1",
           "AR 7 PA 5 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -572,6 +576,7 @@
         "changed_within": [
           "AR 8 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -679,6 +684,7 @@
           "AR 10 PA 10 ALN 2",
           "AR 10 PA 10 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -840,6 +846,7 @@
         "changed_within": [
           "AR 10a PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -956,6 +963,7 @@
         "changed_within": [
           "AR 12 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1060,6 +1068,7 @@
           "AR 12g PA 1 ALN 2",
           "AR 12g PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1178,6 +1187,7 @@
           "AR 12k PA 5 ALN 1",
           "AR 12k PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1341,6 +1351,7 @@
           "AR 18 PA 11",
           "AR 18 PA 12"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1473,6 +1484,7 @@
           "AR 19 PA 3 ALN 8",
           "AR 19 PA 10 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1616,12 +1628,14 @@
         },
         "heading": "Write-down or conversion of capital instruments and eligible liabilities",
         "before": "Article 21\nWrite-down or conversion of capital instruments and eligible liabilities\n1. The Board shall exercise the power to write down or convert relevant capital instruments, and eligible liabilities as referred to in paragraph 7a acting under the procedure laid down in Article 18, in relation to the entities and groups referred to in Article 7(2), and to the entities and groups referred to in Article 7(4)(b) and (5), where the conditions for the application of those paragraphs are met, only where it assesses, in its executive session, on receiving a communication pursuant to the second subparagraph or on its own initiative, that one or more of the following conditions are met:\n(a) where the determination has been made that the conditions for resolution specified in Articles 16 and 18 have been met, before any resolution action is taken;\n(b) the entity will no longer be viable unless the relevant capital instruments, and eligible liabilities as referred to in paragraph 7a are written down or converted into equity;\n(c) in the case of relevant capital instruments issued by a subsidiary and where those relevant capital instruments are recognised for the purposes of meeting own funds requirements on an individual basis and on a consolidated basis, unless the write-down or conversion power is exercised in relation to those instruments, the group will no longer be viable;\n(d) in the case of relevant capital instruments issued at the level of the parent undertaking and where those relevant capital instruments are recognised for the purposes of meeting own funds requirements on an individual basis at the level of the parent undertaking or on a consolidated basis, unless the write-down or conversion power is exercised in relation to those instruments, the group will no longer be viable;\n(e) extraordinary public financial support is required by the entity or group, except in any of the circumstances set out in point (d)(iii) of Article 18(4).\nThe assessment of the conditions referred to in points (a), (c) and (d) of the first subparagraph shall be made by the ECB, after consulting the Board. The Board, in its executive session, may also make such assessment.\n2. Regarding the assessment of whether the entity or group is viable, the Board, in its executive session, may make such an assessment only after informing the ECB of its intention and only if the ECB, within three calendar days of receipt of such information, does not make such an assessment. The ECB shall, without delay, provide the Board with any relevant information that the Board requests in order to inform its assessment.\n3. For the purposes of paragraph 1 of this Article, an entity referred to in Article 2 or a group shall be deemed to be no longer viable only if both of the following conditions are met:\n(a) that entity or group is failing or is likely to fail;\n(b) having regard to timing and other relevant circumstances, there is no reasonable prospect that any action, including alternative private sector measures or supervisory action (including early intervention measures), other than the write-down or conversion of relevant capital instruments, and eligible liabilities as referred to in paragraph 7a, independently or in combination with resolution action, would prevent the failure of that entity or group within a reasonable timeframe.\n4. For the purposes of point (a) of paragraph 3 of this Article, that entity shall be deemed to be failing or to be likely to fail where one or more of the circumstances referred to in Article 18(4) occur.\n5. For the purposes of point (a) of paragraph 3, a group shall be deemed to be failing or to be likely to fail where the group infringes, or there are objective elements to support a determination that the group, in the near future, will infringe its consolidated prudential requirements in a way that would justify action by the ECB or the national competent authority, including but not limited to the fact that the group has incurred or is likely to incur losses that will deplete all or a significant amount of its own funds.\n6. A relevant capital instrument issued by a subsidiary shall not be written down to a greater extent or converted on worse terms pursuant to Article 59(3)(c) of Directive 2014/59/EU than equally ranked capital instruments at the level of the parent undertaking which have been written down or converted.\n7. If one or more of the conditions referred to in paragraph 1 are met, the Board, acting under the procedure laid down in Article 18, shall determine whether the powers to write down or convert relevant capital instruments and eligible liabilities are to be exercised independently or in combination with a resolution action in accordance with the procedure under Article 18.\nWhere relevant capital instruments and eligible liabilities have been purchased by the resolution entity indirectly through other entities in the same resolution group, the power to write down or convert those relevant capital instruments and eligible liabilities shall be exercised together with the exercise of the same power at the level of the parent undertaking of the entity concerned or at the level of other parent undertakings that are not resolution entities, so that the losses are effectively passed on to, and the entity concerned is recapitalised by, the resolution entity.\nAfter the exercise of the power to write down or convert relevant capital instruments or eligible liabilities independently of resolution action, the valuation provided for in Article 20(16) shall be carried out, and point (e) of Article 76(1) shall apply.\n7a. The power to write down or convert eligible liabilities independently of resolution action may be exercised only in relation to eligible liabilities that meet the conditions referred to in point (a) of Article 12g(2) of this Regulation, except the condition related to the remaining maturity of liabilities as set out in Article 72c(1) of Regulation (EU) No 575/2013.\nWhen that power is exercised, the write down or conversion shall be done in accordance with the principle referred to in point (g) of Article 15(1).\n7b. Where a resolution action is taken in relation to a resolution entity or, in exceptional circumstances in deviation from the resolution plan, in relation to an entity that is not a resolution entity, the amount that is reduced, written down or converted in accordance with Article 21(10) at the level of such an entity shall count towards the thresholds laid down in point (a) of Article 27(7) that apply to the entity concerned.\n8. Where the Board, acting under the procedure laid down in Article 18 of this Regulation, determines that one or more of the conditions referred to in paragraph 1 of this Article are met, but the conditions for resolution in accordance with Article 18(1) of this Regulation are not met, it shall instruct, without delay, the national resolution authorities to exercise the write-down or conversion powers in accordance with Articles 59 and 60 of Directive 2014/59/EU.\nThe Board shall ensure that before national resolution authorities exercise the power to write down or convert relevant capital instruments, and eligible liabilities as referred to in paragraph 7a, a valuation of the assets and liabilities of an entity referred to in Article 2 or a group is carried out in accordance with Article 20(1) to (15). That valuation shall form the basis of the calculation of the write-down to be applied to the relevant capital instruments, and eligible liabilities as referred to in paragraph 7a in order to absorb losses and the level of conversion to be applied to relevant capital instruments, and eligible liabilities as referred to in paragraph 7a in order to recapitalise the entity referred to in Article 2 or the group.\n9. Where one or more of the conditions referred to in paragraph 1 are met, and the conditions referred to in Article 18(1) are also met, the procedure laid down in Article 18(6), (7) and (8) shall apply.\n10. The Board shall ensure that the national resolution authorities exercise the write-down or conversion powers without delay, in accordance with the priority of claims pursuant to Article 17 and in a way that produces the following results:\n(a) Common Equity Tier 1 items are reduced first in proportion to the losses and to the extent of their capacity;\n(b) the principal amount of Additional Tier 1 instruments is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant capital instruments, whichever is lower;\n(c) the principal amount of Tier 2 instruments is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant capital instruments, whichever is lower;\n(d) the principal amount of eligible liabilities as referred to in paragraph 7a is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant eligible liabilities, whichever is lower.\n11. The national resolution authorities shall implement the instructions of the Board and exercise the write-down or conversion of relevant capital instruments in accordance with Article 29.",
-        "after": "Article 21\nWrite-down or conversion of capital instruments and eligible liabilities\n1. The Board shall exercise the power to write down or convert relevant capital instruments, and eligible liabilities as referred to in paragraph 7a acting under the procedure laid down in Article 18, in relation to the entities and groups referred to in Article 7(2), and to the entities and groups referred to in Article 7(4)(b) and (5), where the conditions for the application of those paragraphs are met, only where it assesses, in its executive session, on receiving a communication pursuant to the second subparagraph or on its own initiative, that one or more of the following conditions are met:\n(a) where the determination has been made that the conditions for resolution specified in Articles 16 and 18 have been met, before any resolution action is taken;\n(b) the entity will no longer be viable unless the relevant capital instruments, and eligible liabilities as referred to in paragraph 7a are written down or converted into equity;\n(c) in the case of relevant capital instruments issued by a subsidiary and where those relevant capital instruments are recognised for the purposes of meeting own funds requirements on an individual basis and on a consolidated basis, unless the write-down or conversion power is exercised in relation to those instruments, the group will no longer be viable;\n(d) in the case of relevant capital instruments issued at the level of the parent undertaking and where those relevant capital instruments are recognised for the purposes of meeting own funds requirements on an individual basis at the level of the parent undertaking or on a consolidated basis, unless the write-down or conversion power is exercised in relation to those instruments, the group will no longer be viable;\n(e) extraordinary public financial support is required by the entity or group, except in any of the circumstances set out in point (d)(iii) of Article 18(4).\nThe assessment of the conditions referred to in the first subparagraph, points (a) to (d), of this paragraph, shall be made by the ECB for entities referred to in Article 7(2), point (a), or by the relevant national competent authority for entities referred to in Article 7(2), point (b), Article 7(4), point (b), and Article 7(5), and by the Board in its executive session, in accordance with the allocation of tasks pursuant to the procedure laid down in Article 18(1) and (2).\n2. Regarding the assessment of whether the entity or group is viable, the Board, in its executive session, may make such an assessment only after informing the ECB of its intention and only if the ECB, within three calendar days of receipt of such information, does not make such an assessment. The ECB shall, without delay, provide the Board with any relevant information that the Board requests in order to inform its assessment.\n3. For the purposes of paragraph 1 of this Article, an entity referred to in Article 2 or a group shall be deemed to be no longer viable only if both of the following conditions are met:\n(a) that entity or group is failing or is likely to fail;\n(b) having regard to timing and other relevant circumstances, there is no reasonable prospect that any action, including alternative private sector measures or supervisory action (including early intervention measures), other than the write-down or conversion of relevant capital instruments, and eligible liabilities as referred to in paragraph 7a, independently or in combination with resolution action, would prevent the failure of that entity or group within a reasonable timeframe.\n4. For the purposes of point (a) of paragraph 3 of this Article, that entity shall be deemed to be failing or to be likely to fail where one or more of the circumstances referred to in Article 18(4) occur.\n5. For the purposes of point (a) of paragraph 3, a group shall be deemed to be failing or to be likely to fail where the group infringes, or there are objective elements to support a determination that the group, in the near future, will infringe its consolidated prudential requirements in a way that would justify action by the ECB or the national competent authority, including but not limited to the fact that the group has incurred or is likely to incur losses that will deplete all or a significant amount of its own funds.\n6. A relevant capital instrument issued by a subsidiary shall not be written down to a greater extent or converted on worse terms pursuant to Article 59(3)(c) of Directive 2014/59/EU than equally ranked capital instruments at the level of the parent undertaking which have been written down or converted.\n7. If one or more of the conditions referred to in paragraph 1 are met, the Board, acting under the procedure laid down in Article 18, shall determine whether the powers to write down or convert relevant capital instruments and eligible liabilities are to be exercised independently or in combination with a resolution action in accordance with the procedure under Article 18.\nWhere relevant capital instruments and eligible liabilities have been purchased by the resolution entity indirectly through other entities in the same resolution group, the power to write down or convert those relevant capital instruments and eligible liabilities shall be exercised together with the exercise of the same power at the level of the parent undertaking of the entity concerned or at the level of other parent undertakings that are not resolution entities, so that the losses are effectively passed on to, and the entity concerned is recapitalised by, the resolution entity.\nAfter the exercise of the power to write down or convert relevant capital instruments or eligible liabilities independently of resolution action, the valuation provided for in Article 20(16) shall be carried out, and point (e) of Article 76(1) shall apply.\n7a. The power to write down or convert eligible liabilities independently of resolution action may be exercised only in relation to eligible liabilities that meet the conditions referred to in point (a) of Article 12g(2) of this Regulation, except the condition related to the remaining maturity of liabilities as set out in Article 72c(1) of Regulation (EU) No 575/2013.\nWhen that power is exercised, the write down or conversion shall be done in accordance with the principle referred to in point (g) of Article 15(1).\n7b. Where a resolution action is taken in relation to a resolution entity or, in exceptional circumstances in deviation from the resolution plan, in relation to an entity that is not a resolution entity, the amount that is reduced, written down or converted in accordance with Article 21(10) at the level of such an entity shall count towards the thresholds laid down in point (a) of Article 27(7) that apply to the entity concerned.\n8. Where the Board, acting under the procedure laid down in Article 18 of this Regulation, determines that one or more of the conditions referred to in paragraph 1 of this Article are met, but the conditions for resolution in accordance with Article 18(1) of this Regulation are not met, it shall instruct, without delay, the national resolution authorities to exercise the write-down or conversion powers in accordance with Articles 59 and 60 of Directive 2014/59/EU.\nThe Board shall ensure that before national resolution authorities exercise the power to write down or convert relevant capital instruments, and eligible liabilities as referred to in paragraph 7a, a valuation of the assets and liabilities of an entity referred to in Article 2 or a group is carried out in accordance with Article 20(1) to (15). That valuation shall form the basis of the calculation of the write-down to be applied to the relevant capital instruments, and eligible liabilities as referred to in paragraph 7a in order to absorb losses and the level of conversion to be applied to relevant capital instruments, and eligible liabilities as referred to in paragraph 7a in order to recapitalise the entity referred to in Article 2 or the group.\n9. Where one or more of the conditions referred to in paragraph 1 of this Article are met in relation to an entity referred to in that paragraph, and the conditions referred to in Article 18(1) are also met in relation to that entity or to an entity belonging to the same group, the procedure laid down in Article 18(6), (7) and (8) shall apply. The Board shall adopt a single resolution scheme covering the entity for which the conditions referred to in Article 18(1) are met as well as any entity referred to in paragraph 1 of this Article.\n10. The Board shall ensure that the national resolution authorities exercise the write-down or conversion powers without delay, in accordance with the priority of claims pursuant to Article 17 and in a way that produces the following results:\n(a) Common Equity Tier 1 items are reduced first in proportion to the losses and to the extent of their capacity;\n(b) the principal amount of Additional Tier 1 instruments is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant capital instruments, whichever is lower;\n(c) the principal amount of Tier 2 instruments is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant capital instruments, whichever is lower;\n(d) the principal amount of eligible liabilities as referred to in paragraph 7a is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant eligible liabilities, whichever is lower.\n11. The national resolution authorities shall implement the instructions of the Board and exercise the write-down or conversion of relevant capital instruments in accordance with Article 29.",
+        "after": "Article 21\nWrite-down or conversion of capital instruments and eligible liabilities\n1. The Board shall exercise the power to write down or convert relevant capital instruments, and eligible liabilities as referred to in paragraph 7a acting under the procedure laid down in Article 18, in relation to the entities and groups referred to in Article 7(2), and to the entities and groups referred to in Article 7(4)(b) and (5), where the conditions for the application of those paragraphs are met, only where it assesses, in its executive session, on receiving a communication pursuant to the second subparagraph or on its own initiative, that one or more of the following conditions are met:\n(a) where the determination has been made that the conditions for resolution specified in Articles 16 and 18 have been met, before any resolution action is taken;\n(b) the entity will no longer be viable unless the relevant capital instruments, and eligible liabilities as referred to in paragraph 7a are written down or converted into equity;\n(c) in the case of relevant capital instruments issued by a subsidiary and where those relevant capital instruments are recognised for the purposes of meeting own funds requirements on an individual basis and on a consolidated basis, unless the write-down or conversion power is exercised in relation to those instruments, the group will no longer be viable;\n(d) in the case of relevant capital instruments issued at the level of the parent undertaking and where those relevant capital instruments are recognised for the purposes of meeting own funds requirements on an individual basis at the level of the parent undertaking or on a consolidated basis, unless the write-down or conversion power is exercised in relation to those instruments, the group will no longer be viable;\n(e) extraordinary public financial support is required by the entity or group, except in any of the circumstances set out in point (d)(iii) of Article 18(4).\nThe assessment of the conditions referred to in the first subparagraph, points (a) to (d), of this paragraph, shall be made by the ECB for entities referred to in Article 7(2), point (a), or by the relevant national competent authority for entities referred to in Article 7(2), point (b), Article 7(4), point (b), and Article 7(5), and by the Board in its executive session, in accordance with the allocation of tasks pursuant to the procedure laid down in Article 18(1) and (2).\n3. For the purposes of paragraph 1 of this Article, an entity referred to in Article 2 or a group shall be deemed to be no longer viable only if both of the following conditions are met:\n(a) that entity or group is failing or is likely to fail;\n(b) having regard to timing and other relevant circumstances, there is no reasonable prospect that any action, including alternative private sector measures or supervisory action (including early intervention measures), other than the write-down or conversion of relevant capital instruments, and eligible liabilities as referred to in paragraph 7a, independently or in combination with resolution action, would prevent the failure of that entity or group within a reasonable timeframe.\n4. For the purposes of point (a) of paragraph 3 of this Article, that entity shall be deemed to be failing or to be likely to fail where one or more of the circumstances referred to in Article 18(4) occur.\n5. For the purposes of point (a) of paragraph 3, a group shall be deemed to be failing or to be likely to fail where the group infringes, or there are objective elements to support a determination that the group, in the near future, will infringe its consolidated prudential requirements in a way that would justify action by the ECB or the national competent authority, including but not limited to the fact that the group has incurred or is likely to incur losses that will deplete all or a significant amount of its own funds.\n6. A relevant capital instrument issued by a subsidiary shall not be written down to a greater extent or converted on worse terms pursuant to Article 59(3)(c) of Directive 2014/59/EU than equally ranked capital instruments at the level of the parent undertaking which have been written down or converted.\n7. If one or more of the conditions referred to in paragraph 1 are met, the Board, acting under the procedure laid down in Article 18, shall determine whether the powers to write down or convert relevant capital instruments and eligible liabilities are to be exercised independently or in combination with a resolution action in accordance with the procedure under Article 18.\nWhere relevant capital instruments and eligible liabilities have been purchased by the resolution entity indirectly through other entities in the same resolution group, the power to write down or convert those relevant capital instruments and eligible liabilities shall be exercised together with the exercise of the same power at the level of the parent undertaking of the entity concerned or at the level of other parent undertakings that are not resolution entities, so that the losses are effectively passed on to, and the entity concerned is recapitalised by, the resolution entity.\nAfter the exercise of the power to write down or convert relevant capital instruments or eligible liabilities independently of resolution action, the valuation provided for in Article 20(16) shall be carried out, and point (e) of Article 76(1) shall apply.\n7a. The power to write down or convert eligible liabilities independently of resolution action may be exercised only in relation to eligible liabilities that meet the conditions referred to in point (a) of Article 12g(2) of this Regulation, except the condition related to the remaining maturity of liabilities as set out in Article 72c(1) of Regulation (EU) No 575/2013.\nWhen that power is exercised, the write down or conversion shall be done in accordance with the principle referred to in point (g) of Article 15(1).\n7b. Where a resolution action is taken in relation to a resolution entity or, in exceptional circumstances in deviation from the resolution plan, in relation to an entity that is not a resolution entity, the amount that is reduced, written down or converted in accordance with Article 21(10) at the level of such an entity shall count towards the thresholds laid down in point (a) of Article 27(7) that apply to the entity concerned.\n8. Where the Board, acting under the procedure laid down in Article 18 of this Regulation, determines that one or more of the conditions referred to in paragraph 1 of this Article are met, but the conditions for resolution in accordance with Article 18(1) of this Regulation are not met, it shall instruct, without delay, the national resolution authorities to exercise the write-down or conversion powers in accordance with Articles 59 and 60 of Directive 2014/59/EU.\nThe Board shall ensure that before national resolution authorities exercise the power to write down or convert relevant capital instruments, and eligible liabilities as referred to in paragraph 7a, a valuation of the assets and liabilities of an entity referred to in Article 2 or a group is carried out in accordance with Article 20(1) to (15). That valuation shall form the basis of the calculation of the write-down to be applied to the relevant capital instruments, and eligible liabilities as referred to in paragraph 7a in order to absorb losses and the level of conversion to be applied to relevant capital instruments, and eligible liabilities as referred to in paragraph 7a in order to recapitalise the entity referred to in Article 2 or the group.\n9. Where one or more of the conditions referred to in paragraph 1 of this Article are met in relation to an entity referred to in that paragraph, and the conditions referred to in Article 18(1) are also met in relation to that entity or to an entity belonging to the same group, the procedure laid down in Article 18(6), (7) and (8) shall apply. The Board shall adopt a single resolution scheme covering the entity for which the conditions referred to in Article 18(1) are met as well as any entity referred to in paragraph 1 of this Article.\n10. The Board shall ensure that the national resolution authorities exercise the write-down or conversion powers without delay, in accordance with the priority of claims pursuant to Article 17 and in a way that produces the following results:\n(a) Common Equity Tier 1 items are reduced first in proportion to the losses and to the extent of their capacity;\n(b) the principal amount of Additional Tier 1 instruments is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant capital instruments, whichever is lower;\n(c) the principal amount of Tier 2 instruments is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant capital instruments, whichever is lower;\n(d) the principal amount of eligible liabilities as referred to in paragraph 7a is written down or converted into Common Equity Tier 1 instruments or both, to the extent required to achieve the resolution objectives set out in Article 14 or to the extent of the capacity of the relevant eligible liabilities, whichever is lower.\n11. The national resolution authorities shall implement the instructions of the Board and exercise the write-down or conversion of relevant capital instruments in accordance with Article 29.",
         "previous_location": null,
         "changed_within": [
           "AR 21 PA 1 ALN 2",
-          "AR 21 PA 9 ALN 1"
+          "AR 21 PA 9 ALN 1",
+          "AR 21 PA 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1664,7 +1678,26 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The provision now assigns the assessment of the conditions in points (a) to (d) of paragraph 1 to the ECB for entities under Article 7(2)(a), to the relevant national competent authority for entities under Article 7(2)(b), Article 7(4)(b) and Article 7(5), and to the Board in its executive session, following the allocation of tasks under Article 18(1) and (2), replacing the prior wording that assigned this assessment to the ECB after consulting the Board for points (a), (c) and (d) only, with the Board also able to make such assessment.",
+          "text": "Paragraph 1's final subparagraph on who assesses the viability conditions has been rewritten: instead of the ECB assessing points (a), (c) and (d) after consulting the Board, with the Board also able to make that assessment, the assessment is now divided between the ECB, the relevant national competent authority and the Board depending on which entity category under Article 7 is involved, and is tied to the allocation of tasks under Article 18(1) and (2).",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0806",
+                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+                },
+                "version": "02014R0806-20260611",
+                "location": "AR 21"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_21",
+              "label": "Art. 21, 02014R0806-20260611"
+            }
+          ]
+        },
+        {
+          "text": "The separate paragraph 2 describing how the Board may itself assess viability after notifying the ECB, including the three-calendar-day waiting mechanism, has been removed entirely.",
           "fallback": false,
           "citations": [
             {
@@ -1696,7 +1729,7 @@
           ]
         },
         {
-          "text": "Paragraph 9 now specifies that the conditions in paragraph 1 and Article 18(1) must be met in relation to an entity referred to in paragraph 1, or in relation to that entity or an entity belonging to the same group, and it adds a new sentence stating that the Board shall adopt a single resolution scheme covering the entity meeting the Article 18(1) conditions together with any entity referred to in paragraph 1.",
+          "text": "Paragraph 9 now specifies that the conditions in paragraph 1 and in Article 18(1) can be met in relation to an entity or to another entity in the same group, and adds a new sentence requiring the Board to adopt a single resolution scheme covering both the entity meeting the Article 18(1) conditions and any entity meeting the paragraph 1 conditions.",
           "fallback": false,
           "citations": [
             {
@@ -1746,6 +1779,7 @@
           "AR 30 PA 6 ALN 1 PTA (b)",
           "AR 30 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1894,6 +1928,7 @@
         "changed_within": [
           "AR 31 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2029,6 +2064,7 @@
         "changed_within": [
           "AR 32 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2095,6 +2131,7 @@
           "AR 34 PA 5 ALN 1",
           "AR 34 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2228,6 +2265,7 @@
         "after": "Article 41a\nReview by the Court of Justice of the European Union\nThe Court of Justice of the European Union shall have unlimited jurisdiction to review decisions of the Board imposing a fine or a periodic penalty payment. It may annul, or reduce or increase the amount of, the fine or periodic penalty payment imposed.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2333,6 +2371,7 @@
           "AR 43 PA 1 ALN 1 PTA (aa)",
           "AR 43 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2437,6 +2476,7 @@
           "AR 45",
           "AR 45 PA 3a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2553,6 +2593,7 @@
         "changed_within": [
           "AR 50 PA 1 ALN 1 PTA (n)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2670,6 +2711,7 @@
           "AR 53 PA 1 ALN 1",
           "AR 53 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2802,6 +2844,7 @@
           "AR 54 PA 2 ALN 1 PTA (f)",
           "AR 54 PA 2a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2938,6 +2981,7 @@
           "AR 55 PA 1 ALN 1",
           "AR 55 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3062,13 +3106,15 @@
         },
         "heading": "Appointment and tasks",
         "before": "Article 56\nAppointment and tasks\n1. The Board shall be chaired by a full-time Chair.\n2. The Chair shall be responsible for:\n(a) preparing the work of the Board, in its plenary and executive sessions, and convening and chairing its meetings;\n(b) all staff matters;\n(c) matters of day-to-day administration;\n(d) the establishment of a draft budget of the Board in accordance with Article 61(1) and the implementation of the budget of the Board, in accordance with Article 63;\n(e) the management of the Board;\n(f) the implementation of the annual work programme of the Board;\n(g) the preparation, each year, of a draft of the annual report referred to in Article 45 with a section on the resolution activities of the Board and a section on financial and administrative matters.\nIn the performance of the tasks referred to in this Article, the Chair shall be assisted by a dedicated staff.\n3. The Chair shall be assisted by a Vice-Chair.\nThe Vice-Chair shall carry out the functions of the Chair in his or her absence or reasonable impediment, in accordance with this Regulation.\n4. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be appointed on the basis of merit, skills, knowledge of banking and financial matters, and of experience relevant to financial supervision, regulation as well as bank resolution. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be chosen on the basis of an open selection procedure, which shall respect the principles of gender balance, experience and qualification. The European Parliament and the Council shall be kept duly informed at every stage of that procedure in a timely manner.\n5. The term of office of the Chair, of the Vice-Chair and of the members referred to in Article 43(1)(b) shall be five years. Subject to paragraph 7 of this Article, that term shall not be renewable.\nThe Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall not hold office at national, Union, or international level.\n6. After hearing the Board, in its plenary session, the Commission shall provide to the European Parliament a shortlist of candidates for the positions of Chair, Vice-Chair and members referred to in Article 43(1)(b) and inform the Council of the shortlist.\nBy way of derogation from the first subparagraph, for the appointment of the first members of the Board following the entry into force of this Regulation, the Commission shall provide the shortlist of candidates without hearing the Board.\nThe Commission shall submit a proposal for the appointment of the Chair, the Vice-Chair and the members referred to in Article 43(1)(b) to the European Parliament for approval. Following the approval of that proposal, the Council shall adopt an implementing decision to appoint the Chair, the Vice-Chair and the members referred to in Article 43(1)(b). The Council shall act by qualified majority.\n7. By way of derogation from paragraph 5, the term of office of the first Chair appointed after the entry into force of this Regulation shall be three years. That term shall be renewable once for a period of five years. The Chair, the Vice-Chair, and the members referred to in Article 43(1)(b) shall remain in office until their successors are appointed.\n8. A Chair whose term of office has been extended shall not participate in another selection procedure for the same post at the end of the overall period.\n9. If the Chair or the Vice-Chair or a member referred to in Article 43(1)(b) no longer fulfil the conditions required for the performance of his or her duties or has been guilty of serious misconduct, the Council may, on a proposal from the Commission which has been approved by the European Parliament, adopt an implementing decision to remove him or her from office. The Council shall act by qualified majority.\nFor those purposes, the European Parliament or the Council may inform the Commission that it considers the conditions for the removal of the Chair, the Vice-Chair or the members referred to in Article 43(1)(b) from office to be fulfilled, to which the Commission shall respond.",
-        "after": "Article 56\nAppointment and tasks\n1. The Board shall be chaired by a full-time Chair.\n2. The Chair shall be responsible for:\n(a) preparing the work of the Board, in its plenary and executive sessions, and convening and chairing its meetings;\n(b) all staff matters;\n(c) matters of day-to-day administration;\n(d) the establishment of a preliminary draft budget and a draft budget of the Board, in accordance with Article 61, and the implementation of the budget of the Board, in accordance with Article 63;\n(e) the management of the Board;\n(f) the implementation of the annual work programme of the Board;\n(g) the preparation, each year, of a draft of the annual report referred to in Article 45 with a section on the resolution activities of the Board and a section on financial and administrative matters.\nIn the performance of the tasks referred to in this Article, the Chair shall be assisted by a dedicated staff.\n3. The Chair shall be assisted by a Vice-Chair.\nThe Vice-Chair shall carry out the functions of the Chair in his or her absence or reasonable impediment, in accordance with this Regulation.\n4. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be appointed on the basis of merit, skills, knowledge of banking and financial matters, and of experience relevant to financial supervision, regulation as well as bank resolution. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be chosen on the basis of an open selection procedure, which shall respect the principles of gender balance, experience and qualification. The European Parliament and the Council shall be kept duly informed at every stage of that procedure in a timely manner.\n5. The term of office of the Chair, of the Vice-Chair and of the members referred to in Article 43(1), point (b), shall be five years. That term shall not be renewable.\nThe Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall not hold office at national, Union, or international level.\n6. After hearing the Board, in its plenary session, the Commission shall provide to the European Parliament a shortlist of candidates for the positions of Chair, Vice-Chair and members referred to in Article 43(1)(b) and inform the Council of the shortlist.\nBy way of derogation from the first subparagraph, for the appointment of the first members of the Board following the entry into force of this Regulation, the Commission shall provide the shortlist of candidates without hearing the Board.\nThe Commission shall submit a proposal for the appointment of the Chair, the Vice-Chair and the members referred to in Article 43(1)(b) to the European Parliament for approval. Following the approval of that proposal, the Council shall adopt an implementing decision to appoint the Chair, the Vice-Chair and the members referred to in Article 43(1)(b). The Council shall act by qualified majority.\n7. The Chair, the Vice-Chair, and the members referred to in Article 43(1), point (b), shall remain in office until their successors are appointed and have taken up their duties in accordance with the Council decision referred to in paragraph 6 of this Article.\n8. A Chair whose term of office has been extended shall not participate in another selection procedure for the same post at the end of the overall period.\n9. If the Chair or the Vice-Chair or a member referred to in Article 43(1)(b) no longer fulfil the conditions required for the performance of his or her duties or has been guilty of serious misconduct, the Council may, on a proposal from the Commission which has been approved by the European Parliament, adopt an implementing decision to remove him or her from office. The Council shall act by qualified majority.\nFor those purposes, the European Parliament or the Council may inform the Commission that it considers the conditions for the removal of the Chair, the Vice-Chair or the members referred to in Article 43(1)(b) from office to be fulfilled, to which the Commission shall respond.",
+        "after": "Article 56\nAppointment and tasks\n1. The Board shall be chaired by a full-time Chair.\n2. The Chair shall be responsible for:\n(a) preparing the work of the Board, in its plenary and executive sessions, and convening and chairing its meetings;\n(b) all staff matters;\n(c) matters of day-to-day administration;\n(d) the establishment of a preliminary draft budget and a draft budget of the Board, in accordance with Article 61, and the implementation of the budget of the Board, in accordance with Article 63;\n(e) the management of the Board;\n(f) the implementation of the annual work programme of the Board;\n(g) the preparation, each year, of a draft of the annual report referred to in Article 45 with a section on the resolution activities of the Board and a section on financial and administrative matters.\nIn the performance of the tasks referred to in this Article, the Chair shall be assisted by a dedicated staff.\n3. The Chair shall be assisted by a Vice-Chair.\nThe Vice-Chair shall carry out the functions of the Chair in his or her absence or reasonable impediment, in accordance with this Regulation.\n4. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be appointed on the basis of merit, skills, knowledge of banking and financial matters, and of experience relevant to financial supervision, regulation as well as bank resolution. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be chosen on the basis of an open selection procedure, which shall respect the principles of gender balance, experience and qualification. The European Parliament and the Council shall be kept duly informed at every stage of that procedure in a timely manner.\n5. The term of office of the Chair, of the Vice-Chair and of the members referred to in Article 43(1), point (b), shall be five years. That term shall not be renewable.\nThe Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall not hold office at national, Union, or international level.\n6. After hearing the Board, in its plenary session, the Commission shall provide to the European Parliament a shortlist of candidates for the positions of Chair, Vice-Chair and members referred to in Article 43(1)(b) and inform the Council of the shortlist.\nBy way of derogation from the first subparagraph, for the appointment of the first members of the Board following the entry into force of this Regulation, the Commission shall provide the shortlist of candidates without hearing the Board.\nThe Commission shall submit a proposal for the appointment of the Chair, the Vice-Chair and the members referred to in Article 43(1)(b) to the European Parliament for approval. Following the approval of that proposal, the Council shall adopt an implementing decision to appoint the Chair, the Vice-Chair and the members referred to in Article 43(1)(b). The Council shall act by qualified majority.\n7. The Chair, the Vice-Chair, and the members referred to in Article 43(1), point (b), shall remain in office until their successors are appointed and have taken up their duties in accordance with the Council decision referred to in paragraph 6 of this Article.\n9. If the Chair or the Vice-Chair or a member referred to in Article 43(1)(b) no longer fulfil the conditions required for the performance of his or her duties or has been guilty of serious misconduct, the Council may, on a proposal from the Commission which has been approved by the European Parliament, adopt an implementing decision to remove him or her from office. The Council shall act by qualified majority.\nFor those purposes, the European Parliament or the Council may inform the Commission that it considers the conditions for the removal of the Chair, the Vice-Chair or the members referred to in Article 43(1)(b) from office to be fulfilled, to which the Commission shall respond.",
         "previous_location": null,
         "changed_within": [
           "AR 56 PA 2 ALN 1 PTA (d)",
           "AR 56 PA 5 ALN 1",
-          "AR 56 PA 7 ALN 1"
+          "AR 56 PA 7 ALN 1",
+          "AR 56 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3111,26 +3157,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Point (d) now refers to the establishment of a preliminary draft budget and a draft budget of the Board, citing Article 61 generally rather than only Article 61(1).",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32014R0806",
-                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
-                },
-                "version": "02014R0806-20260611",
-                "location": "AR 56"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56",
-              "label": "Art. 56, 02014R0806-20260611"
-            }
-          ]
-        },
-        {
-          "text": "Paragraph 5 drops the earlier qualifier making the five-year non-renewable term subject to paragraph 7, while otherwise keeping the same rule on term length and non-renewability.",
+          "text": "Point (d) of Article 56(2) now refers to the establishment of a preliminary draft budget and a draft budget of the Board under Article 61, rather than only a draft budget under Article 61(1).",
           "fallback": false,
           "citations": [
             {
@@ -3162,7 +3189,39 @@
           ]
         },
         {
-          "text": "Paragraph 7 no longer sets a three-year first-Chair term renewable once for five years, and instead states that the Chair, Vice-Chair and members referred to in Article 43(1), point (b), remain in office until successors are appointed and have taken up duties under the Council decision in paragraph 6.",
+          "text": "Article 56(5) drops the earlier qualification that the five-year term is non-renewable subject to paragraph 7, now stating simply that the term is not renewable, and paragraph 7 no longer sets a three-year first-Chair term renewable once for five years but instead provides that the Chair, Vice-Chair and members remain in office until successors are appointed and have taken up duties under the Council decision referred to in paragraph 6.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0806",
+                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+                },
+                "version": "02014R0806-20251110",
+                "location": "AR 56"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_56",
+              "label": "Art. 56, 02014R0806-20251110"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0806",
+                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+                },
+                "version": "02014R0806-20260611",
+                "location": "AR 56"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56",
+              "label": "Art. 56, 02014R0806-20260611"
+            }
+          ]
+        },
+        {
+          "text": "The provision that previously appeared as paragraph 8, barring a Chair whose term was extended from participating in another selection procedure for the same post, has been removed, with the text proceeding directly from paragraph 7 to paragraph 9.",
           "fallback": false,
           "citations": [
             {
@@ -3221,6 +3280,7 @@
           "AR 61 PA 2 ALN 1",
           "AR 61 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3369,6 +3429,7 @@
         "changed_within": [
           "AR 62 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3485,6 +3546,7 @@
         "changed_within": [
           "AR 74 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3599,6 +3661,7 @@
         "after": "Article 79b\nReporting on liquidity in resolution\nBy 31 December 2026, the Commission shall submit a report to the European Parliament and to the Council on the issue of liquidity in resolution.\nThe report referred to in the first subparagraph shall take stock of the existing arrangements for the provision of liquidity in resolution, including both private and public mechanisms, and examine the most efficient ways to address temporary liquidity shortfalls, taking into account any relevant developments at international level. That report shall present policy options.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3703,6 +3766,7 @@
         "changed_within": [
           "AR 85 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3801,6 +3865,7 @@
           "AR 88 PA 6 ALN 1",
           "AR 88 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -6105,6 +6170,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 13273,
+        "output_tokens": 921,
+        "requests": 2,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -6171,7 +6250,7 @@
     {
       "location": "AR 21",
       "occurrence": 0,
-      "digest": "sha256:d5b7bd638bbb7d400cc9dd15d93cf15e3612e99908b3916388aafc800fc7ae61"
+      "digest": "sha256:71dc784feaaa4414c39a7279adfd7921bad2d65e42f2c54e8ab3e08a55a2d4cd"
     },
     {
       "location": "AR 30",
@@ -6231,7 +6310,7 @@
     {
       "location": "AR 56",
       "occurrence": 0,
-      "digest": "sha256:b38c3f289768603ed8c27d683c182cd0fb5ad562eeaf39b64a3074e01658afa9"
+      "digest": "sha256:006e7323b1bc3651e065e916ef0147ebfabafd043ffeb9f66466cc91d65c1ee9"
     },
     {
       "location": "AR 61",

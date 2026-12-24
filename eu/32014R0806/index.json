@@ -12,10 +12,10 @@
       "in_force": [
         "2026-06-11"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32014R0806/changes/02014R0806-20260611.json",
-      "sha256": "53d89a6ef0ff11aab2a3c0c1f8175d36486436ca9edc5c3fd0718c0de870950e",
+      "sha256": "eb1c2fcdad976895a315504d20c6deec9784858621ef83ce7a28ec6694fd865a",
       "diff_only": false,
       "counts": {
         "touched": 31,
@@ -30,6 +30,10 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
@@ -1103,7 +1107,8 @@
         ],
         "changed_within": [
           "AR 21 PA 1 ALN 2",
-          "AR 21 PA 9 ALN 1"
+          "AR 21 PA 9 ALN 1",
+          "AR 21 PA 2"
         ],
         "occurrence": 1
       },
@@ -1763,7 +1768,8 @@
         "changed_within": [
           "AR 56 PA 2 ALN 1 PTA (d)",
           "AR 56 PA 5 ALN 1",
-          "AR 56 PA 7 ALN 1"
+          "AR 56 PA 7 ALN 1",
+          "AR 56 PA 8"
         ],
         "occurrence": 1
       }

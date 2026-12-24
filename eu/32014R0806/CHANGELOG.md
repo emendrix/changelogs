@@ -405,11 +405,13 @@ Paragraph 10 changes the procedure by allowing the application to the Council to
 
 **MODIFIED · Art. 21 — Write-down or conversion of capital instruments and eligible liabilities** · applies from: unchanged
 
-*within* `AR 21 PA 1 ALN 2`, `AR 21 PA 9 ALN 1` · *amended by* `32026R0808`
+*within* `AR 21 PA 1 ALN 2`, `AR 21 PA 9 ALN 1`, `AR 21 PA 2` · *amended by* `32026R0808`
 
-The provision now assigns the assessment of the conditions in points (a) to (d) of paragraph 1 to the ECB for entities under Article 7(2)(a), to the relevant national competent authority for entities under Article 7(2)(b), Article 7(4)(b) and Article 7(5), and to the Board in its executive session, following the allocation of tasks under Article 18(1) and (2), replacing the prior wording that assigned this assessment to the ECB after consulting the Board for points (a), (c) and (d) only, with the Board also able to make such assessment. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_21)
+Paragraph 1's final subparagraph on who assesses the viability conditions has been rewritten: instead of the ECB assessing points (a), (c) and (d) after consulting the Board, with the Board also able to make that assessment, the assessment is now divided between the ECB, the relevant national competent authority and the Board depending on which entity category under Article 7 is involved, and is tied to the allocation of tasks under Article 18(1) and (2). [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_21)
 
-Paragraph 9 now specifies that the conditions in paragraph 1 and Article 18(1) must be met in relation to an entity referred to in paragraph 1, or in relation to that entity or an entity belonging to the same group, and it adds a new sentence stating that the Board shall adopt a single resolution scheme covering the entity meeting the Article 18(1) conditions together with any entity referred to in paragraph 1. [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_21)
+The separate paragraph 2 describing how the Board may itself assess viability after notifying the ECB, including the three-calendar-day waiting mechanism, has been removed entirely. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_21)
+
+Paragraph 9 now specifies that the conditions in paragraph 1 and in Article 18(1) can be met in relation to an entity or to another entity in the same group, and adds a new sentence requiring the Board to adopt a single resolution scheme covering both the entity meeting the Article 18(1) conditions and any entity meeting the paragraph 1 conditions. [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_21)
 
 *before* (`02014R0806-20251110`)
 
@@ -429,7 +431,7 @@ Paragraph 9 now specifies that the conditions in paragraph 1 and Article 18(1) m
 > (a) where the determination has been made that the conditions for resolution specified in Articles 16 and 18 have been met, before any resolution action is taken;
 > (b) the entity will no longer be viable unless the relevant capital instruments, and eligible liabilities as referred to in paragraph 7a are written down or converted into equity;
 > (c) in the case of relevant capital instruments issued by a subsidiary and where those relevant capital instruments are recognised for the purposes of meeting own funds requirements on an individual basis and on a consolidated basis, unless the write-down or conversion power is exercised in relation to those instruments, the group will no longer be viable;
-> (d) in the case of relevant capital instruments issued at the level of the parent undertaking and where those […truncated by emendrix: 8578 characters omitted…]
+> (d) in the case of relevant capital instruments issued at the level of the parent undertaking and where those […truncated by emendrix: 8146 characters omitted…]
 
 **MODIFIED · Art. 30 — Obligation to cooperate and information exchange** · applies from: unchanged
 
@@ -768,13 +770,13 @@ Paragraph 1 also changes the wording describing a group established in only one 
 
 **MODIFIED · Art. 56 — Appointment and tasks** · applies from: unchanged
 
-*within* `AR 56 PA 2 ALN 1 PTA (d)`, `AR 56 PA 5 ALN 1`, `AR 56 PA 7 ALN 1` · *amended by* `32026R0808`
+*within* `AR 56 PA 2 ALN 1 PTA (d)`, `AR 56 PA 5 ALN 1`, `AR 56 PA 7 ALN 1`, `AR 56 PA 8` · *amended by* `32026R0808`
 
-Point (d) now refers to the establishment of a preliminary draft budget and a draft budget of the Board, citing Article 61 generally rather than only Article 61(1). [Art. 56, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56)
+Point (d) of Article 56(2) now refers to the establishment of a preliminary draft budget and a draft budget of the Board under Article 61, rather than only a draft budget under Article 61(1). [Art. 56, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_56) [Art. 56, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56)
 
-Paragraph 5 drops the earlier qualifier making the five-year non-renewable term subject to paragraph 7, while otherwise keeping the same rule on term length and non-renewability. [Art. 56, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_56) [Art. 56, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56)
+Article 56(5) drops the earlier qualification that the five-year term is non-renewable subject to paragraph 7, now stating simply that the term is not renewable, and paragraph 7 no longer sets a three-year first-Chair term renewable once for five years but instead provides that the Chair, Vice-Chair and members remain in office until successors are appointed and have taken up duties under the Council decision referred to in paragraph 6. [Art. 56, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_56) [Art. 56, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56)
 
-Paragraph 7 no longer sets a three-year first-Chair term renewable once for five years, and instead states that the Chair, Vice-Chair and members referred to in Article 43(1), point (b), remain in office until successors are appointed and have taken up duties under the Council decision in paragraph 6. [Art. 56, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_56) [Art. 56, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56)
+The provision that previously appeared as paragraph 8, barring a Chair whose term was extended from participating in another selection procedure for the same post, has been removed, with the text proceeding directly from paragraph 7 to paragraph 9. [Art. 56, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20251110#art_56) [Art. 56, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_56)
 
 *before* (`02014R0806-20251110`)
 
@@ -810,7 +812,7 @@ Paragraph 7 no longer sets a three-year first-Chair term renewable once for five
 > In the performance of the tasks referred to in this Article, the Chair shall be assisted by a dedicated staff.
 > 3. The Chair shall be assisted by a Vice-Chair.
 > The Vice-Chair shall carry out the functions of the Chair in his or her absence or reasonable impediment, in accordance with this Regulation.
-> 4. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be appointed on the basis of merit, skills, knowledge of banking and financial matters, and of experience relevant to financial supervision, regulation as well as bank resolution. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be chosen on the basis of an open selection procedu […truncated by emendrix: 2522 characters omitted…]
+> 4. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be appointed on the basis of merit, skills, knowledge of banking and financial matters, and of experience relevant to financial supervision, regulation as well as bank resolution. The Chair, the Vice-Chair and the members referred to in Article 43(1)(b) shall be chosen on the basis of an open selection procedu […truncated by emendrix: 2367 characters omitted…]
 
 **MODIFIED · Art. 61 — Establishment of the budget** · applies from: unchanged
 
