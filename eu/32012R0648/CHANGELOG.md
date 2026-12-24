@@ -5360,7 +5360,7 @@ Point (j), which previously ended the list with the Agency for the Cooperation o
 ### `32012R0648` → `02012R0648-20140101`
 
 - **Act** `eu:32012R0648` · **In force** 2013-11-08, 2014-01-01 · **Detected** 2026-08-13
-- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 4 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 90 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32012R0648` · `v2` = `02012R0648-20140101`
@@ -5453,7 +5453,7 @@ Point (b) of Article 11(15), which specified the level of capital required for c
 
 **INSERTED · Art. 50a — Calculation of K CCP** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32013R0575`
 
 This provision is entirely new, adding Article 50a which sets out how a CCP must calculate the hypothetical capital figure KCCP, including the formula and its components, for purposes of Article 308 of Regulation (EU) No 575/2013. [Art. 50a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20140101#art_50a)
 
@@ -5489,7 +5489,7 @@ It also specifies that the calculation must be performed at least quarterly or m
 
 **INSERTED · Art. 50b — General rules for the calculation of K CCP** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32013R0575`
 
 Article 50b is entirely new text, setting out general rules a CCP follows to calculate the values used in the KCCP calculation under Article 50a(2), covering how exposures to clearing members and other CCPs are valued, how collateral and initial margin are treated, how the mark-to-market potential future exposure formula and its NGR component are applied, what happens if NGR cannot be calculated, and how options, swaptions and multiple default funds are handled. [Art. 50b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20140101#art_50b)
 
@@ -5513,7 +5513,7 @@ Article 50b is entirely new text, setting out general rules a CCP follows to cal
 
 **INSERTED · Art. 50c — Reporting of information** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32013R0575`
 
 This is a new Article 50c that sets out reporting obligations for a CCP toward clearing members that are institutions and their competent authorities, listing specific items such as hypothetical capital, pre-funded contributions, the amount of pre-funded resources required to be used before other clearing members' default fund contributions, the total number of clearing members, and the concentration factor. [Art. 50c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20140101#art_50c)
 
@@ -5549,7 +5549,7 @@ It also specifies a minimum quarterly notification frequency, with more frequent
 
 **INSERTED · Art. 50d — Calculation of specific items to be reported by the CCP** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32013R0575`
 
 Article 50d is entirely new text, setting out rules for calculating specific items a CCP must report under Article 50c, covering how a CCP treats financial resources used in parallel to or after depletion of clearing members' pre-funded contributions, and how it must calculate a concentration factor using potential future credit exposure figures for its clearing members. [Art. 50d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20140101#art_50d)
 
