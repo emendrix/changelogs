@@ -653,7 +653,7 @@ Point 7d requires that where an EU fertilising product contains a component mate
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — Product Function Categories (PFCs) of EU fertilising products** · applies from: unchanged
 
 *within* `AN I`, `AN I PTA (e)` · *amended by* `32023R0409`
 
@@ -749,15 +749,15 @@ The remaining visible text of Annex I, including the other PFC definitions and l
 > 1. This Part sets out the requirements related to the PFCs to which EU fertilising products belong by virtue of their claimed function.
 > 2. The requirements l […truncated by emendrix: 41394 characters omitted…]
 
-**MODIFIED · Annex II — ANNEX II** · applies from: unchanged
+**MODIFIED · Annex II — Component Material Categories (CMCs)** · applies from: unchanged
 
 *within* `AN II PTA (g)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-Both the before and after texts of Annex II are cut off before the point where CMC 12, point 6 concludes, so the visible portions of CMC 1 through the start of CMC 12 appear identical in structure and wording. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_II)
+Both the BEFORE and AFTER texts provided are truncated at nearly the same point, cutting off within CMC 12 before any visible difference in Annex II(g) appears. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_II)
 
-Because the passage identified as containing the difference, Annex II(g), falls within the truncated portion of both supplied texts, no textual difference in that sub-provision can be observed from what was provided. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_II)
+No textual distinction can be identified between the two versions within the portions shown, including the designation and requirements text for CMC 1 through the early part of CMC 12. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_II)
 
 *before* (`02019R1009-20221003`)
 
@@ -787,7 +787,7 @@ Because the passage identified as containing the difference, Annex II(g), falls 
 > This Part defines the component materials of which EU fertilising products shall solely consist.
 > CMC 1: VIRGIN MATERIAL SUBSTANCES AND MIXTURES
 > 1. An EU fertilising product may contain substances and mixtures, except
-> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 67008 characters omitted…]
+> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 66450 characters omitted…]
 
 *after* (`02019R1009-20230316`)
 
@@ -817,17 +817,17 @@ Because the passage identified as containing the difference, Annex II(g), falls 
 > This Part defines the component materials of which EU fertilising products shall solely consist.
 > CMC 1: VIRGIN MATERIAL SUBSTANCES AND MIXTURES
 > 1. An EU fertilising product may contain substances and mixtures, except
-> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 67009 characters omitted…]
+> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 66451 characters omitted…]
 
-**MODIFIED · Annex IV — ANNEX IV** · applies from: unchanged
+**MODIFIED · Annex IV — Conformity assessment procedures** · applies from: unchanged
 
 *within* `AN IV`, `AN IV SCT 3 PTA (ba)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-A new point (ba) was inserted into section 3.1 of Part I, adding micro-organisms as specified in CMC 7 in Part II of Annex II to the list of component materials for which Module B followed by Module C may be used. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_IV)
+A new point (ba) has been added to section 3.1 of Part I, listing micro-organisms as specified in CMC 7 in Part II of Annex II as a component material for which Module B followed by Module C may be used. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_IV)
 
-This point did not appear in the earlier version of that list, which moved directly from plants, plant parts or plant extracts (point (b)) to polymers other than nutrient polymers (point (c)). [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV)
+The remainder of the visible text in both versions is otherwise identical, and both texts are shown truncated before any further differences could be observed. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_IV)
 
 *before* (`02019R1009-20221003`)
 
@@ -841,12 +841,12 @@ This point did not appear in the earlier version of that list, which moved direc
 > (a) virgin material substances or mixtures as specified in CMC 1 in Part II of Annex II, except a nitrification, a denitrification or a urease inhibiting compound,
 > (b) fresh crop digestates as specified in CMC 4 in Part II of Annex II,
 > (c) food industry by-products as specified in CMC 6 in Part II of Annex II,
-> (d) micro-organisms as specified in CMC 7 in Part II of Annex II,
 > (e) nutrient polymers as specified in CMC 8 in Part II of Annex II,
 > (f) by-products within the meaning of Directive 2008/98/EC as specified in CMC 11 in Part II of Annex II.
 > 1.2. Module A may also be used for a fertilising product blend as specified in PFC 7.
 > 1.3. By derogation from points 1.1 and 1.2, Module A must not be used for:
-> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fer […truncated by emendrix: 69707 characters omitted…]
+> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fertilising product belonging to PFC 1(C)(I)(a)(i-ii)(A),
+> (b) an inhi […truncated by emendrix: 69641 characters omitted…]
 
 *after* (`02019R1009-20230316`)
 
@@ -860,12 +860,12 @@ This point did not appear in the earlier version of that list, which moved direc
 > (a) virgin material substances or mixtures as specified in CMC 1 in Part II of Annex II, except a nitrification, a denitrification or a urease inhibiting compound,
 > (b) fresh crop digestates as specified in CMC 4 in Part II of Annex II,
 > (c) food industry by-products as specified in CMC 6 in Part II of Annex II,
-> (d) micro-organisms as specified in CMC 7 in Part II of Annex II,
 > (e) nutrient polymers as specified in CMC 8 in Part II of Annex II,
 > (f) by-products within the meaning of Directive 2008/98/EC as specified in CMC 11 in Part II of Annex II.
 > 1.2. Module A may also be used for a fertilising product blend as specified in PFC 7.
 > 1.3. By derogation from points 1.1 and 1.2, Module A must not be used for:
-> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fer […truncated by emendrix: 69775 characters omitted…]
+> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fertilising product belonging to PFC 1(C)(I)(a)(i-ii)(A),
+> (b) an inhi […truncated by emendrix: 69709 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1009-20230316 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1009-20221003 -->
