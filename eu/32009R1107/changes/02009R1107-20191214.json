@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -283,7 +283,8 @@
           "AR 78"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -295,8 +296,19 @@
         "note": "4 annotations in (2019-07-15, 2019-12-14]",
         "claims": [
           {
+            "location": "AR 68 PA 2",
+            "change_type": "DELETED",
+            "in_force": "2019-12-14",
+            "source": "32017R0625 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R0625",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 68 PA 3",
-            "change_type": "INSERTED",
+            "change_type": "DELETED",
             "in_force": "2019-12-14",
             "source": "32017R0625 A",
             "amending_act": {
@@ -307,7 +319,7 @@
           },
           {
             "location": "AR 78 PA 1 PO (n)",
-            "change_type": "INSERTED",
+            "change_type": "DELETED",
             "in_force": "2019-12-14",
             "source": "32017R0625 A",
             "amending_act": {
@@ -326,19 +338,9 @@
               "key": "32017R0625",
               "display_name": null
             }
-          },
-          {
-            "location": "AR 68 PA 2",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-14",
-            "source": "32017R0625 A",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R0625",
-              "display_name": null
-            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -382,7 +384,8 @@
               "display_name": "Regulation (EU) 2017/625 of the European Parliament and of the Council of 15 March 2017 on official controls and other official activities performed to ensure the application of food and feed law, rules on animal health and welfare, plant health and plant protection products, amending Regulations (EC) No 999/2001, (EC) No 396/2005, (EC) No 1069/2009, (EC) No 1107/2009, (EU) No 1151/2012, (EU) No 652/2014, (EU) 2016/429 and (EU) 2016/2031 of the European Parliament and of the Council, Council Regulations (EC) No 1/2005 and (EC) No 1099/2009 and Council Directives 98/58/EC, 1999/74/EC, 2007/43/EC, 2008/119/EC and 2008/120/EC, and repealing Regulations (EC) No 854/2004 and (EC) No 882/2004 of the European Parliament and of the Council, Council Directives 89/608/EEC, 89/662/EEC, 90/425/EEC, 91/496/EEC, 96/23/EC, 96/93/EC and 97/78/EC and Council Decision 92/438/EEC (Official Controls Regulation) (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -395,7 +398,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -406,7 +410,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -417,12 +422,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -484,6 +491,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 0,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
