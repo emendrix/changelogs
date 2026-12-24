@@ -739,22 +739,19 @@ Table entries: 30 added, 1 amended, 0 removed: Reference number 1024, Reference 
 
 *within* `AN III` · *dates* +2023-08-15 +2026-07-31 +2028-07-31 · *amended by* `32023R1545`
 
-Table entries: 45 added, 17 amended, 0 removed: Reference number 45, Reference number 46, Reference number 70, Reference number 73, Reference number 86, Reference number 88, Reference number 109, Reference number 114, Reference number 122, Reference number 124 and 52 more
+Table entries: 45 added, 17 amended, 10 removed: Reference number 45, Reference number 46, Reference number 70, Reference number 73, Reference number 86, Reference number 88, Reference number 109, Reference number 114, Reference number 122, Reference number 124 and 62 more
 
-The AFTER text adds several new introductory footnote-style entries not present in the BEFORE text, including statements allowing cosmetic products containing certain substances that do not comply with restrictions to still be placed on the Union market until 31 July 2026 and made available until 31 July 2028, one of which is conditioned on compliance with restrictions applicable on 15 August 2023. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
+Several new footnote-style entries have been added to the introductory list of general notes, including transitional statements allowing non-complying products to remain on the Union market until 31 July 2026 and to be made available until 31 July 2028, cross-references to Annex II entries for Verbena essential oils and Laurus nobilis oil, and a note tying a monoterpene substance to the peroxide value restriction in entry 130. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
 
-The AFTER text also adds new cross-reference notes pointing to Annex II entries for Verbena essential oils and Oil from the seeds of Laurus nobilis L., and a note tying a substance's peroxide value to the restriction in entry 130, none of which appear in the BEFORE text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
+Within entry 45 (Benzyl alcohol), the prior split into a lettered subsection structure distinguishing solvent use from fragrance/aromatic use has been replaced by a single unlettered set of conditions combining the non-preservative use statement with the ingredient-labelling threshold language. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
 
-The remainder of the visible text, including the numbered substance table, is identical between the two versions shown. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
+Entry 46 (6-Methylcoumarin) now carries an added labelling condition requiring the substance to be indicated in the ingredient list when its concentration exceeds stated thresholds in leave-on and rinse-off products, a condition not present before, and the common ingredient name is rendered with a space as 6-Methyl Coumarin. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
 
 *before* (`02009R1223-20221217`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -764,17 +761,16 @@ The remainder of the visible text, including the numbered substance table, is id
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 168824 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 165547 characters omitted…]
 
 *after* (`02009R1223-20230816`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -784,8 +780,10 @@ The remainder of the visible text, including the numbered substance table, is id
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 191801 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 186939 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20230816 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20221217 -->
