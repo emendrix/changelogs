@@ -16,7 +16,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 - **Act** `eu:32017R1129` · **In force** 2027-01-30 · **Detected** 2026-11-19
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 62 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 59 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02017R1129-20260605` · `v2` = `02017R1129-20270130`
 
@@ -26,9 +26,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AR 1 PA 5 ALN 1 PTA (c)` · *dates* +2024-11-27 · *amended by* `32025L0001`
 
-Point (c) of Article 1(5) now also covers securities resulting from the conversion or exchange of own funds or eligible liabilities through the exercise of a power referred to in Article 39(2) or Article 42(1) or (2) of Directive (EU) 2025/1, in addition to the previously referenced powers under Directive 2014/59/EU. [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20270130#art_1)
+Point (c) of Article 1(5) now also covers securities resulting from the conversion or exchange of own funds or eligible liabilities arising from the exercise of a power under Article 39(2) or Article 42(1) or (2) of Directive (EU) 2025/1, in addition to the previously referenced powers under Directive 2014/59/EU. [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20270130#art_1)
 
-The earlier version referred only to powers under Article 53(2), 59(2) or 63(1) or (2) of Directive 2014/59/EU, without any mention of Directive (EU) 2025/1. [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_1)
+The earlier version of this point referred only to powers under Article 53(2), 59(2) or Article 63(1) or (2) of Directive 2014/59/EU, without any mention of Directive (EU) 2025/1. [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_1)
 
 *before* (`02017R1129-20260605`)
 
@@ -42,7 +42,7 @@ The earlier version referred only to powers under Article 53(2), 59(2) or 63(1) 
 > (d) securities unconditionally and irrevocably guaranteed by a Member State or by one of a Member State’s regional or local authorities;
 > (e) securities issued by associations with legal status or non-profit-making bodies, recognised by a Member State, for the purposes of obtaining the funding necessary to achieve their non-profit-making objectives;
 > (f) non-fungible shares of capital whose main purpose is to provide the holder with a right to occupy an apartment, or other form of immovable property or a part thereof and where the shares cannot be sold on without that right being given up.
-> 3. Without prejudice to the second subparagraph of this paragraph and to Article 4, this Regulation shall not app […truncated by emendrix: 19408 characters omitted…]
+> 4. The obligation to publish a prospectus set out in Article 3(1) shall not apply to any of the following types o […truncated by emendrix: 15502 characters omitted…]
 
 *after* (`02017R1129-20270130`)
 
@@ -56,7 +56,7 @@ The earlier version referred only to powers under Article 53(2), 59(2) or 63(1) 
 > (d) securities unconditionally and irrevocably guaranteed by a Member State or by one of a Member State’s regional or local authorities;
 > (e) securities issued by associations with legal status or non-profit-making bodies, recognised by a Member State, for the purposes of obtaining the funding necessary to achieve their non-profit-making objectives;
 > (f) non-fungible shares of capital whose main purpose is to provide the holder with a right to occupy an apartment, or other form of immovable property or a part thereof and where the shares cannot be sold on without that right being given up.
-> 3. Without prejudice to the second subparagraph of this paragraph and to Article 4, this Regulation shall not app […truncated by emendrix: 20006 characters omitted…]
+> 4. The obligation to publish a prospectus set out in Article 3(1) shall not apply to any of the following types o […truncated by emendrix: 16100 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02017R1129-20270130 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02017R1129-20260605 -->
