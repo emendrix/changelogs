@@ -1761,10 +1761,11 @@
         },
         "heading": "Accreditation of verifiers",
         "before": "Article 18\nAccreditation of verifiers\n1. Any person accredited in accordance with Implementing Regulation (EU) 2018/2067 for a relevant group of activities shall be an accredited verifier for the purpose of this Regulation. The Commission is empowered to adopt implementing acts to identify relevant groups of activities by providing an alignment of the qualifications of an accredited verifier that are necessary to perform verifications for the purpose of this Regulation with the relevant group of activities listed in Annex I to Implementing Regulation (EU) 2018/2067 and indicated in the accreditation certificate. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 29(2) of this Regulation.\n2. A national accreditation body may, on request, accredit a person to be a verifier for the purpose of this Regulation where it considers, on the basis of the documentation submitted to it, that such person has the capacity to apply the verification principles referred to in Annex VI when performing the tasks of verification of the embedded emissions pursuant to Articles 8 and 10.\n3. The Commission is empowered to adopt delegated acts in accordance with Article 28 in order to supplement this Regulation by specifying the conditions for granting of accreditation referred to in paragraph 2 of this Article, for the control and oversight of accredited verifiers, for the withdrawal of accreditation and for mutual recognition and peer evaluation of accreditation bodies.",
-        "after": "Article 18\nAccreditation of verifiers\n1. Any person accredited in accordance with Implementing Regulation (EU) 2018/2067 for a relevant group of activities shall be an accredited verifier for the purpose of this Regulation. The Commission is empowered to adopt implementing acts to identify relevant groups of activities by providing an alignment of the qualifications of an accredited verifier that are necessary to perform verifications for the purpose of this Regulation with the relevant group of activities listed in Annex I to Implementing Regulation (EU) 2018/2067 and indicated in the accreditation certificate. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 29(2) of this Regulation.\n2. A national accreditation body may, on request, accredit a legal person to be a verifier for the purpose of this Regulation where it considers, on the basis of the documentation submitted to it, that such person has the capacity to apply the verification principles referred to in Annex VI when performing the tasks of verification of the embedded emissions pursuant to Articles 8 and 10. Where the legal person is accredited in accordance with Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take such accreditation into account for the assessment of the qualifications of an accredited verifier that are necessary to perform the verification for the purpose of this Regulation.\n3. The Commission is empowered to adopt delegated acts in accordance with Article 28 in order to supplement this Regulation by specifying the conditions for granting of accreditation referred to in paragraph 2 of this Article, for the control and oversight of accredited verifiers, for the withdrawal of accreditation and for mutual recognition and peer evaluation of accreditation bodies.",
+        "after": "Article 18\nAccreditation of verifiers\n2. A national accreditation body may, on request, accredit a legal person to be a verifier for the purpose of this Regulation where it considers, on the basis of the documentation submitted to it, that such person has the capacity to apply the verification principles referred to in Annex VI when performing the tasks of verification of the embedded emissions pursuant to Articles 8 and 10. Where the legal person is accredited in accordance with Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take such accreditation into account for the assessment of the qualifications of an accredited verifier that are necessary to perform the verification for the purpose of this Regulation.\n3. The Commission is empowered to adopt delegated acts in accordance with Article 28 in order to supplement this Regulation by specifying the conditions for granting of accreditation referred to in paragraph 2 of this Article, for the control and oversight of accredited verifiers, for the withdrawal of accreditation and for mutual recognition and peer evaluation of accreditation bodies.",
         "previous_location": null,
         "changed_within": [
-          "AR 18 PA 2 ALN 1"
+          "AR 18 PA 2 ALN 1",
+          "AR 18 PA 1"
         ],
         "table_entries": null,
         "amending_acts": [
@@ -1809,7 +1810,39 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 2 now specifies that the national accreditation body may accredit a \"legal person\" to be a verifier, where the earlier text referred simply to a \"person\".",
+          "text": "Paragraph 1, which had made any person accredited under Implementing Regulation (EU) 2018/2067 for a relevant group of activities an accredited verifier and empowered the Commission to adopt implementing acts aligning qualifications with that Regulation's Annex I groups, has been removed.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R0956",
+                  "display_name": "Regulation (EU) 2023/956 of the European Parliament and of the Council of 10 May 2023 establishing a carbon border adjustment mechanism (Text with EEA relevance)"
+                },
+                "version": "32023R0956",
+                "location": "AR 18"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_18",
+              "label": "Art. 18, 32023R0956"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32023R0956",
+                  "display_name": "Regulation (EU) 2023/956 of the European Parliament and of the Council of 10 May 2023 establishing a carbon border adjustment mechanism (Text with EEA relevance)"
+                },
+                "version": "02023R0956-20251020",
+                "location": "AR 18"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18",
+              "label": "Art. 18, 02023R0956-20251020"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 2 now refers to accrediting a legal person rather than a person, and it adds that where that legal person is accredited under Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take that accreditation into account when assessing the qualifications needed to perform verification under this Regulation.",
           "fallback": false,
           "citations": [
             {
@@ -1824,7 +1857,13 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18",
               "label": "Art. 18, 02023R0956-20251020"
-            },
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 3 remains unchanged in wording between the two versions.",
+          "fallback": false,
+          "citations": [
             {
               "ref": {
                 "act": {
@@ -1837,13 +1876,7 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_18",
               "label": "Art. 18, 32023R0956"
-            }
-          ]
-        },
-        {
-          "text": "A new sentence has been added to paragraph 2 stating that where the legal person is accredited under Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take that accreditation into account when assessing the qualifications needed to perform verification under this Regulation.",
-          "fallback": false,
-          "citations": [
+            },
             {
               "ref": {
                 "act": {
@@ -6109,7 +6142,22 @@
     "notes_dropped": 0,
     "coordinates_unsupported": 0
   },
-  "repairs": [],
+  "repairs": [
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 3232,
+        "output_tokens": 381,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
+    }
+  ],
   "evidence": [
     {
       "location": "AR 2",
@@ -6179,7 +6227,7 @@
     {
       "location": "AR 18",
       "occurrence": 0,
-      "digest": "sha256:7a67f517c63f3d6a15c00bcffc03fcfd2a6f3d9935201f59efd09b7c82791d57"
+      "digest": "sha256:42d4827da33b6b05c0f48a1c6246204d0881131dcfb0a3f50752a9d9f1d90fa6"
     },
     {
       "location": "AR 19",

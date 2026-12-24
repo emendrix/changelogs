@@ -423,11 +423,13 @@ A new paragraph 7a is added allowing an importer or indirect customs representat
 
 **MODIFIED · Art. 18 — Accreditation of verifiers** · applies from: unchanged
 
-*within* `AR 18 PA 2 ALN 1` · *amended by* `32025R2083`
+*within* `AR 18 PA 2 ALN 1`, `AR 18 PA 1` · *amended by* `32025R2083`
 
-Paragraph 2 now specifies that the national accreditation body may accredit a "legal person" to be a verifier, where the earlier text referred simply to a "person". [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18) [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_18)
+Paragraph 1, which had made any person accredited under Implementing Regulation (EU) 2018/2067 for a relevant group of activities an accredited verifier and empowered the Commission to adopt implementing acts aligning qualifications with that Regulation's Annex I groups, has been removed. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18)
 
-A new sentence has been added to paragraph 2 stating that where the legal person is accredited under Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take that accreditation into account when assessing the qualifications needed to perform verification under this Regulation. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18)
+Paragraph 2 now refers to accrediting a legal person rather than a person, and it adds that where that legal person is accredited under Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take that accreditation into account when assessing the qualifications needed to perform verification under this Regulation. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18)
+
+Paragraph 3 remains unchanged in wording between the two versions. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#art_18)
 
 *before* (`32023R0956`)
 
@@ -441,8 +443,8 @@ A new sentence has been added to paragraph 2 stating that where the legal person
 
 > Article 18
 > Accreditation of verifiers
-> 1. Any person accredited in accordance with Implementing Regulation (EU) 2018/2067 for a relevant group of activities shall be an accredited verifier for the purpose of this Regulation. The Commission is empowered to adopt implementing acts to identify relevant groups of activities by providing an alignment of the qualifications of an accredited verifier that are necessary to perform verifications for the purpose of this Regulation with the relevant group of activities listed in Annex I to Implementing Regulation (EU) 2018/2067 and indicated in the accreditation certificate. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 29(2) of this Regulation.
-> 2. A national accreditation body may, on request, accredit a legal person to be a verifier for the purpose of this Regulation where it considers, on the basis of the documentation submitted to it, that such person has the capacity to apply the verification principles referred to in Annex VI when performing the tasks of verification of the embedded emissions pursuant to Articles 8 and 10. Where the legal person is accredited in accordance with Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take such accreditation into account for the assessment of the qualifications of an accredited verifier that are necessary to perform the verification for the purpose of this Regulation […truncated by emendrix: 391 characters omitted…]
+> 2. A national accreditation body may, on request, accredit a legal person to be a verifier for the purpose of this Regulation where it considers, on the basis of the documentation submitted to it, that such person has the capacity to apply the verification principles referred to in Annex VI when performing the tasks of verification of the embedded emissions pursuant to Articles 8 and 10. Where the legal person is accredited in accordance with Implementing Regulation (EU) 2018/2067 for a relevant group of activities, the national accreditation body shall take such accreditation into account for the assessment of the qualifications of an accredited verifier that are necessary to perform the verification for the purpose of this Regulation.
+> 3. The Commission is empowered to adopt delegated acts in accordance with Article 28 in order to supplement this Regulation by specifying the conditions for granting of accreditation referred to in paragraph 2 of this Article, for the control and oversight of accredited verifiers, for the withdrawal of accreditation and for mutual recognition and peer evaluation of accreditation bodies.
 
 **MODIFIED · Art. 19 — Review of CBAM declarations** · applies from: unchanged
 
