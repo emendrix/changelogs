@@ -96,7 +96,7 @@ This addition does not appear in the earlier version of Article 40, which ends p
 
 - **Act** `eu:32010R1094` · **In force** 2025-11-10 · **Detected** 2026-09-04
 - **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 2 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 87 unchanged
+- **Diff** 2 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 85 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1094-20250701` · `v2` = `02010R1094-20251110`
 
@@ -135,11 +135,11 @@ Paragraphs 2 and 3 of the article remain textually unchanged between the two ver
 
 *within* `AR 29 PA 1 ALN 1 PTA (d)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (i)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (ii)`, `AR 29 PA 1 ALN 1 PTA (d) PTI (iii)` · *amended by* `32025R2088`
 
-Point (d) of Article 29(1) now adds that proposed amendments to technical standards, guidelines and recommendations may include amendments addressing three specified matters. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20251110#art_29)
+Point (d) of Article 29(1) now adds that amendments proposed to regulatory and implementing technical standards, guidelines and recommendations may include amendments aimed at removing redundant or obsolete reporting and disclosure requirements while minimising costs and preserving data usability and quality. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20251110#art_29)
 
-These added matters, listed as new points (i) to (iii), cover removing redundant or obsolete reporting and disclosure requirements while minimising costs and preserving data usability and quality, ensuring proportionate and consistent reporting and disclosure requirements, and addressing regulatory gaps related to reporting and disclosure requirements. [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20251110#art_29)
+The amended point (d) also specifies that such amendments may ensure proportionate and consistent reporting and disclosure requirements and may address regulatory gaps related to reporting and disclosure requirements, as set out in new sub-points (ii) and (iii). [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20251110#art_29)
 
-The earlier version of point (d) contained no such list and ended after referring to proposing amendments where appropriate. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20250701#art_29)
+The earlier text of point (d) contained no such sub-points and referred only generally to proposing amendments where appropriate. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20250701#art_29)
 
 *before* (`02010R1094-20250701`)
 
@@ -151,8 +151,8 @@ The earlier version of point (d) contained no such list and ended after referrin
 > (ab) establishing coordination groups in accordance with Article 45b to promote supervisory convergence and identify best practices;
 > (b) promoting an effective bilateral and multilateral exchange of information between competent authorities, pertaining to all relevant issues, including cyber security and cyber-attacks, with full respect for the applicable confidentiality and data protection provisions provided for in the relevant Union legislative acts;
 > (c) contributing to developing high quality and uniform supervisory standards, including reporting standards, and international accounting standards in accordance with Article 1(3);
-> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate; and
-> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, different forms of cooperatives and mutual […truncated by emendrix: 1524 characters omitted…]
+> (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
+> (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, different forms of cooperatives and mutuals, f […truncated by emendrix: 1520 characters omitted…]
 
 *after* (`02010R1094-20251110`)
 
@@ -263,9 +263,7 @@ The same new article also directs the ESAs, through the Joint Committee and with
 
 *within* `AR 54 PA 2 ALN 1` · *amended by* `32025R2088`
 
-The list of matters on which the Joint Committee cooperates now includes a new item covering reporting and disclosure requirements and the collection of information from financial institutions, added after the existing reference to advice by the Committee established under Article 1(7). [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20251110#art_54)
-
-The remainder of Article 54, including paragraphs 1, 2a, 3 and 4, is unchanged between the two versions. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20250701#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20251110#art_54)
+A new bullet point was added to the list of matters on which the Joint Committee cooperates, covering reporting and disclosure requirements and the collection of information from financial institutions. [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20251110#art_54)
 
 *before* (`02010R1094-20250701`)
 
@@ -281,8 +279,8 @@ The remainder of Article 54, including paragraphs 1, 2a, 3 and 4, is unchanged b
 > information and best practice exchange with the ESRB and the other ESAs,
 > retail financial services and consumer and investor protection issues,
 > advice by the Committee established in accordance with Article 1(7).
-> 2a. The Joint Committee may assist the Commission in assessing the conditions and the technical specifications and procedures for ensuring secure and efficient inter-connection of the centralised automated mechanisms pursuant to the report referred in Article 32a(5) of Directive (EU) 2015/849 as well as in the effective interconnection of the national registers under that Directive.
-> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resource […truncated by emendrix: 219 characters omitted…]
+> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resources to administrative, infrastructure and operational expenses.
+> 4. In the event that a financial institution reaches across different sectors, the Joint Committee shall resolve disagreements in accordance with Article 56.
 
 *after* (`02010R1094-20251110`)
 
@@ -299,8 +297,8 @@ The remainder of Article 54, including paragraphs 1, 2a, 3 and 4, is unchanged b
 > retail financial services and consumer and investor protection issues,
 > advice by the Committee established in accordance with Article 1(7),
 > reporting and disclosure requirements and the collection of information from financial institutions.
-> 2a. The Joint Committee may assist the Commission in assessing the conditions and the technical specifications and procedures for ensuring secure and efficient inter-connection of the centralised automated mechanisms pursuant to the report referred in Article 32a(5) of Directive (EU) 2015/849 as well as in the effective interconnection of the national registers under that Directive.
-> 3. The Joint Committee shall have a dedicated staff provided by […truncated by emendrix: 320 characters omitted…]
+> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resources to administrative, infrastructure and operational expenses.
+> 4. In the event that a financial institution reaches across different sectors, the Joint Committee shall resolve disagreements in accordance with Article 56.
 
 **MODIFIED · Art. 70 — Obligation of professional secrecy** · applies from: unchanged
 
