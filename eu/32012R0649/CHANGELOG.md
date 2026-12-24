@@ -940,17 +940,17 @@ Part 2 is restructured into a numbered list of four entries, adding an EC number
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — LIST OF CHEMICALS** · applies from: unchanged
 
 *within* `AN I` · *amended by* `32018R0172`
 
-Table entries: 21 added, 1 amended, 0 removed: "3-decen-2-one", "5-tert-butyl-2,4,6-trinitro-m-xylene", "Benzyl butyl phthalate", "Carbendazim", "Cybutryne", "Diarsenic pentaoxide", "Diisobutyl phthalate", "Methamidophos", "Tepraloxydim", "Triclosan" and 12 more
+Table entries: 21 added, 1 amended, 3 removed: "3-decen-2-one", "5-tert-butyl-2,4,6-trinitro-m-xylene", "Benzyl butyl phthalate", "Carbendazim", "Cybutryne", "Diarsenic pentaoxide", "Diisobutyl phthalate", "Methamidophos", "Methamidophos (Soluble liquid formulations of the substance that exceed 600 g active ingredient/l)", "Tepraloxydim" and 15 more
 
-Part 1 of the Annex gains new chemical entries not present before, including 3-decen-2-one, 5-tert-butyl-2,4,6-trinitro-m-xylene, benzyl butyl phthalate, diarsenic pentaoxide, diisobutyl phthalate, cybutryne, tepraloxydim, triclosan, triflumuron, and tris (2-chloroethyl) phosphate, each with its CAS, Einecs and CN code data. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I)
+Part 1 of the list gains new chemical entries including 3-decen-2-one, 5-tert-butyl-2,4,6-trinitro-m-xylene, benzyl butyl phthalate, diarsenic pentaoxide, diisobutyl phthalate, cybutryne, carbendazim, tepraloxydim, triclosan, triflumuron and tris (2-chloroethyl) phosphate, with the methamidophos entry's CN code and its separate soluble-liquid-formulation sub-entry removed and consolidated. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I)
 
-Part 2 of the Annex likewise adds the corresponding new entries for 3-decen-2-one, 5-tert-butyl-2,4,6-trinitro-m-xylene, benzyl butyl phthalate, diarsenic pentaoxide, diisobutyl phthalate, cybutryne, tepraloxydim, triclosan, and tris (2-chloroethyl) phosphate. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I)
+Part 2 is updated to add corresponding new entries for 3-decen-2-one, 5-tert-butyl-2,4,6-trinitro-m-xylene, benzyl butyl phthalate, diarsenic pentaoxide, diisobutyl phthalate, cybutryne, tepraloxydim and tris (2-chloroethyl) phosphate, while the separate methamidophos line is removed and the note about soluble liquid methamidophos formulations is deleted. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I)
 
-In Part 3, the entry for Methamidophos changes its CN code from 29305000 to ex29308000 in Part 1 and gains a new separate Part 3 line for Methamidophos with HS codes ex2930.80 and ex3808.59 under the Pesticide category. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I)
+Part 3 replaces the prior methamidophos entry, which referenced soluble liquid formulations exceeding 600 g active ingredient per litre with specific CN codes and a severely hazardous pesticide formulation category, with a simplified methamidophos entry listing only the CAS number, new HS codes and the category Pesticide, whereas the earlier text of Annex I did not contain these additions or this restructuring. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20160201#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I)
 
 *before* (`02012R0649-20160201`)
 
@@ -966,7 +966,7 @@ In Part 3, the entry for Methamidophos changes its CN code from 29305000 to ex29
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
 > This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 25596 characters omitted…]
+> Except motor fuels subject to […truncated by emendrix: 25503 characters omitted…]
 
 *after* (`02012R0649-20180401`)
 
@@ -981,10 +981,9 @@ In Part 3, the entry for Methamidophos changes its CN code from 29305000 to ex29
 > Sub-category: p(1) — pesticide in the group of plant protection products, p(2) — other pesticide including biocides. i(1) — industrial chemical for professional use and i(2) — industrial chemical for public use.
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
-> This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 26803 characters omitted…]
+> Except motor fuels subject to Directive 98/70/EC of the European Parliament and of the Council of 13 October 1998 relating to the quality of petrol and diesel fuels […truncated by emendrix: 26028 characters omitted…]
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unchanged
+**MODIFIED · Annex V — Chemicals and articles subject to export ban** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32018R0172`
 
