@@ -5706,11 +5706,11 @@ Table entries: 40 added, 29 amended (5 only in spacing, dash forms or accents), 
 
 *within* `AN I SCT 2 SCT 2.1 SCT 2.1.2`, `AN I SCT 2 SCT 2.1 SCT 2.1.4`
 
-In section 2.1.2.3, the citation to the source of the test series was changed from referring to 'Part I of the UN Recommendations on the Transport of Dangerous Goods, Manual of Tests and Criteria' to the shorter form 'Part I of the UN RTDG, Manual of Tests and Criteria'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_I)
+In section 2.1.2.3, the reference to 'Part I of the UN Recommendations on the Transport of Dangerous Goods, Manual of Tests and Criteria' was shortened to 'Part I of the UN RTDG, Manual of Tests and Criteria'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_I)
 
-In section 2.1.4.1, the same reference was likewise shortened from the full 'Part I of the UN Recommendations on the Transport of Dangerous Goods, Manual of Tests and Criteria' wording to 'Part I of the UN RTDG, Manual of Tests and Criteria'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_I)
+A similar shortening occurs in section 2.1.4.1, where the earlier full name of the UN Recommendations document is replaced with the abbreviated 'UN RTDG, Manual of Tests and Criteria' form. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_I)
 
-Both changes appear to be wording simplifications with no other textual differences visible in the shown portions of these sub-provisions, and the text provided is truncated beyond section 2.2.2.1 of the after version. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_I)
+The visible portion of the after text is truncated partway into section 2.2.2.1, so any further differences in that part cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_I)
 
 *before* (`02008R1272-20160101`)
 
@@ -5731,7 +5731,7 @@ Both changes appear to be wording simplifications with no other textual differen
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305653 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305557 characters omitted…]
 
 *after* (`02008R1272-20160401`)
 
@@ -5752,15 +5752,17 @@ Both changes appear to be wording simplifications with no other textual differen
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305559 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305463 characters omitted…]
 
 **MODIFIED · Annex III — LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS** · applies from: unchanged
 
 *within* `AN III SCT 1`
 
-In the H223 entry for aerosols under Table 1.1, the Croatian (HR) translation line, previously missing, now appears with the text 'Zapaljivi aerosol.' [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III)
+Within the Croatian-language entry for hazard statement H223 (flammable aerosols, category 2), the HR translation line was added where it was previously missing. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III)
 
-Both the before and after texts are cut off before the end of the section, so any further differences beyond this point cannot be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160101#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III)
+The rest of the visible text in Annex III section 1, including all other language entries across the hazard statement tables, is identical between the two versions. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160101#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III)
+
+Both texts are truncated before their end, so any further differences beyond the shown portion cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III)
 
 *before* (`02008R1272-20160101`)
 
@@ -5775,9 +5777,7 @@ Both the before and after texts are cut off before the end of the section, so an
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -5791,7 +5791,12 @@ Both the before and after texts are cut off before the end of the section, so an
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 169341 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 166712 characters omitted…]
 
 *after* (`02008R1272-20160401`)
 
@@ -5806,9 +5811,7 @@ Both the before and after texts are cut off before the end of the section, so an
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -5822,7 +5825,12 @@ Both the before and after texts are cut off before the end of the section, so an
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 169363 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 166734 characters omitted…]
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
