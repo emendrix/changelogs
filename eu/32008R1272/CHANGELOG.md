@@ -4921,13 +4921,13 @@ Point (f) of Article 23 now describes the exclusion using the phrase "not classi
 
 **MODIFIED · Annex I — CLASSIFICATION AND LABELLING REQUIREMENTS FOR HAZARDOUS SUBSTANCES AND MIXTURES** · applies from: unchanged
 
-*within* `AN I SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.4`, `AN I SCT 1 SCT 1.3 SCT 1.3.6`, `AN I SCT 2 SCT 2.1 SCT 2.1.3`, `AN I SCT 2 SCT 2.1 SCT 2.1.3 PTA (a)`, `AN I SCT 2 SCT 2.1 SCT 2.1.3 PTA (b)`, `AN I SCT 2 SCT 2.1 SCT 2.1.3 PTA (c)`, `AN I SCT 2 SCT 2.1 SCT 2.1.4`, `AN I SCT 2 SCT 2.2 SCT 2.2.3`, `AN I SCT 2 SCT 2.3 SCT 2.3.2`, `AN I SCT 2 SCT 2.3 SCT 2.3.3`, `AN I SCT 2 SCT 2.5 SCT 2.5.3`, `AN I SCT 2 SCT 2.8 SCT 2.8.3`, `AN I SCT 2 SCT 2.8 SCT 2.8.4`, `AN I SCT 2 SCT 2.9 SCT 2.9.3`, `AN I SCT 2 SCT 2.10 SCT 2.10.3`, `AN I SCT 2 SCT 2.11 SCT 2.11.3`, `AN I SCT 2 SCT 2.12 SCT 2.12.3`, `AN I SCT 2 SCT 2.13 SCT 2.13.3`, `AN I SCT 2 SCT 2.14 SCT 2.14.2`, `AN I SCT 2 SCT 2.14 SCT 2.14.3`, `AN I SCT 2 SCT 2.15 SCT 2.15.3`, `AN I SCT 2 SCT 2.15 SCT 2.15.4`, `AN I SCT 3 SCT 3.1 SCT 3.1.2`, `AN I SCT 3 SCT 3.1 SCT 3.1.2 SCT 3.1.2.3`, `AN I SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.6 SCT 3.1.3.6.1 PTA (a)`, `AN I SCT 3 SCT 3.2 SCT 3.2.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.1 SCT 3.2.1.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.1 SCT 3.2.1.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 PTA (a)`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 PTA (b)`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.6`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.7`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.8`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.1 SCT 3.2.3.1.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.1 SCT 3.2.3.1.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.2 SCT 3.2.3.2.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.4.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.4.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.4.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.5`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.6`, `AN I SCT 3 SCT 3.2 SCT 3.2.4`, `AN I SCT 3 SCT 3.2 SCT 3.2.4 SCT 3.2.4.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.1 SCT 3.3.1.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.1 SCT 3.3.1.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 PTA (a)`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 PTA (b)`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.6`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.7`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.1 SCT 3.3.3.1.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.1 SCT 3.3.3.1.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.2 SCT 3.3.3.2.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.3`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.4.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.4.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.4.3`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.5`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.6`, `AN I SCT 3 SCT 3.3 SCT 3.3.4`, `AN I SCT 3 SCT 3.3 SCT 3.3.4 SCT 3.3.4.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.1 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.1 PTA (j)`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.2 SCT 4.1.1.2.0`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.3 SCT 4.1.1.3.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.3`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.4`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.6`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.3 SCT 4.1.3.3.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.3 SCT 4.1.3.3.3 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.3 SCT 4.1.3.3.4 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.2 PTA (a)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.2 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.5 SCT 4.1.3.5.5.3 SCT 4.1.3.5.5.3.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.5 SCT 4.1.3.5.5.4 SCT 4.1.3.5.5.4.5`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.6 SCT 4.1.3.6.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.4 SCT 4.1.4.1`
+*within* `AN I SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.4`, `AN I SCT 1 SCT 1.3 SCT 1.3.6`, `AN I SCT 2 SCT 2.1 SCT 2.1.3`, `AN I SCT 2 SCT 2.1 SCT 2.1.3 PTA (a)`, `AN I SCT 2 SCT 2.1 SCT 2.1.3 PTA (b)`, `AN I SCT 2 SCT 2.1 SCT 2.1.3 PTA (c)`, `AN I SCT 2 SCT 2.1 SCT 2.1.4`, `AN I SCT 2 SCT 2.2 SCT 2.2.3`, `AN I SCT 2 SCT 2.3 SCT 2.3.2`, `AN I SCT 2 SCT 2.3 SCT 2.3.3`, `AN I SCT 2 SCT 2.5 SCT 2.5.3`, `AN I SCT 2 SCT 2.8 SCT 2.8.3`, `AN I SCT 2 SCT 2.8 SCT 2.8.4`, `AN I SCT 2 SCT 2.9 SCT 2.9.3`, `AN I SCT 2 SCT 2.10 SCT 2.10.3`, `AN I SCT 2 SCT 2.11 SCT 2.11.3`, `AN I SCT 2 SCT 2.12 SCT 2.12.3`, `AN I SCT 2 SCT 2.13 SCT 2.13.3`, `AN I SCT 2 SCT 2.14 SCT 2.14.2`, `AN I SCT 2 SCT 2.14 SCT 2.14.3`, `AN I SCT 2 SCT 2.15 SCT 2.15.3`, `AN I SCT 2 SCT 2.15 SCT 2.15.4`, `AN I SCT 3 SCT 3.1 SCT 3.1.2`, `AN I SCT 3 SCT 3.1 SCT 3.1.2 SCT 3.1.2.3`, `AN I SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.6 SCT 3.1.3.6.1 PTA (a)`, `AN I SCT 3 SCT 3.2 SCT 3.2.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.1 SCT 3.2.1.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.1 SCT 3.2.1.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 PTA (a)`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 PTA (b)`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.6`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.7`, `AN I SCT 3 SCT 3.2 SCT 3.2.2 SCT 3.2.2.8`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.1 SCT 3.2.3.1.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.1 SCT 3.2.3.1.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.2 SCT 3.2.3.2.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.4.1`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.4.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.4.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.5`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3 SCT 3.2.3.3.6`, `AN I SCT 3 SCT 3.2 SCT 3.2.4`, `AN I SCT 3 SCT 3.2 SCT 3.2.4 SCT 3.2.4.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.1 SCT 3.3.1.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.1 SCT 3.3.1.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 PTA (a)`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 PTA (b)`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.6`, `AN I SCT 3 SCT 3.3 SCT 3.3.2 SCT 3.3.2.7`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.1 SCT 3.3.3.1.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.1 SCT 3.3.3.1.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.2 SCT 3.3.3.2.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.3`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.4.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.4.2`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.4.3`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.5`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3 SCT 3.3.3.3.6`, `AN I SCT 3 SCT 3.3 SCT 3.3.4`, `AN I SCT 3 SCT 3.3 SCT 3.3.4 SCT 3.3.4.1`, `AN I SCT 3 SCT 3.5 SCT 3.5.2 SCT 3.5.2.3`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.1 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.1 PTA (j)`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.2 SCT 4.1.1.2.0`, `AN I SCT 4 SCT 4.1 SCT 4.1.1 SCT 4.1.1.3 SCT 4.1.1.3.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.3`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.4`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.6`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.3 SCT 4.1.3.3.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.3 SCT 4.1.3.3.3 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.3 SCT 4.1.3.3.4 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.2 PTA (a)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.2 PTA (b)`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.5 SCT 4.1.3.5.5.3 SCT 4.1.3.5.5.3.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.5 SCT 4.1.3.5.5.4 SCT 4.1.3.5.5.4.5`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.6 SCT 4.1.3.6.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.4 SCT 4.1.4.1`
 
-Section 1.1.3.4's heading and text now refer to interpolation within one hazard category rather than one toxicity category. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_I)
+In section 1.1.3.4 the heading and text change from referring to 'toxicity category' to the broader term 'hazard category'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_I)
 
-Section 1.3.6's heading and text now describe substances or mixtures classified as corrosive to metals but not classified as skin corrosion or as serious eye damage (Category 1), replacing the earlier reference to not being corrosive to skin and/or eyes, and the phrase describing the finished packaged state was reworded from 'as packaged' to 'and packaged'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_I)
+In section 1.3.6 the exemption from the GHS05 pictogram is reworded from applying to substances or mixtures 'not corrosive to skin and/or eyes' to applying to those 'not classified as skin corrosion or as serious eye damage (Category 1)', and the condition on packaging is changed from 'in the finished state as packaged for consumer use' to 'in the finished state and packaged for consumer use'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_I)
 
-Table 2.1.2 and the surrounding text in section 2.1.3 were restructured: the precautionary statement entries for Prevention and Response were changed, adding P234 and consolidating the Response entries into combined P370+P372+P380+P373 style codes with an alternate P370+P380+P375 entry for Division 1.5, the note about unpackaged or repacked explosives was moved after the table and labelled NOTE 1, a new NOTE 2 was added addressing substances and mixtures with a positive Test Series 2 result exempted from explosive classification, and Figure 2.1.3's flowchart layout was reworked, while the remaining differences across the many other listed sub-sections were not shown before the text was truncated. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_I)
+Section 2.1.3's Table 2.1.2 precautionary statement entries are revised with different P-code listings and combined P-code strings for the Response column, the former 'NOTE to Table 2.1.2' is replaced by a 'NOTE 1' with similar content plus a new 'NOTE 2' concerning substances and mixtures with a positive Test Series 2 result, and Figure 2.1.3's flowchart text and layout are substantially rewritten, including a changed internal cross-reference from '2.1.12 (b)' to '2.1.1.1 (b)'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_I)
 
 *before* (`02008R1272-20170601`)
 
@@ -4948,7 +4948,7 @@ Table 2.1.2 and the surrounding text in section 2.1.3 were restructured: the pre
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305559 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305463 characters omitted…]
 
 *after* (`02008R1272-20180301`)
 
@@ -4969,15 +4969,15 @@ Table 2.1.2 and the surrounding text in section 2.1.3 were restructured: the pre
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 311950 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 311837 characters omitted…]
 
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
 *within* `AN II SCT 2 SCT 2.8`
 
-Section 2.8 now adds a sentence stating that where a mixture is labelled in accordance with Section 2.4 or 2.5, the EUH208 statement may be omitted from the label for the substance concerned. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_II)
+Section 2.8 now adds a new sentence stating that where a mixture is labelled in accordance with Section 2.4 or 2.5, the EUH208 statement may be omitted from the label for the substance concerned. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_II)
 
-The earlier version of section 2.8 contained no such allowance to omit EUH208 in those circumstances. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_II)
+The earlier version of Section 2.8 contained no such allowance to omit the EUH208 statement. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_II)
 
 *before* (`02008R1272-20170601`)
 
@@ -4994,12 +4994,10 @@ The earlier version of section 2.8 contained no such allowance to omit EUH208 in
 > 1.1. Physical properties
 > 1.1.1. EUH001 — Explosive when dry
 > For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.3. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.4. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 14803 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due t […truncated by emendrix: 14653 characters omitted…]
 
 *after* (`02008R1272-20180301`)
 
@@ -5016,12 +5014,10 @@ The earlier version of section 2.8 contained no such allowance to omit EUH208 in
 > 1.1. Physical properties
 > 1.1.1. EUH001 — Explosive when dry
 > For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.3. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.4. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 14950 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due t […truncated by emendrix: 14800 characters omitted…]
 
 **MODIFIED · Annex III — LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS** · applies from: unchanged
 
@@ -5093,11 +5089,11 @@ The earlier version of section 2.8 contained no such allowance to omit EUH208 in
 
 *within* `AN IV`, `AN IV SCT 1`, `AN IV SCT 2`
 
-The introductory notes gain a new sentence explaining that where column 5 states a precautionary statement may be omitted because another statement is given on the label, that information may be used when selecting statements under Articles 22 and 28, and the wording describing the backslash/diagonal mark symbol is rephrased from 'a backslash or diagonal mark' to 'a forward slash or diagonal mark'. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_IV)
+The introductory notes gain an additional paragraph stating that where column 5 indicates a statement may be omitted because another precautionary statement appears on the label, this information may be used when selecting statements under Articles 22 and 28, and the description of the diagonal mark is reworded from 'backslash or diagonal mark' to 'forward slash or diagonal mark'. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_IV)
 
-Within Part 1's tables of precautionary statements, numerous individual entries such as P202, P220, P222, P223, P230 to P243, P250, P280, P282, P283, P302, P312, P321, P334, P353, P370 to P381, P401, P403, P406, P407, P411 to P413, P420 and related combined codes have revised wording, revised hazard class/category listings, or revised conditions-for-use text compared with the earlier version. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_IV)
+Within Table 6.2 and the following tables, numerous entries for individual precautionary statement codes (including P202, P220, P222, P223, P230 to P243, P250, P261, P280 to P284, P302, P312, P321, P334, P353, P372 to P378, P380, P381, P401, P403, P406, P411 to P413, P420 and P501/P502, among others) have altered wording, altered hazard class/category entries, or altered conditions-for-use text compared with the earlier version. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_IV)
 
-New combined codes such as P336 + P315, P302 + P335 + P334, P370 + P372 + P380 + P373 and P370 + P380 + P375 + [P378] appear among the response statements that were not present before. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_IV)
+Some combined statement rows present in the earlier table, such as certain P231+P232, P303+P361+P353 and P335+P334 groupings, are restructured with different code combinations and conditions, and new combined entries such as P336+P315 and P370+P372+P380+P373 appear that were not present before, while the remainder of the Annex, including the language tables in Part 2, continues beyond the point where the supplied text is truncated. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_IV)
 
 *before* (`02008R1272-20170601`)
 
@@ -5117,7 +5113,7 @@ New combined codes such as P336 + P315, P302 + P335 + P334, P370 + P372 + P380 +
 > P103 Read label before use. as appropriate Consumer products
 > Table 6.2
 > Precautionary statements — Prevention
-> Code Prevention […truncated by emendrix: 233753 characters omitted…]
+> Code Prevention […truncated by emendrix: 214134 characters omitted…]
 
 *after* (`02008R1272-20180301`)
 
@@ -5133,7 +5129,7 @@ New combined codes such as P336 + P315, P302 + P335 + P334, P370 + P372 + P380 +
 > Precautionary statements — General
 > Code General precautionary statements Hazard class Hazard category Conditions for use
 > (1) (2) (3) (4) (5)
-> P101 If medical advice is needed, have product co […truncated by emendrix: 261431 characters omitted…]
+> P101 If medical advice is needed, have product co […truncated by emendrix: 221134 characters omitted…]
 
 **MODIFIED · Annex V — HAZARD PICTOGRAMS** · applies from: unchanged
 
@@ -5257,13 +5253,13 @@ In section 2.2, the description under GHS05 for skin corrosion was changed from 
 
 *within* `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.1 SCT 1.1.2.1.1`, `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.1`, `AN VI SCT 3`
 
-Table entries: 26 added, 22 amended, 1 removed: Index No 005-020-00-3, Index No 006-035-00-8, Index No 014-046-00-4, Index No 014-047-00-X, Index No 029-002-00-X, Index No 029-015-00-0, Index No 029-016-00-6, Index No 029-017-00-1, Index No 029-018-00-7, Index No 029-019-01-X and 39 more
+Table entries: 26 added, 22 amended, 2 removed: Index No 005-020-00-3, Index No 006-035-00-8, Index No 014-046-00-4, Index No 014-047-00-X, Index No 029-002-00-X, Index No 029-015-00-0, Index No 029-016-00-6, Index No 029-017-00-1, Index No 029-018-00-7, Index No 029-019-01-X and 40 more
 
-The table of hazard class and category codes now includes an additional entry, Skin Corr. 1, listed alongside the existing Skin Corr. 1A, 1B and 1C codes under skin corrosion/irritation. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI)
+In the Table 1.1 list of hazard class and category codes, a new code "Skin Corr. 1" has been added before "Skin Corr. 1A" under Skin corrosion/irritation. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI)
 
-Note U has been expanded to list four specific codes for gases under pressure (Press. Gas (Comp.), Press. Gas (Liq.), Press. Gas (Ref. Liq.), Press. Gas (Diss.)) and to state that aerosols are not to be classified as gases under pressure, with a cross-reference to Annex I, Part 2, Section 2.3.2.1, Note 2. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI)
+Note U has been expanded to list four specific codes for the compressed, liquefied, refrigerated liquefied and dissolved gas groupings, and to add a statement that aerosols are not to be classified as gases under pressure, with a cross-reference to Annex I. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI)
 
-Because both texts were truncated within Part 3's classification table before reaching a comparable point, any further differences in that table beyond what is shown cannot be described. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI)
+Part 3 of Table 3.1 gains a new entry, index number 005-020-00-3, covering disodium octaborate anhydrous and disodium octaborate tetrahydrate, with its own EC and CAS numbers and a Repr. 1B classification and labelling; the remainder of the table and Section 3 is otherwise shown as a continuation that was truncated in the material provided. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
 
 *before* (`02008R1272-20170601`)
 
@@ -5276,7 +5272,7 @@ Because both texts were truncated within Part 3's classification table before re
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1981959 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1051963 characters omitted…]
 
 *after* (`02008R1272-20180301`)
 
@@ -5289,15 +5285,15 @@ Because both texts were truncated within Part 3's classification table before re
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1990009 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1059477 characters omitted…]
 
 **MODIFIED · Annex VII — Translation table from classification under Directive 67/548/EEC to classification under this Regulation** · applies from: unchanged
 
 *within* `AN VII SCT 1`
 
-Note 2 no longer recommends classifying in Category 1B while noting that 1C could apply in certain cases; instead it states that where the exposure period distinction cannot be made, Category 1 shall be assigned, and that further sub-categorisation into Category 1B or Category 1C shall be considered when sequential-approach data are available. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VII)
+Note 2 is reworded: it no longer recommends classifying in Category 1B with a possible applicability of 1C, but instead states that Category 1 shall be assigned where original data cannot distinguish between 1B and 1C, with sub-categorisation into 1B or 1C to be considered only when data derive from the sequential testing approach. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VII)
 
-The entry for C; R34 changes its corresponding classification from Skin Corr. 1B to Skin Corr. 1, while keeping the same hazard statement and note reference. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VII)
+In the translation table, the entry for C; R34 changes its corresponding classification from Skin Corr. 1B to Skin Corr. 1. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VII)
 
 *before* (`02008R1272-20170601`)
 
@@ -5313,7 +5309,7 @@ The entry for C; R34 changes its corresponding classification from Skin Corr. 1B
 > Note 2
 > It is recommended to classify in Category 1B even if it also could be possible that 1C could be applicable for certain cases. Going back to original data, may not result in a possibility to distinguish between Category 1B or 1C, since the exposure period has normally been up to 4 hours according to Regulation (EC) No 440/2008. However, for the future, when data are derived from tests following a sequential approach as foreseen in the Regulation (EC) No 440/2008, Category 1C should be considered.
 > Note 3
-> The route of exposure could […truncated by emendrix: 4533 characters omitted…]
+> The route of exposure could […truncated by emendrix: 4523 characters omitted…]
 
 *after* (`02008R1272-20180301`)
 
@@ -5329,7 +5325,7 @@ The entry for C; R34 changes its corresponding classification from Skin Corr. 1B
 > Note 2
 > Going back to original data may not result in a possibility to distinguish between Category 1B or 1C, since the exposure period has normally been up to 4 hours according to Regulation (EC) No 440/2008. In these cases, Category 1 shall be assigned. However, when data are derived from tests following a sequential approach as foreseen in the Regulation (EC) No 440/2008, further sub-categorisation into Category 1B or Category 1C shall be considered.
 > Note 3
-> The route of exposure could be added to the hazard statement if it is conclusiv […truncated by emendrix: 4481 characters omitted…]
+> The route of exposure could be added to the hazard statement if it is conclusiv […truncated by emendrix: 4471 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20180301 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20170601 -->
