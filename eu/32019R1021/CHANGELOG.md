@@ -637,11 +637,11 @@ A new substance entry for Methoxychlor, including its definition and a specific 
 
 Table entries: 1 added, 0 amended, 0 removed: "Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds"
 
-The after text adds a new Part A entry for Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds, following the Dicofol entry, which was not present in the before text. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I)
+The after text adds a new entry for Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds, inserted after the Dicofol entry and before Part B, including its definition, CAS and EC numbers, and three specific exemptions on concentration thresholds for substances, mixtures or articles and for concentrated firefighting foam mixtures. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I)
 
-This new entry defines PFHxS and its related compounds, lists CAS and EC numbers, and sets out three specific exemptions concerning concentration thresholds in substances, mixtures or articles and in concentrated firefighting foam mixtures, with the third exemption noting review and assessment by the Commission no later than 28 August 2026. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I)
+The third exemption for PFHxS states that it is subject to review and assessment by the Commission no later than 28 August 2026. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I)
 
-No other wording in Part A or Part B of the Annex differs between the two texts shown. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I)
+No other part of the Annex I text shown, including the earlier substance entries, differs between the two versions. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230818#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230828#anx_I)
 
 *before* (`02019R1021-20230818`)
 
@@ -654,7 +654,7 @@ No other wording in Part A or Part B of the Annex differs between the two texts 
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22836 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21828 characters omitted…]
 
 *after* (`02019R1021-20230828`)
 
@@ -667,7 +667,7 @@ No other wording in Part A or Part B of the Annex differs between the two texts 
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 24241 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 23233 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20230828 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20230818 -->
