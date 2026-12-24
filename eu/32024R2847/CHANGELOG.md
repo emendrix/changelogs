@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32024R2847` → `02024R2847-20241120`
 
 - **Act** `eu:32024R2847` · **In force** not stated · **Detected** 2026-08-29
-- **Touched** 2 provisions — 2 substantive · 0 date-only · **0 disputed**
+- **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 77 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32024R2847` · `v2` = `02024R2847-20241120`
@@ -50,18 +50,26 @@ The range of paragraphs from which the derogation in paragraph 10 departs was ch
 
 *within* `AR 67 ALN 1`
 
-The only visible change is the point number assigned to the added entry in Annex I to Directive (EU) 2020/1828, which changes from 69 to 72. [Art. 67, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847#art_67) [Art. 67, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R2847-20241120#art_67)
+The point number added to Annex I of Directive (EU) 2020/1828 changed from 69 to 72. [Art. 67, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847#art_67) [Art. 67, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R2847-20241120#art_67)
+
+The remaining wording describing the added point, including the regulation's title and citation details, is unchanged between the two versions. [Art. 67, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847#art_67) [Art. 67, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R2847-20241120#art_67)
+
+Both texts are cut short at the same point, so no difference beyond the point number can be described. [Art. 67, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R2847-20241120#art_67)
 
 *before* (`32024R2847`)
 
 > Article 67
 > Amendment to Directive (EU) 2020/1828
-> In Annex I to Directive (EU) 2020/1828, the following point is added:69. Regulation (EU) 2024/2847 of the European Parliament and of the CouncilRegulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) No 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act) (OJ L, 2024/2847, 20.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2847/oj)...
+> In Annex I to Directive (EU) 2020/1828, the following point is added:
+> 69. Regulation (EU) 2024/2847 of the European Parliament and of the Council
+> Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) No 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act) (OJ L, 2024/2847, 20.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2847/oj)...
 
 *after* (`02024R2847-20241120`)
 
 > Article 67
 > Amendment to Directive (EU) 2020/1828
-> In Annex I to Directive (EU) 2020/1828, the following point is added:72. Regulation (EU) 2024/2847 of the European Parliament and of the CouncilRegulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) No 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act) (OJ L, 2024/2847, 20.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2847/oj)...
+> In Annex I to Directive (EU) 2020/1828, the following point is added:
+> 72. Regulation (EU) 2024/2847 of the European Parliament and of the Council
+> Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) No 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act) (OJ L, 2024/2847, 20.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2847/oj)...
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02024R2847-20241120 -->
 
