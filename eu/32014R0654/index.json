@@ -47,19 +47,19 @@
       "in_force": [
         "2015-11-05"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32014R0654/changes/02014R0654-20151105.json",
-      "sha256": "caa39bfb0e11549c506c6e0535c7da46af9d633aafb9b3b172ebc5db32e7b62e",
+      "sha256": "23837ccacafd1fd7e39d5d467d8ae9f875f8c61b2043cd78fc8d8acb17ba9b8f",
       "diff_only": false,
       "counts": {
         "touched": 1,
-        "substantive": 0,
+        "substantive": 1,
         "date_only": 0,
-        "textless": 1,
+        "textless": 0,
         "disputed": 1,
         "quoted": 0,
-        "unexplained": 1
+        "unexplained": 0
       },
       "repairs": [
         {
@@ -69,12 +69,14 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
-      "metadata_only_units": [
-        "AR 11"
-      ],
+      "evidence": true,
+      "metadata_only_units": [],
       "instruction_only_units": []
     },
     {
@@ -179,22 +181,22 @@
     "AR 11": [
       {
         "version": "02014R0654-20151105",
-        "change_type": "INSERTED",
+        "change_type": "DELETED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "kind_mismatch",
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2015-11-05",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32015R1843"
         ],

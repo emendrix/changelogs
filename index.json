@@ -337,7 +337,7 @@
       "key": "32014R0654",
       "title": "Regulation (EU) No 654/2014 of the European Parliament and of the Council of 15 May 2014 concerning the exercise of the Union's rights for the application and enforcement of international trade rules and amending Council Regulation (EC) No 3286/94 laying down Community procedures in the field of the common commercial policy in order to ensure the exercise of the Community's rights under international trade rules, in particular those established under the auspices of the World Trade Organization",
       "index": "eu/32014R0654/index.json",
-      "index_sha256": "63b7121ce95c66c2af3ca99ff89ec4cab3a058b3df0659afa4a4d80d33306a81",
+      "index_sha256": "a61fa2a9bac5e18c3af010144afcd0d81382841b9378638b14972779f74b0375",
       "events": 3,
       "changes": 11,
       "provisions": 10,
@@ -345,7 +345,7 @@
       "newest_version": "02014R0654-20210213",
       "newest_in_force": "2021-02-13",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",

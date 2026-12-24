@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -14,42 +14,43 @@
   ],
   "diff_only": false,
   "summary": {
-    "inserted": 1,
+    "inserted": 0,
     "modified": 0,
-    "deleted": 0,
+    "deleted": 1,
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 1,
-    "unchanged_units": 12,
+    "unchanged_units": 11,
     "disputed": 1
   },
   "counts": {
     "touched": 1,
-    "substantive": 0,
+    "substantive": 1,
     "date_only": 0,
-    "textless": 1,
+    "textless": 0,
     "disputed": 1,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
       "change": {
-        "change_type": "INSERTED",
+        "change_type": "DELETED",
         "provision": {
           "act": {
             "corpus": "eu",
             "key": "32014R0654",
             "display_name": "Regulation (EU) No 654/2014 of the European Parliament and of the Council of 15 May 2014 concerning the exercise of the Union's rights for the application and enforcement of international trade rules and amending Council Regulation (EC) No 3286/94 laying down Community procedures in the field of the common commercial policy in order to ensure the exercise of the Community's rights under international trade rules, in particular those established under the auspices of the World Trade Organization"
           },
-          "version": "02014R0654-20151105",
+          "version": "02014R0654-20140627",
           "location": "AR 11"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Amendments to other acts",
+        "before": "Article 11\nAmendments to other acts\nIn Article 13 of Regulation (EC) No 3286/94, paragraph 2 is replaced by the following:\n\"2. Where the Union, having acted in accordance with Article 12(2), has to take a decision on the measures of commercial policy to be adopted pursuant to Article 11(2)(c) or pursuant to Article 12, it shall act, without delay, in accordance with Article 207 of the Treaty on the Functioning of the European Union and, as appropriate, Regulation (EU) No 654/2014 of the European Parliament and of the Council\nRegulation (EU) No 654/2014 of the European Parliament and of the Council of 15 May 2014 concerning the exercise of the Union's rights for the application and enforcement of international trade rules and amending Council Regulation (EC) No 3286/94 laying down Community procedures in the field of the common commercial policy in order to ensure the exercise of the Community's rights under international trade rules, in particular those established under the auspices of the World Trade Organization (OJ L 189 27.6.2014, p. 50).\". or any other applicable procedures.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -62,13 +63,15 @@
         "in_force": "2015-11-05",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -84,13 +87,33 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "kind_mismatch"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision that amended Article 13(2) of Regulation (EC) No 3286/94, inserting a reference to acting under Article 207 of the Treaty on the Functioning of the European Union and to Regulation (EU) No 654/2014 or other applicable procedures, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0654",
+                  "display_name": "Regulation (EU) No 654/2014 of the European Parliament and of the Council of 15 May 2014 concerning the exercise of the Union's rights for the application and enforcement of international trade rules and amending Council Regulation (EC) No 3286/94 laying down Community procedures in the field of the common commercial policy in order to ensure the exercise of the Community's rights under international trade rules, in particular those established under the auspices of the World Trade Organization"
+                },
+                "version": "02014R0654-20140627",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0654-20140627#art_11",
+              "label": "Art. 11, 02014R0654-20140627"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     }
   ],
   "corroboration": {
@@ -105,7 +128,9 @@
       {
         "signal": "structural_diff",
         "available": true,
-        "units": [],
+        "units": [
+          "AR 11"
+        ],
         "note": null,
         "claims": []
       },
@@ -142,26 +167,31 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 0,
+        "left_units": 1,
         "right_units": 1,
-        "shared": 0,
+        "shared": 1,
         "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "kind_mismatches": 0
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 1
       }
     ],
     "disagreements": [
       {
         "unit": "AR 11",
-        "reason": "seen by corpus_metadata, not by structural_diff",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata"
         ],
-        "absent_from": [
-          "structural_diff"
-        ],
+        "absent_from": [],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -171,9 +201,7 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 11"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": []
   },
   "explain": {
@@ -236,7 +264,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 2756,
+        "output_tokens": 165,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 11",
+      "occurrence": 0,
+      "digest": "sha256:8457562aa7a9b9d2a8b51460596c6f924212a2395b47826025463df17d11e9c3"
+    }
+  ]
 }

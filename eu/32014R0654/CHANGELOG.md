@@ -291,22 +291,28 @@ Paragraph 2 no longer lists the five specific aspects on services (points (a) to
 ### `02014R0654-20140627` → `02014R0654-20151105`
 
 - **Act** `eu:32014R0654` · **In force** 2015-11-05 · **Detected** 2026-08-15
-- **Touched** 1 provisions — 0 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 1 inserted · 0 modified · 0 deleted · 0 renumbered · 0 deferred · 12 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Diff** 0 inserted · 0 modified · 1 deleted · 0 renumbered · 0 deferred · 11 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02014R0654-20140627` · `v2` = `02014R0654-20151105`
 
 ---
 
-**INSERTED · Art. 11** · applies from: unknown
+**DELETED · Art. 11 — Amendments to other acts** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32015R1843`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The provision that amended Article 13(2) of Regulation (EC) No 3286/94, inserting a reference to acting under Article 207 of the Treaty on the Functioning of the European Union and to Regulation (EU) No 654/2014 or other applicable procedures, no longer appears in the text. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0654-20140627#art_11)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02014R0654-20140627`)
+
+> Article 11
+> Amendments to other acts
+> In Article 13 of Regulation (EC) No 3286/94, paragraph 2 is replaced by the following:
+> "2. Where the Union, having acted in accordance with Article 12(2), has to take a decision on the measures of commercial policy to be adopted pursuant to Article 11(2)(c) or pursuant to Article 12, it shall act, without delay, in accordance with Article 207 of the Treaty on the Functioning of the European Union and, as appropriate, Regulation (EU) No 654/2014 of the European Parliament and of the Council
+> Regulation (EU) No 654/2014 of the European Parliament and of the Council of 15 May 2014 concerning the exercise of the Union's rights for the application and enforcement of international trade rules and amending Council Regulation (EC) No 3286/94 laying down Community procedures in the field of the common commercial policy in order to ensure the exercise of the Community's rights under international trade rules, in particular those established under the auspices of the World Trade Organization (OJ L 189 27.6.2014, p. 50).". or any other applicable procedures.
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02014R0654-20151105 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02014R0654-20140627 -->
