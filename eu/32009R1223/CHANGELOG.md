@@ -3030,11 +3030,11 @@ In entry 57, the maximum concentration allowed for Methylisothiazolinone in rins
 
 Table entries: 10 added, 7 amended, 0 removed: Reference number 8c, Reference number 9, Reference number 9a, Reference number 9b, Reference number 200, Reference number 206, Reference number 211, Reference number 243, Reference number 272, Reference number 298 and 7 more
 
-A new entry 8c has been added covering a nitro-phenylenediamine hair dye substance, with concentration limits and label wording that take effect as from specified 2017 and 2018 dates written directly into the entry. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
+A new entry 8c for the substance N,N'-Bis(2-Hydroxyethyl)-2-Nitro-p-Phenylenediamine has been added, setting concentration limits and conditions for its use in oxidative and non-oxidative hair dye products with dates specified as 3 September 2017 and 3 March 2018 within the entry's own text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
 
-Entry 9 now excludes both 9a and 9b from its scope, whereas before it excluded only 9a, and a new entry 9b has been added for a further hair dye substance with its own concentration limit and labelling conditions tied to 2017 and 2018 dates stated in the text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III) [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160812#anx_III)
+Entry 9 now excludes two reference substances, 9a and 9b, instead of only 9a, and entry 9a's text and labelling conditions have been expanded and restructured, including separate wording for general and professional use and for eyelash colouring. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
 
-Entry 9a itself has been restructured, splitting its restrictions and label wording into separate provisions for general/professional use and for eyelash colouring, with the eyelash-colouring label wording newly dated as from 3 March 2018 in the text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
+A new entry 9b for 2,6-Dihydroxyethylaminotoluene has been added with its own concentration limit, prohibition on use with nitrosating agents, maximum nitrosamine content, and labelling requirements, again tied to the dates 3 September 2017 and 3 March 2018 as stated in that entry. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160812#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
 
 *before* (`02009R1223-20160812`)
 
@@ -3043,7 +3043,6 @@ Entry 9a itself has been restructured, splitting its restrictions and label word
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -3054,7 +3053,10 @@ Entry 9a itself has been restructured, splitting its restrictions and label word
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 142638 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 142401 characters omitted…]
 
 *after* (`02009R1223-20170303`)
 
@@ -3063,7 +3065,6 @@ Entry 9a itself has been restructured, splitting its restrictions and label word
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -3074,7 +3075,10 @@ Entry 9a itself has been restructured, splitting its restrictions and label word
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 154182 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 153945 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
