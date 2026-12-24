@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 6,
     "unchanged_units": 71,
-    "disputed": 4
+    "disputed": 0
   },
   "counts": {
     "touched": 6,
     "substantive": 6,
     "date_only": 0,
     "textless": 0,
-    "disputed": 4,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -54,6 +54,7 @@
           "AR 2 ALN 1 PO 29",
           "AR 2 ALN 1 PO 30"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -158,6 +159,7 @@
         "after": "Article 38a\nApplication of emergency procedures\n1. Articles 38b to 38d of this Regulation shall apply only if the Commission has adopted an implementing act pursuant to Article 28 of Regulation (EU) 2024/2747 with respect to construction products covered by this Regulation.\n2. Articles 38b to 38d of this Regulation shall apply only to construction products which have been designated as crisis-relevant goods pursuant to Article 18(4) of Regulation (EU) 2024/2747.\n3. Articles 38b to 38d of this Regulation shall apply only during the internal market emergency mode that has been activated in accordance with Article 18 of Regulation (EU) 2024/2747.\n4. The Commission may adopt implementing acts regarding the corrective or restrictive actions to be taken, the procedures to be followed and the specific labelling and traceability requirements with respect to construction products placed on the market in accordance with Articles 38b and 38c. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 64(2a).",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -167,7 +169,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-05-29",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -181,9 +183,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "4 annotations in (2026-01-08, 2026-05-29]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via CHA VIa: 32024R2748 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -193,8 +197,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -258,6 +262,7 @@
         "after": "Article 38b\nPrioritisation of the assessment and verification of constancy of performance of construction products designated as crisis-relevant goods\n1. This Article applies to construction products listed in the implementing act referred to in Article 38a(1) that are subject to third party tasks of notified bodies related to the assessment and verification of constancy of performance in accordance with Article 28(1).\n2. The notified bodies shall make best efforts to process as a matter of priority requests for third party tasks related to the assessment and verification of constancy of performance of construction products referred to in paragraph 1, irrespective of whether those requests have been lodged before or after the activation of the emergency procedures pursuant to Article 38a.\n3. The prioritisation of requests for third party tasks related to the assessment and verification of constancy of performance of construction products pursuant to paragraph 2 shall not result in additional disproportionate costs for the manufacturers who have lodged those requests.\n4. The notified bodies shall make reasonable efforts to increase their respective assessment and verification capacities regarding construction products referred to in paragraph 1 in respect of which they have been notified.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -267,7 +272,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-05-29",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -281,9 +286,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "4 annotations in (2026-01-08, 2026-05-29]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via CHA VIa: 32024R2748 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -293,8 +300,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -358,6 +365,7 @@
         "after": "Article 38c\nAssessment and declaration of performance based on standards and common specifications\n1. Where construction products have been designated as crisis-relevant goods, the Commission is empowered to adopt implementing acts, listing appropriate standards or establishing common specifications to cover the methods and the criteria for assessing the performance of those products in relation to their essential characteristics in the following cases:\n(a) where a reference to harmonised standards covering the relevant methods and the criteria for assessing the performance of those products in relation to their essential characteristics has not been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012 of the European Parliament and of the Council\nRegulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European Parliament and of the Council (OJ L 316, 14.11.2012, p. 12). and no such reference is expected to be published within a reasonable period; or\n(b) where severe disruptions to the functioning of the internal market, which led to the activation of the internal market emergency mode in accordance with Article 18 of Regulation (EU) 2024/2747, significantly restrict the possibilities of manufacturers to make use of the harmonised standards that provide the relevant methods and criteria for assessing the performance of those products in relation to their essential characteristics, and the references of which have already been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012.\n2. The implementing acts referred to in paragraph 1 shall set out the most appropriate alternative technical solution for the purposes of providing assessment and declaration of performance in accordance with paragraph 5. To that end, the references of European standards or references of relevant applicable national or international standards may be published in those implementing acts or, if there is no European standard or relevant applicable national or international standard, common specifications may be established by those implementing acts.\n3. The implementing acts referred to in paragraph 1 of this Article shall be adopted in accordance with the examination procedure referred to in Article 64(2a) and shall apply until the last day of the period during which the internal market emergency mode is activated, unless such implementing acts are amended or repealed in accordance with paragraph 7 of this Article.\n4. Before preparing the draft implementing act referred to in paragraph 1 of this Article, the Commission shall inform the committee referred to in Article 22 of Regulation (EU) No 1025/2012 that it considers that the conditions in paragraph 1 of this Article have been fulfilled. When preparing that draft implementing act, the Commission shall take into account the views of relevant bodies or expert groups established under this Regulation and shall duly consult all relevant stakeholders.\n5. Without prejudice to Articles 4 and 6, the methods and the criteria provided in the standards or common specifications referred to in paragraph 1 of this Article, or parts thereof, may be used for assessing and declaring the performance of construction products covered by those standards or common specifications in relation to their essential characteristics. From the day following the expiry or deactivation of the internal market emergency mode, it shall no longer be possible to draw up declarations of performance based on the standards or the common specifications referred to in the implementing act referred to in paragraph 1 of this Article.\n6. By way of derogation from Article 38a(3), unless there is sufficient reason to believe that construction products covered by the standards or common specifications referred to in paragraph 1 of this Article present a risk to the health or safety of persons or fail to achieve the declared performance, the declarations of performance of construction products which have been placed on the market in compliance with those standards or common specifications shall remain valid after the expiry or repeal of an implementing act adopted pursuant to paragraph 3 of this Article and after the expiry or deactivation of the internal market emergency mode.\n7. When a Member State considers that a standard or common specification as referred to in paragraph 1 is incorrect in terms of methods and criteria for the assessment of performance in relation to essential characteristics, it shall inform the Commission thereof by submitting a detailed explanation. The Commission shall assess that detailed explanation and, if appropriate, amend or repeal the implementing act listing the standard or establishing the common specification in question.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -367,7 +375,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-05-29",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -381,9 +389,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "4 annotations in (2026-01-08, 2026-05-29]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via CHA VIa: 32024R2748 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -393,8 +403,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -458,6 +468,7 @@
         "after": "Article 38d\nPrioritisation of market surveillance activities and mutual assistance among authorities\n1. Member States shall prioritise the market surveillance activities for construction products listed in the implementing act referred to in Article 38a(1) of this Regulation. The Commission shall facilitate coordination of such prioritisation efforts through the Union Product Compliance Network established under Article 29 of Regulation (EU) 2019/1020 of the European Parliament and of the Council\nRegulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance of products and amending Directive 2004/42/EC and Regulations (EC) No 765/2008 and (EU) No 305/2011 (OJ L 169, 25.6.2019, p. 1)..\n2. The market surveillance authorities of the Member States shall ensure that best efforts are made to provide assistance to other market surveillance authorities during an internal market emergency mode, including by mobilising and dispatching expert teams to temporarily reinforce the staff of market surveillance authorities requesting assistance or by providing logistical support, such as the reinforcement of the testing capacity for construction products listed in the implementing act referred to in Article 38a(1).",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -467,7 +478,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2026-05-29",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -481,9 +492,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "4 annotations in (2026-01-08, 2026-05-29]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via CHA VIa: 32024R2748 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -493,8 +506,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -560,6 +573,7 @@
         "changed_within": [
           "AR 64 PA 2a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -650,7 +664,8 @@
           "AR 64"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -659,10 +674,10 @@
           "AR 2",
           "AR 64"
         ],
-        "note": "4 annotations in (2026-01-08, 2026-05-29]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "4 annotations in (2026-01-08, 2026-05-29]",
         "claims": [
           {
-            "location": "AR 64 PA 2a",
+            "location": "AR 2 PO 30",
             "change_type": "INSERTED",
             "in_force": "2026-05-29",
             "source": "32024R2748 J",
@@ -684,7 +699,26 @@
             }
           },
           {
-            "location": "AR 2 PO 30",
+            "location": "AR 64 PA 2a",
+            "change_type": "INSERTED",
+            "in_force": "2026-05-29",
+            "source": "32024R2748 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2748",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "CHA VIa",
+            "members": [
+              "AR 38a",
+              "AR 38b",
+              "AR 38c",
+              "AR 38d"
+            ],
             "change_type": "INSERTED",
             "in_force": "2026-05-29",
             "source": "32024R2748 J",
@@ -775,20 +809,22 @@
               "display_name": "Regulation (EU) 2024/2748 of the European Parliament and of the Council of 9 October 2024 amending Regulations (EU) No 305/2011, (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/988 and (EU) 2023/1230 as regards emergency procedures for the conformity assessment, presumption of conformity, adoption of common specifications and market surveillance due to an internal market emergency (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 6,
+        "left_units": 2,
         "right_units": 2,
         "shared": 2,
-        "precision": 0.3333333333333333,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.5,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 4
       },
       {
         "left": "structural_diff",
@@ -799,124 +835,26 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 2,
-        "right_units": 6,
+        "right_units": 2,
         "shared": 2,
         "precision": 1.0,
-        "recall": 0.3333333333333333,
-        "f1": 0.5,
-        "kind_mismatches": 0
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 4
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 38a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 38b",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 38c",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 38d",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -970,6 +908,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 7,
       "repaired": 5,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 6,
+      "repaired": 4,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

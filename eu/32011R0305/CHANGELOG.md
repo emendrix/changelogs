@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02011R0305-20260108` → `02011R0305-20260529`
 
 - **Act** `eu:32011R0305` · **In force** 2026-05-29 · **Detected** 2026-09-04
-- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 4 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 71 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02011R0305-20260108` · `v2` = `02011R0305-20260529`
@@ -64,8 +64,6 @@ The prior version ended the list at point 28 with the 'life cycle' definition an
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out conditions under which Articles 38b to 38d apply, including that the Commission must have adopted an implementing act under Article 28 of Regulation (EU) 2024/2747 for construction products, that the products must be designated as crisis-relevant goods under Article 18(4) of that Regulation, and that the internal market emergency mode must be active under Article 18 of that Regulation. [Art. 38a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20260529#art_38a)
 
 It also allows the Commission to adopt implementing acts on corrective or restrictive actions, procedures, and specific labelling and traceability requirements for construction products placed on the market under Articles 38b and 38c, to be adopted under the examination procedure in Article 64(2a). [Art. 38a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20260529#art_38a)
@@ -82,8 +80,6 @@ It also allows the Commission to adopt implementing acts on corrective or restri
 **INSERTED · Art. 38b — Prioritisation of the assessment and verification of constancy of performance of construction products designated as crisis-relevant goods** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This new article introduces a requirement that notified bodies make best efforts to prioritise, as a matter of priority, requests for third-party assessment and verification of constancy of performance for construction products designated as crisis-relevant goods, regardless of whether the request was lodged before or after emergency procedures were activated. [Art. 38b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20260529#art_38b)
 
@@ -102,8 +98,6 @@ The provision also states that this prioritisation must not result in additional
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article that empowers the Commission to adopt implementing acts listing standards or establishing common specifications for assessing and declaring the performance of construction products designated as crisis-relevant goods, applicable in specified situations involving missing harmonised standards or an activated internal market emergency mode. [Art. 38c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20260529#art_38c)
 
 The provision sets out procedural steps for adopting and amending such implementing acts, the duration of their application tied to the internal market emergency mode, and rules on the continued validity of declarations of performance made under them after that mode ends. [Art. 38c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20260529#art_38c)
@@ -120,8 +114,6 @@ The provision sets out procedural steps for adopting and amending such implement
 **INSERTED · Art. 38d — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a new article requiring Member States to prioritise market surveillance activities for construction products listed in the implementing act referred to in Article 38a(1), with the Commission facilitating coordination of that prioritisation through the Union Product Compliance Network. [Art. 38d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20260529#art_38d)
 
