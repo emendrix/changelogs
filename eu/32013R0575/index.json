@@ -797,16 +797,16 @@
         "2022-11-14"
       ],
       "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "schema_version": "1.4",
       "path": "eu/32013R0575/changes/02013R0575-20230101.json",
-      "sha256": "bd97aa862149e43ec43f6412dd47078cb536d125a8f3daae7caf99893dfa3a6d",
+      "sha256": "041a7524aa8d356673967bd8e1cdc0c858f04e10835f055d462253c1c2c27f10",
       "diff_only": false,
       "counts": {
         "touched": 7,
         "substantive": 7,
         "date_only": 0,
         "textless": 0,
-        "disputed": 2,
+        "disputed": 1,
         "quoted": 0,
         "unexplained": 0
       },
@@ -825,6 +825,10 @@
         },
         {
           "kind": "evidence",
+          "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
           "repaired_on": "2026-12-24"
         }
       ],
@@ -30870,15 +30874,15 @@
         "version": "02013R0575-20230101",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "metadata_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
-          "corpus_metadata": "absent",
+          "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
         "text": "after",
-        "in_force": null,
+        "in_force": "2022-11-14",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],

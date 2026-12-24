@@ -12335,7 +12335,7 @@ It also states that an internal hedge using an equity derivative only qualifies 
 ### `02013R0575-20220708` → `02013R0575-20230101`
 
 - **Act** `eu:32013R0575` · **In force** 2022-11-14 · **Detected** 2026-08-13
-- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 1 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 704 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20220708` · `v2` = `02013R0575-20230101`
@@ -12553,8 +12553,6 @@ The remaining text of paragraphs 1 and 2 is unchanged between the two versions. 
 **INSERTED · Art. 477a — Deductions from eligible liabilities items** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32022R2036`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is entirely new text, setting out a derogation from Article 72e(4) that allows a resolution authority of a parent institution, after considering the opinion of relevant subsidiary resolution authorities, to permit an adjusted calculation of amounts mi using alternative definitions of ri and wi based on risk-based and non-risk-based capital requirements applicable to a third-country subsidiary. [Art. 477a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20230101#art_477a)
 
