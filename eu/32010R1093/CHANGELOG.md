@@ -2798,9 +2798,9 @@ In paragraph 2, the description of the information a competent authority must pr
 ### `32010R1093` → `02010R1093-20131030`
 
 - **Act** `eu:32010R1093` · **In force** 2013-10-30 · **Detected** 2026-08-13
-- **Touched** 33 provisions — 30 substantive · 0 date-only · 3 with no text · **7 disputed**
-- **Diff** 4 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 56 unchanged
-- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
+- **Touched** 33 provisions — 31 substantive · 0 date-only · 2 with no text · **6 disputed**
+- **Diff** 4 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `32010R1093` · `v2` = `02010R1093-20131030`
 
 ---
@@ -2948,13 +2948,13 @@ The reference to Directive 2007/64/EC and to Directive 2009/110/EC in that same 
 
 **MODIFIED · Art. 8 — Tasks and powers of the Authority** · applies from: unchanged
 
-*within* `AR 8 PA 1 ALN 1 PTA (a)`, `AR 8 PA 1 ALN 1 PTA (aa)`, `AR 8 PA 1 ALN 1 PTA (c)`, `AR 8 PA 1 ALN 1 PTA (i)`, `AR 8 PA 1 ALN 1 PTA (k)`, `AR 8 PA 1a`, `AR 8 PA 2a` · *amended by* `32013R1022`
+*within* `AR 8 PA 1 ALN 1 PTA (a)`, `AR 8 PA 1 ALN 1 PTA (aa)`, `AR 8 PA 1 ALN 1 PTA (c)`, `AR 8 PA 1 ALN 1 PTA (i)`, `AR 8 PA 1 ALN 1 PTA (k)`, `AR 8 PA 1 ALN 1 PTA (l)`, `AR 8 PA 1a`, `AR 8 PA 2a` · *amended by* `32013R1022`
 
-A new task is added directing the Authority to develop and keep up to date a European supervisory handbook setting out supervisory best practices for methodologies and processes, and point (a) is expanded to also cover 'other measures' alongside guidelines, recommendations and technical standards. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_8)
+The task list in paragraph 1 now includes a new point (aa) on developing and maintaining a European supervisory handbook of best practices for methodologies and processes, and point (a) adds a reference to 'other measures' alongside guidelines, recommendations and technical standards. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_8)
 
-Point (c) drops the word 'stimulate', now referring only to facilitating delegation of tasks and responsibilities, while point (i) changes from 'contribute to' to 'promote' the listed functions and adds wording about fostering cooperation between competent authorities on cross-border institutions posing systemic risk. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32010R1093#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_8)
+Point (c) drops the word 'stimulate' so it now refers only to facilitating delegation of tasks, point (i) is reworded from 'contribute to' to 'promote' and adds language about fostering cooperation between competent authorities on cross-border crisis management, and former point (l) on taking over CEBS tasks is removed. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32010R1093#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_8)
 
-Two new paragraphs are inserted: paragraph 1a requires the Authority to use its full powers and take account of the different types, business models and sizes of credit institutions when carrying out its tasks, and paragraph 2a requires it to have due regard to better regulation principles, including cost-benefit analyses, when carrying out tasks and exercising powers. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_8)
+Two new paragraphs are added after paragraph 1 and paragraph 2: paragraph 1a requires the Authority to use its full powers and take account of credit institutions' types, business models and sizes while respecting safety and soundness, and paragraph 2a requires regard to better regulation principles, including cost-benefit analyses, when carrying out tasks and powers under paragraphs 1 and 2. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_8)
 
 *before* (`32010R1093`)
 
@@ -2986,7 +2986,7 @@ Two new paragraphs are inserted: paragraph 1a requires the Authority to use its 
 > (c) to facilitate the delegation of tasks and responsibilities among competent authorities;
 >
 >
-> (d) to cooperate closely with the ESRB, in particular by providing the ESRB wit […truncated by emendrix: 3810 characters omitted…]
+> (d) to cooperate closely with the ESRB, in particular by providing the ESRB wit […truncated by emendrix: 3684 characters omitted…]
 
 **MODIFIED · Art. 9 — Tasks related to consumer protection and financial activities** · applies from: unchanged
 
@@ -3101,7 +3101,7 @@ It also refers to the "Union acts" referred to in Article 1(2) instead of simply
 
 *amended by* `32013R1022`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
@@ -3111,7 +3111,7 @@ It also refers to the "Union acts" referred to in Article 1(2) instead of simply
 
 *amended by* `32013R1022`
 
-**DISPUTED** — seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 20a has been added, giving the Authority a role in promoting convergence of the supervisory review and evaluation process in accordance with Directive 2013/36/EU, with the stated aim of bringing about strong supervisory standards in the Union. [Art. 20a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_20a)
 
@@ -3765,7 +3765,7 @@ The remaining paragraphs of Article 47 are otherwise unchanged in wording, with 
 
 *amended by* `32013R1022`
 
-**DISPUTED** — seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 49a titled "Expenses" has been added, requiring the Chair to make public the meetings held and hospitality received. [Art. 49a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_49a)
 
@@ -3781,7 +3781,7 @@ The same new article states that expenses are to be recorded publicly in accorda
 
 *amended by* `32013R1022`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
@@ -3791,7 +3791,7 @@ The same new article states that expenses are to be recorded publicly in accorda
 
 *amended by* `32013R1022`
 
-**DISPUTED** — seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 52a titled Expenses has been added, stating that the Executive Director shall make public meetings held and hospitality received. [Art. 52a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_52a)
 
@@ -3803,15 +3803,35 @@ It further states that expenses shall be recorded publicly in accordance with th
 > Expenses
 > The Executive Director shall make public meetings held and hospitality received. Expenses shall be recorded publicly in accordance with the Staff Regulations.
 
-**MODIFIED · Art. 63** · applies from: unknown
+**MODIFIED · Art. 63 — Establishment of the budget** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*amended by* `32013R1022`
+*within* `AR 63 PA 7` · *dates* -2011-12-31 · *amended by* `32013R1022`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 7, which addressed financing of the Authority for its first year of operation ending on 31 December 2011 and the related agreement under Point 47 of the Interinstitutional Agreement on budgetary discipline and sound financial management, has been removed entirely from the article. [Art. 63, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32010R1093#art_63) [Art. 63, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_63)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining paragraphs 1 through 6 retain the same substantive wording, with only formatting changes to how the paragraph numbers are presented. [Art. 63, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32010R1093#art_63) [Art. 63, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_63)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`32010R1093`)
+
+> Article 63
+> Establishment of the budget
+> 1. By 15 February each year, the Executive Director shall draw up a draft statement of estimates of revenue and expenditure for the following financial year, and shall forward it to the Management Board and the Board of Supervisors, together with the establishment plan. Each year, the Board of Supervisors shall, on the basis of the draft statement drawn up by the Executive Director and approved by the Management Board, produce a statement of estimates of revenue and expenditure of the Authority for the following financial year. That statement of estimates, including a draft establishment plan, shall be transmitted by the Board of Supervisors to the Commission by 31 March. Prior to adoption of the statement of estimates, the draft prepared by the Executive Director shall be approved by the Management Board.
+> 2. The statement of estimates shall be transmitted by the Commission to the European Parliament and to the Council (hereinafter referred to together as the budgetary authority), together with the draft budget of the European Union.
+> 3. On the basis of the statement of estimates, the Commission shall enter in the draft budget of the European Union the estimates it deems necessary in respect of the establishment plan and the amount of the subsidy to be charged to the General Budget of the European Union in accordance with Articles 313 and 314 TFEU.
+> 4. The budgetary authority shall adopt the establishment plan for the Authority. The budget […truncated by emendrix: 1223 characters omitted…]
+
+*after* (`02010R1093-20131030`)
+
+> Article 63
+> Establishment of the budget
+> 1.
+> By 15 February each year, the Executive Director shall draw up a draft statement of estimates of revenue and expenditure for the following financial year, and shall forward it to the Management Board and the Board of Supervisors, together with the establishment plan. Each year, the Board of Supervisors shall, on the basis of the draft statement drawn up by the Executive Director and approved by the Management Board, produce a statement of estimates of revenue and expenditure of the Authority for the following financial year. That statement of estimates, including a draft establishment plan, shall be transmitted by the Board of Supervisors to the Commission by 31 March. Prior to adoption of the statement of estimates, the draft prepared by the Executive Director shall be approved by the Management Board.
+> 2.
+> The statement of estimates shall be transmitted by the Commission to the European Parliament and to the Council (hereinafter referred to together as the budgetary authority), together with the draft budget of the European Union.
+> 3.
+> On the basis of the statement of estimates, the Commission shall enter in the draft budget of the European Union the estimates it deems necessary in respect of the establishment plan and the amount of the subsidy to be charged to the General Budget of the European Union in accordance with Articles 313 and 314 TFEU.
+> 4.
+> The budgetary authority shall adopt the establishment plan for the Authority. The budget […truncated by emendrix: 926 characters omitted…]
 
 **MODIFIED · Art. 81 — Review** · applies from: unchanged
 
@@ -3875,7 +3895,7 @@ In paragraph 3, the factors the Commission must take account of when drawing up 
 
 *amended by* `32013R1022`
 
-**DISPUTED** — seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 81a is added, titled Review of voting arrangements, under which the Commission is to review and report to the European Parliament, the European Council and the Council on how the voting arrangements set out in Articles 41 and 44 are operating, taking into account experience gained in applying the Regulation. [Art. 81a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20131030#art_81a)
 

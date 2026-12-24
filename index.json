@@ -112,15 +112,15 @@
       "key": "32010R1093",
       "title": "Regulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC",
       "index": "eu/32010R1093/index.json",
-      "index_sha256": "0edb98aff17442c0c333504406eb04bce3feb5034b8a410aa0badf5d6afd4bf8",
+      "index_sha256": "8aac5b940b417098e9e8cc52d07a2aac1f82cc66b2d133fee2f094a4e4ca044a",
       "events": 11,
       "changes": 131,
       "provisions": 78,
-      "disputed": 21,
+      "disputed": 20,
       "newest_version": "02010R1093-20251231",
       "newest_in_force": "2025-12-31",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
