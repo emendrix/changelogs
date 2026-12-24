@@ -471,15 +471,15 @@ The remainder of Annex III, including the rest of Part I and Parts II and III as
 
 ---
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — Labelling requirements** · applies from: unchanged
 
 *within* `AN III PO 7`, `AN III PO 7 PTA (a)`, `AN III PO 7 PTA (b)` · *amended by* `32024R2770`
 
-Point 7 has been restructured from a single sentence covering growing media and polymer-binding products into a lead-in sentence followed by two lettered sub-points (a) and (b) that separately identify the growing-medium case and the polymer-binding case. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20240703#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
+Point 7 was restructured from a single sentence covering growing media and polymer-binding products into a lead-in sentence followed by two lettered sub-points (a) and (b), with the growing-media reference and the polymer-binding reference now set out separately. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20240703#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
 
-The new point 7(b) adds a qualification not present before, excluding from the instruction any polymer used for binding material that meets any of the requirements set out in Part II, section CMC 1, point 1(f)(i) to (iv) of Annex II. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
+The reference to the growing medium category is now expressed as a cross-reference to Part II, section PFC 4, point 2a of Annex I rather than the prior phrasing referring to point 2a of PFC 4 in Part II of Annex I. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20240703#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
 
-The internal cross-references to the growing medium provision and to the polymer provision are also rephrased, now citing Part II, section PFC 4, point 2a of Annex I and Part II, section CMC 9, point 1(c) of Annex II respectively, in place of the earlier wording that referred to point 2a of PFC 4 in Part II of Annex I and point 1(c) of CMC 9 in Part II of Annex II. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20240703#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
+The polymer sub-point now adds a qualification that the polymer must not meet any of the requirements in Part II, section CMC 1, point 1(f)(i), (ii), (iii) or (iv) of Annex II, a condition that was not present in the earlier text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
 
 *before* (`02019R1009-20240703`)
 
@@ -496,7 +496,7 @@ The internal cross-references to the growing medium provision and to the polymer
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (g) any relevant information on measures recommended to manage risks to human, animal or plant health, to safety or to the environment; and
-> (h) a list of all ingredients ab […truncated by emendrix: 46477 characters omitted…]
+> (h) a list of all ingredients ab […truncated by emendrix: 45225 characters omitted…]
 
 *after* (`02019R1009-20241117`)
 
@@ -513,7 +513,7 @@ The internal cross-references to the growing medium provision and to the polymer
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (g) any relevant information on measures recommended to manage risks to human, animal or plant health, to safety or to the environment; and
-> (h) a list of all ingredients ab […truncated by emendrix: 46619 characters omitted…]
+> (h) a list of all ingredients ab […truncated by emendrix: 45367 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1009-20241117 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1009-20240703 -->
