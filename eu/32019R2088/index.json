@@ -12,10 +12,10 @@
       "in_force": [
         "2026-07-02"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32019R2088/changes/02019R2088-20260702.json",
-      "sha256": "ca98614ca62491e82e639685e27393f28139c15b1f6bd296c103b4de02603c34",
+      "sha256": "8705ae5607025f3c567f32da2cc595c9454fcaa10ad428e3976ca3831ea81672",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -38,11 +38,16 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02019R2088-20240109",
@@ -85,7 +90,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02019R2088-20200712",
@@ -120,7 +126,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {
