@@ -541,9 +541,9 @@ Both texts are cut off before the end of the Annex, so any further differences b
 ### `02012R0528-20130923` → `02012R0528-20140425`
 
 - **Act** `eu:32012R0528` · **In force** 2014-04-25 · **Detected** 2026-09-04
-- **Touched** 29 provisions — 28 substantive · 0 date-only · 1 with no text · **4 disputed**
-- **Diff** 0 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 76 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 29 provisions — 29 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Diff** 0 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 75 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02012R0528-20130923` · `v2` = `02012R0528-20140425`
 
 ---
@@ -588,11 +588,11 @@ Point (b) of Article 2(5) now specifies that the exclusion for biocidal products
 
 **MODIFIED · Art. 3 — Definitions** · applies from: unchanged
 
-*within* `AR 3 PA 1 ALN 1 PTA (s)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (i)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (ii)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (iii)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (iv)` · *amended by* `32014R0334`
+*within* `AR 3 PA 1 ALN 1 PTA (s)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (i)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (ii)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (iii)`, `AR 3 PA 1 ALN 1 PTA (s) PTI (iv)`, `AR 3 PA 1 ALN 1 PTA (v)` · *amended by* `32014R0334`
 
-The definition of biocidal product family was rewritten from a single descriptive sentence into a four-point list, requiring similar uses, the same active substances, similar composition with specified variations, and similar levels of risk and efficacy. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20130923#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20140425#art_3)
+The definition of 'biocidal product family' in point (s) was restructured from a single descriptive sentence into four separate numbered criteria covering similar uses, the same active substances, similar composition with specified variations, and similar levels of risk and efficacy. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20130923#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20140425#art_3)
 
-The earlier version described the active substances as having the same specifications and the variations as not adversely affecting risk or significantly reducing efficacy, wording that no longer appears in the revised point (s). [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20130923#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20140425#art_3)
+The separate definition of 'processing aid' that previously appeared as point (v) has been removed, with the point following food and feed renumbered so that technical equivalence now appears as point (w) directly after point (u). [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20130923#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20140425#art_3)
 
 *before* (`02012R0528-20130923`)
 
@@ -618,7 +618,7 @@ The earlier version described the active substances as having the same specifica
 > A treated article that has a primary biocidal function shall be considered a biocidal product.
 > (b) micro-organism means any microbiological entity, cellular or non-cellular, capable of replication or of transferring genetic material, including lower fungi, viruses, bacteria, yeasts, moulds, algae, protozoa and microscopic parasitic helminths;
 > (c) active substance means a substance or a micro-organism that has an action on or against harmful organisms;
-> (d) existing active substance means a substance which was on the market on 14 May 2000 as an active substance of a biocidal product for purposes other than scientific or product and process-orientated res […truncated by emendrix: 8517 characters omitted…]
+> (d) existing active substance means a substance which was on the market on 14 May 2000 as an active substance of a biocidal product for purposes other than scientific or product and process-orientated res […truncated by emendrix: 8325 characters omitted…]
 
 **MODIFIED · Art. 19 — Conditions for granting an authorisation** · applies from: unchanged
 
@@ -777,15 +777,37 @@ The time period referenced for the Member States' obligation to authorise a bioc
 > If the Member State concerned is unable to reach agreement with the applicant or receives no reply from the applicant within 60 days of that communication it shall inform the Commission. In that case, the Commission:
 > (a) may ask the Agency for an opinion on scientific or technical question […truncated by emendrix: 1235 characters omitted…]
 
-**MODIFIED · Art. 45** · applies from: unknown
+**MODIFIED · Art. 45 — Submission and acceptance of applications** · applies from: unchanged
 
-*amended by* `32014R0334`
+*within* `AR 45 PA 1 ALN 2` · *amended by* `32014R0334`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 1 no longer contains the sentence stating that the renewal application must be accompanied by the fees payable under Article 80(1). [Art. 45, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20130923#art_45) [Art. 45, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20140425#art_45)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02012R0528-20130923`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 45
+> Submission and acceptance of applications
+> 1. An application by or on behalf of an authorisation holder wishing to seek the renewal of a Union authorisation shall be submitted to the Agency at least 550 days before the expiry date of the authorisation.
+> The application shall be accompanied by the fees payable under Article 80(1).
+> 2. When applying for renewal, the applicant shall submit:
+> (a) without prejudice to Article 21(1), all relevant data required under Article 20 that it has generated since the initial authorisation or, as appropriate, previous renewal; and
+> (b) its assessment of whether the conclusions of the initial or previous assessment of the biocidal product remain valid and any supporting information.
+> 3. The applicant shall also submit the name of the competent authority of the Member State that it proposes should evaluate the application for renewal and provide written confirmation that that competent authority agrees to do so. That competent authority shall be the evaluating competent authority.
+> The Agency shall inform the applicant of the fees payable to it under Article 80(1) and shall reject the application if the applicant fails to pay the fees within 30 days. It shall inform the applicant and the evaluating competent authority accordingly.
+> Upon receipt of the fees payable to it under Article 80(1), the Agency shall accept the application and inform the applicant and the evaluating competent authority accordingly, indicating the date of acceptance. […truncated by emendrix: 126 characters omitted…]
+
+*after* (`02012R0528-20140425`)
+
+> Article 45
+> Submission and acceptance of applications
+> 1. An application by or on behalf of an authorisation holder wishing to seek the renewal of a Union authorisation shall be submitted to the Agency at least 550 days before the expiry date of the authorisation.
+> 2. When applying for renewal, the applicant shall submit:
+> (a) without prejudice to Article 21(1), all relevant data required under Article 20 that it has generated since the initial authorisation or, as appropriate, previous renewal; and
+> (b) its assessment of whether the conclusions of the initial or previous assessment of the biocidal product remain valid and any supporting information.
+> 3. The applicant shall also submit the name of the competent authority of the Member State that it proposes should evaluate the application for renewal and provide written confirmation that that competent authority agrees to do so. That competent authority shall be the evaluating competent authority.
+> The Agency shall inform the applicant of the fees payable to it under Article 80(1) and shall reject the application if the applicant fails to pay the fees within 30 days. It shall inform the applicant and the evaluating competent authority accordingly.
+> Upon receipt of the fees payable to it under Article 80(1), the Agency shall accept the application and inform the applicant and the evaluating competent authority accordingly, indicating the date of acceptance.
+> 4. An appeal may be brought, in accordance with Article 77, against decisions […truncated by emendrix: 48 characters omitted…]
 
 **MODIFIED · Art. 52 — Period of grace** · applies from: unchanged
 
@@ -1349,7 +1371,7 @@ The Category 7 heading, which previously appeared on the same line as the preced
 > Category 2 — Substances included in Annex IV to Regulation (EC) No 1907/2006
 > 200-066-2 Ascorbic acid 232-278-6 Linseed oil Category 3 — Wea […truncated by emendrix: 822 characters omitted…]
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — INFORMATION REQUIREMENTS FOR BIOCIDAL PRODUCTS** · applies from: unchanged
 
 *within* `AN III`
 
@@ -1375,7 +1397,7 @@ The wording of item 8.3 Skin sensitisation under Title 1 for chemical products i
 > With regard to the ADS, the data elements to be provided for a specific biocidal product shall be determined by considering each of the ADS data elements indicated in this Annex taking into account, inter alia, the physical and chemical properties of the product, existing data, information which is part of the CDS and the types of products and the exposure patterns related to these uses.
 > Specific indications for the inclusion of some data elements are provided in column 1 of the Annex III table. The general considerations regarding adaptation of information requirements as set out in Annex IV to this Regulation shall also apply. In light of the importance of reducing testing on vertebrates, column 3 of the table gives specific indications for the adaptation of some of the data elements which might require the use of such […truncated by emendrix: 37153 characters omitted…]
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unchanged
+**MODIFIED · Annex V — BIOCIDAL PRODUCT-TYPES AND THEIR DESCRIPTIONS AS REFERRED TO IN ARTICLE 2(1)** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32014R0334`
 
