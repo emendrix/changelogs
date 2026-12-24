@@ -15,18 +15,20 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02010R1093-20251110` → `02010R1093-20251231`
 
 - **Act** `eu:32010R1093` · **In force** 2025-12-31 · **Detected** 2026-08-13
-- **Touched** 10 provisions — 4 substantive · 0 date-only · 6 with no text · **6 disputed**
-- **Diff** 0 inserted · 8 modified · 2 deleted · 0 renumbered · 0 deferred · 96 unchanged
-- **Gate** 0 sentences quoted verbatim · 6 changes shipped without an explanation
+- **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Diff** 0 inserted · 8 modified · 2 deleted · 0 renumbered · 0 deferred · 88 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1093-20251110` · `v2` = `02010R1093-20251231`
 
 ---
 
-**MODIFIED · Art. 1 — Establishment and scope of action** · applies from: unchanged
+**MODIFIED · Art. 1 — Establishment and scope of action** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 1 PA 5 ALN 1 PTA (f)`, `AR 1 PA 5 ALN 1 PTA (g)` · *amended by* `32024R1620`
+*within* `AR 1 PA 2 ALN 2`, `AR 1 PA 5 ALN 1 PTA (f)`, `AR 1 PA 5 ALN 1 PTA (g)`, `AR 1 PA 5 ALN 1 PTA (h)` · *dates* -2010-11-24 -2015-05-20 · *amended by* `32024R1620`
 
-In the list of contributions in Article 1(5), point (f) now ends with "and" instead of a semicolon, and point (g) ends with a full stop instead of "; and", so that the punctuation linking points (f), (g) and (h) has been rearranged. [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_1) [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_1)
+Paragraph 2 no longer contains the sentence extending the Authority's scope of action to Directive (EU) 2015/849 and Regulation (EU) 2015/847, including the related provisions on consulting and informing the other European Supervisory Authorities on anti-money-laundering matters. [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_1) [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_1)
+
+In paragraph 5, point (h) on preventing the use of the financial system for money laundering and terrorist financing has been removed, and points (f) and (g) are reworded so that point (g) on enhancing supervisory convergence now ends the list, replacing the prior sequence of (f), (g) and (h). [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_1) [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_1)
 
 *before* (`02010R1093-20251110`)
 
@@ -50,47 +52,95 @@ In the list of contributions in Article 1(5), point (f) now ends with "and" inst
 > Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and amending Regulation (EU) No 648/2012 (OJ L 176, 27.6.2013, p. 1)., Directive 2013/36/EU
 > Directive 2013/36/EU of the European Parliament and of the Council of 26 June 2013 on access to the activity of credit institutions and the prudential supervision of credit institutions, amending Directive 2002/87/EC and repealing Directives 2006/48/EC and 2006/49/EC (OJ L 176, 27.6.2013, p. 338)., Directive 2014/49/EU
 > Directive 2014/49/EU of the European Parliament and of the Council of 16 April 2014 on deposit guarantee schemes (OJ L 173, 12.6.2014, p. 149)., Directive 2014/92/EU
-> Directive 2014/92/EU of the European Parliament and of the Council of 23 July 2014 on the comparability of fees related to payment accounts, payment account switching and access to payment accounts with basic features (OJ L 257, […truncated by emendrix: 7637 characters omitted…]
+> Directive 2014/92/EU of the European Parliament and of the Council of 23 July 2014 on the comparability of fees related to payment accounts, payment account switching and access to payment accounts with basic features (OJ L 257, […truncated by emendrix: 5073 characters omitted…]
 
-**MODIFIED · Art. 4** · applies from: unknown
+**MODIFIED · Art. 4 — Definitions** · applies from: unchanged
+
+*within* `AR 4 ALN 1 PO 2 PTI (iii)`, `AR 4 ALN 1 PO 1a` · *amended by* `32024R1620`
+
+The definition of "financial sector operator" that previously appeared as point (1a) has been removed entirely from Article 4. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_4)
+
+Point (2)(iii), which defined competent authorities with regard to Directive (EU) 2015/849 by reference to financial sector operators, has also been deleted, so the list of competent authorities now runs directly from point (ii) to point (iv). [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_4)
+
+*before* (`02010R1093-20251110`)
+
+> Article 4
+> Definitions
+> For the purposes of this Regulation the following definitions apply:
+> (1) financial institution means any undertaking that is subject to regulation and supervision pursuant to any of the legislative acts referred to in Article 1(2);
+> (1a) financial sector operator means an entity as referred to in Article 2 of Directive (EU) 2015/849, which is either a financial institution as defined in point (1) of this Article or in point (1) of Article 4 of Regulation (EU) No 1094/2010 or a financial market participant as defined in point (1) of Article 4 of Regulation (EU) No 1095/2010;
+> (2) competent authorities means:
+> (i) competent authorities as defined in point (40) of Article 4(1) of Regulation (EU) No 575/2013, including the European Central Bank with regard to matters relating to the tasks conferred on it by Regulation (EU) No 1024/2013;
+> (ii) with regard to Directive 2002/65/EC, the authorities and bodies competent for ensuring compliance with the requirements of that Directive by financial institutions;
+> (iii) with regard to Directive (EU) 2015/849, the authorities and bodies that supervise financial sector operators and are competent for ensuring their compliance with the requirements of that Directive;
+> (iv) with regard to deposit guarantee schemes, bodies which administer deposit guarantee schemes pursuant to Directive 2014/49/EU or, where the operation of the deposit guarantee scheme is administered by a private company, the public authority supervising those […truncated by emendrix: 3706 characters omitted…]
+
+*after* (`02010R1093-20251231`)
+
+> Article 4
+> Definitions
+> For the purposes of this Regulation the following definitions apply:
+> (1) financial institution means any undertaking that is subject to regulation and supervision pursuant to any of the legislative acts referred to in Article 1(2);
+> (2) competent authorities means:
+> (i) competent authorities as defined in point (40) of Article 4(1) of Regulation (EU) No 575/2013, including the European Central Bank with regard to matters relating to the tasks conferred on it by Regulation (EU) No 1024/2013;
+> (ii) with regard to Directive 2002/65/EC, the authorities and bodies competent for ensuring compliance with the requirements of that Directive by financial institutions;
+> (iv) with regard to deposit guarantee schemes, bodies which administer deposit guarantee schemes pursuant to Directive 2014/49/EU or, where the operation of the deposit guarantee scheme is administered by a private company, the public authority supervising those schemes pursuant to that Directive, and relevant administrative authorities as referred to in that Directive;
+> (v) with regard to Directive 2014/59/EU of the European Parliament and of the Council
+> Directive 2014/59/EU of the European Parliament and of the Council of 15 May 2014 establishing a framework for the recovery and resolution of credit institutions and investment firms and amending Council Directive 82/891/EEC, and Directives 2001/24/EC, 2002/47/EC, 2004/25/EC, 2005/56/EC, 2007/36/EC, 2011/35/EU, 2012/30/EU and 2013/36/EU, and Regulations […truncated by emendrix: 3154 characters omitted…]
+
+**MODIFIED · Art. 8 — Tasks and powers of the Authority** · applies from: unchanged
+
+*within* `AR 8 PA 1 ALN 1 PTA (l)` · *amended by* `32024R1620`
+
+Point (l) of Article 8(1), which listed the Authority's task of contributing to the prevention of the use of the financial system for money laundering and terrorist financing purposes, has been removed entirely in the later version. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_8)
+
+*before* (`02010R1093-20251110`)
+
+> Article 8
+> Tasks and powers of the Authority
+> 1. The Authority shall have the following tasks:
+> (a) based on the legislative acts referred to in Article 1(2), to contribute to the establishment of high-quality common regulatory and supervisory standards and practices, in particular by developing draft regulatory and implementing technical standards, guidelines, recommendations, and other measures, including opinions;
+> (aa) to develop and maintain an up-to-date Union supervisory handbook on the supervision of financial institutions in the Union which is to set out supervisory best practices and high-quality methodologies and processes and takes into account, inter alia, changing business practices and business models and the size of financial institutions and of markets;
+> (ab) to develop and maintain an up-to-date Union resolution handbook on the resolution of financial institutions in the Union which is to set out best practices and high-quality methodologies and processes for resolution, taking into account the work of the Single Resolution Board, and changing business practices and business models and the size of financial institutions and of markets;
+> (b) to contribute to the consistent application of legally binding Union acts, in particular by contributing to a common supervisory culture, ensuring consistent, efficient and effective application of the legislative acts referred to in Article 1(2), preventing regulatory arbitrage, fostering and monitoring supervisory independenc […truncated by emendrix: 6374 characters omitted…]
+
+*after* (`02010R1093-20251231`)
+
+> Article 8
+> Tasks and powers of the Authority
+> 1. The Authority shall have the following tasks:
+> (a) based on the legislative acts referred to in Article 1(2), to contribute to the establishment of high-quality common regulatory and supervisory standards and practices, in particular by developing draft regulatory and implementing technical standards, guidelines, recommendations, and other measures, including opinions;
+> (aa) to develop and maintain an up-to-date Union supervisory handbook on the supervision of financial institutions in the Union which is to set out supervisory best practices and high-quality methodologies and processes and takes into account, inter alia, changing business practices and business models and the size of financial institutions and of markets;
+> (ab) to develop and maintain an up-to-date Union resolution handbook on the resolution of financial institutions in the Union which is to set out best practices and high-quality methodologies and processes for resolution, taking into account the work of the Single Resolution Board, and changing business practices and business models and the size of financial institutions and of markets;
+> (b) to contribute to the consistent application of legally binding Union acts, in particular by contributing to a common supervisory culture, ensuring consistent, efficient and effective application of the legislative acts referred to in Article 1(2), preventing regulatory arbitrage, fostering and monitoring supervisory independenc […truncated by emendrix: 5870 characters omitted…]
+
+**DELETED · Art. 9a — Special tasks related to preventing and countering money laundering and terrorist financing** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1620`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Article 9a, which set out the Authority's special tasks on preventing and countering money laundering and terrorist financing, including its coordinating role, the central database of weakness information, information-sharing with competent authorities, risk assessments, and the internal anti-money-laundering committee, has been removed entirely and no longer appears in the text. [Art. 9a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_9a)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02010R1093-20251110`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 9a
+> Special tasks related to preventing and countering money laundering and terrorist financing
+> 1. The Authority shall, within its respective competences, take a leading, coordinating and monitoring role in promoting integrity, transparency and security in the financial system by means of adopting measures to prevent and counter money laundering and terrorist financing in that system. In line with the principle of proportionality, those measures shall not exceed what is necessary to achieve the objectives of this Regulation and of the legislative acts referred to in Article 1(2) and shall have due regard to the nature, scale and complexity of risks, business practices, business models and size of financial sector operators and of markets. Those measures shall include:
+> (a) collecting information from competent authorities relating to weaknesses identified during ongoing supervision and authorisation procedures in the processes and procedures, governance arrangements, fitness and propriety, acquisition of qualifying holdings, business models and activities of financial sector operators in relation to preventing and countering money laundering and terrorist financing as well as measures taken by competent authorities, in response to the following material weaknesses affecting one or more requirements of the legislative acts referred to in Article 1(2) of this Regulation, Article 1(2) of Regulation (EU) No 1094/2010 and Article 1(2) of Regulation (EU) No 1095/2010 and of a […truncated by emendrix: 13908 characters omitted…]
 
-**MODIFIED · Art. 8** · applies from: unknown
-
-*amended by* `32024R1620`
-
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
-**DELETED · Art. 9a** · applies from: unknown
+**DELETED · Art. 9b — Request for investigation related to the prevention and countering of money laundering and of terrorist financing** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1620`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 9b, which set out a procedure for the Authority to request competent authorities to investigate possible breaches related to the prevention and countering of money laundering and terrorist financing, to consider sanctions, and to consider requiring remedial action by a financial sector operator, along with related reporting duties and a reference to Article 17, no longer appears in the text. [Art. 9b, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_9b)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02010R1093-20251110`)
 
-**DELETED · Art. 9b** · applies from: unknown
-
-*amended by* `32024R1620`
-
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 9b
+> Request for investigation related to the prevention and countering of money laundering and of terrorist financing
+> 1. In matters concerning the prevention of and countering the use of the financial system for the purposes of money laundering and terrorist financing, in accordance with Directive (EU) 2015/849, the Authority may, where it has indications of material breaches, request a competent authority as referred to in point (2)(iii) of Article 4: (a) to investigate possible breaches of Union law, and where such Union law is composed of Directives or explicitly grants options for Member States, breaches of national law to the extent that it transposes Directives or exercises options granted to Member States by Union law, by a financial sector operator; and (b) to consider imposing sanctions on that operator in respect of such breaches. Where necessary, it may also request a competent authority as referred to in point (2)(iii) of Article 4 to consider adopting an individual decision addressed to that financial sector operator requiring it to undertake all necessary action to comply with its obligations under directly applicable Union law, or under national law to the extent that it transposes Directives or exercises options granted to Member States by Union law, including the cessation of any practice. The requests referred to in this paragraph shall not impede ongoing supervisory measures by the competent authority to which the request is addressed.
+> 2. The compete […truncated by emendrix: 547 characters omitted…]
 
 **MODIFIED · Art. 17 — Breach of Union law** · applies from: unchanged
 
@@ -148,15 +198,28 @@ The second subparagraph of paragraph 4, which had allowed the Authority to adopt
 > In cases where the legislative acts referred to in Article 1(2) require a joint decision to be taken by competent authorities and where, in accordance with those acts, the Authority may assist, on its own initiative, in reaching an agreement in accordance with the procedure set out in paragraphs 2 to 4 of this Article, the competent authorities concerned, a disagreement shall be presumed in the absence of a joint decision being taken by those authorities within the time limits set out in those acts.
 > 1a. The competent authorities concerned shall, in the following cases, notify the Authority without undue delay that […truncated by emendrix: 3924 characters omitted…]
 
-**MODIFIED · Art. 33** · applies from: unknown
+**MODIFIED · Art. 33 — International relations including equivalence** · applies from: unchanged
 
-*amended by* `32024R1620`
+*within* `AR 33 PA 1 ALN 2` · *amended by* `32024R1620`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 1 no longer contains the passage addressing third countries listed under a Commission delegated act on anti-money laundering and counter-terrorist financing deficiencies, including the rule against concluding administrative arrangements with such countries' authorities and the clarification that other cooperation forms remain possible. [Art. 33, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_33) [Art. 33, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_33)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02010R1093-20251110`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 33
+> International relations including equivalence
+> 1. Without prejudice to the respective competences of the Member States and the Union institutions, the Authority may develop contacts and enter into administrative arrangements with regulatory, supervisory and, where applicable, resolution authorities, international organisations and third-country administrations. Those arrangements shall not create legal obligations in respect of the Union and its Member States nor shall they prevent Member States and their competent authorities from concluding bilateral or multilateral arrangements with those third countries.
+> Where a third country, in accordance with a delegated act, which is in force, adopted by the Commission pursuant to Article 9 of Directive (EU) 2015/849, is on the list of jurisdictions which have strategic deficiencies in their national anti-money laundering and countering the financing of terrorism regimes that pose significant threats to the financial system of the Union, the Authority shall not conclude administrative arrangements with the regulatory, supervisory and, where applicable, resolution authorities of that third country. This shall not preclude other forms of cooperation between the Authority and the respective third-country authorities with a view to reduce threats to the financial system of the Union.
+> 2. The Authority shall assist the Commission in preparing equivalence decisions pertaining to regulatory and supervisory regimes in third countries […truncated by emendrix: 4246 characters omitted…]
+
+*after* (`02010R1093-20251231`)
+
+> Article 33
+> International relations including equivalence
+> 1. Without prejudice to the respective competences of the Member States and the Union institutions, the Authority may develop contacts and enter into administrative arrangements with regulatory, supervisory and, where applicable, resolution authorities, international organisations and third-country administrations. Those arrangements shall not create legal obligations in respect of the Union and its Member States nor shall they prevent Member States and their competent authorities from concluding bilateral or multilateral arrangements with those third countries.
+> 2. The Authority shall assist the Commission in preparing equivalence decisions pertaining to regulatory and supervisory regimes in third countries following a specific request for advice from the Commission or where required to do so by the legislative acts referred to in Article 1(2).
+> 3. The Authority shall monitor, with a particular focus on their implications for financial stability, market integrity, investor protection and the functioning of the internal market, relevant regulatory, supervisory and, where applicable, resolution developments, and enforcement practices and market developments in third countries, to the extent they are relevant to risk-based equivalence assessments, for which equivalence decisions have been adopted by the Commission pursuant to the legislative acts referred to in Article 1(2).
+> Furthermore, it shall verify whether the criteria […truncated by emendrix: 3519 characters omitted…]
 
 **MODIFIED · Art. 40 — Composition** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -198,15 +261,51 @@ The prior text only stated that the Board of Supervisors may decide to admit obs
 > 4. Where the authority referred to in paragraph 1(b) is not a central bank, the member of the Board of Supervisors referred to in that point may decide to bring a representative from the Member State’s central bank, who shall be non-voting.
 > 4a. In discussions not relating to individual financial institutions, as provided in Article 44(4), the representative nominated by the Supervisory Board of the European Central Bank may be accompanied by a representative of the European Central Bank with expertise on central banking tas […truncated by emendrix: 2555 characters omitted…]
 
-**MODIFIED · Art. 81** · applies from: unknown
+**MODIFIED · Art. 81 — Review** · applies from: unchanged
 
-*amended by* `32024R1620`
+*within* `AR 81 PA 2b` · *amended by* `32024R1620`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 2b, which required the Commission to carry out a comprehensive assessment of the implementation, functioning and effectiveness of the Authority's anti-money-laundering and counter-terrorist-financing tasks, including analysis of interaction with other ESAs and investigation of a dedicated EU-wide agency, has been removed entirely. [Art. 81, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_81) [Art. 81, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251231#art_81)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02010R1093-20251110`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 81
+> Review
+> 1. By 31 December 2021, and every three years thereafter, the Commission shall publish a general report on the experience acquired as a result of the operation of the Authority and the procedures laid down in this Regulation. That report shall evaluate, inter alia:
+> (a) the effectiveness and convergence in supervisory practices reached by competent authorities:
+> (i) the independence of the competent authorities and convergence in standards equivalent to corporate governance;
+> (ii) the impartiality, objectivity and autonomy of the Authority;
+> (b) the functioning of the colleges of supervisors;
+> (c) the progress achieved towards convergence in the fields of crisis prevention, management and resolution, including Union funding mechanisms;
+> (d) the role of the Authority as regards systemic risk;
+> (e) the application of the safeguard clause established in Article 38;
+> (f) the application of the binding mediation role established in Article 19;
+> (g) the functioning of the Joint Committee;
+> (h) the obstacles to or impact on prudential consolidation pursuant to Article 8.
+> 2. The report referred to in paragraph 1 shall also examine whether:
+> (a) it is appropriate to continue separate supervision of banking, insurance, occupational pensions, securities and financial markets;
+> (b) it is appropriate to undertake prudential supervision and supervise the conduct of business separately or by the same supervisor;
+> (c) it is appropriate to simplify and reinforce the architecture of the E […truncated by emendrix: 2659 characters omitted…]
+
+*after* (`02010R1093-20251231`)
+
+> Article 81
+> Review
+> 1. By 31 December 2021, and every three years thereafter, the Commission shall publish a general report on the experience acquired as a result of the operation of the Authority and the procedures laid down in this Regulation. That report shall evaluate, inter alia:
+> (a) the effectiveness and convergence in supervisory practices reached by competent authorities:
+> (i) the independence of the competent authorities and convergence in standards equivalent to corporate governance;
+> (ii) the impartiality, objectivity and autonomy of the Authority;
+> (b) the functioning of the colleges of supervisors;
+> (c) the progress achieved towards convergence in the fields of crisis prevention, management and resolution, including Union funding mechanisms;
+> (d) the role of the Authority as regards systemic risk;
+> (e) the application of the safeguard clause established in Article 38;
+> (f) the application of the binding mediation role established in Article 19;
+> (g) the functioning of the Joint Committee;
+> (h) the obstacles to or impact on prudential consolidation pursuant to Article 8.
+> 2. The report referred to in paragraph 1 shall also examine whether:
+> (a) it is appropriate to continue separate supervision of banking, insurance, occupational pensions, securities and financial markets;
+> (b) it is appropriate to undertake prudential supervision and supervise the conduct of business separately or by the same supervisor;
+> (c) it is appropriate to simplify and reinforce the architecture of the E […truncated by emendrix: 1303 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02010R1093-20251231 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02010R1093-20251110 -->
