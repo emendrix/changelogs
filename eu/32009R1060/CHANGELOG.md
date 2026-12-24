@@ -552,7 +552,7 @@ It also directs ESMA to publish the submitted individual credit ratings on a web
 
 - **Act** `eu:32009R1060` · **In force** 2013-06-20 · **Detected** 2026-08-13
 - **Touched** 36 provisions — 33 substantive · 0 date-only · 3 with no text · **24 disputed**
-- **Diff** 11 inserted · 25 modified · 0 deleted · 0 renumbered · 0 deferred · 40 unchanged
+- **Diff** 11 inserted · 25 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
 - **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20110721` · `v2` = `02009R1060-20130620`
 
@@ -715,11 +715,11 @@ Paragraph 3(b) now adds exceptions, excluding Articles 6a, 6b, 8a, 8b, 8c and 11
 
 *within* `AR 5 PA 1 ALN 1`, `AR 5 PA 6 ALN 1 PTA (b)`, `AR 5 PA 8 ALN 1` · *amended by* `32013R0462`
 
-Paragraph 1 now refers to credit ratings being used in the Union rather than in the Community. [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5)
+The reference in paragraph 1 to use of ratings in the Community was changed to refer instead to use in the Union. [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5)
 
-Paragraph 6(1)(b) now excludes a list of specific provisions, namely Articles 6a, 6b, 8a, 8b, 8c and 11a, point (ba) of point 3 and points 3a and 3b of Section B of Annex I, from the equivalence rules that a third country's legally binding requirements must match, whereas the earlier text made no such exclusion. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5)
+Paragraph 6(1)(b) now excludes Articles 6a, 6b, 8a, 8b, 8c and 11a, and point (ba) of point 3 and points 3a and 3b of Section B of Annex I, from the set of rules to which third-country requirements must be equivalent, an exclusion that was absent before. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5)
 
-Paragraph 8 now names Article 23b alongside Articles 20 and 24 as applying to certified credit rating agencies, and states that these apply to agencies certified in accordance with Article 5(3), whereas the earlier text said Articles 20 and 24 applied mutatis mutandis to certified agencies under paragraph 1. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5)
+Paragraph 8 was changed from applying Articles 20 and 24 mutatis mutandis to certified credit rating agencies to applying Articles 20, 23b and 24 to credit rating agencies certified in accordance with Article 5(3) and to the credit ratings they issue. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_5)
 
 *before* (`02009R1060-20110721`)
 
@@ -743,7 +743,7 @@ Paragraph 8 now names Article 23b alongside Articles 20 and 24 as applying to ce
 >
 >
 > 3.
-> ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out […truncated by emendrix: 4323 characters omitted…]
+> ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out […truncated by emendrix: 3690 characters omitted…]
 
 *after* (`02009R1060-20130620`)
 
@@ -756,7 +756,7 @@ Paragraph 8 now names Article 23b alongside Articles 20 and 24 as applying to ce
 > (d) the credit ratings issued by the credit rating agency and its credit rating activities are not of systemic importance to the financial stability or integrity of the financial markets of one or more Member States; and
 > (e) the credit rating agency is certified in accordance with paragraph 2 of this Article.
 > 2. The credit rating agency referred to in paragraph 1 may apply for certification. The application shall be submitted to ESMA in accordance with the relevant provisions of Article 15.
-> 3. ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out in points (a […truncated by emendrix: 4444 characters omitted…]
+> 3. ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out in points (a […truncated by emendrix: 3812 characters omitted…]
 
 **INSERTED · Art. 5a — Over-reliance on credit ratings by financial institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -1417,13 +1417,11 @@ The monetary limits stated for each of these points remain the same figures as b
 
 **MODIFIED · Art. 39 — Reports** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 39 PA 4`, `AR 39 PA 5`, `AR 39 PA 6` · *dates* +2016-01-01 +2016-07-01 · *amended by* `32013R0462`
+*within* `AR 39 PA 4`, `AR 39 PA 5`, `AR 39 PA 6`, `AR 39 PA 1`, `AR 39 PA 3` · *dates* -2011-07-01 -2012-12-07 +2016-01-01 +2016-07-01 · *amended by* `32013R0462`
 
-The later version adds new paragraphs 4 and 5 requiring the Commission, after obtaining technical advice from ESMA, to review the credit rating market for structured finance instruments and the credit rating market generally, and to submit reports with accompanying legislative proposals if appropriate, addressing a list of specific matters in each case. [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_39)
+The earlier paragraphs requiring a Commission assessment report by 7 December 2012 and a report on third-country regulatory developments by 1 July 2011 have been removed. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_39)
 
-It also adds a new paragraph 6 requiring the Commission to inform the European Parliament and the Council at least annually of any new equivalence decisions referred to in Article 5(6) adopted during the reporting period, none of which appear in the earlier text. [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_39)
-
-Paragraphs 1 to 3, which existed in the earlier version, remain present with the same content. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_39)
+In their place, new paragraphs 4, 5 and 6 require Commission reports, after obtaining ESMA technical advice, on the structured finance and re-securitisation credit rating market by 1 July 2016 and on the credit rating market generally by 1 January 2016, each with specified assessment points, plus an annual notification to Parliament and Council of new equivalence decisions under Article 5(6). [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#art_39)
 
 *before* (`02009R1060-20110721`)
 
@@ -1432,22 +1430,21 @@ Paragraphs 1 to 3, which existed in the earlier version, remain present with the
 > 1.
 > By 7 December 2012, the Commission shall make an assessment of the application of this Regulation, including an assessment of the reliance on credit ratings in the Community, the impact on the level of concentration in the credit rating market, the cost and benefit of impacts of the Regulation and of the appropriateness of the remuneration of the credit rating agency by the rated entity (issuer-pays model), and submit a report thereon to the European Parliament and the Council.
 >
-> 2.
-> By 7 December 2010, the Commission shall, in the light of discussions with the competent authorities, assess the application of Title III of this Regulation, in particular of the cooperation of the competent authorities, the legal status of CESR and supervisory practices. The Commission shall present a report on those matters to the European Parliament and to the Council, accompanied, where appropriate, by proposals for a review of that Title.
-> That report shall include a reference to the Commission proposal of 12 November 2008 for a regulation on credit rating agencies and to the report of the Committee on Economic and Monetary Affairs of the European Parliament of 23 March 2009 relating to that proposal.
->
 >
 > 3.
-> By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and o […truncated by emendrix: 108 characters omitted…]
+> By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and of the transitional provisions referred to in Article 40 on the stability of financial markets in the Union.
 
 *after* (`02009R1060-20130620`)
 
 > Article 39
 > Reports
-> 1. By 7 December 2012, the Commission shall make an assessment of the application of this Regulation, including an assessment of the reliance on credit ratings in the Community, the impact on the level of concentration in the credit rating market, the cost and benefit of impacts of the Regulation and of the appropriateness of the remuneration of the credit rating agency by the rated entity (issuer-pays model), and submit a report thereon to the European Parliament and the Council.
-> 2. By 7 December 2010, the Commission shall, in the light of discussions with the competent authorities, assess the application of Title III of this Regulation, in particular of the cooperation of the competent authorities, the legal status of CESR and supervisory practices. The Commission shall present a report on those matters to the European Parliament and to the Council, accompanied, where appropriate, by proposals for a review of that Title.
-> That report shall include a reference to the Commission proposal of 12 November 2008 for a regulation on credit rating agencies and to the report of the Committee on Economic and Monetary Affairs of the European Parliament of 23 March 2009 relating to that proposal.
-> 3. By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and of t […truncated by emendrix: 2690 characters omitted…]
+> 4. The Commission shall, after obtaining technical advice from ESMA, review the situation in the credit rating market for structured finance instruments, in particular the credit rating market for re-securitisations. Following that review, the Commission shall, by 1 July 2016, submit a report to the European Parliament and to the Council, accompanied by a legislative proposal if appropriate, assessing, in particular:
+> (a) the availability of sufficient choice in order to comply with the requirements set out in Articles 6b and 8c;
+> (b) whether it is appropriate to shorten or extend the maximum duration of the contractual relationship referred to in Article 6b(1) and the minimum period before the credit rating agency may re-enter into a contract with an issuer or a related third party for the issuing of credit ratings on re-securitisations referred to in Article 6b(3);
+> (c) whether it is appropriate to amend the exemption referred to in the second subparagraph of Article 6b(2).
+> 5. The Commission shall, after obtaining technical advice from ESMA, review the situation in the credit rating market. Following that review, the Commission shall, by 1 January 2016, submit a report to the European Parliament and to the Council, accompanied by a legislative proposal if appropriate, assessing, in particular:
+> (a) whether there is a need to extend the scope of the obligations referred to in Article 8b to include any other financial credit products;
+> (b) whether the requiremen […truncated by emendrix: 1104 characters omitted…]
 
 **MODIFIED · Art. 39a — ESMA’s staffing and resources** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -1499,11 +1496,11 @@ It also requires a report by 31 December 2014 on a European creditworthiness ass
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-Section B and Section C now extend most of the independence and record-keeping obligations that previously applied only to credit ratings so that they also cover rating outlooks, and add new conflict-of-interest triggers based on shareholders or members holding 5% or 10% or more of a credit rating agency's capital or voting rights, or otherwise able to exercise significant influence over it, including new obligations on fee non-discrimination and on indirect shareholders and controlling companies. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_I)
+Annex I now extends many organisational and operational requirements to cover rating outlooks alongside credit ratings, adding references to rating outlooks throughout Sections B, C, D and E where only credit ratings were mentioned before. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_I)
 
-Section D adds a new Part III on sovereign ratings covering research reports, publication timing, and treatment of policy recommendations, alongside expanded disclosure duties tied to rating outlooks, historical default rate references, and a shortened notice period to the rated entity before publication, while Section E adds new periodic disclosure items on client fee lists, pricing policy, staff allocation by asset class, and expanded revenue and turnover reporting. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_I)
+Section B gains new provisions on shareholder and ownership thresholds affecting conflicts of interest, including new points 3(aa), 3(ba), 3(ca), 3a, 3b and 3c addressing shareholdings of 5% and 10%, indirect shareholders, and non-discriminatory, cost-based fee requirements, and point 4 is widened to also restrict significant shareholders from providing consultancy services. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_I)
 
-The prior single provision in Section D governing analyst rotation periods for lead analysts, other analysts and approving persons has been reorganised into separate points distinguishing agencies appointed by an issuer from other agencies and sovereign-rating agencies, and the analyst rotation and confidentiality provisions in Section C are likewise reworded to include rating outlooks. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_I)
+Section D is retitled to include rating outlooks and gains a new Part III on sovereign ratings covering detailed research reports, publication timing, and restrictions on policy recommendations, while Section E's periodic and transparency disclosures are expanded with new fee, pricing-policy, asset-class and turnover reporting requirements. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_I)
 
 *before* (`02009R1060-20110721`)
 
@@ -1541,7 +1538,7 @@ The prior single provision in Section D governing analyst rotation periods for l
 > 2. A credit rating agency shall be organised in a way that ensures that its business interest does not impair the independence or accuracy of the credit rating activities.
 > The senior management of a credit rating agency shall be of good repute and sufficiently skilled and experienced, and shall ensure the sound and prudent management of the credit rating agency.
 > At least one third, but no less than two, of the members of the administrative or supervisory board of a credit rating agency shall be independent members who are not involved in credit rating activities.
-> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 34444 characters omitted…]
+> The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dismissal […truncated by emendrix: 33664 characters omitted…]
 
 **MODIFIED · Annex II — INFORMATION TO BE PROVIDED IN THE APPLICATION FOR REGISTRATION** · applies from: unchanged
 
@@ -1616,7 +1613,7 @@ The remaining items in the list of information to be provided are unchanged in s
 > 16. Documents and detailed information related to the expected use of endorsement
 > 17. Documents and detailed information related to the expected outsourcing arrangements including information on entities assuming outsourcing functions.
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — List of infringements referred to in Article 24(1) and Article 36a(1)** · applies from: unchanged
 
 *within* `AN III`, `AN III PO 19`, `AN III PO 20`, `AN III PO 20a`, `AN III PO 21`, `AN III PO 22`, `AN III PO 22a`, `AN III PO 26a`, `AN III PO 26b`, `AN III PO 33`, `AN III PO 36`, `AN III PO 38`, `AN III PO 39`, `AN III PO 40`, `AN III PO 42`, `AN III PO 42a`, `AN III PO 42b`, `AN III PO 46`, `AN III PO 46a`, `AN III PO 49a`, `AN III PO 55`, `AN III PO 56`, `AN III PO 57`, `AN III PO 58`, `AN III PO 59`, `AN III PO 60`, `AN III PO 61`, `AN III PO 62`, `AN III PO 3a`, `AN III PO 3b`, `AN III PO 3c`, `AN III PO 4a`, `AN III PO 4b`, `AN III PO 4c` · *amended by* `32013R0462`
 

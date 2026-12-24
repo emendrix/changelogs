@@ -238,10 +238,10 @@
       "in_force": [
         "2013-06-20"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32009R1060/changes/02009R1060-20130620.json",
-      "sha256": "9f60215c948985dbede80791fd9651cd962297657570062e6e681166c10238a7",
+      "sha256": "cdb52513e5540b272f5b8d47accdd5c0c72aa4e6d064c28afd74813dce19fc6c",
       "diff_only": false,
       "counts": {
         "touched": 36,
@@ -272,6 +272,10 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
@@ -2792,7 +2796,10 @@
           "2016-01-01",
           "2016-07-01"
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "2011-07-01",
+          "2012-12-07"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
@@ -2801,7 +2808,9 @@
         "changed_within": [
           "AR 39 PA 4",
           "AR 39 PA 5",
-          "AR 39 PA 6"
+          "AR 39 PA 6",
+          "AR 39 PA 1",
+          "AR 39 PA 3"
         ],
         "occurrence": 1
       },
