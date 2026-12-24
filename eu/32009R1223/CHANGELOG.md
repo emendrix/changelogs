@@ -4528,11 +4528,11 @@ Both texts are truncated at the same later point, so no comparison can be made b
 
 Table entries: 2 added, 11 amended (2 only in spacing, dash forms or accents), 0 removed: Reference number 8b, Reference number 9a, Reference number 12, Reference number 22, Reference number 203, Reference number 217, Reference number 225, Reference number 229, Reference number 241, Reference number 242 and 3 more
 
-A new entry 8b has been added for p-Phenylenediamine and its salts, restricting their use in products intended for colouring eyelashes with a maximum concentration of 2% calculated as free base after mixing and limiting such use to professional application. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
+A new entry 8b was added for p-Phenylenediamine and its salts, covering products intended for colouring eyelashes, with a maximum applied concentration of 2% calculated as free base after mixing under oxidative conditions, restricted to professional use only. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
 
-Entry 12 now includes an additional row (f) for products intended for eyelashes, capping hydrogen peroxide present or released at 2% and restricting that use to professional application. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
+Entry 12 on hydrogen peroxide and related compounds gained a new row (f) for products intended for eyelashes, setting a maximum of 2% H2O2 present or released and restricting such products to professional use only. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
 
-Entry 22 on Resorcinol has been reworded so the mixing concentration limit of 1.25% applies to both hair and eyelashes, and a new row (b) restricts products intended for colouring eyelashes to professional use, with the former row (b) on hair lotions and shampoos renumbered as row (c). [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
+Entry 22 on Resorcinol was restructured so that the 1.25% concentration limit after mixing applies to both hair and eyelashes, and a new row (b) was added for products intended for colouring eyelashes restricted to professional use only, with the former row (b) on hair lotions and shampoos renumbered as row (c). [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
 
 *before* (`02009R1223-20130901`)
 
@@ -4546,8 +4546,6 @@ Entry 22 on Resorcinol has been reworded so the mixing concentration limit of 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
 >
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
->
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 >
@@ -4561,7 +4559,15 @@ Entry 22 on Resorcinol has been reworded so the mixing concentration limit of 1.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8. […truncated by emendrix: 111840 characters omitted…]
+> For use as a preservative, see Annex V, No 8.
+>
+> OJ L 255, 30.9.2005, p. 22.
+>
+>
+> This limit applies to the substance and not to the finished cosmetic product.
+>
+>
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use pr […truncated by emendrix: 111602 characters omitted…]
 
 *after* (`02009R1223-20140401`)
 
@@ -4575,8 +4581,6 @@ Entry 22 on Resorcinol has been reworded so the mixing concentration limit of 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
 >
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
->
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 >
@@ -4590,7 +4594,15 @@ Entry 22 on Resorcinol has been reworded so the mixing concentration limit of 1.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8. […truncated by emendrix: 113270 characters omitted…]
+> For use as a preservative, see Annex V, No 8.
+>
+> OJ L 255, 30.9.2005, p. 22.
+>
+>
+> This limit applies to the substance and not to the finished cosmetic product.
+>
+>
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use pr […truncated by emendrix: 113032 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20140401 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20130901 -->
