@@ -5269,9 +5269,9 @@ Point (j), which previously ended the list with the Agency for the Cooperation o
 ### `32012R0648` → `02012R0648-20140101`
 
 - **Act** `eu:32012R0648` · **In force** 2013-11-08, 2014-01-01 · **Detected** 2026-08-13
-- **Touched** 7 provisions — 6 substantive · 0 date-only · 1 with no text · **5 disputed**
-- **Diff** 4 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 91 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Diff** 4 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 90 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32012R0648` · `v2` = `02012R0648-20140101`
 
 ---
@@ -5329,15 +5329,36 @@ The list of entities to which the Regulation does not apply in Article 1(4) now 
 >
 > (b) public sector entities within the meaning of point (18) of Article 4 of Di […truncated by emendrix: 1335 characters omitted…]
 
-**MODIFIED · Art. 11** · applies from: unknown
+**MODIFIED · Art. 11 — Risk-mitigation techniques for OTC derivative contracts not cleared by a CCP** · applies from: unchanged
 
-*amended by* `32013R0575`
+*within* `AR 11 PA 15 ALN 1 PTA (b)` · *amended by* `32013R0575`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Point (b) of Article 11(15), which specified the level of capital required for compliance with paragraph 4, has been removed, leaving the list to continue directly from point (a) to point (c). [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0648#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20140101#art_11)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`32012R0648`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 11
+> Risk-mitigation techniques for OTC derivative contracts not cleared by a CCP
+> 1. Financial counterparties and non-financial counterparties that enter into an OTC derivative contract not cleared by a CCP, shall ensure, exercising due diligence, that appropriate procedures and arrangements are in place to measure, monitor and mitigate operational risk and counterparty credit risk, including at least:
+> (a) the timely confirmation, where available, by electronic means, of the terms of the relevant OTC derivative contract;
+> (b) formalised processes which are robust, resilient and auditable in order to reconcile portfolios, to manage the associated risk and to identify disputes between parties early and resolve them, and to monitor the value of outstanding contracts.
+> 2. Financial counterparties and non-financial counterparties referred to in Article 10 shall mark-to-market on a daily basis the value of outstanding contracts. Where market conditions prevent marking-to-market, reliable and prudent marking-to-model shall be used.
+> 3. Financial counterparties shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative contracts that are entered into on or after 16 August 2012. Non-financial counterparties referred to in Article 10 shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative co […truncated by emendrix: 9377 characters omitted…]
+
+*after* (`02012R0648-20140101`)
+
+> Article 11
+> Risk-mitigation techniques for OTC derivative contracts not cleared by a CCP
+> 1.
+> Financial counterparties and non-financial counterparties that enter into an OTC derivative contract not cleared by a CCP, shall ensure, exercising due diligence, that appropriate procedures and arrangements are in place to measure, monitor and mitigate operational risk and counterparty credit risk, including at least:
+>
+> (a) the timely confirmation, where available, by electronic means, of the terms of the relevant OTC derivative contract;
+>
+> (b) formalised processes which are robust, resilient and auditable in order to reconcile portfolios, to manage the associated risk and to identify disputes between parties early and resolve them, and to monitor the value of outstanding contracts.
+> 2.
+> Financial counterparties and non-financial counterparties referred to in Article 10 shall mark-to-market on a daily basis the value of outstanding contracts. Where market conditions prevent marking-to-market, reliable and prudent marking-to-model shall be used.
+> 3.
+> Financial counterparties shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative contracts that are entered into on or after 16 August 2012. Non-financial counterparties referred to in Article 10 shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative […truncated by emendrix: 9335 characters omitted…]
 
 **INSERTED · Art. 50a — Calculation of K CCP** · applies from: unknown (an inserted provision states its own application date only in prose)
 

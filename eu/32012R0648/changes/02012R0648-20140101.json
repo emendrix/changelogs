@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,17 +21,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 7,
-    "unchanged_units": 91,
-    "disputed": 5
+    "unchanged_units": 90,
+    "disputed": 4
   },
   "counts": {
     "touched": 7,
-    "substantive": 6,
+    "substantive": 7,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 5,
+    "textless": 0,
+    "disputed": 4,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
@@ -54,6 +54,7 @@
           "AR 1 PA 4 ALN 1 PTA (b)",
           "AR 1 PA 4 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -142,11 +143,14 @@
           "version": "02012R0648-20140101",
           "location": "AR 11"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Risk-mitigation techniques for OTC derivative contracts not cleared by a CCP",
+        "before": "Article 11\nRisk-mitigation techniques for OTC derivative contracts not cleared by a CCP\n1. Financial counterparties and non-financial counterparties that enter into an OTC derivative contract not cleared by a CCP, shall ensure, exercising due diligence, that appropriate procedures and arrangements are in place to measure, monitor and mitigate operational risk and counterparty credit risk, including at least:\n(a) the timely confirmation, where available, by electronic means, of the terms of the relevant OTC derivative contract;\n(b) formalised processes which are robust, resilient and auditable in order to reconcile portfolios, to manage the associated risk and to identify disputes between parties early and resolve them, and to monitor the value of outstanding contracts.\n2. Financial counterparties and non-financial counterparties referred to in Article 10 shall mark-to-market on a daily basis the value of outstanding contracts. Where market conditions prevent marking-to-market, reliable and prudent marking-to-model shall be used.\n3. Financial counterparties shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative contracts that are entered into on or after 16 August 2012. Non-financial counterparties referred to in Article 10 shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative contracts that are entered into on or after the clearing threshold is exceeded.\n4. Financial counterparties shall hold an appropriate and proportionate amount of capital to manage the risk not covered by appropriate exchange of collateral.\n5. The requirement laid down in paragraph 3 of this Article shall not apply to an intragroup transaction referred to in Article 3 that is entered into by counterparties which are established in the same Member State provided that there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between counterparties.\n6. An intragroup transaction referred to in Article 3(2)(a), (b) or (c) that is entered into by counterparties which are established in different Member States shall be exempt totally or partially from the requirement laid down in paragraph 3 of this Article, on the basis of a positive decision of both the relevant competent authorities, provided that the following conditions are fulfilled:\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nIf the competent authorities fail to reach a positive decision within 30 calendar days of receipt of the application for exemption, ESMA may assist those authorities in reaching agreement in accordance with its powers under Article 19 of Regulation (EU) No 1095/2010.\n7. An intragroup transaction referred to in Article 3(1) that is entered into by non-financial counterparties which are established in different Member States shall be exempt from the requirement laid down in paragraph 3 of this Article, provided that the following conditions are fulfilled:\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nThe non-financial counterparties shall notify their intention to apply the exemption to the competent authorities referred to in Article 10(5). The exemption shall be valid unless either of the notified competent authorities does not agree upon fulfilment of the conditions referred to in point (a) or (b) of the first subparagraph within three months of the date of the notification.\n8. An intragroup transaction referred to in Article 3(2)(a) to (d) that is entered into by a counterparty which is established in the Union and a counterparty which is established in a third-country jurisdiction shall be exempt totally or partially from the requirement laid down in paragraph 3 of this Article, on the basis of a positive decision of the relevant competent authority responsible for supervision of the counterparty which is established in the Union, provided that the following conditions are fulfilled:\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\n9. An intragroup transaction referred to in Article 3(1) that is entered into by a non-financial counterparty which is established in the Union and a counterparty which is established in a third-country jurisdiction shall be exempt from the requirement laid down in paragraph 3 of this Article, provided that the following conditions are fulfilled:\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nThe non-financial counterparty shall notify its intention to apply the exemption to the competent authority referred to in Article 10(5). The exemption shall be valid unless the notified competent authority does not agree upon fulfilment of the conditions referred to in point (a) or (b) of the first subparagraph within three months of the date of notification.\n10. An intragroup transaction referred to in Article 3(1) that is entered into by a non-financial counterparty and a financial counterparty which are established in different Member States shall be exempt totally or partially from the requirement laid down in paragraph 3 of this Article, on the basis of a positive decision of the relevant competent authority responsible for supervision of the financial counterparty, provided that the following conditions are fulfilled:\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nThe relevant competent authority responsible for supervision of the financial counterparty shall notify any such decision to the competent authority referred to in Article 10(5). The exemption is valid unless the notified competent authority does not agree upon fulfilment of the conditions referred to in point (a) or (b) of the first subparagraph. If there is disagreement between the competent authorities, ESMA may assist those authorities in reaching an agreement in accordance with its powers under Article 19 of Regulation (EU) No 1095/2010.\n11. The counterparty of an intragroup transaction which has been exempted from the requirement laid down in paragraph 3 shall publicly disclose information on the exemption.\nA competent authority shall notify ESMA of any decision adopted pursuant to paragraph 6, 8 or 10, or any notification received pursuant to paragraph 7, 9 or 10, and shall provide ESMA with the details of the intragroup transaction concerned.\n12. The obligations set out in paragraphs 1 to 11 shall apply to OTC derivative contracts entered into between third country entities that would be subject to those obligations if they were established in the Union, provided that those contracts have a direct, substantial and foreseeable effect within the Union or where such obligation is necessary or appropriate to prevent the evasion of any provision of this Regulation.\n13. ESMA shall regularly monitor the activity in derivatives not eligible for clearing in order to identify cases where a particular class of derivatives may pose systemic risk and to prevent regulatory arbitrage between cleared and non-cleared derivative transactions. In particular, ESMA shall, after consulting the ESRB, take action in accordance with Article 5(3) or review the regulatory technical standards on margin requirements laid down in paragraph 14 of this Article and in Article 41.\n14. In order to ensure consistent application of this Article, ESMA shall draft regulatory technical standards specifying:\n(a) the procedures and arrangements referred to in paragraph 1;\n(b) the market conditions that prevent marking-to-market and the criteria for using marking-to-model referred to in paragraph 2;\n(c) the details of the exempted intragroup transactions to be included in the notification referred to in paragraphs 7, 9 and 10;\n(d) the details of the information on exempted intragroup transactions referred to in paragraph 11;\n(e) the contracts that are considered to have a direct, substantial and foreseeable effect within the Union or the cases where it is necessary or appropriate to prevent the evasion of any provision of this Regulation as referred to in paragraph 12;\nESMA shall submit those draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n15. In order to ensure consistent application of this Article, the ESAs shall develop common draft regulatory technical standards specifying:\n(a) the risk-management procedures, including the levels and type of collateral and segregation arrangements, required for compliance with paragraph 3;\n(b) the level of capital required for compliance with paragraph 4;\n(c) the procedures for the counterparties and the relevant competent authorities to be followed when applying exemptions under paragraphs 6 to 10;\n(d) the applicable criteria referred to in paragraphs 5 to 10 including in particular what should be considered as practical or legal impediment to the prompt transfer of own funds and repayment of liabilities between the counterparties.\nThe ESAs shall submit those common draft regulatory technical standards to the Commission by 30 September 2012.\nDepending on the legal nature of the counterparty, power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with either Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 or (EU) No 1095/2010.",
+        "after": "Article 11\nRisk-mitigation techniques for OTC derivative contracts not cleared by a CCP\n1.\nFinancial counterparties and non-financial counterparties that enter into an OTC derivative contract not cleared by a CCP, shall ensure, exercising due diligence, that appropriate procedures and arrangements are in place to measure, monitor and mitigate operational risk and counterparty credit risk, including at least:\n\n(a) the timely confirmation, where available, by electronic means, of the terms of the relevant OTC derivative contract;\n\n(b) formalised processes which are robust, resilient and auditable in order to reconcile portfolios, to manage the associated risk and to identify disputes between parties early and resolve them, and to monitor the value of outstanding contracts.\n2.\nFinancial counterparties and non-financial counterparties referred to in Article 10 shall mark-to-market on a daily basis the value of outstanding contracts. Where market conditions prevent marking-to-market, reliable and prudent marking-to-model shall be used.\n3.\nFinancial counterparties shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative contracts that are entered into on or after 16 August 2012. Non-financial counterparties referred to in Article 10 shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative contracts that are entered into on or after the clearing threshold is exceeded.\n4.\nFinancial counterparties shall hold an appropriate and proportionate amount of capital to manage the risk not covered by appropriate exchange of collateral.\n5.\nThe requirement laid down in paragraph 3 of this Article shall not apply to an intragroup transaction referred to in Article 3 that is entered into by counterparties which are established in the same Member State provided that there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between counterparties.\n6.\nAn intragroup transaction referred to in Article 3(2)(a), (b) or (c) that is entered into by counterparties which are established in different Member States shall be exempt totally or partially from the requirement laid down in paragraph 3 of this Article, on the basis of a positive decision of both the relevant competent authorities, provided that the following conditions are fulfilled:\n\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n\n\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nIf the competent authorities fail to reach a positive decision within 30 calendar days of receipt of the application for exemption, ESMA may assist those authorities in reaching agreement in accordance with its powers under Article 19 of Regulation (EU) No 1095/2010.\n7.\nAn intragroup transaction referred to in Article 3(1) that is entered into by non-financial counterparties which are established in different Member States shall be exempt from the requirement laid down in paragraph 3 of this Article, provided that the following conditions are fulfilled:\n\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nThe non-financial counterparties shall notify their intention to apply the exemption to the competent authorities referred to in Article 10(5). The exemption shall be valid unless either of the notified competent authorities does not agree upon fulfilment of the conditions referred to in point (a) or (b) of the first subparagraph within three months of the date of the notification.\n8.\nAn intragroup transaction referred to in Article 3(2)(a) to (d) that is entered into by a counterparty which is established in the Union and a counterparty which is established in a third-country jurisdiction shall be exempt totally or partially from the requirement laid down in paragraph 3 of this Article, on the basis of a positive decision of the relevant competent authority responsible for supervision of the counterparty which is established in the Union, provided that the following conditions are fulfilled:\n\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\n9.\nAn intragroup transaction referred to in Article 3(1) that is entered into by a non-financial counterparty which is established in the Union and a counterparty which is established in a third-country jurisdiction shall be exempt from the requirement laid down in paragraph 3 of this Article, provided that the following conditions are fulfilled:\n\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n\n\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nThe non-financial counterparty shall notify its intention to apply the exemption to the competent authority referred to in Article 10(5). The exemption shall be valid unless the notified competent authority does not agree upon fulfilment of the conditions referred to in point (a) or (b) of the first subparagraph within three months of the date of notification.\n10.\nAn intragroup transaction referred to in Article 3(1) that is entered into by a non-financial counterparty and a financial counterparty which are established in different Member States shall be exempt totally or partially from the requirement laid down in paragraph 3 of this Article, on the basis of a positive decision of the relevant competent authority responsible for supervision of the financial counterparty, provided that the following conditions are fulfilled:\n\n(a) the risk-management procedures of the counterparties are adequately sound, robust and consistent with the level of complexity of the derivative transaction;\n\n(b) there is no current or foreseen practical or legal impediment to the prompt transfer of own funds or repayment of liabilities between the counterparties.\nThe relevant competent authority responsible for supervision of the financial counterparty shall notify any such decision to the competent authority referred to in Article 10(5). The exemption is valid unless the notified competent authority does not agree upon fulfilment of the conditions referred to in point (a) or (b) of the first subparagraph. If there is disagreement between the competent authorities, ESMA may assist those authorities in reaching an agreement in accordance with its powers under Article 19 of Regulation (EU) No 1095/2010.\n11.\nThe counterparty of an intragroup transaction which has been exempted from the requirement laid down in paragraph 3 shall publicly disclose information on the exemption.\nA competent authority shall notify ESMA of any decision adopted pursuant to paragraph 6, 8 or 10, or any notification received pursuant to paragraph 7, 9 or 10, and shall provide ESMA with the details of the intragroup transaction concerned.\n12.\nThe obligations set out in paragraphs 1 to 11 shall apply to OTC derivative contracts entered into between third country entities that would be subject to those obligations if they were established in the Union, provided that those contracts have a direct, substantial and foreseeable effect within the Union or where such obligation is necessary or appropriate to prevent the evasion of any provision of this Regulation.\n\n13.\nESMA shall regularly monitor the activity in derivatives not eligible for clearing in order to identify cases where a particular class of derivatives may pose systemic risk and to prevent regulatory arbitrage between cleared and non-cleared derivative transactions. In particular, ESMA shall, after consulting the ESRB, take action in accordance with Article 5(3) or review the regulatory technical standards on margin requirements laid down in paragraph 14 of this Article and in Article 41.\n14.\nIn order to ensure consistent application of this Article, ESMA shall draft regulatory technical standards specifying:\n\n(a) the procedures and arrangements referred to in paragraph 1;\n\n(b) the market conditions that prevent marking-to-market and the criteria for using marking-to-model referred to in paragraph 2;\n\n(c) the details of the exempted intragroup transactions to be included in the notification referred to in paragraphs 7, 9 and 10;\n\n(d) the details of the information on exempted intragroup transactions referred to in paragraph 11;\n\n(e) the contracts that are considered to have a direct, substantial and foreseeable effect within the Union or the cases where it is necessary or appropriate to prevent the evasion of any provision of this Regulation as referred to in paragraph 12;\nESMA shall submit those draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n15.\nIn order to ensure consistent application of this Article, the ESAs shall develop common draft regulatory technical standards specifying:\n\n(a) the risk-management procedures, including the levels and type of collateral and segregation arrangements, required for compliance with paragraph 3;\n\n\n(c) the procedures for the counterparties and the relevant competent authorities to be followed when applying exemptions under paragraphs 6 to 10;\n\n(d) the applicable criteria referred to in paragraphs 5 to 10 including in particular what should be considered as practical or legal impediment to the prompt transfer of own funds and repayment of liabilities between the counterparties.\n\nThe ESAs shall submit those common draft regulatory technical standards to the Commission by 30 September 2012.\nDepending on the legal nature of the counterparty, power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with either Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 or (EU) No 1095/2010.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 11 PA 15 ALN 1 PTA (b)"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -158,14 +162,15 @@
         "dates_added": [],
         "in_force": "2014-01-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -178,14 +183,47 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Point (b) of Article 11(15), which specified the level of capital required for compliance with paragraph 4, has been removed, leaving the list to continue directly from point (a) to point (c).",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "32012R0648",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0648#art_11",
+              "label": "Art. 11, 32012R0648"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20140101",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20140101#art_11",
+              "label": "Art. 11, 02012R0648-20140101"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -204,6 +242,7 @@
         "after": "Article 50a\nCalculation of KCCP\n1.\nFor the purposes of Article 308 of Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms\nOJ L 176, 27.6.2013,p.1., a CCP shall calculate KCCP as specified in paragraph 2 of this Article for all contracts and transactions it clears for all its clearing members falling within the coverage of the given default fund.\n\n2.\nA CCP shall calculate the hypothetical capital (KCCP) as follows:KCCP = ΣimaxEBRMi – IMi – DFi;0 · RW · capital ratio\nwhere:\n\nEBRMi\nexposure value before risk mitigation that is equal to the exposure value of the CCP to clearing member i arising from all the contracts and transactions with that clearing member, calculated without taking into account the collateral posted by that clearing member;\nIMi\nthe initial margin posted to the CCP by clearing member i;\nDFi\nthe pre-funded contribution of clearing member i;\nRW\na risk weight of 20 %;\ncapital ratio\n8 %.\nAll values in the formula in the first subparagraph shall relate to the valuation at the end of the day before the margin called on the final margin call of that day is exchanged.\n3.\nA CCP shall undertake the calculation required by paragraph 2 at least quarterly or more frequently where required by the competent authorities of those of its clearing members which are institutions.\n4.\nFor the purpose of paragraph 3, EBA shall develop draft implementing technical standards to specify the following:\n\n(a) the frequency and dates of the calculation laid down in paragraph 2;\n\n(b) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of calculation and reporting than those referred to in point (a).\nEBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No1093/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -296,6 +335,7 @@
         "after": "Article 50b\nGeneral rules for the calculation of KCCP\nFor the purposes of the calculation laid down in Article 50a(2), the following shall apply:\n\n(a) a CCP shall calculate the value of the exposures it has to its clearing members as follows:\n\n(i) for exposures arising from contracts and transactions listed in Article 301(1)(a) and (d) of Regulation (EU) No 575/2013 it shall calculate them in accordance with the mark-to-market method laid down in Article 274 thereof;\n\n(ii) for exposures arising from contracts and transactions listed in Article 301(1)(b), (c) and (e) of Regulation (EU) No 575/2013 it shall calculate them in accordance with the Financial Collateral Comprehensive Method specified in Article 223 of that Regulation with supervisory volatility adjustments, specified in Articles 223 and 224 of that Regulation. The exception set out in point (a) of Article 285(3) of that Regulation, shall not apply;\n\n(iii) for exposures arising from transactions not listed in Article 301(1) of Regulation (EU) No 575/2013 and which entails settlement risk only it shall calculate them in accordance with Part Three, Title V of that Regulation;\n\n(b) for institutions that fall under the scope of Regulation (EU) No 575/2013 the netting sets are the same as those defined in Part Three, Title II of that Regulation;\n\n(c) when calculating the values referred to in point (a), the CCP shall subtract from its exposures the collateral posted by its clearing members, appropriately reduced by the supervisory volatility adjustments in accordance with the Financial Collateral Comprehensive Method specified in Article 224 of Regulation (EU) No 575/2013;\n\n(e) where a CCP has exposures to one or more CCPs it shall treat any such exposures as if they were exposures to clearing members and include any margin or pre-funded contributions received from those CCPs in the calculation of KCCP;\n\n\n(f) where a CCP has in place a binding contractual arrangement with its clearing members that allows it to use all or part of the initial margin received from its clearing members as if they were pre-funded contributions, the CCP shall consider that initial margin as prefunded contributions for the purposes of the calculation in paragraph 1 and not as initial margin;\n\n(h) when applying the Mark-to-Market Method as set out in Article 274 of Regulation (EU) No 575/2013, a CCP shall replace the formula in point (c)(ii) of Article 298(1) of that Regulation with the following:\nPCEred = 0.15 · PCEgross + 0.85 · NGR · PCEgross\nwhere the numerator of NGR is calculated in accordance with Article 274(1) of that Regulation and just before the variation margin is actually exchanged at the end of the settlement period, and the denominator is gross replacement cost;\n\n(i) where a CCP cannot calculate the value of NGR as set out in point (c)(ii) of Article 298(1) of Regulation (EU) No 575/2013, it shall:\n\n(i) notify those of its clearing members which are institutions and their competent authorities about its inability to calculate NGR and the reasons why it is unable to carry out the calculation;\n\n(ii) for a period of three months, it may use a value of NGR of 0,3 to perform the calculation of PCEred specified in point (h) of this Article;\n\n(j) where, at the end of the period specified in point (ii) of point (i), the CCP would still be unable to calculate the value of NGR, it shall do the following:\n\n(i) stop calculating KCCP;\n\n(ii) notify those of its clearing members which are institutions and their competent authorities that it has stopped calculating KCCP;\n\n(k) for the purpose of calculating the potential future exposure for options and swaptions in accordance with the Mark-to-Market Method specified in Article 274 of Regulation (EU) No 575/2013, a CCP shall multiply the notional amount of the contract by the absolute value of the option's delta (δV/ δp) as set out in point (a) of Article 280(1) of that Regulation;\n\n\n(l) where a CCP has more than one default fund, it shall carry out the calculation laid down in Article 50a(2) for each default fund separately.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -369,6 +409,7 @@
         "after": "Article 50c\nReporting of information\n1.\nFor the purposes of Article 308 of Regulation (EU) No 575/2013, a CCP shall report the following information to those of its clearing members which are institutions and to their competent authorities:\n\n(a) the hypothetical capital (KCCP);\n\n(b) the sum of pre-funded contributions (DFCM);\n\n(c) the amount of its pre-funded financial resources that it is required to use — by law or due to a contractual agreement with its clearing members — to cover its losses following the default of one or more of its clearing members before using the default fund contributions of the remaining clearing members (DFCCP);\n\n(d) the total number of its clearing members (N);\n\n(e) the concentration factor (β), as set out in Article 50d.\nWhere the CCP has more than one default fund, it shall report the information in the first subparagraph for each default fund separately.\n2.\nThe CCP shall notify those of its clearing members which are institutions at least quarterly or more frequently where required by the competent authorities of those clearing members.\n3.\nEBA shall develop draft implementing technical standards to specify the following:\n\n(a) the uniform template for the purpose of the reporting specified in paragraph 1;\n\n(b) the frequency and dates of the reporting specified in paragraph 2;\n\n(c) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of reporting than those referred to in point (b).\nEBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No1093/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -461,6 +502,7 @@
         "after": "Article 50d\nCalculation of specific items to be reported by the CCP\nFor the purposes of Article 50c, the following shall apply:\n\n(a) where the rules of a CCP provide that it use part or all of its financial resources in parallel to the pre-funded contributions of its clearing members in a manner that makes those resources equivalent to pre-funded contributions of a clearing member in terms of how they absorb the losses incurred by the CCP in the case of the default or insolvency of one or more of its clearing members, the CCP shall add the corresponding amount of those resources to DFCM;\n\n(b) where the rules of a CCP provide that it use part or all of its financial resources to cover its losses due to the default of one or more of its clearing members after it has depleted its default fund, but before it calls on the contractually committed contributions of its clearing members, the CCP shall add the corresponding amount of those additional financial resources DFCCPa to the total amount of pre-funded contributions (DF) as follows:\nDF = DFCCP + DFCM + DFCCPa.\n\n(c) a CCP shall calculate the concentration factor (β) in accordance with the following formula:\nβ = PCEred,1 + PCEred,2ΣiPCEred,i\nwhere:\n\nPCEred,i\nthe reduced figure for potential future credit exposure for all contracts and transaction of a CCP with clearing member i;\nPCEred,1\nthe reduced figure for potential future credit exposure for all contracts and transaction of a CCP with the clearing member that has the largest PCEred value;\nPCEred,2\nthe reduced figure for potential future credit exposure for all contracts and transaction of a CCP with the clearing member that has the second largest PCEred value.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -536,6 +578,7 @@
         "changed_within": [
           "AR 89 PA 5a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -652,6 +695,7 @@
         "available": true,
         "units": [
           "AR 1",
+          "AR 11",
           "AR 50a",
           "AR 50b",
           "AR 50c",
@@ -718,27 +762,16 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 6,
+        "left_units": 7,
         "right_units": 3,
-        "shared": 2,
-        "precision": 0.3333333333333333,
-        "recall": 0.6666666666666666,
-        "f1": 0.4444444444444444,
-        "kind_mismatches": 0
+        "shared": 3,
+        "precision": 0.42857142857142855,
+        "recall": 1.0,
+        "f1": 0.6,
+        "kind_mismatches": 1
       }
     ],
     "disagreements": [
-      {
-        "unit": "AR 11",
-        "reason": "seen by corpus_metadata, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": []
-      },
       {
         "unit": "AR 50a",
         "reason": "seen by structural_diff, not by corpus_metadata",
@@ -812,9 +845,7 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 11"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": []
   },
   "explain": {
@@ -877,9 +908,28 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 9120,
+        "output_tokens": 140,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
+    {
+      "location": "AR 11",
+      "occurrence": 0,
+      "digest": "sha256:5bcc086822e9bd5c29e3195d9c03de95b45d28abae7cb78369d7872d483764ad"
+    },
     {
       "location": "AR 50a",
       "occurrence": 0,
