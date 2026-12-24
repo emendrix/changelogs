@@ -192,17 +192,17 @@
       "in_force": [
         "2021-02-13"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32016R1011/changes/02016R1011-20210213.json",
-      "sha256": "13a4d49991314d343c600eb71164bd20de2da336e9d40b4c120a9c0344f07386",
+      "sha256": "8a88634bdb201f10abc4c669d2c01c88b0ac356725a7b99d7cf7add8c220052b",
       "diff_only": false,
       "counts": {
         "touched": 11,
         "substantive": 11,
         "date_only": 0,
         "textless": 0,
-        "disputed": 3,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 0
       },
@@ -226,6 +226,10 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
@@ -948,15 +952,15 @@
         "version": "02016R1011-20210213",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "metadata_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
-          "corpus_metadata": "absent",
+          "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
         "text": "after",
-        "in_force": null,
+        "in_force": "2021-02-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
@@ -974,15 +978,15 @@
         "version": "02016R1011-20210213",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "metadata_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
-          "corpus_metadata": "absent",
+          "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
         "text": "after",
-        "in_force": null,
+        "in_force": "2021-02-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
@@ -1000,15 +1004,15 @@
         "version": "02016R1011-20210213",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "metadata_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
-          "corpus_metadata": "absent",
+          "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
         "text": "after",
-        "in_force": null,
+        "in_force": "2021-02-13",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],

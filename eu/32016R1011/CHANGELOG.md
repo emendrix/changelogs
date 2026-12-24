@@ -1985,7 +1985,7 @@ Paragraph 2 now groups the evidence power with Article 51(2) and Article 25(2) d
 ### `02016R1011-20191210` → `02016R1011-20210213`
 
 - **Act** `eu:32016R1011` · **In force** 2021-02-13 · **Detected** 2026-08-13
-- **Touched** 11 provisions — 11 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Touched** 11 provisions — 11 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 4 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 59 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02016R1011-20191210` · `v2` = `02016R1011-20210213`
@@ -2096,8 +2096,6 @@ The new article also directs the Commission to hold a public consultation by 31 
 
 *amended by* `32021R0168`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 23a is added, setting out that the Chapter's rules on statutory replacement of a benchmark apply to contracts or financial instruments under Directive 2014/65/EU that reference a benchmark and are subject to the law of a Member State, and to contracts referencing a benchmark where all parties are established in the Union and the contract is subject to a third-country law that does not provide for an orderly wind-down of the benchmark. [Art. 23a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20210213#art_23a)
 
 *after* (`02016R1011-20210213`)
@@ -2111,8 +2109,6 @@ A new Article 23a is added, setting out that the Chapter's rules on statutory re
 **INSERTED · Art. 23b — Replacement of a benchmark by Union law** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32021R0168`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 23b is an entirely new provision that did not exist in the earlier version of the text, setting out rules for the Commission to designate a replacement for a benchmark in specified circumstances. [Art. 23b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20210213#art_23b)
 
@@ -2133,8 +2129,6 @@ The new article covers which benchmarks it applies to, the triggering events for
 **INSERTED · Art. 23c — Replacement of a benchmark by national law** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32021R0168`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article that allows the national competent authority of a Member State where the majority of a benchmark's contributors is located to designate one or more replacements for a benchmark under certain listed conditions. [Art. 23c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20210213#art_23c)
 

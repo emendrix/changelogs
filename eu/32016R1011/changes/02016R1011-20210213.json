@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 11,
     "unchanged_units": 59,
-    "disputed": 3
+    "disputed": 0
   },
   "counts": {
     "touched": 11,
     "substantive": 11,
     "date_only": 0,
     "textless": 0,
-    "disputed": 3,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -53,6 +53,7 @@
           "AR 2 PA 2 ALN 1 PTA (h)",
           "AR 2 PA 2 ALN 1 PTA (i)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -157,6 +158,7 @@
           "AR 3 PA 1 ALN 1 PO 22a",
           "AR 3 PA 1 ALN 1 PO 24 PTA (a) PTI (i)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -180,7 +182,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32021R0168 R; 32021R0168 J",
+            "detail": "32021R0168 J; 32021R0168 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -271,6 +273,7 @@
         "after": "Article 18a\nSpot foreign exchange benchmarks\n1. The Commission may designate a spot foreign exchange benchmark that is administered by administrators located outside the Union where both of the following criteria are fulfilled:\n(a) the spot foreign exchange benchmark references a spot exchange rate of a third-country currency that is not freely convertible; and\n(b) the spot foreign exchange benchmark is used on a frequent, systematic and regular basis to hedge against adverse foreign exchange rate movements.\n2. By 31 December 2022, the Commission shall conduct a public consultation to identify spot foreign exchange benchmarks that fulfil the criteria laid down in paragraph 1.\n3. By 15 June 2023, the Commission shall adopt a delegated act in accordance with Article 49 to create a list of spot foreign exchange benchmarks that fulfil the criteria laid down in paragraph 1 of this Article. The Commission shall update that list as appropriate.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -373,6 +376,7 @@
         "after": "Article 23a\nScope of the statutory replacement of a benchmark\nThis Chapter applies to:\n(a) any contract, or any financial instrument as defined in Directive 2014/65/EU, that references a benchmark and is subject to the law of one of the Member States; and\n(b) any contract, the parties to which are all established in the Union, that references a benchmark and that is subject to the law of a third country and where that law does not provide for the orderly wind-down of a benchmark.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -382,7 +386,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-02-13",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -396,9 +400,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "13 annotations in (2019-12-10, 2021-02-13]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via TIS III CHA 4A: 32021R0168 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -408,8 +414,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -454,6 +460,7 @@
         "after": "Article 23b\nReplacement of a benchmark by Union law\n1. This Article shall apply to:\n(a) benchmarks designated as critical by an implementing act adopted pursuant to point (a) or (c) of Article 20(1);\n(b) benchmarks based on the contribution of input data if their cessation or wind-down would significantly disrupt the functioning of financial markets in the Union; and\n(c) third-country benchmarks if their cessation or wind-down would significantly disrupt the functioning of financial markets in the Union or pose a systemic risk to the financial system in the Union.\n2. The Commission may designate one or more replacements for a benchmark provided that any of the following events has occurred:\n(a) the competent authority for the administrator of that benchmark has issued a public statement, or has published information, in which it is announced that that benchmark no longer reflects the underlying market or economic reality; in the case of a benchmark designated as critical by an implementing act adopted pursuant to point (a) or (c) of Article 20(1), the competent authority shall make such an announcement only where, following the exercise of the powers set out in Article 23, the benchmark still does not reflect the underlying market or economic reality;\n(b) the administrator of that benchmark, or a person acting on behalf of that administrator, has issued a public statement, or has published information, or such public statement has been made or such information has been published, in which it is announced that that administrator will commence the orderly wind-down of that benchmark or will cease to provide that benchmark or certain tenors or certain currencies for which that benchmark is calculated permanently or indefinitely, provided that, at the time of the issuance of the statement or the publication of the information, there is no successor administrator that will continue to provide that benchmark;\n(c) the competent authority for the administrator of that benchmark or any entity with insolvency or resolution authority over such administrator has issued a public statement, or has published information, in which it is stated that the administrator will commence the orderly wind-down of that benchmark or will cease to provide that benchmark or certain tenors or certain currencies for which that benchmark is calculated permanently or indefinitely, provided that, at the time of the issuance of the statement or the publication of the information, there is no successor administrator that will continue to provide that benchmark; or\n(d) the competent authority for the administrator of that benchmark withdraws or suspends the authorisation in accordance with Article 35 or the recognition in accordance with Article 32(8) or requires the cessation of the endorsement in accordance with Article 33(6), provided that, at the time of the withdrawal or suspension or the cessation of endorsement, there is no successor administrator that will continue to provide that benchmark and its administrator will commence the orderly wind-down of that benchmark or will cease to provide that benchmark or certain tenors or certain currencies for which that benchmark is calculated permanently or indefinitely.\n3. For the purposes of paragraph 2 of this Article, the replacement for a benchmark shall replace all references to that benchmark in contracts and financial instruments as referred to in Article 23a where those contracts and financial instruments contain:\n(a) no fallback provision; or\n(b) no suitable fallback provisions.\n4. For the purpose of point (b) of paragraph 3, a fallback provision shall be deemed unsuitable if:\n(a) it does not provide for a permanent replacement for the benchmark in cessation; or\n(b) its application requires consent from third parties that has been denied; or\n(c) it provides for a replacement for a benchmark which no longer reflects or significantly diverges from the underlying market or the economic reality that the benchmark in cessation is intended to measure, and its application could have an adverse impact on financial stability.\n5. The replacement for a benchmark agreed as a contractual fallback rate no longer reflects or significantly diverges from the underlying market or the economic reality that the benchmark in cessation is intended to measure, and could have an adverse impact on financial stability, where:\n(a) that has been established by the relevant national authority on the basis of a horizontal assessment of a specific type of contractual arrangement that has been performed following a motivated request of at least one interested party, and after having consulted the relevant stakeholders;\n(b) following an assessment in accordance with point (a), one of the parties to the contract or financial instrument has objected to the contractually agreed fallback provision at the latest three months before the cessation of the benchmark; and\n(c) following an objection pursuant to point (b), the parties to the contract or financial instrument have not agreed on an alternative replacement for the benchmark at the latest one working day before the cessation of that benchmark.\n6. For the purposes of point (c) of paragraph 4, the relevant national authority shall, without undue delay, inform the Commission and ESMA of its assessment referred to in point (a) of paragraph 5. Where entities in more than one Member State could be affected by the assessment, the relevant authorities of all those Member States shall conduct the assessment jointly.\n7. Member States shall designate a relevant authority that is in the position to conduct the assessment referred to in point (a) of paragraph 5. Member States shall inform the Commission and ESMA of the designation of the relevant authorities by 14 August 2021.\n8. The Commission shall adopt implementing acts to designate one or more replacements for a benchmark in accordance with the examination procedure referred to in Article 50(2) where any of the events referred to in paragraph 2 of this Article have occurred.\n9. An implementing act as referred to in paragraph 8 shall include the following:\n(a) the replacement or replacements for a benchmark;\n(b) the spread adjustment, including the method for determining such spread adjustment, that is to be applied to the replacement for a benchmark in cessation on the date of the replacement for each particular term to account for the effects of the transition or change from the benchmark to be wound down to its replacement;\n(c) the corresponding essential conforming changes that are associated with and reasonably necessary for the use or application of a replacement for a benchmark; and\n(d) the date from which the replacement or replacements for a benchmark applies.\n10. When adopting an implementing act as referred to in paragraph 8, the Commission shall take into account available recommendations on the replacement for a benchmark, the corresponding conforming changes and the spread adjustment made by the central bank responsible for the currency area in which the relevant benchmark is being wound down, or by the alternative reference rate working group operating under the auspices of the public authorities or the central bank. Before adopting the implementing act, the Commission shall conduct a public consultation and shall take into account the recommendations of other relevant stakeholders, including the competent authority of the benchmark administrator and ESMA.\n11. Notwithstanding point (c) of paragraph (5) of this Article, a replacement for a benchmark designated by the Commission in accordance with paragraph 2 of this Article shall not apply where all parties or the required majority of parties to a contract or financial instrument referred to in Article 23a have agreed to apply a different replacement for a benchmark whether before or after the date of application of the implementing act referred to in paragraph 8 of this Article.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -463,7 +470,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-02-13",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -477,9 +484,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "13 annotations in (2019-12-10, 2021-02-13]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via TIS III CHA 4A: 32021R0168 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -489,8 +498,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -554,6 +563,7 @@
         "after": "Article 23c\nReplacement of a benchmark by national law\n1. The national competent authority of a Member State where the majority of contributors is located may designate one or more replacements for a benchmark as referred to in point (b) of Article 20(1), provided that any of the following events has occurred:\n(a) the competent authority for the administrator of that benchmark has issued a public statement, or has published information, in which it is announced that that benchmark no longer reflects the underlying market or economic reality; the competent authority shall make such an announcement only where, following the exercise of the powers set out in Article 23, the benchmark still does not reflect the underlying market or economic reality;\n(b) the administrator of that benchmark, or a person acting on behalf of that administrator, has issued a public statement, or has published information, or such public statement has been made or such information has been published, in which it is announced that that administrator will commence the orderly wind-down of that benchmark or will cease to provide that benchmark or certain tenors or certain currencies for which that benchmark is calculated permanently or indefinitely, provided that, at the time of the issuance of the statement or the publication of the information, there is no successor administrator that will continue to provide that benchmark;\n(c) the competent authority for the administrator of that benchmark or any entity with insolvency or resolution authority over such administrator has issued a public statement, or has published information, in which it is stated that that administrator will commence the orderly wind-down of that benchmark or will cease to provide that benchmark or certain tenors or certain currencies for which that benchmark is calculated permanently or indefinitely, provided that, at the time of the issuance of the statement or the publication of the information, there is no successor administrator that will continue to provide that benchmark; or\n(d) the competent authority for the administrator of that benchmark withdraws or suspends the authorisation in accordance with Article 35, provided that, at the time of the withdrawal or suspension, there is no successor administrator that will continue to provide that benchmark and its administrator will commence the orderly wind-down of that benchmark or will cease to provide that benchmark or certain tenors or certain currencies for which that benchmark is calculated permanently or indefinitely.\n2. Where a Member State designates one or more replacements for a benchmark in accordance with paragraph 1, the competent authority of that Member State shall immediately notify the Commission and ESMA thereof.\n3. The replacement for a benchmark shall replace all references to that benchmark in contracts and financial instruments as referred to in Article 23a where both of the following conditions are fulfilled:\n(a) those contracts or financial instruments reference the benchmark in cessation on the date on which the national law designating the replacement for a benchmark becomes applicable; and\n(b) those contracts or financial instruments contain no fallback provision or contain a fallback provision that does not provide for a permanent replacement for the benchmark in cessation.\n4. A replacement for a benchmark designated by a competent authority in accordance with paragraph 1 of this Article shall not apply where all parties or the required majority of the parties to a contract or financial instrument as referred to in Article 23a have agreed to apply a different replacement for a benchmark whether before or after the date of application of the relevant provision of national law.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -563,7 +573,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-02-13",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -577,9 +587,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "13 annotations in (2019-12-10, 2021-02-13]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via TIS III CHA 4A: 32021R0168 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -589,8 +601,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -656,6 +668,7 @@
         "changed_within": [
           "AR 28 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -804,6 +817,7 @@
         "changed_within": [
           "AR 29 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -909,6 +923,7 @@
           "AR 49 PA 3a",
           "AR 49 PA 6a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1048,6 +1063,7 @@
           "AR 51 PA 5 ALN 1",
           "AR 51 PA 5 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1168,6 +1184,7 @@
           "AR 54 PA 6 ALN 1",
           "AR 54 PA 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1298,7 +1315,8 @@
           "AR 54"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1313,46 +1331,13 @@
           "AR 51",
           "AR 54"
         ],
-        "note": "13 annotations in (2019-12-10, 2021-02-13]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "13 annotations in (2019-12-10, 2021-02-13]; 1 annotations named a part, chapter, title or recital and are not counted as units",
         "claims": [
           {
-            "location": "AR 3 PA 1 PO 24 PTA (a) PTI (i)",
-            "change_type": "MODIFIED",
+            "location": "AR 49 PA 3a",
+            "change_type": "INSERTED",
             "in_force": "2021-02-13",
-            "source": "32021R0168 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0168",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 51 PA 5",
-            "change_type": "MODIFIED",
-            "in_force": "2021-02-13",
-            "source": "32021R0168 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0168",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 28 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2021-02-13",
-            "source": "32021R0168 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0168",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 54 PA 6",
-            "change_type": "MODIFIED",
-            "in_force": "2021-02-13",
-            "source": "32021R0168 R",
+            "source": "32021R0168 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0168",
@@ -1361,28 +1346,6 @@
           },
           {
             "location": "AR 2 PA 2 PTA (i)",
-            "change_type": "INSERTED",
-            "in_force": "2021-02-13",
-            "source": "32021R0168 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0168",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29 PA 1a",
-            "change_type": "INSERTED",
-            "in_force": "2021-02-13",
-            "source": "32021R0168 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0168",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 3 PA 1 PO 22a",
             "change_type": "INSERTED",
             "in_force": "2021-02-13",
             "source": "32021R0168 J",
@@ -1404,17 +1367,6 @@
             }
           },
           {
-            "location": "AR 49 PA 6a",
-            "change_type": "INSERTED",
-            "in_force": "2021-02-13",
-            "source": "32021R0168 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0168",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 18a",
             "change_type": "INSERTED",
             "in_force": "2021-02-13",
@@ -1426,7 +1378,91 @@
             }
           },
           {
-            "location": "AR 49 PA 3a",
+            "location": "AR 51 PA 5",
+            "change_type": "MODIFIED",
+            "in_force": "2021-02-13",
+            "source": "32021R0168 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0168",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 49 PA 6a",
+            "change_type": "INSERTED",
+            "in_force": "2021-02-13",
+            "source": "32021R0168 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0168",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 29 PA 1a",
+            "change_type": "INSERTED",
+            "in_force": "2021-02-13",
+            "source": "32021R0168 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0168",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 54 PA 6",
+            "change_type": "MODIFIED",
+            "in_force": "2021-02-13",
+            "source": "32021R0168 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0168",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 PA 1 PO 22a",
+            "change_type": "INSERTED",
+            "in_force": "2021-02-13",
+            "source": "32021R0168 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0168",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 3 PA 1 PO 24 PTA (a) PTI (i)",
+            "change_type": "MODIFIED",
+            "in_force": "2021-02-13",
+            "source": "32021R0168 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0168",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 28 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2021-02-13",
+            "source": "32021R0168 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0168",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "TIS III CHA 4A",
+            "members": [
+              "AR 23a",
+              "AR 23b",
+              "AR 23c"
+            ],
             "change_type": "INSERTED",
             "in_force": "2021-02-13",
             "source": "32021R0168 J",
@@ -1610,20 +1646,22 @@
               "display_name": "Regulation (EU) 2021/168 of the European Parliament and of the Council of 10 February 2021 amending Regulation (EU) 2016/1011 as regards the exemption of certain third-country spot foreign exchange benchmarks and the designation of replacements for certain benchmarks in cessation, and amending Regulation (EU) No 648/2012 (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 11,
+        "left_units": 8,
         "right_units": 8,
         "shared": 8,
-        "precision": 0.7272727272727273,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.8421052631578948,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 3
       },
       {
         "left": "structural_diff",
@@ -1634,99 +1672,26 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 8,
-        "right_units": 11,
+        "right_units": 8,
         "shared": 8,
         "precision": 1.0,
-        "recall": 0.7272727272727273,
-        "f1": 0.8421052631578948,
-        "kind_mismatches": 0
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 3
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 23a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 23b",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 23c",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1821,6 +1786,20 @@
       "kind": "signals",
       "repaired_on": "2026-10-08",
       "addressed": 12,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 11,
       "repaired": 4,
       "remaining": 0,
       "usage": {
