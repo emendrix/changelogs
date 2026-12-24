@@ -8555,13 +8555,13 @@ Because both texts were cut short before their end, any further differences beyo
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-Table entries: 1527 added, 1152 amended (3 only in spacing, dash forms or accents), 0 removed: Index No 001-002-00-4, Index No 003-003-00-5, Index No 005-006-00-7, Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 005-013-00-5, Index No 005-014-00-0 and 2669 more
+Table entries: 1527 added, 1152 amended (3 only in spacing, dash forms or accents), 19 removed: Index No 001-002-00-4, Index No 003-003-00-5, Index No 005-006-00-7, Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 005-013-00-5, Index No 005-014-00-0 and 2688 more
 
-The table of hazardous substance entries in Part 3 has been revised, with some entries such as aluminium lithium hydride and dibutyltin hydrogen borate given different classification, labelling and specific concentration limit details, and new entries such as isobutyllithium and several boron and borate substances added. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
+The table of harmonised classification and labelling entries in Part 3 has additional substance entries inserted, such as isobutyllithium and several boron and perborate compounds, that were not present before, alongside revised classification, labelling and specific concentration limit data for some existing entries like aluminium lithium hydride and dibutyltin hydrogen borate. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
 
-The introductory text of sections 1, 1.1 and 1.1.4.4 is substantively unchanged, with only formatting differences such as line breaks and spacing visible between the two versions. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
+The introductory and explanatory text of Annex VI in sections 1, 1.1 and 1.1.4.4 is substantially unchanged in wording between the two versions, aside from formatting differences and the removal of the reference symbol shown after the word reference in the non-conformity note. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
 
-Because both texts are truncated before the full extent of the Table 3.1 changes can be seen, only the differences shown above can be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
+Because both texts are truncated before the end of Table 3.1 and Part 3, the full extent of entries added, removed or altered beyond the visible portion cannot be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
 
 *before* (`32008R1272`)
 
@@ -8596,6 +8596,6 @@ Because both texts are truncated before the full extent of the Table 3.1 changes
 >
 >
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1968671 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1964683 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20101201 -->
 
