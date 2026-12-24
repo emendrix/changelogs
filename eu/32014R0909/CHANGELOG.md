@@ -396,9 +396,9 @@ Paragraph 2 replaces the single annual 30 April deadline with a differentiated s
 ### `02014R0909-20220622` → `02014R0909-20240116`
 
 - **Act** `eu:32014R0909` · **In force** 2024-01-16 · **Detected** 2026-08-13
-- **Touched** 37 provisions — 35 substantive · 0 date-only · 2 with no text · **5 disputed**
-- **Diff** 7 inserted · 29 modified · 1 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 37 provisions — 37 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Diff** 7 inserted · 29 modified · 1 deleted · 0 renumbered · 0 deferred · 46 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02014R0909-20220622` · `v2` = `02014R0909-20240116`
 
 ---
@@ -499,7 +499,7 @@ The delegated-act and regulatory-technical-standard mandates have been reworded 
 
 **INSERTED · Art. 7a — Mandatory buy-in process** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 A new Article 7a is inserted, setting out a mandatory buy-in process that the Commission may activate by implementing act for specified financial instruments or categories of transactions, subject to conditions concerning the effectiveness of the existing penalty mechanism and effects on Union financial stability. [Art. 7a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_7a)
 
@@ -654,13 +654,13 @@ The rest of Article 20, including paragraphs 1 through 4 and the first sentence 
 
 **MODIFIED · Art. 22 — Review and evaluation** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 22 PA 1 ALN 1`, `AR 22 PA 1 ALN 2`, `AR 22 PA 1 ALN 3`, `AR 22 PA 6 ALN 1`, `AR 22 PA 6 ALN 2`, `AR 22 PA 6 ALN 3`, `AR 22 PA 6 ALN 4`, `AR 22 PA 6 ALN 5`, `AR 22 PA 6 ALN 6`, `AR 22 PA 6 ALN 7`, `AR 22 PA 7 ALN 1`, `AR 22 PA 10 ALN 1 PTA (b)`, `AR 22 PA 10 ALN 2`, `AR 22 PA 11 ALN 2` · *dates* -2015-06-18 +2025-01-17 · *amended by* `32023R2845`
+*within* `AR 22 PA 1 ALN 1`, `AR 22 PA 1 ALN 2`, `AR 22 PA 1 ALN 3`, `AR 22 PA 6 ALN 1`, `AR 22 PA 6 ALN 2`, `AR 22 PA 6 ALN 3`, `AR 22 PA 6 ALN 4`, `AR 22 PA 6 ALN 5`, `AR 22 PA 6 ALN 6`, `AR 22 PA 6 ALN 7`, `AR 22 PA 7 ALN 1`, `AR 22 PA 10 ALN 1 PTA (b)`, `AR 22 PA 10 ALN 2`, `AR 22 PA 11 ALN 2`, `AR 22 PA 2`, `AR 22 PA 3`, `AR 22 PA 4` · *dates* -2015-06-18 +2025-01-17 · *amended by* `32023R2845`
 
-Paragraph 1 now requires the competent authority to review the CSD's arrangements including the plans referred to in Article 22a, adds stability of financial markets as a factor to evaluate, replaces the annual review requirement with a review at least every three years, and moves the frequency-setting language into this paragraph while adding risk profile as a factor. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_22) [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_22)
+The review and evaluation duty in paragraph 1 was changed from an annual review to a review covering plans referred to in Article 22a, with risk evaluation now also referencing stability of the financial markets, and the frequency was changed from at least annual to at least every three years, with the factor of risk profile added to the considerations for setting frequency and depth, while the former separate paragraphs on recovery and resolution plans were removed. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_22) [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_22)
 
-Paragraph 6 no longer simply requires early consultation of relevant authorities on the securities settlement systems, but instead sets out a detailed procedure involving transmission of information, a three-month window for consulted authorities to issue reasoned opinions, a deemed positive opinion if no response is given, a one-month response requirement for the competent authority when a negative opinion is received, referral of unresolved negative opinions to ESMA, and a requirement that negative opinions state full and detailed reasons. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_22) [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_22)
+Paragraph 6 was expanded from a simple duty to consult relevant authorities into a detailed consultation procedure involving transmission of information, timelines for reasoned opinions, deemed positive opinions on silence, a reasoning requirement for disagreement, referral to ESMA, and a final decision requirement with written explanation. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_22) [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_22)
 
-Paragraph 7 changes the annual reporting requirement to an unqualified obligation to inform, adds ESMA and, where applicable, the college referred to in Article 24a as recipients of the results of the review and evaluation, and paragraphs 10 and 11 replace the 18 June 2015 submission deadline for draft technical standards with 17 January 2025. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_22) [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_22)
+Paragraph 7 now requires informing ESMA and, where applicable, the college referred to in Article 24a in addition to the relevant authorities and the authority under Article 67 of Directive 2014/65/EU, and the deadlines in paragraphs 10 and 11 for submitting draft technical standards were changed from 18 June 2015 to 17 January 2025. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_22) [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_22)
 
 *before* (`02014R0909-20220622`)
 
@@ -680,9 +680,10 @@ Paragraph 7 changes the annual reporting requirement to an unqualified obligatio
 > 1. The competent authority shall review the arrangements, strategies, processes and mechanisms implemented by a CSD, including the plans referred to in Article 22a, with respect to compliance with this Regulation and evaluate the risks to which the CSD is, or might be, exposed or which it creates for the smooth functioning of securities markets or stability of the financial markets.
 > The competent authority shall establish the frequency and depth of the review and evaluation referred to in the first subparagraph having regard to the size, systemic importance, risk profile, nature, scale and complexity of the activities of the CSD concerned.
 > The review and evaluation shall take place at least every three years.
-> 2. The competent authority shall require the CSD to submit to the competent authority an adequate recovery plan to ensure continuity of its critical operations.
-> 3. The competent authority shall ensure that an adequate resolution plan is established and maintained for each CSD so as to ensure continuity of at least its core functions, having regard to the size, systemic importance, nature, scale and complexity of the activities of the CSD concerned and any relevant resolution plan established in accordance with Directive 2014/59/EU.
-> 4. The competent authority shall establish the frequency and depth of the review and evaluation referred to in paragraph 1 having regard to the size, systemic importance, nature, scale and complexity of the act […truncated by emendrix: 4033 characters omitted…]
+> 5. The competent authority shall subject the CSD to on-site inspections.
+> 6. When performing the review and evaluation referred to in paragraph 1, the competent authority shall, at an early stage, transmit the necessary information to the relevant authorities and, where applicable, the authority referred to in Article 67 of Directive 2014/65/EU, and consult them on whether the requirements of this Regulation or other requirements of Union law are met by the CSD as regards the functioning of the securities settlement systems operated by the CSD.
+> The consulted authorities may issue a reasoned opinion within their areas of competence within three months of receipt of the information from the competent authority.
+> Where a consulted authority do […truncated by emendrix: 3183 characters omitted…]
 
 **INSERTED · Art. 22a — Plans for recovery and orderly wind-down** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -741,13 +742,13 @@ A new final paragraph is added allowing ESMA to issue guidelines specifying the 
 
 **MODIFIED · Art. 24 — Cooperation between authorities of the home Member State and of the host Member State and peer review** · applies from: unchanged
 
-*within* `AR 24 PA 1 ALN 2`, `AR 24 PA 1 ALN 3`, `AR 24 PA 3 ALN 1`, `AR 24 PA 5 ALN 1`, `AR 24 PA 5 ALN 2`, `AR 24 PA 5 ALN 3` · *amended by* `32023R2845`
+*within* `AR 24 PA 1 ALN 2`, `AR 24 PA 1 ALN 3`, `AR 24 PA 3 ALN 1`, `AR 24 PA 5 ALN 1`, `AR 24 PA 5 ALN 2`, `AR 24 PA 5 ALN 3`, `AR 24 PA 4`, `AR 24 PA 7` · *amended by* `32023R2845`
 
-Paragraph 1 gains new text allowing the home Member State competent authority to invite staff from host Member State authorities and from ESMA to take part in on-site inspections, and requiring that authority to transmit inspection findings and information on remedial actions or penalties to ESMA and to the college referred to in Article 24a. [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_24)
+Paragraph 1 now adds that the home Member State competent authority may invite staff from host Member State authorities and from ESMA to take part in on-site inspections, and that it shall transmit the findings of those inspections, along with information on remedial actions or penalties, to ESMA and to the college referred to in Article 24a. [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_24)
 
-Paragraph 3 now specifies that the identity information to be communicated concerns issuers established in the host Member State and participants holding financial instruments constituted under host Member State law, ties the securities settlement systems reference to core services under Section A, points 1 and 2, of the Annex, and limits the other relevant information to activities of a CSD providing core services in the host Member State through a branch, none of which appeared in the earlier text. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_24)
+Paragraph 3 narrows the information to be communicated by the home authority to the identity of issuers established in the host Member State and of participants holding financial instruments constituted under host Member State law, tying this to core services under Section A points 1 and 2 of the Annex provided through a branch, where the prior text referred more broadly to issuers and participants in the CSD's securities settlement systems. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_24)
 
-Paragraph 5 changes the host authority's action from referring findings to the home authority and ESMA to informing the home authority, ESMA and the college referred to in Article 24a, replaces "infringement" with "breach" and removes the phrase about measures proving inadequate, adds an obligation to inform ESMA and that college of measures taken without undue delay, and rewords the referral option so either the host or the home authority, rather than both, may refer the matter to ESMA. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_24)
+Paragraph 5 changes the host authority's action on finding a breach from referring findings to now informing the home authority, ESMA and the college referred to in Article 24a, and the former paragraph 4 on substantial importance and the former paragraph 7 on delegated acts criteria for substantial importance no longer appear in this text, while paragraph 6 and the renumbered paragraph 8 remain present. [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_24)
 
 *before* (`02014R0909-20220622`)
 
@@ -764,7 +765,7 @@ Paragraph 5 changes the host authority's action from referring findings to the h
 > 1. Where a CSD authorised in one Member State has set up a branch in another Member State, the competent authority of the home Member State and the competent authority of the host Member State shall cooperate closely in the performance of their duties provided for in this Regulation, in particular when carrying out on-site inspections in that branch. The competent authority of the home Member State and of the host Member State may, in the exercise of their responsibilities, carry out on-site inspections in that branch after informing the competent authority of the host Member State or of the home Member State respectively.
 > The competent authority of the home Member State may invite staff from the competent authorities of the host Member States and from ESMA to participate in on-site inspections.
 > The competent authority of the home Member State shall transmit to ESMA and to the college referred to in Article 24a the findings of the on-site inspections and information on any remedial actions or penalties decided on by that competent authority.
-> 2. The competent authority of the home Member State or of the host Member State may require CSDs which provide services in accordance with Article 23 to report to them periodically on their activities in that host Member State, including for the purpose of collecting statistics. The competent authority of the host Member State […truncated by emendrix: 4419 characters omitted…]
+> 2. The competent authority of the home Member State or of the host Member State may require CSDs which provide services in accordance with Article 23 to report to them periodically on their activities in that host Member State, including for the purpose of collecting statistics. The competent authority of the host Member State […truncated by emendrix: 3238 characters omitted…]
 
 **INSERTED · Art. 24a — College of supervisors** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -1047,21 +1048,44 @@ The following sentence of paragraph 2 is correspondingly expanded so that the re
 > 2. Where it is not practical and available to settle in central bank accounts as provided in paragraph 1, a CSD may offer to settle the cash payments for all or part of its securities settlement systems through accounts opened with a credit institution, through a CSD that is authorised to provide the services listed in Section C of the Annex whether within the same group of undertakings ultimately controlled by the same parent undertaking or not, or through its own accounts. If a CSD offers to settle such cash payments through accounts opened with a credit institution, through its own accounts or the accounts of another CSD, it shall do so in accordance with the provisions of Title IV.
 > 3. A CSD shall ensure that any information provided to market participants about the risks and costs associated with settlement in the accounts of credit institutions or through its own accounts is clear, fair and not misleading. A CSD shall make available sufficient information to clients or potential clients to allow them to identify and evaluate the risks and costs associated with settlement in the accounts of credit institutions or through its own accounts and shall provide such information […truncated by emendrix: 12 characters omitted…]
 
-**MODIFIED · Art. 47** · applies from: unknown
+**MODIFIED · Art. 47 — Capital requirements** · applies from: unchanged
 
-*amended by* `32023R2845`
+*within* `AR 47 PA 2` · *amended by* `32023R2845`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 2, which required a CSD to maintain a plan for raising additional capital or for an orderly wind-down or restructuring of its operations, along with the related approval, update and competent-authority oversight provisions, has been removed entirely. [Art. 47, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_47) [Art. 47, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_47)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+The remaining paragraphs 1 and 3 are unchanged in wording, with paragraph 3 retaining its original numbering despite the deletion of paragraph 2. [Art. 47, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_47)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02014R0909-20220622`)
+
+> Article 47
+> Capital requirements
+> 1. Capital, together with retained earnings and reserves of a CSD, shall be proportional to the risks stemming from the activities of the CSD. It shall be at all times sufficient to:
+> (a) ensure that the CSD is adequately protected against operational, legal, custody, investment and business risks so that the CSD can continue to provide services as a going concern;
+> (b) ensure an orderly winding-down or restructuring of the CSD’s activities over an appropriate time span of at least six months under a range of stress scenarios.
+> 2. A CSD shall maintain a plan for the following:
+> (a) the raising of additional capital should its equity capital approach or fall below the requirements laid down in paragraph 1;
+> (b) ensuring the orderly winding-down or restructuring of its operations and services where the CSD is unable to raise new capital.
+> The plan shall be approved by the management body or an appropriate committee of the management body and updated regularly. Each update of the plan shall be provided to the competent authority. The competent authority may require the CSD to take additional measures or to make any alternative provision where the competent authority considers that the CSD’s plan is insufficient.
+> 3. EBA shall, in close cooperation with ESMA and the members of the ESCB, develop draft regulatory technical standards specifying requirements regarding the capital, retained earnings and reserves of a CSD referred to in paragraph 1.
+> EBA shall s […truncated by emendrix: 272 characters omitted…]
+
+*after* (`02014R0909-20240116`)
+
+> Article 47
+> Capital requirements
+> 1. Capital, together with retained earnings and reserves of a CSD, shall be proportional to the risks stemming from the activities of the CSD. It shall be at all times sufficient to:
+> (a) ensure that the CSD is adequately protected against operational, legal, custody, investment and business risks so that the CSD can continue to provide services as a going concern;
+> (b) ensure an orderly winding-down or restructuring of the CSD’s activities over an appropriate time span of at least six months under a range of stress scenarios.
+> 3. EBA shall, in close cooperation with ESMA and the members of the ESCB, develop draft regulatory technical standards specifying requirements regarding the capital, retained earnings and reserves of a CSD referred to in paragraph 1.
+> EBA shall submit those draft regulatory technical standards to the Commission by 18 June 2015.
+> Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.
 
 **INSERTED · Art. 47a — Deferred net settlement** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32023R2845`
 
-**DISPUTED** — the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED, the instruction parse says INSERTED
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED, the instruction parse says INSERTED
 
 Article 47a is a newly added provision titled 'Deferred net settlement', and the visible portion directs ESMA to work with EBA and the members of the ESCB to develop draft regulatory technical standards on measuring, monitoring, managing and reporting credit and liquidity risks by CSDs in relation to deferred net settlement. [Art. 47a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_47a)
 
@@ -1352,21 +1376,23 @@ New paragraphs 6, 7 and 8 have also been added, addressing continued application
 > 4a. The national rules on recognition of third-country CSDs shall continue to apply until the date when a decision is made under this Regulation on the recognition of the third-country CSDs and of their activities, or until 17 January 2027, whichever is earlier.
 > A third-country CSD that provides the core services referred to in Section A, points 1 and 2, of the Annex in relation to financial […truncated by emendrix: 3095 characters omitted…]
 
-**DELETED · Art. 72** · applies from: unknown
+**DELETED · Art. 72 — Amendment to Regulation (EU) No 236/2012** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32023R2845`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+The provision that amended Regulation (EU) No 236/2012 by deleting its Article 15 has itself been removed and no longer appears in the text. [Art. 72, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_72)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02014R0909-20220622`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 72
+> Amendment to Regulation (EU) No 236/2012
+> Article 15 of Regulation (EU) No 236/2012 is deleted.
 
 **MODIFIED · Art. 74 — Reports** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 74 PA 3`, `AR 74 PA 4`, `AR 74 PA 5`, `AR 74 PA 6`, `AR 74 PA 7` · *dates* +2025-01-17 +2026-01-17 · *amended by* `32023R2845`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The revised article keeps paragraphs 1 and 2 unchanged but adds five new paragraphs, numbered 3 through 7, none of which existed before. [Art. 74, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_74) [Art. 74, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_74)
 

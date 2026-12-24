@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 37,
-    "unchanged_units": 48,
-    "disputed": 5
+    "unchanged_units": 46,
+    "disputed": 3
   },
   "counts": {
     "touched": 37,
-    "substantive": 35,
+    "substantive": 37,
     "date_only": 0,
-    "textless": 2,
-    "disputed": 5,
+    "textless": 0,
+    "disputed": 3,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 0
   },
   "changes": [
     {
@@ -57,6 +57,7 @@
           "AR 2 PA 1 ALN 1 PO 49",
           "AR 2 PA 1 ALN 1 PO 50"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -96,7 +97,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -179,6 +181,7 @@
           "AR 6 PA 5 ALN 1 PTA (c)",
           "AR 6 PA 5 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -220,7 +223,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -335,6 +339,7 @@
           "AR 7 PA 14",
           "AR 7 PA 15"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -378,7 +383,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -487,6 +493,7 @@
         "after": "Article 7a\nMandatory buy-in process\n1. Without prejudice to the penalty mechanism referred to in Article 7(2) and the right to bilaterally cancel the transaction, after consulting the European Systemic Risk Board and based on the cost-benefit analysis provided by ESMA pursuant to Article 74(4), the Commission may, by means of an implementing act, decide to which of the financial instruments referred to in Article 5(1), or categories of transactions in those financial instruments, the mandatory buy-in process referred to in paragraphs 4 to 10 of this Article is to be applied where the Commission considers that mandatory buy-ins constitute a necessary, appropriate and proportionate means to address the level of settlement fails in the Union.\nThe Commission may adopt the implementing act referred to in the first subparagraph only if both of the following conditions are met:\n(a) the application of the penalty mechanism referred to in Article 7(2) has not resulted in a long-term sustainable reduction of settlement fails in the Union or in maintaining a reduced level of settlement fails in the Union, even after a review of the level of cash penalties in accordance with Article 7(5), second subparagraph;\n(b) the level of settlement fails in the Union has or is likely to have a negative effect on the financial stability of the Union.\nFor the purposes of reaching the decision referred to in the first subparagraph, the Commission shall take into account all of the following:\n(a) the potential impact of the mandatory buy-in process on financial markets in the Union;\n(b) the number, volume and duration of settlement fails, including the number and volume of settlement fails outstanding at the end of the extension period referred to in paragraph 4;\n(c) whether a particular financial instrument or category of transactions in that financial instrument is already subject to appropriate contractual provisions that provide a right for receiving participants to trigger a buy-in.\nThe implementing act shall be adopted in accordance with the examination procedure referred to in Article 68(2). It shall specify a date of application that is not earlier than one year after its entry into force.\n2. ESMA shall publish and keep updated on its website a list of the financial instruments determined by the implementing act referred to in paragraph 1.\n3. Before adopting the implementing act referred to in paragraph 1, the Commission shall:\n(a) assess the effectiveness and proportionality of the penalty mechanism referred to in Article 7(2) and, where appropriate, change the structure or severity of the penalty mechanism in order to increase settlement efficiency in the Union;\n(b) consider whether the conditions referred to in paragraph 1 are met, despite the prior application of the penalty mechanism referred to in Article 7(2) and the rationale for, and potential cost implications of, subjecting specific financial instruments and categories of transactions to mandatory buy-ins.\n4. Without prejudice to the right to bilaterally cancel the transaction, where the Commission has adopted an implementing act pursuant to paragraph 1 and where a failing participant has not delivered the financial instruments covered by that implementing act to the receiving participant within a period after the intended settlement date (extension period) of five business days, a mandatory buy-in process shall be initiated.\nBy way of derogation from the first subparagraph, based on the asset type and liquidity of the financial instruments concerned, the extension period may be increased to a maximum of seven business days where a shorter extension period would affect the smooth and orderly functioning of the markets concerned.\nBy way of derogation from the first and second subparagraphs, where the transaction relates to a financial instrument traded on an SME growth market, the extension period shall be 15 business days unless the SME growth market decides to apply a shorter period.\n5. The instruments subject to the mandatory buy-in process shall be available for settlement and delivered to the receiving participant within an appropriate timeframe.\n6. Where there is a settlement fail in a chain of transactions resulting in settlement fails of subsequent transactions in the chain, each participant shall have the right to pass on their obligation to initiate the mandatory buy-in to the next participant in the chain.\nThe intermediate receiving participant shall be considered as complying with the obligation to execute a mandatory buy-in against the failing participant where it passes on its obligation in accordance with the first subparagraph. The intermediate receiving participant may also pass on to the failing participant its obligations towards the end receiving participant pursuant to paragraphs 8, 9 and 10.\nThe relevant CSD shall be informed about how the failed transaction was resolved throughout the chain of transactions.\n7. The mandatory buy-in process referred to in paragraph 4 shall not apply to:\n(a) the settlement fails, operations and transactions listed in Article 7(3);\n(b) securities financing transactions;\n(c) other types of transactions that render the buy-in process unnecessary;\n(d) transactions that fall within the scope of Article 15 of Regulation (EU) No 236/2012.\n8. Without prejudice to the penalty mechanism referred to in Article 7(2), where the price of the financial instruments agreed at the time of the trade is different from the price paid for the execution of the buy-in, the difference shall be paid by the participant benefitting from the price difference to the other participant no later than on the second business day after the financial instruments have been delivered following the buy-in.\n9. If the buy-in fails or is not possible, the receiving participant may choose either to be paid cash compensation or to defer the execution of the buy-in to an appropriate later date (deferral period). If the relevant financial instruments are not delivered to the receiving participant by the end of the deferral period, cash compensation shall be paid to the receiving participant.\nCash compensation shall be paid no later than on the second business day after the end of either the mandatory buy-in process referred to in paragraph 4 or, in cases where the receiving participant chooses to defer the execution of the buy-in, the deferral period.\n10. The failing participant shall reimburse the entity that executes the buy-in for all amounts paid in connection with the mandatory buy-in process initiated pursuant to paragraph 4, first subparagraph, including any execution fees resulting from the buy-in. Such fees shall be clearly disclosed to the participants.\n11. Paragraphs 4 to 10 shall apply to all transactions of the financial instruments referred to in Article 5(1) which are admitted to trading or traded on a trading venue or cleared by a CCP as follows:\n(a) for transactions cleared by a CCP, the CCP shall be the entity that executes the buy-in according to paragraphs 4 to 10;\n(b) for transactions not cleared by a CCP, but executed on a trading venue, the trading venue shall include in its internal rules an obligation for its members and its participants to apply the measures referred to in paragraphs 4 to 10;\n(c) for all transactions other than those referred to in points (a) and (b) of this subparagraph, CSDs shall include in their internal rules an obligation for their participants to be subject to the measures referred to in paragraphs 4 to 10.\nA CSD shall provide the necessary settlement information to CCPs and trading venues to enable them to fulfil their obligations under this paragraph.\nWithout prejudice to points (a), (b) and (c) of the first subparagraph, CSDs may monitor the execution of buy-ins as referred to in those points with respect to multiple settlement instructions, on the same financial instruments and with the same date of expiry of the execution period, with the aim of minimising the number of buy-ins to be executed and thus the impact on the prices of the relevant financial instruments.\n12. This Article shall not apply where the principal venue for the trading of shares is located in a third country. The location of the principal venue for the trading of shares shall be determined in accordance with Article 16 of Regulation (EU) No 236/2012.\n13. ESMA may recommend that the Commission suspend in a proportionate way the buy-in mechanism referred to in paragraphs 4 to 10 for specific categories of financial instruments where necessary to avoid or address a serious threat to financial stability or to the orderly functioning of financial markets in the Union. Such recommendation shall be accompanied by a fully reasoned assessment of its necessity and shall not be made public.\nBefore making the recommendation referred to in the first subparagraph, ESMA shall consult the members of the ESCB and the European Systemic Risk Board.\nThe Commission shall, without undue delay after receipt of the recommendation, on the basis of the reasons and evidence provided by ESMA, either suspend the mandatory buy-in mechanism referred to in paragraphs 4 to 10 for the specific categories of financial instruments by means of an implementing act, or reject the recommended suspension. Where the Commission rejects the recommended suspension, it shall provide the reasons therefor in writing to ESMA. Such information shall not be made public.\nThe implementing act referred to in the third subparagraph shall be adopted in accordance with the procedure referred to in Article 68(3).\nThe suspension of the mandatory buy-in mechanism shall be communicated to ESMA and shall be published in the Official Journal of the European Union and on the Commission’s website.\nThe suspension of the mandatory buy-in mechanism shall be valid for an initial period of no more than six months from the date of application of that suspension.\nWhere the grounds for the suspension continue to apply, the Commission may, by way of an implementing act, extend the suspension for additional periods of no more than three months each, with the total period of the suspension not exceeding 12 months. Any extensions of the suspension shall be published in accordance with the fifth subparagraph.\nThe implementing act referred to in the seventh subparagraph shall be adopted in accordance with the procedure referred to in Article 68(3). ESMA shall, in sufficient time before the end of the suspension referred to in the sixth subparagraph or of the extension referred to in the seventh subparagraph, issue an opinion to the Commission on whether the grounds for the suspension continue to apply.\n14. Where the Commission has adopted an implementing act in accordance with paragraph 1, it shall review that decision on a regular basis and at least every four years in order to assess whether the conditions set out in that paragraph remain fulfilled.\nWhere the Commission considers that mandatory buy-ins are no longer justified or do not address settlement fails in the Union and are no longer necessary, appropriate or proportionate, it shall, without delay, adopt implementing acts amending or repealing the implementing act referred to in paragraph 1.\nThe implementing act referred to in the second subparagraph shall be adopted in accordance with the examination procedure referred to in Article 68(2).\nWhere ESMA considers that mandatory buy-ins are no longer justified or do not address settlement fails in the Union and are no longer necessary, appropriate or proportionate, it may recommend that the Commission amend or repeal the implementing act referred to in paragraph 1. Paragraph 13, first to fourth subparagraphs, shall apply mutatis mutandis.\n15. ESMA shall, in close cooperation with the members of the ESCB, develop draft regulatory technical standards to further specify:\n(a) the details of the operation of the appropriate buy-in process referred to in paragraphs 4 to 10, including appropriate timeframes, calibrated taking into account the asset type and liquidity of the financial instruments, for the delivery of the financial instrument following the buy-in process;\n(b) the circumstances under which the extension period could be prolonged according to asset type and liquidity of the financial instruments, in accordance with the conditions referred to in paragraph 4, second subparagraph, taking into account the criteria for assessing liquidity under Article 2(1), point (17), of Regulation (EU) No 600/2014;\n(c) the details of the pass-on mechanism under paragraph 6;\n(d) other types of transactions that render the buy-in process unnecessary as referred to in paragraph 7, point (c), such as financial collateral arrangements or transactions that include close-out netting provisions;\n(e) a methodology for the calculation of the cash compensation referred to in paragraph 9;\n(f) the necessary settlement information referred to in paragraph 11, second subparagraph; and\n(g) the details of how the participants of the CSDs, the CCPs and the trading venue members are to take into account the specificities of retail investors when executing the mandatory buy-in in accordance with paragraph 11.\nESMA shall submit those draft regulatory technical standards to the Commission by 17 January 2025.\nPower is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -514,7 +521,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -581,6 +589,7 @@
           "AR 12 PA 1 ALN 1 PTA (b)",
           "AR 12 PA 1 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -617,7 +626,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -692,6 +702,7 @@
           "AR 17 PA 7a",
           "AR 17 PA 8a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -728,7 +739,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -842,6 +854,7 @@
           "AR 19 PA 2 ALN 3",
           "AR 19 PA 2 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -878,7 +891,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -957,6 +971,7 @@
         "changed_within": [
           "AR 20 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -993,7 +1008,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1067,7 +1083,7 @@
         },
         "heading": "Review and evaluation",
         "before": "Article 22\nReview and evaluation\n1. The competent authority shall, at least on an annual basis, review the arrangements, strategies, processes and mechanisms implemented by a CSD with respect to compliance with this Regulation and evaluate the risks to which the CSD is, or might be, exposed or which it creates for the smooth functioning of securities markets.\n2. The competent authority shall require the CSD to submit to the competent authority an adequate recovery plan to ensure continuity of its critical operations.\n3. The competent authority shall ensure that an adequate resolution plan is established and maintained for each CSD so as to ensure continuity of at least its core functions, having regard to the size, systemic importance, nature, scale and complexity of the activities of the CSD concerned and any relevant resolution plan established in accordance with Directive 2014/59/EU.\n4. The competent authority shall establish the frequency and depth of the review and evaluation referred to in paragraph 1 having regard to the size, systemic importance, nature, scale and complexity of the activities of the CSD concerned. The review and evaluation shall be updated at least on an annual basis.\n5. The competent authority shall subject the CSD to on-site inspections.\n6. When performing the review and evaluation referred to in paragraph 1, the competent authority shall, at an early stage, consult the relevant authorities, in particular concerning the functioning of the securities settlement systems operated by the CSD and, where applicable, the authority referred to in Article 67 of Directive 2014/65/EU.\n7. The competent authority shall regularly, and at least once a year, inform the relevant authorities and, where applicable, the authority referred to in Article 67 of Directive 2014/65/EU of the results, including any remedial actions or penalties, of the review and evaluation referred to in paragraph 1.\n8. When performing the review and evaluation referred to in paragraph 1, the competent authorities responsible for supervising CSDs which maintain the types of relations referred to in points (a), (b) and (c) of Article 17(6) shall supply one another with all relevant information that is likely to facilitate their tasks.\n9. The competent authority shall require a CSD that does not meet the requirements of this Regulation to take at an early stage the necessary actions or steps to address the situation.\n10. ESMA shall, in close cooperation with the members of the ESCB, develop draft regulatory technical standards to specify the following:\n(a) the information that the CSD is to provide to the competent authority for the purposes of the review and evaluation referred to in paragraph 1;\n(b) the information that the competent authority is to supply to the relevant authorities, as set out in paragraph 7;\n(c) the information that the competent authorities referred to in paragraph 8 are to supply one another.\nESMA shall submit those draft regulatory technical standards to the Commission by 18 June 2015.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with in Articles 10 to 14 of Regulation (EU) No 1095/2010.\n11. ESMA shall, in close cooperation with the members of the ESCB, develop draft implementing technical standards to determine standard forms, templates and procedures for the provision of information referred to in the first subparagraph of paragraph 10.\nESMA shall submit those draft implementing technical standards to the Commission by 18 June 2015.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
-        "after": "Article 22\nReview and evaluation\n1. The competent authority shall review the arrangements, strategies, processes and mechanisms implemented by a CSD, including the plans referred to in Article 22a, with respect to compliance with this Regulation and evaluate the risks to which the CSD is, or might be, exposed or which it creates for the smooth functioning of securities markets or stability of the financial markets.\nThe competent authority shall establish the frequency and depth of the review and evaluation referred to in the first subparagraph having regard to the size, systemic importance, risk profile, nature, scale and complexity of the activities of the CSD concerned.\nThe review and evaluation shall take place at least every three years.\n2. The competent authority shall require the CSD to submit to the competent authority an adequate recovery plan to ensure continuity of its critical operations.\n3. The competent authority shall ensure that an adequate resolution plan is established and maintained for each CSD so as to ensure continuity of at least its core functions, having regard to the size, systemic importance, nature, scale and complexity of the activities of the CSD concerned and any relevant resolution plan established in accordance with Directive 2014/59/EU.\n4. The competent authority shall establish the frequency and depth of the review and evaluation referred to in paragraph 1 having regard to the size, systemic importance, nature, scale and complexity of the activities of the CSD concerned. The review and evaluation shall be updated at least on an annual basis.\n5. The competent authority shall subject the CSD to on-site inspections.\n6. When performing the review and evaluation referred to in paragraph 1, the competent authority shall, at an early stage, transmit the necessary information to the relevant authorities and, where applicable, the authority referred to in Article 67 of Directive 2014/65/EU, and consult them on whether the requirements of this Regulation or other requirements of Union law are met by the CSD as regards the functioning of the securities settlement systems operated by the CSD.\nThe consulted authorities may issue a reasoned opinion within their areas of competence within three months of receipt of the information from the competent authority.\nWhere a consulted authority does not provide an opinion within that deadline it shall be deemed to have issued a positive opinion.\nWhere a consulted authority issues a negative reasoned opinion and the competent authority disagrees with it, that competent authority shall, within one month of receipt of the negative opinion, provide the consulted authority with a reasoning addressing the negative opinion.\nAny of the consulted authorities that issued a negative opinion may refer the matter to ESMA for assistance under Article 31(2), point (c), of Regulation (EU) No 1095/2010.\nWhere the issue is not settled within one month of its referral to ESMA, the competent authority shall take the final decision on the review and evaluation and provide a detailed explanation of its decision in writing to the relevant authorities.\nNegative opinions referred to in the fourth subparagraph shall state in writing the full and detailed reasons why the requirements laid down in this Regulation or other requirements of Union law are not met.\n7. The competent authority shall inform the relevant authorities, ESMA and, where applicable, the college referred to in Article 24a of this Regulation and the authority referred to in Article 67 of Directive 2014/65/EU of the results, including any remedial action or penalties, of the review and evaluation referred to in paragraph 1 of this Article.\n8. When performing the review and evaluation referred to in paragraph 1, the competent authorities responsible for supervising CSDs which maintain the types of relations referred to in points (a), (b) and (c) of Article 17(6) shall supply one another with all relevant information that is likely to facilitate their tasks.\n9. The competent authority shall require a CSD that does not meet the requirements of this Regulation to take at an early stage the necessary actions or steps to address the situation.\n10. ESMA shall, in close cooperation with the members of the ESCB, develop draft regulatory technical standards to specify the following:\n(a) the information that the CSD is to provide to the competent authority for the purposes of the review and evaluation referred to in paragraph 1;\n(b) the information that the competent authority is to supply in accordance with paragraph 7;\n(c) the information that the competent authorities referred to in paragraph 8 are to supply one another.\nESMA shall submit those draft regulatory technical standards to the Commission by 17 January 2025.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with in Articles 10 to 14 of Regulation (EU) No 1095/2010.\n11. ESMA shall, in close cooperation with the members of the ESCB, develop draft implementing technical standards to determine standard forms, templates and procedures for the provision of information referred to in the first subparagraph of paragraph 10.\nESMA shall submit those draft implementing technical standards to the Commission by 17 January 2025.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
+        "after": "Article 22\nReview and evaluation\n1. The competent authority shall review the arrangements, strategies, processes and mechanisms implemented by a CSD, including the plans referred to in Article 22a, with respect to compliance with this Regulation and evaluate the risks to which the CSD is, or might be, exposed or which it creates for the smooth functioning of securities markets or stability of the financial markets.\nThe competent authority shall establish the frequency and depth of the review and evaluation referred to in the first subparagraph having regard to the size, systemic importance, risk profile, nature, scale and complexity of the activities of the CSD concerned.\nThe review and evaluation shall take place at least every three years.\n5. The competent authority shall subject the CSD to on-site inspections.\n6. When performing the review and evaluation referred to in paragraph 1, the competent authority shall, at an early stage, transmit the necessary information to the relevant authorities and, where applicable, the authority referred to in Article 67 of Directive 2014/65/EU, and consult them on whether the requirements of this Regulation or other requirements of Union law are met by the CSD as regards the functioning of the securities settlement systems operated by the CSD.\nThe consulted authorities may issue a reasoned opinion within their areas of competence within three months of receipt of the information from the competent authority.\nWhere a consulted authority does not provide an opinion within that deadline it shall be deemed to have issued a positive opinion.\nWhere a consulted authority issues a negative reasoned opinion and the competent authority disagrees with it, that competent authority shall, within one month of receipt of the negative opinion, provide the consulted authority with a reasoning addressing the negative opinion.\nAny of the consulted authorities that issued a negative opinion may refer the matter to ESMA for assistance under Article 31(2), point (c), of Regulation (EU) No 1095/2010.\nWhere the issue is not settled within one month of its referral to ESMA, the competent authority shall take the final decision on the review and evaluation and provide a detailed explanation of its decision in writing to the relevant authorities.\nNegative opinions referred to in the fourth subparagraph shall state in writing the full and detailed reasons why the requirements laid down in this Regulation or other requirements of Union law are not met.\n7. The competent authority shall inform the relevant authorities, ESMA and, where applicable, the college referred to in Article 24a of this Regulation and the authority referred to in Article 67 of Directive 2014/65/EU of the results, including any remedial action or penalties, of the review and evaluation referred to in paragraph 1 of this Article.\n8. When performing the review and evaluation referred to in paragraph 1, the competent authorities responsible for supervising CSDs which maintain the types of relations referred to in points (a), (b) and (c) of Article 17(6) shall supply one another with all relevant information that is likely to facilitate their tasks.\n9. The competent authority shall require a CSD that does not meet the requirements of this Regulation to take at an early stage the necessary actions or steps to address the situation.\n10. ESMA shall, in close cooperation with the members of the ESCB, develop draft regulatory technical standards to specify the following:\n(a) the information that the CSD is to provide to the competent authority for the purposes of the review and evaluation referred to in paragraph 1;\n(b) the information that the competent authority is to supply in accordance with paragraph 7;\n(c) the information that the competent authorities referred to in paragraph 8 are to supply one another.\nESMA shall submit those draft regulatory technical standards to the Commission by 17 January 2025.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with in Articles 10 to 14 of Regulation (EU) No 1095/2010.\n11. ESMA shall, in close cooperation with the members of the ESCB, develop draft implementing technical standards to determine standard forms, templates and procedures for the provision of information referred to in the first subparagraph of paragraph 10.\nESMA shall submit those draft implementing technical standards to the Commission by 17 January 2025.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [
           "AR 22 PA 1 ALN 1",
@@ -1083,8 +1099,12 @@
           "AR 22 PA 7 ALN 1",
           "AR 22 PA 10 ALN 1 PTA (b)",
           "AR 22 PA 10 ALN 2",
-          "AR 22 PA 11 ALN 2"
+          "AR 22 PA 11 ALN 2",
+          "AR 22 PA 2",
+          "AR 22 PA 3",
+          "AR 22 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1126,12 +1146,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 now requires the competent authority to review the CSD's arrangements including the plans referred to in Article 22a, adds stability of financial markets as a factor to evaluate, replaces the annual review requirement with a review at least every three years, and moves the frequency-setting language into this paragraph while adding risk profile as a factor.",
+          "text": "The review and evaluation duty in paragraph 1 was changed from an annual review to a review covering plans referred to in Article 22a, with risk evaluation now also referencing stability of the financial markets, and the frequency was changed from at least annual to at least every three years, with the factor of risk profile added to the considerations for setting frequency and depth, while the former separate paragraphs on recovery and resolution plans were removed.",
           "fallback": false,
           "citations": [
             {
@@ -1163,7 +1184,7 @@
           ]
         },
         {
-          "text": "Paragraph 6 no longer simply requires early consultation of relevant authorities on the securities settlement systems, but instead sets out a detailed procedure involving transmission of information, a three-month window for consulted authorities to issue reasoned opinions, a deemed positive opinion if no response is given, a one-month response requirement for the competent authority when a negative opinion is received, referral of unresolved negative opinions to ESMA, and a requirement that negative opinions state full and detailed reasons.",
+          "text": "Paragraph 6 was expanded from a simple duty to consult relevant authorities into a detailed consultation procedure involving transmission of information, timelines for reasoned opinions, deemed positive opinions on silence, a reasoning requirement for disagreement, referral to ESMA, and a final decision requirement with written explanation.",
           "fallback": false,
           "citations": [
             {
@@ -1195,7 +1216,7 @@
           ]
         },
         {
-          "text": "Paragraph 7 changes the annual reporting requirement to an unqualified obligation to inform, adds ESMA and, where applicable, the college referred to in Article 24a as recipients of the results of the review and evaluation, and paragraphs 10 and 11 replace the 18 June 2015 submission deadline for draft technical standards with 17 January 2025.",
+          "text": "Paragraph 7 now requires informing ESMA and, where applicable, the college referred to in Article 24a in addition to the relevant authorities and the authority under Article 67 of Directive 2014/65/EU, and the deadlines in paragraphs 10 and 11 for submitting draft technical standards were changed from 18 June 2015 to 17 January 2025.",
           "fallback": false,
           "citations": [
             {
@@ -1248,6 +1269,7 @@
         "after": "Article 22a\nPlans for recovery and orderly wind-down\n1. The CSD shall identify scenarios that could potentially prevent it from being able to provide its critical operations and services as a going concern and shall assess the effectiveness of a full range of options for recovery or orderly wind-down. Those scenarios shall take into account the various independent and related risks to which the CSD is exposed. Using that analysis, the CSD shall prepare and submit to the competent authority appropriate plans for its recovery or orderly wind-down.\n2. The plans referred to in paragraph 1 shall have regard to the size, systemic importance, nature, scale and complexity of the activities of the CSD concerned and contain at least the following:\n(a) a substantive summary of the key recovery or orderly wind-down strategies;\n(b) an identification of the CSD’s critical operations and services;\n(c) adequate procedures ensuring the raising of additional capital in cases where the CSD’s equity capital approaches or falls below the requirements laid down in Article 47(1);\n(d) adequate procedures ensuring the orderly wind-down or restructuring of the CSD’s operations and services where the CSD is unable to raise new capital;\n(e) adequate procedures ensuring the timely and orderly settlement and transfer of the assets of clients and participants to another CSD in the event it becomes permanently impossible for the CSD to restore its critical operations and services;\n(f) a description of the measures needed to implement the key strategies.\n3. The CSD shall have the capacity to identify and provide to related entities the information needed to implement the plans on a timely basis during stress scenarios.\n4. The plans shall be approved by the management body, or an appropriate committee of the management body.\n5. The CSD shall regularly, and at least every two years, review and update the plans. Each update of the plans shall be provided to the competent authority.\n6. Where the competent authority considers that the CSD’s plans are insufficient, the competent authority may require the CSD to take additional measures or to develop alternative measures.\n7. Where a CSD is subject to Directive 2014/59/EU and a recovery plan has been drawn up under that Directive, the CSD shall provide that recovery plan to the competent authority.\nWhere a resolution plan under Directive 2014/59/EU, or a similar plan under national law with the aim of ensuring the continuity of a CSD’s core services, is established and maintained for a CSD, the resolution authority or, where no such authority exists, the competent authority shall inform ESMA of the existence of such a plan.\nWhere the recovery plan and the resolution plan under Directive 2014/59/EU, or any similar plan under national law, contain all of the elements listed in paragraph 2, the CSD shall not be required to prepare the plans pursuant to paragraph 1.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1285,7 +1307,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1371,6 +1394,7 @@
           "AR 23 PA 9",
           "AR 23 PA 10"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1407,7 +1431,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1500,7 +1525,7 @@
         },
         "heading": "Cooperation between authorities of the home Member State and of the host Member State and peer review",
         "before": "Article 24\nCooperation between authorities of the home Member State and of the host Member State and peer review\n1. Where a CSD authorised in one Member State has set up a branch in another Member State, the competent authority of the home Member State and the competent authority of the host Member State shall cooperate closely in the performance of their duties provided for in this Regulation, in particular when carrying out on-site inspections in that branch. The competent authority of the home Member State and of the host Member State may, in the exercise of their responsibilities, carry out on-site inspections in that branch after informing the competent authority of the host Member State or of the home Member State respectively.\n2. The competent authority of the home Member State or of the host Member State may require CSDs which provide services in accordance with Article 23 to report to them periodically on their activities in that host Member State, including for the purpose of collecting statistics. The competent authority of the host Member State shall, on request from the competent authority of the home Member State, provide those periodic reports to the competent authority of the home Member State.\n3. The competent authority of the home Member State of the CSD shall, on the request of the competent authority of the host Member State and without delay, communicate the identity of the issuers and participants in the securities settlement systems operated by the CSD which provides services in that host Member State and any other relevant information concerning the activities of that CSD in the host Member State.\n4. Where, taking into account the situation of the securities markets in the host Member State, the activities of a CSD have become of substantial importance for the functioning of the securities markets and the protection of the investors in that host Member State, the competent authority of the home Member State and of the host Member State and the relevant authorities of the home Member State and of the host Member State shall establish cooperation arrangements for the supervision of the activities of that CSD in the host Member State.\nWhere a CSD has become of substantial importance for the functioning of the securities markets and the protection of the investors in more than one host Member State, the home Member State may decide that such cooperation arrangements are to include colleges of supervisors.\n5. Where the competent authority of the host Member State has clear and demonstrable grounds for believing that a CSD providing services within its territory in accordance with Article 23 is in breach of the obligations arising from the provisions of this Regulation, it shall refer those findings to the competent authority of the home Member State and to ESMA.\nWhere, despite measures taken by the competent authority of the home Member State or because such measures prove inadequate, the CSD persists in acting in infringement of the obligations arising from the provisions of this Regulation, after informing the competent authority of the home Member State, the competent authority of the host Member State shall take all the appropriate measures needed in order to ensure compliance with the provisions of this Regulation within the territory of the host Member State. ESMA shall be informed of such measures without delay.\nThe competent authority of the host Member State and of the home Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under Article 19 of Regulation (EU) No 1095/2010.\n6. Without prejudice to Article 30 of Regulation (EU) No 1095/2010, ESMA shall, after consulting the members of the ESCB, organise and conduct, at least every three years, a peer review of the supervision of CSDs which make use of the freedom to provide services in another Member State in accordance with Article 23 or to participate in an interoperable link.\nIn the context of the peer review referred to in the first subparagraph ESMA shall, where appropriate, also request opinions or advice from the Securities and Markets Stakeholder Group referred to in Article 37 of Regulation (EU) No 1095/2010.\n7. The Commission shall be empowered to adopt delegated acts in accordance with Article 67 concerning measures for establishing the criteria under which the operations of a CSD in a host Member State could be considered to be of substantial importance for the functioning of the securities markets and the protection of the investors in that host Member State.\n8. ESMA shall, in close cooperation with the members of the ESCB, develop draft implementing technical standards to establish standard forms, templates and procedures for the cooperation referred to in paragraphs 1, 3 and 5.\nESMA shall submit those draft implementing technical standards to the Commission by 18 June 2015.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
-        "after": "Article 24\nCooperation between authorities of the home Member State and of the host Member State and peer review\n1. Where a CSD authorised in one Member State has set up a branch in another Member State, the competent authority of the home Member State and the competent authority of the host Member State shall cooperate closely in the performance of their duties provided for in this Regulation, in particular when carrying out on-site inspections in that branch. The competent authority of the home Member State and of the host Member State may, in the exercise of their responsibilities, carry out on-site inspections in that branch after informing the competent authority of the host Member State or of the home Member State respectively.\nThe competent authority of the home Member State may invite staff from the competent authorities of the host Member States and from ESMA to participate in on-site inspections.\nThe competent authority of the home Member State shall transmit to ESMA and to the college referred to in Article 24a the findings of the on-site inspections and information on any remedial actions or penalties decided on by that competent authority.\n2. The competent authority of the home Member State or of the host Member State may require CSDs which provide services in accordance with Article 23 to report to them periodically on their activities in that host Member State, including for the purpose of collecting statistics. The competent authority of the host Member State shall, on request from the competent authority of the home Member State, provide those periodic reports to the competent authority of the home Member State.\n3. The competent authority of the home Member State of the CSD shall, upon the request of the competent authority of the host Member State and without delay, communicate the identity of the issuers established in the host Member State and of the participants holding financial instruments constituted under the law of the host Member State in the securities settlement systems operated by the CSD which provides core services as referred to in Section A, points 1 and 2, of the Annex in relation to financial instruments constituted under the law of the host Member State, and any other relevant information concerning the activities of a CSD that provides core services in the host Member State through a branch.\n4. Where, taking into account the situation of the securities markets in the host Member State, the activities of a CSD have become of substantial importance for the functioning of the securities markets and the protection of the investors in that host Member State, the competent authority of the home Member State and of the host Member State and the relevant authorities of the home Member State and of the host Member State shall establish cooperation arrangements for the supervision of the activities of that CSD in the host Member State.\nWhere a CSD has become of substantial importance for the functioning of the securities markets and the protection of the investors in more than one host Member State, the home Member State may decide that such cooperation arrangements are to include colleges of supervisors.\n5. Where the competent authority of the host Member State has clear and demonstrable grounds for believing that a CSD providing services within its territory in accordance with Article 23 is in breach of the obligations arising from the provisions of this Regulation, it shall inform the competent authority of the home Member State, ESMA and the college referred to in Article 24a of those findings.\nWhere, despite measures taken by the competent authority of the home Member State, the CSD persists in acting in breach of the obligations arising from the provisions of this Regulation, the competent authority of the host Member State shall, after informing the competent authority of the home Member State, take all the appropriate measures needed in order to ensure compliance with the provisions of this Regulation within the territory of the host Member State. The competent authority of the host Member State shall inform ESMA and the college referred to in Article 24a of such measures without undue delay.\nThe competent authority of the host Member State or the competent authority of the home Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under Article 19 of Regulation (EU) No 1095/2010.\n6. Without prejudice to Article 30 of Regulation (EU) No 1095/2010, ESMA shall, after consulting the members of the ESCB, organise and conduct, at least every three years, a peer review of the supervision of CSDs which make use of the freedom to provide services in another Member State in accordance with Article 23 or to participate in an interoperable link.\nIn the context of the peer review referred to in the first subparagraph ESMA shall, where appropriate, also request opinions or advice from the Securities and Markets Stakeholder Group referred to in Article 37 of Regulation (EU) No 1095/2010.\n7. The Commission shall be empowered to adopt delegated acts in accordance with Article 67 concerning measures for establishing the criteria under which the operations of a CSD in a host Member State could be considered to be of substantial importance for the functioning of the securities markets and the protection of the investors in that host Member State.\n8. ESMA shall, in close cooperation with the members of the ESCB, develop draft implementing technical standards to establish standard forms, templates and procedures for the cooperation referred to in paragraphs 1, 3 and 5.\nESMA shall submit those draft implementing technical standards to the Commission by 18 June 2015.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
+        "after": "Article 24\nCooperation between authorities of the home Member State and of the host Member State and peer review\n1. Where a CSD authorised in one Member State has set up a branch in another Member State, the competent authority of the home Member State and the competent authority of the host Member State shall cooperate closely in the performance of their duties provided for in this Regulation, in particular when carrying out on-site inspections in that branch. The competent authority of the home Member State and of the host Member State may, in the exercise of their responsibilities, carry out on-site inspections in that branch after informing the competent authority of the host Member State or of the home Member State respectively.\nThe competent authority of the home Member State may invite staff from the competent authorities of the host Member States and from ESMA to participate in on-site inspections.\nThe competent authority of the home Member State shall transmit to ESMA and to the college referred to in Article 24a the findings of the on-site inspections and information on any remedial actions or penalties decided on by that competent authority.\n2. The competent authority of the home Member State or of the host Member State may require CSDs which provide services in accordance with Article 23 to report to them periodically on their activities in that host Member State, including for the purpose of collecting statistics. The competent authority of the host Member State shall, on request from the competent authority of the home Member State, provide those periodic reports to the competent authority of the home Member State.\n3. The competent authority of the home Member State of the CSD shall, upon the request of the competent authority of the host Member State and without delay, communicate the identity of the issuers established in the host Member State and of the participants holding financial instruments constituted under the law of the host Member State in the securities settlement systems operated by the CSD which provides core services as referred to in Section A, points 1 and 2, of the Annex in relation to financial instruments constituted under the law of the host Member State, and any other relevant information concerning the activities of a CSD that provides core services in the host Member State through a branch.\n5. Where the competent authority of the host Member State has clear and demonstrable grounds for believing that a CSD providing services within its territory in accordance with Article 23 is in breach of the obligations arising from the provisions of this Regulation, it shall inform the competent authority of the home Member State, ESMA and the college referred to in Article 24a of those findings.\nWhere, despite measures taken by the competent authority of the home Member State, the CSD persists in acting in breach of the obligations arising from the provisions of this Regulation, the competent authority of the host Member State shall, after informing the competent authority of the home Member State, take all the appropriate measures needed in order to ensure compliance with the provisions of this Regulation within the territory of the host Member State. The competent authority of the host Member State shall inform ESMA and the college referred to in Article 24a of such measures without undue delay.\nThe competent authority of the host Member State or the competent authority of the home Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under Article 19 of Regulation (EU) No 1095/2010.\n6. Without prejudice to Article 30 of Regulation (EU) No 1095/2010, ESMA shall, after consulting the members of the ESCB, organise and conduct, at least every three years, a peer review of the supervision of CSDs which make use of the freedom to provide services in another Member State in accordance with Article 23 or to participate in an interoperable link.\nIn the context of the peer review referred to in the first subparagraph ESMA shall, where appropriate, also request opinions or advice from the Securities and Markets Stakeholder Group referred to in Article 37 of Regulation (EU) No 1095/2010.\n8. ESMA shall, in close cooperation with the members of the ESCB, develop draft implementing technical standards to establish standard forms, templates and procedures for the cooperation referred to in paragraphs 1, 3 and 5.\nESMA shall submit those draft implementing technical standards to the Commission by 18 June 2015.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [
           "AR 24 PA 1 ALN 2",
@@ -1508,8 +1533,11 @@
           "AR 24 PA 3 ALN 1",
           "AR 24 PA 5 ALN 1",
           "AR 24 PA 5 ALN 2",
-          "AR 24 PA 5 ALN 3"
+          "AR 24 PA 5 ALN 3",
+          "AR 24 PA 4",
+          "AR 24 PA 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1546,12 +1574,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 gains new text allowing the home Member State competent authority to invite staff from host Member State authorities and from ESMA to take part in on-site inspections, and requiring that authority to transmit inspection findings and information on remedial actions or penalties to ESMA and to the college referred to in Article 24a.",
+          "text": "Paragraph 1 now adds that the home Member State competent authority may invite staff from host Member State authorities and from ESMA to take part in on-site inspections, and that it shall transmit the findings of those inspections, along with information on remedial actions or penalties, to ESMA and to the college referred to in Article 24a.",
           "fallback": false,
           "citations": [
             {
@@ -1570,7 +1599,7 @@
           ]
         },
         {
-          "text": "Paragraph 3 now specifies that the identity information to be communicated concerns issuers established in the host Member State and participants holding financial instruments constituted under host Member State law, ties the securities settlement systems reference to core services under Section A, points 1 and 2, of the Annex, and limits the other relevant information to activities of a CSD providing core services in the host Member State through a branch, none of which appeared in the earlier text.",
+          "text": "Paragraph 3 narrows the information to be communicated by the home authority to the identity of issuers established in the host Member State and of participants holding financial instruments constituted under host Member State law, tying this to core services under Section A points 1 and 2 of the Annex provided through a branch, where the prior text referred more broadly to issuers and participants in the CSD's securities settlement systems.",
           "fallback": false,
           "citations": [
             {
@@ -1602,7 +1631,7 @@
           ]
         },
         {
-          "text": "Paragraph 5 changes the host authority's action from referring findings to the home authority and ESMA to informing the home authority, ESMA and the college referred to in Article 24a, replaces \"infringement\" with \"breach\" and removes the phrase about measures proving inadequate, adds an obligation to inform ESMA and that college of measures taken without undue delay, and rewords the referral option so either the host or the home authority, rather than both, may refer the matter to ESMA.",
+          "text": "Paragraph 5 changes the host authority's action on finding a breach from referring findings to now informing the home authority, ESMA and the college referred to in Article 24a, and the former paragraph 4 on substantial importance and the former paragraph 7 on delegated acts criteria for substantial importance no longer appear in this text, while paragraph 6 and the renumbered paragraph 8 remain present.",
           "fallback": false,
           "citations": [
             {
@@ -1655,6 +1684,7 @@
         "after": "Article 24a\nCollege of supervisors\n1. The competent authority of the home Member State shall establish a college of supervisors to carry out the tasks referred to in paragraph 8 in relation to a CSD whose activities are considered of substantial importance for the functioning of securities markets and the protection of investors in at least two host Member States.\n2. The college shall be established within one month of the date when:\n(a) the competent authority of the home Member State determines that the activities carried out by the CSD in at least two host Member States are of substantial importance; or\n(b) the competent authority of the home Member State is notified by one of the entities listed in paragraph 4 that the activities carried out by the CSD in at least two host Member States are of substantial importance.\n3. The competent authority of the home Member State shall manage and chair the college.\n4. The college shall consist of:\n(a) ESMA;\n(b) the competent authority of the home Member State;\n(c) the relevant authorities referred to in Article 12;\n(d) the competent authorities of the host Member States in which the CSD’s activities are of substantial importance;\n(e) EBA, where the CSD has been authorised pursuant to Article 54(3).\n5. Where the activities of a CSD for which a college is established are not of substantial importance in a Member State where a subsidiary belonging to the same group of companies as the CSD, or its parent undertaking, is established or where the CSD for which a college is established is entitled to provide services in another Member State in accordance with Article 23(2), the competent authority and relevant authorities of that Member State shall be able to participate in the college upon their request.\n6. The chair shall notify the composition of the college to ESMA within one month of the college’s establishment and any change in its composition within one month of that change. ESMA and the competent authority of the home Member State shall publish on their websites without undue delay the list of the members of that college and keep that list updated.\n7. A competent authority which is not a member of the college may request from the college any information relevant for the performance of its supervisory duties.\n8. The college shall, without prejudice to the responsibilities of competent authorities under this Regulation, ensure:\n(a) the exchange of information, including requests for information pursuant to Articles 13, 14 and 15 and information on the review and evaluation process pursuant to Article 22;\n(b) efficient supervision by avoiding unnecessary duplicative supervisory actions, such as information requests;\n(c) agreement on the voluntary entrustment of tasks among its members;\n(d) the exchange of information on an authorised outsourcing or extension of activities and services under Article 19;\n(e) the cooperation between the authorities of the home Member State and of the host Member State pursuant to Article 24 regarding the measures referred to in Article 23(3), point (d), and any issues encountered in relation to the provision of services in other Member States;\n(f) the exchange of information on group structure, senior management, management body and shareholders pursuant to Article 27;\n(g) the exchange of information on processes or arrangements that have a significant impact on governance or risk management for the CSDs belonging to the group.\n9. The chair shall convene a meeting of the college at least annually or upon the request of a member of the college.\nIn order to facilitate the performance of the tasks assigned to the college pursuant to paragraph 8, members of the college may add points to the agenda of a meeting.\nThe chair may invite additional participants to the discussions of the college on an ad hoc basis on specific topics.\nThe members of a college other than its chair may decide not to participate in a meeting of the college.\n10. Upon the request of any of its members, the college shall adopt, in accordance with paragraph 11, non-binding opinions with regard to:\n(a) issues identified during the review and evaluation processes pursuant to Article 22 or 60;\n(b) issues relating to any outsourcing or extension of activities and services under Article 19; or\n(c) issues relating to any potential breach of this Regulation arising from the provision of services in a host Member State as referred to in Article 24(5).\n11. The college shall adopt its non-binding opinions on the basis of a simple majority vote. The members referred to in paragraph 4, points (b), (c) and (d), shall have voting rights. Each member with a voting right shall have one vote. Members with a voting right that act in more than one capacity, including as competent authority and as relevant authority, shall have one vote for each capacity in which they act. EBA and ESMA shall not have voting rights.\n12. The functioning of the college shall be based on a written agreement between all of its members.\nThat agreement shall determine the practical arrangements for the functioning of the college, including the modalities of communication amongst members of the college, and may determine tasks to be entrusted to them.\n13. ESMA shall develop draft regulatory technical standards specifying the criteria under which the activities of a CSD in a host Member State could be considered to be of substantial importance for the functioning of the securities markets and the protection of investors in that host Member State.\nESMA shall submit those draft regulatory technical standards to the Commission by 17 January 2025.\nPower is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1692,7 +1722,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1761,6 +1792,7 @@
           "AR 25 PA 6 ALN 5",
           "AR 25 PA 13"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1801,7 +1833,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1908,6 +1941,7 @@
           "AR 26 PA 3 ALN 2",
           "AR 26 PA 9"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1947,7 +1981,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2054,6 +2089,7 @@
           "AR 27 PA 10",
           "AR 27 PA 11"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2090,7 +2126,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2186,6 +2223,7 @@
         "after": "Article 27a\nInformation to competent authorities\n1. A CSD shall notify its competent authority of any changes to its management and provide the competent authority with all the information necessary to assess its compliance with Article 27(1) to (5).\nWhere the conduct of a member of the management body is likely to be prejudicial to the sound and prudent management of the CSD, the competent authority shall take appropriate measures, which may include removing that member from the management body.\n2. Any natural or legal person or such persons acting in concert (the proposed acquirer), who have taken a decision either to acquire, directly or indirectly, a qualifying holding in a CSD or to further increase, directly or indirectly, such a qualifying holding in a CSD as a result of which the proportion of the voting rights or of the capital held would reach or exceed 10 %, 20 %, 30 % or 50 % or would lead to the CSD becoming its subsidiary (the proposed acquisition), shall first notify the competent authority of that CSD in writing thereof, indicating the size of the intended holding and relevant information, as referred to in Article 27b(4).\nAny natural or legal person who has taken a decision to dispose, directly or indirectly, of a qualifying holding in a CSD (the proposed vendor) shall first notify the competent authority in writing thereof, indicating the size of such holding. Such a person shall likewise notify the competent authority where it has taken a decision to reduce a qualifying holding so that the proportion of the voting rights or of the capital held would fall below 10 %, 20 %, 30 % or 50 % or so that the CSD would cease to be that person’s subsidiary.\n3. The competent authority shall, promptly and in any event within two working days of receipt of the notification referred to in paragraph 2 and of the information referred to in paragraph 4, acknowledge receipt in writing thereof to the proposed acquirer or proposed vendor.\nThe competent authority shall have a maximum of 60 working days after the date of the written acknowledgement of receipt of the notification and all documents required to be attached to the notification on the basis of the list referred to in Article 27b(4) (the assessment period), to carry out the assessment provided for in Article 27b(1) (the assessment).\nThe competent authority shall inform the proposed acquirer or proposed vendor of the date of the expiry of the assessment period at the time of acknowledging the receipt.\n4. The competent authority may, during the assessment period, but no later than on the 50th working day of the assessment period, request any further information that is necessary to complete the assessment. Such a request shall be made in writing and shall specify the additional information needed.\nThe assessment period shall be suspended for the period between the date of the request for information by the competent authority and the receipt of a response thereto by the proposed acquirer. The suspension shall not exceed 20 working days. Any further requests by the competent authority for completion or clarification of the information shall be at its discretion but shall not result in a suspension of the assessment period.\n5. The competent authority may extend the suspension referred to in paragraph 4, second subparagraph, to up to 30 working days where the proposed acquirer is situated or regulated outside the Union or is a natural or legal person not subject to supervision under this Regulation or under Regulation (EU) No 648/2012 or under Directive 2009/65/EC\nDirective 2009/65/EC of the European Parliament and of the Council of 13 July 2009 on the coordination of laws, regulations and administrative provisions relating to undertakings for collective investment in transferable securities (UCITS) (OJ L 302, 17.11.2009, p. 32)., 2009/138/EC\nDirective 2009/138/EC of the European Parliament and of the Council of 25 November 2009 on the taking-up and pursuit of the business of Insurance and Reinsurance (Solvency II) (OJ L 335, 17.12.2009, p. 1). or 2011/61/EU\nDirective 2011/61/EU of the European Parliament and of the Council of 8 June 2011 on Alternative Investment Fund Managers and amending Directives 2003/41/EC and 2009/65/EC and Regulations (EC) No 1060/2009 and (EU) No 1095/2010 (OJ L 174, 1.7.2011, p. 1). of the European Parliament and of the Council, or Directive 2013/36/EU or 2014/65/EU.\n6. Where the competent authority, upon completion of the assessment, decides to oppose the proposed acquisition, it shall, within two working days, and not exceeding the assessment period, inform the proposed acquirer in writing and provide the reasons for that decision. Subject to national law, an appropriate statement of the reasons for the decision may be made available to the public upon request of the proposed acquirer. However, a competent authority may make such disclosure also in the absence of a request by the proposed acquirer if so provided for by national law.\n7. Where the competent authority does not oppose the proposed acquisition within the assessment period, it shall be deemed to be approved.\n8. The competent authority may fix a maximum period for concluding the proposed acquisition and may extend that period where appropriate.\n9. Member States shall not impose requirements for notification to, and approval by, the competent authority of direct or indirect acquisitions of voting rights or capital that are more stringent than those set out in this Regulation.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2223,7 +2261,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2287,6 +2326,7 @@
         "after": "Article 27b\nAssessment\n1. When assessing the notification provided for in Article 27a(2) and the information referred to in Article 27a(4), the competent authority shall, in order to ensure the sound and prudent management of the CSD in which an acquisition is proposed and having regard to the likely influence of the proposed acquirer on the CSD, assess the suitability of the proposed acquirer and the financial soundness of the proposed acquisition against all of the following:\n(a) the reputation and financial soundness of the proposed acquirer;\n(b) the reputation, knowledge, skills and experience of any person who will direct the business of the CSD as a result of the proposed acquisition;\n(c) whether the CSD will be able to comply and continue to comply with this Regulation;\n(d) whether there are reasonable grounds to suspect that, in connection with the proposed acquisition, money laundering or terrorist financing within the meaning of Article 1 of Directive (EU) 2015/849 is being or has been committed or attempted, or that the proposed acquisition could increase the risk thereof.\nWhen assessing the financial soundness of the proposed acquirer, the competent authority shall pay particular attention to the type of business pursued and envisaged in the CSD in which the acquisition is proposed.\nWhen assessing the CSD’s ability to comply with this Regulation, the competent authority shall pay particular attention to whether the group of which it will become a part has a structure that makes it possible to exercise effective supervision, to effectively exchange information among the competent authorities and to determine the allocation of responsibilities among the competent authorities.\n2. The competent authorities may oppose the proposed acquisition only where there are reasonable grounds for doing so on the basis of the criteria set out in paragraph 1 or where the information provided by the proposed acquirer is incomplete.\n3. Member States shall neither impose any prior conditions in respect of the level of holding that is to be acquired nor allow their competent authorities to examine the proposed acquisition in terms of the economic needs of the market.\n4. Member States shall make available to the public a list specifying the information that is necessary to carry out the assessment and that shall be provided to the competent authorities at the time of the notification referred to in Article 27a(2). The information required shall be proportionate and shall be adapted to the nature of the proposed acquirer and the proposed acquisition. Member States shall not require information that is not relevant for a prudential assessment.\n5. Notwithstanding Article 27a(2) to (5), where two or more proposals to acquire or increase qualifying holdings in the same CSD have been notified to the competent authority, the latter shall treat the proposed acquirers in a non-discriminatory manner.\n6. The competent authorities shall, without undue delay, provide each other with any information which is essential for or relevant to the assessment. The competent authorities shall, upon request, communicate all relevant information to each other and shall communicate all essential information at their own initiative. A decision by the competent authority that has authorised the CSD in which the acquisition is proposed shall indicate any views or reservations expressed by the competent authority responsible for the proposed acquirer.\n7. ESMA shall, in close cooperation with EBA, issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010 on the assessment of suitability of any person who will direct the business of the CSD, as well as on the procedural rules and evaluation criteria for the prudential assessment of direct or indirect acquisitions of, and increases in, holdings in CSDs.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2324,7 +2364,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2388,6 +2429,7 @@
         "after": "Article 27c\nDerogation for CSDs providing banking-type ancillary services\nArticles 27a and 27b shall not apply to a CSD which has been authorised pursuant to Article 54(3) and is subject to Directive 2013/36/EU.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2425,7 +2467,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2472,6 +2515,7 @@
         "changed_within": [
           "AR 28 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2508,7 +2552,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2587,6 +2632,7 @@
         "changed_within": [
           "AR 29 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2623,7 +2669,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2689,6 +2736,7 @@
         "changed_within": [
           "AR 36 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2725,7 +2773,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2785,6 +2834,7 @@
         "changed_within": [
           "AR 40 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2821,7 +2871,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2893,11 +2944,14 @@
           "version": "02014R0909-20240116",
           "location": "AR 47"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Capital requirements",
+        "before": "Article 47\nCapital requirements\n1. Capital, together with retained earnings and reserves of a CSD, shall be proportional to the risks stemming from the activities of the CSD. It shall be at all times sufficient to:\n(a) ensure that the CSD is adequately protected against operational, legal, custody, investment and business risks so that the CSD can continue to provide services as a going concern;\n(b) ensure an orderly winding-down or restructuring of the CSD’s activities over an appropriate time span of at least six months under a range of stress scenarios.\n2. A CSD shall maintain a plan for the following:\n(a) the raising of additional capital should its equity capital approach or fall below the requirements laid down in paragraph 1;\n(b) ensuring the orderly winding-down or restructuring of its operations and services where the CSD is unable to raise new capital.\nThe plan shall be approved by the management body or an appropriate committee of the management body and updated regularly. Each update of the plan shall be provided to the competent authority. The competent authority may require the CSD to take additional measures or to make any alternative provision where the competent authority considers that the CSD’s plan is insufficient.\n3. EBA shall, in close cooperation with ESMA and the members of the ESCB, develop draft regulatory technical standards specifying requirements regarding the capital, retained earnings and reserves of a CSD referred to in paragraph 1.\nEBA shall submit those draft regulatory technical standards to the Commission by 18 June 2015.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+        "after": "Article 47\nCapital requirements\n1. Capital, together with retained earnings and reserves of a CSD, shall be proportional to the risks stemming from the activities of the CSD. It shall be at all times sufficient to:\n(a) ensure that the CSD is adequately protected against operational, legal, custody, investment and business risks so that the CSD can continue to provide services as a going concern;\n(b) ensure an orderly winding-down or restructuring of the CSD’s activities over an appropriate time span of at least six months under a range of stress scenarios.\n3. EBA shall, in close cooperation with ESMA and the members of the ESCB, develop draft regulatory technical standards specifying requirements regarding the capital, retained earnings and reserves of a CSD referred to in paragraph 1.\nEBA shall submit those draft regulatory technical standards to the Commission by 18 June 2015.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 47 PA 2"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2909,14 +2963,15 @@
         "dates_added": [],
         "in_force": "2024-01-16",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -2933,13 +2988,66 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Paragraph 2, which required a CSD to maintain a plan for raising additional capital or for an orderly wind-down or restructuring of its operations, along with the related approval, update and competent-authority oversight provisions, has been removed entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0909",
+                  "display_name": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012  Text with EEA relevance"
+                },
+                "version": "02014R0909-20220622",
+                "location": "AR 47"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_47",
+              "label": "Art. 47, 02014R0909-20220622"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0909",
+                  "display_name": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012  Text with EEA relevance"
+                },
+                "version": "02014R0909-20240116",
+                "location": "AR 47"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_47",
+              "label": "Art. 47, 02014R0909-20240116"
+            }
+          ]
+        },
+        {
+          "text": "The remaining paragraphs 1 and 3 are unchanged in wording, with paragraph 3 retaining its original numbering despite the deletion of paragraph 2.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0909",
+                  "display_name": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012  Text with EEA relevance"
+                },
+                "version": "02014R0909-20240116",
+                "location": "AR 47"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_47",
+              "label": "Art. 47, 02014R0909-20240116"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -2958,6 +3066,7 @@
         "after": "Article 47a\nDeferred net settlement\n3. ESMA shall, in close cooperation with EBA and the members of the ESCB, develop draft regulatory technical standards to specify the details of the measuring, monitoring, management and reporting of the credit and liquidity risks by CSDs in relation to deferred net settlement.\nESMA shall submit those draft regulatory technical standards to the Commission by 17 January 2025.\nPower is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2995,7 +3104,8 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -3083,6 +3193,7 @@
           "AR 49 PA 1 ALN 2 PTA (b)",
           "AR 49 PA 1 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3126,7 +3237,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3205,6 +3317,7 @@
         "changed_within": [
           "AR 52 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3241,7 +3354,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3340,6 +3454,7 @@
           "AR 54 PA 8 ALN 1",
           "AR 54 PA 9"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3379,7 +3494,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3482,6 +3598,7 @@
           "AR 55 PA 5 ALN 3",
           "AR 55 PA 5 ALN 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3518,7 +3635,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3631,6 +3749,7 @@
           "AR 59 PA 5 ALN 1",
           "AR 59 PA 5 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3672,7 +3791,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3785,6 +3905,7 @@
           "AR 60 PA 2 ALN 1",
           "AR 60 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3821,7 +3942,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3916,6 +4038,7 @@
           "AR 67 PA 3 ALN 1",
           "AR 67 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3955,7 +4078,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4047,6 +4171,7 @@
         "changed_within": [
           "AR 68 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4083,7 +4208,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4168,6 +4294,7 @@
           "AR 69 PA 7",
           "AR 69 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4210,7 +4337,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4298,14 +4426,15 @@
             "key": "32014R0909",
             "display_name": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012  Text with EEA relevance"
           },
-          "version": "02014R0909-20240116",
+          "version": "02014R0909-20220622",
           "location": "AR 72"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Amendment to Regulation (EU) No 236/2012",
+        "before": "Article 72\nAmendment to Regulation (EU) No 236/2012\nArticle 15 of Regulation (EU) No 236/2012 is deleted.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4318,13 +4447,15 @@
         "in_force": "2024-01-16",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -4341,13 +4472,34 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The provision that amended Regulation (EU) No 236/2012 by deleting its Article 15 has itself been removed and no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0909",
+                  "display_name": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012  Text with EEA relevance"
+                },
+                "version": "02014R0909-20220622",
+                "location": "AR 72"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_72",
+              "label": "Art. 72, 02014R0909-20220622"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -4372,6 +4524,7 @@
           "AR 74 PA 6",
           "AR 74 PA 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4410,7 +4563,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4512,6 +4666,7 @@
           "AR 75 ALN 1 PTA (c)",
           "AR 75 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4553,7 +4708,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4669,6 +4825,7 @@
           "AR 29",
           "AR 36",
           "AR 40",
+          "AR 47",
           "AR 47a",
           "AR 49",
           "AR 52",
@@ -4679,6 +4836,7 @@
           "AR 67",
           "AR 68",
           "AR 69",
+          "AR 72",
           "AR 74",
           "AR 75"
         ],
@@ -6660,23 +6818,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 35,
+        "left_units": 37,
         "right_units": 36,
-        "shared": 34,
-        "precision": 0.9714285714285714,
-        "recall": 0.9444444444444444,
-        "f1": 0.9577464788732395,
+        "shared": 36,
+        "precision": 0.972972972972973,
+        "recall": 1.0,
+        "f1": 0.9863013698630138,
         "kind_mismatches": 1
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 35,
+        "left_units": 37,
         "right_units": 35,
-        "shared": 33,
-        "precision": 0.9428571428571428,
-        "recall": 0.9428571428571428,
-        "f1": 0.9428571428571428,
+        "shared": 35,
+        "precision": 0.9459459459459459,
+        "recall": 1.0,
+        "f1": 0.9722222222222222,
         "kind_mismatches": 0
       },
       {
@@ -6712,31 +6870,6 @@
         ]
       },
       {
-        "unit": "AR 47",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 47a",
         "reason": "signals disagree on the kind of change",
         "observed_by": [
@@ -6767,31 +6900,6 @@
         ]
       },
       {
-        "unit": "AR 72",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 74",
         "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
@@ -6817,10 +6925,8 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 47",
-      "AR 72"
-    ]
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -6896,6 +7002,20 @@
         "schema_repairs": 4
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 4,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 16189,
+        "output_tokens": 1410,
+        "requests": 4,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -6910,6 +7030,16 @@
       "digest": "sha256:349725dff11d6702a6ed87e1ccdd6b3f900eeeaec5b7d3d58aca105cd9baade0"
     },
     {
+      "location": "AR 22",
+      "occurrence": 0,
+      "digest": "sha256:d50c6432156dd3154c1188af26770cf151e4914a0d8e68b17fda35ac9751c931"
+    },
+    {
+      "location": "AR 24",
+      "occurrence": 0,
+      "digest": "sha256:fde3ce7ffe2f7afc9fe8d1ca21fbdf589a7573a978827cb5e93d6c702f682b23"
+    },
+    {
       "location": "AR 25",
       "occurrence": 0,
       "digest": "sha256:9a9336ffeac06fe27cd4155b65e7d8e1b16d4eb920679d3fbde72ded406c21b1"
@@ -6920,6 +7050,11 @@
       "digest": "sha256:2cda34d6d6091005b07f235f49dd7dcd9bd059153e9a30d5a3d451c449fb66b2"
     },
     {
+      "location": "AR 47",
+      "occurrence": 0,
+      "digest": "sha256:51b1a8adda8acc284317124a6b6ac777cf09228b9b91d8fa42e6574d9abfb5e3"
+    },
+    {
       "location": "AR 49",
       "occurrence": 0,
       "digest": "sha256:c3d249d040c65ecf40d204466e5a2794b89de2352ac48f2e5491d3f0c098b6f2"
@@ -6928,6 +7063,11 @@
       "location": "AR 68",
       "occurrence": 0,
       "digest": "sha256:6afc4a0fa91ccc03ff2445bf55ad04e8d672c32a63e95c7971905b7fbce8deb7"
+    },
+    {
+      "location": "AR 72",
+      "occurrence": 0,
+      "digest": "sha256:bf9231a8b73caf634e55479a392dd2f50ccecacad392c2a48d0fa6b3feb210a2"
     }
   ]
 }
