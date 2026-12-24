@@ -910,7 +910,9 @@ The Hexachlorobenzene entry, which previously showed a dash with no specific exe
 
 Table entries: 0 added, 1 amended, 0 removed: "Pentachlorophenol and its salts and esters"
 
-The entry for Pentachlorophenol and its salts and esters, which previously carried no specification text, now includes a specific exemption stating that point (b) of Article 4(1) applies to concentrations of pentachlorophenol and its salts and esters equal to or below 5 mg/kg (0,0005 % by weight) where they are present in substances, mixtures or articles. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210315#anx_I)
+The entry for Pentachlorophenol and its salts and esters, which previously had no specific exemption or specification listed, now includes a stated concentration threshold applying point (b) of Article 4(1) to concentrations of pentachlorophenol and its salts and esters equal to or below 5 mg/kg (0.0005% by weight) where they are present in substances, mixtures or articles. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210315#anx_I)
+
+All other entries and provisions within Annex I remain the same between the two texts. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210222#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20210315#anx_I)
 
 *before* (`02019R1021-20210222`)
 
@@ -923,7 +925,7 @@ The entry for Pentachlorophenol and its salts and esters, which previously carri
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22122 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21522 characters omitted…]
 
 *after* (`02019R1021-20210315`)
 
@@ -936,7 +938,7 @@ The entry for Pentachlorophenol and its salts and esters, which previously carri
 > Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 22363 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 21763 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20210315 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20210222 -->
