@@ -1172,10 +1172,10 @@
         "2016-08-01",
         "2016-08-03"
       ],
-      "updated_on": "2026-10-17",
+      "updated_on": "2026-12-24",
       "schema_version": "1.3",
       "path": "eu/32009R1223/changes/02009R1223-20160810.json",
-      "sha256": "ed8d464c7e69cc704d88627323a9b06340fd4b051b9d2356940ddfc964641a99",
+      "sha256": "9b09123f9da3cf730bbbe35af5cb43fd3178f169d0b1dae3247281f7317bb9e1",
       "diff_only": false,
       "counts": {
         "touched": 4,
@@ -1194,6 +1194,10 @@
         {
           "kind": "tables",
           "repaired_on": "2026-10-17"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,

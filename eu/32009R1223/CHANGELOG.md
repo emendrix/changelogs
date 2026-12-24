@@ -3246,9 +3246,9 @@ In entry 57, the product type/body parts column was changed from being blank to 
 
 Table entries: 9 added, 0 amended, 0 removed: Reference number 288, Reference number 289, Reference number 290, Reference number 291, Reference number 292, Reference number 293, Reference number 294, Reference number 295, Reference number 296
 
-The visible portions of Annex III are identical between the two versions, and the only detectable difference is that more text follows after the point where each excerpt was cut off, with the AFTER text truncated later than the BEFORE text. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160512#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_III)
+The visible portions of Annex III are identical in wording between the two versions, and the only indication of a change is a larger amount of truncated, unseen text in the after version. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160512#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_III)
 
-Because both texts are cut short before reaching the end of the annex, any difference in the remaining, unseen entries cannot be described from what is shown here. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_III)
+Because the difference lies beyond the point where both texts were cut off, the specific content that was added, removed or altered cannot be described from what is shown here. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_III)
 
 *before* (`02009R1223-20160512`)
 
@@ -3257,7 +3257,6 @@ Because both texts are cut short before reaching the end of the annex, any diffe
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -3268,7 +3267,10 @@ Because both texts are cut short before reaching the end of the annex, any diffe
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 137294 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 137057 characters omitted…]
 
 *after* (`02009R1223-20160810`)
 
@@ -3277,7 +3279,6 @@ Because both texts are cut short before reaching the end of the annex, any diffe
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -3288,7 +3289,10 @@ Because both texts are cut short before reaching the end of the annex, any diffe
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 142636 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 142399 characters omitted…]
 
 **MODIFIED · Annex IV — LIST OF COLORANTS ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
@@ -3388,9 +3392,11 @@ In the earlier version, entry 58 set a single maximum concentration of 0,4% with
 
 Table entries: 1 added, 1 amended, 0 removed: Reference number 27, Reference number 27a
 
-The introductory note on Annex IV No 143 was changed from referring to use other than as a colorant to referring to use as a colorant, and a new sentence was added stating that when zinc oxide and zinc oxide (nano) are combined, the sum must not exceed the limit in column g, alongside an added analogous sentence for combined use of Titanium Dioxide and Titanium Dioxide (nano). [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_VI)
+The introductory note referencing Annex IV, No 143 was changed from describing use "other than as a colorant" to describing use "as a colorant", and a new sentence was added stating that combined use of Titanium Dioxide and Titanium Dioxide (nano) must not exceed the limit given in column g. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160512#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_VI)
 
-Entry 27 for Titanium Dioxide was reformatted with line breaks in its CAS and EC numbers, and a new entry 27a for Titanium Dioxide (nano) was added, carrying its own conditions including a restriction on inhalation exposure and a detailed list of required nanomaterial characteristics such as purity, crystalline form, particle size, aspect ratio, surface area, permitted coatings, photocatalytic activity, and photostability. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_VI) [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160512#anx_VI)
+Entry 27 for Titanium Dioxide was reformatted with line breaks in its CAS and EC numbers, and a new entry 27a for Titanium Dioxide (nano) was added with its own CAS and EC numbers, a 25% maximum concentration, a warning against use in applications risking lung exposure by inhalation, and a list of required nanomaterial characteristics including purity, crystalline form, particle size, aspect ratio, surface area, permitted coatings, photocatalytic activity, and photostability. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_VI)
+
+The former entry 28 numbering for Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-Hexylester remains unchanged in content but now follows the newly inserted entry 27a. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160512#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_VI)
 
 *before* (`02009R1223-20160512`)
 
@@ -3404,7 +3410,7 @@ Entry 27 for Titanium Dioxide was reformatted with line breaks in its CAS and EC
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 10 % Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82-2 410-960-6 10 %(as acid) 8 1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone Butyl Methoxydibenzoylmethane 70356-09-1 274-581-6 5 % 9 alpha-(2 […truncated by emendrix: 3780 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82-2 410-960-6 10 %(as acid) 8 1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone Butyl Methoxydibenzoylmethane 70356-09-1 274-581-6 5 % 9 alpha-(2 […truncated by emendrix: 3708 characters omitted…]
 
 *after* (`02009R1223-20160810`)
 
@@ -3419,7 +3425,7 @@ Entry 27 for Titanium Dioxide was reformatted with line breaks in its CAS and EC
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 10 % Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82-2 410-960-6 10 %(as acid) 8 1-(4-tert-Butylphenyl […truncated by emendrix: 4819 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82-2 410-960-6 10 %(as acid) 8 1-(4-tert-Butylphenyl […truncated by emendrix: 4747 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20160810 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20160512 -->
