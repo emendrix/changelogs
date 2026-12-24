@@ -927,13 +927,13 @@ Part 5 has been retitled by dropping the word "LIST OF" from its heading, and it
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-Table entries: 25 added, 14 amended, 0 removed: Index No 005-005-00-1, Index No 005-023-00-X, Index No 005-024-00-5, Index No 006-104-00-2, Index No 016-022-00-9, Index No 029-019-01-X, Index No 029-026-00-0, Index No 047-004-00-9, Index No 047-005-00-4, Index No 047-006-00-X and 29 more
+Table entries: 25 added, 14 amended, 7 removed: Index No 005-005-00-1, Index No 005-017-00-7, Index No 005-017-01-4, Index No 005-018-00-2, Index No 005-018-01-X, Index No 005-019-00-8, Index No 005-019-01-5, Index No 005-023-00-X, Index No 005-024-00-5, Index No 006-104-00-2 and 36 more
 
-The entry for trimethyl borate (index 005-005-00-1) has been changed so that, in addition to the flammable liquid classification, it now carries a Repr. 1B classification with hazard statement H360FD, alongside a revised Acute Tox. 4 entry, and its pictograms, labelling codes and hazard statements have been updated accordingly, with a Note 11 reference added. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
+In the entry for trimethyl borate, the classification gains a Repr. 1B category with hazard statement H360FD, and the labelling adds pictogram GHS08, the H360FD statement and Note 11, alongside the existing flammable liquid and acute toxicity entries. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
 
-In the earlier version this same entry showed only the flammable liquid and Acute Tox. 4 classifications with hazard statements H226 and H312, without any reproductive toxicity classification or Note 11 reference. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI)
+Several boron entries present in the earlier text, including the sodium perborate and perboric acid entries with their varying particle-size qualifiers and specific concentration limit tables, are no longer present as separate entries in the later text, while two new entries (005-023-00-X and 005-024-00-5) appear with their own classification, labelling and Acute Toxicity Estimate data. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
 
-The remainder of the visible Annex VI text, including the introductory parts and the surrounding table entries, is unchanged between the two versions, and the material beyond the truncation marker in both texts is not part of what can be described here. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
+The carbaryl entry's chemical name and identifiers are completed and its classification, hazard statements, pictograms and notes are filled in with specific content in the later text, where the earlier text's listing for that entry was cut off; because the provided excerpts are both truncated, further differences later in Table 3 cannot be described from what is shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
 
 *before* (`02008R1272-20250901`)
 
@@ -946,7 +946,7 @@ The remainder of the visible Annex VI text, including the introductory parts and
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2043421 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1113109 characters omitted…]
 
 *after* (`02008R1272-20260501`)
 
@@ -959,7 +959,7 @@ The remainder of the visible Annex VI text, including the introductory parts and
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2051706 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1117815 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20260501 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20250901 -->
