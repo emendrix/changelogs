@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,7 +20,7 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 61,
-    "unchanged_units": 666,
+    "unchanged_units": 650,
     "disputed": 56
   },
   "counts": {
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 6 PA 1a ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -78,7 +79,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -164,12 +166,13 @@
           "location": "AR 11"
         },
         "heading": "General treatment",
-        "before": "Article 11\nGeneral treatment\n1. Parent institutions in a Member State shall comply, to the extent and in the manner set out in Article 18, with the obligations laid down in Parts Two, Three, Four, Seven and Seven A on the basis of their consolidated situation, with the exception of point (d) of Article 430(1). The parent undertakings and their subsidiaries that are subject to this Regulation shall set up a proper organisational structure and appropriate internal control mechanisms in order to ensure that the data required for consolidation are duly processed and forwarded. In particular, they shall ensure that subsidiaries not subject to this Regulation implement arrangements, processes and mechanisms to ensure proper consolidation.\n2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:\n(a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;\n(b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;\n(c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of Directive 2013/36/EU.\nThe consolidated situation of an undertaking referred to in point (b) of the first subparagraph of this paragraph shall be the consolidated situation of the parent financial holding company or the parent mixed financial holding company that is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU. The consolidated situation of an undertaking referred to in point (c) of the first subparagraph of this paragraph shall be the consolidated situation of its parent financial holding company or parent mixed financial holding company.\n3. EU parent institutions, institutions controlled by an EU parent financial holding company and institutions controlled by an EU parent mixed financial holding company shall comply with the obligations laid down in Part Six on the basis of the consolidated situation of that parent institution, financial holding company or mixed financial holding company, if the group comprises one or more credit institutions or investment firms that are authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2004/39/EC. Pending the report from the Commission in accordance with Article 508(2) of this Regulation, and if the group comprises only investment firms, competent authorities may exempt investment firms from compliance with the obligations laid down in Part Six on a consolidated basis, taking into account the nature, scale and complexity of the investment firm's activities.\n3a. By way of derogation from paragraph 1 of this Article, only parent institutions identified as resolution entities that are G-SIIs, part of a G-SII or part of a non-EU G-SII shall comply with Article 92a of this Regulation on a consolidated basis, to the extent and in the manner set out in Article 18 of this Regulation.\nOnly EU parent undertakings that are a material subsidiary of a non-EU G-SII and are not resolution entities shall comply with Article 92b of this Regulation on a consolidated basis to the extent and in the manner set out in Article 18 of this Regulation. Where Article 21b(2) of Directive 2013/36/EU applies, the two intermediate EU parent undertakings jointly identified as a material subsidiary shall each comply with Article 92b of this Regulation on the basis of their consolidated situation.\n4. EU parent institutions shall comply with Part Six and point (d) of Article 430(1) of this Regulation on the basis of their consolidated situation where the group comprises one or more credit institutions or investment firms that are authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU.\nWhere a waiver has been granted under Article 8(1) to (5), the institutions and, where applicable, the financial holding companies or mixed financial holding companies that are part of a liquidity sub‐group shall comply with Part Six and point (d) of Article 430(1) of this Regulation on a consolidated basis or on the sub‐consolidated basis of the liquidity sub‐group.\n5. Where Article 10 of this Regulation applies, the central body referred to in that Article shall comply with the requirements of Parts Two to Eight of this Regulation and Chapter 2 of Regulation (EU) 2017/2402 on the basis of the consolidated situation of the whole as constituted by the central body together with its affiliated institutions.\n6. In addition to the requirements laid down in paragraphs 1 to 5 of this Article, and without prejudice to other provisions of this Regulation and Directive 2013/36/EU, when it is justified for supervisory purposes by the specificities of the risk or of the capital structure of an institution or where Member States adopt national laws requiring the structural separation of activities within a banking group, competent authorities may require an institution to comply with the obligations laid down in Parts Two to Eight of this Regulation and in Title VII of Directive 2013/36/EU on a sub-consolidated basis.\nThe application of the approach set out in the first subparagraph shall be without prejudice to effective supervision on a consolidated basis and shall neither entail disproportionate adverse effects on the whole or parts of the financial system in other Member States or in the Union as a whole nor form or create an obstacle to the functioning of the internal market.",
-        "after": "Article 11\nGeneral treatment\n1. Parent institutions in a Member State shall comply, to the extent and in the manner set out in Article 18, with the obligations laid down in Parts Two, Three, Four, Seven and Seven A on the basis of their consolidated situation, with the exception of point (d) of Article 430(1). The parent undertakings and their subsidiaries that are subject to this Regulation shall set up a proper organisational structure and appropriate internal control mechanisms in order to ensure that the data required for consolidation are duly processed and forwarded. In particular, they shall ensure that subsidiaries not subject to this Regulation implement arrangements, processes and mechanisms to ensure proper consolidation.\n2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:\n(a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;\n(b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;\n(c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of Directive 2013/36/EU.\nThe consolidated situation of an undertaking referred to in point (b) of the first subparagraph of this paragraph shall be the consolidated situation of the parent financial holding company or the parent mixed financial holding company that is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU. The consolidated situation of an undertaking referred to in point (c) of the first subparagraph of this paragraph shall be the consolidated situation of its parent financial holding company or parent mixed financial holding company.\n3. EU parent institutions, institutions controlled by an EU parent financial holding company and institutions controlled by an EU parent mixed financial holding company shall comply with the obligations laid down in Part Six on the basis of the consolidated situation of that parent institution, financial holding company or mixed financial holding company, if the group comprises one or more credit institutions or investment firms that are authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2004/39/EC. Pending the report from the Commission in accordance with Article 508(2) of this Regulation, and if the group comprises only investment firms, competent authorities may exempt investment firms from compliance with the obligations laid down in Part Six on a consolidated basis, taking into account the nature, scale and complexity of the investment firm's activities.\n3a. By way of derogation from paragraph 1 of this Article, only parent institutions identified as resolution entities that are G-SII entities shall comply with Article 92a of this Regulation on a consolidated basis, to the extent and in the manner set out in Article 18 of this Regulation.\nOnly EU parent undertakings that are a material subsidiary of a non-EU G-SII and are not resolution entities shall comply with Article 92b of this Regulation on a consolidated basis to the extent and in the manner set out in Article 18 of this Regulation. Where Article 21b(2) of Directive 2013/36/EU applies, the two intermediate EU parent undertakings jointly identified as a material subsidiary shall each comply with Article 92b of this Regulation on the basis of their consolidated situation.\n4. EU parent institutions shall comply with Part Six and point (d) of Article 430(1) of this Regulation on the basis of their consolidated situation where the group comprises one or more credit institutions or investment firms that are authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU.\nWhere a waiver has been granted under Article 8(1) to (5), the institutions and, where applicable, the financial holding companies or mixed financial holding companies that are part of a liquidity sub‐group shall comply with Part Six and point (d) of Article 430(1) of this Regulation on a consolidated basis or on the sub‐consolidated basis of the liquidity sub‐group.\n5. Where Article 10 of this Regulation applies, the central body referred to in that Article shall comply with the requirements of Parts Two to Eight of this Regulation and Chapter 2 of Regulation (EU) 2017/2402 on the basis of the consolidated situation of the whole as constituted by the central body together with its affiliated institutions.\n6. In addition to the requirements laid down in paragraphs 1 to 5 of this Article, and without prejudice to other provisions of this Regulation and Directive 2013/36/EU, when it is justified for supervisory purposes by the specificities of the risk or of the capital structure of an institution or where Member States adopt national laws requiring the structural separation of activities within a banking group, competent authorities may require an institution to comply with the obligations laid down in Parts Two to Eight of this Regulation and in Title VII of Directive 2013/36/EU on a sub-consolidated basis.\nThe application of the approach set out in the first subparagraph shall be without prejudice to effective supervision on a consolidated basis and shall neither entail disproportionate adverse effects on the whole or parts of the financial system in other Member States or in the Union as a whole nor form or create an obstacle to the functioning of the internal market.",
+        "before": "Article 11\nGeneral treatment\n1. Parent institutions in a Member State shall comply, to the extent and in the manner set out in Article 18, with the obligations laid down in Parts Two, Three, Four, Seven and Seven A on the basis of their consolidated situation, with the exception of point (d) of Article 430(1). The parent undertakings and their subsidiaries that are subject to this Regulation shall set up a proper organisational structure and appropriate internal control mechanisms in order to ensure that the data required for consolidation are duly processed and forwarded. In particular, they shall ensure that subsidiaries not subject to this Regulation implement arrangements, processes and mechanisms to ensure proper consolidation.\n2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:\n(a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;\n(b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;\n(c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of Directive 2013/36/EU.\nThe consolidated situation of an undertaking referred to in point (b) of the first subparagraph of this paragraph shall be the consolidated situation of the parent financial holding company or the parent mixed financial holding company that is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU. The consolidated situation of an undertaking referred to in point (c) of the first subparagraph of this paragraph shall be the consolidated situation of its parent financial holding company or parent mixed financial holding company.\n3a. By way of derogation from paragraph 1 of this Article, only parent institutions identified as resolution entities that are G-SIIs, part of a G-SII or part of a non-EU G-SII shall comply with Article 92a of this Regulation on a consolidated basis, to the extent and in the manner set out in Article 18 of this Regulation.\nOnly EU parent undertakings that are a material subsidiary of a non-EU G-SII and are not resolution entities shall comply with Article 92b of this Regulation on a consolidated basis to the extent and in the manner set out in Article 18 of this Regulation. Where Article 21b(2) of Directive 2013/36/EU applies, the two intermediate EU parent undertakings jointly identified as a material subsidiary shall each comply with Article 92b of this Regulation on the basis of their consolidated situation.\n4. EU parent institutions shall comply with Part Six and point (d) of Article 430(1) of this Regulation on the basis of their consolidated situation where the group comprises one or more credit institutions or investment firms that are authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU.\nWhere a waiver has been granted under Article 8(1) to (5), the institutions and, where applicable, the financial holding companies or mixed financial holding companies that are part of a liquidity sub‐group shall comply with Part Six and point (d) of Article 430(1) of this Regulation on a consolidated basis or on the sub‐consolidated basis of the liquidity sub‐group.\n5. Where Article 10 of this Regulation applies, the central body referred to in that Article shall comply with the requirements of Parts Two to Eight of this Regulation and Chapter 2 of Regulation (EU) 2017/2402 on the basis of the consolidated situation of the whole as constituted by the central body together with its affiliated institutions.\n6. In addition to the requirements laid down in paragraphs 1 to 5 of this Article, and without prejudice to other provisions of this Regulation and Directive 2013/36/EU, when it is justified for supervisory purposes by the specificities of the risk or of the capital structure of an institution or where Member States adopt national laws requiring the structural separation of activities within a banking group, competent authorities may require an institution to comply with the obligations laid down in Parts Two to Eight of this Regulation and in Title VII of Directive 2013/36/EU on a sub-consolidated basis.\nThe application of the approach set out in the first subparagraph shall be without prejudice to effective supervision on a consolidated basis and shall neither entail disproportionate adverse effects on the whole or parts of the financial system in other Member States or in the Union as a whole nor form or create an obstacle to the functioning of the internal market.",
+        "after": "Article 11\nGeneral treatment\n1. Parent institutions in a Member State shall comply, to the extent and in the manner set out in Article 18, with the obligations laid down in Parts Two, Three, Four, Seven and Seven A on the basis of their consolidated situation, with the exception of point (d) of Article 430(1). The parent undertakings and their subsidiaries that are subject to this Regulation shall set up a proper organisational structure and appropriate internal control mechanisms in order to ensure that the data required for consolidation are duly processed and forwarded. In particular, they shall ensure that subsidiaries not subject to this Regulation implement arrangements, processes and mechanisms to ensure proper consolidation.\n2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:\n(a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;\n(b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;\n(c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of Directive 2013/36/EU.\nThe consolidated situation of an undertaking referred to in point (b) of the first subparagraph of this paragraph shall be the consolidated situation of the parent financial holding company or the parent mixed financial holding company that is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU. The consolidated situation of an undertaking referred to in point (c) of the first subparagraph of this paragraph shall be the consolidated situation of its parent financial holding company or parent mixed financial holding company.\n3a. By way of derogation from paragraph 1 of this Article, only parent institutions identified as resolution entities that are G-SII entities shall comply with Article 92a of this Regulation on a consolidated basis, to the extent and in the manner set out in Article 18 of this Regulation.\nOnly EU parent undertakings that are a material subsidiary of a non-EU G-SII and are not resolution entities shall comply with Article 92b of this Regulation on a consolidated basis to the extent and in the manner set out in Article 18 of this Regulation. Where Article 21b(2) of Directive 2013/36/EU applies, the two intermediate EU parent undertakings jointly identified as a material subsidiary shall each comply with Article 92b of this Regulation on the basis of their consolidated situation.\n4. EU parent institutions shall comply with Part Six and point (d) of Article 430(1) of this Regulation on the basis of their consolidated situation where the group comprises one or more credit institutions or investment firms that are authorised to provide the investment services and activities listed in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU.\nWhere a waiver has been granted under Article 8(1) to (5), the institutions and, where applicable, the financial holding companies or mixed financial holding companies that are part of a liquidity sub‐group shall comply with Part Six and point (d) of Article 430(1) of this Regulation on a consolidated basis or on the sub‐consolidated basis of the liquidity sub‐group.\n5. Where Article 10 of this Regulation applies, the central body referred to in that Article shall comply with the requirements of Parts Two to Eight of this Regulation and Chapter 2 of Regulation (EU) 2017/2402 on the basis of the consolidated situation of the whole as constituted by the central body together with its affiliated institutions.\n6. In addition to the requirements laid down in paragraphs 1 to 5 of this Article, and without prejudice to other provisions of this Regulation and Directive 2013/36/EU, when it is justified for supervisory purposes by the specificities of the risk or of the capital structure of an institution or where Member States adopt national laws requiring the structural separation of activities within a banking group, competent authorities may require an institution to comply with the obligations laid down in Parts Two to Eight of this Regulation and in Title VII of Directive 2013/36/EU on a sub-consolidated basis.\nThe application of the approach set out in the first subparagraph shall be without prejudice to effective supervision on a consolidated basis and shall neither entail disproportionate adverse effects on the whole or parts of the financial system in other Member States or in the Union as a whole nor form or create an obstacle to the functioning of the internal market.",
         "previous_location": null,
         "changed_within": [
           "AR 11 PA 3a ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -196,12 +199,13 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "In Article 11(3a)(1), the phrase describing which parent institutions are covered was changed from listing G-SIIs, entities that are part of a G-SII, or part of a non-EU G-SII, to a single reference to G-SII entities.",
+          "text": "Paragraph 3a(1) previously described the covered parent institutions as resolution entities that are G-SIIs, part of a G-SII, or part of a non-EU G-SII, whereas the revised text refers to them simply as resolution entities that are G-SII entities.",
           "fallback": false,
           "citations": [
             {
@@ -257,6 +261,7 @@
           "AR 12a ALN 2",
           "AR 12a ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -283,7 +288,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -343,6 +349,7 @@
         "changed_within": [
           "AR 13 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -369,7 +376,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -430,6 +438,7 @@
           "AR 22 PA 1 ALN 1",
           "AR 22 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -456,7 +465,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -535,6 +545,7 @@
         "changed_within": [
           "AR 72e PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -561,7 +572,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -642,6 +654,7 @@
           "AR 76 PA 1 ALN 1",
           "AR 76 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -668,7 +681,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -779,6 +793,7 @@
         "changed_within": [
           "AR 78 PA 1 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -805,7 +820,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -866,6 +882,7 @@
           "AR 82 ALN 1",
           "AR 82 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -892,7 +909,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -985,6 +1003,7 @@
           "AR 92a PA 1 ALN 1",
           "AR 92a PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1011,7 +1030,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1103,6 +1123,7 @@
         "changed_within": [
           "AR 279a PA 1 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1129,7 +1150,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1208,6 +1230,7 @@
         "changed_within": [
           "AR 279b PA 1 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1234,7 +1257,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1294,6 +1318,7 @@
         "changed_within": [
           "AR 280a PA 3 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1320,7 +1345,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1380,6 +1406,7 @@
         "changed_within": [
           "AR 280c PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1406,7 +1433,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1467,6 +1495,7 @@
           "AR 280d PA 3 ALN 1",
           "AR 280d PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1493,7 +1522,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1587,6 +1617,7 @@
           "AR 280e PA 4 ALN 1",
           "AR 280e PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1613,7 +1644,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1705,6 +1737,7 @@
         "changed_within": [
           "AR 325a PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1739,7 +1772,8 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "metadata_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -1820,6 +1854,7 @@
           "AR 325e PA 2 ALN 1 PTA (b)",
           "AR 325e PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1856,7 +1891,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1922,6 +1958,7 @@
         "changed_within": [
           "AR 325f PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1948,7 +1985,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2015,6 +2053,7 @@
           "AR 325g PA 7",
           "AR 325g ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2051,7 +2090,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2130,6 +2170,7 @@
         "changed_within": [
           "AR 325h PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2166,7 +2207,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2252,6 +2294,7 @@
           "AR 325i PA 6",
           "AR 325i ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2288,7 +2331,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2385,6 +2429,7 @@
           "AR 325j PA 5",
           "AR 325j ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2419,7 +2464,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2502,6 +2548,7 @@
           "AR 325q PA 6",
           "AR 325q PA 7"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2538,7 +2585,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2637,6 +2685,7 @@
           "AR 325r PA 4 ALN 1",
           "AR 325r PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2663,7 +2712,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2723,6 +2773,7 @@
         "changed_within": [
           "AR 325s PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2749,7 +2800,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2815,6 +2867,7 @@
           "AR 325w PA 5 ALN 1",
           "AR 325w PA 8 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2841,7 +2894,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2965,6 +3019,7 @@
         "changed_within": [
           "AR 325ad PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -2991,7 +3046,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3084,6 +3140,7 @@
           "AR 325ae PA 1 ALN 1",
           "AR 325ae PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3118,7 +3175,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3210,6 +3268,7 @@
         "changed_within": [
           "AR 325ah PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3244,7 +3303,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3342,6 +3402,7 @@
         "changed_within": [
           "AR 325aj ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3376,7 +3437,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3442,6 +3504,7 @@
         "changed_within": [
           "AR 325ak ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3476,7 +3539,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3555,6 +3619,7 @@
         "changed_within": [
           "AR 325am PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3589,7 +3654,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3668,6 +3734,7 @@
         "changed_within": [
           "AR 325an PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -3694,7 +3761,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3754,6 +3822,7 @@
         "changed_within": [
           "AR 325ap PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3788,7 +3857,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -3883,6 +3953,7 @@
           "AR 325aq PA 2 ALN 1 PTA (e)",
           "AR 325aq PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -3917,7 +3988,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4029,6 +4101,7 @@
           "AR 325ar ALN 1",
           "AR 325ar ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4063,7 +4136,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4123,6 +4197,7 @@
         "changed_within": [
           "AR 325as ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4157,7 +4232,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4223,6 +4299,7 @@
         "changed_within": [
           "AR 325av PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4257,7 +4334,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4317,6 +4395,7 @@
         "changed_within": [
           "AR 325ax PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4351,7 +4430,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4430,6 +4510,7 @@
         "changed_within": [
           "AR 325ay PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4456,7 +4537,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4516,6 +4598,7 @@
         "changed_within": [
           "AR 325bb PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4542,7 +4625,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4602,6 +4686,7 @@
         "changed_within": [
           "AR 325bc PA 1 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4628,7 +4713,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4707,6 +4793,7 @@
         "changed_within": [
           "AR 325bd PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4733,7 +4820,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4799,6 +4887,7 @@
         "changed_within": [
           "AR 384 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4825,7 +4914,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -4893,6 +4983,7 @@
           "AR 395 PA 1 ALN 3",
           "AR 395 PA 1 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -4919,7 +5010,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5030,6 +5122,7 @@
         "changed_within": [
           "AR 411 ALN 1 PO 4"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5056,7 +5149,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5116,6 +5210,7 @@
         "changed_within": [
           "AR 428k PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5142,7 +5237,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5203,6 +5299,7 @@
           "AR 428l ALN 1",
           "AR 428l ALN 1 PTA (d)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5229,7 +5326,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5321,6 +5419,7 @@
         "changed_within": [
           "AR 428al PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5347,7 +5446,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5408,6 +5508,7 @@
           "AR 428am ALN 1",
           "AR 428am ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5434,7 +5535,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5526,6 +5628,7 @@
         "changed_within": [
           "AR 429 PA 5 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5552,7 +5655,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5645,6 +5749,7 @@
           "AR 429a PA 1 ALN 1 PTA (d)",
           "AR 429a PA 2 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5671,7 +5776,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5763,6 +5869,7 @@
         "changed_within": [
           "AR 461a ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5789,7 +5896,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5851,6 +5959,7 @@
           "AR 462 PA 3 ALN 1",
           "AR 462 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5877,7 +5986,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -5937,6 +6047,7 @@
         "changed_within": [
           "AR 494 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -5963,7 +6074,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -6023,6 +6135,7 @@
         "changed_within": [
           "AR 494a PA 2 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -6049,7 +6162,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -6109,6 +6223,7 @@
         "changed_within": [
           "AR 494b PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -6135,7 +6250,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -6195,6 +6311,7 @@
         "changed_within": [
           "AR 500 PA 1 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -6221,7 +6338,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -6283,6 +6401,7 @@
           "AR 501 PA 1 ALN 1 PTA (a)",
           "AR 501 PA 1 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -6309,7 +6428,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -6375,6 +6495,7 @@
         "changed_within": [
           "AR 510 PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -6401,7 +6522,8 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -8289,7 +8411,8 @@
         ]
       }
     ],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -8379,6 +8502,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 5569,
+        "output_tokens": 171,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -8386,6 +8523,11 @@
       "location": "AR 6",
       "occurrence": 0,
       "digest": "sha256:f9cb287f0cd1e57374d72ce48bfece4456a1456f8e3c8025514dae79132cb274"
+    },
+    {
+      "location": "AR 11",
+      "occurrence": 0,
+      "digest": "sha256:b6e1d5ebbbb4982b560b2144576f4e3faa894cbb0dc5a52c87ae23c6b33753c1"
     },
     {
       "location": "AR 395",

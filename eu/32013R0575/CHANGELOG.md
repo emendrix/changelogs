@@ -12344,7 +12344,7 @@ The only visible difference is a formatting change in point (b), where a duplica
 
 - **Act** `eu:32013R0575` · **In force** 2021-09-30 · **Detected** 2026-08-13
 - **Touched** 61 provisions — 61 substantive · 0 date-only · 0 with no text · **56 disputed**
-- **Diff** 0 inserted · 61 modified · 0 deleted · 0 renumbered · 0 deferred · 666 unchanged
+- **Diff** 0 inserted · 61 modified · 0 deleted · 0 renumbered · 0 deferred · 650 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20210629` · `v2` = `02013R0575-20210930`
 
@@ -12354,7 +12354,7 @@ The only visible difference is a formatting change in point (b), where a duplica
 
 *within* `AR 6 PA 1a ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The description of qualifying institutions in paragraph 1a changed from those that are G-SIIs or part of a G-SII to those that are G-SII entities. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_6)
 
@@ -12392,9 +12392,9 @@ The phrase requiring compliance with Article 92a was changed from referring to a
 
 *within* `AR 11 PA 3a ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-In Article 11(3a)(1), the phrase describing which parent institutions are covered was changed from listing G-SIIs, entities that are part of a G-SII, or part of a non-EU G-SII, to a single reference to G-SII entities. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_11)
+Paragraph 3a(1) previously described the covered parent institutions as resolution entities that are G-SIIs, part of a G-SII, or part of a non-EU G-SII, whereas the revised text refers to them simply as resolution entities that are G-SII entities. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_11)
 
 *before* (`02013R0575-20210629`)
 
@@ -12404,7 +12404,7 @@ In Article 11(3a)(1), the phrase describing which parent institutions are covere
 > 2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:
 > (a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;
 > (b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;
-> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 4425 characters omitted…]
+> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 3477 characters omitted…]
 
 *after* (`02013R0575-20210930`)
 
@@ -12414,13 +12414,13 @@ In Article 11(3a)(1), the phrase describing which parent institutions are covere
 > 2. For the purpose of ensuring that the requirements of this Regulation are applied on a consolidated basis, the terms institution, parent institution in a Member State, EU parent institution and parent undertaking, as the case may be, shall also refer to:
 > (a) a financial holding company or mixed financial holding company approved in accordance with Article 21a of Directive 2013/36/EU;
 > (b) a designated institution controlled by a parent financial holding company or parent mixed financial holding company where such a parent is not subject to approval in accordance with Article 21a(4) of Directive 2013/36/EU;
-> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 4390 characters omitted…]
+> (c) a financial holding company, mixed financial holding company or institution designated in accordance with point (d) of Article 21a(6) of D […truncated by emendrix: 3442 characters omitted…]
 
 **MODIFIED · Art. 12a — Consolidated calculation for G-SIIs with multiple resolution entities** · applies from: unchanged
 
 *within* `AR 12a ALN 2`, `AR 12a ALN 3`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In both the second and third paragraphs, the cross-reference to Directive 2014/59/EU has changed from Article 45d(3) to Article 45d(4), while the reference to Article 45h(2) remains unchanged. [Art. 12a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_12a) [Art. 12a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_12a)
 
@@ -12444,7 +12444,7 @@ In both the second and third paragraphs, the cross-reference to Directive 2014/5
 
 *within* `AR 13 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 2, the phrase describing which institutions are covered was changed from referring to resolution entities that are G-SIIs or that are part of a G-SII to referring to resolution entities that are G-SII entities. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_13)
 
@@ -12474,7 +12474,7 @@ In paragraph 2, the phrase describing which institutions are covered was changed
 
 *within* `AR 22 PA 1 ALN 1`, `AR 22 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Paragraph 1 now also refers to the parent undertaking of the subsidiary institution, where that parent is a financial holding company or mixed financial holding company, as an entity that may have an institution or financial institution as a subsidiary in a third country or hold a participation in such an undertaking. [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_22)
 
@@ -12498,7 +12498,7 @@ Paragraph 2 changes the phrase describing whose subsidiaries and participations 
 
 *within* `AR 72e PA 4 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The definitions of LPi and beta in paragraph 4 now refer to eligible liabilities instruments rather than eligible liabilities items issued by the subsidiary, and the beta definition adds a calculation formula reference that was not present before. [Art. 72e, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_72e) [Art. 72e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_72e)
 
@@ -12530,7 +12530,7 @@ The cross-reference for the ratio ri applicable to the subsidiary changes from A
 
 *within* `AR 76`, `AR 76 PA 1 ALN 1`, `AR 76 PA 2 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The heading now covers index holdings of liabilities in addition to capital instruments. [Art. 76, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_76)
 
@@ -12565,7 +12565,7 @@ Paragraph 2 now refers to a conservative estimate of underlying exposure to capi
 
 *within* `AR 78 PA 1 ALN 2`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The only textual difference is in paragraph 1's third subparagraph, where the phrase describing the margin the competent authority considers necessary changes from being introduced with "by" to being joined with "and" after the reference to Directives 2013/36/EU and 2014/59/EU. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_78) [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_78)
 
@@ -12591,7 +12591,7 @@ The only textual difference is in paragraph 1's third subparagraph, where the ph
 
 *within* `AR 82 ALN 1`, `AR 82 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The introductory paragraph no longer includes the related retained earnings among the items that qualifying Additional Tier 1, Tier 1, and Tier 2 capital comprise, listing only the related share premium accounts alongside the minority interest and instruments. [Art. 82, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_82) [Art. 82, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_82)
 
@@ -12629,7 +12629,7 @@ Point (c) now refers specifically to the Common Equity Tier 1 items, Additional 
 
 *within* `AR 92a PA 1 ALN 1`, `AR 92a PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 1, the description of covered institutions changed from those that are a G-SII or part of a G-SII to those that are G-SII entities. [Art. 92a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_92a) [Art. 92a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_92a)
 
@@ -12663,7 +12663,7 @@ In paragraph 3, the cross-reference to Directive 2014/59/EU was changed from Art
 
 *within* `AR 279a PA 1 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The definition of the variable T in the option pricing formula was rewritten to describe T as the period between the expiry date (now labelled Texp) and the reporting date, rather than defining T directly as the expiry date itself. [Art. 279a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_279a) [Art. 279a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_279a)
 
@@ -12727,7 +12727,7 @@ The rules for determining the relevant future date for options exercisable on on
 
 *within* `AR 279b PA 1 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In point (a) of Article 279b(1)(1), the explicit supervisory duration factor formula line that appeared before the definitions of R, S and E has been removed, and a new defined term, OneBusinessYear, expressed as one year in business days using the relevant business day convention, has been added to the definitions following E. [Art. 279b, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_279b) [Art. 279b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_279b)
 
@@ -12769,7 +12769,7 @@ In point (a) of Article 279b(1)(1), the explicit supervisory duration factor for
 
 *within* `AR 280a PA 3 ALN 2`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 3, the formula text that previously appeared immediately after the phrase introducing the effective notional amount calculation for hedging set j has been removed, leaving only the introductory words followed directly by the 'where' definitions. [Art. 280a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_280a) [Art. 280a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_280a)
 
@@ -12835,7 +12835,7 @@ In paragraph 3, the formula text that previously appeared immediately after the 
 
 *within* `AR 280c PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The only visible difference in paragraph 3 is that the formula text following the introductory sentence has been removed from the AFTER version, leaving the 'where:' explanatory list otherwise identical. [Art. 280c, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_280c) [Art. 280c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_280c)
 
@@ -12877,7 +12877,7 @@ The only visible difference in paragraph 3 is that the formula text following th
 
 *within* `AR 280d PA 3 ALN 1`, `AR 280d PA 4 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 3, the formula fragment that previously appeared inline directly after the introductory sentence "Institutions shall calculate the equity risk category add-on for hedging set j as follows:" has been removed, leaving that sentence followed directly by the "where:" list. [Art. 280d, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_280d) [Art. 280d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_280d)
 
@@ -12921,7 +12921,7 @@ Similarly, in paragraph 4 the formula fragment that previously appeared inline d
 
 *within* `AR 280e PA 1 ALN 1`, `AR 280e PA 4 ALN 1`, `AR 280e PA 5 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 1 and paragraph 4, the formulas that were previously rendered inline as running mathematical expressions are now shown without that inline formula text preceding the 'where' definitions. [Art. 280e, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_280e) [Art. 280e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_280e)
 
@@ -12962,7 +12962,7 @@ In paragraph 5, the reference to the hedging set is changed from point (e)(i) of
 
 *within* `AR 325a PA 2 ALN 1 PTA (c)` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 In point (c) of Article 325a(2)(1), the references to a position whose market value or fair value is unavailable now specify "trading book position" in place of the earlier unqualified "position". [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13030,7 +13030,7 @@ A new paragraph 3 is added allowing an institution to choose, by way of derogati
 
 *within* `AR 325f PA 8 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 8, the formula reference describing the overall sum condition for Sb and Sc has been removed, so the clause now refers only to "the overall sum of" without the formula notation that previously followed it. [Art. 325f, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325f) [Art. 325f, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325f)
 
@@ -13170,7 +13170,7 @@ The before text relied entirely on a delegated act under Article 461a for the tr
 
 *within* `AR 325j PA 1`, `AR 325j PA 2`, `AR 325j PA 3`, `AR 325j PA 4`, `AR 325j PA 5`, `AR 325j ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The earlier text simply directed institutions to treat collective investment undertakings according to a delegated act referred to in Article 461a, while the later text replaces that reference with a detailed set of rules directly in Article 325j itself. [Art. 325j, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325j) [Art. 325j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325j)
 
@@ -13227,7 +13227,7 @@ Three new paragraphs, 5, 6 and 7, have been added covering adjustment of curvatu
 
 *within* `AR 325r PA 4 ALN 1`, `AR 325r PA 5 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In the definitions for the commodity risk sensitivity formula in paragraph 4 and the foreign exchange risk sensitivity formula in paragraph 5, the description of Vi (.) changed from referring to the market value of instrument i as a function of the relevant risk factor to referring to the pricing function of instrument i. [Art. 325r, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325r) [Art. 325r, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325r)
 
@@ -13307,7 +13307,7 @@ In the definitions for the commodity risk sensitivity formula in paragraph 4 and
 
 *within* `AR 325s PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The formula previously shown after the introductory sentence of paragraph 1, expressing the vega risk sensitivity calculation, has been removed from the text, while the surrounding words and the definitions of sk, k, volk and x,y that follow remain unchanged. [Art. 325s, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325s) [Art. 325s, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325s)
 
@@ -13351,7 +13351,7 @@ The formula previously shown after the introductory sentence of paragraph 1, exp
 
 *within* `AR 325w PA 1 ALN 1`, `AR 325w PA 2 ALN 1`, `AR 325w PA 4 ALN 1 PTA (a)`, `AR 325w PA 4 ALN 1 PTA (b)`, `AR 325w PA 4 ALN 2`, `AR 325w PA 5 ALN 1`, `AR 325w PA 8 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The definitions of Vnotional in paragraphs 1 and 2 now refer to the notional amount of the instrument from which the exposure arises, and the Adjustmentlong and Adjustmentshort terms are now stated to apply specifically where that instrument is a derivative instrument. [Art. 325w, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325w) [Art. 325w, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325w)
 
@@ -13413,7 +13413,7 @@ Paragraph 5's equity formulas were rewritten to use Vnotional in place of V, wit
 
 *within* `AR 325ad PA 4 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The formula expression that appeared inline in paragraph 4, immediately following the introductory sentence about calculating own funds requirements for the default risk for the ACTP, is no longer present in the text. [Art. 325ad, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ad, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13471,7 +13471,7 @@ All surrounding text in paragraph 4, including the definitions of DRCACTP and DR
 
 *within* `AR 325ae PA 1 ALN 1`, `AR 325ae PA 2 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 In paragraph 1, Table 3 now lists a specific risk weight percentage for each maturity bucket, whereas the earlier version left those risk weights to be specified pursuant to a delegated act referred to in Article 461a. [Art. 325ae, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ae, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13521,7 +13521,7 @@ In paragraph 2, the text now states that institutions shall apply a fixed risk w
 
 *within* `AR 325ah PA 1 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 4 in paragraph 1 adds a new bucket 10 for covered bonds issued by credit institutions in third countries, with separate risk weights for credit quality step 1 and for credit quality steps 2 to 3. [Art. 325ah, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13572,7 +13572,7 @@ Two additional buckets, 19 and 20, are added for listed credit indices, distingu
 
 *within* `AR 325aj ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 5 in the after text adds new bucket rows and columns, extending bucket 9 to also cover bucket 10 and introducing buckets 18, 19 and 20, each with their own listed correlation percentages against the other buckets. [Art. 325aj, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13625,7 +13625,7 @@ The before text's Table 5 only lists buckets through bucket 9, without any entri
 
 *within* `AR 325ak ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 6 in the after text adds a fourth column, Risk weight, listing a specific percentage value for each of the eighteen buckets, whereas the before text's table listed only bucket number, credit quality and sector without any weight figures. [Art. 325ak, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ak, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13673,7 +13673,7 @@ Bucket 9's sector description changes from covered bonds issued by credit instit
 
 *within* `AR 325am PA 1 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 7 in the after text adds a fourth column of specific percentage risk weights for each of the 25 buckets, whereas the before text left the risk weight for each bucket to be specified pursuant to a delegated act. [Art. 325am, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325am, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13751,7 +13751,7 @@ The after text also relabels the credit quality description for buckets 17 to 24
 
 *within* `AR 325an PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The only visible difference is a spelling correction of the term "ρkl(thranche)" to "ρkl(tranche)" in the definition list under paragraph 1. [Art. 325an, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325an, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13783,7 +13783,7 @@ The only visible difference is a spelling correction of the term "ρkl(thranche)
 
 *within* `AR 325ap PA 1 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 8 in paragraph 1 now includes two additional columns showing specific risk weight percentages for equity spot price and equity repo rate for each bucket, values that were absent from the earlier table. [Art. 325ap, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a) [Art. 325ap, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a)
 
@@ -13836,7 +13836,7 @@ The table also adds two new bucket rows, numbered 12 and 13, covering large mark
 
 *within* `AR 325aq PA 1 ALN 1`, `AR 325aq PA 2 ALN 1 PTA (d)`, `AR 325aq PA 2 ALN 1 PTA (e)`, `AR 325aq PA 3 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Paragraph 1 rewords the description of the two sensitivities and the shared issuer name condition without altering the 99,90% figure. [Art. 325aq, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325aq, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13874,7 +13874,7 @@ Paragraph 3 now refers only to points (a) to (d) of paragraph 2 rather than to p
 
 *within* `AR 325ar ALN 1`, `AR 325ar ALN 2` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The provision now ties the correlation parameter to the buckets of Table 8 in Article 325ap rather than stating a single rule, retaining the 15% figure for bucket numbers 1 to 10 but adding three further cases covering bucket 11, buckets 12 and 13, and all other bucket combinations. [Art. 325ar, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ar, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13899,7 +13899,7 @@ The provision now ties the correlation parameter to the buckets of Table 8 in Ar
 
 *within* `AR 325as ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The before text states that risk weights for each bucket in Table 9 are to be specified pursuant to a delegated act referred to in Article 461a, without listing numeric values in the table itself. [Art. 325as, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a)
 
@@ -13947,7 +13947,7 @@ The after text removes the reference to a delegated act and instead sets out a f
 
 *within* `AR 325av PA 1 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Paragraph 1 no longer states that the risk weight for foreign exchange risk factor sensitivities will be specified in the delegated act referred to in Article 461a, and instead sets that risk weight directly at 15%. [Art. 325av, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325av, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13979,7 +13979,7 @@ Paragraph 1 no longer states that the risk weight for foreign exchange risk fact
 
 *within* `AR 325ax PA 3 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 11 in paragraph 3 gains a new 'Risk weights' column giving a percentage value for each risk class, whereas the earlier version only listed the liquidity horizon figures. [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a) [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a)
 
@@ -14039,7 +14039,7 @@ The row labels for the equity categories also change wording, from 'Equity (larg
 
 *within* `AR 325ay PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 1, the symbol denoting the correlation parameter for vega risk sensitivities within the same GIRR bucket was changed from a plain 'rkl' notation to the formatted 'ρkl' symbol, with a period added before the formula. [Art. 325ay, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ay, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -14077,7 +14077,7 @@ In paragraph 1, the symbol denoting the correlation parameter for vega risk sens
 
 *within* `AR 325bb PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Paragraph 1 now specifies that the expected shortfall risk measure is calculated for any given portfolio of trading book positions and also non-trading book positions that are subject to foreign exchange or commodity risk, whereas the earlier text referred only to trading book positions. [Art. 325bb, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325b) [Art. 325bb, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325b)
 
@@ -14139,7 +14139,7 @@ Paragraph 1 now specifies that the expected shortfall risk measure is calculated
 
 *within* `AR 325bc PA 1 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Point (c) of Article 325bc(1) now describes the portfolio for which institutions calculate the partial expected shortfall measure as including both trading book positions and non-trading book positions that are subject to foreign exchange or commodity risk, whereas the earlier text referred only to a portfolio of trading book positions. [Art. 325bc, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325b) [Art. 325bc, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325b)
 
@@ -14194,7 +14194,7 @@ The wording of the introductory clause of point (c) was also adjusted from stati
 
 *within* `AR 325bd PA 4 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Paragraph 4's opening sentence now extends the effective liquidity horizon calculation to cover, in addition to a trading book position, a non-trading book position that is subject to foreign exchange or commodity risk. [Art. 325bd, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325b)
 
@@ -14224,7 +14224,7 @@ The earlier version of that sentence referred only to a modellable risk factor o
 
 *within* `AR 384 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The definition of EADtotali for counterparty exposure now adds a discounting instruction for institutions not using the method set out in Section 6 of Title II, Chapter 6, requiring the exposure to be discounted by a factor based on Mi. [Art. 384, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_384)
 
@@ -14266,7 +14266,7 @@ This discounting factor and its associated formula are absent from the earlier v
 
 *within* `AR 395 PA 1 ALN 2`, `AR 395 PA 1 ALN 3`, `AR 395 PA 1 ALN 4`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The second subparagraph of paragraph 1 replaces references to the institution's eligible capital with references to its Tier 1 capital, and rephrases the surrounding wording slightly, when describing the reasonable limit that applies where the EUR 150 million amount is higher than the percentage-based threshold. [Art. 395, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_395) [Art. 395, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_395)
 
@@ -14294,7 +14294,7 @@ A new subparagraph is added to paragraph 1 setting a 15% of Tier 1 capital limit
 
 *within* `AR 411 ALN 1 PO 4`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In the definition of deposit broker, the exclusion originally covering deposits from financial institutions now covers deposits from financial customers instead. [Art. 411, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_411) [Art. 411, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_411)
 
@@ -14340,7 +14340,7 @@ In the definition of deposit broker, the exclusion originally covering deposits 
 
 *within* `AR 428k PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The introductory clause of paragraph 3 now refers to "liabilities and capital items or instruments" being subject to a 0% available stable funding factor, whereas the earlier version referred only to "liabilities." [Art. 428k, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428k) [Art. 428k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_428k)
 
@@ -14377,7 +14377,7 @@ The introductory clause of paragraph 3 now refers to "liabilities and capital it
 
 *within* `AR 428l ALN 1`, `AR 428l ALN 1 PTA (d)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The introductory clause of Article 428l(1) now refers to "liabilities and capital items or instruments" subject to a 50% available stable funding factor, whereas the earlier version referred only to "liabilities". [Art. 428l, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428l) [Art. 428l, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_428l)
 
@@ -14425,7 +14425,7 @@ Point (d) of Article 428l(1) likewise now covers "any other liabilities and capi
 
 *within* `AR 428al PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The introductory clause of paragraph 3 now refers to liabilities, and capital items or instruments as together subject to a 0 % available stable funding factor, whereas the earlier text referred only to liabilities. [Art. 428al, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a) [Art. 428al, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_428a)
 
@@ -14463,7 +14463,7 @@ The introductory clause of paragraph 3 now refers to liabilities, and capital it
 
 *within* `AR 428am ALN 1`, `AR 428am ALN 1 PTA (b)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The introductory clause now refers to liabilities and capital items or instruments, whereas before it referred only to liabilities. [Art. 428am, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a) [Art. 428am, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_428a)
 
@@ -14501,7 +14501,7 @@ Point (b) similarly now covers liabilities and capital items or instruments with
 
 *within* `AR 429 PA 5 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Point (a) of Article 429(5) now describes the item as an off-balance-sheet item under point (d) of paragraph 4 that is treated as a derivative under the applicable accounting framework, rather than describing it as a derivative instrument considered an off-balance-sheet item under that point. [Art. 429, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_429) [Art. 429, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_429)
 
@@ -14543,7 +14543,7 @@ The later text also specifies that such an item is subject to the treatment set 
 
 *within* `AR 429a PA 1 ALN 1 PTA (d)`, `AR 429a PA 2 ALN 3`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In point (d) of paragraph 1, a comma was inserted after "public sector investments", separating it from "and promotional loans" with punctuation rather than changing the listed exposures. [Art. 429a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_429a) [Art. 429a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_429a)
 
@@ -14583,7 +14583,7 @@ In the third subparagraph of paragraph 2, the cross-reference was changed from "
 
 *within* `AR 461a ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The list of articles subject to technical adjustments by delegated act was expanded to include Article 325ai, which was not present in the earlier list. [Art. 461a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_461a) [Art. 461a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_461a)
 
@@ -14605,7 +14605,7 @@ The list of articles subject to technical adjustments by delegated act was expan
 
 *within* `AR 462 PA 2 ALN 1`, `AR 462 PA 3 ALN 1`, `AR 462 PA 6 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraphs 2, 3 and 6, the reference to "Articles 456 to 460" is replaced with a listing of "456, 457, 459, 460", so Article 458 is no longer named among the articles covered by the delegation, revocation and objection provisions. [Art. 462, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_462) [Art. 462, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_462)
 
@@ -14635,7 +14635,7 @@ In paragraphs 2, 3 and 6, the reference to "Articles 456 to 460" is replaced wit
 
 *within* `AR 494 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 1, the description of the institutions covered changes from resolution entities that are G-SIIs or part of a G-SII to resolution entities that are G-SII entities. [Art. 494, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_494) [Art. 494, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_494)
 
@@ -14663,7 +14663,7 @@ In paragraph 1, the description of the institutions covered changes from resolut
 
 *within* `AR 494a PA 2 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 2, point (a) now refers to the conditions set out in Article 63 as a whole, rather than to the conditions set out in Article 63(1) as in the earlier text. [Art. 494a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_494a) [Art. 494a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_494a)
 
@@ -14697,7 +14697,7 @@ In paragraph 2, point (a) now refers to the conditions set out in Article 63 as 
 
 *within* `AR 494b PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 3, the term used for the qualifying liabilities was changed from "eligible liabilities items" to "eligible liabilities instruments", with the rest of the paragraph's wording unchanged. [Art. 494b, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_494b) [Art. 494b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_494b)
 
@@ -14721,7 +14721,7 @@ In paragraph 3, the term used for the qualifying liabilities was changed from "e
 
 *within* `AR 500 PA 1 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In point (c) of Article 500(1), the base against which the 20% threshold of disposed defaulted exposures is measured changed from the cumulative amount of all observed defaults to the outstanding amount of all defaulted exposures. [Art. 500, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_500) [Art. 500, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_500)
 
@@ -14751,7 +14751,7 @@ In point (c) of Article 500(1), the base against which the 20% threshold of disp
 
 *within* `AR 501 PA 1 ALN 1`, `AR 501 PA 1 ALN 1 PTA (a)`, `AR 501 PA 1 ALN 1 PTA (b)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The definition of E* changes from a single formula to a choice between two points: point (a) restates the prior total-amount formula excluding claims secured on residential property collateral, while point (b) adds that where that total amount is zero, E* instead becomes the amount of claims or contingent claims against the SME or its group of connected clients that are secured on residential property collateral and that were excluded from the point (a) calculation. [Art. 501, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_501)
 
@@ -14793,7 +14793,7 @@ The earlier text defined E* only as the total amount owed excluding residential-
 
 *within* `AR 510 PA 8 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In paragraph 8, the cross-reference to Article 428s(1) changes from point (c) to point (b), and the cross-reference to Article 428v changes from point (b) to point (a). [Art. 510, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_510) [Art. 510, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_510)
 
