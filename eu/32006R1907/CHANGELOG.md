@@ -3965,7 +3965,7 @@ A new subparagraph has been inserted at the end of entry 23, paragraph 1, statin
 
 - **Act** `eu:32006R1907` · **In force** 2012-06-05 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20120601` · `v2` = `02006R1907-20120605`
 
@@ -3977,9 +3977,9 @@ A new subparagraph has been inserted at the end of entry 23, paragraph 1, statin
 
 Table entries: 1 added, 0 amended, 0 removed: Entry 61
 
-The visible portion of the two texts is essentially identical in substance, with the only differences being formatting artifacts such as line breaks, spacing and paragraph wrapping around entry headings and sub-items. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120605#anx_XVII)
+Both versions are extremely long, and the visible portions of entries 1 through roughly the start of entry 40 are substantively identical, differing only in incidental formatting such as line breaks and spacing between entries. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120605#anx_XVII)
 
-Both versions are cut off before the end of the annex, so any substantive differences that may exist beyond the truncation point cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120605#anx_XVII)
+Both provided excerpts are truncated before reaching the end of the annex, so any substantive differences occurring later in the text cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120605#anx_XVII)
 
 *before* (`02006R1907-20120601`)
 
@@ -4020,7 +4020,7 @@ Both versions are cut off before the end of the annex, so any substantive differ
 > EC No 200-831-0
 > Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Dir […truncated by emendrix: 540371 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Dir […truncated by emendrix: 489890 characters omitted…]
 
 *after* (`02006R1907-20120605`)
 
@@ -4050,7 +4050,7 @@ Both versions are cut off before the end of the annex, so any substantive differ
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Directive 1 […truncated by emendrix: 539673 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous in accordance with Directive 1 […truncated by emendrix: 489143 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20120605 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20120601 -->
