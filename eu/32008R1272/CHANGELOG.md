@@ -6452,9 +6452,9 @@ The explanation of when the general hazard statement can be replaced now refers 
 
 *within* `AN IV SCT 1`
 
-The entry for code P210 in Table 6.2 changes its wording from listing separate ignition-source hazards (heat, sparks, open flames, hot surfaces) with a note for the manufacturer or supplier to specify the applicable ignition source, to a revised phrase covering heat, hot surfaces, sparks, open flames and other ignition sources, without that specification note. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV)
+In Table 6.2 of Annex IV section 1, the P210 entry's wording and its listed hazard categories were changed: the phrase covering heat, sparks, open flames and hot surfaces was reworded, the manufacturer/supplier instruction to specify applicable ignition sources was removed, and the Flammable aerosols category was replaced by a broader Aerosols category covering categories 1, 2 and 3. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV)
 
-The hazard class and category rows associated with P210 also differ: the flammable gases category values change from "1, 2" listed separately, the "Flammable aerosols" heading becomes "Aerosols" with categories "1, 2, 3", and the additional column entries for oxidising liquids and oxidising solids specifying "to keep away from heat" are no longer present. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV)
+The separate guidance notes previously attached to P220 regarding oxidising liquids and solids category 1 (specifying incompatible materials) and the note on specifying to keep away from clothing as well as other incompatible materials for categories 2 and 3 of Oxidising liquids were restructured in presentation in the after text, while the P391 entry's condition for Hazardous to the aquatic environment — long-term aquatic hazard was narrowed from categories 1, 2, 3, 4 to categories 1, 2. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV)
 
 *before* (`02008R1272-20131201`)
 
@@ -6533,7 +6533,7 @@ The hazard class and category rows associated with P210 also differ: the flammab
 > Reproductive toxicity (section 3.7)
 > 1A, 1B, 2
 > P210
-> Keep away from heat/sparks/open fl […truncated by emendrix: 233036 characters omitted…]
+> Keep away from heat/sparks/open fl […truncated by emendrix: 232990 characters omitted…]
 
 *after* (`02008R1272-20150101`)
 
@@ -6559,7 +6559,7 @@ The hazard class and category rows associated with P210 also differ: the flammab
 > P202 Do not handle until all safety precautions have been read and understood. Explosives (section 2.1) Unstable explosive Germ cell mutagenicity (section 3.5) 1A, 1B, 2
 > Carcinogenicity (section 3.6) 1A, 1B, 2
 > Reproductive toxicity (section 3.7) 1A, 1B, 2
-> P210 Keep away from heat, hot surfaces, sparks, ope […truncated by emendrix: 228883 characters omitted…]
+> P210 Keep away from heat, hot surfaces, sparks, ope […truncated by emendrix: 228838 characters omitted…]
 
 **MODIFIED · Annex V — HAZARD PICTOGRAMS** · applies from: unchanged
 
@@ -6706,9 +6706,11 @@ In section 2.3, the entry for skin sensitisation under Section 3.4 had a duplica
 
 Table entries: 45 added, 32 amended, 0 removed: Index No 015-004-00-8, Index No 015-005-00-3, Index No 015-123-00-5, Index No 030-012-00-1, Index No 031-001-00-4, Index No 050-025-00-6, Index No 050-026-00-1, Index No 050-027-00-7, Index No 601-087-00-3, Index No 602-006-00-4 and 67 more
 
-Both versions list the same long Table 3.1 of harmonised classification and labelling entries in Annex VI, but the after text adds further entries after the calcium carbide line, including a new row for thiram (ISO); tetramethylthiuram disulphide, and also adds a Note T marking to the calcium carbide entry that was absent before. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
+Both versions of Annex VI section 3 present the same introductory material and the same Table 3.1 entries covering hazard classifications from hydrogen through at least the carbamate and dithiocarbamate substances, with formatting such as line breaks and spacing altered between row fields without any visible change to the substances, index numbers, classifications, hazard statements or notes shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
 
-Because both provided texts are truncated before the table concludes, only these additions up to the visible cut-off can be described, and any further differences beyond that point cannot be determined. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
+The AFTER text adds an EUH014 supplemental hazard statement entry for boron trifluoride (005-001-00-X) and for boron trichloride (005-002-00-5) and boron tribromide (005-003-00-0), where the BEFORE text had no such supplemental statement listed for those entries. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
+
+Both texts are cut off before the full table is shown, so any further differences beyond the point of truncation cannot be described. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
 
 *before* (`02008R1272-20131201`)
 
@@ -6730,7 +6732,7 @@ Because both provided texts are truncated before the table concludes, only these
 >
 >
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1974860 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1967859 characters omitted…]
 
 *after* (`02008R1272-20150101`)
 
@@ -6743,7 +6745,7 @@ Because both provided texts are truncated before the table concludes, only these
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1964972 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1957701 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20150101 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20131201 -->
