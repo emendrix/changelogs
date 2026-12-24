@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32016R0425` → `02016R0425-20260529`
 
 - **Act** `eu:32016R0425` · **In force** 2026-05-29 · **Detected** 2026-09-04
-- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 5 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 57 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32016R0425` · `v2` = `02016R0425-20260529`
@@ -66,8 +66,6 @@ The definition of CE marking itself is unchanged apart from the punctuation need
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new provision sets out conditions under which Articles 41b to 41e apply, tying their application to a Commission implementing act adopted under Article 28 of Regulation (EU) 2024/2747, to PPE designated as crisis-relevant goods under Article 18(4) of that Regulation, and to the activation of the internal market emergency mode under Article 18 of that Regulation. [Art. 41a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0425-20260529#art_41a)
 
 It also states that Article 41c(7) continues to apply during the emergency mode and after its expiry or deactivation, and empowers the Commission to adopt implementing acts on corrective or restrictive actions, procedures, and labelling and traceability requirements for PPE placed on the market under Articles 41c and 41d, following the examination procedure in Article 44(3). [Art. 41a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0425-20260529#art_41a)
@@ -86,8 +84,6 @@ It also states that Article 41c(7) continues to apply during the emergency mode 
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out rules for prioritising conformity assessment of PPE designated as crisis-relevant goods, covering PPE listed in the implementing act referred to in Article 41a(1) that requires mandatory notified body involvement, priority handling of applications by notified bodies regardless of lodging date, a limit on disproportionate additional costs to manufacturers from such prioritisation, and an expectation of reasonable efforts by notified bodies to expand testing capacity. [Art. 41b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0425-20260529#art_41b)
 
 *after* (`02016R0425-20260529`)
@@ -103,8 +99,6 @@ This is a newly inserted article setting out rules for prioritising conformity a
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is an entirely new article setting out a national derogation procedure allowing a Member State, on an economic operator's duly justified request, to authorise the placing on the market of specific PPE listed in an implementing act even though the mandatory notified-body conformity assessment procedures under Article 19 have not been carried out, provided compliance with the essential health and safety requirements of Annex II is otherwise demonstrated. [Art. 41c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0425-20260529#art_41c)
 
 The new text also sets out the process for notifying the Commission and other Member States, extending an authorisation's validity across the Union by implementing act, labelling of the PPE as a crisis-relevant good, urgency procedures, manufacturer declarations, required contents of authorisations, non-application of CE marking rules, market surveillance powers, and the relationship of this procedure to Article 19. [Art. 41c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0425-20260529#art_41c)
@@ -119,8 +113,6 @@ The new text also sets out the process for notifying the Commission and other Me
 **INSERTED · Art. 41d — Presumption of conformity based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This provision is entirely new, adding Article 41d, which allows the Commission to adopt implementing acts listing standards or establishing common specifications for PPE designated as crisis-relevant goods, applicable when harmonised standards are missing or when internal market emergency mode disruptions limit manufacturers' use of existing harmonised standards. [Art. 41d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0425-20260529#art_41d)
 
@@ -138,8 +130,6 @@ The new article sets out procedures for adopting and consulting on such implemen
 **INSERTED · Art. 41e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is entirely new, introducing a requirement for Member States to prioritise market surveillance activities for PPE listed in the implementing act referenced in Article 41a(1), with the Commission facilitating coordination through the Union Product Compliance Network. [Art. 41e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0425-20260529#art_41e)
 
