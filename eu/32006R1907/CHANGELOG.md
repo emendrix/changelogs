@@ -52,7 +52,7 @@ Table entries: 0 added, 1 amended, 0 removed: Entry 78
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 685419 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 624712 characters omitted…]
 
 *after* (`02006R1907-20260622`)
 
@@ -76,7 +76,7 @@ Table entries: 0 added, 1 amended, 0 removed: Entry 78
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 685538 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 624831 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20260622 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20260511 -->
