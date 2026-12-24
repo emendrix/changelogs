@@ -62,7 +62,8 @@
         "AR 79",
         "AR 79a",
         "AR 93a"
-      ]
+      ],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0806-20251110",
@@ -97,7 +98,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0806-20241114",
@@ -136,7 +138,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0806-20240513",
@@ -171,7 +174,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0806-20220812",
@@ -202,7 +206,8 @@
       ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0806-20210626",
@@ -211,10 +216,10 @@
       "in_force": [
         "2021-06-26"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32014R0806/changes/02014R0806-20210626.json",
-      "sha256": "ca65037a49c530ca07f0b2a1be52a29e81f16e0f3bb305ed6f877a30dba27b5b",
+      "sha256": "196abd129028d8a71b6d4daa40f64f42405fc3a5029fc414d6166a5405b89afc",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -237,11 +242,16 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02014R0806-20201228",
@@ -284,7 +294,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {
