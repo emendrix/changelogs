@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 42,
     "unchanged_units": 175,
-    "disputed": 37
+    "disputed": 3
   },
   "counts": {
     "touched": 42,
     "substantive": 42,
     "date_only": 0,
     "textless": 0,
-    "disputed": 37,
+    "disputed": 3,
     "quoted": 0,
     "unexplained": 0
   },
@@ -327,7 +327,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -341,20 +341,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 2: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
             "detail": "AR 001 (8) (e)",
             "change_types": [
-              "MODIFIED"
+              "DELETED"
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -400,10 +402,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -417,18 +425,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 2: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -493,10 +505,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -510,18 +528,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 2: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -586,10 +608,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -603,18 +631,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 3: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -660,10 +692,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -677,18 +715,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 3: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -734,10 +776,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -751,18 +799,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 3: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -808,10 +860,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -825,18 +883,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 3: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -882,10 +944,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -899,18 +967,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 3: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -956,10 +1028,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -973,18 +1051,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 3: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1030,10 +1112,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1047,18 +1135,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 3: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1104,10 +1196,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1121,18 +1219,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1178,10 +1280,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1195,18 +1303,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1252,10 +1364,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1269,18 +1387,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1326,10 +1448,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1343,18 +1471,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1400,10 +1532,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1417,18 +1555,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1474,10 +1616,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1491,18 +1639,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1548,10 +1700,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1565,18 +1723,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1622,10 +1784,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1639,18 +1807,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1696,10 +1868,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1713,18 +1891,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1770,10 +1952,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1787,18 +1975,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1844,10 +2036,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1861,18 +2059,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1918,10 +2120,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -1935,18 +2143,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1992,10 +2204,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2009,18 +2227,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2066,10 +2288,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2083,18 +2311,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2140,10 +2372,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2157,18 +2395,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2214,10 +2456,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2231,18 +2479,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 4: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2288,10 +2540,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2305,18 +2563,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 5: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2362,10 +2624,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2379,18 +2647,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 5: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2436,10 +2708,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2453,18 +2731,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 5: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2529,10 +2811,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2546,18 +2834,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 6: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2603,10 +2895,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2620,18 +2918,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 6: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2677,10 +2979,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32021R2117",
+            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -2694,18 +3002,22 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS I CHA II SCT 6: 32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (8) (e)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2779,7 +3091,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2793,9 +3105,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS II CHA I SCT 1 SBS 4a: 32021R2117 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -2805,8 +3119,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2861,7 +3175,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -2875,9 +3189,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS II CHA I SCT 2 SBS 4: 32021R2117 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -2887,8 +3203,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3333,12 +3649,12 @@
           {
             "corpus": "eu",
             "key": "32021R2117",
-            "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            "display_name": null
           }
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2023-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -3352,9 +3668,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "32021R2117 DEL",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -3365,7 +3683,7 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "kind_mismatch"
       },
       "outcome": "passed",
       "sentences": [
@@ -3430,12 +3748,12 @@
           },
           "corpus_metadata": {
             "status": "absent",
-            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
+            "detail": "17 annotations in (2021-12-07, 2023-01-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
             "change_types": []
           },
           "instruction_parse": {
             "status": "absent",
-            "detail": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
+            "detail": "32021R2117, 0.990 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
             "change_types": []
           }
         },
@@ -3655,7 +3973,8 @@
           "AN VI"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -3666,9 +3985,10 @@
           "AR 145",
           "AR 214a",
           "AR 225",
+          "AR 226",
           "AN VI"
         ],
-        "note": "17 annotations in (2021-12-07, 2023-01-01]; 10 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "17 annotations in (2021-12-07, 2023-01-01]; 1 annotations named a part, chapter, title or recital and are not counted as units",
         "claims": [
           {
             "location": "AN VI",
@@ -3682,7 +4002,29 @@
             }
           },
           {
-            "location": "AR 3 PA 3",
+            "location": "AR 226",
+            "change_type": "DELETED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2",
+            "change_type": "MODIFIED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 145 PA 3 FR 1",
             "change_type": "MODIFIED",
             "in_force": "2023-01-01",
             "source": "32021R2117 R",
@@ -3704,29 +4046,7 @@
             }
           },
           {
-            "location": "AR 214a",
-            "change_type": "INSERTED",
-            "in_force": "2023-01-01",
-            "source": "32021R2117 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R2117",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 145 PA 3 FR 1",
-            "change_type": "MODIFIED",
-            "in_force": "2023-01-01",
-            "source": "32021R2117 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R2117",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2",
+            "location": "AR 3 PA 3",
             "change_type": "MODIFIED",
             "in_force": "2023-01-01",
             "source": "32021R2117 R",
@@ -3746,6 +4066,162 @@
               "key": "32021R2117",
               "display_name": null
             }
+          },
+          {
+            "location": "AR 214a",
+            "change_type": "INSERTED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "PRT II TIS I CHA II SCT 5",
+            "members": [
+              "AR 55",
+              "AR 56",
+              "AR 57"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "name": "PRT II TIS I CHA II SCT 6",
+            "members": [
+              "AR 58",
+              "AR 59",
+              "AR 60"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "name": "PRT II TIS II CHA I SCT 1 SBS 4a",
+            "members": [
+              "AR 90a"
+            ],
+            "change_type": "INSERTED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "name": "PRT II TIS I CHA II SCT 3",
+            "members": [
+              "AR 32",
+              "AR 33",
+              "AR 34",
+              "AR 35",
+              "AR 36",
+              "AR 37",
+              "AR 38"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "name": "PRT II TIS I CHA II SCT 4",
+            "members": [
+              "AR 39",
+              "AR 40",
+              "AR 41",
+              "AR 42",
+              "AR 43",
+              "AR 44",
+              "AR 45",
+              "AR 46",
+              "AR 47",
+              "AR 48",
+              "AR 49",
+              "AR 50",
+              "AR 51",
+              "AR 52",
+              "AR 53",
+              "AR 54"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "name": "PRT II TIS II CHA I SCT 2 SBS 4",
+            "members": [
+              "AR 116a"
+            ],
+            "change_type": "INSERTED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "name": "PRT II TIS I CHA II SCT 2",
+            "members": [
+              "AR 29",
+              "AR 30",
+              "AR 31"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
+          },
+          {
+            "name": "PRT II TIS I CHA II SCT 1",
+            "members": [
+              "AR 22",
+              "AR 23",
+              "AR 23a",
+              "AR 24",
+              "AR 25"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2023-01-01",
+            "source": "32021R2117 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": null
+            }
           }
         ]
       },
@@ -3756,6 +4232,37 @@
           "AR 2",
           "AR 3",
           "AR 29",
+          "AR 30",
+          "AR 31",
+          "AR 32",
+          "AR 33",
+          "AR 34",
+          "AR 35",
+          "AR 36",
+          "AR 37",
+          "AR 38",
+          "AR 39",
+          "AR 40",
+          "AR 41",
+          "AR 42",
+          "AR 43",
+          "AR 44",
+          "AR 45",
+          "AR 46",
+          "AR 47",
+          "AR 48",
+          "AR 49",
+          "AR 50",
+          "AR 51",
+          "AR 52",
+          "AR 53",
+          "AR 54",
+          "AR 55",
+          "AR 56",
+          "AR 57",
+          "AR 58",
+          "AR 59",
+          "AR 60",
           "AR 90a",
           "AR 116a",
           "AR 145",
@@ -3765,7 +4272,7 @@
           "PRT II",
           "AN VI"
         ],
-        "note": "32021R2117, 0.986 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
+        "note": "32021R2117, 0.990 of its instruction clauses read, 149 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 2",
@@ -3812,7 +4319,348 @@
             }
           },
           {
-            "location": "AR 29 SCT 2",
+            "location": "AR 29",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 30",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 31",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 32",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 33",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 34",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 35",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 36",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 37",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 38",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 39",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 40",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 41",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 42",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 43",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 44",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 45",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 46",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 47",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 48",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 49",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 50",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 51",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 52",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 53",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 54",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 55",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 56",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 57",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 58",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 59",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (8) (e)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R2117",
+              "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
+            }
+          },
+          {
+            "location": "AR 60",
             "change_type": "DELETED",
             "in_force": null,
             "source": "AR 001 (8) (e)",
@@ -3899,709 +4747,49 @@
               "display_name": "Regulation (EU) 2021/2117 of the European Parliament and of the Council of 2 December 2021 amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products and (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 42,
-        "right_units": 6,
-        "shared": 6,
-        "precision": 0.14285714285714285,
+        "left_units": 8,
+        "right_units": 7,
+        "shared": 7,
+        "precision": 0.875,
         "recall": 1.0,
-        "f1": 0.25,
-        "kind_mismatches": 1
+        "f1": 0.9333333333333333,
+        "kind_mismatches": 1,
+        "group_confirmed": 34
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 42,
-        "right_units": 11,
-        "shared": 10,
-        "precision": 0.23809523809523808,
-        "recall": 0.9090909090909091,
-        "f1": 0.3773584905660377,
-        "kind_mismatches": 2
+        "right_units": 42,
+        "shared": 41,
+        "precision": 0.9761904761904762,
+        "recall": 0.9761904761904762,
+        "f1": 0.9761904761904762,
+        "kind_mismatches": 1,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
-        "left_units": 6,
-        "right_units": 11,
-        "shared": 6,
+        "left_units": 7,
+        "right_units": 8,
+        "shared": 7,
         "precision": 1.0,
-        "recall": 0.5454545454545454,
-        "f1": 0.7058823529411764,
-        "kind_mismatches": 1
+        "recall": 0.875,
+        "f1": 0.9333333333333333,
+        "kind_mismatches": 2,
+        "group_confirmed": 34
       }
     ],
     "disagreements": [
-      {
-        "unit": "AR 29",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 30",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 31",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 32",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 33",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 34",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 35",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 36",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 37",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 38",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 39",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 40",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 41",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 42",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 43",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 44",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 45",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 46",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 47",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 48",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 49",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 50",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 51",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 52",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 53",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 54",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 55",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 56",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 57",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 58",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 59",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 60",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 90a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 116a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
       {
         "unit": "AR 214a",
         "reason": "signals disagree on the kind of change",
@@ -4634,17 +4822,22 @@
       },
       {
         "unit": "AR 226",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
           "structural_diff",
+          "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
+        "absent_from": [],
         "kinds": [
           [
             "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
+          [
+            "corpus_metadata",
             [
               "DELETED"
             ]
@@ -4680,6 +4873,13 @@
     "metadata_only_units": [],
     "instruction_only_units": [
       "PRT II"
+    ],
+    "group_only_units": [
+      "AR 22",
+      "AR 23",
+      "AR 23a",
+      "AR 24",
+      "AR 25"
     ]
   },
   "explain": {
@@ -4770,6 +4970,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 42,
+      "repaired": 36,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
