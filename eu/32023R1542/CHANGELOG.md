@@ -247,7 +247,7 @@ In point (q) of section 1, the cross-reference to the marking requirements chang
 
 A new paragraph 10 has been added requiring the economic operator that places the battery on the market or puts it into service to upload the unique identifier into the registry referred to in Article 13(1) of Regulation (EU) 2024/1781. [Art. 77, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20240718#art_77)
 
-This paragraph was absent from the earlier version of Article 77, which ended at paragraph 9 with the criteria for legitimate-interest access. [Art. 77, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20230728#art_77)
+This paragraph was not present in the earlier version of the article, which ended at paragraph 9. [Art. 77, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20230728#art_77)
 
 *before* (`02023R1542-20230728`)
 
@@ -275,7 +275,7 @@ This paragraph was absent from the earlier version of Article 77, which ended at
 > (c) information accessible only to any natural or legal person with a legitimate interest in accessing and processing that information for the purposes referred to in points (a) and (b) of the third subparagraph in accordance with points 2 and 4 of Annex XIII.
 > The purposes for accessing and processing the information as referred to in point (c) of the second subparagraph, shall:
 > (a) concern dismantling of the battery, including safety measures to be taken during the dismantling, and the detailed composition of the battery model and be essential to allow repairers, remanufacturers, second-life operators and recyclers to conduct their respective economic activities in accordance with this Regulation; or
-> (b) in the case of in […truncated by emendrix: 4960 characters omitted…]
+> (b) in the case of in […truncated by emendrix: 4961 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02023R1542-20240718 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02023R1542-20230728 -->
