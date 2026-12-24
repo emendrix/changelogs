@@ -6868,11 +6868,11 @@ Because both provided texts are truncated before the table concludes, only these
 
 *within* `AN III SCT 1`, `AN III SCT 2`, `AN III SCT 3` · *amended by* `32013R0487`, `32013R0517`
 
-Throughout the tables of hazard statements in sections 1, 2 and 3 of Annex III, a Croatian-language (HR) translation entry has been inserted after each existing GA entry for every hazard statement code shown, where none existed before. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III) [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III)
+The after version inserts a Croatian-language (HR) translation line for each hazard statement entry throughout Annex III, alongside the existing language entries such as BG, ES, CS and the others. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
 
-The other language versions and the substantive hazard statement content for each code remain the same across both texts as far as shown. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
+No wording of the hazard statements themselves in the other listed languages appears to have changed where visible; the addition is limited to the new HR rows inserted after the Irish (GA) entries. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
 
-Because the provided text is truncated partway through the health hazards table, any further changes beyond the point where the text was cut off cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
+Both provided texts are truncated before the end of the annex, so no difference beyond the visible HR insertions can be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
 
 *before* (`02008R1272-20110419`)
 
@@ -6897,11 +6897,7 @@ Because the provided text is truncated partway through the health hazards table,
 > Hazard statements for physical hazards
 >
 >
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
->
->
 > H200
->
 > Language
 > 2.1 — Explosives, Unstable explosives
 >
@@ -6942,7 +6938,22 @@ Because the provided text is truncated partway through the health hazards table,
 > Nestabili sprādzienbīstami materiāli.
 >
 > LT
-> Nestabilios sprog […truncated by emendrix: 160326 characters omitted…]
+> Nestabilios sprogios medžiagos.
+>
+> HU
+> Instabil robbanóanyagok.
+>
+> MT
+> Splussivi instabbli.
+>
+> NL
+> Instabiele ontplofbare stof.
+>
+> PL
+> Materiały wybuchowe niestabilne.
+>
+> PT
+> Explosivo […truncated by emendrix: 158923 characters omitted…]
 
 *after* (`02008R1272-20131201`)
 
@@ -6967,11 +6978,7 @@ Because the provided text is truncated partway through the health hazards table,
 > Hazard statements for physical hazards
 >
 >
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
->
->
 > H200
->
 > Language
 > 2.1 — Explosives, Unstable explosives
 >
@@ -7014,15 +7021,32 @@ Because the provided text is truncated partway through the health hazards table,
 > Esplosivo instabile.
 >
 > LV
-> Nestabili sprādzienbīstami mat […truncated by emendrix: 167041 characters omitted…]
+> Nestabili sprādzienbīstami materiāli.
+>
+> LT
+> Nestabilios sprogios medžiagos.
+>
+> HU
+> Instabil robbanóanyagok.
+>
+> MT
+> Splussivi instabbli.
+>
+> NL
+> Instabiele ontplofbare stof.
+>
+> PL
+> Materiały wybucho […truncated by emendrix: 165638 characters omitted…]
 
 **MODIFIED · Annex IV — LIST OF PRECAUTIONARY STATEMENTS** · applies from: unchanged
 
 *within* `AN IV SCT 2` · *amended by* `32013R0487`, `32013R0517`, `32013R0944`
 
-The table of translated precautionary statements in Part 2 of Annex IV has additional Croatian-language (HR) entries inserted for statements such as P101, P102, P103, P201 and P202, alongside the existing language versions. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
+The translated-statement tables in Annex IV section 2 now include a Croatian-language (HR) entry alongside the existing language entries for precautionary statements such as P101, P102, P103, P201 and P202. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
 
-Both versions being shown are truncated before the full extent of the added or changed Croatian entries can be seen, so only the portion visible before the cut can be described. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
+The P410 entry in Table 6.4 also drops a blank line that previously separated the Gases under pressure hazard category rows from the Self-heating substances and mixtures row, though the substantive content is otherwise unchanged in the visible text. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
+
+Because both texts were cut off before the full set of translated statements could be compared, only the additions and formatting visible up to the truncation point can be described. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
 
 *before* (`02008R1272-20110419`)
 
@@ -7101,7 +7125,7 @@ Both versions being shown are truncated before the full extent of the added or c
 > Reproductive toxicity (section 3.7)
 > 1A, 1B, 2
 > P210
-> Keep away from heat/sparks/open fl […truncated by emendrix: 224618 characters omitted…]
+> Keep away from heat/sparks/open fl […truncated by emendrix: 224572 characters omitted…]
 
 *after* (`02008R1272-20131201`)
 
@@ -7180,7 +7204,7 @@ Both versions being shown are truncated before the full extent of the added or c
 > Reproductive toxicity (section 3.7)
 > 1A, 1B, 2
 > P210
-> Keep away from heat/sparks/open fl […truncated by emendrix: 233036 characters omitted…]
+> Keep away from heat/sparks/open fl […truncated by emendrix: 232990 characters omitted…]
 
 **MODIFIED · Annex V** · applies from: unknown
 
@@ -7198,11 +7222,11 @@ Both versions being shown are truncated before the full extent of the added or c
 
 Table entries: 30 added, 251 amended, 0 removed: Index No 005-006-00-7, Index No 005-007-00-2, Index No 005-017-00-7, Index No 005-017-01-4, Index No 005-018-00-2, Index No 005-019-00-8, Index No 005-019-01-5, Index No 006-015-00-9, Index No 006-087-00-1, Index No 006-098-00-1 and 271 more
 
-In the entry for boric acid (005-007-00-2), the description of the second listed substance was simplified from a longer technical description of crude natural boric acid with a purity qualifier to simply 'boric acid'. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
+In entry 005-007-00-2 for boric acid, the second component's description changed from "boric acid, crude natural, containing not more than 85 per cent of H3BO3 calculated on the dry weight [2]" to simply "boric acid; [2]", with the EC and CAS numbers for that entry unchanged. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
 
-Several entries had their hazard class code for oxidising solids changed from the abbreviation 'Oxid. Sol.' to 'Ox. Sol.' in entries such as 005-017-00-7, 005-017-01-4, 005-019-00-8 and 005-019-01-5. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
+For entries 005-017-00-7, 005-017-01-4, 005-019-00-8 and 005-019-01-5, the hazard class code for oxidising solids was shortened from "Oxid. Sol." to "Ox. Sol." while the associated category numbers and hazard statements remained the same. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
 
-The text shown is truncated at the same point in both versions, so further differences beyond entry 006-003-00-3 cannot be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
+The text provided is truncated before the end of Table 3.1, so further differences beyond entry 006-011-00-7 cannot be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
 
 *before* (`02008R1272-20110419`)
 
@@ -7224,7 +7248,7 @@ The text shown is truncated at the same point in both versions, so further diffe
 >
 >
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1968927 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1961776 characters omitted…]
 
 *after* (`02008R1272-20131201`)
 
@@ -7246,7 +7270,7 @@ The text shown is truncated at the same point in both versions, so further diffe
 >
 >
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1974860 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most cha […truncated by emendrix: 1967859 characters omitted…]
 
 **MODIFIED · Annex VII** · applies from: unknown
 
