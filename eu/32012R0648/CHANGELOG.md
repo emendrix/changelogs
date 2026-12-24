@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02012R0648-20241224` → `02012R0648-20250117`
 
 - **Act** `eu:32012R0648` · **In force** 2025-01-17 · **Detected** 2026-08-13
-- **Touched** 10 provisions — 9 substantive · 0 date-only · 1 with no text · **4 disputed**
-- **Diff** 0 inserted · 10 modified · 0 deleted · 0 renumbered · 0 deferred · 132 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Diff** 0 inserted · 10 modified · 0 deleted · 0 renumbered · 0 deferred · 131 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02012R0648-20241224` · `v2` = `02012R0648-20250117`
 
 ---
@@ -26,7 +26,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AR 3 PA 4 ALN 1 PTA (a)` · *dates* -2024-05-31 +2015-05-20
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Article 3(4)(1)(a) changes the reference used to identify a high-risk third country, replacing the citation to Article 29 of Regulation (EU) 2024/1624 with a citation to Article 9 of Directive (EU) 2015/849, along with the accompanying footnote identifying that Directive. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_3)
 
@@ -62,7 +62,7 @@ Article 3(4)(1)(a) changes the reference used to identify a high-risk third coun
 
 *within* `AR 4a PA 4`, `AR 4a PA 5` · *dates* +2025-12-25
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The after text adds a new paragraph 4 requiring ESMA, after consulting the ESRB and other relevant authorities, to develop draft regulatory technical standards specifying the value of clearing thresholds applicable to aggregate positions, to review that threshold when it reviews the thresholds under Article 10(4), and to submit those draft standards to the Commission by 25 December 2025, along with a delegation of power to the Commission to adopt them. [Art. 4a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_4a)
 
@@ -96,7 +96,7 @@ Paragraphs 1 through 3 remain worded the same as in the earlier version. [Art. 4
 
 *within* `AR 10 PA 4 ALN 1`, `AR 10 PA 4 ALN 1 PTA (a)`, `AR 10 PA 4 ALN 1 PTA (b)`, `AR 10 PA 4 ALN 1 PTA (c)`, `AR 10 PA 4 ALN 2`, `AR 10 PA 4 ALN 3`, `AR 10 PA 4 ALN 4`, `AR 10 PA 4 ALN 5`, `AR 10 PA 4a`, `AR 10 PA 4b`, `AR 10 PA 5 ALN 1`, `AR 10 PA 5 ALN 2` · *dates* -2012-09-30 +2024-12-24 +2025-12-25
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Paragraph 4 now instructs ESMA to specify a third element, the mechanisms triggering a review of clearing threshold values following significant price fluctuations or increased financial stability risks, in addition to the criteria and threshold values it previously covered, and the deadline for submitting the draft regulatory technical standards to the Commission changes from 30 September 2012 to 25 December 2025. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_10)
 
@@ -128,11 +128,11 @@ Paragraph 5 is expanded so that the designated authority's duty is described by 
 
 **MODIFIED · Art. 26 — General provisions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 26 PA 3 ALN 1` · *dates* +2022-12-14 · *amended by* `32022R2554`
+*within* `AR 26 PA 3 ALN 1`, `AR 26 PA 6` · *dates* +2022-12-14 · *amended by* `32022R2554`
 
-Paragraph 3 now adds that the systems, resources and procedures a CCP must employ include ICT systems managed in accordance with Regulation (EU) 2022/2554 on digital operational resilience for the financial sector. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_26)
+Paragraph 3 now adds a reference requiring that the systems, resources and procedures include ICT systems managed in accordance with Regulation (EU) 2022/2554, with a footnote citing that regulation's full title and publication details. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_26)
 
-The prior version of paragraph 3 referred only to appropriate and proportionate systems, resources and procedures without any mention of ICT systems or that Regulation. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_26)
+Paragraph 6, which previously required a CCP to maintain information technology systems adequate for the complexity, variety and type of services and activities performed to ensure security, integrity and confidentiality of information, has been removed, and the remaining paragraphs keep their original numbers 7, 8 and 9 rather than being renumbered. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_26) [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_26)
 
 *before* (`02012R0648-20241224`)
 
@@ -153,7 +153,7 @@ The prior version of paragraph 3 referred only to appropriate and proportionate 
 > Without prejudice to interoperability arrangements under Title V or the conduct of its investment policy in accordance with Article 47, a CCP shall not be or become a clearing member, a client, or establish indirect clearing arrangements with a clearing member with the aim of undertaking clearing activities at a CCP.
 > 2. A CCP shall adopt policies and procedures which are sufficiently effective so as to ensure compliance with this Regulation, including compliance of its managers and employees with all the provisions of this Regulation.
 > 3. A CCP shall maintain and operate an organisational structure that ensures continuity and orderly functioning in the performance of its services and activities. It shall employ appropriate and proportionate systems, resources and procedures, including ICT systems managed in accordance with Regulation (EU) 2022/2554 of the European Parliament and of the Council
-> Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060 […truncated by emendrix: 1620 characters omitted…]
+> Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060 […truncated by emendrix: 1361 characters omitted…]
 
 **MODIFIED · Art. 34 — Business continuity** · applies from: unchanged
 
@@ -252,23 +252,46 @@ Paragraph 2 adds that the business continuity policy and disaster recovery plan 
 > 2. A trade repository shall establish, implement and maintain an adequate business continuity policy and disaster recovery plan including ICT business continuity policy and ICT response and recovery plans established in accordance with Regulation (EU) 2022/2554, aiming to ensure the maintenance of its functions, the timely recovery of operations and the fulfilment of the trade repository’s obligations.
 > 3. A trade repository from which registration has been withdrawn shall ensure orderly substitution including the transfer of data to other trade repositories and the redirection of reporting flows to other trade repositories.
 
-**MODIFIED · Art. 80** · applies from: unknown
+**MODIFIED · Art. 80 — Safeguarding and recording** · applies from: unchanged
 
-*amended by* `32022R2554`
+*within* `AR 80 PA 1` · *amended by* `32022R2554`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 1, which had required a trade repository to ensure the confidentiality, integrity and protection of information received under Article 9, has been removed, and the numbering now starts at paragraph 2. [Art. 80, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_80) [Art. 80, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_80)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02012R0648-20241224`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 80
+> Safeguarding and recording
+> 1. A trade repository shall ensure the confidentiality, integrity and protection of the information received under Article 9.
+> 2. A trade repository may only use the data it receives under this Regulation for commercial purposes if the relevant counterparties have provided their consent.
+> 3. A trade repository shall promptly record the information received under Article 9 and shall maintain it for at least 10 years following the termination of the relevant contracts. It shall employ timely and efficient record keeping procedures to document changes to recorded information.
+> 4. A trade repository shall calculate the positions by class of derivatives and by reporting entity based on the details of the derivative contracts reported in accordance with Article 9.
+> 5. A trade repository shall allow the parties to a contract to access and correct the information on that contract in a timely manner.
+> 5a. Upon request, a trade repository shall provide counterparties that are not required to report the details of their OTC derivative contracts pursuant to Article 9(1a) to (1d) and counterparties and CCPs which have delegated their reporting obligation pursuant to Article 9(1f) with access to the information reported on their behalf.
+> 6. A trade repository shall take all reasonable steps to prevent any misuse of the information maintained in its systems.
+> A natural person who has a close link with a trade repository or a legal person that has a parent unde […truncated by emendrix: 157 characters omitted…]
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+*after* (`02012R0648-20250117`)
 
-*within* `AN I PTI (ii) PTA (a)`, `AN I PTI (ii) PTA (b)` · *amended by* `32022R2554`
+> Article 80
+> Safeguarding and recording
+> 2. A trade repository may only use the data it receives under this Regulation for commercial purposes if the relevant counterparties have provided their consent.
+> 3. A trade repository shall promptly record the information received under Article 9 and shall maintain it for at least 10 years following the termination of the relevant contracts. It shall employ timely and efficient record keeping procedures to document changes to recorded information.
+> 4. A trade repository shall calculate the positions by class of derivatives and by reporting entity based on the details of the derivative contracts reported in accordance with Article 9.
+> 5. A trade repository shall allow the parties to a contract to access and correct the information on that contract in a timely manner.
+> 5a. Upon request, a trade repository shall provide counterparties that are not required to report the details of their OTC derivative contracts pursuant to Article 9(1a) to (1d) and counterparties and CCPs which have delegated their reporting obligation pursuant to Article 9(1f) with access to the information reported on their behalf.
+> 6. A trade repository shall take all reasonable steps to prevent any misuse of the information maintained in its systems.
+> A natural person who has a close link with a trade repository or a legal person that has a parent undertaking or a subsidiary relationship with the trade repository shall not use confidential information recorded in a trade repo […truncated by emendrix: 31 characters omitted…]
 
-In point II(a), the description of systems, controls and procedures for identifying and minimising operational risk now adds a reference to ICT systems managed in accordance with Regulation (EU) 2022/2554. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_I)
+**MODIFIED · Annex I — List of infringements referred to in Article 65(1)** · applies from: unchanged
 
-In point II(b), the business continuity policy and disaster recovery plan is now described as established in accordance with Regulation (EU) 2022/2554, and the wording changed from stating the plan is aimed at ensuring continuity to stating it is aiming to ensure continuity. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_I)
+*within* `AN I PTI (ii) PTA (a)`, `AN I PTI (ii) PTA (b)`, `AN I PTI (ii) PTA (c)` · *amended by* `32022R2554`
+
+Point II(a) now adds a reference to systems, controls and procedures that include ICT systems managed in accordance with Regulation (EU) 2022/2554, where the earlier version referred only to appropriate systems, controls and procedures generally. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_I)
+
+Point II(b) now specifies that the business continuity policy and disaster recovery plan must be established in accordance with Regulation (EU) 2022/2554, replacing the earlier wording that simply described the plan as aimed at ensuring continuity, recovery and fulfilment of obligations. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_I)
+
+The former point II(c), which addressed infringement of Article 80(1) concerning confidentiality, integrity or protection of information received under Article 9, no longer appears in the list. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_I)
 
 *before* (`02012R0648-20241224`)
 
@@ -292,15 +315,17 @@ In point II(b), the business continuity policy and disaster recovery plan is now
 > (c) a trade repository infringes Article 78(3) by not establishing adequate policies and procedures sufficient to ensure compliance, including that of its managers and employees, with all the provisions of this Regulation;
 > (d) a trade repository infringes Article 78(4) by not maintaining or operating an adequate organisational structure to ensure continuity and orderly functioning of the trade repository in the performance of its services and activities;
 > (e) a trade repository infringes Article 78(5) by not separating operationally its ancillary services from its function of centrally collecting and maintaining records of derivatives;
-> (f) a trade repository infringes Art […truncated by emendrix: 4436 characters omitted…]
+> (f) a trade repository infringes Art […truncated by emendrix: 4283 characters omitted…]
 
 **MODIFIED · Annex III — List of infringements referred to in Article 25j(1)** · applies from: unchanged
 
-*within* `AN III PTI (ii) PTA (c)`, `AN III PTI (iii) PTA (a)` · *amended by* `32022R2554`
+*within* `AN III PTI (ii) PTA (c)`, `AN III PTI (ii) PTA (f)`, `AN III PTI (iii) PTA (a)` · *amended by* `32022R2554`
 
-Point II(c), on infringing Article 26(3), now adds a reference to systems, resources or procedures including ICT systems managed in accordance with Regulation (EU) 2022/2554, a phrase absent from the earlier text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_III) [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_III)
+Point II(c) now adds a reference to employing appropriate and proportionate systems, resources or procedures including ICT systems managed in accordance with Regulation (EU) 2022/2554, whereas the earlier text made no mention of ICT systems or that Regulation. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_III)
 
-Point III(a), on infringing Article 34(1), replaces the earlier reference to a disaster recovery plan with a response and recovery plan set up in accordance with Regulation (EU) 2022/2554, while the rest of the description of the business continuity policy's purpose is otherwise unchanged. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_III) [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_III)
+Former point II(f), which addressed a Tier 2 CCP infringing Article 26(6) by failing to maintain adequate information technology systems, no longer appears in the list of organisational infringements. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_III)
+
+Point III(a) now describes the required plan as a business continuity policy and response and recovery plan set up in accordance with Regulation (EU) 2022/2554, replacing the earlier wording that referred only to a disaster recovery plan without mentioning that Regulation. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#anx_III)
 
 *before* (`02012R0648-20241224`)
 
@@ -320,7 +345,7 @@ Point III(a), on infringing Article 34(1), replaces the earlier reference to a d
 > (a) a Tier 2 CCP infringes Article 16(1) by not having a permanent and available initial capital of at least EUR 7,5 million;
 > (b) a Tier 2 CCP infringes Article 16(2) by not having capital, including retained earnings and reserves, which is proportionate to the risk stemming from its activities and at all times sufficient to ensure an orderly winding-down or restructuring of that activities over an appropriate time span and an adequate protection of the CCP against credit, counterparty, market, operational, legal and business risks which are not already covered by specific financial resources as referred to in Articles 41 to 44.
 > II. Infringements relating to organisational requirements or conflicts of interest:
-> (a) a Tier 2 CCP infringes Article 26(1) by not having robust governance arrangements which include a clear organisational structure with well-defined, transparent and consistent lines of responsibility, effective processes to identify, manage, monitor and report the risks to which it is or might be exposed and adequate internal control mechanisms, including sound administrative and accounting procedures or by becoming a clearing member, a client, or establishing indirect clearing arrangements with a clearing member with the aim to undertake clearing activities at another CCP, unless such clearing activities are undertaken under an interoperability arrangeme […truncated by emendrix: 26964 characters omitted…]
+> (a) a Tier 2 CCP infringes Article 26(1) by not having robust governance arrangements which include a clear organisational structure with well-defined, transparent and consistent lines of responsibility, effective processes to identify, manage, monitor and report the risks to which it is or might be exposed and adequate internal control mechanisms, including sound administrative and accounting procedures or by becoming a clearing member, a client, or establishing indirect clearing arrangements with a clearing member with the aim to undertake clearing activities at another CCP, unless such clearing activities are undertaken under an interoperability arrangeme […truncated by emendrix: 26675 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02012R0648-20250117 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02012R0648-20241224 -->

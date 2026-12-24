@@ -12,19 +12,19 @@
       "in_force": [
         "2025-01-17"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32012R0648/changes/02012R0648-20250117.json",
-      "sha256": "e606c348a1fff5b78c3dd1abd49ac6408ae59a9c5d5a344367bbfd75b05d3bb9",
+      "sha256": "15d738bc30b8e9797ca7c6d65b2be4c1b6274994eb510e20ee9c767dd507e6fb",
       "diff_only": false,
       "counts": {
         "touched": 10,
-        "substantive": 9,
+        "substantive": 10,
         "date_only": 0,
-        "textless": 1,
-        "disputed": 4,
+        "textless": 0,
+        "disputed": 3,
         "quoted": 0,
-        "unexplained": 1
+        "unexplained": 0
       },
       "repairs": [
         {
@@ -42,12 +42,14 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
-      "metadata_only_units": [
-        "AR 80"
-      ],
+      "metadata_only_units": [],
       "instruction_only_units": []
     },
     {
@@ -836,7 +838,8 @@
         ],
         "changed_within": [
           "AN I PTI (ii) PTA (a)",
-          "AN I PTI (ii) PTA (b)"
+          "AN I PTI (ii) PTA (b)",
+          "AN I PTI (ii) PTA (c)"
         ],
         "occurrence": 1
       },
@@ -896,6 +899,7 @@
         ],
         "changed_within": [
           "AN III PTI (ii) PTA (c)",
+          "AN III PTI (ii) PTA (f)",
           "AN III PTI (iii) PTA (a)"
         ],
         "occurrence": 1
@@ -3211,7 +3215,8 @@
           "32022R2554"
         ],
         "changed_within": [
-          "AR 26 PA 3 ALN 1"
+          "AR 26 PA 3 ALN 1",
+          "AR 26 PA 6"
         ],
         "occurrence": 1
       },
@@ -5362,24 +5367,26 @@
         "version": "02012R0648-20250117",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2025-01-17",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32022R2554"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 80 PA 1"
+        ],
         "occurrence": 1
       },
       {
