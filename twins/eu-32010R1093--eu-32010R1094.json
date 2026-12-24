@@ -261,6 +261,190 @@
       "headings_equal": true
     },
     {
+      "a": "AR 8",
+      "b": "AR 8",
+      "ratio": 0.924,
+      "identical": false,
+      "numbering_only": false,
+      "children": [
+        {
+          "a": "AR 8 PA 1a",
+          "b": "AR 8 PA 1a",
+          "ratio": 0.954
+        },
+        {
+          "a": "AR 8 PA 1a ALN 1",
+          "b": "AR 8 PA 1a ALN 1",
+          "ratio": 0.954
+        },
+        {
+          "a": "AR 8 PA 1a ALN 1 PTA (a)",
+          "b": "AR 8 PA 1a ALN 1 PTA (a)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 1a ALN 1 PTA (b)",
+          "b": "AR 8 PA 1a ALN 1 PTA (b)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2",
+          "b": "AR 8 PA 2",
+          "ratio": 0.988
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1",
+          "b": "AR 8 PA 2 ALN 1",
+          "ratio": 0.988
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (a)",
+          "b": "AR 8 PA 2 ALN 1 PTA (a)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (b)",
+          "b": "AR 8 PA 2 ALN 1 PTA (b)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (c)",
+          "b": "AR 8 PA 2 ALN 1 PTA (c)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (ca)",
+          "b": "AR 8 PA 2 ALN 1 PTA (ca)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (d)",
+          "b": "AR 8 PA 2 ALN 1 PTA (d)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (da)",
+          "b": "AR 8 PA 2 ALN 1 PTA (da)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (e)",
+          "b": "AR 8 PA 2 ALN 1 PTA (e)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (f)",
+          "b": "AR 8 PA 2 ALN 1 PTA (f)",
+          "ratio": 0.931
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (g)",
+          "b": "AR 8 PA 2 ALN 1 PTA (g)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (ga)",
+          "b": "AR 8 PA 2 ALN 1 PTA (ga)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (h)",
+          "b": "AR 8 PA 2 ALN 1 PTA (h)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (i)",
+          "b": "AR 8 PA 2 ALN 1 PTA (i)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 2 ALN 1 PTA (j)",
+          "b": "AR 8 PA 2 ALN 1 PTA (j)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 3",
+          "b": "AR 8 PA 3",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 3 ALN 1",
+          "b": "AR 8 PA 3 ALN 1",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 8 PA 3 ALN 2",
+          "b": "AR 8 PA 3 ALN 2",
+          "ratio": 1.0
+        }
+      ],
+      "passages": [
+        {
+          "a": "Union which is to set out supervisory best practices and high-quality methodologies and",
+          "b": "Union which is to set out best practices and high-quality methodologies and",
+          "cut": false
+        },
+        {
+          "a": "best practices and high-quality methodologies and processes and takes into account, inter alia",
+          "b": "best practices and high-quality methodologies and processes, and takes into account, inter alia",
+          "cut": false
+        },
+        {
+          "a": "takes into account, inter alia , changing business practices and business models and the size of financial institutions and of markets; (ab) to develop and maintain an up-to-date Union resolution handbook on the resolution of financial institutions in the Union which is to set out best practices and high-quality methodologies and processes for resolution, taking into account the work of the Single[…]",
+          "b": "takes into account, inter alia , changing business practices and business models",
+          "cut": true
+        },
+        {
+          "a": "a coherent functioning of colleges of supervisors and taking actions, inter alia ,",
+          "b": "a coherent functioning of colleges of supervisors, and taking actions, inter alia ,",
+          "cut": false
+        },
+        {
+          "a": ", in emergency situations; (c) to facilitate the delegation of tasks and",
+          "b": ", in emergency situations; (c) to stimulate and facilitate the delegation of tasks and",
+          "cut": false
+        },
+        {
+          "a": "relevant, developments relating to trends in credit, in particular, to households and SMEs",
+          "b": "relevant, developments relating to trends in insurance, reinsurance and occupational pensions, in particular, to households and SMEs",
+          "cut": false
+        },
+        {
+          "a": "functions; (h) to foster, where relevant, depositor, consumer and investor protection, in particular with",
+          "b": "functions; (h) to foster, where relevant, the protection of policyholders, pension scheme members and beneficiaries, consumers and investors, in",
+          "cut": false
+        },
+        {
+          "a": "foster, where relevant, depositor, consumer and investor protection, in particular with regards to shortcomings",
+          "b": "of policyholders, pension scheme members and beneficiaries, consumers and investors, in particular with regards to shortcomings",
+          "cut": false
+        },
+        {
+          "a": "related risks into account; (i) to promote the consistent and coherent functioning of",
+          "b": "related risks into account; (i) to contribute to the consistent and coherent functioning of",
+          "cut": false
+        },
+        {
+          "a": "a high level of protection to depositors and investors throughout the Union and",
+          "b": "a high level of protection to policy holders, to beneficiaries and throughout the Union, in accordance",
+          "cut": false
+        },
+        {
+          "a": "level of protection to depositors and investors throughout the Union and developing methods",
+          "b": "to policy holders, to beneficiaries and throughout the Union, in accordance with",
+          "cut": false
+        },
+        {
+          "a": "to depositors and investors throughout the Union and developing methods for the resolution of failing financial institutions and an assessment of the need for appropriate financing instruments, with a view to fostering cooperation between competent authorities involved in the management of crisis concerning cross-border institutions that have the potential to pose a systemic risk, in accordance wi[…]",
+          "b": "holders, to beneficiaries and throughout the Union, in accordance with Articles 21 to",
+          "cut": true
+        }
+      ],
+      "passages_omitted": 5,
+      "passages_withheld": false,
+      "headings_equal": true
+    },
+    {
       "a": "AR 9",
       "b": "AR 9",
       "ratio": 0.978,
@@ -275,7 +459,7 @@
         {
           "a": "AR 9 PA 1 ALN 1",
           "b": "AR 9 PA 1 ALN 1",
-          "ratio": 0.922
+          "ratio": 0.921
         },
         {
           "a": "AR 9 PA 1 ALN 1 PTA (a)",
@@ -687,10 +871,20 @@
     {
       "a": "AR 13",
       "b": "AR 13",
-      "ratio": 0.923,
+      "ratio": 0.988,
       "identical": false,
       "numbering_only": false,
       "children": [
+        {
+          "a": "AR 13 PA 1",
+          "b": "AR 13 PA 1",
+          "ratio": 0.952
+        },
+        {
+          "a": "AR 13 PA 1 ALN 1",
+          "b": "AR 13 PA 1 ALN 1",
+          "ratio": 0.951
+        },
         {
           "a": "AR 13 PA 2",
           "b": "AR 13 PA 2",
@@ -712,9 +906,25 @@
           "ratio": 1.0
         }
       ],
-      "passages": [],
+      "passages": [
+        {
+          "a": "technical standard within a period of 3 months from the date of notification",
+          "b": "technical standard within a period of three months from the date of notification",
+          "cut": false
+        },
+        {
+          "a": "initiative of the European Parliament or the Council that period shall be",
+          "b": "initiative of the European Parliament or of the Council that period shall be",
+          "cut": false
+        },
+        {
+          "a": "that period shall be extended by 3 months. 2. If, on the expiry",
+          "b": "that period shall be extended by three months. 2. If, on the expiry",
+          "cut": false
+        }
+      ],
       "passages_omitted": 0,
-      "passages_withheld": true,
+      "passages_withheld": false,
       "headings_equal": true
     },
     {
@@ -2089,203 +2299,6 @@
       "headings_equal": true
     },
     {
-      "a": "AR 33",
-      "b": "AR 33",
-      "ratio": 0.959,
-      "identical": false,
-      "numbering_only": false,
-      "children": [
-        {
-          "a": "AR 33 PA 1",
-          "b": "AR 33 PA 1",
-          "ratio": 0.953
-        },
-        {
-          "a": "AR 33 PA 1 ALN 1",
-          "b": "AR 33 PA 1 ALN 1",
-          "ratio": 0.951
-        },
-        {
-          "a": "AR 33 PA 1 ALN 2",
-          "b": "AR 33 PA 1 ALN 2",
-          "ratio": 0.953
-        },
-        {
-          "a": "AR 33 PA 2",
-          "b": "AR 33 PA 2",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 33 PA 2 ALN 1",
-          "b": "AR 33 PA 2 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 33 PA 3",
-          "b": "AR 33 PA 3",
-          "ratio": 0.932
-        },
-        {
-          "a": "AR 33 PA 3 ALN 1",
-          "b": "AR 33 PA 3 ALN 1",
-          "ratio": 0.915
-        },
-        {
-          "a": "AR 33 PA 3 ALN 2",
-          "b": "AR 33 PA 3 ALN 2",
-          "ratio": 0.926
-        },
-        {
-          "a": "AR 33 PA 3 ALN 3",
-          "b": "AR 33 PA 3 ALN 3",
-          "ratio": 0.945
-        },
-        {
-          "a": "AR 33 PA 3 ALN 4",
-          "b": "AR 33 PA 3 ALN 4",
-          "ratio": 0.934
-        },
-        {
-          "a": "AR 33 PA 4",
-          "b": "AR 33 PA 4",
-          "ratio": 0.963
-        },
-        {
-          "a": "AR 33 PA 4 ALN 1",
-          "b": "AR 33 PA 4 ALN 1",
-          "ratio": 0.964
-        },
-        {
-          "a": "AR 33 PA 4 ALN 1 PTA (a)",
-          "b": "AR 33 PA 4 ALN 1 PTA (a)",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 33 PA 4 ALN 1 PTA (b)",
-          "b": "AR 33 PA 4 ALN 1 PTA (b)",
-          "ratio": 0.96
-        },
-        {
-          "a": "AR 33 PA 4 ALN 2",
-          "b": "AR 33 PA 4 ALN 2",
-          "ratio": 0.958
-        },
-        {
-          "a": "AR 33 PA 5",
-          "b": "AR 33 PA 5",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 33 PA 5 ALN 1",
-          "b": "AR 33 PA 5 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 33 PA 5 ALN 2",
-          "b": "AR 33 PA 5 ALN 2",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 33 PA 6",
-          "b": "AR 33 PA 6",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 33 PA 6 ALN 1",
-          "b": "AR 33 PA 6 ALN 1",
-          "ratio": 1.0
-        }
-      ],
-      "passages": [
-        {
-          "a": "and enter into administrative arrangements with regulatory, supervisory and, where applicable, resolution authorities,",
-          "b": "and enter into administrative arrangements with regulatory and supervisory authorities, international organisations and third-country",
-          "cut": false
-        },
-        {
-          "a": "into administrative arrangements with regulatory, supervisory and, where applicable, resolution authorities, international organisations and third-country administrations.",
-          "b": "administrative arrangements with regulatory and supervisory authorities, international organisations and third-country administrations.",
-          "cut": false
-        },
-        {
-          "a": "in their national anti-money laundering and countering the financing of terrorism regimes",
-          "b": "in their national anti-money laundering and in countering the financing of terrorism regimes",
-          "cut": false
-        },
-        {
-          "a": "not conclude administrative arrangements with the regulatory, supervisory and, where applicable, resolution authorities",
-          "b": "not conclude administrative arrangements with the regulatory and supervisory authorities of that third country.",
-          "cut": false
-        },
-        {
-          "a": "administrative arrangements with the regulatory, supervisory and, where applicable, resolution authorities of that third country. This",
-          "b": "arrangements with the regulatory and supervisory authorities of that third country. This",
-          "cut": false
-        },
-        {
-          "a": "third-country authorities with a view to reduce threats to the financial system of",
-          "b": "third-country authorities with a view to reducing threats to the financial system of",
-          "cut": false
-        },
-        {
-          "a": "implications for financial stability, market integrity, investor protection and the functioning of the",
-          "b": "implications for financial stability, market integrity, policy holder protection and the functioning of the",
-          "cut": false
-        },
-        {
-          "a": "functioning of the internal market, relevant regulatory, supervisory and, where applicable, resolution developments,",
-          "b": "functioning of the internal market, relevant regulatory and supervisory developments and enforcement practices and",
-          "cut": false
-        },
-        {
-          "a": "the internal market, relevant regulatory, supervisory and, where applicable, resolution developments, and enforcement practices and market developments",
-          "b": "internal market, relevant regulatory and supervisory developments and enforcement practices and market developments",
-          "cut": false
-        },
-        {
-          "a": "Furthermore, it shall verify whether the criteria, on the basis of which those",
-          "b": "Furthermore, it shall verify whether the criteria on the basis of which those",
-          "cut": false
-        },
-        {
-          "a": "taken, and any conditions set out therein, are still fulfilled. The Authority may",
-          "b": "taken, and any conditions set out therein are still fulfilled. The Authority may",
-          "cut": false
-        },
-        {
-          "a": "to the European Supervisory Authority (European Insurance and Occupational Pensions Authority) and the European Supervisory Authority",
-          "b": "to the European Supervisory Authority (European Banking Authority) and to the European Supervisory",
-          "cut": false
-        }
-      ],
-      "passages_omitted": 8,
-      "passages_withheld": false,
-      "headings_equal": true
-    },
-    {
-      "a": "AR 34",
-      "b": "AR 34",
-      "ratio": 0.904,
-      "identical": false,
-      "numbering_only": false,
-      "children": [
-        {
-          "a": "AR 34 PA 1",
-          "b": "AR 34 PA 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 34 PA 1 ALN 1",
-          "b": "AR 34 PA 1 ALN 1",
-          "ratio": 1.0
-        }
-      ],
-      "passages": [],
-      "passages_omitted": 0,
-      "passages_withheld": true,
-      "headings_equal": true
-    },
-    {
       "a": "AR 35b",
       "b": "AR 35b",
       "ratio": 0.985,
@@ -2377,16 +2390,6 @@
           "ratio": 1.0
         },
         {
-          "a": "AR 36 PA 3",
-          "b": "AR 36 PA 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 36 PA 3 ALN 1",
-          "b": "AR 36 PA 3 ALN 1",
-          "ratio": 1.0
-        },
-        {
           "a": "AR 36 PA 4",
           "b": "AR 36 PA 4",
           "ratio": 1.0
@@ -2424,16 +2427,6 @@
         {
           "a": "AR 36 PA 5 ALN 3",
           "b": "AR 36 PA 5 ALN 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 36 PA 6",
-          "b": "AR 36 PA 6",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 36 PA 6 ALN 1",
-          "b": "AR 36 PA 6 ALN 1",
           "ratio": 1.0
         }
       ],
@@ -2791,26 +2784,6 @@
         {
           "a": "AR 43 PA 1 ALN 1",
           "b": "AR 43 PA 1 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 2",
-          "b": "AR 43 PA 2",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 2 ALN 1",
-          "b": "AR 43 PA 2 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 3",
-          "b": "AR 43 PA 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 3 ALN 1",
-          "b": "AR 43 PA 3 ALN 1",
           "ratio": 1.0
         },
         {
@@ -3208,55 +3181,6 @@
       "headings_equal": true
     },
     {
-      "a": "AR 50",
-      "b": "AR 50",
-      "ratio": 0.991,
-      "identical": false,
-      "numbering_only": false,
-      "children": [
-        {
-          "a": "AR 50 PA 1",
-          "b": "AR 50 PA 1",
-          "ratio": 0.977
-        },
-        {
-          "a": "AR 50 PA 1 ALN 1",
-          "b": "AR 50 PA 1 ALN 1",
-          "ratio": 0.977
-        },
-        {
-          "a": "AR 50 PA 2",
-          "b": "AR 50 PA 2",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 50 PA 2 ALN 1",
-          "b": "AR 50 PA 2 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 50 PA 3",
-          "b": "AR 50 PA 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 50 PA 3 ALN 1",
-          "b": "AR 50 PA 3 ALN 1",
-          "ratio": 1.0
-        }
-      ],
-      "passages": [
-        {
-          "a": "answer any questions put by its members, whenever so requested. 2. The Chairperson",
-          "b": "answer any questions put by its members whenever so requested. 2. The Chairperson",
-          "cut": false
-        }
-      ],
-      "passages_omitted": 0,
-      "passages_withheld": false,
-      "headings_equal": true
-    },
-    {
       "a": "AR 51",
       "b": "AR 51",
       "ratio": 1.0,
@@ -3361,90 +3285,6 @@
       "numbering_only": false,
       "children": [],
       "passages": [],
-      "passages_omitted": 0,
-      "passages_withheld": false,
-      "headings_equal": true
-    },
-    {
-      "a": "AR 54",
-      "b": "AR 54",
-      "ratio": 0.98,
-      "identical": false,
-      "numbering_only": false,
-      "children": [
-        {
-          "a": "AR 54 PA 1",
-          "b": "AR 54 PA 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 54 PA 1 ALN 1",
-          "b": "AR 54 PA 1 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 54 PA 2",
-          "b": "AR 54 PA 2",
-          "ratio": 0.967
-        },
-        {
-          "a": "AR 54 PA 2 ALN 1",
-          "b": "AR 54 PA 2 ALN 1",
-          "ratio": 0.966
-        },
-        {
-          "a": "AR 54 PA 2a",
-          "b": "AR 54 PA 2a",
-          "ratio": 0.982
-        },
-        {
-          "a": "AR 54 PA 2a ALN 1",
-          "b": "AR 54 PA 2a ALN 1",
-          "ratio": 0.981
-        },
-        {
-          "a": "AR 54 PA 3",
-          "b": "AR 54 PA 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 54 PA 3 ALN 1",
-          "b": "AR 54 PA 3 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 54 PA 4",
-          "b": "AR 54 PA 4",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 54 PA 4 ALN 1",
-          "b": "AR 54 PA 4 ALN 1",
-          "ratio": 1.0
-        }
-      ],
-      "passages": [
-        {
-          "a": "with the European Supervisory Authority (European Insurance and Occupational Pensions Authority) and the European Supervisory Authority",
-          "b": "with the European Supervisory Authority (European Banking Authority) and the European Supervisory Authority",
-          "cut": false
-        },
-        {
-          "a": "other ESAs, retail financial services and depositor, consumer and investor protection issues, advice",
-          "b": "other ESAs, retail financial services and consumer and investor protection issues, advice",
-          "cut": false
-        },
-        {
-          "a": "Committee established in accordance with Article 1(6), reporting and disclosure requirements and the",
-          "b": "Committee established in accordance with Article 1(7), reporting and disclosure requirements and the",
-          "cut": false
-        },
-        {
-          "a": "procedures for ensuring secure and efficient interconnection of the centralised automated mechanisms pursuant",
-          "b": "procedures for ensuring secure and efficient inter-connection of the centralised automated mechanisms pursuant",
-          "cut": false
-        }
-      ],
       "passages_omitted": 0,
       "passages_withheld": false,
       "headings_equal": true
@@ -4763,6 +4603,155 @@
       "headings_equal": true
     },
     {
+      "a": "AR 81",
+      "b": "AR 81",
+      "ratio": 0.962,
+      "identical": false,
+      "numbering_only": false,
+      "children": [
+        {
+          "a": "AR 81 PA 1",
+          "b": "AR 81 PA 1",
+          "ratio": 0.952
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1",
+          "b": "AR 81 PA 1 ALN 1",
+          "ratio": 0.951
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (a)",
+          "b": "AR 81 PA 1 ALN 1 PTA (a)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (a) PTI (i)",
+          "b": "AR 81 PA 1 ALN 1 PTA (a) PTI (i)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (a) PTI (ii)",
+          "b": "AR 81 PA 1 ALN 1 PTA (a) PTI (ii)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (b)",
+          "b": "AR 81 PA 1 ALN 1 PTA (b)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (c)",
+          "b": "AR 81 PA 1 ALN 1 PTA (c)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (d)",
+          "b": "AR 81 PA 1 ALN 1 PTA (d)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (e)",
+          "b": "AR 81 PA 1 ALN 1 PTA (e)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 1 ALN 1 PTA (f)",
+          "b": "AR 81 PA 1 ALN 1 PTA (f)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2",
+          "b": "AR 81 PA 2",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1",
+          "b": "AR 81 PA 2 ALN 1",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (a)",
+          "b": "AR 81 PA 2 ALN 1 PTA (a)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (b)",
+          "b": "AR 81 PA 2 ALN 1 PTA (b)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (c)",
+          "b": "AR 81 PA 2 ALN 1 PTA (c)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (d)",
+          "b": "AR 81 PA 2 ALN 1 PTA (d)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (e)",
+          "b": "AR 81 PA 2 ALN 1 PTA (e)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (f)",
+          "b": "AR 81 PA 2 ALN 1 PTA (f)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (g)",
+          "b": "AR 81 PA 2 ALN 1 PTA (g)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2 ALN 1 PTA (h)",
+          "b": "AR 81 PA 2 ALN 1 PTA (h)",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 2a",
+          "b": "AR 81 PA 2a",
+          "ratio": 0.971
+        },
+        {
+          "a": "AR 81 PA 2a ALN 1",
+          "b": "AR 81 PA 2a ALN 1",
+          "ratio": 0.971
+        },
+        {
+          "a": "AR 81 PA 4",
+          "b": "AR 81 PA 4",
+          "ratio": 1.0
+        },
+        {
+          "a": "AR 81 PA 4 ALN 1",
+          "b": "AR 81 PA 4 ALN 1",
+          "ratio": 1.0
+        }
+      ],
+      "passages": [
+        {
+          "a": "(g) the functioning of the Joint Committee; (h) the obstacles to or impact on prudential consolidation pursuant to Article 8. 2. The report referred to in",
+          "b": "(g) the functioning of the Joint Committee. 2. The report referred to in",
+          "cut": false
+        },
+        {
+          "a": "assessment of the application of Article 9c. 3. Concerning the issue of direct",
+          "b": "assessment of the application of Article 9a. 3. Concerning the issue of direct",
+          "cut": false
+        },
+        {
+          "a": "and taking account of market developments, the stability of the internal market and the cohesion of the Union as a whole, the Commission shall draw up an",
+          "b": "and taking account of market developments, the Commission shall draw up an",
+          "cut": false
+        }
+      ],
+      "passages_omitted": 0,
+      "passages_withheld": false,
+      "headings_equal": true
+    },
+    {
       "a": "AR 82",
       "b": "AR 82",
       "ratio": 1.0,
@@ -4798,21 +4787,6 @@
       "ratio": null
     },
     {
-      "unit": "AR 8",
-      "best": null,
-      "ratio": null
-    },
-    {
-      "unit": "AR 9a",
-      "best": null,
-      "ratio": null
-    },
-    {
-      "unit": "AR 9b",
-      "best": null,
-      "ratio": null
-    },
-    {
       "unit": "AR 20a",
       "best": null,
       "ratio": null
@@ -4839,6 +4813,11 @@
     },
     {
       "unit": "AR 32",
+      "best": null,
+      "ratio": null
+    },
+    {
+      "unit": "AR 33",
       "best": null,
       "ratio": null
     },
@@ -4878,17 +4857,17 @@
       "ratio": null
     },
     {
+      "unit": "AR 54",
+      "best": null,
+      "ratio": null
+    },
+    {
       "unit": "AR 76",
       "best": null,
       "ratio": null
     },
     {
       "unit": "AR 80",
-      "best": null,
-      "ratio": null
-    },
-    {
-      "unit": "AR 81",
       "best": null,
       "ratio": null
     },
@@ -4915,11 +4894,6 @@
       "ratio": null
     },
     {
-      "unit": "AR 8",
-      "best": null,
-      "ratio": null
-    },
-    {
       "unit": "AR 22",
       "best": null,
       "ratio": null
@@ -4941,6 +4915,11 @@
     },
     {
       "unit": "AR 32",
+      "best": null,
+      "ratio": null
+    },
+    {
+      "unit": "AR 33",
       "best": null,
       "ratio": null
     },
@@ -4975,17 +4954,17 @@
       "ratio": null
     },
     {
+      "unit": "AR 54",
+      "best": null,
+      "ratio": null
+    },
+    {
       "unit": "AR 76",
       "best": null,
       "ratio": null
     },
     {
       "unit": "AR 80",
-      "best": null,
-      "ratio": null
-    },
-    {
-      "unit": "AR 81",
       "best": null,
       "ratio": null
     }
