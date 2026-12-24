@@ -12579,7 +12579,7 @@ It also adds a second paragraph specifying conditions under which such permissio
 ### `02013R0575-20220410` → `02013R0575-20220708`
 
 - **Act** `eu:32013R0575` · **In force** 2022-07-08 · **Detected** 2026-08-13
-- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 6 modified · 1 deleted · 0 renumbered · 0 deferred · 704 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20220410` · `v2` = `02013R0575-20220708`
@@ -12771,8 +12771,6 @@ Point (h)(iii) now specifies that the eligible bonds under Article 129(4) or (5)
 **DELETED · Art. 496 — Own funds requirements for covered bonds** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2160`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
 Article 496, which allowed competent authorities to waive the 10% limit for certain senior units issued by French Fonds Communs de Créances or equivalent securitisation entities under specified conditions, and which set transitional risk-weight and credit quality treatment for certain senior unsecured exposures until 31 December 2014, no longer appears in the later version of the text. [Art. 496, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_496)
 
