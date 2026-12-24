@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -50,6 +50,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -109,6 +110,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -166,7 +168,8 @@
         "available": true,
         "units": [],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -178,8 +181,8 @@
         "note": "2 annotations in (2021-04-10, 2022-01-01]",
         "claims": [
           {
-            "location": "AN III TXT",
-            "change_type": "INSERTED",
+            "location": "AN II TXT",
+            "change_type": "DELETED",
             "in_force": "2022-01-01",
             "source": "32021R0114 A",
             "amending_act": {
@@ -189,8 +192,8 @@
             }
           },
           {
-            "location": "AN II TXT",
-            "change_type": "INSERTED",
+            "location": "AN III TXT",
+            "change_type": "DELETED",
             "in_force": "2022-01-01",
             "source": "32021R0114 A",
             "amending_act": {
@@ -199,14 +202,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "32021R0114, 1.000 of its instruction clauses read, 1 dated outside the window, 0 undated and claimed, nothing claimed in this window, so this signal has no reading of it",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -219,7 +224,8 @@
         "precision": 1.0,
         "recall": 0.0,
         "f1": 0.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -264,7 +270,8 @@
       "AN II",
       "AN III"
     ],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -318,6 +325,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 2,
       "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 0,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
