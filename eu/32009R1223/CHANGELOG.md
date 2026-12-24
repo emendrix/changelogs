@@ -28,11 +28,11 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 Table entries: 1 added, 1 amended, 0 removed: Reference number 1597, Reference number 1767
 
-A new introductory sentence has been added stating that from 1 January 2027 cosmetic products containing Triphenyl Phosphate and not complying with the restrictions shall not be placed on the Union market, and that from 1 July 2028 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_II)
+The after text adds a new applicability sentence stating that from 1 January 2027 cosmetic products containing Triphenyl Phosphate and not complying with the restrictions shall not be placed on the Union market, and that from 1 July 2028 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_II)
 
-This sentence does not appear in the earlier version of the list of introductory dated statements. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_II)
+This sentence does not appear in the before version of Annex II. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_II)
 
-The text provided is truncated before the end of the numbered substance table in both versions, so no further differences beyond this added sentence can be described. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_II)
+The remainder of the visible text, including the numbered substance list, is unchanged between the two versions, and the comparison is truncated before the full extent of any further differences can be seen. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_II)
 
 *before* (`02009R1223-20260501`)
 
@@ -48,7 +48,7 @@ The text provided is truncated before the end of the numbered substance table in
 > From 1 May 2019 cosmetic products containing that substance shall not be placed on the Union market. From 1 August 2019 cosmetic products containing that substance shall not be made available on the Union market.
 > From 22 November 2019 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be placed on the Union market. From 22 February 2020 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be made available on the Union market.
 > From 3 September 2021 hair and eyelash dye products containing those substances shall not be placed on the Union market.
-> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 178392 characters omitted…]
+> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 177558 characters omitted…]
 
 *after* (`02009R1223-20260518`)
 
@@ -64,7 +64,7 @@ The text provided is truncated before the end of the numbered substance table in
 > From 1 May 2019 cosmetic products containing that substance shall not be placed on the Union market. From 1 August 2019 cosmetic products containing that substance shall not be made available on the Union market.
 > From 22 November 2019 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be placed on the Union market. From 22 February 2020 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be made available on the Union market.
 > From 3 September 2021 hair and eyelash dye products containing those substances shall not be placed on the Union market.
-> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 178835 characters omitted…]
+> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 178001 characters omitted…]
 
 **MODIFIED · Annex III — LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -72,20 +72,17 @@ The text provided is truncated before the end of the numbered substance table in
 
 Table entries: 6 added, 3 amended, 0 removed: Reference number 24, Reference number 70, Reference number 75, Reference number 381, Reference number 382, Reference number 383, Reference number 384, Reference number 385, Reference number 386
 
-The AFTER text adds two new footnote-style sentences setting out placement and availability deadlines of 1 January 2027 and, respectively, 1 July 2028 and 1 August 2028 for cosmetic products containing certain substances that do not comply with restrictions. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
+Two new transitional sentences were added near the end of the general notes, each stating that from 1 January 2027 cosmetic products containing "these substances" and not complying with the restrictions shall not be placed on the Union market, followed by a later date after which they shall not be made available on the market (1 July 2028 in the first sentence and 1 August 2028 in the second). [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
 
-The AFTER text also rewrites entry 24 on water-soluble zinc salts, replacing the prior single-line listing of zinc acetate, chloride, gluconate and glutamate with a more detailed table that adds zinc citrate and zinc sulphate, lists separate CAS/EC numbers for each salt, and splits the permitted uses and maximum zinc concentrations into four separate product-type rows (toothpaste for users above 1 year, toothpaste for children between 6 months and 1 year, mouthwash for users above 6 years, and other products). [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
+Entry 24, concerning water-soluble zinc salts, was rewritten: the before text listed a short set of substances (zinc acetate, zinc chloride, zinc gluconate, zinc glutamate) with a single 1% zinc limit, while the after text lists additional substances (including zinc citrate and zinc sulphate) with CAS and EC numbers and splits the restriction into separate maximum concentrations for toothpaste for different age groups, mouthwash, and other products. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
 
-Because the provided texts are truncated before the end of the annex, no further differences beyond the marked cut point can be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
+Because both supplied texts are truncated before the end of the Annex, further differences beyond the visible portions cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
 
 *before* (`02009R1223-20260501`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -95,17 +92,16 @@ Because the provided texts are truncated before the end of the annex, no further
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 195886 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 190784 characters omitted…]
 
 *after* (`02009R1223-20260518`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -115,8 +111,10 @@ Because the provided texts are truncated before the end of the annex, no further
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 203639 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 198537 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
@@ -124,9 +122,9 @@ Because the provided texts are truncated before the end of the annex, no further
 
 Table entries: 1 added, 0 amended, 0 removed: Reference number 61
 
-The AFTER text adds a new entry, numbered 61, for Silver zinc zeolite (Ammonium Silver Zinc Aluminium Silicate), listing its CAS and EC numbers, restricting it to deodorant spray and powder foundation product types at a maximum concentration of 1%, with an added condition that the silver content in the substance must not exceed 2,5% for those two product types. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_V)
+The after text adds a new entry, numbered 61, for Silver zinc zeolite (Ammonium Silver Zinc Aluminium Silicate, CAS 130328-20-0, EC 603-404-0), listing deodorant spray and powder foundation as product types with a maximum concentration of 1% and a note that the silver content in the substance must not exceed 2,5% for those uses. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_V)
 
-This entry is absent from the BEFORE text, which ends at entry 60. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
+This entry does not appear in the earlier version of the list, which ends at entry 60. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_V)
 
 *before* (`02009R1223-20260501`)
 
@@ -140,11 +138,12 @@ This entry is absent from the BEFORE text, which ends at entry 60. [Annex V, v1]
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 16355 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 15628 characters omitted…]
 
 *after* (`02009R1223-20260518`)
 
@@ -158,11 +157,12 @@ This entry is absent from the BEFORE text, which ends at entry 60. [Annex V, v1]
 > However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
-> For other uses than preservatives, see Annex III, […truncated by emendrix: 16599 characters omitted…]
+> For other uses than preservatives, see Annex III, entry No 45.
+> For use other than as a preservative, see Annex III, No. 54.
+> Only if the concentration exceeds 0,05 %.
+> For use […truncated by emendrix: 15872 characters omitted…]
 
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -170,9 +170,9 @@ This entry is absent from the BEFORE text, which ends at entry 60. [Annex V, v1]
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 28
 
-A new paragraph was added stating that from 1 January 2027 cosmetic products containing Benzoic acid, 2-[4-(diethylamino)-2-hydroxybenzoyl]-, hexyl ester and not complying with the conditions shall not be placed on the Union market, and that from 1 July 2028 such non-complying products shall not be made available on the Union market. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_VI)
+A new paragraph has been added stating that from 1 January 2027 cosmetic products containing Benzoic acid, 2-[4-(diethylamino)-2-hydroxybenzoyl]-, hexyl ester and not complying with the conditions shall not be placed on the Union market, and from 1 July 2028 such products shall not be made available on the Union market. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_VI)
 
-Entry 28 was renamed from Diethylamino Hydroxy benzoyl Hexyl Benzoate to Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB), and its Other-conditions column changed from referencing colorant use in Annex IV, No 143 to a statement that Di-n-hexyl phthalate (DnHexP) as an unavoidable trace impurity in DHHB must not exceed 10 ppm. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_VI)
+Entry 28 has been changed to rename the substance and ingredient name to Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB), removing the earlier name formatting, and a new condition has been added limiting Di-n-hexyl phthalate (DnHexP) as an unavoidable trace impurity in DHHB to not exceed 10 ppm, where previously entry 28 had no such impurity condition. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_VI)
 
 *before* (`02009R1223-20260501`)
 
@@ -187,7 +187,7 @@ Entry 28 was renamed from Diethylamino Hydroxy benzoyl Hexyl Benzoate to Diethyl
 > Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.
 > From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 July 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.
 > In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %.
-> Reference nu […truncated by emendrix: 9229 characters omitted…]
+> Reference nu […truncated by emendrix: 9040 characters omitted…]
 
 *after* (`02009R1223-20260518`)
 
@@ -202,7 +202,7 @@ Entry 28 was renamed from Diethylamino Hydroxy benzoyl Hexyl Benzoate to Diethyl
 > Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.
 > From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 July 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.
 > In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %.
-> From 1 Janua […truncated by emendrix: 9724 characters omitted…]
+> From 1 Janua […truncated by emendrix: 9535 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20260518 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20260501 -->
