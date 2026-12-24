@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02008R1272-20260701` → `02008R1272-20270101`
 
 - **Act** `eu:32008R1272` · **In force** 2027-01-01 · **Detected** 2026-09-30
-- **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **5 disputed**
-- **Diff** 0 inserted · 7 modified · 1 deleted · 0 renumbered · 0 deferred · 69 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **7 disputed**
+- **Diff** 0 inserted · 9 modified · 1 deleted · 0 renumbered · 0 deferred · 67 unchanged
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20260701` · `v2` = `02008R1272-20270101`
 
 ---
@@ -202,13 +202,13 @@ Article 48a, which required that distance-sales offers of substances or mixtures
 
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
-*within* `AN II SCT 2`, `AN II SCT 5`
+*within* `AN II SCT 2`, `AN II SCT 2 SCT 2.12`, `AN II SCT 5`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-In section 2, the introductory sentence now refers only to sections 2.1 to 2.10 and no longer includes a reference to section 2.12. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_II)
+The introductory sentence of Part 2 no longer refers to section 2.12, and the separate entry for mixtures containing titanium dioxide (former section 2.12, with the EUH211 and EUH212 statements) has been removed entirely from the list of sections. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_II)
 
-In section 5, the heading changes from a description of a list to the phrase naming a list, and the body text is shortened to a single reference to ready mixed cement and concrete in the wet state, removing the earlier description of label-copy obligations and the separate paragraph on filling-station pumps and receptacles. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_II)
+The Part 5 heading has been shortened from naming a list of hazardous substances and mixtures with a reference to Article 29(3) to simply naming the list, and the detailed text on ready mixed cement/concrete and on filling-station pump labelling has been reduced to a single short statement about ready mixed cement and concrete in the wet state. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_II)
 
 *before* (`02008R1272-20260701`)
 
@@ -223,14 +223,12 @@ In section 5, the heading changes from a description of a list to the phrase nam
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 19424 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 19035 characters omitted…]
 
 *after* (`02008R1272-20270101`)
 
@@ -245,14 +243,98 @@ In section 5, the heading changes from a description of a list to the phrase nam
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 18722 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 17579 characters omitted…]
+
+**MODIFIED · Annex III — LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS** · applies from: unchanged
+
+*within* `AN III SCT 3`
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
+
+*before* (`02008R1272-20260701`)
+
+> ANNEX III
+> LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS
+> 1. Part 1: hazard statements
+> The hazard statements shall be applied in accordance with Parts 2, 3, 4 and 5 of Annex I.
+> In selecting the hazard statements in accordance with Articles 21 and 27, suppliers may use the combined hazard statements provided for in this Annex.
+> In accordance with Article 27 the following principles of precedence for hazard statements may apply to labelling:
+> (a) if the hazard statement H410 Very toxic to aquatic life with long lasting effects is assigned, the statement H400 Very toxic to aquatic life may be omitted;
+> (b) if the statement H314 Causes severe skin burns and eye damage is assigned, the statement H318 Causes serious eye damage may be omitted;
+> (c) if the hazard statement EUH441 Strongly accumulates in the environment and living organisms including in humans is assigned, the statement EUH440 Accumulates in the environment and living organisms including in humans may be omitted;
+> (d) if the hazard statement EUH451 Can cause very long-lasting and diffuse contamination of water resources is assigned, the statement EUH450 Can cause long-lasting and diffuse contamination of water resources may be omitted.
+> In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
+> Table 1.1
+> Hazard statements for physical hazards
+> H200 Language 2.1 — Explosives, Unstable explosives
+> BG Нестабилен експлозив.
+> ES Ex […truncated by emendrix: 194169 characters omitted…]
+
+*after* (`02008R1272-20270101`)
+
+> ANNEX III
+> LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS
+> 1. Part 1: hazard statements
+> The hazard statements shall be applied in accordance with Parts 2, 3, 4 and 5 of Annex I.
+> In selecting the hazard statements in accordance with Articles 21 and 27, suppliers may use the combined hazard statements provided for in this Annex.
+> In accordance with Article 27 the following principles of precedence for hazard statements may apply to labelling:
+> (a) if the hazard statement H410 Very toxic to aquatic life with long lasting effects is assigned, the statement H400 Very toxic to aquatic life may be omitted;
+> (b) if the statement H314 Causes severe skin burns and eye damage is assigned, the statement H318 Causes serious eye damage may be omitted;
+> (c) if the hazard statement EUH441 Strongly accumulates in the environment and living organisms including in humans is assigned, the statement EUH440 Accumulates in the environment and living organisms including in humans may be omitted;
+> (d) if the hazard statement EUH451 Can cause very long-lasting and diffuse contamination of water resources is assigned, the statement EUH450 Can cause long-lasting and diffuse contamination of water resources may be omitted.
+> In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
+> Table 1.1
+> Hazard statements for physical hazards
+> H200 Language 2.1 — Explosives, Unstable explosives
+> BG Нестабилен експлозив.
+> ES Ex […truncated by emendrix: 188992 characters omitted…]
+
+**MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
+
+*within* `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.1`, `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.2`, `AN VI SCT 3`
+
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+Table entries: 0 added, 0 amended, 1 removed: Index No 022-006-00-2
+
+Note 10, which concerned the carcinogenicity-by-inhalation classification for powder mixtures containing titanium dioxide, no longer appears among the notes relating to the classification and labelling of mixtures. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VI)
+
+Within the visible portion of Part 3, an additional substance entry (decarbofuran) with its classification, labelling and notes data has been added compared to the earlier text. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VI)
+
+The surrounding text of Part 1 and the remainder of Part 3 shown is otherwise identical between the two versions, and both texts are cut off before the full table ends. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VI)
+
+*before* (`02008R1272-20260701`)
+
+> ANNEX VI
+> Harmonised classification and labelling for certain hazardous substances
+> Part 1 of this Annex provides an introduction to the list of harmonised classification and labelling, including information listed for each entry and related classifications and hazard statements in Table 3.
+> Part 2 of this Annex lays down general principles for preparing dossiers to propose and justify harmonised classification and labelling of substances at Union level.
+> Part 3 of this Annex lists hazardous substances for which harmonised classification and labelling have been established at Union level. In Table 3 the classification and labelling are based on the criteria in Annex I to this Regulation.
+> 1. PART 1: INTRODUCTION TO THE LIST OF HARMONISED CLASSIFICATIONS AND LABELLING
+> 1.1. Information listed for each entry
+> 1.1.1. Numbering of entries and identification of a substance
+> 1.1.1.1. Index numbers
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1117815 characters omitted…]
+
+*after* (`02008R1272-20270101`)
+
+> ANNEX VI
+> Harmonised classification and labelling for certain hazardous substances
+> Part 1 of this Annex provides an introduction to the list of harmonised classification and labelling, including information listed for each entry and related classifications and hazard statements in Table 3.
+> Part 2 of this Annex lays down general principles for preparing dossiers to propose and justify harmonised classification and labelling of substances at Union level.
+> Part 3 of this Annex lists hazardous substances for which harmonised classification and labelling have been established at Union level. In Table 3 the classification and labelling are based on the criteria in Annex I to this Regulation.
+> 1. PART 1: INTRODUCTION TO THE LIST OF HARMONISED CLASSIFICATIONS AND LABELLING
+> 1.1. Information listed for each entry
+> 1.1.1. Numbering of entries and identification of a substance
+> 1.1.1.1. Index numbers
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1117022 characters omitted…]
 
 **MODIFIED · Annex VIII — HARMONISED INFORMATION RELATING TO EMERGENCY HEALTH RESPONSE AND PREVENTATIVE MEASURES** · applies from: unchanged
 
