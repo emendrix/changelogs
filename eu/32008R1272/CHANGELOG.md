@@ -5940,7 +5940,7 @@ Both texts are truncated before their end, so any further differences beyond the
 
 *within* `AN VI SCT 3`
 
-Table entries: 0 added, 2 amended, 0 removed: Index No 648-055-00-5, Index No 648-055-00-5
+Table entries: 1 added, 2 amended, 0 removed: Index No 601-015-00-0, Index No 648-055-00-5, Index No 648-055-00-5
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
@@ -5955,7 +5955,7 @@ Table entries: 0 added, 2 amended, 0 removed: Index No 648-055-00-5, Index No 64
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1971043 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1962537 characters omitted…]
 
 *after* (`02008R1272-20160401`)
 
@@ -5968,7 +5968,7 @@ Table entries: 0 added, 2 amended, 0 removed: Index No 648-055-00-5, Index No 64
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1971303 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1962901 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20160401 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20160101 -->
