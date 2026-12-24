@@ -642,7 +642,7 @@ The earlier version of Article 4 contained only point (2)(vii) as the final item
 ### `02010R1093-20190330` → `02010R1093-20200101`
 
 - **Act** `eu:32010R1093` · **In force** 2020-01-01 · **Detected** 2026-08-13
-- **Touched** 68 provisions — 68 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Touched** 68 provisions — 68 substantive · 0 date-only · 0 with no text · **4 disputed**
 - **Diff** 12 inserted · 54 modified · 2 deleted · 0 renumbered · 0 deferred · 30 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1093-20190330` · `v2` = `02010R1093-20200101`
@@ -1450,8 +1450,6 @@ New paragraph 4 sets out cooperation obligations and administrative-arrangement 
 
 *amended by* `32019R2175`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
-
 Article 34, which allowed the Authority to issue opinions on request or on its own initiative and to issue opinions on certain prudential assessments of mergers and acquisitions, no longer appears in the text. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20190330#art_34)
 
 *before* (`02010R1093-20190330`)
@@ -1943,8 +1941,6 @@ The disclosure obligation now specifies that meetings held are with external sta
 **DELETED · Art. 50 — Report** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
 Article 50, which set out the Chairperson's reporting obligations to the European Parliament and Council, including statements, written reports, and ad-hoc information requests, no longer appears in the text. [Art. 50, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20190330#art_50)
 
