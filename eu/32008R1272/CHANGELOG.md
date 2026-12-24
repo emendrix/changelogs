@@ -4569,9 +4569,9 @@ No other wording, table entries, or structure in section 1 of Annex VII changed 
 ### `02008R1272-20181201` → `02008R1272-20190726`
 
 - **Act** `eu:32008R1272` · **In force** 2019-07-26 · **Detected** 2026-09-04
-- **Touched** 7 provisions — 6 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 3 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 66 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 3 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 65 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20181201` · `v2` = `02008R1272-20190726`
 
 ---
@@ -4705,15 +4705,29 @@ A new Article 53c has been added, stating that the Commission shall adopt a sepa
 > Separate delegated acts for different delegated powers
 > The Commission shall adopt a separate delegated act in respect of each power delegated to it pursuant to this Regulation.
 
-**MODIFIED · Art. 54** · applies from: unknown
+**MODIFIED · Art. 54 — Committee procedure** · applies from: unchanged
 
-*amended by* `32019R1243`
+*within* `AR 54 PA 3`, `AR 54 PA 4` · *amended by* `32019R1243`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongside Article 7 and Article 8 of that Decision, have been removed, leaving only paragraphs 1 and 2 in place. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#art_54)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02008R1272-20181201`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 54
+> Committee procedure
+> 1. The Commission shall be assisted by the Committee instituted by Article 133 of Regulation (EC) No 1907/2006.
+> 2. Where reference is made to this paragraph, Articles 5 and 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+> The period laid down in Article 5 (6) of Decision 1999/468/EC shall be set at three months.
+> 3. Where reference is made to this paragraph, Article 5a(1) to (4) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+> 4. Where reference is made to this paragraph, Article 5a(1), (2), (4) and (6) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+
+*after* (`02008R1272-20190726`)
+
+> Article 54
+> Committee procedure
+> 1. The Commission shall be assisted by the Committee instituted by Article 133 of Regulation (EC) No 1907/2006.
+> 2. Where reference is made to this paragraph, Articles 5 and 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+> The period laid down in Article 5 (6) of Decision 1999/468/EC shall be set at three months.
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20190726 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20181201 -->
