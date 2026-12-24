@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 21,
     "unchanged_units": 163,
-    "disputed": 9
+    "disputed": 4
   },
   "counts": {
     "touched": 21,
     "substantive": 21,
     "date_only": 0,
     "textless": 0,
-    "disputed": 9,
+    "disputed": 4,
     "quoted": 0,
     "unexplained": 0
   },
@@ -638,13 +638,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 084 (3)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -720,13 +722,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 084 (3)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -802,13 +806,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 084 (3)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1028,7 +1034,7 @@
           },
           "corpus_metadata": {
             "status": "absent",
-            "detail": "23 annotations in (2023-12-08, 2024-05-13]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+            "detail": "23 annotations in (2023-12-08, 2024-05-13]",
             "change_types": []
           },
           "instruction_parse": {
@@ -1104,7 +1110,7 @@
           },
           "corpus_metadata": {
             "status": "absent",
-            "detail": "23 annotations in (2023-12-08, 2024-05-13]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+            "detail": "23 annotations in (2023-12-08, 2024-05-13]",
             "change_types": []
           },
           "instruction_parse": {
@@ -1382,13 +1388,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 084 (7)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1464,13 +1472,15 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 084 (7)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1873,10 +1883,16 @@
           "AR 116a PA 4 ALN 1 PTA (d)"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32024R1143",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2024-05-13",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -1889,8 +1905,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "23 annotations in (2023-12-08, 2024-05-13]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via PRT II TIS II CHA I SCT 2 SBS 4: 32024R1143 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1900,7 +1916,7 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "instruction_silent"
       },
       "outcome": "passed",
       "sentences": [
@@ -2366,7 +2382,8 @@
           "AR 231"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -2391,156 +2408,13 @@
           "AR 166a",
           "AR 231"
         ],
-        "note": "23 annotations in (2023-12-08, 2024-05-13]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "23 annotations in (2023-12-08, 2024-05-13]",
         "claims": [
-          {
-            "location": "AR 105",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 107 PA 4",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 166a PA 4 PTA (c)",
-            "change_type": "MODIFIED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 98",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 96",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 106",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 94",
-            "change_type": "MODIFIED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 107 PA 3",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 99",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 110",
-            "change_type": "MODIFIED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 113a",
-            "change_type": "INSERTED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 104",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
           {
             "location": "AR 93 PA 1 PTA (b)",
             "change_type": "MODIFIED",
             "in_force": "2024-05-13",
             "source": "32024R1143 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 100 PA 2",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
             "amending_act": {
               "corpus": "eu",
               "key": "32024R1143",
@@ -2570,28 +2444,6 @@
             }
           },
           {
-            "location": "AR 95",
-            "change_type": "MODIFIED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 107 PA 2",
-            "change_type": "DELETED",
-            "in_force": "2024-05-13",
-            "source": "32024R1143 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1143",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 97",
             "change_type": "DELETED",
             "in_force": "2024-05-13",
@@ -2603,7 +2455,106 @@
             }
           },
           {
+            "location": "AR 98",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 105",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 110",
+            "change_type": "MODIFIED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 103",
+            "change_type": "MODIFIED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 96",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 95",
+            "change_type": "MODIFIED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 106",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 100 PA 2",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 99",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 94",
             "change_type": "MODIFIED",
             "in_force": "2024-05-13",
             "source": "32024R1143 R",
@@ -2625,10 +2576,92 @@
             }
           },
           {
+            "location": "AR 107 PA 2",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 113a",
+            "change_type": "INSERTED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 107 PA 4",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 104",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 100 PA 1",
             "change_type": "DELETED",
             "in_force": "2024-05-13",
             "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 107 PA 3",
+            "change_type": "DELETED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 166a PA 4 PTA (c)",
+            "change_type": "MODIFIED",
+            "in_force": "2024-05-13",
+            "source": "32024R1143 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "PRT II TIS II CHA I SCT 2 SBS 4",
+            "members": [
+              "AR 116a"
+            ],
+            "change_type": null,
+            "in_force": "2024-05-13",
+            "source": "32024R1143 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32024R1143",
@@ -2644,10 +2677,15 @@
           "AR 93",
           "AR 94",
           "AR 96",
+          "AR 97",
+          "AR 98",
+          "AR 99",
           "AR 100",
           "AR 101",
           "AR 103",
           "AR 104",
+          "AR 105",
+          "AR 106",
           "AR 107",
           "AR 110",
           "AR 113a",
@@ -2692,6 +2730,39 @@
             }
           },
           {
+            "location": "AR 97",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 084 (3)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          },
+          {
+            "location": "AR 98",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 084 (3)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          },
+          {
+            "location": "AR 99",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 084 (3)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          },
+          {
             "location": "AR 100 PA 1",
             "change_type": "DELETED",
             "in_force": null,
@@ -2726,6 +2797,28 @@
           },
           {
             "location": "AR 104",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 084 (7)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          },
+          {
+            "location": "AR 105",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 084 (7)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          },
+          {
+            "location": "AR 106",
             "change_type": "DELETED",
             "in_force": null,
             "source": "AR 084 (7)",
@@ -2823,42 +2916,46 @@
               "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 21,
+        "left_units": 20,
         "right_units": 18,
         "shared": 18,
-        "precision": 0.8571428571428571,
+        "precision": 0.9,
         "recall": 1.0,
-        "f1": 0.923076923076923,
-        "kind_mismatches": 0
+        "f1": 0.9473684210526316,
+        "kind_mismatches": 0,
+        "group_confirmed": 1
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 21,
-        "right_units": 14,
-        "shared": 13,
-        "precision": 0.6190476190476191,
-        "recall": 0.9285714285714286,
-        "f1": 0.742857142857143,
-        "kind_mismatches": 0
+        "right_units": 19,
+        "shared": 18,
+        "precision": 0.8571428571428571,
+        "recall": 0.9473684210526315,
+        "f1": 0.9,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 18,
-        "right_units": 14,
-        "shared": 12,
-        "precision": 0.6666666666666666,
-        "recall": 0.8571428571428571,
-        "f1": 0.75,
-        "kind_mismatches": 0
+        "right_units": 19,
+        "shared": 17,
+        "precision": 0.9444444444444444,
+        "recall": 0.8947368421052632,
+        "f1": 0.918918918918919,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -2883,81 +2980,6 @@
             "corpus_metadata",
             [
               "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 97",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 98",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 99",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
             ]
           ]
         ]
@@ -3007,63 +3029,13 @@
         ]
       },
       {
-        "unit": "AR 105",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 106",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 116a",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
         "observed_by": [
-          "structural_diff"
+          "structural_diff",
+          "corpus_metadata"
         ],
         "absent_from": [
-          "corpus_metadata",
           "instruction_parse"
         ],
         "kinds": [
@@ -3079,7 +3051,8 @@
     "metadata_only_units": [],
     "instruction_only_units": [
       "PRT II"
-    ]
+    ],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -3169,6 +3142,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 21,
+      "repaired": 8,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

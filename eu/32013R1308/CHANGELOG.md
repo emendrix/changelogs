@@ -1233,7 +1233,7 @@ The rest of Annex VII, including Parts I through V and VII through VIII as shown
 ### `02013R1308-20231208` → `02013R1308-20240513`
 
 - **Act** `eu:32013R1308` · **In force** 2024-05-13 · **Detected** 2026-09-04
-- **Touched** 21 provisions — 21 substantive · 0 date-only · 0 with no text · **9 disputed**
+- **Touched** 21 provisions — 21 substantive · 0 date-only · 0 with no text · **4 disputed**
 - **Diff** 1 inserted · 11 modified · 9 deleted · 0 renumbered · 0 deferred · 163 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20231208` · `v2` = `02013R1308-20240513`
@@ -1396,8 +1396,6 @@ This includes the removal of the provisions on filing the application with the r
 
 *amended by* `32024R1143`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Article 97, which set out the Commission's scrutiny procedure for applications for protection of a designation of origin or geographical indication, including the publication of submission dates, the six-month scrutiny period, exemptions from that deadline, and the adoption of implementing acts on publication or rejection, no longer appears in the text. [Art. 97, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_97)
 
 *before* (`02013R1308-20231208`)
@@ -1415,8 +1413,6 @@ Article 97, which set out the Commission's scrutiny procedure for applications f
 
 *amended by* `32024R1143`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Article 98, which set out the objection procedure for proposed protection of a designation of origin or geographical indication, including the timing for submitting objections, the consultation process, and the Commission's decisions depending on whether agreement was reached, has been removed entirely from the text. [Art. 98, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_98)
 
 *before* (`02013R1308-20231208`)
@@ -1430,8 +1426,6 @@ Article 98, which set out the objection procedure for proposed protection of a d
 **DELETED · Art. 99 — Decision on protection** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 99, which set out the Commission's procedure for deciding whether to confer protection, grant protection after an objection, or reject an application, and clarified that any protection conferred did not override other Union rules on marketing and labelling, no longer appears in the text. [Art. 99, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_99)
 
@@ -1551,8 +1545,6 @@ The provision establishing and maintaining a publicly accessible electronic regi
 
 *amended by* `32024R1143`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Article 105, which set out the rules and procedure for amending product specifications of protected designations of origin and protected geographical indications, including the distinction between Union amendments and standard amendments, has been removed and no longer appears in the text. [Art. 105, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_105)
 
 *before* (`02013R1308-20231208`)
@@ -1571,8 +1563,6 @@ Article 105, which set out the rules and procedure for amending product specific
 **DELETED · Art. 106 — Cancellation** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1143`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 106, which allowed the Commission to adopt implementing acts cancelling the protection of a designation of origin or geographical indication on grounds such as non-compliance with the product specification, at least seven years of no market placement, or a withdrawal request by a qualifying applicant, no longer appears in the text. [Art. 106, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_106)
 
@@ -1666,9 +1656,9 @@ A new Article 113a is added, setting out rules on how traditional terms relate t
 
 **MODIFIED · Art. 116a — Checks** · applies from: unchanged
 
-*within* `AR 116a PA 1 ALN 1`, `AR 116a PA 2 ALN 1`, `AR 116a PA 3 ALN 1`, `AR 116a PA 3 ALN 2`, `AR 116a PA 4 ALN 1`, `AR 116a PA 4 ALN 1 PTA (b)`, `AR 116a PA 4 ALN 1 PTA (c)`, `AR 116a PA 4 ALN 1 PTA (d)`
+*within* `AR 116a PA 1 ALN 1`, `AR 116a PA 2 ALN 1`, `AR 116a PA 3 ALN 1`, `AR 116a PA 3 ALN 2`, `AR 116a PA 4 ALN 1`, `AR 116a PA 4 ALN 1 PTA (b)`, `AR 116a PA 4 ALN 1 PTA (c)`, `AR 116a PA 4 ALN 1 PTA (d)` · *amended by* `32024R1143`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Paragraph 1 now refers only to the unlawful use of protected traditional terms, removing the earlier reference to protected designations of origin and protected geographical indications. [Art. 116a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_116a) [Art. 116a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_116a)
 

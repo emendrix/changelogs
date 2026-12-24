@@ -159,16 +159,16 @@
         "2024-05-13"
       ],
       "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "schema_version": "1.4",
       "path": "eu/32013R1308/changes/02013R1308-20240513.json",
-      "sha256": "4e32fa092126597e4d6d4834ed7b8fb02bab5bfd5e23db26135ef8057be1f582",
+      "sha256": "8b2fda7bad027928c6ac57702877775a619e95daa7e6cfb49cfb48d27a9dd19d",
       "diff_only": false,
       "counts": {
         "touched": 21,
         "substantive": 21,
         "date_only": 0,
         "textless": 0,
-        "disputed": 9,
+        "disputed": 4,
         "quoted": 0,
         "unexplained": 0
       },
@@ -187,6 +187,10 @@
         },
         {
           "kind": "evidence",
+          "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
           "repaired_on": "2026-12-24"
         }
       ],
@@ -1626,12 +1630,12 @@
         "version": "02013R1308-20240513",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2024-05-13",
@@ -1682,12 +1686,12 @@
         "version": "02013R1308-20240513",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2024-05-13",
@@ -1888,20 +1892,22 @@
         "change_type": "MODIFIED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "both_others_silent",
+        "dispute_reason": "instruction_silent",
         "signals": {
           "structural_diff": "observed",
-          "corpus_metadata": "absent",
+          "corpus_metadata": "observed",
           "instruction_parse": "absent"
         },
         "text": "both",
-        "in_force": null,
+        "in_force": "2024-05-13",
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
         "outcome": "passed",
         "unexplained_kind": "",
-        "amending_acts": [],
+        "amending_acts": [
+          "32024R1143"
+        ],
         "changed_within": [
           "AR 116a PA 1 ALN 1",
           "AR 116a PA 2 ALN 1",
@@ -8277,12 +8283,12 @@
         "version": "02013R1308-20240513",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2024-05-13",
@@ -8337,12 +8343,12 @@
         "version": "02013R1308-20240513",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2024-05-13",
@@ -8395,12 +8401,12 @@
         "version": "02013R1308-20240513",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2024-05-13",
