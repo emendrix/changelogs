@@ -1716,9 +1716,9 @@ The phrase describing the scope of the First Council Directive 73/239/EEC was al
 ### `02009R1060-20091207` → `02009R1060-20110601`
 
 - **Act** `eu:32009R1060` · **In force** 2011-06-01 · **Detected** 2026-08-13
-- **Touched** 54 provisions — 49 substantive · 0 date-only · 5 with no text · **38 disputed**
-- **Diff** 19 inserted · 33 modified · 2 deleted · 0 renumbered · 0 deferred · 13 unchanged
-- **Gate** 0 sentences quoted verbatim · 5 changes shipped without an explanation
+- **Touched** 54 provisions — 53 substantive · 0 date-only · 1 with no text · **35 disputed**
+- **Diff** 19 inserted · 32 modified · 3 deleted · 0 renumbered · 0 deferred · 9 unchanged
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20091207` · `v2` = `02009R1060-20110601`
 
 ---
@@ -1800,13 +1800,13 @@ In paragraph 3, points (b), (c), (d) and (h), including its sub-points (i) and (
 
 **MODIFIED · Art. 5 — Equivalence and certification based on equivalence** · applies from: unchanged
 
-*within* `AR 5 PA 2 ALN 1`, `AR 5 PA 3 ALN 1`, `AR 5 PA 4 ALN 1`, `AR 5 PA 4 ALN 1 PTA (b)`, `AR 5 PA 4 ALN 2`, `AR 5 PA 6 ALN 1`, `AR 5 PA 7 ALN 1`, `AR 5 PA 7 ALN 1 PTA (a)`, `AR 5 PA 8 ALN 1` · *amended by* `32011R0513`
+*within* `AR 5 PA 2 ALN 1`, `AR 5 PA 3 ALN 1`, `AR 5 PA 4 ALN 1`, `AR 5 PA 4 ALN 1 PTA (b)`, `AR 5 PA 4 ALN 2`, `AR 5 PA 6 ALN 1`, `AR 5 PA 7 ALN 1`, `AR 5 PA 7 ALN 1 PTA (a)`, `AR 5 PA 8 ALN 1`, `AR 5 PA 5` · *amended by* `32011R0513`
 
-The certification application process no longer routes through CESR and the college-of-competent-authorities procedure with CESR publishing lists and facilitators being selected; instead the application is submitted to and examined and decided upon by ESMA directly. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_5)
+The certification and exemption process now routes through ESMA instead of CESR and the facilitator and college mechanism, with ESMA itself examining and deciding applications, assessing exemption requests, and establishing cooperation agreements with third-country supervisory authorities. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_5)
 
-The exemption provisions in paragraph 4 now specify the application must be submitted together with the certification application and refer to ESMA as the body assessing and granting the exemption, rather than the competent authority, and the physical presence exemption refers to the Union instead of the Community. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_5)
+The procedural steps for inviting competent authorities to join a college, notifying CESR, publishing a list of college members and selecting a facilitator have been removed, and the exemption provisions no longer reference a college or facilitator decision, while references to the Community and criteria amendment procedure have been changed to the Union and to delegated acts under Articles 38a to 38c respectively. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_5)
 
-Paragraph 6's rulemaking mechanism now describes the Commission specifying or amending the equivalence criteria through delegated acts under Articles 38a to 38c rather than the regulatory procedure with scrutiny under Article 38(2), paragraph 7 now has ESMA rather than the facilitator establishing cooperation agreements with third-country supervisory authorities, and paragraph 8 drops the reference to Article 25 alongside Articles 20 and 24. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_5)
+The final paragraph narrows the articles applied mutatis mutandis to certified credit rating agencies from Articles 20, 24 and 25 to only Articles 20 and 24. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_5)
 
 *before* (`02009R1060-20091207`)
 
@@ -1842,7 +1842,7 @@ Paragraph 6's rulemaking mechanism now describes the Commission specifying or am
 >
 >
 > 3.
-> ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out […truncated by emendrix: 4323 characters omitted…]
+> ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out […truncated by emendrix: 3690 characters omitted…]
 
 **MODIFIED · Art. 6 — Independence and avoidance of conflicts of interest** · applies from: unchanged
 
@@ -2633,25 +2633,43 @@ The reciprocal communication clause in paragraph 2 is now phrased in terms of in
 > 2.
 > ESMA may transmit to the central banks, the European System of Central Banks and the European Central Bank, in their capacity as monetary authorities, to the European Systemic Risk Board and, where appropriate, to other public authorities responsible for overseeing payment and settlement systems, confidential information intended for the performance of their tasks. Similarly, such authorities or bodies shall not be prevented from communicating to ESMA information that ESMA may need in order to carry out its duties under this Regulation.
 
-**DELETED · Art. 28** · applies from: unknown
+**DELETED · Art. 28 — Cooperation in case of a request with regard to on-site inspections or investigations** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32011R0513`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Article 28, which set out procedures for one Member State's competent authority to request assistance from another's for on-site inspections or investigations, including notification to CESR and options for carrying out or coordinating such inspections, has been removed entirely. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_28)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02009R1060-20091207`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 28
+> Cooperation in case of a request with regard to on-site inspections or investigations
+> 1. The competent authority of one Member State may request the assistance of the competent authority of another Member State with regard to on-site inspections or investigations.
+> The competent authority making such request shall inform CESR of any request referred to in the first subparagraph. In the event of an investigation or inspection with cross-border effect, the competent authorities may request CESR to assume coordination of the investigation or inspection.
+> 2. Where a competent authority receives a request from a competent authority of another Member State to carry out an on-site inspection or an investigation, it shall:
+> (a) carry out the on-site inspection or investigation itself;
+> (b) allow the competent authority which submitted the request to participate in an on-site inspection or investigation;
+> (c) allow the competent authority which submitted the request to carry out the on-site inspection or investigation itself;
+> (d) appoint auditors or experts to carry out the on-site inspection or investigation; or
+> (e) share specific tasks related to supervisory activities with the other competent authorities.
 
-**MODIFIED · Art. 29** · applies from: unknown
+**DELETED · Art. 29 — Colleges of competent authorities** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32011R0513`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 29, which established a college of competent authorities and set out its membership, facilitator selection, and written coordination arrangements, no longer appears in the later version of the text. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_29)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02009R1060-20091207`)
+
+> Article 29
+> Colleges of competent authorities
+> 1. Within 10 working days of receipt of an application for registration under Article 15, the competent authority of the home Member State, or, in the case of a group of credit rating agencies, the competent authority of the home Member State of the credit rating agency mandated under Article 15(2), shall establish a college of competent authorities in order to facilitate the exercise of the tasks referred to in Articles 4, 5, 6, 16, 17, 20, 24, 25 and 28.
+> 2. The college shall comprise the competent authority of the home Member State and the competent authorities referred to in paragraph 3 in the case of a single agency, or the competent authorities of the home Member States and the competent authorities referred to in paragraph 3 in the case of a group of rating agencies.
+> 3. A competent authority other than the competent authority of the home Member State may at any time decide to become a member of the college provided that:
+> (a) a branch which is a part of the credit rating agency or of one of the undertakings in the group of credit rating agencies is established within its jurisdiction; or
+> (b) the use for regulatory purposes of credit ratings issued by the credit rating agency or the group of credit rating agencies concerned is widespread or has or is likely to have a significant impact within its jurisdiction.
+> 4. The competent authorities other than the members of the college as referred to in paragraph 3 in the jurisdictions o […truncated by emendrix: 2658 characters omitted…]
 
 **MODIFIED · Art. 30 — Delegation of tasks by ESMA to competent authorities** · applies from: unchanged
 
@@ -2743,15 +2761,17 @@ The confidentiality provision in paragraph 2 changes from covering information e
 > 2.
 > All the information that, under this Regulation, is acquired by, or exchanged between, ESMA, the competent authorities, the sectoral competent authorities or other authorities and bodies referred to in Article 27(2), shall be considered confidential, except where ESMA or the competent authority or other authority or body concerned states at the time of communication that such information may be disclosed or where such disclosure is necessary for legal proceedings.
 
-**DELETED · Art. 33** · applies from: unknown
+**DELETED · Art. 33 — Disclosure of information from another Member State** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32011R0513`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Article 33, which set out when a competent authority of a Member State could disclose information it had received from a competent authority of another Member State, has been removed entirely and no longer appears in the text. [Art. 33, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_33)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02009R1060-20091207`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 33
+> Disclosure of information from another Member State
+> The competent authority of a Member State may disclose the information received from a competent authority of another Member State only if it has obtained the express agreement of the competent authority that transmitted the information and, where applicable, the information is disclosed only for the purposes for which that competent authority gave its agreement, or where such disclosure is necessary for legal proceedings.
 
 **MODIFIED · Art. 34 — Agreement on exchange of information** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -2974,15 +2994,33 @@ The reference to convergence of supervisory practice as a ground for amendment h
 > Amendments to Annexes
 > In order to take account of developments, including international developments, on financial markets, in particular in relation to new financial instruments, the Commission may adopt, by means of delegated acts in accordance with Article 38a and subject to the conditions of Articles 38b and 38c, measures to amend the Annexes, excluding Annex III.
 
-**MODIFIED · Art. 38** · applies from: unknown
+**MODIFIED · Art. 38 — Committee procedure** · applies from: unchanged
 
-*amended by* `32011R0513`
+*within* `AR 38 PA 2` · *amended by* `32011R0513`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 2, which had applied Article 5a(1) to (4) and Article 7 of Decision 1999/468/EC with regard to Article 8 thereof, has been removed, leaving only paragraphs 1 and 3 in the article. [Art. 38, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_38) [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_38)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02009R1060-20091207`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 38
+> Committee procedure
+> 1. The Commission shall be assisted by the European Securities Committee established by Commission Decision 2001/528/EC
+> OJ L 191, 13.7.2001, p. 45..
+> 2. Where reference is made to this paragraph, Article 5a(1) to (4) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+> 3. Where reference is made to this paragraph, Article 5 and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+> The period laid down in Article 5(6) of Decision 1999/468/EC shall be set at three months.
+
+*after* (`02009R1060-20110601`)
+
+> Article 38
+> Committee procedure
+> 1.
+> The Commission shall be assisted by the European Securities Committee established by Commission Decision 2001/528/EC
+> OJ L 191, 13.7.2001, p. 45..
+>
+> 3.
+> Where reference is made to this paragraph, Article 5 and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
+> The period laid down in Article 5(6) of Decision 1999/468/EC shall be set at three months.
 
 **INSERTED · Art. 38a — Exercise of the delegation** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -3052,11 +3090,11 @@ It further provides that if neither institution objects within that period the d
 
 **MODIFIED · Art. 39 — Reports** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 39 PA 3 ALN 1` · *dates* +2011-07-01 · *amended by* `32011R0513`
+*within* `AR 39 PA 3 ALN 1`, `AR 39 PA 2` · *dates* -2008-11-12 -2009-03-23 -2010-12-07 +2011-07-01 · *amended by* `32011R0513`
 
-The deadline in paragraph 3 for the Commission's report on third-country regulatory and supervisory developments was changed from 7 December 2010 to 1 July 2011. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_39)
+Paragraph 2, which set a 7 December 2010 deadline for a Commission assessment of Title III covering competent authority cooperation, CESR's legal status, and supervisory practices, along with its reference to the 12 November 2008 proposal and the 23 March 2009 committee report, has been removed entirely. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_39)
 
-Paragraph 3 also now refers to effects on the stability of financial markets in the Union rather than in the Community. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_39)
+Paragraph 3 keeps its subject matter concerning third-country regulatory and supervisory developments and the transitional provisions in Article 40, but its deadline changes from 7 December 2010 to 1 July 2011, and the reference to the stability of financial markets switches from the Community to the Union. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_39)
 
 *before* (`02009R1060-20091207`)
 
@@ -3074,13 +3112,9 @@ Paragraph 3 also now refers to effects on the stability of financial markets in 
 > 1.
 > By 7 December 2012, the Commission shall make an assessment of the application of this Regulation, including an assessment of the reliance on credit ratings in the Community, the impact on the level of concentration in the credit rating market, the cost and benefit of impacts of the Regulation and of the appropriateness of the remuneration of the credit rating agency by the rated entity (issuer-pays model), and submit a report thereon to the European Parliament and the Council.
 >
-> 2.
-> By 7 December 2010, the Commission shall, in the light of discussions with the competent authorities, assess the application of Title III of this Regulation, in particular of the cooperation of the competent authorities, the legal status of CESR and supervisory practices. The Commission shall present a report on those matters to the European Parliament and to the Council, accompanied, where appropriate, by proposals for a review of that Title.
-> That report shall include a reference to the Commission proposal of 12 November 2008 for a regulation on credit rating agencies and to the report of the Committee on Economic and Monetary Affairs of the European Parliament of 23 March 2009 relating to that proposal.
->
 >
 > 3.
-> By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and o […truncated by emendrix: 108 characters omitted…]
+> By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and of the transitional provisions referred to in Article 40 on the stability of financial markets in the Union.
 
 **INSERTED · Art. 39a — Report by ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -3192,7 +3226,7 @@ In Section E, point II.2 now adds a new item (c) requiring an annual list of cre
 > At least one third, but no less than two, of the members of the administrative or supervisory board of a credit rating agency shall be independent members who are not involved in credit rating activities.
 > The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dism […truncated by emendrix: 26015 characters omitted…]
 
-**INSERTED · Annex III — ANNEX III** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex III — List of infringements referred to in Article 24(1) and Article 36a(1)** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32011R0513`
 
@@ -3225,7 +3259,7 @@ Each numbered item in the list describes a specific way a credit rating agency i
 >
 > 6. The credit rating agency infringes Article 6(2), in conjunction with the third paragraph of point 2 of […truncated by emendrix: 21190 characters omitted…]
 
-**INSERTED · Annex IV — ANNEX IV** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex IV — List of the coefficients linked to aggravating and mitigating factors for the application of Article 36a(3)** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32011R0513`
 
