@@ -26948,7 +26948,7 @@ The new article also states that if an institution modifies the terms of such a 
 ### `02013R0575-20180101` → `02013R0575-20190101`
 
 - **Act** `eu:32013R0575` · **In force** 2019-01-01 · **Detected** 2026-08-13
-- **Touched** 55 provisions — 54 substantive · 0 date-only · 1 with no text · **43 disputed**
+- **Touched** 55 provisions — 54 substantive · 0 date-only · 1 with no text · **2 disputed**
 - **Diff** 6 inserted · 42 modified · 7 deleted · 0 renumbered · 0 deferred · 480 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20180101` · `v2` = `02013R0575-20190101`
@@ -27255,9 +27255,7 @@ Instead, the point now describes eligible securitisation positions as those that
 
 **MODIFIED · Art. 242 — Definitions** · applies from: unchanged
 
-*within* `AR 242 ALN 1`, `AR 242 ALN 1 PO 1`, `AR 242 ALN 1 PO 2`, `AR 242 ALN 1 PO 3`, `AR 242 ALN 1 PO 4`, `AR 242 ALN 1 PO 5`, `AR 242 ALN 1 PO 6`, `AR 242 ALN 1 PO 7`, `AR 242 ALN 1 PO 8`, `AR 242 ALN 1 PO 9`, `AR 242 ALN 1 PO 10`, `AR 242 ALN 1 PO 11`, `AR 242 ALN 1 PO 12`, `AR 242 ALN 1 PO 13`, `AR 242 ALN 1 PO 14`, `AR 242 ALN 1 PO 15`, `AR 242 ALN 1 PO 16`, `AR 242 ALN 1 PO 17`, `AR 242 ALN 1 PO 18`, `AR 242 ALN 1 PO 19`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 242 ALN 1`, `AR 242 ALN 1 PO 1`, `AR 242 ALN 1 PO 2`, `AR 242 ALN 1 PO 3`, `AR 242 ALN 1 PO 4`, `AR 242 ALN 1 PO 5`, `AR 242 ALN 1 PO 6`, `AR 242 ALN 1 PO 7`, `AR 242 ALN 1 PO 8`, `AR 242 ALN 1 PO 9`, `AR 242 ALN 1 PO 10`, `AR 242 ALN 1 PO 11`, `AR 242 ALN 1 PO 12`, `AR 242 ALN 1 PO 13`, `AR 242 ALN 1 PO 14`, `AR 242 ALN 1 PO 15`, `AR 242 ALN 1 PO 16`, `AR 242 ALN 1 PO 17`, `AR 242 ALN 1 PO 18`, `AR 242 ALN 1 PO 19` · *amended by* `32017R2401`
 
 The definitions list has been substantially rewritten: the earlier version's standalone definitions of excess spread, KIRB, ratings based method, supervisory formula method, revolving securitisation and second-loss reference in the first-loss tranche definition are removed, while several remaining terms such as liquidity facility, asset-backed commercial paper programme, traditional securitisation, synthetic securitisation, revolving exposure, early amortisation provision and first loss tranche are redefined by cross-reference to specific points of Article 2 of Regulation (EU) 2017/2402. [Art. 242, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_242) [Art. 242, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_242)
 
@@ -27293,9 +27291,7 @@ The clean-up call option definition is reworded to describe distinct repurchase 
 
 **MODIFIED · Art. 243 — Criteria for STS securitisations qualifying for differentiated capital treatment** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 243`, `AR 243 PA 1 ALN 1`, `AR 243 PA 1 ALN 1 PTA (a)`, `AR 243 PA 1 ALN 1 PTA (b)`, `AR 243 PA 1 ALN 2`, `AR 243 PA 1 ALN 3`, `AR 243 PA 1 ALN 4`, `AR 243 PA 2 ALN 1`, `AR 243 PA 2 ALN 1 PTA (a)`, `AR 243 PA 2 ALN 1 PTA (b)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (i)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (ii)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (iii)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (iv)`, `AR 243 PA 2 ALN 1 PTA (c)`, `AR 243 PA 2 ALN 1 PTA (d)`, `AR 243 PA 2 ALN 2`, `AR 243 PA 3`, `AR 243 PA 4`, `AR 243 PA 5`, `AR 243 PA 6` · *dates* -2017-12-31
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 243`, `AR 243 PA 1 ALN 1`, `AR 243 PA 1 ALN 1 PTA (a)`, `AR 243 PA 1 ALN 1 PTA (b)`, `AR 243 PA 1 ALN 2`, `AR 243 PA 1 ALN 3`, `AR 243 PA 1 ALN 4`, `AR 243 PA 2 ALN 1`, `AR 243 PA 2 ALN 1 PTA (a)`, `AR 243 PA 2 ALN 1 PTA (b)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (i)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (ii)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (iii)`, `AR 243 PA 2 ALN 1 PTA (b) PTI (iv)`, `AR 243 PA 2 ALN 1 PTA (c)`, `AR 243 PA 2 ALN 1 PTA (d)`, `AR 243 PA 2 ALN 2`, `AR 243 PA 3`, `AR 243 PA 4`, `AR 243 PA 5`, `AR 243 PA 6` · *dates* -2017-12-31 · *amended by* `32017R2401`
 
 The article's heading and substance changed entirely: the earlier version set out rules for traditional securitisation, covering significant risk transfer, mezzanine positions, competent authority permissions, documentation conditions and clean-up call options, while the later version instead sets out criteria for ABCP and non-ABCP STS securitisation positions to qualify for the treatment in Articles 260, 262 and 264. [Art. 243, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_243) [Art. 243, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_243)
 
@@ -27323,9 +27319,7 @@ The earlier text's provisions on originator conditions, EBA guideline reporting 
 
 **MODIFIED · Art. 244 — Traditional securitisation** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 244`, `AR 244 PA 1 ALN 1`, `AR 244 PA 1 ALN 1 PTA (a)`, `AR 244 PA 1 ALN 1 PTA (b)`, `AR 244 PA 2 ALN 1`, `AR 244 PA 2 ALN 1 PTA (a)`, `AR 244 PA 2 ALN 1 PTA (b)`, `AR 244 PA 2 ALN 1 PTA (b) PTI (i)`, `AR 244 PA 2 ALN 1 PTA (b) PTI (ii)`, `AR 244 PA 2 ALN 2`, `AR 244 PA 3 ALN 1`, `AR 244 PA 3 ALN 1 PTA (a)`, `AR 244 PA 3 ALN 1 PTA (b)`, `AR 244 PA 4 ALN 1`, `AR 244 PA 4 ALN 1 PTA (a)`, `AR 244 PA 4 ALN 1 PTA (b)`, `AR 244 PA 4 ALN 1 PTA (c)`, `AR 244 PA 4 ALN 1 PTA (d)`, `AR 244 PA 4 ALN 1 PTA (e)`, `AR 244 PA 4 ALN 1 PTA (f)`, `AR 244 PA 4 ALN 1 PTA (g)`, `AR 244 PA 4 ALN 1 PTA (h)`, `AR 244 PA 4 ALN 2`, `AR 244 PA 5 ALN 1`, `AR 244 PA 5 ALN 1 PTA (a)`, `AR 244 PA 5 ALN 1 PTA (b)`, `AR 244 PA 5 ALN 1 PTA (c)`, `AR 244 PA 5 ALN 1 PTA (d)`, `AR 244 PA 5 ALN 1 PTA (e)`, `AR 244 PA 5 ALN 1 PTA (f)`, `AR 244 PA 6 ALN 1`, `AR 244 PA 6 ALN 1 PTA (a)`, `AR 244 PA 6 ALN 1 PTA (b)`, `AR 244 PA 6 ALN 1 PTA (c)`, `AR 244 PA 6 ALN 2` · *dates* -2017-12-31 +2021-01-02
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 244`, `AR 244 PA 1 ALN 1`, `AR 244 PA 1 ALN 1 PTA (a)`, `AR 244 PA 1 ALN 1 PTA (b)`, `AR 244 PA 2 ALN 1`, `AR 244 PA 2 ALN 1 PTA (a)`, `AR 244 PA 2 ALN 1 PTA (b)`, `AR 244 PA 2 ALN 1 PTA (b) PTI (i)`, `AR 244 PA 2 ALN 1 PTA (b) PTI (ii)`, `AR 244 PA 2 ALN 2`, `AR 244 PA 3 ALN 1`, `AR 244 PA 3 ALN 1 PTA (a)`, `AR 244 PA 3 ALN 1 PTA (b)`, `AR 244 PA 4 ALN 1`, `AR 244 PA 4 ALN 1 PTA (a)`, `AR 244 PA 4 ALN 1 PTA (b)`, `AR 244 PA 4 ALN 1 PTA (c)`, `AR 244 PA 4 ALN 1 PTA (d)`, `AR 244 PA 4 ALN 1 PTA (e)`, `AR 244 PA 4 ALN 1 PTA (f)`, `AR 244 PA 4 ALN 1 PTA (g)`, `AR 244 PA 4 ALN 1 PTA (h)`, `AR 244 PA 4 ALN 2`, `AR 244 PA 5 ALN 1`, `AR 244 PA 5 ALN 1 PTA (a)`, `AR 244 PA 5 ALN 1 PTA (b)`, `AR 244 PA 5 ALN 1 PTA (c)`, `AR 244 PA 5 ALN 1 PTA (d)`, `AR 244 PA 5 ALN 1 PTA (e)`, `AR 244 PA 5 ALN 1 PTA (f)`, `AR 244 PA 6 ALN 1`, `AR 244 PA 6 ALN 1 PTA (a)`, `AR 244 PA 6 ALN 1 PTA (b)`, `AR 244 PA 6 ALN 1 PTA (c)`, `AR 244 PA 6 ALN 2` · *dates* -2017-12-31 +2021-01-02 · *amended by* `32017R2401`
 
 The article's heading and subject matter change from synthetic securitisation to traditional securitisation, with the operative rule now expressed as excluding underlying exposures from risk-weighted exposure calculations rather than calculating them under Article 249. [Art. 244, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_244) [Art. 244, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_244)
 
@@ -27360,9 +27354,7 @@ The closing paragraphs replace the EBA guideline-issuance and Member State revie
 
 **MODIFIED · Art. 245 — Synthetic securitisation** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 245`, `AR 245 PA 1 ALN 1`, `AR 245 PA 1 ALN 1 PTA (a)`, `AR 245 PA 1 ALN 1 PTA (b)`, `AR 245 PA 2 ALN 1`, `AR 245 PA 2 ALN 1 PTA (a)`, `AR 245 PA 2 ALN 1 PTA (b)`, `AR 245 PA 2 ALN 2`, `AR 245 PA 3 ALN 1`, `AR 245 PA 3 ALN 1 PTA (a)`, `AR 245 PA 3 ALN 1 PTA (b)`, `AR 245 PA 4 ALN 1`, `AR 245 PA 4 ALN 1 PTA (a)`, `AR 245 PA 4 ALN 1 PTA (b)`, `AR 245 PA 4 ALN 1 PTA (c)`, `AR 245 PA 4 ALN 1 PTA (d)`, `AR 245 PA 4 ALN 1 PTA (e)`, `AR 245 PA 4 ALN 1 PTA (f)`, `AR 245 PA 4 ALN 1 PTA (g)`, `AR 245 PA 5 ALN 1`, `AR 245 PA 6 ALN 1`, `AR 245 PA 6 ALN 1 PTA (a)`, `AR 245 PA 6 ALN 1 PTA (b)`, `AR 245 PA 6 ALN 1 PTA (c)`, `AR 245 PA 6 ALN 2` · *dates* +2021-01-02
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 245`, `AR 245 PA 1 ALN 1`, `AR 245 PA 1 ALN 1 PTA (a)`, `AR 245 PA 1 ALN 1 PTA (b)`, `AR 245 PA 2 ALN 1`, `AR 245 PA 2 ALN 1 PTA (a)`, `AR 245 PA 2 ALN 1 PTA (b)`, `AR 245 PA 2 ALN 2`, `AR 245 PA 3 ALN 1`, `AR 245 PA 3 ALN 1 PTA (a)`, `AR 245 PA 3 ALN 1 PTA (b)`, `AR 245 PA 4 ALN 1`, `AR 245 PA 4 ALN 1 PTA (a)`, `AR 245 PA 4 ALN 1 PTA (b)`, `AR 245 PA 4 ALN 1 PTA (c)`, `AR 245 PA 4 ALN 1 PTA (d)`, `AR 245 PA 4 ALN 1 PTA (e)`, `AR 245 PA 4 ALN 1 PTA (f)`, `AR 245 PA 4 ALN 1 PTA (g)`, `AR 245 PA 5 ALN 1`, `AR 245 PA 6 ALN 1`, `AR 245 PA 6 ALN 1 PTA (a)`, `AR 245 PA 6 ALN 1 PTA (b)`, `AR 245 PA 6 ALN 1 PTA (c)`, `AR 245 PA 6 ALN 2` · *dates* +2021-01-02 · *amended by* `32017R2401`
 
 The heading changes from a general calculation-of-risk-weighted-exposure-amounts title to one specifically labelled Synthetic securitisation, and the article's content is replaced entirely: the earlier version covered both traditional and synthetic securitisation calculation rules along with tranche treatment and total risk weight determination, while the later version instead sets out detailed conditions for when an originator institution of a synthetic securitisation may calculate risk-weighted exposure amounts, including significant credit risk transfer tests, competent authority derogation procedures, documentation and legal opinion requirements, and EBA reporting and monitoring obligations. [Art. 245, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_245) [Art. 245, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_245)
 
@@ -27395,9 +27387,7 @@ The later version adds a specific reporting deadline requiring the EBA to report
 
 **MODIFIED · Art. 246 — Operational requirements for early amortisation provisions** · applies from: unchanged
 
-*within* `AR 246`, `AR 246 ALN 1`, `AR 246 PA 1`, `AR 246 PA 2`, `AR 246 PA 3`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 246`, `AR 246 ALN 1`, `AR 246 PA 1`, `AR 246 PA 2`, `AR 246 PA 3` · *amended by* `32017R2401`
 
 The heading and full text of Article 246 have been replaced: the earlier version set out rules for calculating exposure values of securitisation positions and treatment of overlapping positions and ABCP liquidity facilities, while the later version instead sets out operational requirements for early amortisation provisions in revolving-exposure securitisations. [Art. 246, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_246) [Art. 246, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_246)
 
@@ -27425,9 +27415,7 @@ The later text states that significant credit risk is only considered transferre
 
 **MODIFIED · Art. 247 — Calculation of risk-weighted exposure amounts** · applies from: unchanged
 
-*within* `AR 247`, `AR 247 PA 1 ALN 1`, `AR 247 PA 1 ALN 1 PTA (a)`, `AR 247 PA 1 ALN 1 PTA (b)`, `AR 247 PA 1 ALN 2`, `AR 247 PA 2 ALN 1`, `AR 247 PA 2 ALN 2`, `AR 247 PA 3 ALN 1`, `AR 247 PA 4 ALN 1`, `AR 247 PA 5`, `AR 247 PA 6`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 247`, `AR 247 PA 1 ALN 1`, `AR 247 PA 1 ALN 1 PTA (a)`, `AR 247 PA 1 ALN 1 PTA (b)`, `AR 247 PA 1 ALN 2`, `AR 247 PA 2 ALN 1`, `AR 247 PA 2 ALN 2`, `AR 247 PA 3 ALN 1`, `AR 247 PA 4 ALN 1`, `AR 247 PA 5`, `AR 247 PA 6` · *amended by* `32017R2401`
 
 The heading and body of Article 247 were entirely replaced: the earlier version addressed recognition of funded and unfunded credit protection for securitisation positions, while the later version instead sets out rules for calculating risk-weighted exposure amounts, covering significant risk transfer, treatment of tranches, inclusion of the amount in the institution's total risk-weighted exposure amounts, and the formula for the risk-weighted exposure amount using the exposure value and total risk weight. [Art. 247, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_247) [Art. 247, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_247)
 
@@ -27455,9 +27443,7 @@ The provisions on eligible funded and unfunded credit protection, eligible prote
 
 **MODIFIED · Art. 248 — Exposure value** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 248`, `AR 248 PA 1 ALN 1`, `AR 248 PA 1 ALN 1 PTA (a)`, `AR 248 PA 1 ALN 1 PTA (b)`, `AR 248 PA 1 ALN 1 PTA (c)`, `AR 248 PA 1 ALN 1 PTA (d)`, `AR 248 PA 1 ALN 1 PTA (e)`, `AR 248 PA 1 ALN 2`, `AR 248 PA 1 ALN 3`, `AR 248 PA 1 ALN 4`, `AR 248 PA 2 ALN 1`, `AR 248 PA 2 ALN 2`, `AR 248 PA 2 ALN 3`, `AR 248 PA 2 ALN 4`, `AR 248 PA 3 ALN 1` · *dates* +2019-01-18
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 248`, `AR 248 PA 1 ALN 1`, `AR 248 PA 1 ALN 1 PTA (a)`, `AR 248 PA 1 ALN 1 PTA (b)`, `AR 248 PA 1 ALN 1 PTA (c)`, `AR 248 PA 1 ALN 1 PTA (d)`, `AR 248 PA 1 ALN 1 PTA (e)`, `AR 248 PA 1 ALN 2`, `AR 248 PA 1 ALN 3`, `AR 248 PA 1 ALN 4`, `AR 248 PA 2 ALN 1`, `AR 248 PA 2 ALN 2`, `AR 248 PA 2 ALN 3`, `AR 248 PA 2 ALN 4`, `AR 248 PA 3 ALN 1` · *dates* +2019-01-18 · *amended by* `32017R2401`
 
 The article's heading and entire substantive content changed: the earlier version, titled Implicit support, set out rules restricting a sponsor or originator institution from providing undisclosed support to a securitisation and the consequences of failing to comply, while the later version, titled Exposure value, instead sets out rules for calculating the exposure value of on-balance sheet and off-balance sheet securitisation positions, treatment of overlapping positions, and treatment of liquidity facilities in ABCP programmes. [Art. 248, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_248) [Art. 248, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_248)
 
@@ -27489,9 +27475,7 @@ The after text also states that the EBA shall submit draft regulatory technical 
 
 **MODIFIED · Art. 249 — Recognition of credit risk mitigation for securitisation positions** · applies from: unchanged
 
-*within* `AR 249`, `AR 249 PA 1`, `AR 249 PA 2`, `AR 249 PA 3`, `AR 249 PA 4`, `AR 249 PA 5`, `AR 249 PA 6`, `AR 249 PA 7`, `AR 249 PA 8`, `AR 249 PA 9`, `AR 249 PA 10`, `AR 249 ALN 1`, `AR 249 ALN 2`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 249`, `AR 249 PA 1`, `AR 249 PA 2`, `AR 249 PA 3`, `AR 249 PA 4`, `AR 249 PA 5`, `AR 249 PA 6`, `AR 249 PA 7`, `AR 249 PA 8`, `AR 249 PA 9`, `AR 249 PA 10`, `AR 249 ALN 1`, `AR 249 ALN 2` · *amended by* `32017R2401`
 
 The provision's heading changed from a general treatment title to one specifically addressing recognition of credit risk mitigation for securitisation positions. [Art. 249, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_249) [Art. 249, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_249)
 
@@ -27518,9 +27502,7 @@ The later text introduces new substantive content on eligible collateral, credit
 
 **MODIFIED · Art. 250 — Implicit support** · applies from: unchanged
 
-*within* `AR 250`, `AR 250 PA 1`, `AR 250 PA 2`, `AR 250 PA 3`, `AR 250 PA 4`, `AR 250 PA 5`, `AR 250 ALN 1`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 250`, `AR 250 PA 1`, `AR 250 PA 2`, `AR 250 PA 3`, `AR 250 PA 4`, `AR 250 PA 5`, `AR 250 ALN 1` · *amended by* `32017R2401`
 
 The heading and text of Article 250 changed from setting out a maturity mismatch treatment for synthetic securitisations, with a formula and defined variables, to a wholly different set of rules on implicit support, prohibiting an originator or sponsor institution from providing support beyond contractual obligations to a securitisation, and setting out what counts as arm's length treatment, notification duties, EBA guidelines, and consequences of non-compliance. [Art. 250, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_250) [Art. 250, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_250)
 
@@ -27563,9 +27545,7 @@ The earlier version contained a single unnumbered block of text with points (a) 
 
 **MODIFIED · Art. 251 — Originator institutions’ calculation of risk-weighted exposure amounts securitised in a synthetic securitisation** · applies from: unchanged
 
-*within* `AR 251`, `AR 251 PA 1`, `AR 251 PA 2`, `AR 251 ALN 1`, `AR 251 ALN 2`, `AR 251 ALN 3`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 251`, `AR 251 PA 1`, `AR 251 PA 2`, `AR 251 ALN 1`, `AR 251 ALN 2`, `AR 251 ALN 3` · *amended by* `32017R2401`
 
 The provision's heading changed from a general rule on risk-weights for rated and unrated securitisation and re-securitisation positions to a rule specifically addressing originator institutions' calculation of risk-weighted exposure amounts for exposures securitised in a synthetic securitisation. [Art. 251, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_251) [Art. 251, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_251)
 
@@ -27594,9 +27574,7 @@ The later text also adds a statement that risk weights applied to positions bene
 
 **MODIFIED · Art. 252 — Treatment of maturity mismatches in synthetic securitisations** · applies from: unchanged
 
-*within* `AR 252`, `AR 252 ALN 1`, `AR 252 ALN 1 PTA (a)`, `AR 252 ALN 1 PTA (b)`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 252`, `AR 252 ALN 1`, `AR 252 ALN 1 PTA (a)`, `AR 252 ALN 1 PTA (b)` · *amended by* `32017R2401`
 
 Article 252 has been completely rewritten: the earlier version addressed originator and sponsor institutions and let risk-weighted exposure amounts be capped at the amounts that would apply to the securitised exposures if not securitised, subject to a presumed 150% risk weight for defaulted items and items associated with particularly high risk under Article 128. [Art. 252, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_252)
 
@@ -27634,9 +27612,7 @@ The later version instead carries the heading Treatment of maturity mismatches i
 
 **MODIFIED · Art. 253 — Reduction in risk-weighted exposure amounts** · applies from: unchanged
 
-*within* `AR 253`, `AR 253 PA 1 ALN 1`, `AR 253 PA 2 ALN 1`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 253`, `AR 253 PA 1 ALN 1`, `AR 253 PA 2 ALN 1` · *amended by* `32017R2401`
 
 The provision's heading changed from covering the treatment of unrated positions to covering reductions in risk-weighted exposure amounts. [Art. 253, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_253) [Art. 253, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_253)
 
@@ -27660,9 +27636,7 @@ The later text also adds that where this deduction alternative is used, the amou
 
 **MODIFIED · Art. 254 — Hierarchy of methods** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 254`, `AR 254 PA 1`, `AR 254 PA 2`, `AR 254 PA 3`, `AR 254 PA 4`, `AR 254 PA 5`, `AR 254 PA 6`, `AR 254 PA 7`, `AR 254 PA 8`, `AR 254 ALN 1` · *dates* +2018-11-17
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 254`, `AR 254 PA 1`, `AR 254 PA 2`, `AR 254 PA 3`, `AR 254 PA 4`, `AR 254 PA 5`, `AR 254 PA 6`, `AR 254 PA 7`, `AR 254 PA 8`, `AR 254 ALN 1` · *dates* +2018-11-17 · *amended by* `32017R2401`
 
 The heading changes from a title about the treatment of securitisation positions in a second loss tranche or better in an ABCP programme to a title about the hierarchy of methods, and the entire body of the article is replaced. [Art. 254, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_254) [Art. 254, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_254)
 
@@ -27695,9 +27669,7 @@ The later text specifies that an institution notifying its decision under paragr
 
 **MODIFIED · Art. 255 — Determination of K IRB and K SA** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 255`, `AR 255 PA 1 ALN 1`, `AR 255 PA 1 ALN 1 PTA (a)`, `AR 255 PA 1 ALN 1 PTA (b)`, `AR 255 PA 1 ALN 1 PTA (c)`, `AR 255 PA 1 ALN 1 PTA (d)`, `AR 255 PA 1 ALN 1 PTA (e)`, `AR 255 PA 1 ALN 1 PTA (f)`, `AR 255 PA 1 ALN 2`, `AR 255 PA 2 ALN 1`, `AR 255 PA 3`, `AR 255 PA 4`, `AR 255 PA 5`, `AR 255 PA 6`, `AR 255 PA 7`, `AR 255 PA 8`, `AR 255 PA 9` · *dates* +2019-01-18
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 255`, `AR 255 PA 1 ALN 1`, `AR 255 PA 1 ALN 1 PTA (a)`, `AR 255 PA 1 ALN 1 PTA (b)`, `AR 255 PA 1 ALN 1 PTA (c)`, `AR 255 PA 1 ALN 1 PTA (d)`, `AR 255 PA 1 ALN 1 PTA (e)`, `AR 255 PA 1 ALN 1 PTA (f)`, `AR 255 PA 1 ALN 2`, `AR 255 PA 2 ALN 1`, `AR 255 PA 3`, `AR 255 PA 4`, `AR 255 PA 5`, `AR 255 PA 6`, `AR 255 PA 7`, `AR 255 PA 8`, `AR 255 PA 9` · *dates* +2019-01-18 · *amended by* `32017R2401`
 
 The provision was entirely replaced: the earlier version covered the treatment of unrated liquidity facilities in a securitisation, including conditions for applying conversion factors, while the later version instead concerns the determination of KIRB and KSA, setting out how institutions calculate these values under the SEC-IRBA and SEC-SA approaches. [Art. 255, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_255) [Art. 255, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_255)
 
@@ -27731,9 +27703,7 @@ The later text also states that the EBA shall submit its draft regulatory techni
 
 **MODIFIED · Art. 256 — Determination of attachment point (A) and detachment point (D)** · applies from: unchanged
 
-*within* `AR 256`, `AR 256 PA 1 ALN 1`, `AR 256 PA 1 ALN 2`, `AR 256 PA 2 ALN 1`, `AR 256 PA 2 ALN 2`, `AR 256 PA 2 ALN 3`, `AR 256 PA 2 ALN 4`, `AR 256 PA 3 ALN 1`, `AR 256 PA 3 ALN 1 PTA (a)`, `AR 256 PA 3 ALN 1 PTA (b)`, `AR 256 PA 4 ALN 1`, `AR 256 PA 4 ALN 1 PTA (a)`, `AR 256 PA 4 ALN 1 PTA (b)`, `AR 256 PA 4 ALN 2`, `AR 256 PA 5 ALN 1`, `AR 256 PA 5 ALN 2`, `AR 256 PA 6`, `AR 256 PA 7`, `AR 256 PA 8`, `AR 256 PA 9`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 256`, `AR 256 PA 1 ALN 1`, `AR 256 PA 1 ALN 2`, `AR 256 PA 2 ALN 1`, `AR 256 PA 2 ALN 2`, `AR 256 PA 2 ALN 3`, `AR 256 PA 2 ALN 4`, `AR 256 PA 3 ALN 1`, `AR 256 PA 3 ALN 1 PTA (a)`, `AR 256 PA 3 ALN 1 PTA (b)`, `AR 256 PA 4 ALN 1`, `AR 256 PA 4 ALN 1 PTA (a)`, `AR 256 PA 4 ALN 1 PTA (b)`, `AR 256 PA 4 ALN 2`, `AR 256 PA 5 ALN 1`, `AR 256 PA 5 ALN 2`, `AR 256 PA 6`, `AR 256 PA 7`, `AR 256 PA 8`, `AR 256 PA 9` · *amended by* `32017R2401`
 
 The article's heading and entire substantive content were replaced: the earlier version addressed additional own funds requirements for securitisations of revolving exposures with early amortisation provisions, while the later version instead sets out how institutions determine the attachment point (A) and detachment point (D) for securitisation positions. [Art. 256, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_256) [Art. 256, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_256)
 
@@ -27760,9 +27730,7 @@ The prior rules on originator's and investors' interests, exemptions, maximum ri
 
 **MODIFIED · Art. 257 — Determination of tranche maturity (M T )** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 257`, `AR 257 PA 1`, `AR 257 PA 2`, `AR 257 PA 3`, `AR 257 PA 4`, `AR 257 ALN 1` · *dates* +2019-12-31
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 257`, `AR 257 PA 1`, `AR 257 PA 2`, `AR 257 PA 3`, `AR 257 PA 4`, `AR 257 ALN 1` · *dates* +2019-12-31 · *amended by* `32017R2401`
 
 The article's heading and entire content changed from a short provision on credit risk mitigation for securitisation positions under the Standardised Approach into a detailed set of rules for determining tranche maturity (MT), including two alternative measurement methods, a floor and cap on the maturity value, treatment of exposures where losses may arise from underlying exposures, and a mandate for the EBA to monitor practices and issue guidelines. [Art. 257, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_257) [Art. 257, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_257)
 
@@ -27791,9 +27759,7 @@ The after text specifies that the EBA shall issue guidelines by 31 December 2019
 
 **MODIFIED · Art. 258 — Conditions for the use of the Internal Ratings Based Approach (SEC-IRBA)** · applies from: unchanged
 
-*within* `AR 258`, `AR 258 PA 1`, `AR 258 PA 2`, `AR 258 ALN 1`, `AR 258 ALN 2`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 258`, `AR 258 PA 1`, `AR 258 PA 2`, `AR 258 ALN 1`, `AR 258 ALN 2` · *amended by* `32017R2401`
 
 The article's heading and entire substance changed from a provision on reducing risk-weighted exposure amounts through deduction from Common Equity Tier 1 capital to a provision setting out conditions for using the SEC-IRBA to calculate risk-weighted exposure amounts for securitisation positions. [Art. 258, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_258) [Art. 258, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_258)
 
@@ -27822,9 +27788,7 @@ The prior text described an alternative deduction mechanism referencing Articles
 
 **MODIFIED · Art. 259 — Calculation of risk-weighted exposure amounts under the SEC-IRBA** · applies from: unchanged
 
-*within* `AR 259`, `AR 259 PA 1 ALN 1`, `AR 259 PA 1 ALN 1 PTA (a)`, `AR 259 PA 1 ALN 1 PTA (b)`, `AR 259 PA 1 ALN 1 PTA (c)`, `AR 259 PA 1 ALN 1 PTA (d)`, `AR 259 PA 1 ALN 1 PTA (e)`, `AR 259 PA 2 ALN 1`, `AR 259 PA 2 ALN 1 PTA (a)`, `AR 259 PA 2 ALN 1 PTA (b)`, `AR 259 PA 2 ALN 1 PTA (c)`, `AR 259 PA 3 ALN 1`, `AR 259 PA 3 ALN 1 PTA (a)`, `AR 259 PA 3 ALN 1 PTA (b)`, `AR 259 PA 3 ALN 1 PTA (c)`, `AR 259 PA 3 ALN 1 PTA (d)`, `AR 259 PA 3 ALN 1 PTA (e)`, `AR 259 PA 3 ALN 1 PTA (f)`, `AR 259 PA 3 ALN 1 PTA (g)`, `AR 259 PA 3 ALN 1 PTA (h)`, `AR 259 PA 3 ALN 1 PTA (i)`, `AR 259 PA 3 ALN 1 PTA (j)`, `AR 259 PA 3 ALN 1 PTA (k)`, `AR 259 PA 3 ALN 1 PTA (l)`, `AR 259 PA 3 ALN 1 PTA (m)`, `AR 259 PA 4 ALN 1`, `AR 259 PA 4 ALN 2`, `AR 259 PA 5 ALN 1`, `AR 259 PA 5 ALN 1 PTA (a)`, `AR 259 PA 5 ALN 1 PTA (b)`, `AR 259 PA 5 ALN 2`, `AR 259 PA 6`, `AR 259 PA 7`, `AR 259 PA 8`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 259`, `AR 259 PA 1 ALN 1`, `AR 259 PA 1 ALN 1 PTA (a)`, `AR 259 PA 1 ALN 1 PTA (b)`, `AR 259 PA 1 ALN 1 PTA (c)`, `AR 259 PA 1 ALN 1 PTA (d)`, `AR 259 PA 1 ALN 1 PTA (e)`, `AR 259 PA 2 ALN 1`, `AR 259 PA 2 ALN 1 PTA (a)`, `AR 259 PA 2 ALN 1 PTA (b)`, `AR 259 PA 2 ALN 1 PTA (c)`, `AR 259 PA 3 ALN 1`, `AR 259 PA 3 ALN 1 PTA (a)`, `AR 259 PA 3 ALN 1 PTA (b)`, `AR 259 PA 3 ALN 1 PTA (c)`, `AR 259 PA 3 ALN 1 PTA (d)`, `AR 259 PA 3 ALN 1 PTA (e)`, `AR 259 PA 3 ALN 1 PTA (f)`, `AR 259 PA 3 ALN 1 PTA (g)`, `AR 259 PA 3 ALN 1 PTA (h)`, `AR 259 PA 3 ALN 1 PTA (i)`, `AR 259 PA 3 ALN 1 PTA (j)`, `AR 259 PA 3 ALN 1 PTA (k)`, `AR 259 PA 3 ALN 1 PTA (l)`, `AR 259 PA 3 ALN 1 PTA (m)`, `AR 259 PA 4 ALN 1`, `AR 259 PA 4 ALN 2`, `AR 259 PA 5 ALN 1`, `AR 259 PA 5 ALN 1 PTA (a)`, `AR 259 PA 5 ALN 1 PTA (b)`, `AR 259 PA 5 ALN 2`, `AR 259 PA 6`, `AR 259 PA 7`, `AR 259 PA 8` · *amended by* `32017R2401`
 
 The provision's heading changed from "Hierarchy of methods" to "Calculation of risk-weighted exposure amounts under the SEC-IRBA", and the entire body of text was replaced. [Art. 259, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_259) [Art. 259, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_259)
 
@@ -27880,9 +27844,7 @@ The earlier version set out a hierarchy of methods (Ratings Based Method, Superv
 
 **MODIFIED · Art. 260 — Treatment of STS securitisations under the SEC-IRBA** · applies from: unchanged
 
-*within* `AR 260`, `AR 260 ALN 1`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 260`, `AR 260 ALN 1` · *amended by* `32017R2401`
 
 The heading changes from 'Maximum risk-weighted exposure amounts' to 'Treatment of STS securitisations under the SEC-IRBA', and the entire operative text is replaced. [Art. 260, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_260) [Art. 260, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_260)
 
@@ -27903,9 +27865,7 @@ The earlier text described a cap allowing certain institutions to limit risk-wei
 
 **MODIFIED · Art. 261 — Calculation of risk-weighted exposure amounts under the Standardised Approach (SEC-SA)** · applies from: unchanged
 
-*within* `AR 261`, `AR 261 PA 1 ALN 1`, `AR 261 PA 1 ALN 2`, `AR 261 PA 1 ALN 3`, `AR 261 PA 1 ALN 4`, `AR 261 PA 1 ALN 5`, `AR 261 PA 1 ALN 6`, `AR 261 PA 1 ALN 7`, `AR 261 PA 2 ALN 1`, `AR 261 PA 2 ALN 1 PTA (a)`, `AR 261 PA 2 ALN 1 PTA (b)`, `AR 261 PA 2 ALN 2`, `AR 261 PA 2 ALN 3`, `AR 261 PA 2 ALN 4`, `AR 261 PA 3`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 261`, `AR 261 PA 1 ALN 1`, `AR 261 PA 1 ALN 2`, `AR 261 PA 1 ALN 3`, `AR 261 PA 1 ALN 4`, `AR 261 PA 1 ALN 5`, `AR 261 PA 1 ALN 6`, `AR 261 PA 1 ALN 7`, `AR 261 PA 2 ALN 1`, `AR 261 PA 2 ALN 1 PTA (a)`, `AR 261 PA 2 ALN 1 PTA (b)`, `AR 261 PA 2 ALN 2`, `AR 261 PA 2 ALN 3`, `AR 261 PA 2 ALN 4`, `AR 261 PA 3` · *amended by* `32017R2401`
 
 The article's heading and title changed from the Ratings Based Method to the Standardised Approach (SEC-SA), and the calculation method was replaced accordingly, moving from a table of risk weights tied to credit quality steps and multiplied by 1.06 to a formula-based approach using attachment and detachment points, a KA parameter, and a 15% floor. [Art. 261, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_261) [Art. 261, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_261)
 
@@ -27973,9 +27933,7 @@ The before text addressed credit risk mitigation on securitisation positions und
 
 **MODIFIED · Art. 262 — Treatment of STS securitisations under the SEC-SA** · applies from: unchanged
 
-*within* `AR 262`, `AR 262 ALN 1`, `AR 262 PA 1`, `AR 262 PA 2`, `AR 262 PA 3`, `AR 262 PA 4`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 262`, `AR 262 ALN 1`, `AR 262 PA 1`, `AR 262 PA 2`, `AR 262 PA 3`, `AR 262 PA 4` · *amended by* `32017R2401`
 
 The article's heading and content changed from setting out the Supervisory Formula Method, with its detailed formula, parameters, and definitions for calculating risk weights on securitisation positions, to a much shorter provision addressing the treatment of STS securitisations under the SEC-SA. [Art. 262, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_262) [Art. 262, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_262)
 
@@ -28013,9 +27971,7 @@ The prior text's four numbered paragraphs covering the Supervisory Formula Metho
 
 **MODIFIED · Art. 263 — Calculation of risk-weighted exposure amounts under the External Ratings Based Approach (SEC-ERBA)** · applies from: unchanged
 
-*within* `AR 263`, `AR 263 PA 1 ALN 1`, `AR 263 PA 2 ALN 1`, `AR 263 PA 2 ALN 2`, `AR 263 PA 3 ALN 1`, `AR 263 PA 4`, `AR 263 PA 5`, `AR 263 PA 6`, `AR 263 PA 7`, `AR 263 PA 8`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 263`, `AR 263 PA 1 ALN 1`, `AR 263 PA 2 ALN 1`, `AR 263 PA 2 ALN 2`, `AR 263 PA 3 ALN 1`, `AR 263 PA 4`, `AR 263 PA 5`, `AR 263 PA 6`, `AR 263 PA 7`, `AR 263 PA 8` · *amended by* `32017R2401`
 
 The heading and content of Article 263 changed entirely: the earlier version addressed Liquidity Facilities, covering the conversion factor for unrated securitisation positions, temporary use of a fallback calculation method subject to competent authority permission, and the highest-risk-weight approach with a 100% conversion factor. [Art. 263, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_263)
 
@@ -28061,9 +28017,7 @@ None of the liquidity facility provisions, including the conditions referencing 
 
 **MODIFIED · Art. 264 — Treatment of STS securitisations under the SEC-ERBA** · applies from: unchanged
 
-*within* `AR 264`, `AR 264 PA 1 ALN 1`, `AR 264 PA 2 ALN 1`, `AR 264 PA 2 ALN 1 PTA (a)`, `AR 264 PA 2 ALN 1 PTA (b)`, `AR 264 PA 2 ALN 1 PTA (c)`, `AR 264 PA 3 ALN 1`, `AR 264 PA 3 ALN 1 PTA (a)`, `AR 264 PA 3 ALN 1 PTA (b)`, `AR 264 PA 4`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 264`, `AR 264 PA 1 ALN 1`, `AR 264 PA 2 ALN 1`, `AR 264 PA 2 ALN 1 PTA (a)`, `AR 264 PA 2 ALN 1 PTA (b)`, `AR 264 PA 2 ALN 1 PTA (c)`, `AR 264 PA 3 ALN 1`, `AR 264 PA 3 ALN 1 PTA (a)`, `AR 264 PA 3 ALN 1 PTA (b)`, `AR 264 PA 4` · *amended by* `32017R2401`
 
 The article's heading and subject matter changed entirely, moving from provisions on credit risk mitigation for securitisation positions under the IRB Approach to provisions on the treatment of STS securitisations under the SEC-ERBA. [Art. 264, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_264) [Art. 264, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_264)
 
@@ -28116,9 +28070,7 @@ The later text's paragraph numbering and internal cross-references (to Articles 
 
 **MODIFIED · Art. 265 — Scope and operational requirements for the Internal Assessment Approach** · applies from: unchanged
 
-*within* `AR 265`, `AR 265 PA 1 ALN 1`, `AR 265 PA 1 ALN 2`, `AR 265 PA 2 ALN 1`, `AR 265 PA 2 ALN 1 PTA (a)`, `AR 265 PA 2 ALN 1 PTA (b)`, `AR 265 PA 2 ALN 1 PTA (c)`, `AR 265 PA 2 ALN 1 PTA (d)`, `AR 265 PA 2 ALN 1 PTA (e)`, `AR 265 PA 2 ALN 1 PTA (f)`, `AR 265 PA 2 ALN 1 PTA (g)`, `AR 265 PA 2 ALN 1 PTA (h)`, `AR 265 PA 2 ALN 1 PTA (i)`, `AR 265 PA 2 ALN 1 PTA (j)`, `AR 265 PA 2 ALN 1 PTA (k)`, `AR 265 PA 2 ALN 1 PTA (l)`, `AR 265 PA 2 ALN 1 PTA (m)`, `AR 265 PA 2 ALN 1 PTA (n)`, `AR 265 PA 2 ALN 1 PTA (o)`, `AR 265 PA 2 ALN 1 PTA (p)`, `AR 265 PA 2 ALN 1 PTA (q)`, `AR 265 PA 2 ALN 2`, `AR 265 PA 2 ALN 3`, `AR 265 PA 3 ALN 1`, `AR 265 PA 4`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 265`, `AR 265 PA 1 ALN 1`, `AR 265 PA 1 ALN 2`, `AR 265 PA 2 ALN 1`, `AR 265 PA 2 ALN 1 PTA (a)`, `AR 265 PA 2 ALN 1 PTA (b)`, `AR 265 PA 2 ALN 1 PTA (c)`, `AR 265 PA 2 ALN 1 PTA (d)`, `AR 265 PA 2 ALN 1 PTA (e)`, `AR 265 PA 2 ALN 1 PTA (f)`, `AR 265 PA 2 ALN 1 PTA (g)`, `AR 265 PA 2 ALN 1 PTA (h)`, `AR 265 PA 2 ALN 1 PTA (i)`, `AR 265 PA 2 ALN 1 PTA (j)`, `AR 265 PA 2 ALN 1 PTA (k)`, `AR 265 PA 2 ALN 1 PTA (l)`, `AR 265 PA 2 ALN 1 PTA (m)`, `AR 265 PA 2 ALN 1 PTA (n)`, `AR 265 PA 2 ALN 1 PTA (o)`, `AR 265 PA 2 ALN 1 PTA (p)`, `AR 265 PA 2 ALN 1 PTA (q)`, `AR 265 PA 2 ALN 2`, `AR 265 PA 2 ALN 3`, `AR 265 PA 3 ALN 1`, `AR 265 PA 4` · *amended by* `32017R2401`
 
 The heading and entire content of Article 265 changed from provisions on additional own funds requirements for securitisations of revolving exposures with early amortisation to provisions on the scope and operational requirements for the Internal Assessment Approach. [Art. 265, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_265) [Art. 265, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_265)
 
@@ -28149,9 +28101,7 @@ The earlier text set out a methodology for calculating a risk-weighted exposure 
 
 **MODIFIED · Art. 266 — Calculation of risk-weighted exposure amounts under the Internal Assessment Approach** · applies from: unchanged
 
-*within* `AR 266`, `AR 266 PA 1 ALN 1`, `AR 266 PA 2 ALN 1`, `AR 266 PA 3`, `AR 266 PA 4`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 266`, `AR 266 PA 1 ALN 1`, `AR 266 PA 2 ALN 1`, `AR 266 PA 3`, `AR 266 PA 4` · *amended by* `32017R2401`
 
 The heading and text of Article 266 changed entirely, moving from provisions on reducing risk-weighted exposure amounts through specific credit risk adjustments and own-funds deduction options to a new subject matter concerning the Internal Assessment Approach for unrated positions in ABCP programmes or transactions. [Art. 266, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_266) [Art. 266, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_266)
 
@@ -28177,9 +28127,7 @@ The prior four paragraphs covering reductions for securitised and securitisation
 
 **MODIFIED · Art. 267 — Maximum risk weight for senior securitisation positions: look-through approach** · applies from: unchanged
 
-*within* `AR 267`, `AR 267 PA 1`, `AR 267 PA 2`, `AR 267 PA 3`, `AR 267 PA 4`, `AR 267 ALN 1`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 267`, `AR 267 PA 1`, `AR 267 PA 2`, `AR 267 PA 3`, `AR 267 PA 4`, `AR 267 ALN 1` · *amended by* `32017R2401`
 
 The article's heading changes from a rule about using ECAI credit assessments to determine securitisation position risk weights to a heading about a maximum risk weight for senior securitisation positions using a look-through approach. [Art. 267, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_267) [Art. 267, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_267)
 
@@ -28204,9 +28152,7 @@ The prior single-sentence text on ECAI credit assessment endorsement is replaced
 
 **MODIFIED · Art. 268 — Maximum capital requirements** · applies from: unchanged
 
-*within* `AR 268`, `AR 268 PA 1`, `AR 268 PA 2`, `AR 268 PA 3`, `AR 268 PA 4`, `AR 268 ALN 1`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 268`, `AR 268 PA 1`, `AR 268 PA 2`, `AR 268 PA 3`, `AR 268 PA 4`, `AR 268 ALN 1` · *amended by* `32017R2401`
 
 The article's heading changes from concerning requirements for credit assessments by ECAIs to concerning maximum capital requirements, and its entire body is replaced with new provisions. [Art. 268, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_268) [Art. 268, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_268)
 
@@ -28234,9 +28180,7 @@ The prior text set out conditions for using ECAI credit assessments, including p
 
 **MODIFIED · Art. 269 — Re-securitisations** · applies from: unchanged
 
-*within* `AR 269`, `AR 269 PA 1 ALN 1`, `AR 269 PA 1 ALN 1 PTA (a)`, `AR 269 PA 1 ALN 1 PTA (b)`, `AR 269 PA 1 ALN 1 PTA (c)`, `AR 269 PA 2 ALN 1`, `AR 269 PA 2 ALN 1 PTA (a)`, `AR 269 PA 2 ALN 1 PTA (b)`, `AR 269 PA 2 ALN 1 PTA (c)`, `AR 269 PA 2 ALN 1 PTA (d)`, `AR 269 PA 3 ALN 1`, `AR 269 PA 4`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 269`, `AR 269 PA 1 ALN 1`, `AR 269 PA 1 ALN 1 PTA (a)`, `AR 269 PA 1 ALN 1 PTA (b)`, `AR 269 PA 1 ALN 1 PTA (c)`, `AR 269 PA 2 ALN 1`, `AR 269 PA 2 ALN 1 PTA (a)`, `AR 269 PA 2 ALN 1 PTA (b)`, `AR 269 PA 2 ALN 1 PTA (c)`, `AR 269 PA 2 ALN 1 PTA (d)`, `AR 269 PA 3 ALN 1`, `AR 269 PA 4` · *amended by* `32017R2401`
 
 The article's heading and entire subject matter change from rules on the use of credit assessments from nominated ECAIs to rules specifically governing re-securitisation positions. [Art. 269, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_269) [Art. 269, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_269)
 
@@ -28268,9 +28212,7 @@ The earlier text set out principles for consistent use of ECAI credit assessment
 
 **MODIFIED · Art. 270 — Senior positions in SME securitisations** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 270`, `AR 270 ALN 1`, `AR 270 ALN 1 PTA (a)`, `AR 270 ALN 1 PTA (b)`, `AR 270 ALN 1 PTA (c)`, `AR 270 ALN 1 PTA (d)`, `AR 270 ALN 1 PTA (e)`, `AR 270 ALN 2`, `AR 270 ALN 3` · *dates* -2014-07-01
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*within* `AR 270`, `AR 270 ALN 1`, `AR 270 ALN 1 PTA (a)`, `AR 270 ALN 1 PTA (b)`, `AR 270 ALN 1 PTA (c)`, `AR 270 ALN 1 PTA (d)`, `AR 270 ALN 1 PTA (e)`, `AR 270 ALN 2`, `AR 270 ALN 3` · *dates* -2014-07-01 · *amended by* `32017R2401`
 
 The heading changes from Mapping to Senior positions in SME securitisations, and the entire substantive content is replaced. [Art. 270, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_270) [Art. 270, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_270)
 
@@ -28305,7 +28247,7 @@ The later text introduces new conditions covering STS securitisation requirement
 
 **INSERTED · Art. 270a — Additional risk weight** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 This provision, Article 270a on additional risk weight, is new and did not exist in the earlier version of the text. [Art. 270a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_270a)
 
@@ -28321,7 +28263,7 @@ It sets out that competent authorities impose an additional risk weight where an
 
 **INSERTED · Art. 270b — Use of credit assessments by ECAIs** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 This provision is new, adding Article 270b to set out that institutions may only use credit assessments to determine the risk weight of a securitisation position where the credit assessment has been issued or endorsed by an ECAI in accordance with Regulation (EC) No 1060/2009. [Art. 270b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_270b)
 
@@ -28333,7 +28275,7 @@ This provision is new, adding Article 270b to set out that institutions may only
 
 **INSERTED · Art. 270c — Requirements to be met by the credit assessments of ECAIs** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 Article 270c is a newly added provision setting out conditions that institutions must satisfy before using an ECAI credit assessment for calculating risk-weighted exposure amounts under Section 3, covering matters such as payment-type matching, public availability of the ECAI's methodologies and data, inclusion in the ECAI's transition matrix, the absence of unfunded support from the institution itself, and a commitment by the ECAI to publish explanations of how underlying exposure performance affects the credit assessment. [Art. 270c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_270c)
 
@@ -28351,7 +28293,7 @@ There is no prior version of this article to compare against, as it did not exis
 
 **INSERTED · Art. 270d — Use of credit assessments** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 This is a new provision setting out rules on how an institution uses credit assessments from External Credit Assessment Institutions (ECAIs) when calculating risk-weighted exposure amounts for securitisation positions, including the nomination of ECAIs, consistent and non-selective use of their ratings, and treatment of positions with multiple credit assessments. [Art. 270d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_270d)
 
@@ -28371,7 +28313,7 @@ It also addresses how credit assessments interact with eligible credit protectio
 
 **INSERTED · Art. 270e — Securitisation mapping** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 This is a new Article 270e, titled Securitisation mapping, which did not appear in the earlier version of the text. [Art. 270e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_270e)
 
@@ -28504,7 +28446,7 @@ The transitional provision in the earlier paragraph 4, which allowed separate su
 
 **DELETED · Art. 404 — Scope of application** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 Article 404, titled "Scope of application", no longer appears in this version of the regulation, having previously stated that Titles II and III applied to new securitisations issued on or after 1 January 2011 and, from 31 December 2014 onward, to existing securitisations where new underlying exposures were added or substituted after that date. [Art. 404, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_404)
 
@@ -28516,7 +28458,7 @@ Article 404, titled "Scope of application", no longer appears in this version of
 
 **DELETED · Art. 405 — Retained interest of the issuer** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 Article 405, which set out requirements for an originator, sponsor or original lender to retain a material net economic interest of at least 5% in a securitisation, and specified the permitted forms of such retention along with exceptions for certain guaranteed exposures and index-based transactions, no longer appears in the later version of the text. [Art. 405, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_405)
 
@@ -28533,7 +28475,7 @@ Article 405, which set out requirements for an originator, sponsor or original l
 
 **DELETED · Art. 406 — Due diligence** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 Article 406, which set out due diligence obligations including requirements to demonstrate understanding of securitisation positions, perform stress tests, and monitor underlying exposure performance on an ongoing basis, no longer appears in the later version of the text. [Art. 406, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_406)
 
@@ -28551,7 +28493,7 @@ Article 406, which set out due diligence obligations including requirements to d
 
 **DELETED · Art. 407 — Additional risk weight** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 The provision that imposed a proportionate additional risk weight on institutions failing to meet certain due diligence requirements, and that allowed competent authorities to reduce that weight where a securitisation exemption applied, no longer appears in the text. [Art. 407, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_407)
 
@@ -28564,7 +28506,7 @@ The provision that imposed a proportionate additional risk weight on institution
 
 **DELETED · Art. 408 — Criteria for credit granting** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 The provision setting out criteria for credit granting, which required sponsor and originator institutions to apply the same sound credit-granting criteria to exposures to be securitised as to exposures held in their own non-trading book, and which barred an originator institution from excluding securitised exposures from capital requirement calculations when those criteria were not met, no longer appears in the text. [Art. 408, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_408)
 
@@ -28577,7 +28519,7 @@ The provision setting out criteria for credit granting, which required sponsor a
 
 **DELETED · Art. 409 — Disclosure to investors** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 Article 409, which required institutions acting as originator, sponsor or original lender to disclose to investors their retained net economic interest under Article 405 and required sponsor and originator institutions to give investors access to materially relevant data on credit quality, performance, cash flows and collateral of underlying exposures, is no longer present in the later version of the text. [Art. 409, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_409)
 
@@ -28589,7 +28531,7 @@ Article 409, which required institutions acting as originator, sponsor or origin
 
 **DELETED · Art. 410 — Uniform condition of application** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32017R2401`
 
 Article 410, which required EBA to report annually to the Commission on measures taken by competent authorities to ensure compliance with Titles II and III, and which set out EBA's mandate to develop regulatory and implementing technical standards on retention, due diligence, and related requirements under Articles 405 to 409, no longer appears in the later version of the text. [Art. 410, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_410)
 

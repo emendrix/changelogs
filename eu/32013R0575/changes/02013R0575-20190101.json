@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 55,
     "unchanged_units": 480,
-    "disputed": 43
+    "disputed": 2
   },
   "counts": {
     "touched": 55,
     "substantive": 54,
     "date_only": 0,
     "textless": 1,
-    "disputed": 43,
+    "disputed": 2,
     "quoted": 0,
     "unexplained": 1
   },
@@ -92,7 +92,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32017R2401 J; 32017R2401 R",
+            "detail": "32017R2401 R; 32017R2401 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -988,10 +988,16 @@
           "AR 242 ALN 1 PO 19"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -1004,8 +1010,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1014,8 +1020,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1147,12 +1153,18 @@
           "AR 243 PA 6"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [
           "2017-12-31"
         ],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -1166,8 +1178,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1176,8 +1188,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1304,14 +1316,20 @@
           "AR 244 PA 6 ALN 2"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [
           "2017-12-31"
         ],
         "dates_added": [
           "2021-01-02"
         ],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -1325,8 +1343,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1335,8 +1353,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1485,12 +1503,18 @@
           "AR 245 PA 6 ALN 2"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [
           "2021-01-02"
         ],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -1504,8 +1528,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1514,8 +1538,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1599,10 +1623,16 @@
           "AR 246 PA 3"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -1615,8 +1645,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1625,8 +1655,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1716,10 +1746,16 @@
           "AR 247 PA 6"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -1732,8 +1768,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1742,8 +1778,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1850,12 +1886,18 @@
           "AR 248 PA 3 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [
           "2019-01-18"
         ],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -1869,8 +1911,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -1879,8 +1921,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1991,10 +2033,16 @@
           "AR 249 ALN 2"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -2007,8 +2055,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2017,8 +2065,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2136,10 +2184,16 @@
           "AR 250 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -2152,8 +2206,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2162,8 +2216,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2261,10 +2315,16 @@
           "AR 251 ALN 3"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -2277,8 +2337,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2287,8 +2347,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2403,10 +2463,16 @@
           "AR 252 ALN 1 PTA (b)"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -2419,8 +2485,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2429,8 +2495,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2499,10 +2565,16 @@
           "AR 253 PA 2 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -2515,8 +2587,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2525,8 +2597,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2647,12 +2719,18 @@
           "AR 254 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [
           "2018-11-17"
         ],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -2666,8 +2744,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2676,8 +2754,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2805,12 +2883,18 @@
           "AR 255 PA 9"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [
           "2019-01-18"
         ],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -2824,8 +2908,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2834,8 +2918,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2953,10 +3037,16 @@
           "AR 256 PA 9"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -2969,8 +3059,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -2979,8 +3069,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3065,12 +3155,18 @@
           "AR 257 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [
           "2019-12-31"
         ],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -3084,8 +3180,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -3094,8 +3190,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3179,10 +3275,16 @@
           "AR 258 ALN 2"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -3195,8 +3297,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -3205,8 +3307,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3319,10 +3421,16 @@
           "AR 259 PA 8"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -3335,8 +3443,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -3345,8 +3453,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3440,10 +3548,16 @@
           "AR 260 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -3456,8 +3570,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -3466,8 +3580,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3574,10 +3688,16 @@
           "AR 261 PA 3"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -3590,8 +3710,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -3600,8 +3720,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3731,10 +3851,16 @@
           "AR 262 PA 4"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -3747,8 +3873,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -3757,8 +3883,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3860,10 +3986,16 @@
           "AR 263 PA 8"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -3876,8 +4008,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -3886,8 +4018,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -3995,10 +4127,16 @@
           "AR 264 PA 4"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -4011,8 +4149,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4021,8 +4159,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4158,10 +4296,16 @@
           "AR 265 PA 4"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -4174,8 +4318,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4184,8 +4328,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4282,10 +4426,16 @@
           "AR 266 PA 4"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -4298,8 +4448,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4308,8 +4458,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4407,10 +4557,16 @@
           "AR 267 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -4423,8 +4579,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4433,8 +4589,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4519,10 +4675,16 @@
           "AR 268 ALN 1"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -4535,8 +4697,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4545,8 +4707,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4650,10 +4812,16 @@
           "AR 269 PA 4"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unchanged"
         },
@@ -4666,8 +4834,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4676,8 +4844,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -4778,12 +4946,18 @@
           "AR 270 ALN 3"
         ],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [
           "2014-07-01"
         ],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
@@ -4797,8 +4971,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4807,8 +4981,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed_on_retry",
       "sentences": [
@@ -4918,10 +5092,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -4935,8 +5115,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -4945,8 +5125,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5011,10 +5191,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5028,8 +5214,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -5038,8 +5224,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5085,10 +5271,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5102,8 +5294,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -5112,8 +5304,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5178,10 +5370,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5195,8 +5393,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -5205,8 +5403,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5271,10 +5469,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -5288,8 +5492,8 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "status": "observed",
+            "detail": "via P 3 TIT II CHA 5: 32017R2401 R",
             "change_types": []
           },
           "instruction_parse": {
@@ -5298,8 +5502,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5383,7 +5587,7 @@
           },
           "corpus_metadata": {
             "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+            "detail": "24 annotations in (2018-01-01, 2019-01-01]",
             "change_types": []
           },
           "instruction_parse": {
@@ -5645,10 +5849,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -5662,9 +5872,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via P 5: 32017R2401 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -5672,8 +5884,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5719,10 +5931,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -5736,9 +5954,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via P 5: 32017R2401 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -5746,8 +5966,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5793,10 +6013,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -5810,9 +6036,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via P 5: 32017R2401 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -5820,8 +6048,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5867,10 +6095,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -5884,9 +6118,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via P 5: 32017R2401 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -5894,8 +6130,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -5941,10 +6177,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -5958,9 +6200,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via P 5: 32017R2401 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -5968,8 +6212,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6015,10 +6259,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -6032,9 +6282,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via P 5: 32017R2401 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -6042,8 +6294,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6089,10 +6341,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32017R2401",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2019-01-01",
         "applies_from": {
           "kind": "unknown",
           "reason": "a deleted provision has no application date to move"
@@ -6106,9 +6364,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via P 5: 32017R2401 A",
+            "change_types": [
+              "DELETED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -6116,8 +6376,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -6600,7 +6860,8 @@
           "AR 519a"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -6620,7 +6881,7 @@
           "AR 471",
           "AR 519a"
         ],
-        "note": "24 annotations in (2018-01-01, 2019-01-01]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "24 annotations in (2018-01-01, 2019-01-01]",
         "claims": [
           {
             "location": "AR 471 PA 1",
@@ -6634,128 +6895,7 @@
             }
           },
           {
-            "location": "AR 457 PO (c)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PA 1 PO 14a",
-            "change_type": "INSERTED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 109",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 36 PA 1 PO (k) PT (ii)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PA 1 PO 13",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 519a",
-            "change_type": "INSERTED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PA 1 PO 14",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 197 PA 1 PO (h)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 4 PA 1 PO 67",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 154 PA 6",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 462",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 337",
             "change_type": "MODIFIED",
             "in_force": "2019-01-01",
             "source": "32017R2401 R",
@@ -6799,7 +6939,7 @@
             }
           },
           {
-            "location": "AR 134 PA 6",
+            "location": "AR 4 PA 1 PO 13",
             "change_type": "MODIFIED",
             "in_force": "2019-01-01",
             "source": "32017R2401 R",
@@ -6811,7 +6951,7 @@
           },
           {
             "location": "AR 142 PA 1 PA 8",
-            "change_type": "INSERTED",
+            "change_type": "DELETED",
             "in_force": "2019-01-01",
             "source": "32017R2401 A",
             "amending_act": {
@@ -6821,18 +6961,7 @@
             }
           },
           {
-            "location": "AR 4 PA 1 PO 66",
-            "change_type": "MODIFIED",
-            "in_force": "2019-01-01",
-            "source": "32017R2401 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32017R2401",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PA 1 PO 61",
+            "location": "AR 109",
             "change_type": "MODIFIED",
             "in_force": "2019-01-01",
             "source": "32017R2401 R",
@@ -6863,6 +6992,207 @@
               "key": "32017R2401",
               "display_name": null
             }
+          },
+          {
+            "location": "AR 134 PA 6",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 462",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 337",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 457 PO (c)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PA 1 PO 14a",
+            "change_type": "INSERTED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 519a",
+            "change_type": "INSERTED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PA 1 PO 61",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PA 1 PO 66",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 36 PA 1 PO (k) PT (ii)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 197 PA 1 PO (h)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PA 1 PO 14",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 154 PA 6",
+            "change_type": "MODIFIED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "P 5",
+            "members": [
+              "AR 404",
+              "AR 405",
+              "AR 406",
+              "AR 407",
+              "AR 408",
+              "AR 409",
+              "AR 410"
+            ],
+            "change_type": "DELETED",
+            "in_force": "2019-01-01",
+            "source": "32017R2401 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
+          },
+          {
+            "name": "P 3 TIT II CHA 5",
+            "members": [
+              "AR 242",
+              "AR 243",
+              "AR 244",
+              "AR 245",
+              "AR 246",
+              "AR 247",
+              "AR 248",
+              "AR 249",
+              "AR 250",
+              "AR 251",
+              "AR 252",
+              "AR 253",
+              "AR 254",
+              "AR 255",
+              "AR 256",
+              "AR 257",
+              "AR 258",
+              "AR 259",
+              "AR 260",
+              "AR 261",
+              "AR 262",
+              "AR 263",
+              "AR 264",
+              "AR 265",
+              "AR 266",
+              "AR 267",
+              "AR 268",
+              "AR 269",
+              "AR 270",
+              "AR 270a",
+              "AR 270b",
+              "AR 270c",
+              "AR 270d",
+              "AR 270e"
+            ],
+            "change_type": null,
+            "in_force": "2019-01-01",
+            "source": "32017R2401 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2401",
+              "display_name": null
+            }
           }
         ]
       },
@@ -6871,635 +7201,25 @@
         "available": false,
         "units": [],
         "note": "the window folds in 2 amending acts: 32019R0876, 32017R2401",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 54,
+        "left_units": 13,
         "right_units": 13,
         "shared": 12,
-        "precision": 0.2222222222222222,
+        "precision": 0.9230769230769231,
         "recall": 0.9230769230769231,
-        "f1": 0.35820895522388063,
-        "kind_mismatches": 0
+        "f1": 0.9230769230769231,
+        "kind_mismatches": 0,
+        "group_confirmed": 41
       }
     ],
     "disagreements": [
-      {
-        "unit": "AR 242",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 243",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 244",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 245",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 246",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 247",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 248",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 249",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 250",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 251",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 252",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 253",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 254",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 255",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 256",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 257",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 258",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 259",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 260",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 261",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 262",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 263",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 264",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 265",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 266",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 267",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 268",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 269",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 270",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 270a",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 270b",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 270c",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 270d",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 270e",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
       {
         "unit": "AR 276",
         "reason": "seen by structural_diff, not by corpus_metadata",
@@ -7514,132 +7234,6 @@
             "structural_diff",
             [
               "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 404",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 405",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 406",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 407",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 408",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 409",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 410",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
             ]
           ]
         ]
@@ -7666,7 +7260,8 @@
     "metadata_only_units": [
       "AR 471"
     ],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -7770,6 +7365,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 55,
+      "repaired": 43,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
