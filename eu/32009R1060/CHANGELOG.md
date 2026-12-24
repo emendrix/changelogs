@@ -157,9 +157,9 @@ This is a new Article 13a establishing rules for making information under this R
 ### `02009R1060-20150621` → `02009R1060-20190101`
 
 - **Act** `eu:32009R1060` · **In force** 2018-06-01, 2019-01-01 · **Detected** 2026-08-13
-- **Touched** 14 provisions — 12 substantive · 0 date-only · 2 with no text · **3 disputed**
-- **Diff** 0 inserted · 13 modified · 1 deleted · 0 renumbered · 0 deferred · 59 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 16 provisions — 12 substantive · 0 date-only · 4 with no text · **4 disputed**
+- **Diff** 2 inserted · 13 modified · 1 deleted · 0 renumbered · 0 deferred · 59 unchanged
+- **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20150621` · `v2` = `02009R1060-20190101`
 
 ---
@@ -322,11 +322,19 @@ The only change is a terminology substitution in the first paragraph of Article 
 > 3. A credit rating agency shall use rating methodologies that are rigorous, systematic, continuous and subject to validation based on historical experience, including back-testing.
 > 4. Where a credit rating agency is using an existing credit rating prepared by another credit rating agency with respect to underlying assets or securitisation instruments, it shall not refuse to issue a credit rating of an entity or a financial instrument because a portion o […truncated by emendrix: 2955 characters omitted…]
 
+**INSERTED · Art. 8a** · applies from: unknown
+
+*amended by* `32013R0462`
+
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+
+*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+
+*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+
 **DELETED · Art. 8b — Information on structured finance instruments** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R2402`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED
 
 Article 8b, which required issuers, originators and sponsors of structured finance instruments to jointly publish information on credit quality, performance, structure, cash flows and collateral on an ESMA website, and which directed ESMA to develop related regulatory technical standards, has been removed entirely. [Art. 8b, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_8b)
 
@@ -345,7 +353,7 @@ Article 8b, which required issuers, originators and sponsors of structured finan
 
 **MODIFIED · Art. 8c — Double credit rating of securitisation instruments** · applies from: unchanged
 
-*within* `AR 8c`, `AR 8c PA 1 ALN 1` · *amended by* `32017R2402`
+*within* `AR 8c`, `AR 8c PA 1 ALN 1` · *amended by* `32017R2402`, `32013R0462`
 
 The heading and the operative text of paragraph 1 replace the term "structured finance instrument" with "securitisation instrument". [Art. 8c, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20150621#art_8c) [Art. 8c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20190101#art_8c)
 
@@ -376,6 +384,16 @@ The remainder of the article, including the conditions listed in paragraph 2, is
 > (d) they do not have the right or the power to appoint or remove members of the administrative or supervisory board of any of the other credit rating agencies;
 > (e) none of the members of their administrative or supervisory boards are a member of the administrative or supervisory boards of any of the other credit rating agencies;
 > (f) they do not exercise, or have the power to exercise, control or a dominant influence over any of the other credit rating agencies.
+
+**INSERTED · Art. 8d** · applies from: unknown
+
+*amended by* `32013R0462`
+
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+
+*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+
+*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
 **MODIFIED · Art. 10 — Disclosure and presentation of credit ratings** · applies from: unchanged
 
