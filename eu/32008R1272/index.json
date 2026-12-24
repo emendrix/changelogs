@@ -73,10 +73,10 @@
       "in_force": [
         "2026-07-01"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32008R1272/changes/02008R1272-20260701.json",
-      "sha256": "f84be828dee7ac5b8d264114978ac9dd483b024e556841b5df55ea2a5dc8a89a",
+      "sha256": "536b2d57b6a1547f77a0edc9d56f43c02dc1fbb6452ee25e8f06cf6a77c781ce",
       "diff_only": false,
       "counts": {
         "touched": 18,
@@ -95,9 +95,13 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": [
         "AR 2",
