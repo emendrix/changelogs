@@ -124,7 +124,7 @@ Several diseases present in the earlier list, such as swine vesicular disease, T
 ### `02016R0429-20160331` → `02016R0429-20191214`
 
 - **Act** `eu:32016R0429` · **In force** 2019-12-14 · **Detected** 2026-09-04
-- **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **2 disputed**
 - **Diff** 0 inserted · 4 modified · 1 deleted · 0 renumbered · 0 deferred · 283 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02016R0429-20160331` · `v2` = `02016R0429-20191214`
@@ -134,8 +134,6 @@ Several diseases present in the earlier list, such as swine vesicular disease, T
 **MODIFIED · Art. 4 — Definitions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 4 ALN 1 PO 33`, `AR 4 ALN 1 PO 51`, `AR 4 ALN 1 PO 53`, `AR 4 ALN 1 PO 55` · *dates* +2017-03-15 · *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The definition of official control in point (33) changed from control carried out by a competent authority for verifying compliance with this Regulation to control performed in accordance with Regulation (EU) 2017/625, with a full citation of that regulation added. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20191214#art_4)
 
@@ -247,8 +245,6 @@ In point (d)(iii), the cross-reference to Article 165 has been replaced with a r
 
 *within* `AR 229 PA 2 ALN 1` · *amended by* `32017R0625`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 In paragraph 2, the reference to official control under Article 3 of Directive 91/496/EEC and Article 3 of Directive 97/78/EC has been replaced with a reference to Article 47 of Regulation (EU) 2017/625. [Art. 229, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_229) [Art. 229, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20191214#art_229)
 
 *before* (`02016R0429-20160331`)
@@ -276,8 +272,6 @@ In paragraph 2, the reference to official control under Article 3 of Directive 9
 **DELETED · Art. 281 — Relation with acts concerning official controls** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R0625`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 281, which stated that this Regulation would prevail over Regulation (EC) No 882/2004 and several listed Council Directives and a Decision in the event of any conflict between their provisions, no longer appears in the later version of the text. [Art. 281, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_281)
 
