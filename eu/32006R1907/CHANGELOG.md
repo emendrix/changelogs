@@ -467,7 +467,7 @@ Both texts are cut off before the end of the Annex, so any further differences b
 
 - **Act** `eu:32006R1907` · **In force** 2023-10-17, 2023-11-15 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 156 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20230806` · `v2` = `02006R1907-20231201`
 
@@ -507,9 +507,11 @@ Correspondingly, the sunset date for that same medical-devices derogation in ent
 
 Table entries: 25 added, 0 amended, 0 removed: Entry 78, Index No 023-001-00-8, Index No 601-024-00-X, Index No 603-243-00-6, Index No 606-153-00-5, Index No 035-005-00-7, Index No 050-032-00-4, Index No 050-033-00-X, Index No 052-001-00-0, Index No 052-002-00-6 and 15 more
 
-The list of legal acts cited at the start of the Annex has been expanded, with new references added covering veterinary medicinal products, EU fertilising products, food additives, in vitro diagnostic medical devices, medical devices, and plant protection products. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
+The reference list of related Union legal instruments at the start of the Annex has been expanded in the later version with additional entries, including a veterinary medicinal products regulation, a fertilising products regulation, a food additives regulation, an in vitro diagnostic medical devices regulation, a medical devices regulation, and a plant protection products regulation. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
 
-The body of the Annex, including the numbered entries and their conditions of restriction, otherwise continues with the same wording as before, and both provided texts are truncated before the point where any further differences in the appendices could be observed. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
+The earlier version's reference list ends with the biocidal products regulation and does not include these later additions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
+
+Both texts are cut off before the full extent of the changes within the numbered entries and appendices can be seen, so only this difference in the introductory reference list can be described from the material shown. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
 
 *before* (`02006R1907-20230806`)
 
@@ -533,7 +535,7 @@ The body of the Annex, including the numbered entries and their conditions of re
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 627329 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 566622 characters omitted…]
 
 *after* (`02006R1907-20231201`)
 
@@ -557,7 +559,7 @@ The body of the Annex, including the numbered entries and their conditions of re
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 661098 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 600391 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20231201 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20230806 -->
