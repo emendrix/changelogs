@@ -3792,7 +3792,7 @@ Each newly added entry sets out its own intrinsic property classification, lates
 
 - **Act** `eu:32006R1907` · **In force** 2013-03-06 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20121009` · `v2` = `02006R1907-20130306`
 
@@ -3802,13 +3802,13 @@ Each newly added entry sets out its own intrinsic property classification, lates
 
 *within* `AN XVII`, `AN XVII APP 4`, `AN XVII APP 6`, `AN XVII APP 10` · *amended by* `32013R0126`
 
-Table entries: 0 added, 9 amended (1 only in spacing, dash forms or accents), 0 removed: Entry 6, Entry 16, Entry 17, Entry 28, Entry 40, Entry 47, Entry 56, Index No 649-093-00-5, Index No 607-426-00-1
+Table entries: 0 added, 163 amended, 1 removed: Entry 6, Entry 16, Entry 17, Entry 28, Entry 40, Entry 42, Entry 47, Entry 56, Index No 024-001-00-0, Index No 024-002-00-6 and 154 more
 
-In entry 6 on asbestos fibres, the prohibition on manufacture, placing on the market and use is extended to cover mixtures containing these fibres added intentionally, in addition to articles containing them. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
+Entry 6 now extends the manufacturing, marketing and use prohibition to mixtures containing these asbestos fibres intentionally added, in addition to articles, which was the only category covered before. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
 
-In entries 16 and 17 on lead carbonates and lead sulphates, the derogation wording is changed so that the reference to sulphates of lead in the ILO Convention 13 citation is dropped, the derogation is stated to cover the placing on the market for the restoration and maintenance use as well as the use itself, and a new requirement is added that a Member State using the derogation inform the Commission of it. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
+Entries 16 and 17 rephrase the derogation for lead compounds used in restoration of works of art and historic buildings, now also explicitly covering placing on the market for that use and adding a requirement that a Member State using the derogation inform the Commission, while the reference to ILO Convention 13 drops its description as covering white lead and sulphates of lead in paint. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
 
-In the shared provision applying to entries 28 to 30, the reference to the concentration specified in Directive 1999/45/EC is qualified with the added phrase limiting it to cases where no specific concentration limit is set out in Part 3 of Annex VI to Regulation (EC) No 1272/2008; the remaining visible text is unchanged and the provided excerpt is truncated before further differences, if any, can be seen. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
+The provision common to entries 28 to 30 adds a qualifying clause so that the Directive 1999/45/EC concentration applies only where Part 3 of Annex VI to Regulation (EC) No 1272/2008 sets no specific concentration limit, a condition absent from the earlier text. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
 
 *before* (`02006R1907-20121009`)
 
@@ -3839,7 +3839,7 @@ In the shared provision applying to entries 28 to 30, the reference to the conce
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 541783 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 491253 characters omitted…]
 
 *after* (`02006R1907-20130306`)
 
@@ -3870,7 +3870,7 @@ In the shared provision applying to entries 28 to 30, the reference to the conce
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 542532 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 491188 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20130306 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20121009 -->
