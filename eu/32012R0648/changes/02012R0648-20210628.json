@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -22,17 +22,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 7,
-    "unchanged_units": 121,
-    "disputed": 1
+    "unchanged_units": 120,
+    "disputed": 0
   },
   "counts": {
     "touched": 7,
-    "substantive": 6,
+    "substantive": 7,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 1,
+    "textless": 0,
+    "disputed": 0,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
@@ -54,6 +54,7 @@
         "changed_within": [
           "AR 4 PA 3a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -88,7 +89,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -173,6 +175,7 @@
         "changed_within": [
           "AR 50a PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -207,7 +210,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -323,6 +327,7 @@
           "AR 50b ALN 1 PTA (l)",
           "AR 50b ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -357,7 +362,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -476,11 +482,14 @@
         },
         "heading": "Reporting of information",
         "before": "Article 50c\nReporting of information\n1. For the purposes of Article 308 of Regulation (EU) No 575/2013, a CCP shall report the following information to those of its clearing members which are institutions and to their competent authorities:\n(a) the hypothetical capital (KCCP);\n(b) the sum of pre-funded contributions (DFCM);\n(c) the amount of its pre-funded financial resources that it is required to use — by law or due to a contractual agreement with its clearing members — to cover its losses following the default of one or more of its clearing members before using the default fund contributions of the remaining clearing members (DFCCP);\n(d) the total number of its clearing members (N);\n(e) the concentration factor (β), as set out in Article 50d.\nWhere the CCP has more than one default fund, it shall report the information in the first subparagraph for each default fund separately.\n2. The CCP shall notify those of its clearing members which are institutions at least quarterly or more frequently where required by the competent authorities of those clearing members.\n3. EBA shall develop draft implementing technical standards to specify the following:\n(a) the uniform template for the purpose of the reporting specified in paragraph 1;\n(b) the frequency and dates of the reporting specified in paragraph 2;\n(c) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of reporting than those referred to in point (b).\nEBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No1093/2010.",
-        "after": "Article 50c\nReporting of information\n1. For the purposes of Article 308 of Regulation (EU) No 575/2013, a CCP shall report the following information to those of its clearing members which are institutions and to their competent authorities:\n(a) the hypothetical capital (KCCP);\n(b) the sum of pre-funded contributions (DFCM);\n(c) the amount of its pre-funded financial resources that it is required to use — by law or due to a contractual agreement with its clearing members — to cover its losses following the default of one or more of its clearing members before using the default fund contributions of the remaining clearing members (DFCCP).\n(d) the total number of its clearing members (N);\n(e) the concentration factor (β), as set out in Article 50d.\nWhere the CCP has more than one default fund, it shall report the information in the first subparagraph for each default fund separately.\n2. The CCP shall notify those of its clearing members which are institutions at least quarterly or more frequently where required by the competent authorities of those clearing members.\n3. EBA shall develop draft implementing technical standards to specify the following:\n(a) the uniform template for the purpose of the reporting specified in paragraph 1;\n(b) the frequency and dates of the reporting specified in paragraph 2;\n(c) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of reporting than those referred to in point (b).\nEBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No1093/2010.",
+        "after": "Article 50c\nReporting of information\n1. For the purposes of Article 308 of Regulation (EU) No 575/2013, a CCP shall report the following information to those of its clearing members which are institutions and to their competent authorities:\n(a) the hypothetical capital (KCCP);\n(b) the sum of pre-funded contributions (DFCM);\n(c) the amount of its pre-funded financial resources that it is required to use — by law or due to a contractual agreement with its clearing members — to cover its losses following the default of one or more of its clearing members before using the default fund contributions of the remaining clearing members (DFCCP).\nWhere the CCP has more than one default fund, it shall report the information in the first subparagraph for each default fund separately.\n2. The CCP shall notify those of its clearing members which are institutions at least quarterly or more frequently where required by the competent authorities of those clearing members.\n3. EBA shall develop draft implementing technical standards to specify the following:\n(a) the uniform template for the purpose of the reporting specified in paragraph 1;\n(b) the frequency and dates of the reporting specified in paragraph 2;\n(c) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of reporting than those referred to in point (b).\nEBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No1093/2010.",
         "previous_location": null,
         "changed_within": [
-          "AR 50c PA 1 ALN 1 PTA (c)"
+          "AR 50c PA 1 ALN 1 PTA (c)",
+          "AR 50c PA 1 ALN 1 PTA (d)",
+          "AR 50c PA 1 ALN 1 PTA (e)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -515,14 +524,60 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The only change is a punctuation edit in point (c), where the semicolon at the end of the sentence has been replaced with a full stop.",
+          "text": "The list of information a CCP must report under paragraph 1 has been shortened so that it ends at point (c), with point (c) now closing the list with a full stop instead of a semicolon.",
           "fallback": false,
           "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20210213",
+                "location": "AR 50c"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210213#art_50c",
+              "label": "Art. 50c, 02012R0648-20210213"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20210628",
+                "location": "AR 50c"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210628#art_50c",
+              "label": "Art. 50c, 02012R0648-20210628"
+            }
+          ]
+        },
+        {
+          "text": "The former points (d) the total number of clearing members and (e) the concentration factor, along with the cross-reference to Article 50d, no longer appear in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20210213",
+                "location": "AR 50c"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210213#art_50c",
+              "label": "Art. 50c, 02012R0648-20210213"
+            },
             {
               "ref": {
                 "act": {
@@ -555,11 +610,14 @@
           "version": "02012R0648-20210628",
           "location": "AR 50d"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Calculation of specific items to be reported by the CCP",
+        "before": "Article 50d\nCalculation of specific items to be reported by the CCP\nFor the purposes of Article 50c, the following shall apply:\n(a) where the rules of a CCP provide that it use part or all of its financial resources in parallel to the pre-funded contributions of its clearing members in a manner that makes those resources equivalent to pre-funded contributions of a clearing member in terms of how they absorb the losses incurred by the CCP in the case of the default or insolvency of one or more of its clearing members, the CCP shall add the corresponding amount of those resources to DFCM;\n(b) where the rules of a CCP provide that it use part or all of its financial resources to cover its losses due to the default of one or more of its clearing members after it has depleted its default fund, but before it calls on the contractually committed contributions of its clearing members, the CCP shall add the corresponding amount of those additional financial resources DFCCPa to the total amount of pre-funded contributions (DF) as follows:\nDF DFCCP DFCM DFCCPa.\n(c) a CCP shall calculate the concentration factor (β) in accordance with the following formula:\nβPCEred,1 PCEred,2iPCEred,i\nwhere:\nPCEred,i\nthe reduced figure for potential future credit exposure for all contracts and transaction of a CCP with clearing member i;\nPCEred,1\nthe reduced figure for potential future credit exposure for all contracts and transaction of a CCP with the clearing member that has the largest PCEred value;\nPCEred,2\nthe reduced figure for potential future credit exposure for all contracts and transaction of a CCP with the clearing member that has the second largest PCEred value.",
+        "after": "Article 50d\nCalculation of specific items to be reported by the CCP\nFor the purposes of Article 50c, the following shall apply:\n(a) where the rules of a CCP provide that it use part or all of its financial resources in parallel to the pre-funded contributions of its clearing members in a manner that makes those resources equivalent to pre-funded contributions of a clearing member in terms of how they absorb the losses incurred by the CCP in the case of the default or insolvency of one or more of its clearing members, the CCP shall add the corresponding amount of those resources to DFCM;\n(b) where the rules of a CCP provide that it use part or all of its financial resources to cover its losses due to the default of one or more of its clearing members after it has depleted its default fund, but before it calls on the contractually committed contributions of its clearing members, the CCP shall add the corresponding amount of those additional financial resources DFCCPa to the total amount of pre-funded contributions (DF) as follows:\nDF DFCCP DFCM DFCCPa.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 50d ALN 1 PTA (c)"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -571,14 +629,15 @@
         "dates_added": [],
         "in_force": "2021-06-28",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -593,13 +652,47 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Point (c), which set out the formula and definitions for calculating the concentration factor (β), has been removed, leaving only points (a) and (b) in the provision.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20210213",
+                "location": "AR 50d"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210213#art_50d",
+              "label": "Art. 50d, 02012R0648-20210213"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20210628",
+                "location": "AR 50d"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210628#art_50d",
+              "label": "Art. 50d, 02012R0648-20210628"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -621,6 +714,7 @@
           "AR 78 PA 9",
           "AR 78 PA 10"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -658,7 +752,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -748,6 +843,7 @@
           "AR 89 PA 5a ALN 3",
           "AR 89 PA 5a ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -787,7 +883,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -884,6 +981,7 @@
           "AR 50a",
           "AR 50b",
           "AR 50c",
+          "AR 50d",
           "AR 78",
           "AR 89"
         ],
@@ -1028,38 +1126,18 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 6,
+        "left_units": 7,
         "right_units": 7,
-        "shared": 6,
+        "shared": 7,
         "precision": 1.0,
-        "recall": 0.8571428571428571,
-        "f1": 0.923076923076923,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 50d",
-        "reason": "seen by corpus_metadata, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
-    "metadata_only_units": [
-      "AR 50d"
-    ]
+    "disagreements": [],
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1135,6 +1213,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 10441,
+        "output_tokens": 526,
+        "requests": 3,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -1147,6 +1239,16 @@
       "location": "AR 50a",
       "occurrence": 0,
       "digest": "sha256:8252a76e503fd2a13e59c3bc2f720f08f3f63dbbd34add6d896a4312afb0c7f9"
+    },
+    {
+      "location": "AR 50c",
+      "occurrence": 0,
+      "digest": "sha256:7efc87455c9b2a66ca125e18ec72c091ab9195bd4409d2abddac0112c7b3d289"
+    },
+    {
+      "location": "AR 50d",
+      "occurrence": 0,
+      "digest": "sha256:5cb1d487a377f59371eb9afc700e3264a76a45f959a374d881788a7852f43ff4"
     }
   ]
 }

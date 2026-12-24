@@ -2270,9 +2270,9 @@ Point (q) of Article 81(3)(1) now ends with a semicolon rather than a full stop,
 ### `02012R0648-20210213` → `02012R0648-20210628`
 
 - **Act** `eu:32012R0648` · **In force** 2021-06-17, 2021-06-18, 2021-06-28 · **Detected** 2026-08-13
-- **Touched** 7 provisions — 6 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 121 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 120 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02012R0648-20210213` · `v2` = `02012R0648-20210628`
 
 ---
@@ -2412,9 +2412,11 @@ The provisions on exposures to other CCPs, on treatment of initial margin under 
 
 **MODIFIED · Art. 50c — Reporting of information** · applies from: unchanged
 
-*within* `AR 50c PA 1 ALN 1 PTA (c)` · *amended by* `32019R0876`
+*within* `AR 50c PA 1 ALN 1 PTA (c)`, `AR 50c PA 1 ALN 1 PTA (d)`, `AR 50c PA 1 ALN 1 PTA (e)` · *amended by* `32019R0876`
 
-The only change is a punctuation edit in point (c), where the semicolon at the end of the sentence has been replaced with a full stop. [Art. 50c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210628#art_50c)
+The list of information a CCP must report under paragraph 1 has been shortened so that it ends at point (c), with point (c) now closing the list with a full stop instead of a semicolon. [Art. 50c, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210213#art_50c) [Art. 50c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210628#art_50c)
+
+The former points (d) the total number of clearing members and (e) the concentration factor, along with the cross-reference to Article 50d, no longer appear in the text. [Art. 50c, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210213#art_50c) [Art. 50c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210628#art_50c)
 
 *before* (`02012R0648-20210213`)
 
@@ -2441,24 +2443,46 @@ The only change is a punctuation edit in point (c), where the semicolon at the e
 > (a) the hypothetical capital (KCCP);
 > (b) the sum of pre-funded contributions (DFCM);
 > (c) the amount of its pre-funded financial resources that it is required to use — by law or due to a contractual agreement with its clearing members — to cover its losses following the default of one or more of its clearing members before using the default fund contributions of the remaining clearing members (DFCCP).
-> (d) the total number of its clearing members (N);
-> (e) the concentration factor (β), as set out in Article 50d.
 > Where the CCP has more than one default fund, it shall report the information in the first subparagraph for each default fund separately.
 > 2. The CCP shall notify those of its clearing members which are institutions at least quarterly or more frequently where required by the competent authorities of those clearing members.
 > 3. EBA shall develop draft implementing technical standards to specify the following:
 > (a) the uniform template for the purpose of the reporting specified in paragraph 1;
 > (b) the frequency and dates of the reporting specified in paragraph 2;
-> (c) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of reporting than those referred to in point (b). […truncated by emendrix: 281 characters omitted…]
+> (c) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of reporting than those referred to in point (b).
+> EBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.
+> Power is con […truncated by emendrix: 170 characters omitted…]
 
-**MODIFIED · Art. 50d** · applies from: unknown
+**MODIFIED · Art. 50d — Calculation of specific items to be reported by the CCP** · applies from: unchanged
 
-*amended by* `32019R0876`
+*within* `AR 50d ALN 1 PTA (c)` · *amended by* `32019R0876`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+Point (c), which set out the formula and definitions for calculating the concentration factor (β), has been removed, leaving only points (a) and (b) in the provision. [Art. 50d, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210213#art_50d) [Art. 50d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20210628#art_50d)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02012R0648-20210213`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 50d
+> Calculation of specific items to be reported by the CCP
+> For the purposes of Article 50c, the following shall apply:
+> (a) where the rules of a CCP provide that it use part or all of its financial resources in parallel to the pre-funded contributions of its clearing members in a manner that makes those resources equivalent to pre-funded contributions of a clearing member in terms of how they absorb the losses incurred by the CCP in the case of the default or insolvency of one or more of its clearing members, the CCP shall add the corresponding amount of those resources to DFCM;
+> (b) where the rules of a CCP provide that it use part or all of its financial resources to cover its losses due to the default of one or more of its clearing members after it has depleted its default fund, but before it calls on the contractually committed contributions of its clearing members, the CCP shall add the corresponding amount of those additional financial resources DFCCPa to the total amount of pre-funded contributions (DF) as follows:
+> DF DFCCP DFCM DFCCPa.
+> (c) a CCP shall calculate the concentration factor (β) in accordance with the following formula:
+> βPCEred,1 PCEred,2iPCEred,i
+> where:
+> PCEred,i
+> the reduced figure for potential future credit exposure for all contracts and transaction of a CCP with clearing member i;
+> PCEred,1
+> the reduced figure for potential future credit exposure for all contracts and transaction of a CCP with the clearing member that has the largest PCEred value;
+> P […truncated by emendrix: 173 characters omitted…]
+
+*after* (`02012R0648-20210628`)
+
+> Article 50d
+> Calculation of specific items to be reported by the CCP
+> For the purposes of Article 50c, the following shall apply:
+> (a) where the rules of a CCP provide that it use part or all of its financial resources in parallel to the pre-funded contributions of its clearing members in a manner that makes those resources equivalent to pre-funded contributions of a clearing member in terms of how they absorb the losses incurred by the CCP in the case of the default or insolvency of one or more of its clearing members, the CCP shall add the corresponding amount of those resources to DFCM;
+> (b) where the rules of a CCP provide that it use part or all of its financial resources to cover its losses due to the default of one or more of its clearing members after it has depleted its default fund, but before it calls on the contractually committed contributions of its clearing members, the CCP shall add the corresponding amount of those additional financial resources DFCCPa to the total amount of pre-funded contributions (DF) as follows:
+> DF DFCCP DFCM DFCCPa.
 
 **MODIFIED · Art. 78 — General requirements** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
