@@ -334,22 +334,39 @@ The paragraph also adds the words "of this Article" after the reference to parag
 ### `02010R1094-20200101` → `02010R1094-20250701`
 
 - **Act** `eu:32010R1094` · **In force** 2025-07-01 · **Detected** 2026-09-04
-- **Touched** 3 provisions — 1 substantive · 0 date-only · 2 with no text · **2 disputed**
-- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 92 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 88 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1094-20200101` · `v2` = `02010R1094-20250701`
 
 ---
 
-**MODIFIED · Art. 1** · applies from: unknown
+**MODIFIED · Art. 1 — Establishment and scope of action** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*amended by* `32024R1620`
+*within* `AR 1 PA 2 ALN 2` · *dates* -2010-11-24 -2015-05-20 · *amended by* `32024R1620`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+The paragraph describing the Authority's contribution to the work of the European Banking Authority on anti-money-laundering and terrorist-financing matters, including references to Regulation (EU) No 1093/2010 and Directive (EU) 2015/849, has been removed from Article 1(2). [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20200101#art_1) [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20250701#art_1)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02010R1094-20200101`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 1
+> Establishment and scope of action
+> 1. This Regulation establishes a European Supervisory Authority (European Insurance and Occupational Pensions Authority) (hereinafter the Authority’).
+> 2. The Authority shall act within the powers conferred by this Regulation and within the scope of Directive 2009/138/EC with the exception of Title IV thereof, of Directive 2002/87/EC, Directive (EU) 2016/97
+> Directive (EU) 2016/97 of the European Parliament and of the Council of 20 January 2016 on insurance distribution (OJ L 26, 2.2.2016, p. 19). and Directive (EU) 2016/2341
+> Directive (EU) 2016/2341 of the European Parliament and of the Council of 14 December 2016 on the activities and supervision of institutions for occupational retirement provision (IORPs) (OJ L 354, 23.12.2016, p. 37). of the European Parliament and of the Council, and, to the extent that those acts apply to insurance undertakings, reinsurance undertakings, institutions for occupational retirement provision and insurance intermediaries, within the relevant parts of Directive 2002/65/EC, including all directives, regulations, and decisions based on those acts, and of any further legally binding Union act which confers tasks on the Authority.
+> The Authority shall contribute to the work of the European Supervisory Authority (European Banking Authority) established by Regulation (EU) No 1093/2010 of the European Parliament and of the Council
+> Regulation (EU) No 1093/2010 of the European Parliament and of the Council of […truncated by emendrix: 4993 characters omitted…]
+
+*after* (`02010R1094-20250701`)
+
+> Article 1
+> Establishment and scope of action
+> 1. This Regulation establishes a European Supervisory Authority (European Insurance and Occupational Pensions Authority) (hereinafter the Authority’).
+> 2. The Authority shall act within the powers conferred by this Regulation and within the scope of Directive 2009/138/EC with the exception of Title IV thereof, of Directive 2002/87/EC, Directive (EU) 2016/97
+> Directive (EU) 2016/97 of the European Parliament and of the Council of 20 January 2016 on insurance distribution (OJ L 26, 2.2.2016, p. 19). and Directive (EU) 2016/2341
+> Directive (EU) 2016/2341 of the European Parliament and of the Council of 14 December 2016 on the activities and supervision of institutions for occupational retirement provision (IORPs) (OJ L 354, 23.12.2016, p. 37). of the European Parliament and of the Council, and, to the extent that those acts apply to insurance undertakings, reinsurance undertakings, institutions for occupational retirement provision and insurance intermediaries, within the relevant parts of Directive 2002/65/EC, including all directives, regulations, and decisions based on those acts, and of any further legally binding Union act which confers tasks on the Authority.
+> 3. The Authority shall act in the field of activities of insurance undertakings, reinsurance undertakings, financial conglomerates, institutions for occupational retirement provision and insurance intermediaries, in relation to issues not directly covered by the legislative act […truncated by emendrix: 3731 characters omitted…]
 
 **MODIFIED · Art. 40 — Composition** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -391,15 +408,45 @@ The earlier version only provided that the Board of Supervisors may decide to ad
 > 4. In Member States where more than one authority is responsible for the supervision according to this Regulation, those authorities shall agree on a common representative. Nevertheless, when an item to be discussed by the Board of Supervisors does not fall within the competence of the national authority being represented by the member referred to in paragraph 1(b), that member may bring a representative from the relevant national authority, who shall be non-voting.
 > 5. The Board of Supervisors may decide to admit observers. In particular, the Board of Supervisors shall admit a representative of the Authority for Anti-Money Laundering and […truncated by emendrix: 1151 characters omitted…]
 
-**MODIFIED · Art. 54** · applies from: unknown
+**MODIFIED · Art. 54 — Establishment** · applies from: unchanged
 
-*amended by* `32024R1620`
+*within* `AR 54 PA 2a` · *amended by* `32024R1620`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 2a, which allowed the Joint Committee to assist the Commission in assessing conditions and technical specifications for interconnecting centralised automated mechanisms and national registers under Directive (EU) 2015/849, has been removed. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20200101#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20250701#art_54)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02010R1094-20200101`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 54
+> Establishment
+> 1. The Joint Committee of the European Supervisory Authorities is hereby established.
+> 2. The Joint Committee shall serve as a forum in which the Authority shall cooperate regularly and closely to ensure cross-sectoral consistency, while considering sectoral specificities, with the European Supervisory Authority (European Banking Authority) and the European Supervisory Authority (European Securities and Markets Authority), in particular regarding:
+> financial conglomerates and, where required by Union law, prudential consolidation,
+> accounting and auditing,
+> micro-prudential analyses of cross-sectoral developments, risks and vulnerabilities for financial stability,
+> retail investment products,
+> cybersecurity,
+> information and best practice exchange with the ESRB and the other ESAs,
+> retail financial services and consumer and investor protection issues,
+> advice by the Committee established in accordance with Article 1(7).
+> 2a. The Joint Committee may assist the Commission in assessing the conditions and the technical specifications and procedures for ensuring secure and efficient inter-connection of the centralised automated mechanisms pursuant to the report referred in Article 32a(5) of Directive (EU) 2015/849 as well as in the effective interconnection of the national registers under that Directive.
+> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resource […truncated by emendrix: 219 characters omitted…]
+
+*after* (`02010R1094-20250701`)
+
+> Article 54
+> Establishment
+> 1. The Joint Committee of the European Supervisory Authorities is hereby established.
+> 2. The Joint Committee shall serve as a forum in which the Authority shall cooperate regularly and closely to ensure cross-sectoral consistency, while considering sectoral specificities, with the European Supervisory Authority (European Banking Authority) and the European Supervisory Authority (European Securities and Markets Authority), in particular regarding:
+> financial conglomerates and, where required by Union law, prudential consolidation,
+> accounting and auditing,
+> micro-prudential analyses of cross-sectoral developments, risks and vulnerabilities for financial stability,
+> retail investment products,
+> cybersecurity,
+> information and best practice exchange with the ESRB and the other ESAs,
+> retail financial services and consumer and investor protection issues,
+> advice by the Committee established in accordance with Article 1(7).
+> 3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resources to administrative, infrastructure and operational expenses.
+> 4. In the event that a financial institution reaches across different sectors, the Joint Committee shall resolve disagreements in accordance with Article 56.
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02010R1094-20250701 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02010R1094-20200101 -->

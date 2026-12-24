@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 3,
-    "unchanged_units": 92,
-    "disputed": 2
+    "unchanged_units": 88,
+    "disputed": 0
   },
   "counts": {
     "touched": 3,
-    "substantive": 1,
+    "substantive": 3,
     "date_only": 0,
-    "textless": 2,
-    "disputed": 2,
+    "textless": 0,
+    "disputed": 0,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 0
   },
   "changes": [
     {
@@ -45,11 +45,14 @@
           "version": "02010R1094-20250701",
           "location": "AR 1"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Establishment and scope of action",
+        "before": "Article 1\nEstablishment and scope of action\n1. This Regulation establishes a European Supervisory Authority (European Insurance and Occupational Pensions Authority) (hereinafter the Authority’).\n2. The Authority shall act within the powers conferred by this Regulation and within the scope of Directive 2009/138/EC with the exception of Title IV thereof, of Directive 2002/87/EC, Directive (EU) 2016/97\nDirective (EU) 2016/97 of the European Parliament and of the Council of 20 January 2016 on insurance distribution (OJ L 26, 2.2.2016, p. 19). and Directive (EU) 2016/2341\nDirective (EU) 2016/2341 of the European Parliament and of the Council of 14 December 2016 on the activities and supervision of institutions for occupational retirement provision (IORPs) (OJ L 354, 23.12.2016, p. 37). of the European Parliament and of the Council, and, to the extent that those acts apply to insurance undertakings, reinsurance undertakings, institutions for occupational retirement provision and insurance intermediaries, within the relevant parts of Directive 2002/65/EC, including all directives, regulations, and decisions based on those acts, and of any further legally binding Union act which confers tasks on the Authority.\nThe Authority shall contribute to the work of the European Supervisory Authority (European Banking Authority) established by Regulation (EU) No 1093/2010 of the European Parliament and of the Council\nRegulation (EU) No 1093/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Banking Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/78/EC (OJ L 331, 15.12.2010, p. 12). related to the prevention of the use of the financial system for the purpose of money laundering or terrorist financing in accordance with Directive (EU) 2015/849 of the European Parliament and of the Council\nDirective (EU) 2015/849 of the European Parliament and of the Council of 20 May 2015 on the prevention of the use of the financial system for the purposes of money laundering or terrorist financing, amending Regulation (EU) No 648/2012 of the European Parliament and of the Council, and repealing Directive 2005/60/EC of the European Parliament and of the Council and Commission Directive 2006/70/EC (OJ L 141, 5.6.2015, p. 73). and Regulation (EU) No 1093/2010. The Authority shall decide on its agreement in accordance with Article 9a(9) of Regulation (EU) No 1093/2010.\n3. The Authority shall act in the field of activities of insurance undertakings, reinsurance undertakings, financial conglomerates, institutions for occupational retirement provision and insurance intermediaries, in relation to issues not directly covered by the legislative acts referred to in paragraph 2, including matters of corporate governance, auditing and financial reporting, taking into account sustainable business models and the integration of environmental, social and governance related factors, provided that such actions are necessary to ensure the effective and consistent application of those acts.\n4. With regard to institutions for occupational retirement provision, the Authority shall act without prejudice to national social and labour law.\n5. The provisions of this Regulation are without prejudice to the powers of the Commission, in particular under Article 258 TFEU, to ensure compliance with Union law.\n6. The objective of the Authority shall be to protect the public interest by contributing to the short-, medium- and long-term stability and effectiveness of the financial system, for the Union economy, its citizens and businesses. The Authority shall, within its respective competences, contribute to:\n(a) improving the functioning of the internal market, including in particular a sound, effective and consistent level of regulation and supervision,\n(b) ensuring the integrity, transparency, efficiency and orderly functioning of financial markets,\n(c) strengthening international supervisory coordination,\n(d) preventing regulatory arbitrage and promoting equal conditions of competition,\n(e) ensuring that the taking of risks related to insurance, reinsurance and occupational pensions activities is appropriately regulated and supervised,\n(f) enhancing customer and consumer protection; and\n(g) enhancing supervisory convergence across the internal market.\nFor those purposes, the Authority shall contribute to ensuring the consistent, efficient and effective application of the acts referred to in paragraph 2 of this Article, foster supervisory convergence, and provide opinions in accordance with Article 16a to the European Parliament, to the Council, and to the Commission.\nIn the exercise of the tasks conferred upon it by this Regulation, the Authority shall pay particular attention to any potential systemic risk posed by financial institutions, the failure of which may impair the operation of the financial system or the real economy.\nWhen carrying out its tasks, the Authority shall act independently, objectively and in a non-discriminatory and transparent manner, in the interests of the Union as a whole and shall respect, wherever relevant, the principle of proportionality. The Authority shall be accountable and act with integrity and shall ensure that all stakeholders are treated fairly.\nThe content and form of the Authority’s actions and measures, in particular guidelines, recommendations, opinions, questions and answers, draft regulatory standards and draft implementing standards, shall fully respect the applicable provisions of this Regulation and of the legislative acts referred to in paragraph 2. To the extent permitted and relevant under those provisions, the Authority’s actions and measures shall, in accordance with the principle of proportionality, take due account of the nature, scale and complexity of the risks inherent in the business of a financial institution, undertaking, other subject or financial activity, that is affected by the Authority’s actions and measures.\n7. The Authority shall establish, as an integral part thereof, a Committee advising it as to how, in full compliance with applicable rules, its actions and measures should take account of specific differences prevailing in the sector, pertaining to the nature, scale and complexity of risks, to business models and practice as well as to the size of financial institutions and of markets to the extent that such factors are relevant under the rules considered.",
+        "after": "Article 1\nEstablishment and scope of action\n1. This Regulation establishes a European Supervisory Authority (European Insurance and Occupational Pensions Authority) (hereinafter the Authority’).\n2. The Authority shall act within the powers conferred by this Regulation and within the scope of Directive 2009/138/EC with the exception of Title IV thereof, of Directive 2002/87/EC, Directive (EU) 2016/97\nDirective (EU) 2016/97 of the European Parliament and of the Council of 20 January 2016 on insurance distribution (OJ L 26, 2.2.2016, p. 19). and Directive (EU) 2016/2341\nDirective (EU) 2016/2341 of the European Parliament and of the Council of 14 December 2016 on the activities and supervision of institutions for occupational retirement provision (IORPs) (OJ L 354, 23.12.2016, p. 37). of the European Parliament and of the Council, and, to the extent that those acts apply to insurance undertakings, reinsurance undertakings, institutions for occupational retirement provision and insurance intermediaries, within the relevant parts of Directive 2002/65/EC, including all directives, regulations, and decisions based on those acts, and of any further legally binding Union act which confers tasks on the Authority.\n3. The Authority shall act in the field of activities of insurance undertakings, reinsurance undertakings, financial conglomerates, institutions for occupational retirement provision and insurance intermediaries, in relation to issues not directly covered by the legislative acts referred to in paragraph 2, including matters of corporate governance, auditing and financial reporting, taking into account sustainable business models and the integration of environmental, social and governance related factors, provided that such actions are necessary to ensure the effective and consistent application of those acts.\n4. With regard to institutions for occupational retirement provision, the Authority shall act without prejudice to national social and labour law.\n5. The provisions of this Regulation are without prejudice to the powers of the Commission, in particular under Article 258 TFEU, to ensure compliance with Union law.\n6. The objective of the Authority shall be to protect the public interest by contributing to the short-, medium- and long-term stability and effectiveness of the financial system, for the Union economy, its citizens and businesses. The Authority shall, within its respective competences, contribute to:\n(a) improving the functioning of the internal market, including in particular a sound, effective and consistent level of regulation and supervision,\n(b) ensuring the integrity, transparency, efficiency and orderly functioning of financial markets,\n(c) strengthening international supervisory coordination,\n(d) preventing regulatory arbitrage and promoting equal conditions of competition,\n(e) ensuring that the taking of risks related to insurance, reinsurance and occupational pensions activities is appropriately regulated and supervised,\n(f) enhancing customer and consumer protection; and\n(g) enhancing supervisory convergence across the internal market.\nFor those purposes, the Authority shall contribute to ensuring the consistent, efficient and effective application of the acts referred to in paragraph 2 of this Article, foster supervisory convergence, and provide opinions in accordance with Article 16a to the European Parliament, to the Council, and to the Commission.\nIn the exercise of the tasks conferred upon it by this Regulation, the Authority shall pay particular attention to any potential systemic risk posed by financial institutions, the failure of which may impair the operation of the financial system or the real economy.\nWhen carrying out its tasks, the Authority shall act independently, objectively and in a non-discriminatory and transparent manner, in the interests of the Union as a whole and shall respect, wherever relevant, the principle of proportionality. The Authority shall be accountable and act with integrity and shall ensure that all stakeholders are treated fairly.\nThe content and form of the Authority’s actions and measures, in particular guidelines, recommendations, opinions, questions and answers, draft regulatory standards and draft implementing standards, shall fully respect the applicable provisions of this Regulation and of the legislative acts referred to in paragraph 2. To the extent permitted and relevant under those provisions, the Authority’s actions and measures shall, in accordance with the principle of proportionality, take due account of the nature, scale and complexity of the risks inherent in the business of a financial institution, undertaking, other subject or financial activity, that is affected by the Authority’s actions and measures.\n7. The Authority shall establish, as an integral part thereof, a Committee advising it as to how, in full compliance with applicable rules, its actions and measures should take account of specific differences prevailing in the sector, pertaining to the nature, scale and complexity of risks, to business models and practice as well as to the size of financial institutions and of markets to the extent that such factors are relevant under the rules considered.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 1 PA 2 ALN 2"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -57,18 +60,23 @@
             "display_name": null
           }
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "2010-11-24",
+          "2015-05-20"
+        ],
         "dates_added": [],
         "in_force": "2025-07-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "the text changed beyond its dates, so no date that moved can be read as the application date"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -85,13 +93,47 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "The paragraph describing the Authority's contribution to the work of the European Banking Authority on anti-money-laundering and terrorist-financing matters, including references to Regulation (EU) No 1093/2010 and Directive (EU) 2015/849, has been removed from Article 1(2).",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1094",
+                  "display_name": "Regulation (EU) No 1094/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/79/EC"
+                },
+                "version": "02010R1094-20200101",
+                "location": "AR 1"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20200101#art_1",
+              "label": "Art. 1, 02010R1094-20200101"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1094",
+                  "display_name": "Regulation (EU) No 1094/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/79/EC"
+                },
+                "version": "02010R1094-20250701",
+                "location": "AR 1"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20250701#art_1",
+              "label": "Art. 1, 02010R1094-20250701"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -112,6 +154,7 @@
         "changed_within": [
           "AR 40 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -151,7 +194,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -210,11 +254,14 @@
           "version": "02010R1094-20250701",
           "location": "AR 54"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Establishment",
+        "before": "Article 54\nEstablishment\n1. The Joint Committee of the European Supervisory Authorities is hereby established.\n2. The Joint Committee shall serve as a forum in which the Authority shall cooperate regularly and closely to ensure cross-sectoral consistency, while considering sectoral specificities, with the European Supervisory Authority (European Banking Authority) and the European Supervisory Authority (European Securities and Markets Authority), in particular regarding:\nfinancial conglomerates and, where required by Union law, prudential consolidation,\naccounting and auditing,\nmicro-prudential analyses of cross-sectoral developments, risks and vulnerabilities for financial stability,\nretail investment products,\ncybersecurity,\ninformation and best practice exchange with the ESRB and the other ESAs,\nretail financial services and consumer and investor protection issues,\nadvice by the Committee established in accordance with Article 1(7).\n2a. The Joint Committee may assist the Commission in assessing the conditions and the technical specifications and procedures for ensuring secure and efficient inter-connection of the centralised automated mechanisms pursuant to the report referred in Article 32a(5) of Directive (EU) 2015/849 as well as in the effective interconnection of the national registers under that Directive.\n3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resources to administrative, infrastructure and operational expenses.\n4. In the event that a financial institution reaches across different sectors, the Joint Committee shall resolve disagreements in accordance with Article 56.",
+        "after": "Article 54\nEstablishment\n1. The Joint Committee of the European Supervisory Authorities is hereby established.\n2. The Joint Committee shall serve as a forum in which the Authority shall cooperate regularly and closely to ensure cross-sectoral consistency, while considering sectoral specificities, with the European Supervisory Authority (European Banking Authority) and the European Supervisory Authority (European Securities and Markets Authority), in particular regarding:\nfinancial conglomerates and, where required by Union law, prudential consolidation,\naccounting and auditing,\nmicro-prudential analyses of cross-sectoral developments, risks and vulnerabilities for financial stability,\nretail investment products,\ncybersecurity,\ninformation and best practice exchange with the ESRB and the other ESAs,\nretail financial services and consumer and investor protection issues,\nadvice by the Committee established in accordance with Article 1(7).\n3. The Joint Committee shall have a dedicated staff provided by the ESAs that shall act as a permanent secretariat. The Authority shall contribute adequate resources to administrative, infrastructure and operational expenses.\n4. In the event that a financial institution reaches across different sectors, the Joint Committee shall resolve disagreements in accordance with Article 56.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 54 PA 2a"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -226,14 +273,15 @@
         "dates_added": [],
         "in_force": "2025-07-01",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -250,13 +298,47 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Paragraph 2a, which allowed the Joint Committee to assist the Commission in assessing conditions and technical specifications for interconnecting centralised automated mechanisms and national registers under Directive (EU) 2015/849, has been removed.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1094",
+                  "display_name": "Regulation (EU) No 1094/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/79/EC"
+                },
+                "version": "02010R1094-20200101",
+                "location": "AR 54"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20200101#art_54",
+              "label": "Art. 54, 02010R1094-20200101"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32010R1094",
+                  "display_name": "Regulation (EU) No 1094/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/79/EC"
+                },
+                "version": "02010R1094-20250701",
+                "location": "AR 54"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20250701#art_54",
+              "label": "Art. 54, 02010R1094-20250701"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     }
   ],
   "corroboration": {
@@ -272,7 +354,9 @@
         "signal": "structural_diff",
         "available": true,
         "units": [
-          "AR 40"
+          "AR 1",
+          "AR 40",
+          "AR 54"
         ],
         "note": null,
         "claims": []
@@ -372,23 +456,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 1,
+        "left_units": 3,
         "right_units": 3,
-        "shared": 1,
+        "shared": 3,
         "precision": 1.0,
-        "recall": 0.3333333333333333,
-        "f1": 0.5,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 1,
+        "left_units": 3,
         "right_units": 3,
-        "shared": 1,
+        "shared": 3,
         "precision": 1.0,
-        "recall": 0.3333333333333333,
-        "f1": 0.5,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 0
       },
       {
@@ -403,62 +487,9 @@
         "kind_mismatches": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 1",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 54",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
-    "metadata_only_units": [
-      "AR 1",
-      "AR 54"
-    ]
+    "disagreements": [],
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -506,7 +537,32 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 9448,
+        "output_tokens": 341,
+        "requests": 2,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 1",
+      "occurrence": 0,
+      "digest": "sha256:f55102ea13e1bc5e8a711c4349ae380585a2039c9951b4208ca15ca65511bfd4"
+    },
+    {
+      "location": "AR 54",
+      "occurrence": 0,
+      "digest": "sha256:610af0270e48999261382b5ac813558c0d4d2859699eea97a26e53083a7715c6"
+    }
+  ]
 }
