@@ -11985,22 +11985,22 @@ It also adds a second paragraph specifying conditions under which such permissio
 ### `02013R0575-20220410` → `02013R0575-20220708`
 
 - **Act** `eu:32013R0575` · **In force** 2022-07-08 · **Detected** 2026-08-13
-- **Touched** 7 provisions — 6 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 721 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Diff** 0 inserted · 6 modified · 1 deleted · 0 renumbered · 0 deferred · 704 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20220410` · `v2` = `02013R0575-20220708`
 
 ---
 
 **MODIFIED · Art. 129 — Exposures in the form of covered bonds** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 129 PA 1 ALN 1`, `AR 129 PA 1 ALN 1 PTA (c)`, `AR 129 PA 1 ALN 1 PTA (c) PTI (i)`, `AR 129 PA 1 ALN 1 PTA (c) PTI (ii)`, `AR 129 PA 1 ALN 1 PTA (d)`, `AR 129 PA 1 ALN 1 PTA (d) PTI (i)`, `AR 129 PA 1 ALN 1 PTA (d) PTI (ii)`, `AR 129 PA 1 ALN 1 PTA (f)`, `AR 129 PA 1 ALN 1 PTA (f) PTI (i)`, `AR 129 PA 1 ALN 1 PTA (f) PTI (ii)`, `AR 129 PA 1 ALN 2`, `AR 129 PA 1a`, `AR 129 PA 1b`, `AR 129 PA 1c`, `AR 129 PA 1d`, `AR 129 PA 3 ALN 1`, `AR 129 PA 3a`, `AR 129 PA 3b`, `AR 129 PA 6 ALN 1`, `AR 129 PA 7 ALN 1`, `AR 129 PA 7 ALN 1 PTA (a)`, `AR 129 PA 7 ALN 1 PTA (b)` · *dates* +2019-11-27 +2019-12-18 +2022-07-08 · *amended by* `32019R2160`
+*within* `AR 129 PA 1 ALN 1`, `AR 129 PA 1 ALN 1 PTA (c)`, `AR 129 PA 1 ALN 1 PTA (c) PTI (i)`, `AR 129 PA 1 ALN 1 PTA (c) PTI (ii)`, `AR 129 PA 1 ALN 1 PTA (d)`, `AR 129 PA 1 ALN 1 PTA (d) PTI (i)`, `AR 129 PA 1 ALN 1 PTA (d) PTI (ii)`, `AR 129 PA 1 ALN 1 PTA (f)`, `AR 129 PA 1 ALN 1 PTA (f) PTI (i)`, `AR 129 PA 1 ALN 1 PTA (f) PTI (ii)`, `AR 129 PA 1 ALN 2`, `AR 129 PA 1 ALN 3`, `AR 129 PA 1a`, `AR 129 PA 1b`, `AR 129 PA 1c`, `AR 129 PA 1d`, `AR 129 PA 3 ALN 1`, `AR 129 PA 3a`, `AR 129 PA 3b`, `AR 129 PA 6 ALN 1`, `AR 129 PA 7 ALN 1`, `AR 129 PA 7 ALN 1 PTA (a)`, `AR 129 PA 7 ALN 1 PTA (b)` · *dates* +2019-11-27 +2019-12-18 +2022-07-08 · *amended by* `32019R2160`
 
-The definition of eligible covered bonds is changed from a reference to Article 52(4) of Directive 2009/65/EC to a reference to point (1) of Article 3 of Directive (EU) 2019/2162, and the underlying requirements are now tied to paragraphs 3, 3a and 3b instead of paragraph 7. [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_129) [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_129)
+The eligibility test in paragraph 1 is changed from a reference to bonds under Article 52(4) of Directive 2009/65/EC to a reference to covered bonds defined under Directive (EU) 2019/2162, and the collateral categories in points (c), (d) and (f) are rewritten, with the former point (c) exposure-to-institutions rules and the former senior-units sub-points removed and replaced by new credit-quality-step and short-term-deposit/derivative conditions. [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_129) [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_129)
 
-Point (c) on exposures to institutions is rewritten to cover exposures to credit institutions qualifying for credit quality steps 1, 2 or 3 with new short-term deposit and derivative-contract sub-conditions, point (d) is narrowed to residential-property-secured loans only, and point (f) is reworded to remove the separate senior-units sub-point while keeping the commercial immovable property loan-to-value provisions. [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_129) [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_129)
+New paragraphs 1a, 1b, 1c and 1d are added setting out exposure limits by credit quality step for institutions, an exclusion for certain covered-bond collateral uses, and loan-by-loan application rules for the 80% and 60%/70% limits, while paragraph 3 is reworded to add a frequency requirement for property and ship valuations and new paragraphs 3a and 3b introduce overcollateralisation and substitution-asset rules referencing Directive (EU) 2019/2162. [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_129)
 
-New paragraphs 1a to 1d, 3a and 3b are added setting out exposure limits by credit quality step, a loan-by-loan application rule for the 80% and 60%/70% limits, an overcollateralisation requirement, and rules on substitution assets, while paragraphs 6 and 7 are revised to reference these new paragraphs and to set 8 July 2022 as the date for the grandfathering rule in paragraph 7. [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_129) [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_129)
+Paragraph 6 is reworded to also exempt covered bonds issued before 31 December 2007 from the new paragraphs 1a, 3a and 3b, and paragraph 7 is replaced so that it no longer concerns portfolio information disclosure but instead exempts covered bonds issued before 8 July 2022 from paragraphs 3a and 3b. [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_129) [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_129)
 
 *before* (`02013R0575-20220410`)
 
@@ -12018,13 +12018,13 @@ New paragraphs 1a to 1d, 3a and 3b are added setting out exposure limits by cred
 > 1. To be eligible for the preferential treatment set out in paragraphs 4 and 5 of this Article, covered bonds as defined in point (1) of Article 3 of Directive (EU) 2019/2162 of the European Parliament and of the Council
 > Directive (EU) 2019/2162 of the European Parliament and of the Council of 27 November 2019 on the issue of covered bonds and covered bond public supervision and amending Directives 2009/65/EC and 2014/59/EU (OJ L 328, 18.12.2019, p. 29). shall meet the requirements set out in paragraphs 3, 3a and 3b of this Article and shall be collateralised by any of the following eligible assets:
 > (a) exposures to or guaranteed by central governments, the ESCB central banks, public sector entities, regional governments or local authorities in the Union;
-> (b) exposures to or guaranteed by third country central governments, third-country central banks, multilateral development banks, international organisations that qualify for the credit quality step 1 as set out in this Chapter, and exposures to or guaranteed by third-country public sector entities, third-country regional governments or third-country local authorities that are risk weighted as exposures to institutions or central governments and central banks in accordance with Article 115(1) or (2), or Article 116(1), (2) or (4) respectively and that qualify for the credit quality step 1 as set out in this Chapter, and exposures within the meaning of this point that qualify […truncated by emendrix: 10516 characters omitted…]
+> (b) exposures to or guaranteed by third country central governments, third-country central banks, multilateral development banks, international organisations that qualify for the credit quality step 1 as set out in this Chapter, and exposures to or guaranteed by third-country public sector entities, third-country regional governments or third-country local authorities that are risk weighted as exposures to institutions or central governments and central banks in accordance with Article 115(1) or (2), or Article 116(1), (2) or (4) respectively and that qualify for the credit quality step 1 as set out in this Chapter, and exposures within the meaning of this point that qualify […truncated by emendrix: 10048 characters omitted…]
 
 **MODIFIED · Art. 416 — Reporting on liquid assets** · applies from: unchanged
 
 *within* `AR 416 PA 2 ALN 1 PTA (a) PTI (ii)` · *amended by* `32019R2160`
 
-In point (ii) of Article 416(2)(1)(a), the reference to bonds referred to in Article 52(4) of Directive 2009/65/EC has been replaced with a reference to covered bonds as defined in point (1) of Article 3 of Directive (EU) 2019/2162. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_416)
+Point (ii) of Article 416(2)(1)(a) changes its reference from bonds under Article 52(4) of Directive 2009/65/EC to covered bonds as defined in point (1) of Article 3 of Directive (EU) 2019/2162. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220708#art_416)
 
 *before* (`02013R0575-20220410`)
 
@@ -12039,7 +12039,7 @@ In point (ii) of Article 416(2)(1)(a), the reference to bonds referred to in Art
 > (iii) the Bank for International Settlements, the International Monetary Fund, the Commission and multilateral development banks;
 > (iv) the European Financial Stability Facility and the European Stability Mechanism;
 > (d) transferable assets that are of high liquidity and credit quality;
-> (e) standby credit facilities granted by central banks with […truncated by emendrix: 7192 characters omitted…]
+> (e) standby credit facilities granted by central banks with […truncated by emendrix: 6716 characters omitted…]
 
 *after* (`02013R0575-20220708`)
 
@@ -12054,7 +12054,7 @@ In point (ii) of Article 416(2)(1)(a), the reference to bonds referred to in Art
 > (iii) the Bank for International Settlements, the International Monetary Fund, the Commission and multilateral development banks;
 > (iv) the European Financial Stability Facility and the European Stability Mechanism;
 > (d) transferable assets that are of high liquidity and credit quality;
-> (e) standby credit facilities granted by central banks with […truncated by emendrix: 7206 characters omitted…]
+> (e) standby credit facilities granted by central banks with […truncated by emendrix: 6730 characters omitted…]
 
 **MODIFIED · Art. 425 — Inflows** · applies from: unchanged
 
@@ -12174,17 +12174,25 @@ Point (h)(iii) now specifies that the eligible bonds under Article 129(4) or (5)
 > (iv) clients not referred to in points (i) and (ii) other than financial customers;
 > (v) clients not referred to in points (i), (ii) and (iii) that are financial customers, and thereof separately those that are credit institut […truncated by emendrix: 712 characters omitted…]
 
-**MODIFIED · Art. 496** · applies from: unknown
+**DELETED · Art. 496 — Own funds requirements for covered bonds** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2160`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 496, which allowed competent authorities to waive the 10% limit for certain senior units issued by French Fonds Communs de Créances or equivalent securitisation entities under specified conditions, and which set transitional risk-weight and credit quality treatment for certain senior unsecured exposures until 31 December 2014, no longer appears in the later version of the text. [Art. 496, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20220410#art_496)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20220410`)
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+> Article 496
+> Own funds requirements for covered bonds
+> 1. Competent authorities may waive in full or in part the 10 % limit for senior units issued by French Fonds Communs de Créances or by securitisation entities which are equivalent to French Fonds Communs de Créances laid down in points (d) and (f) of Article 129(1), provided that both of the following conditions are fulfilled:
+> (a) the securitised residential property or commercial immovable property exposures were originated by a member of the same consolidated group of which the issuer of the covered bonds is a member, or by an entity affiliated to the same central body to which the issuer of the covered bonds is affiliated, where that common group membership or affiliation shall be determined at the time the senior units are made collateral for covered bonds;
+> (b) a member of the same consolidated group of which the issuer of the covered bonds is a member, or an entity affiliated to the same central body to which the issuer of the covered bonds is affiliated, retains the whole first loss tranche supporting those senior units.
+> 2. Until 31 December 2014, for the purposes of point (c) of Article 129(1), the senior unsecured exposures of institutions which qualified for a 20 % risk weight under national law before 28 June 2013 shall be considered to qualify for credit quality step 1.
+> 3. Until 31 December 2014, for the purposes of Article 129(5), the senior unsecured exposures of institutions which qualified for a 20 % risk wei […truncated by emendrix: 96 characters omitted…]
+
+**MODIFIED · Annex III — Items subject to supplementary reporting of liquid assets** · applies from: unchanged
 
 *within* `AN III PO 6 PTA (c)` · *amended by* `32019R2160`
 
