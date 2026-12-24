@@ -5894,13 +5894,15 @@ Table entries: 0 added, 2 amended, 0 removed: Index No 648-055-00-5, Index No 64
 
 ---
 
-**MODIFIED · Art. 14 — Specific rules for the classification of mixtures** · applies from: unchanged
+**MODIFIED · Art. 14 — Specific rules for the classification of mixtures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 14 PA 2 ALN 1 PTA (b)`
+*within* `AR 14 PA 2 ALN 1 PTA (b)`, `AR 14 PA 2 ALN 1 PTA (c)` · *dates* -1975-05-20
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The only visible change is the punctuation ending point (b) of Article 14(2)(1), which switches from a semicolon to a full stop. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#art_14)
+The provision no longer contains the point allowing a mixture placed on the market as an aerosol dispenser to rely on satisfying Article 8(1a) of Council Directive 75/324/EEC, along with its accompanying Official Journal reference. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#art_14)
+
+The remaining text of Article 14(2), covering the exemption based on none of the substances possessing explosive, oxidising or flammable properties and the exemption based on scientific evidence about a change in composition, is unchanged in wording. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#art_14)
 
 *before* (`02008R1272-20150101`)
 
@@ -5927,8 +5929,6 @@ The only visible change is the punctuation ending point (b) of Article 14(2)(1),
 > 2. A mixture need not be classified for explosive, oxidising, or flammable properties as referred to in Part 2 of Annex I provided that any of the following requirements are met:
 > (a) none of the substances in the mixture possesses any of those properties and, on the basis of the information available to the supplier, the mixture is unlikely to present hazards of this kind;
 > (b) in the event of a change in the composition of a mixture, scientific evidence indicates that an evaluation of the information on the mixture will not lead to a change in classification.
-> (c) where a mixture is placed on the market in the form of an aerosol dispenser, it satisfies Article 8(1a) of Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers
-> OJ L 147, 9.6.1975, p. 40..
 
 **MODIFIED · Art. 23 — Derogations from labelling requirements for special cases** · applies from: unchanged
 
@@ -5997,15 +5997,15 @@ A new provision was added to paragraph 2 stating that where a liquid consumer la
 
 **MODIFIED · Annex I — CLASSIFICATION AND LABELLING REQUIREMENTS FOR HAZARDOUS SUBSTANCES AND MIXTURES** · applies from: unchanged
 
-*within* `AN I SCT 1 SCT 1.3 SCT 1.3.6`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.5`, `AN I SCT 2 SCT 2.1 SCT 2.1.2`, `AN I SCT 2 SCT 2.1 SCT 2.1.3`, `AN I SCT 2 SCT 2.1 SCT 2.1.4 SCT 2.1.4.2`, `AN I SCT 2 SCT 2.1 SCT 2.1.4 PTA (a)`, `AN I SCT 2 SCT 2.2`, `AN I SCT 2 SCT 2.2 SCT 2.2.1`, `AN I SCT 2 SCT 2.2 SCT 2.2.2`, `AN I SCT 2 SCT 2.2 SCT 2.2.3`, `AN I SCT 2 SCT 2.2 SCT 2.2.4`, `AN I SCT 2 SCT 2.3`, `AN I SCT 2 SCT 2.3 SCT 2.3.2`, `AN I SCT 2 SCT 2.3 SCT 2.3.3`, `AN I SCT 2 SCT 2.3 SCT 2.3.4`, `AN I SCT 2 SCT 2.4 SCT 2.4.2`, `AN I SCT 2 SCT 2.4 SCT 2.4.4`, `AN I SCT 2 SCT 2.5 SCT 2.5.1`, `AN I SCT 2 SCT 2.5 SCT 2.5.2`, `AN I SCT 2 SCT 2.5 SCT 2.5.4`, `AN I SCT 2 SCT 2.7 SCT 2.7.2`, `AN I SCT 2 SCT 2.8 SCT 2.8.2 PTA (e)`, `AN I SCT 2 SCT 2.8 SCT 2.8.2 SCT 2.8.2.4`, `AN I SCT 2 SCT 2.8 SCT 2.8.4`, `AN I SCT 2 SCT 2.8 SCT 2.8.4 PTA (a)`, `AN I SCT 2 SCT 2.8 SCT 2.8.4 PTA (b)`, `AN I SCT 2 SCT 2.9 SCT 2.9.2`, `AN I SCT 2 SCT 2.10 SCT 2.10.2`, `AN I SCT 2 SCT 2.11 SCT 2.11.2`, `AN I SCT 2 SCT 2.12 SCT 2.12.2`, `AN I SCT 2 SCT 2.13 SCT 2.13.2`, `AN I SCT 2 SCT 2.13 SCT 2.13.4`, `AN I SCT 2 SCT 2.14 SCT 2.14.2`, `AN I SCT 2 SCT 2.15 SCT 2.15.2 PTA (g)`, `AN I SCT 2 SCT 2.15 SCT 2.15.2 SCT 2.15.2.3`, `AN I SCT 2 SCT 2.15 SCT 2.15.2 SCT 2.15.2.3 PTA (b)`, `AN I SCT 2 SCT 2.15 SCT 2.15.4`, `AN I SCT 2 SCT 2.16 SCT 2.16.2`, `AN I SCT 2 SCT 2.16 SCT 2.16.3`, `AN I SCT 2 SCT 2.16 SCT 2.16.4`, `AN I SCT 3 SCT 3.1 SCT 3.1.2`, `AN I SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.6 SCT 3.1.3.6.2`, `AN I SCT 3 SCT 3.1 SCT 3.1.4`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.4`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3`, `AN I SCT 3 SCT 3.4 SCT 3.4.3 SCT 3.4.3.3`, `AN I SCT 3 SCT 3.4 SCT 3.4.4`, `AN I SCT 3 SCT 3.5 SCT 3.5.3 SCT 3.5.3.1`, `AN I SCT 3 SCT 3.5 SCT 3.5.4`, `AN I SCT 3 SCT 3.6 SCT 3.6.3 SCT 3.6.3.1`, `AN I SCT 3 SCT 3.6 SCT 3.6.4`, `AN I SCT 3 SCT 3.7 SCT 3.7.3 SCT 3.7.3.1`, `AN I SCT 3 SCT 3.7 SCT 3.7.4`, `AN I SCT 3 SCT 3.8 SCT 3.8.4`, `AN I SCT 3 SCT 3.9 SCT 3.9.2 SCT 3.9.2.9`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.4 SCT 4.1.3.4.3`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.5 SCT 4.1.3.5.5.5 SCT 4.1.3.5.5.5.1`
+*within* `AN I SCT 1 SCT 1.3 SCT 1.3.6`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.5`, `AN I SCT 2 SCT 2.1 SCT 2.1.2`, `AN I SCT 2 SCT 2.1 SCT 2.1.2 PTA (f)`, `AN I SCT 2 SCT 2.1 SCT 2.1.3`, `AN I SCT 2 SCT 2.1 SCT 2.1.4 SCT 2.1.4.2`, `AN I SCT 2 SCT 2.1 SCT 2.1.4 PTA (a)`, `AN I SCT 2 SCT 2.2`, `AN I SCT 2 SCT 2.2 SCT 2.2.1`, `AN I SCT 2 SCT 2.2 SCT 2.2.2`, `AN I SCT 2 SCT 2.2 SCT 2.2.3`, `AN I SCT 2 SCT 2.2 SCT 2.2.4`, `AN I SCT 2 SCT 2.3`, `AN I SCT 2 SCT 2.3 SCT 2.3.2`, `AN I SCT 2 SCT 2.3 SCT 2.3.3`, `AN I SCT 2 SCT 2.3 SCT 2.3.4`, `AN I SCT 2 SCT 2.4 SCT 2.4.2`, `AN I SCT 2 SCT 2.4 SCT 2.4.4`, `AN I SCT 2 SCT 2.5 SCT 2.5.1`, `AN I SCT 2 SCT 2.5 SCT 2.5.2`, `AN I SCT 2 SCT 2.5 SCT 2.5.4`, `AN I SCT 2 SCT 2.7 SCT 2.7.2`, `AN I SCT 2 SCT 2.8 SCT 2.8.2 PTA (e)`, `AN I SCT 2 SCT 2.8 SCT 2.8.2 SCT 2.8.2.4`, `AN I SCT 2 SCT 2.8 SCT 2.8.4`, `AN I SCT 2 SCT 2.8 SCT 2.8.4 PTA (a)`, `AN I SCT 2 SCT 2.8 SCT 2.8.4 PTA (b)`, `AN I SCT 2 SCT 2.9 SCT 2.9.2`, `AN I SCT 2 SCT 2.10 SCT 2.10.2`, `AN I SCT 2 SCT 2.11 SCT 2.11.2`, `AN I SCT 2 SCT 2.12 SCT 2.12.2`, `AN I SCT 2 SCT 2.13 SCT 2.13.2`, `AN I SCT 2 SCT 2.13 SCT 2.13.4`, `AN I SCT 2 SCT 2.14 SCT 2.14.2`, `AN I SCT 2 SCT 2.15 SCT 2.15.2 PTA (g)`, `AN I SCT 2 SCT 2.15 SCT 2.15.2 SCT 2.15.2.3`, `AN I SCT 2 SCT 2.15 SCT 2.15.2 SCT 2.15.2.3 PTA (b)`, `AN I SCT 2 SCT 2.15 SCT 2.15.4`, `AN I SCT 2 SCT 2.16 SCT 2.16.2`, `AN I SCT 2 SCT 2.16 SCT 2.16.3`, `AN I SCT 2 SCT 2.16 SCT 2.16.4`, `AN I SCT 3 SCT 3.1 SCT 3.1.2`, `AN I SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.6 SCT 3.1.3.6.2`, `AN I SCT 3 SCT 3.1 SCT 3.1.4`, `AN I SCT 3 SCT 3.2 SCT 3.2.3 SCT 3.2.3.3`, `AN I SCT 3 SCT 3.2 SCT 3.2.4`, `AN I SCT 3 SCT 3.3 SCT 3.3.3 SCT 3.3.3.3`, `AN I SCT 3 SCT 3.4 SCT 3.4.3 SCT 3.4.3.3`, `AN I SCT 3 SCT 3.4 SCT 3.4.4`, `AN I SCT 3 SCT 3.5 SCT 3.5.3 SCT 3.5.3.1`, `AN I SCT 3 SCT 3.5 SCT 3.5.4`, `AN I SCT 3 SCT 3.6 SCT 3.6.3 SCT 3.6.3.1`, `AN I SCT 3 SCT 3.6 SCT 3.6.4`, `AN I SCT 3 SCT 3.7 SCT 3.7.3 SCT 3.7.3.1`, `AN I SCT 3 SCT 3.7 SCT 3.7.4`, `AN I SCT 3 SCT 3.8 SCT 3.8.4`, `AN I SCT 3 SCT 3.9 SCT 3.9.2 SCT 3.9.2.9`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.4 SCT 4.1.3.4.3`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.5 SCT 4.1.3.5.5.5 SCT 4.1.3.5.5.5.1`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-A new sub-section 1.3.6 was added covering substances or mixtures classified as corrosive to metals but not corrosive to skin and/or eyes, stating that in finished consumer packaging they do not require the GHS05 pictogram on the label. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
+A new section 1.3.6 was added exempting substances or mixtures classified as corrosive to metals but not corrosive to skin and/or eyes, when in the finished state as packaged for consumer use, from carrying the GHS05 hazard pictogram on the label. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
 
-New sub-sections 1.5.2.4 and 1.5.2.5 were added, introducing an exemption from certain Article 17 labelling requirements for inner packaging not exceeding 10 ml supplied for scientific research, development or quality control, subject to specified conditions and a listed pictogram requirement, and excluding substances or mixtures within the scope of Regulation (EC) No 1107/2009 or (EU) No 528/2012 from that exemption. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
+New sections 1.5.2.4 and 1.5.2.5 were added, introducing a labelling exemption for inner packaging not exceeding 10 ml supplied for scientific research and development or quality control analysis, specifying which pictograms must still appear, and stating that this exemption does not apply to substances or mixtures within the scope of Regulation (EC) No 1107/2009 or (EU) No 528/2012. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
 
-Section 2.2 was retitled to include chemically unstable gases, its definition sub-section was renumbered and split into 2.2.1.1 and a new 2.2.1.2 defining a chemically unstable gas, and several references to the UN Recommendations on the Transport of Dangerous Goods, Manual of Tests and Criteria were shortened to "UN RTDG, Manual of Tests and Criteria"; the remainder of the differences in the listed sub-provisions falls beyond the point where the supplied text is truncated. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
+Section 2.2 on flammable gases was retitled to include chemically unstable gases, its former single definition in 2.2.1 was split into numbered sections 2.2.1.1 and a new 2.2.1.2 defining a chemically unstable gas, and several cross-references to the UN Recommendations on the Transport of Dangerous Goods were shortened to the abbreviation UN RTDG; the excerpt is cut off before the remainder of section 2.2.2 can be compared. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
 
 *before* (`02008R1272-20150101`)
 
@@ -6026,7 +6026,7 @@ Section 2.2 was retitled to include chemically unstable gases, its definition su
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 301332 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 301247 characters omitted…]
 
 *after* (`02008R1272-20150601`)
 
@@ -6047,15 +6047,17 @@ Section 2.2 was retitled to include chemically unstable gases, its definition su
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305653 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 305557 characters omitted…]
 
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
-*within* `AN II SCT 3`, `AN II SCT 3 SCT 3.2.1`, `AN II SCT 3 SCT 3.2.2`, `AN II SCT 3 PTI (i)`, `AN II SCT 3 PTI (ii)`, `AN II SCT 3 PTI (iii)`, `AN II SCT 3 PTI (iv)`, `AN II SCT 3 SCT 3.2` · *amended by* `32014R1297`
+*within* `AN II SCT 1 SCT 1.1 SCT 1.1.2`, `AN II SCT 3`, `AN II SCT 3 SCT 3.2.1`, `AN II SCT 3 SCT 3.2.2`, `AN II SCT 3 PTI (i)`, `AN II SCT 3 PTI (ii)`, `AN II SCT 3 PTI (iii)`, `AN II SCT 3 PTI (iv)`, `AN II SCT 3 SCT 3.2` · *amended by* `32014R1297`
 
-Section 3.2 on tactile warnings has been restructured: the list of hazard classes triggering a tactile warning is now numbered as section 3.2.1.1 and its wording on flammability categories has changed to refer separately to flammable gases, flammable liquids categories 1 or 2, and flammable solids, while the exclusion for aerosols and sealed spray containers relating to aspiration hazard is now set out as a new section 3.2.1.2 alongside the existing exclusion for transportable gas receptacles, and the reference to flammable aerosols exclusions has been removed. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_II)
+Section 1.1.2 (EUH006, explosive with or without contact with air) has been removed from Part 1 of Annex II, with the remaining entries retaining their original numbering. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_II)
 
-The former section 3.2.2 provisions on tactile warning device specifications are retained but renumbered without its former sub-numbering, and a wholly new section 3.3 has been added setting out packaging requirements for liquid consumer laundry detergents in soluble packaging for single use, including outer packaging requirements at points (i) to (iv) and soluble packaging requirements at points (i) to (iii). [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_II)
+Section 3.2 on tactile warnings has been restructured, adding a new numbered subsection 3.2.1.1 with an expanded and reworded list of hazard categories triggering a tactile warning, and a new subsection 3.2.1.2 replacing the former 3.2.2.1 exemptions, including a rewording of the aerosol and spray-attachment exemption and removal of the explicit flammable-aerosol-category wording. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_II)
+
+A new section 3.3, with subsections 3.3.1 to 3.3.3 including points (i) to (iv), has been added setting out requirements for outer and soluble packaging of liquid consumer laundry detergents supplied in single-use soluble packs. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_II)
 
 *before* (`02008R1272-20150101`)
 
@@ -6094,24 +6096,22 @@ The former section 3.2.2 provisions on tactile warning device specifications are
 > 1.1. Physical properties
 > 1.1.1. EUH001 — Explosive when dry
 > For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.3. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.4. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 14803 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due t […truncated by emendrix: 14653 characters omitted…]
 
 **MODIFIED · Annex III — LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS** · applies from: unchanged
 
-*within* `AN III SCT 1`
+*within* `AN III SCT 1`, `AN III SCT 2`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The heading for hazard code H222/H223 was changed from "Flammable aerosols" to "Aerosols" in the physical hazards table. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
+The heading for hazard code H222 and H223 changed from "Flammable aerosols" to "Aerosols", and the table entry for H223 dropped the Croatian (HR) translation line that was present before. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
 
-A new entry for hazard statement H229, covering pressurised containers that may burst if heated, was added under the Aerosols heading, along with new entries H230 and H231 covering flammable gases including chemically unstable gases. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
+Two new hazard statement entries, H229 and H230/H231, were added after H228 with their full multilingual text, covering pressurised aerosol containers and flammable gases reacting explosively in the absence of air. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
 
-In the earlier text the Croatian translation was present for H223, while in the later text that Croatian line is absent from the corresponding entry. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
+The remainder of the table, including entries such as H240 onward, otherwise retains the same wording as before, and the text supplied is truncated before any further differences can be seen. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
 
 *before* (`02008R1272-20150101`)
 
@@ -6126,9 +6126,7 @@ In the earlier text the Croatian translation was present for H223, while in the 
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -6142,7 +6140,12 @@ In the earlier text the Croatian translation was present for H223, while in the 
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 164345 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 162925 characters omitted…]
 
 *after* (`02008R1272-20150601`)
 
@@ -6157,9 +6160,7 @@ In the earlier text the Croatian translation was present for H223, while in the 
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -6173,7 +6174,12 @@ In the earlier text the Croatian translation was present for H223, while in the 
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 169341 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 166712 characters omitted…]
 
 **MODIFIED · Annex IV — LIST OF PRECAUTIONARY STATEMENTS** · applies from: unchanged
 
@@ -6181,11 +6187,11 @@ In the earlier text the Croatian translation was present for H223, while in the 
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The after text adds three introductory paragraphs explaining how square brackets, the backslash/diagonal mark, and three full stops are to be read in column (2) of the precautionary statement tables, none of which appear in the before text. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
+The after text adds introductory explanatory notes describing how square brackets, the backslash/diagonal mark, and three full stops are to be read within column (2) of the precautionary statement tables, none of which appear in the before text. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
 
-Numerous entries in Table 6.2 and Table 6.3 are reworded or extended, for example P202 gains an added hazard class/category row for flammable gases, P244, P251, P260-P285 wording and cross-references are altered, and several response codes such as P310-P312, P321, P340, P352, P361-P364 and combined codes like P308+P311 and P361+P364 are rephrased or newly introduced compared with the before text. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
+Beyond that added explanatory passage, numerous individual entries across the prevention, response, storage and disposal tables have altered wording, hazard class/category references, and conditions for use, such as changes to codes P211, P220, P244, P251, P280, P284, P310 through P313, P340, P352, P361 through P364, P410 and P412, compared with the corresponding entries in the before text. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
 
-Table 6.4 storage entries such as P410, P411 and P412 and their combined codes are also changed, replacing references to aerosols/gases and temperature limits with revised wording and additional conditions for use not present in the before text. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
+The text supplied is truncated before the end of the language tables in both versions, so further differences in the remaining multilingual phrase listings cannot be described. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
 
 *before* (`02008R1272-20150101`)
 
@@ -6211,7 +6217,7 @@ Table 6.4 storage entries such as P410, P411 and P412 and their combined codes a
 > P202 Do not handle until all safety precautions have been read and understood. Explosives (section 2.1) Unstable explosive Germ cell mutagenicity (section 3.5) 1A, 1B, 2
 > Carcinogenicity (section 3.6) 1A, 1B, 2
 > Reproductive toxicity (section 3.7) 1A, 1B, 2
-> P210 Keep away from heat, hot surfaces, sparks, ope […truncated by emendrix: 228883 characters omitted…]
+> P210 Keep away from heat, hot surfaces, sparks, ope […truncated by emendrix: 228838 characters omitted…]
 
 *after* (`02008R1272-20150601`)
 
@@ -6231,7 +6237,7 @@ Table 6.4 storage entries such as P410, P411 and P412 and their combined codes a
 > P103 Read label before use. as appropriate Consumer products
 > Table 6.2
 > Precautionary statements — Prevention
-> Code Prevention […truncated by emendrix: 233678 characters omitted…]
+> Code Prevention […truncated by emendrix: 214059 characters omitted…]
 
 **MODIFIED · Annex V — HAZARD PICTOGRAMS** · applies from: unchanged
 
@@ -6359,13 +6365,13 @@ In section 3.1 the aquatic environment hazard labels are reworded, changing "Acu
 
 *within* `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.1 SCT 1.1.2.1.1`, `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.1 SCT 1.1.2.1.2`, `AN VI SCT 1 SCT 1.2 SCT 1.2.3`, `AN VI SCT 3` · *amended by* `32014R0605`
 
-Table entries: 28 added, 186 amended (169 only in spacing, dash forms or accents), 0 removed: Index No 006-086-00-6, Index No 015-154-00-4, Index No 015-192-00-1, Index No 050-028-00-2, Index No 050-029-00-8, Index No 601-023-00-4, Index No 601-026-00-0, Index No 601-088-00-9, Index No 601-089-00-4, Index No 603-061-00-7 and 204 more
+Table entries: 28 added, 186 amended (169 only in spacing, dash forms or accents), 3 removed: Index No 006-086-00-6, Index No 015-154-00-4, Index No 015-188-00-X, Index No 015-192-00-1, Index No 050-028-00-2, Index No 050-029-00-8, Index No 601-015-00-0, Index No 601-023-00-4, Index No 601-026-00-0, Index No 601-088-00-9 and 207 more
 
-Table 1.1 in section 1.1.2.1.1 adds new hazard class and category codes, splitting the former 'Flammable aerosol' row into separate Chemically Unstable Gas categories A and B alongside the Flam. Gas 1 and 2 codes, and replacing the 'Flammable aerosol' entries with a broader 'Aerosol' class containing three categories. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
+Table 1.1 of section 1.1.2.1.1 adds new hazard class and category codes for chemically unstable gases and replaces the former flammable aerosol categories with a renamed aerosol class split into three categories instead of two. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
 
-Section 1.1.2.1.2 rewords the sentence describing how letters are added to hazard statement codes, now saying the letters are added to the 3-digit hazard statement code for further differentiations rather than simply to the 3-digit code. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
+Section 1.1.2.1.2 rewords the explanation of how letters are added to the hazard statement code without changing the list of additional codes themselves. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
 
-Section 1.2.3 rewrites its description of hazard statements H360 and H361, changing the phrase about fertility and development, altering how replacement of the general hazard statement is described, and adding new text about the consequence of an unmentioned differentiation and a reference to the obligations in Article 4(3), while the Part 3 introductory text and Table 3.1 entries shown remain textually the same apart from the truncation point being reached earlier in the after text. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
+Section 1.2.3 rewrites the description of how hazard statements H360 and H361 relate to fertility and developmental effects, changing the wording about replacing the general hazard statement with a specific one and adding a reference to the obligations in Article 4(3) for differentiations not mentioned, in place of the prior wording about proven non-relevance. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
 
 *before* (`02008R1272-20150101`)
 
@@ -6378,7 +6384,7 @@ Section 1.2.3 rewrites its description of hazard statements H360 and H361, chang
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1964972 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1957701 characters omitted…]
 
 *after* (`02008R1272-20150601`)
 
@@ -6391,7 +6397,7 @@ Section 1.2.3 rewrites its description of hazard statements H360 and H361, chang
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1971044 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1962537 characters omitted…]
 
 **MODIFIED · Annex VII — Translation table from classification under Directive 67/548/EEC to classification under this Regulation** · applies from: unchanged
 
@@ -6399,9 +6405,11 @@ Section 1.2.3 rewrites its description of hazard statements H360 and H361, chang
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-Note 4 under Table 1.1 now describes H360 and H361 as indicating a general concern for effects on fertility and/or development rather than for reproductive properties related to fertility and developmental effects separately. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VII)
+Note 4 is reworded: it now describes H360 and H361 as indicating a general concern for effects on fertility and/or development, states that the general hazard statement can be replaced by one indicating the specific effect of concern in accordance with section 1.1.2.1.2 of Annex VI, and adds a sentence about the obligations in Article 4(3) applying when the other differentiation is not mentioned due to evidence, inconclusive data or no data. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VII)
 
-The explanation of when the general hazard statement can be replaced now refers to the specific effect of concern in accordance with section 1.1.2.1.2 of Annex VI, replacing the prior wording about fertility or developmental effects being proven not relevant, and it adds a new sentence stating that when the other differentiation is not mentioned this is due to evidence proving no such effect, inconclusive data or no data, with the obligations in Article 4(3) applying for that differentiation. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VII)
+The earlier version of Note 4 instead spoke of the hazard statements relating to reproductive properties linked to fertility and developmental effects, and referred to replacement of the general statement by reference to Annex I, section 3.7, where fertility or developmental effects were proven not relevant. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VII)
+
+In Table 1.2, the row translating R6 under Directive 67/548/EEC into EUH006 under this Regulation, present in the earlier text, no longer appears in the later text. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VII)
 
 *before* (`02008R1272-20150101`)
 
@@ -6433,7 +6441,7 @@ The explanation of when the general hazard statement can be replaced now refers 
 > Note 2
 > It is recommended to classify in Category 1B even if it also could be possible that 1C could be applicable for certain cases. Going back to original data, may not result in a possibility to distinguish between Category 1B or 1C, since the exposure period has normally been up to 4 hours according to Regulation (EC) No 440/2008. However, for the future, when data are derived from tests following a sequential approach as foreseen in the Regulation (EC) No 440/2008, Category 1C should be considered.
 > Note 3
-> The route of exposure could […truncated by emendrix: 4533 characters omitted…]
+> The route of exposure could […truncated by emendrix: 4523 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20150601 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20150101 -->
