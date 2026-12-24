@@ -4844,7 +4844,7 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1373
 > 57-06-7
 > 200-309-2
 > 19
-> Alloclamide (INN) […truncated by emendrix: 124318 characters omitted…]
+> Alloclamide (INN) […truncated by emendrix: 124322 characters omitted…]
 
 *after* (`02009R1223-20130901`)
 
@@ -4941,7 +4941,7 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1373
 > 57-06-7
 > 200-309-2
 > 19
-> Alloclamide (INN) […truncated by emendrix: 124404 characters omitted…]
+> Alloclamide (INN) […truncated by emendrix: 124408 characters omitted…]
 
 **MODIFIED · Annex III — LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN** · applies from: unchanged
 
