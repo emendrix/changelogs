@@ -1227,22 +1227,19 @@ Table entries: 23 added, 0 amended, 0 removed: Reference number 1658, Reference 
 
 *within* `AN III` · *dates* +2022-08-21 +2022-11-21 · *amended by* `32021R1902`, `32022R0135`
 
-Table entries: 1 added, 1 amended, 0 removed: Reference number 24, Reference number 323
+Table entries: 1 added, 1 amended, 2 removed: Reference number 24, Reference number 83, Reference number 101, Reference number 323
 
-A new introductory footnote sentence has been added describing dates of 21 August 2022 and 21 November 2022 for placing on and making available on the Union market cosmetic products containing an unspecified substance that does not comply with restrictions. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
+A new footnote sentence was added at the end of the list of introductory notes, stating that from 21 August 2022 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market, and from 21 November 2022 such products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
 
-In the entry concerning water-soluble zinc salts, the cross-reference to zinc pyrithione was changed from citing entry 101 and Annex V, entry 8, to citing Annex II, entry X, and a line break was inserted after the phrase naming zinc acetate. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
+The footnote referencing Annex V, No 8 for use of a substance as a preservative was removed from the list of introductory notes. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
 
-The remainder of the annex, including the extensive substance tables, appears unchanged between the two versions, and the text provided is truncated before its end so any further differences cannot be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
+The cross-reference describing the exception for zinc pyrithione in entry 24 was changed from pointing to entry 101 and Annex V, entry 8, to pointing instead to Annex II, entry X. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
 
 *before* (`02009R1223-20211001`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -1253,16 +1250,16 @@ The remainder of the annex, including the extensive substance tables, appears un
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 166176 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The fr […truncated by emendrix: 163470 characters omitted…]
 
 *after* (`02009R1223-20220301`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -1272,18 +1269,22 @@ The remainder of the annex, including the extensive substance tables, appears un
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 166816 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 163539 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32021R1902`
 
-Table entries: 0 added, 1 amended, 0 removed: Reference number 51
+Table entries: 0 added, 1 amended, 1 removed: Reference number 8, Reference number 51
 
-Entry 51, for sodium hydroxymethylglycinate, now includes an additional 'Other' condition stating that it is not to be used if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is 0,1% w/w or higher. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_V)
+Entry 8 for Pyrithione zinc (Zinc pyrithione) has been removed from the table of preservatives. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_V)
 
-In the earlier version, entry 51 contained no such condition in the 'Other' column. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_V)
+A preamble footnote referencing Annex III, No. 101 has been removed from the list of use-condition notes. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_V)
+
+Entry 51 for Sodium hydroxymethylglycinate now includes an added condition restricting use when the maximum theoretical concentration of releasable formaldehyde in the mixture as placed on the market is 0,1% w/w or more. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_V)
 
 *before* (`02009R1223-20211001`)
 
@@ -1296,7 +1297,6 @@ In the earlier version, entry 51 contained no such condition in the 'Other' colu
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
 > For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
@@ -1306,7 +1306,8 @@ In the earlier version, entry 51 contained no such condition in the 'Other' colu
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on a lar […truncated by emendrix: 14548 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, see A […truncated by emendrix: 14038 characters omitted…]
 
 *after* (`02009R1223-20220301`)
 
@@ -1319,8 +1320,6 @@ In the earlier version, entry 51 contained no such condition in the 'Other' colu
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For uses other than preservative, see Annex III, No 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
-> For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
 > For other uses than preservatives, see Annex III, entry No 45.
@@ -1329,7 +1328,9 @@ In the earlier version, entry 51 contained no such condition in the 'Other' colu
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on a lar […truncated by emendrix: 14714 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, see Annex III, entry No 197.
+> For use other than as a preservative, […truncated by emendrix: 13987 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20220301 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20211001 -->
