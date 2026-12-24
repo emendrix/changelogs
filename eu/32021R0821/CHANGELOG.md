@@ -179,21 +179,26 @@ The Definitions section adds new defined terms not present before, including 'Ch
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
+**MODIFIED · Annex I — LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN I`, `AN I PO 1`, `AN I PO 2`, `AN I PO 4`, `AN I PTA (a)`, `AN I PTA (c)`, `AN I PTA (h)`, `AN I PTA (i)`, `AN I PTA (k)`, `AN I PO 11`, `AN I PTA (p)`, `AN I PTA (r)` · *dates* -2008-07-06 · *amended by* `32023R2616`
 
-General Note 1 now adds a reference to the Common Military List of the European Union, alongside the existing reference to Member States' military goods control lists. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I)
+General Note 1 now names the Common Military List of the European Union, with an added description referencing Council Common Position 2008/944/CFSP, before referring to the Member States' own military goods control lists, whereas the earlier text referred only to those individually maintained lists. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
 
-Several defined terms and notes have style changes, such as "N.B." being rendered as "NB:" and certain terms like circuit element, discrete component, family, chip, data device, monitoring tools, protective countermeasures, cryptanalysis and secret parameter now appearing in single quotation marks rather than plain or double-quoted text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I)
+Throughout the general notes and definitions, terms that previously appeared in plain or double-quoted form, such as family, circuit element, discrete component, active tooling unit, data device, secret parameter, fixed, cryptanalysis, monitoring tools, protective countermeasures and chip, are now rendered in single quotation marks, and cross-reference phrasing such as 'N.B.' and 'Definitions of Terms used in this Annex' has been restyled with single quotes or as 'NB:'. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
 
-The text is truncated beyond this point, so any further differences in the remaining sub-provisions cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I)
+Minor punctuation and formatting conventions were also adjusted, including the use of en-dashes instead of hyphens in the Contents list and in a few definitions, and 'e.g.' and date references rendered slightly differently. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
 
 *before* (`02021R0821-20230526`)
 
 > ANNEX I
 > LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION
-> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Grouphttps://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)http://mtcr.info/, the Nuclear Suppliers Group (NSG)http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangementhttp://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)https://www.opcw.org/chemical-weapons-convention.
+> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Group
+> https://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)
+> http://mtcr.info/, the Nuclear Suppliers Group (NSG)
+> http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangement
+> http://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)
+> https://www.opcw.org/chemical-weapons-convention.
 > CONTENTS
 > Part I General Notes, Acronyms and Abbreviations, and Definitions
 > Part II - Category 0 Nuclear materials, facilities and equipment
@@ -210,13 +215,18 @@ The text is truncated beyond this point, so any further differences in the remai
 > General Notes, Acronyms and Abbreviations, and Definitions
 > GENERAL NOTES TO ANNEX I
 > 1. For control of goods which are designed or modified for military use, see the relevant list(s) of controls on military goods maintained by individual EU Member States. References in this Annex that state "SEE ALSO MILITARY GOODS CONTROLS" refer to the same lists.
-> 2. The object of the controls contained in this Annex should not be defeated by the export […truncated by emendrix: 576464 characters omitted…]
+> 2. The object of the controls contained in this Annex should not be defeated by the e […truncated by emendrix: 576477 characters omitted…]
 
 *after* (`02021R0821-20231216`)
 
 > ANNEX I
 > LIST OF DUAL-USE ITEMS REFERRED TO IN ARTICLE 3 OF THIS REGULATION
-> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Grouphttps://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)http://mtcr.info/, the Nuclear Suppliers Group (NSG)http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangementhttp://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)https://www.opcw.org/chemical-weapons-convention.
+> The list of dual-use items contained in this Annex implements internationally agreed dual-use controls including the Australia Group
+> https://www.australiagroup.net/, the Missile Technology Control Regime (MTCR)
+> http://mtcr.info/, the Nuclear Suppliers Group (NSG)
+> http://www.nuclearsuppliersgroup.org/, the Wassenaar Arrangement
+> http://www.wassenaar.org/ and the Chemical Weapons Convention (CWC)
+> https://www.opcw.org/chemical-weapons-convention.
 > CONTENTS
 > Part I General Notes, Acronyms and Abbreviations, and Definitions
 > Part II – Category 0 Nuclear materials, facilities and equipment
@@ -232,7 +242,8 @@ The text is truncated beyond this point, so any further differences in the remai
 > PART I
 > General Notes, Acronyms and Abbreviations, and Definitions
 > GENERAL NOTES TO ANNEX I
-> 1. For control of goods which are designed or modified for military use, see the Common Military List of the European UnionCommon Military List of the European Union (equipment covered by Council Common Position 2008/944/CFSP defining common rules governing the control of exports of military technology and equipment). and relevant list(s) of controls on mi […truncated by emendrix: 584178 characters omitted…]
+> 1. For control of goods which are designed or modified for military use, see the Common Military List of the European Union
+> Common Military List of the European Union (equipment covered by Council Common Position 2008/944/CFSP defining common rules governing the control of exports of military technology and equipment). and relevant list(s) of controls […truncated by emendrix: 584192 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02021R0821-20231216 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02021R0821-20230526 -->
