@@ -13540,36 +13540,6 @@
       "unit": "AN I",
       "container": "AN I",
       "table": 2,
-      "key": "bis(pentabromophenyl) ether",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "Bis(pentabromophenyl) ether",
-          "1163-19-5",
-          "214-604-9",
-          "ex29093038",
-          "i",
-          "sr"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "1163-19-5"
-        },
-        {
-          "scheme": "ec",
-          "value": "214-604-9"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Bis(pentabromophenyl) ether"
-    },
-    {
-      "unit": "AN I",
-      "container": "AN I",
-      "table": 2,
       "key": "bis(2-methoxyethyl) phthalate",
       "occurrence": 1,
       "group": null,
@@ -13885,36 +13855,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Carbetamide"
-    },
-    {
-      "unit": "AN I",
-      "container": "AN I",
-      "table": 2,
-      "key": "carbosulfan",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "Carbosulfan",
-          "55285-14-8",
-          "259-565-9",
-          "ex29329900",
-          "p",
-          "b"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "55285-14-8"
-        },
-        {
-          "scheme": "ec",
-          "value": "259-565-9"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Carbosulfan"
     },
     {
       "unit": "AN I",
@@ -17690,36 +17630,6 @@
       "unit": "AN I",
       "container": "AN I",
       "table": 2,
-      "key": "perfluorooctanoic acid (pfoa), its salts and pfoa-related compounds",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds",
-          "335-67-1\nand others",
-          "206-397-9\nand others",
-          "29159070\nand others",
-          "i",
-          "sr"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "335-67-1"
-        },
-        {
-          "scheme": "ec",
-          "value": "206-397-9"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds"
-    },
-    {
-      "unit": "AN I",
-      "container": "AN I",
-      "table": 2,
       "key": "perfluorooctane sulfonate derivatives (including polymers), not covered by",
       "occurrence": 1,
       "group": null,
@@ -18763,36 +18673,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Tepraloxydim"
-    },
-    {
-      "unit": "AN I",
-      "container": "AN I",
-      "table": 2,
-      "key": "terbufos",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "Terbufos",
-          "13071-79-9",
-          "235-963-8",
-          "ex29309098",
-          "p",
-          "b"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "13071-79-9"
-        },
-        {
-          "scheme": "ec",
-          "value": "235-963-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Terbufos"
     },
     {
       "unit": "AN I",
