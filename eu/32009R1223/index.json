@@ -487,7 +487,7 @@
       "updated_on": "2026-12-24",
       "schema_version": "1.3",
       "path": "eu/32009R1223/changes/02009R1223-20220301.json",
-      "sha256": "cd92aac4a96605fb337ddfb0e7d6fb729ff5d87ecedc1fc45b06f39afe12a00e",
+      "sha256": "d75b4f7bc548bb827fd116ff72b692a634b6dce92f949c639ba39c85cf14a6b9",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -506,6 +506,10 @@
         {
           "kind": "tables",
           "repaired_on": "2026-10-17"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         },
         {
           "kind": "evidence",
@@ -2072,7 +2076,7 @@
         "dates_added": [],
         "dates_removed": [],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32021R1902"
         ],
