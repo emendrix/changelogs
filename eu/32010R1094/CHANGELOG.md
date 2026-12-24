@@ -452,7 +452,7 @@ Paragraph 2a, which allowed the Joint Committee to assist the Commission in asse
 ### `02010R1094-20140523` → `02010R1094-20200101`
 
 - **Act** `eu:32010R1094` · **In force** 2020-01-01 · **Detected** 2026-09-04
-- **Touched** 66 provisions — 66 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Touched** 66 provisions — 66 substantive · 0 date-only · 0 with no text · **4 disputed**
 - **Diff** 11 inserted · 53 modified · 2 deleted · 0 renumbered · 0 deferred · 27 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1094-20140523` · `v2` = `02010R1094-20200101`
@@ -1225,8 +1225,6 @@ A substantially expanded paragraph 3 now sets out monitoring obligations regardi
 
 *amended by* `32019R2175`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
-
 Article 34, which allowed the Authority to issue opinions on matters within its area of competence and, in specified merger and acquisition cases under the listed insurance directives, to issue a prudential assessment opinion upon request of a competent authority, no longer appears in the text. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20140523#art_34)
 
 *before* (`02010R1094-20140523`)
@@ -1698,8 +1696,6 @@ In the first paragraph, the phrase referring to instructions from "any governmen
 **DELETED · Art. 50 — Report** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
 Article 50, titled "Report", which set out the Chairperson's duties to make statements and report in writing to the European Parliament, no longer appears in the text. [Art. 50, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1094-20140523#art_50)
 
