@@ -1147,19 +1147,21 @@ Both texts are cut off before the end of Part VIII on olive oils, so any further
 
 - **Act** `eu:32013R1308` · **In force** 2024-11-08 · **Detected** 2026-09-04
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 257 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 174 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20240513` · `v2` = `02013R1308-20241108`
 
 ---
 
-**MODIFIED · Annex VII — ANNEX VII** · applies from: unchanged
+**MODIFIED · Annex VII — DEFINITIONS, DESIGNATIONS AND SALES DESCRIPTION OF PRODUCTS REFERRED TO IN ARTICLE 78** · applies from: unchanged
 
 *within* `AN VII`, `AN VII PO 2a` · *amended by* `32023R2464`
 
-In Part VI, point III(2), the marking of eggs is now stated to take place only at the production site, removing the earlier reference to marking at the first packing centre to which eggs are delivered. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII) [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#anx_VII)
+In Part VI, point III(2) on the marking of eggs no longer states that marking takes place at the production site or at the first packing centre to which eggs are delivered, but instead refers only to the production site. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII)
 
-A new point 2a has been added allowing Member States to exempt eggs from the point 2 marking requirement, based on objective criteria, when marking is instead carried out at the first packing centre to which eggs are delivered. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII)
+A new point 2a has been added allowing Member States to exempt eggs from the point 2 marking requirement, based on objective criteria, when the marking is carried out at the first packing centre to which the eggs are delivered. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII)
+
+The rest of Annex VII, including Parts I through V and VII through VIII as shown, remains textually unchanged between the two versions. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20241108#anx_VII)
 
 *before* (`02013R1308-20240513`)
 
@@ -1177,7 +1179,7 @@ A new point 2a has been added allowing Member States to exempt eggs from the poi
 > (B) Category Z: bovine animals aged from 8 months to less than 12 months
 > Category identification letter: Z.
 > This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
-> R […truncated by emendrix: 52692 characters omitted…]
+> R […truncated by emendrix: 52652 characters omitted…]
 
 *after* (`02013R1308-20241108`)
 
@@ -1195,7 +1197,7 @@ A new point 2a has been added allowing Member States to exempt eggs from the poi
 > (B) Category Z: bovine animals aged from 8 months to less than 12 months
 > Category identification letter: Z.
 > This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
-> R […truncated by emendrix: 52828 characters omitted…]
+> R […truncated by emendrix: 52788 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02013R1308-20241108 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02013R1308-20240513 -->
