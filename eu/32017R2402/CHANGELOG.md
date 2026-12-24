@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32017R2402` → `02017R2402-20210409`
 
 - **Act** `eu:32017R2402` · **In force** 2021-04-09 · **Detected** 2026-08-13
-- **Touched** 24 provisions — 23 substantive · 0 date-only · 1 with no text · **6 disputed**
-- **Diff** 7 inserted · 17 modified · 0 deleted · 0 renumbered · 0 deferred · 32 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 24 provisions — 24 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Diff** 7 inserted · 16 modified · 1 deleted · 0 renumbered · 0 deferred · 31 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32017R2402` · `v2` = `02017R2402-20210409`
 
 ---
@@ -441,11 +441,11 @@ A new sentence was added to paragraph 5 providing that, until a competent author
 
 *within* `AR 30 PA 2 ALN 2 PTA (a)`, `AR 30 PA 2 ALN 2 PTA (aa)`, `AR 30 PA 2 ALN 2 PTA (b)`, `AR 30 PA 2 ALN 2 PTA (c)`, `AR 30 PA 2 ALN 2 PTA (d)`, `AR 30 PA 2 ALN 2 PTA (e)` · *amended by* `32021R0557`
 
-Point (a) is narrowed to cover only the net economic interest retention and information disclosure requirements, with the credit-granting criteria requirement removed from it and a new point (aa) added that separately addresses credit-granting criteria for performing exposures and selection and pricing standards for non-performing exposures not part of an NPE Securitisation. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_30)
+Point (a) of Article 30(2) now ties the measurement and retention of the material net economic interest specifically to Article 6(1) and drops its former reference to credit-granting criteria under Article 9. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_30)
 
-Points (b) and (c) retain their prior content on STS securitisations outside and within ABCP programmes, and two new points are added: point (d) covering processes and mechanisms for NPE securitisations to ensure compliance with Article 9(1) and prevent abuse of its derogation, and point (e) covering processes and mechanisms for STS on-balance-sheet securitisations to ensure compliance with Articles 26b to 26e. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_30)
+A new point (aa) separates the review of credit-granting criteria for performing exposures under Article 9 from the review of selection and pricing standards for non-performing exposures under the second subparagraph of Article 9(1), and points (d) and (e) have been added to require review of compliance with Article 9(1) regarding NPE securitisations and with Articles 26b to 26e regarding STS on-balance-sheet securitisations. [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_30)
 
-The remainder of Article 30, including paragraphs 1, 3, 4 and 5, is unchanged between the two versions. [Art. 30, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2402#art_30) [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_30)
+The earlier single list of items (a) to (c) in Article 30(2) has been reworded and expanded into items (a), (aa), (b), (c), (d) and (e), compared with the prior version containing only (a) to (c). [Art. 30, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2402#art_30) [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_30)
 
 *before* (`32017R2402`)
 
@@ -470,8 +470,8 @@ The remainder of Article 30, including paragraphs 1, 3, 4 and 5, is unchanged be
 > (aa) for exposures that are not part of an NPE Securitisation:
 > (i) the credit-granting criteria applied to performing exposures in accordance with Article 9;
 > (ii) the sound standards for selection and pricing applied to underlying exposures that are non-performing exposures as referred to in the second subparagraph of Article 9(1);
-> (b) for STS securitisations which are not securitisations within an ABCP programme, the processes and mechanisms to ensure compliance with Article 20(7) to (12), Article 21(7), and Article 22;; and
-> (c) for STS securitisations which are securitisations within an ABCP programme, the processes and mechanisms to ensure, with regard to ABCP transactions, complianc […truncated by emendrix: 1801 characters omitted…]
+> (b) for STS securitisations which are not securitisations within an ABCP programme, the processes and mechanisms to ensure compliance with Article 20(7) to (12), Article 21(7), and Article 22;
+> (c) for STS securitisations which are securitisations within an ABCP programme, the processes and mechanisms to ensure, with regard to ABCP transactions, compliance wit […truncated by emendrix: 1796 characters omitted…]
 
 **MODIFIED · Art. 31 — Macroprudential oversight of the securitisation market** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -585,15 +585,20 @@ The prior version of the article, which listed only points (a) through (d) and c
 > (e) the geographical location of SSPEs.
 > Based on the information provided to it every three years under point (e), the Commission shall provide an assessment of the reasons behind the location choice, including, subject to the availability and accessibility of information, to what extent the existence of a favourable tax and regulatory regime plays a critical role.
 
-**MODIFIED · Art. 45** · applies from: unknown
+**DELETED · Art. 45 — Synthetic securitisations** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32021R0557`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 45, which required the EBA to publish a report by 2 July 2019 on a specific framework for simple, transparent and standardised synthetic securitisation, and required the Commission to submit a related report and possible legislative proposal to the European Parliament and Council by 2 January 2020, no longer appears in the text. [Art. 45, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2402#art_45)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`32017R2402`)
+
+> Article 45
+> Synthetic securitisations
+> 1. By 2 July 2019, the EBA, in close cooperation with ESMA and EIOPA, shall publish a report on the feasibility of a specific framework for simple, transparent and standardised synthetic securitisation, limited to balance-sheet synthetic securitisation.
+> 2. By 2 January 2020, the Commission shall, on the basis of the EBA report referred to in paragraph 1, submit a report to the European Parliament and the Council on the creation of a specific framework for simple, transparent and standardised synthetic securitisation, limited to balance-sheet synthetic securitisation, together with a legislative proposal, if appropriate.
 
 **INSERTED · Art. 45a — Development of a sustainable securitisation framework** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -617,11 +622,13 @@ The new article also directs EBA to draw on transparency requirements from Regul
 
 **MODIFIED · Art. 46 — Review** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 46 ALN 2 PTA (f)`, `AR 46 ALN 2 PTA (h)`, `AR 46 ALN 2 PTA (i)` · *dates* +2017-06-14 · *amended by* `32021R0557`
+*within* `AR 46 ALN 2 PTA (f)`, `AR 46 ALN 2 PTA (g)`, `AR 46 ALN 2 PTA (h)`, `AR 46 ALN 2 PTA (i)` · *dates* +2017-06-14 · *amended by* `32021R0557`
 
-Point (f) now refers to the requirements set out in Articles 22(4) and 26d(4), rather than only Article 22(4), and changes wording from requiring an assessment of whether they need to be extended to whether they may be extended, with the underlying exposures wording otherwise similar. [Art. 46, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2402#art_46) [Art. 46, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_46)
+Point (f) now refers to the requirements set out in Articles 22(4) and 26d(4), rather than only Article 22(4), and changes 'need to be extended' to 'may be extended'. [Art. 46, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_46)
 
-Point (h) now ends with 'and' rather than concluding the list, and a new point (i) has been added addressing the possibility for further standardisation and disclosure requirements in view of evolving market practices, including through templates for traditional and synthetic securitisations and for bespoke private securitisations where no prospectus must be drawn up under Regulation (EU) 2017/1129. [Art. 46, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_46)
+Point (g) no longer ends the list with 'and', since that role moves to point (h), and a new point (i) is added addressing further standardisation and disclosure requirements for traditional and synthetic securitisations, including bespoke private securitisations where no prospectus must be drawn up under Regulation (EU) 2017/1129. [Art. 46, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_46)
+
+The earlier version contained no equivalent to this new point (i) and ended its list at point (h). [Art. 46, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2402#art_46)
 
 *before* (`32017R2402`)
 
@@ -643,6 +650,6 @@ Point (h) now ends with 'and' rather than concluding the list, and a new point (
 > (a) the effects of this Regulation, including the introduction of the STS securitisation designation, on the functioning of the market for securitisations in the Union, the contribution of securitisation to the real economy, in particular on access to credit for SMEs and investments, and interconnectedness between financial institutions and the stability of the financial sector;
 > (b) the differences in use of the modalities referred to in Article 6(3), based on the data reported pursuant to point (e)(iii) of the first subparagraph of Article 7(1). If the findings show an increase in prudential risks caused by the use of the modalities referred to in points (a), (b), (c) and (e) of Article 6(3), then suitable redress shall be considered;
 > (c) whether there has been a disproportionate rise of the number of transactions referred to in the third subparagraph of Article 7(2), since the application of this Regulation and whether market participants structured transactions in a way to circumvent the obligation under Article 7 to make available information through securitisation repositories;
-> (d) whether there is a need to extend disclosure requirements under Artic […truncated by emendrix: 2030 characters omitted…]
+> (d) whether there is a need to extend disclosure requirements under Artic […truncated by emendrix: 2026 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02017R2402-20210409 -->
 
