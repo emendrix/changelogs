@@ -1051,7 +1051,7 @@ The provision covers formatting and metadata requirements for submitted informat
 ### `02016R1011-20210213` → `02016R1011-20220101`
 
 - **Act** `eu:32016R1011` · **In force** 2022-01-01 · **Detected** 2026-08-13
-- **Touched** 34 provisions — 34 substantive · 0 date-only · 0 with no text · **14 disputed**
+- **Touched** 34 provisions — 34 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 14 inserted · 20 modified · 0 deleted · 0 renumbered · 0 deferred · 50 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02016R1011-20210213` · `v2` = `02016R1011-20220101`
@@ -1638,8 +1638,6 @@ Paragraph 2 also changes the timing requirement for providing information to ESM
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new article states that powers given to ESMA, to any ESMA official, or to any other person authorised by ESMA under Articles 48b to 48d cannot be used to require disclosure of information or documents that are subject to legal privilege. [Art. 48a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48a)
 
 *after* (`02016R1011-20220101`)
@@ -1651,8 +1649,6 @@ This new article states that powers given to ESMA, to any ESMA official, or to a
 **INSERTED · Art. 48b — Request for information** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is entirely new, giving ESMA power to require specified persons, including benchmark contributors and related third parties, to supply information needed for its duties, either by simple request or by decision. [Art. 48b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48b)
 
@@ -1681,8 +1677,6 @@ It also addresses who must supply the information, including representatives and
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 48c has been added that sets out ESMA's power to conduct general investigations of persons referred to in Article 48b(1), including examining records, taking copies, summoning explanations, interviewing willing persons, and requesting telephone and data traffic records. [Art. 48c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48c)
 
 The article also details procedural requirements for such investigations, including written authorisation, the contents of ESMA decisions ordering investigations, cooperation with national competent authorities, and the conditions under which national judicial authorities review requests for telephone or data traffic records. [Art. 48c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48c)
@@ -1703,8 +1697,6 @@ The article also details procedural requirements for such investigations, includ
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 48d has been added, setting out ESMA's power to conduct on-site inspections at business premises of persons referred to in Article 48b(1), including procedures for notice, written authorisation, assistance from national competent authorities, and judicial authorisation requirements. [Art. 48d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48d)
 
 The provision also specifies the matters a national judicial authority must verify when asked to authorise such an inspection, and limits review of the lawfulness of ESMA's decision to the Court of Justice under the procedure in Article 61 of Regulation (EU) No 1095/2010. [Art. 48d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48d)
@@ -1722,8 +1714,6 @@ The provision also specifies the matters a national judicial authority must veri
 **INSERTED · Art. 48e — Supervisory measures by ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 48e is a newly added provision setting out supervisory measures ESMA may take when it finds an infringement under point (a) of Article 42(1), including ordering the infringement to end, imposing fines, or issuing public notices. [Art. 48e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48e)
 
@@ -1751,8 +1741,6 @@ It also lists criteria ESMA must weigh when choosing among those actions, and se
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted provision setting out fines that ESMA may impose on a person found, intentionally or negligently, to have committed one of the infringements listed in point (a) of Article 42(1), including maximum amounts for legal and natural persons and rules for calculating those amounts and their aggregation across multiple infringements. [Art. 48f, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48f)
 
 *after* (`02016R1011-20220101`)
@@ -1769,8 +1757,6 @@ This is a newly inserted provision setting out fines that ESMA may impose on a p
 **INSERTED · Art. 48g — Periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 48g is newly added, setting out that ESMA may impose periodic penalty payments to compel a person to end an infringement or to comply with requests for information, investigations, or on-site inspections referenced in other articles. [Art. 48g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48g)
 
@@ -1794,8 +1780,6 @@ The provision specifies that such payments must be effective and proportionate, 
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new provision sets out that ESMA is to publicly disclose fines and periodic penalty payments imposed under Articles 48f and 48g, except where disclosure would seriously jeopardise financial markets or cause disproportionate damage, and specifies that such disclosures must not contain personal data as defined in Regulation (EU) 2018/1725. [Art. 48h, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48h)
 
 It further states that such fines and penalty payments are administrative in nature, that ESMA must inform the European Parliament, the Council, the Commission and the competent authorities of the Member State concerned with reasons when it decides not to impose them, that they are enforceable under the procedural rules of the Member State or third country where enforcement occurs, and that the amounts collected are allocated to the general budget of the European Union. [Art. 48h, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48h)
@@ -1816,8 +1800,6 @@ It further states that such fines and penalty payments are administrative in nat
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This provision is newly inserted and sets out procedural rules covering the appointment of an independent investigation officer, the conduct of investigations, rights of access to the file, the decision-making process on infringements and fines, and referral of matters for criminal prosecution. [Art. 48i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48i)
 
 It also directs that delegated acts specifying rules of procedure for imposing fines or periodic penalty payments be adopted by a stated date. [Art. 48i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48i)
@@ -1836,8 +1818,6 @@ It also directs that delegated acts specifying rules of procedure for imposing f
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new article establishing that before ESMA decides under Articles 48f, 48g or 48e, it must give persons subject to the proceedings a chance to be heard, basing its decisions only on findings those persons could comment on, with an exception allowing an interim decision plus later hearing where urgent action under Article 48e is needed to prevent significant and imminent damage to the financial system. [Art. 48j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48j)
 
 The new provision also states that the rights of defence of persons subject to the proceedings are to be fully respected, granting them access to ESMA's file subject to protection of other persons' business secrets, while excluding confidential information and ESMA's internal preparatory documents from that access. [Art. 48j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48j)
@@ -1854,8 +1834,6 @@ The new provision also states that the rights of defence of persons subject to t
 
 *amended by* `32019R2175`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new provision, Article 48k, giving the Court of Justice unlimited jurisdiction to review decisions by which ESMA has imposed a fine or a periodic penalty payment. [Art. 48k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48k)
 
 It states that the Court of Justice may annul, reduce or increase the fine or periodic penalty payment imposed. [Art. 48k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48k)
@@ -1869,8 +1847,6 @@ It states that the Court of Justice may annul, reduce or increase the fine or pe
 **INSERTED · Art. 48l — Supervisory fees** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted Article 48l establishing that ESMA shall charge supervisory fees to administrators referred to in Article 40(1), with those fees covering ESMA's necessary expenditure on supervision and reimbursement of costs competent authorities incur under the Regulation. [Art. 48l, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48l)
 
@@ -1887,8 +1863,6 @@ The provision further states that an individual administrator's fee shall cover 
 **INSERTED · Art. 48m — Delegation of tasks by ESMA to competent authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 48m is newly added, setting out rules under which ESMA may delegate specific supervisory tasks to a Member State's competent authority, including information requests, investigations, and on-site inspections, while excluding delegation of the authorisation of critical benchmarks. [Art. 48m, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48m)
 
@@ -1911,8 +1885,6 @@ The new article also requires ESMA to consult the relevant competent authority b
 **INSERTED · Art. 48n — Transition measures related to ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2175`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This new article sets out transition measures shifting supervisory and enforcement competences and duties over administrators from national competent authorities to ESMA, effective 1 January 2022, along with the transfer of related files, working documents and records. [Art. 48n, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20220101#art_48n)
 
