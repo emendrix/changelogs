@@ -26,11 +26,11 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AN IV` · *amended by* `32025R1421`
 
-In Module A1, point 4 on product checks for oil retention and detonation resistance now adds a sentence requiring that the thermal cycles and tests referred to in points 4.3 and 4.4 be carried out in laboratories accredited for those activities by a national accreditation body. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20260701#anx_IV)
+In Module A1, Section 4 on product checks for oil retention and detonation resistance, a new sentence has been added requiring that the thermal cycles and tests described in points 4.3 and 4.4 be carried out in laboratories accredited for those activities by a national accreditation body. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20260701#anx_IV)
 
-This sentence does not appear in the earlier version of point 4, which otherwise contains the same wording about the thermal cycles and tests being carried out under the responsibility of a notified body chosen by the manufacturer. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20251230#anx_IV)
+The equivalent passage in the earlier version contains no such accreditation requirement for the laboratories performing those thermal cycles and tests. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20251230#anx_IV)
 
-The remainder of the text shown is otherwise identical between the two versions, and both excerpts are cut short before the end of the Annex. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20251230#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20260701#anx_IV)
+Both texts are truncated before the remainder of the Annex can be compared, so no further differences beyond this addition can be described. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20251230#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20260701#anx_IV)
 
 *before* (`02019R1009-20251230`)
 
@@ -44,12 +44,12 @@ The remainder of the text shown is otherwise identical between the two versions,
 > (a) virgin material substances or mixtures as specified in CMC 1 in Part II of Annex II, except a nitrification, a denitrification or a urease inhibiting compound,
 > (b) fresh crop digestates as specified in CMC 4 in Part II of Annex II,
 > (c) food industry by-products as specified in CMC 6 in Part II of Annex II,
-> (d) micro-organisms as specified in CMC 7 in Part II of Annex II,
 > (e) nutrient polymers as specified in CMC 8 in Part II of Annex II,
 > (f) by-products within the meaning of Directive 2008/98/EC as specified in CMC 11 in Part II of Annex II.
 > 1.2. Module A may also be used for a fertilising product blend as specified in PFC 7.
 > 1.3. By derogation from points 1.1 and 1.2, Module A must not be used for:
-> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fer […truncated by emendrix: 69780 characters omitted…]
+> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fertilising product belonging to PFC 1(C)(I)(a)(i-ii)(A),
+> (b) an inhi […truncated by emendrix: 69714 characters omitted…]
 
 *after* (`02019R1009-20260701`)
 
@@ -63,12 +63,12 @@ The remainder of the text shown is otherwise identical between the two versions,
 > (a) virgin material substances or mixtures as specified in CMC 1 in Part II of Annex II, except a nitrification, a denitrification or a urease inhibiting compound,
 > (b) fresh crop digestates as specified in CMC 4 in Part II of Annex II,
 > (c) food industry by-products as specified in CMC 6 in Part II of Annex II,
-> (d) micro-organisms as specified in CMC 7 in Part II of Annex II,
 > (e) nutrient polymers as specified in CMC 8 in Part II of Annex II,
 > (f) by-products within the meaning of Directive 2008/98/EC as specified in CMC 11 in Part II of Annex II.
 > 1.2. Module A may also be used for a fertilising product blend as specified in PFC 7.
 > 1.3. By derogation from points 1.1 and 1.2, Module A must not be used for:
-> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fer […truncated by emendrix: 69954 characters omitted…]
+> (a) a straight or compound solid inorganic macronutrient ammonium nitrate fertiliser of high nitrogen content, as specified in PFC 1(C)(I)(a)(i-ii)(A), or a fertilising product blend as specified in PFC 7 containing 28 % or more by mass of nitrogen (N) from an EU fertilising product belonging to PFC 1(C)(I)(a)(i-ii)(A),
+> (b) an inhi […truncated by emendrix: 69888 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1009-20260701 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1009-20251230 -->
