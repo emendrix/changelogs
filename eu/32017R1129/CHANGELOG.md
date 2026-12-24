@@ -254,9 +254,9 @@ Paragraph 1 also now specifies that the summary must be available in the officia
 ### `02017R1129-20241204` → `02017R1129-20260305`
 
 - **Act** `eu:32017R1129` · **In force** 2026-03-05 · **Detected** 2026-08-13
-- **Touched** 5 provisions — 3 substantive · 0 date-only · 2 with no text · **2 disputed**
-- **Diff** 1 inserted · 2 modified · 2 deleted · 0 renumbered · 0 deferred · 60 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 1 inserted · 2 modified · 2 deleted · 0 renumbered · 0 deferred · 57 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02017R1129-20241204` · `v2` = `02017R1129-20260305`
 
 ---
@@ -297,15 +297,22 @@ The revised text also adds that such a summary may present or summarise informat
 > (a) be presented and laid out in a way that is easy to read, using characters of readable size;
 > (b) be written in a language and a style that facilitate the understanding of the information, in particular, in l […truncated by emendrix: 15024 characters omitted…]
 
-**DELETED · Art. 14** · applies from: unknown
+**DELETED · Art. 14 — Simplified disclosure regime for secondary issuances** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R2809`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Article 14, which set out a simplified disclosure regime for secondary issuances, including which issuers and offerors could use a simplified prospectus and the schedules the Commission was to adopt specifying the reduced information required, has been removed entirely and no longer appears in the text. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#art_14)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02017R1129-20241204`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 14
+> Simplified disclosure regime for secondary issuances
+> 1. The following persons may choose to draw up a simplified prospectus under the simplified disclosure regime for secondary issuances, in the case of an offer of securities to the public or of an admission to trading of securities on a regulated market:
+> (a) issuers whose securities have been admitted to trading on a regulated market or an SME growth market continuously for at least the last 18 months and who issue securities fungible with existing securities which have been previously issued;
+> (b) without prejudice to Article 1(5), issuers whose equity securities have been admitted to trading on a regulated market or an SME growth market continuously for at least the last 18 months and who issue non-equity securities or securities giving access to equity securities fungible with the existing equity securities of the issuer already admitted to trading;
+> (c) offerors of securities admitted to trading on a regulated market or an SME growth market continuously for at least the last 18 months;
+> (d) issuers whose securities have been offered to the public and admitted to trading on an SME growth market continuously for at least two years, and who have fully complied with reporting and disclosure obligations throughout the period of being admitted to trading, and who seek admission to trading on a regulated market of securities fungible with existing securities which have been previously issued.
+> The simplified prospectus s […truncated by emendrix: 5439 characters omitted…]
 
 **MODIFIED · Art. 14a — EU Follow-on prospectus** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -341,15 +348,23 @@ The required content in paragraph 2 drops the COVID-19-specific disclosure requi
 > By way of derogation from the first subparagraph, an issuer who has only non-equity securities admitted to trading on a regulated market or an SME growth market shall not be allowed to draw up an EU Follow-on prospectus for the admission to trading of equity securities on a regulated market.
 > 2. By way of derogation from Article 6(1), and without prejudice to Article 18(1), the EU Follow-on prospectus shall contain all informat […truncated by emendrix: 3111 characters omitted…]
 
-**DELETED · Art. 15** · applies from: unknown
+**DELETED · Art. 15 — EU Growth prospectus** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R2809`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Article 15, which set out the EU Growth prospectus regime describing which issuers and offerors could use a proportionate disclosure prospectus and the rules for its reduced content, format and sequence, has been removed entirely and no longer appears in the regulation. [Art. 15, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#art_15)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02017R1129-20241204`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 15
+> EU Growth prospectus
+> 1. The following persons may choose to draw up an EU Growth prospectus under the proportionate disclosure regime set out in this Article in the case of an offer of securities to the public provided that they have no securities admitted to trading on a regulated market:
+> (a) SMEs;
+> (b) issuers, other than SMEs, whose securities are traded or are to be traded on an SME growth market, provided that those issuers had an average market capitalisation of less than EUR 500000000 on the basis of end-year quotes for the previous three calendar years;
+> (c) issuers, other than those referred to in points (a) and (b), where the offer of securities to the public is of a total consideration in the Union that does not exceed EUR 20000000 calculated over a period of 12 months, and provided that such issuers have no securities traded on an MTF and have an average number of employees during the previous financial year of up to 499;
+> (ca) issuers, other than SMEs, offering shares to the public at the same time as seeking admission of those shares to trading on an SME growth market, provided that such issuers have no shares already admitted to trading on an SME growth market and the combined value of the following two items is less than EUR 200000000:
+> (i) the final offer price, or the maximum price in the case referred to in point (b)(i) of Article 17(1);
+> (ii) the total number of shares outstanding immediately after the share offer to the public, calculated either on […truncated by emendrix: 2337 characters omitted…]
 
 **INSERTED · Art. 15a — EU Growth issuance prospectus** · applies from: unknown (an inserted provision states its own application date only in prose)
 
