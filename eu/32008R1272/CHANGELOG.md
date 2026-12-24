@@ -3657,9 +3657,7 @@ A new section 2.12 was added covering mixtures containing titanium dioxide, sett
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -3673,7 +3671,12 @@ A new section 2.12 was added covering mixtures containing titanium dioxide, sett
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 178609 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 175210 characters omitted…]
 
 *after* (`02008R1272-20211001`)
 
@@ -3688,9 +3691,7 @@ A new section 2.12 was added covering mixtures containing titanium dioxide, sett
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -3704,7 +3705,12 @@ A new section 2.12 was added covering mixtures containing titanium dioxide, sett
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 183774 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 180375 characters omitted…]
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
