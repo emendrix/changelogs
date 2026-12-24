@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 2,
-    "unchanged_units": 49,
-    "disputed": 1
+    "unchanged_units": 48,
+    "disputed": 0
   },
   "counts": {
     "touched": 2,
-    "substantive": 1,
+    "substantive": 2,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 1,
+    "textless": 0,
+    "disputed": 0,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 1
   },
   "changes": [
     {
@@ -191,12 +191,117 @@
           "version": "02009R1223-20150818",
           "location": "AN VI"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS",
+        "before": "ANNEX VI\nLIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS\nNot required if concentration is 0,5 % or less and when it is used only for product protection purposes.\nFor use other than as a colorant, see Annex IV, No. 143.\nReference number Substance identification Conditions Wording of conditions of use and warnings\nChemical name/INN/XAN Name of Common Ingredients Glossary CAS number EC number Product type, body parts Maximum concentration in ready for use preparation Other\na b c d e f g h i\n1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 10 % Contains Benzophenone-3\n5 Moved or deleted\n6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82-2 410-960-6 10 %(as acid) 8 1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone Butyl Methoxydibenzoylmethane 70356-09-1 274-581-6 5 % 9 alpha-(2-Oxoborn-3-ylidene)-toluene-4-sulphonic acid and its salts Benzylidene Camphor Sulfonic Acid 56039-58-8 6 % (as acid) 10 2-Cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester/Octocrilene Octocrylene 6197-30-4 228-250-8 10 % (as acid) 11 Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl} acrylamide Polyacrylamidomethyl Benzylidene Camphor 113783-61-2 6 % 12 2-Ethylhexyl 4-methoxycinnamate/Octinoxate Ethylhexyl Methoxycinnamate 5466-77-3 226-775-7 10 % 13 Ethoxylated ethyl-4-aminobenzoate PEG-25 PABA 116242-27-4 10 % 14 Isopentyl-4-methoxycinnamate/Amiloxate Isoamyl p-Methoxycinnamate 71617-10-2 275-702-5 10 % 15 2,4,6-Trianilino-(p-carbo-2'-ethylhexyl-1'-oxy)-1,3,5-triazine Ethylhexyl Triazone 88122-99-0 402-070-1 5 % 16 Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl) Drometrizole Trisiloxane 155633-54-8 15 % 17 Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester/Iscotrizinol (USAN) Diethylhexyl Butamido Triazone 154702-15-5 10 % 18 3-(4-Methylbenzylidene)-d1 camphor/Enzacamene 4-Methylbenzylidene Camphor 38102-62-4/36861-47-9 - / 253-242-6 4 % 19 3-Benzylidene camphor 3-Benzylidene Camphor 15087-24-8 239-139-9 2 % 20 2-Ethylhexyl salicylate/Octisalate Ethylhexyl Salicylate 118-60-5 204-263-4 5 % 21 2-Ethylhexyl 4-(dimethylamino)benzoate/Padimate O (USAN:BAN) Ethylhexyl Dimethyl PABA 21245-02-3 244-289-3 8 % 22 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt/Sulisobenzone Benzophenone-4, Benzophenone-5 4065-45-6/6628-37-1 223-772-2 / - 5 % (as acid) 23 2,2'-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethyl-butyl)phenol) / Bisoctrizole Methylene Bis-Benzotriazolyl Tetramethylbutylphenol 103597-45-1 403-800-1 10 % 24 Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium (USAN) Disodium Phenyl Dibenzimidazole Tetrasulfonate 180898-37-7 429-750-0 10 % (as acid) 25 2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol) / Bemotrizinol Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine 187393-00-6 10 % 26 Dimethicodiethylbenzalmalonate Polysilicone-15 207574-74-1 426-000-4 10 % 27 Titanium dioxide\nTitanium Dioxide 13463-67-7/1317-70-0/1317-80-2 236-675-5/205-280-1/215-282-2 25 % 28 Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-. Hexylester Diethylamino Hydroxy benzoyl Hexyl Benzoate 302776-68-7 443-860-6 10 % 29 1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-, including as nanomaterial Tris-biphenyl triazine\nTris-biphenyl triazine (nano) 31274-51-8 — 10 % Not to be used in sprays.\nOnly nanomaterials having the following characteristics are allowed:\nmedian primary particle size > 80 nm;\nPurity ≥ 98 %;\nUncoated ",
+        "after": "ANNEX VI\nLIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS\nNot required if concentration is 0,5 % or less and when it is used only for product protection purposes.\nFor use other than as a colorant, see Annex IV, No. 143.\nReference number Substance identification Conditions Wording of conditions of use and warnings\nChemical name/INN/XAN Name of Common Ingredients Glossary CAS number EC number Product type, body parts Maximum concentration in ready for use preparation Other\na b c d e f g h i\n1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 10 % Contains Benzophenone-3\n5 Moved or deleted\n6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82-2 410-960-6 10 %(as acid) 8 1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone Butyl Methoxydibenzoylmethane 70356-09-1 274-581-6 5 % 9 alpha-(2-Oxoborn-3-ylidene)-toluene-4-sulphonic acid and its salts Benzylidene Camphor Sulfonic Acid 56039-58-8 6 % (as acid) 10 2-Cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester/Octocrilene Octocrylene 6197-30-4 228-250-8 10 % (as acid) 11 Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl} acrylamide Polyacrylamidomethyl Benzylidene Camphor 113783-61-2 6 % 12 2-Ethylhexyl 4-methoxycinnamate/Octinoxate Ethylhexyl Methoxycinnamate 5466-77-3 226-775-7 10 % 13 Ethoxylated ethyl-4-aminobenzoate PEG-25 PABA 116242-27-4 10 % 14 Isopentyl-4-methoxycinnamate/Amiloxate Isoamyl p-Methoxycinnamate 71617-10-2 275-702-5 10 % 15 2,4,6-Trianilino-(p-carbo-2'-ethylhexyl-1'-oxy)-1,3,5-triazine Ethylhexyl Triazone 88122-99-0 402-070-1 5 % 16 Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl) Drometrizole Trisiloxane 155633-54-8 15 % 17 Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester/Iscotrizinol (USAN) Diethylhexyl Butamido Triazone 154702-15-5 10 % 18 3-(4-Methylbenzylidene)-d1 camphor/Enzacamene 4-Methylbenzylidene Camphor 38102-62-4/36861-47-9 - / 253-242-6 4 % 20 2-Ethylhexyl salicylate/Octisalate Ethylhexyl Salicylate 118-60-5 204-263-4 5 % 21 2-Ethylhexyl 4-(dimethylamino)benzoate/Padimate O (USAN:BAN) Ethylhexyl Dimethyl PABA 21245-02-3 244-289-3 8 % 22 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt/Sulisobenzone Benzophenone-4, Benzophenone-5 4065-45-6/6628-37-1 223-772-2 / - 5 % (as acid) 23 2,2'-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethyl-butyl)phenol) / Bisoctrizole Methylene Bis-Benzotriazolyl Tetramethylbutylphenol 103597-45-1 403-800-1 10 % 24 Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium (USAN) Disodium Phenyl Dibenzimidazole Tetrasulfonate 180898-37-7 429-750-0 10 % (as acid) 25 2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol) / Bemotrizinol Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine 187393-00-6 10 % 26 Dimethicodiethylbenzalmalonate Polysilicone-15 207574-74-1 426-000-4 10 % 27 Titanium dioxide\nTitanium Dioxide 13463-67-7/1317-70-0/1317-80-2 236-675-5/205-280-1/215-282-2 25 % 28 Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-. Hexylester Diethylamino Hydroxy benzoyl Hexyl Benzoate 302776-68-7 443-860-6 10 % 29 1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-, including as nanomaterial Tris-biphenyl triazine\nTris-biphenyl triazine (nano) 31274-51-8 — 10 % Not to be used in sprays.\nOnly nanomaterials having the following characteristics are allowed:\nmedian primary particle size > 80 nm;\nPurity ≥ 98 %;\nUncoated ",
         "previous_location": null,
-        "changed_within": [],
-        "table_entries": null,
+        "changed_within": [
+          "AN VI"
+        ],
+        "table_entries": {
+          "tables": [
+            {
+              "unit": "AN VI",
+              "container": "AN VI",
+              "table": 1,
+              "key_label": "Reference number",
+              "header": [
+                [
+                  "Reference number",
+                  "Substance identification",
+                  null,
+                  null,
+                  null,
+                  "Conditions",
+                  null,
+                  null,
+                  "Wording of conditions of use and warnings"
+                ],
+                [
+                  null,
+                  "Chemical name/INN/XAN",
+                  "Name of Common Ingredients Glossary",
+                  "CAS number",
+                  "EC number",
+                  "Product type, body parts",
+                  "Maximum concentration in ready for use preparation",
+                  "Other",
+                  null
+                ],
+                [
+                  "a",
+                  "b",
+                  "c",
+                  "d",
+                  "e",
+                  "f",
+                  "g",
+                  "h",
+                  "i"
+                ]
+              ]
+            }
+          ],
+          "changes": [
+            {
+              "kind": "removed",
+              "container": "AN VI",
+              "table": 1,
+              "key": "19",
+              "occurrence": 1,
+              "typography_only": false,
+              "before": {
+                "unit": "AN VI",
+                "container": "AN VI",
+                "table": 1,
+                "key": "19",
+                "occurrence": 1,
+                "group": null,
+                "rows": [
+                  [
+                    "19",
+                    "3-Benzylidene camphor",
+                    "3-Benzylidene Camphor",
+                    "15087-24-8",
+                    "239-139-9",
+                    "",
+                    "2 %",
+                    "",
+                    ""
+                  ]
+                ],
+                "identifiers": [
+                  {
+                    "scheme": "cas",
+                    "value": "15087-24-8"
+                  },
+                  {
+                    "scheme": "ec",
+                    "value": "239-139-9"
+                  }
+                ],
+                "failed_check_digits": 0,
+                "name": "3-Benzylidene camphor"
+              },
+              "after": null
+            }
+          ],
+          "unchanged": 28,
+          "whitespace_only": 0,
+          "unpaired": [],
+          "gaps_before": {
+            "unrecognised_tables": 0,
+            "unkeyed_rows": 0,
+            "failed_check_digits": 0,
+            "repeated_keys": []
+          },
+          "gaps_after": {
+            "unrecognised_tables": 0,
+            "unkeyed_rows": 0,
+            "failed_check_digits": 0,
+            "repeated_keys": []
+          }
+        },
         "amending_acts": [
           {
             "corpus": "eu",
@@ -208,14 +313,15 @@
         "dates_added": [],
         "in_force": "2015-08-18",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -230,14 +336,47 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Entry number 19, for 3-Benzylidene camphor, has been removed from the table of permitted UV filters.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32009R1223",
+                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
+                },
+                "version": "02009R1223-20150810",
+                "location": "AN VI"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150810#anx_VI",
+              "label": "Annex VI, 02009R1223-20150810"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32009R1223",
+                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
+                },
+                "version": "02009R1223-20150818",
+                "location": "AN VI"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20150818#anx_VI",
+              "label": "Annex VI, 02009R1223-20150818"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     }
   ],
   "corroboration": {
@@ -253,7 +392,8 @@
         "signal": "structural_diff",
         "available": true,
         "units": [
-          "AN II"
+          "AN II",
+          "AN VI"
         ],
         "note": null,
         "claims": []
@@ -303,38 +443,17 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 1,
+        "left_units": 2,
         "right_units": 2,
-        "shared": 1,
+        "shared": 2,
         "precision": 1.0,
-        "recall": 0.5,
-        "f1": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AN VI",
-        "reason": "seen by corpus_metadata, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
-    "metadata_only_units": [
-      "AN VI"
-    ],
+    "disagreements": [],
+    "metadata_only_units": [],
     "instruction_only_units": []
   },
   "explain": {
@@ -411,7 +530,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 1,
+      "remaining": 1,
+      "usage": {
+        "input_tokens": 15135,
+        "output_tokens": 249,
+        "requests": 2,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AN VI",
+      "occurrence": 0,
+      "digest": "sha256:312f1e913f78912868aa19d515ef8dc599836ffdf67fa9c32fe8bb1b76154ec4"
+    }
+  ]
 }
