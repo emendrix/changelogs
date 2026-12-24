@@ -2712,9 +2712,9 @@ The earlier text contained no equivalent paragraphs 1a to 1d, moving directly fr
 
 *within* `AR 6 PA 2 ALN 1 PTA (b)` · *amended by* `32019R2099`
 
-Point (b) of Article 6(2) now specifies that CCPs are authorised in accordance with Article 17 or recognised in accordance with Article 25, adding a reference to the date of authorisation or recognition respectively, and describes the CCPs authorised or recognised for the clearing obligation as being indicated rather than simply listed. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_6)
+Point (b) of Article 6(2)(1) now specifies that the listed CCPs are those authorised in accordance with Article 17 or recognised in accordance with Article 25, and adds that the date of authorisation or recognition is to be included, before indicating which CCPs are authorised or recognised for the clearing obligation. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_6)
 
-The remainder of Article 6, including the other listed register contents and the provisions on removal of CCPs and regulatory technical standards, is unchanged between the two versions. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20191218#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#art_6)
+The earlier wording simply referred to the CCPs that are authorised or recognised for the purpose of the clearing obligation, without naming the specific authorisation or recognition articles or mentioning a date. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20191218#art_6)
 
 *before* (`02012R0648-20191218`)
 
@@ -2726,12 +2726,11 @@ The remainder of Article 6, including the other listed register contents and the
 > (b) the CCPs that are authorised or recognised for the purpose of the clearing obligation;
 > (c) the dates from which the clearing obligation takes effect, including any phased-in implementation;
 > (d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);
-> (e) the minimum remaining maturity of the derivative contracts referred to in Article 4(1)(b)(ii);
 > (f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them.
 > 3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from the public register in relation to that class of OTC derivatives.
 > 4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the details to be included in the public register referred to in paragraph 1.
 > ESMA shall submit any such draft regulatory technical standards to the Commission by 30 September 2012.
-> P […truncated by emendrix: 187 characters omitted…]
+> Power is delegated to the Commission to adopt the regulatory technical standards referred to in the […truncated by emendrix: 88 characters omitted…]
 
 *after* (`02012R0648-20200101`)
 
@@ -2743,10 +2742,10 @@ The remainder of Article 6, including the other listed register contents and the
 > (b) the CCPs that are authorised in accordance with Article 17 or recognised in accordance with Article 25 and the date of authorisation or recognition respectively, indicating the CCPs that are authorised or recognised for the purpose of the clearing obligation;
 > (c) the dates from which the clearing obligation takes effect, including any phased-in implementation;
 > (d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);
-> (e) the minimum remaining maturity of the derivative contracts referred to in Article 4(1)(b)(ii);
 > (f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them.
 > 3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from the public register in relation to that class of OTC derivatives.
-> 4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the detail […truncated by emendrix: 360 characters omitted…]
+> 4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the details to be included in the public register referred to in paragraph 1.
+> ESMA shall submit any such draf […truncated by emendrix: 261 characters omitted…]
 
 **MODIFIED · Art. 15 — Extension of activities and services** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
