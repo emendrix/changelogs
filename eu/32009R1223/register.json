@@ -39124,114 +39124,6 @@
       "unit": "AN II",
       "container": "AN II",
       "table": 1,
-      "key": "1398",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "1398",
-          "Perboric acid (H3BO2(O2)), monosodium salt trihydrate [1]",
-          "13517-20-9 [1]",
-          "239-172-9 [1]"
-        ],
-        [
-          null,
-          "Perboric acid, sodium salt, tetrahydrate [2]",
-          "37244-98-7 [2]",
-          "234-390-0 [2]"
-        ],
-        [
-          null,
-          "Perboric acid (HBO(O2)), sodium salt, tetrahydrate sodium peroxoborate hexahydrate [3]",
-          "10486-00-7 [3]",
-          "231-556-4 [3]"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "10486-00-7"
-        },
-        {
-          "scheme": "cas",
-          "value": "13517-20-9"
-        },
-        {
-          "scheme": "cas",
-          "value": "37244-98-7"
-        },
-        {
-          "scheme": "ec",
-          "value": "231-556-4"
-        },
-        {
-          "scheme": "ec",
-          "value": "234-390-0"
-        },
-        {
-          "scheme": "ec",
-          "value": "239-172-9"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Perboric acid (H3BO2(O2)), monosodium salt trihydrate [1]"
-    },
-    {
-      "unit": "AN II",
-      "container": "AN II",
-      "table": 1,
-      "key": "1399",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "1399",
-          "Perboric acid, sodium salt [1]",
-          "11138-47-9 [1]",
-          "234-390-0 [1]"
-        ],
-        [
-          null,
-          "Perboric acid, sodium salt, monohydrate [2]",
-          "12040-72-1 [2]",
-          "234-390-0 [2]"
-        ],
-        [
-          null,
-          "Perboric acid (HBO(O2)), sodium salt, monohydrate [3]",
-          "10332-33-9 [3]",
-          "231-556-4 [3]"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "10332-33-9"
-        },
-        {
-          "scheme": "cas",
-          "value": "11138-47-9"
-        },
-        {
-          "scheme": "cas",
-          "value": "12040-72-1"
-        },
-        {
-          "scheme": "ec",
-          "value": "231-556-4"
-        },
-        {
-          "scheme": "ec",
-          "value": "234-390-0"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Perboric acid, sodium salt [1]"
-    },
-    {
-      "unit": "AN II",
-      "container": "AN II",
-      "table": 1,
       "key": "1400",
       "occurrence": 1,
       "group": null,
@@ -40003,34 +39895,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Nickel bis(sulfamidate); nickel sulfamate"
-    },
-    {
-      "unit": "AN II",
-      "container": "AN II",
-      "table": 1,
-      "key": "1427",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "1427",
-          "Nickel bis(tetrafluoroborate)",
-          "14708-14-6",
-          "238-753-4"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "14708-14-6"
-        },
-        {
-          "scheme": "ec",
-          "value": "238-753-4"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Nickel bis(tetrafluoroborate)"
     },
     {
       "unit": "AN II",
@@ -50357,34 +50221,6 @@
       "unit": "AN II",
       "container": "AN II",
       "table": 1,
-      "key": "1669",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "1669",
-          "Sodium N-(hydroxymethyl)glycinate; [formaldehyde released from sodium N-(hydroxymethyl)glycinate]\nif the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is ≥ 0,1 % w/w",
-          "70161-44-3",
-          "274-357-8"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "70161-44-3"
-        },
-        {
-          "scheme": "ec",
-          "value": "274-357-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Sodium N-(hydroxymethyl)glycinate; [formaldehyde released from sodium N-(hydroxymethyl)glycinate]"
-    },
-    {
-      "unit": "AN II",
-      "container": "AN II",
-      "table": 1,
       "key": "1670",
       "occurrence": 1,
       "group": null,
@@ -53039,130 +52875,6 @@
       "unit": "AN III",
       "container": "AN III",
       "table": 1,
-      "key": "1a",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "1a",
-          "Boric acid, borates and tetraborates with the exception of substance No 1184 in Annex II",
-          "Boric acid",
-          "10043-35-3/11113-50-1",
-          "233-139-2/234-343-4",
-          "(a) Talc",
-          "(a) 5 % (as boric acid)",
-          "(a) Not to be used in products for children under 3 years of age\nNot to be used on peeling or irritated skin if the concentration of free soluble borates exceeds 1,5 % (as boric acid)",
-          "(a) Not to be used for children under 3 years of age\nNot to be used on peeling or irritated skin"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "10043-35-3"
-        },
-        {
-          "scheme": "cas",
-          "value": "11113-50-1"
-        },
-        {
-          "scheme": "ec",
-          "value": "233-139-2"
-        },
-        {
-          "scheme": "ec",
-          "value": "234-343-4"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Boric acid, borates and tetraborates with the exception of substance No 1184 in Annex II"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": null,
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "",
-          "",
-          "",
-          "",
-          "",
-          "(b) Oral products",
-          "(b) 0,1 % (as boric acid)",
-          "(b) Not to be used in products for children under 3 years of age",
-          "(b) Not to be swallowed\nNot to be used for children under 3 years of age"
-        ]
-      ],
-      "identifiers": [],
-      "failed_check_digits": 0,
-      "name": null
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": null,
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "",
-          "",
-          "",
-          "",
-          "",
-          "(c) Other products (excluding bath products and hair waving products)",
-          "(c) 3 % (as boric acid)",
-          "(c) Not to be used in products for children under 3 years of age\nNot to be used on peeling or irritated skin if the concentration of free soluble borates exceeds 1,5 % (as boric acid)",
-          "(c) Not to be used for children under 3 years of age\nNot to be used on peeling or irritated skin"
-        ]
-      ],
-      "identifiers": [],
-      "failed_check_digits": 0,
-      "name": null
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "1b",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "1b",
-          "Tetraborates, see also 1a)",
-          "",
-          "",
-          "",
-          "(a) Bath products",
-          "(a) 18 % (as boric acid)",
-          "(a) Not to be used in products for children under 3 years of age",
-          "(a) Not to be used for children under 3 years of age"
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "(b) Hair products",
-          "(b) 8 % (as boric acid)",
-          "",
-          "(b) Rinse well"
-        ]
-      ],
-      "identifiers": [],
-      "failed_check_digits": 0,
-      "name": "Tetraborates, see also 1a)"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
       "key": "2a",
       "occurrence": 1,
       "group": null,
@@ -53432,39 +53144,6 @@
       ],
       "failed_check_digits": 0,
       "name": null
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "7",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "7",
-          "Dichloromethane",
-          "Dichloromethane",
-          "75-09-2",
-          "200-838-9",
-          "",
-          "35 % (when mixed with 1,1,1-trichloro-ethane, total concentration must not exceed 35 %)",
-          "0,2 % as maximum impurity content",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "75-09-2"
-        },
-        {
-          "scheme": "ec",
-          "value": "200-838-9"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Dichloromethane"
     },
     {
       "unit": "AN III",
@@ -53929,39 +53608,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, with the exception of the following substances in Annex II:"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "13",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "13",
-          "Formaldehyde\n",
-          "Formaldehyde",
-          "50-00-0",
-          "200-001-8",
-          "Nail hardening products",
-          "5 % (as formaldehyde)",
-          "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product",
-          "Protect cuticles with grease or oil\nContains formaldehyde\n"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "50-00-0"
-        },
-        {
-          "scheme": "ec",
-          "value": "200-001-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Formaldehyde"
     },
     {
       "unit": "AN III",
@@ -55504,58 +55150,6 @@
       "rows": [
         [
           "51",
-          "Quinolin-8-ol and bis (8-hydroxy-quinolium) sulphate",
-          "Oxyquinoline and oxyquinoline sulfate",
-          "148-24-3/134-31-6",
-          "205-711-1/205-137-1",
-          "Stabilizer for hydrogen peroxide in rinse-off hair- products",
-          "0,3 % (as base)",
-          "",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "Stabilizer for hydrogen peroxide in leave-on hair products",
-          "0,03 % (as base)",
-          "",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "134-31-6"
-        },
-        {
-          "scheme": "cas",
-          "value": "148-24-3"
-        },
-        {
-          "scheme": "ec",
-          "value": "205-137-1"
-        },
-        {
-          "scheme": "ec",
-          "value": "205-711-1"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Quinolin-8-ol and bis (8-hydroxy-quinolium) sulphate"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "51",
-      "occurrence": 2,
-      "group": null,
-      "rows": [
-        [
-          "51",
           "Bis(8-hydroxyquinolinium) sulphate",
           "Oxyqui-noline sulphate",
           "134-31-6",
@@ -56792,47 +56386,6 @@
       "unit": "AN III",
       "container": "AN III",
       "table": 1,
-      "key": "79",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "79",
-          "3 and 4-(4-Hydroxy-4-methylpentyl)cyclohex-3-ene-1-carbaldehyde",
-          "Hydroxyisohexyl 3-cyclohexene carboxaldehyde",
-          "51414-25-6/31906-04-4",
-          "257-187-9/250-863-4",
-          "",
-          "",
-          "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds:\n0,001 % in leave-on products\n0,01 % in rinse-off products",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "31906-04-4"
-        },
-        {
-          "scheme": "cas",
-          "value": "51414-25-6"
-        },
-        {
-          "scheme": "ec",
-          "value": "250-863-4"
-        },
-        {
-          "scheme": "ec",
-          "value": "257-187-9"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "3 and 4-(4-Hydroxy-4-methylpentyl)cyclohex-3-ene-1-carbaldehyde"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
       "key": "80",
       "occurrence": 1,
       "group": null,
@@ -56927,39 +56480,6 @@
       ],
       "failed_check_digits": 0,
       "name": "2,6,10-Dodecatrien-1-ol, 3,7,11-trimethyl-"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "83",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "83",
-          "2-(4-tert-Butylbenzyl)propionaldehyde",
-          "Butylphenyl methylpropional",
-          "80-54-6",
-          "201-289-8",
-          "",
-          "",
-          "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds:\n0,001 % in leave-on products\n0,01 % in rinse-off products",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "80-54-6"
-        },
-        {
-          "scheme": "ec",
-          "value": "201-289-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "2-(4-tert-Butylbenzyl)propionaldehyde"
     },
     {
       "unit": "AN III",
@@ -57644,39 +57164,6 @@
       ],
       "failed_check_digits": 0,
       "name": "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "101",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "101",
-          "Pyrithione zinc\n",
-          "Zinc pyrithione",
-          "13463-41-7",
-          "236-671-3",
-          "Leave-on hair products",
-          "0,1 %",
-          "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "13463-41-7"
-        },
-        {
-          "scheme": "ec",
-          "value": "236-671-3"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Pyrithione zinc"
     },
     {
       "unit": "AN III",
@@ -58482,72 +57969,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Turpentine gum (Pinus spp.); Turpentine oil and rectified oil; Turpentine, steam distilled (Pinus spp.)"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "125",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "125",
-          "Turpentine oil and rectified oil",
-          "Turpentine",
-          "8006-64-2",
-          "232-350-7",
-          "",
-          "",
-          "Peroxide value less than 10 mmoles/L\n",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "8006-64-2"
-        },
-        {
-          "scheme": "ec",
-          "value": "232-350-7"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Turpentine oil and rectified oil"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "126",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "126",
-          "Turpentine, steam distilled (Pinus spp.)",
-          "Turpentine",
-          "8006-64-2",
-          "232-350-7",
-          "",
-          "",
-          "Peroxide value less than 10 mmoles/L\n",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "8006-64-2"
-        },
-        {
-          "scheme": "ec",
-          "value": "232-350-7"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Turpentine, steam distilled (Pinus spp.)"
     },
     {
       "unit": "AN III",
@@ -59749,50 +59170,6 @@
       "unit": "AN III",
       "container": "AN III",
       "table": 1,
-      "key": "158",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "158",
-          "trans-Rose ketone-2\n; (E)-1-(2,6,6-Trimethyl-1-cyclohexen-1-yl)-2-buten-1-one (trans-beta-Damascone)",
-          "trans-Rose ketone-2",
-          "23726-91-2",
-          "245-842-1",
-          "(a) Oral products",
-          "",
-          "",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "(b) Other products",
-          "(b) 0,02 %",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "23726-91-2"
-        },
-        {
-          "scheme": "ec",
-          "value": "245-842-1"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "trans-Rose ketone-2"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
       "key": "159",
       "occurrence": 1,
       "group": null,
@@ -59826,182 +59203,6 @@
       "unit": "AN III",
       "container": "AN III",
       "table": 1,
-      "key": "160",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "160",
-          "Rose ketone-4\n; 1-(2,6,6-Trimethylcyclohexa-1,3-dien-1-yl)-2-buten-1-one (Damascenone)",
-          "Rose ketone-4",
-          "23696-85-7",
-          "245-833-2",
-          "(a) Oral products",
-          "",
-          "",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "(b) Other products",
-          "(b) 0,02 %",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "23696-85-7"
-        },
-        {
-          "scheme": "ec",
-          "value": "245-833-2"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Rose ketone-4"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "161",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "161",
-          "Rose ketone-3\n; 1-(2,6,6-Trimethyl-3-cyclohexen-1-yl)-2-buten-1-one (Delta-Damascone)",
-          "Delta-Damascone",
-          "57378-68-4",
-          "260-709-8",
-          "(a) Oral products",
-          "",
-          "",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "(b) Other products",
-          "(b) 0,02 %",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "57378-68-4"
-        },
-        {
-          "scheme": "ec",
-          "value": "260-709-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Rose ketone-3"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "162",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "162",
-          "cis-Rose ketone-2\n; (Z)-1-(2,6,6-Trimethyl-1-cyclohexen-1-yl)-2-buten-1-one (cis-beta-Damascone)",
-          "cis-Rose ketone-2",
-          "23726-92-3",
-          "245-843-7",
-          "(a) Oral products",
-          "",
-          "",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "(b) Other products",
-          "(b) 0,02 %",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "23726-92-3"
-        },
-        {
-          "scheme": "ec",
-          "value": "245-843-7"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "cis-Rose ketone-2"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "163",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "163",
-          "trans-Rose ketone-1\n; (E)-1-(2,6,6-Trimethyl-2-cyclohexen-1-yl)-2-buten-1-one (trans-alpha-Damascone)",
-          "trans-Rose ketone-1",
-          "24720-09-0",
-          "246-430-4",
-          "(a) Oral products",
-          "",
-          "",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "(b) Other products",
-          "(b) 0,02 %",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "24720-09-0"
-        },
-        {
-          "scheme": "ec",
-          "value": "246-430-4"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "trans-Rose ketone-1"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
       "key": "164",
       "occurrence": 1,
       "group": null,
@@ -60030,50 +59231,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Rose ketone-5"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "165",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "165",
-          "trans-Rose ketone-3\n; 1-(2,6,6-Trimethyl-3-cyclohexen-1-yl)-2-buten-1-one (trans-delta-Damascone)",
-          "trans-Rose ketone-3",
-          "71048-82-3",
-          "275-156-8",
-          "(a) Oral products",
-          "",
-          "",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "(b) Other products",
-          "(b) 0,02 %",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "71048-82-3"
-        },
-        {
-          "scheme": "ec",
-          "value": "275-156-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "trans-Rose ketone-3"
     },
     {
       "unit": "AN III",
@@ -60118,72 +59275,6 @@
       ],
       "failed_check_digits": 0,
       "name": "trans-2-hexenal"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "167",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "167",
-          "l-Limonene; (S)-p-Mentha-1,8-diene",
-          "Limonene",
-          "5989-54-8",
-          "227-815-6",
-          "",
-          "",
-          "Peroxide value less than 20 mmoles/L\n",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "5989-54-8"
-        },
-        {
-          "scheme": "ec",
-          "value": "227-815-6"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "l-Limonene; (S)-p-Mentha-1,8-diene"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "168",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "168",
-          "dl-Limonene (racemic); 1,8(9)-p-Menthadiene; p-Mentha-1,8-diene (Dipentene)",
-          "Limonene",
-          "138-86-3",
-          "205-341-0",
-          "",
-          "",
-          "Peroxide value less than 20 mmoles/L\n",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "138-86-3"
-        },
-        {
-          "scheme": "ec",
-          "value": "205-341-0"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "dl-Limonene (racemic); 1,8(9)-p-Menthadiene; p-Mentha-1,8-diene (Dipentene)"
     },
     {
       "unit": "AN III",
@@ -66016,39 +65107,6 @@
       ],
       "failed_check_digits": 0,
       "name": "1-(4-Chlorophenoxy)- 1-(imidazol-1-yl)-3,3- dimethylbutan-2-one"
-    },
-    {
-      "unit": "AN III",
-      "container": "AN III",
-      "table": 1,
-      "key": "311",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "311",
-          "Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide",
-          "Trimethylbenzoyl diphenylphosphine oxide",
-          "75980-60-8",
-          "278-355-8",
-          "Artificial nail systems",
-          "5,0 %",
-          "Professional use",
-          "For professional use only\nAvoid skin contact\nRead directions for use carefully"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "75980-60-8"
-        },
-        {
-          "scheme": "ec",
-          "value": "278-355-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide"
     },
     {
       "unit": "AN III",
@@ -74254,54 +73312,6 @@
       "unit": "AN V",
       "container": "AN V",
       "table": 1,
-      "key": "5",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "5",
-          "Formal-dehyde, paraformaldehyde\n",
-          "Formaldehyde\nParaformaldehyde",
-          "50-00-0, 30525-89-4",
-          "200-001-8",
-          "Oral products",
-          "0,1 % (free formaldehyde)",
-          "Not to be used in aerosol dispensers (sprays)",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "Other products",
-          "0,2 % (free formaldehyde)",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "30525-89-4"
-        },
-        {
-          "scheme": "cas",
-          "value": "50-00-0"
-        },
-        {
-          "scheme": "ec",
-          "value": "200-001-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Formal-dehyde, paraformaldehyde"
-    },
-    {
-      "unit": "AN V",
-      "container": "AN V",
-      "table": 1,
       "key": "6",
       "occurrence": 1,
       "group": null,
@@ -74362,50 +73372,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl"
-    },
-    {
-      "unit": "AN V",
-      "container": "AN V",
-      "table": 1,
-      "key": "8",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "8",
-          "Pyrithione zinc\n",
-          "Zinc pyrithione",
-          "13463-41-7",
-          "236-671-3",
-          "Hair products",
-          "1,0 %",
-          "Only in rinse-off products\nNot to be used in oral products",
-          ""
-        ],
-        [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "Other products",
-          "0,5 %",
-          null,
-          null
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "13463-41-7"
-        },
-        {
-          "scheme": "ec",
-          "value": "236-671-3"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Pyrithione zinc"
     },
     {
       "unit": "AN V",
@@ -75409,39 +74375,6 @@
       "unit": "AN V",
       "container": "AN V",
       "table": 1,
-      "key": "31",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "31",
-          "Methenamine 3-chloroallylochloride",
-          "Quaternium-15",
-          "4080-31-3",
-          "223-805-0",
-          "",
-          "0,2 %",
-          "",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "4080-31-3"
-        },
-        {
-          "scheme": "ec",
-          "value": "223-805-0"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "Methenamine 3-chloroallylochloride"
-    },
-    {
-      "unit": "AN V",
-      "container": "AN V",
-      "table": 1,
       "key": "32",
       "occurrence": 1,
       "group": null,
@@ -75719,72 +74652,6 @@
       ],
       "failed_check_digits": 0,
       "name": "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one"
-    },
-    {
-      "unit": "AN V",
-      "container": "AN V",
-      "table": 1,
-      "key": "40",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "40",
-          "2-Benzyl-4-chlorophenol",
-          "Chlorophene",
-          "120-32-1",
-          "204-385-8",
-          "",
-          "0,2 %",
-          "",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "120-32-1"
-        },
-        {
-          "scheme": "ec",
-          "value": "204-385-8"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "2-Benzyl-4-chlorophenol"
-    },
-    {
-      "unit": "AN V",
-      "container": "AN V",
-      "table": 1,
-      "key": "41",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "41",
-          "2-Chloroacetamide",
-          "Chloroacetamide",
-          "79-07-2",
-          "201-174-2",
-          "",
-          "0,3 %",
-          "",
-          "Contains chloroacetamide"
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "79-07-2"
-        },
-        {
-          "scheme": "ec",
-          "value": "201-174-2"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "2-Chloroacetamide"
     },
     {
       "unit": "AN V",
@@ -77186,76 +76053,6 @@
       "unit": "AN VI",
       "container": "AN VI",
       "table": 1,
-      "key": "18",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "18",
-          "3-(4-Methylbenzylidene)-d1 camphor/Enzacamene",
-          "4-Methylbenzylidene Camphor",
-          "38102-62-4/36861-47-9",
-          "- / 253-242-6",
-          "",
-          "4 %",
-          "",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "36861-47-9"
-        },
-        {
-          "scheme": "cas",
-          "value": "38102-62-4"
-        },
-        {
-          "scheme": "ec",
-          "value": "253-242-6"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "3-(4-Methylbenzylidene)-d1 camphor/Enzacamene"
-    },
-    {
-      "unit": "AN VI",
-      "container": "AN VI",
-      "table": 1,
-      "key": "19",
-      "occurrence": 1,
-      "group": null,
-      "rows": [
-        [
-          "19",
-          "3-Benzylidene camphor",
-          "3-Benzylidene Camphor",
-          "15087-24-8",
-          "239-139-9",
-          "",
-          "2 %",
-          "",
-          ""
-        ]
-      ],
-      "identifiers": [
-        {
-          "scheme": "cas",
-          "value": "15087-24-8"
-        },
-        {
-          "scheme": "ec",
-          "value": "239-139-9"
-        }
-      ],
-      "failed_check_digits": 0,
-      "name": "3-Benzylidene camphor"
-    },
-    {
-      "unit": "AN VI",
-      "container": "AN VI",
-      "table": 1,
       "key": "20",
       "occurrence": 1,
       "group": null,
@@ -77878,14 +76675,8 @@
   "unrecognised": [],
   "coverage": {
     "unrecognised_tables": 0,
-    "unkeyed_rows": 7,
+    "unkeyed_rows": 5,
     "failed_check_digits": 5,
-    "repeated_keys": [
-      {
-        "container": "AN III",
-        "table": 1,
-        "key": "51"
-      }
-    ]
+    "repeated_keys": []
   }
 }
