@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -24,14 +24,14 @@
     "deferred": 0,
     "touched_units": 9,
     "unchanged_units": 167,
-    "disputed": 2
+    "disputed": 1
   },
   "counts": {
     "touched": 9,
     "substantive": 9,
     "date_only": 0,
     "textless": 0,
-    "disputed": 2,
+    "disputed": 1,
     "quoted": 0,
     "unexplained": 0
   },
@@ -73,7 +73,7 @@
           },
           "corpus_metadata": {
             "status": "absent",
-            "detail": "15 annotations in (2026-08-18, 2030-03-19]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+            "detail": "15 annotations in (2026-08-18, 2030-03-19]",
             "change_types": []
           },
           "instruction_parse": {
@@ -294,10 +294,16 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32026R1739",
+            "display_name": null
+          }
+        ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2028-08-19",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -311,9 +317,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "15 annotations in (2026-08-18, 2030-03-19]; 1 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT II TIS II CHA I SCT 1 SBS 3a: 32026R1739 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -321,8 +329,8 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1214,7 +1222,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32026R1739 J; 32026R1739 R",
+            "detail": "32026R1739 R; 32026R1739 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -1317,7 +1325,8 @@
           "AN X"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1331,46 +1340,13 @@
           "AN VII",
           "AN X"
         ],
-        "note": "15 annotations in (2026-08-18, 2030-03-19]; 1 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "15 annotations in (2026-08-18, 2030-03-19]",
         "claims": [
           {
-            "location": "AN X PO III PO 2 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2028-08-19",
-            "source": "32026R1739 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32026R1739",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 148",
+            "location": "AN X PO I PO 1",
             "change_type": "MODIFIED",
             "in_force": "2028-08-19",
             "source": "32026R1739 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32026R1739",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN X PO II PO 2 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2028-08-19",
-            "source": "32026R1739 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32026R1739",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN X PO IXa",
-            "change_type": "INSERTED",
-            "in_force": "2028-08-19",
-            "source": "32026R1739 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R1739",
@@ -1389,6 +1365,17 @@
             }
           },
           {
+            "location": "AR 148",
+            "change_type": "MODIFIED",
+            "in_force": "2028-08-19",
+            "source": "32026R1739 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1739",
+              "display_name": null
+            }
+          },
+          {
             "location": "AN VII PRT Ia",
             "change_type": "INSERTED",
             "in_force": "2029-08-19",
@@ -1400,10 +1387,10 @@
             }
           },
           {
-            "location": "AN X PO I PO 1",
-            "change_type": "MODIFIED",
+            "location": "AN X PO II PO 2 ALN",
+            "change_type": "INSERTED",
             "in_force": "2028-08-19",
-            "source": "32026R1739 R",
+            "source": "32026R1739 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R1739",
@@ -1415,6 +1402,28 @@
             "change_type": "MODIFIED",
             "in_force": "2028-08-19",
             "source": "32026R1739 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1739",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN X PO III PO 2 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2028-08-19",
+            "source": "32026R1739 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1739",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN X PO IXa",
+            "change_type": "INSERTED",
+            "in_force": "2028-08-19",
+            "source": "32026R1739 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R1739",
@@ -1444,10 +1453,10 @@
             }
           },
           {
-            "location": "AR 67",
-            "change_type": "MODIFIED",
+            "location": "AR 119 PA 6",
+            "change_type": "INSERTED",
             "in_force": "2030-03-19",
-            "source": "32026R0471 R",
+            "source": "32026R0471 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R0471",
@@ -1455,10 +1464,10 @@
             }
           },
           {
-            "location": "AR 119 PA 1 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2027-09-19",
-            "source": "32026R0471 J",
+            "location": "AR 67",
+            "change_type": "MODIFIED",
+            "in_force": "2030-03-19",
+            "source": "32026R0471 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R0471",
@@ -1477,13 +1486,29 @@
             }
           },
           {
-            "location": "AR 119 PA 6",
+            "location": "AR 119 PA 1 ALN",
             "change_type": "INSERTED",
-            "in_force": "2030-03-19",
+            "in_force": "2027-09-19",
             "source": "32026R0471 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R0471",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "PRT II TIS II CHA I SCT 1 SBS 3a",
+            "members": [
+              "AR 88a"
+            ],
+            "change_type": "INSERTED",
+            "in_force": "2028-08-19",
+            "source": "32026R1739 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1739",
               "display_name": null
             }
           }
@@ -1494,20 +1519,22 @@
         "available": false,
         "units": [],
         "note": "the window folds in 2 amending acts: 32026R1739, 32026R0471",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 9,
+        "left_units": 8,
         "right_units": 7,
         "shared": 7,
-        "precision": 0.7777777777777778,
+        "precision": 0.875,
         "recall": 1.0,
-        "f1": 0.8750000000000001,
-        "kind_mismatches": 0
+        "f1": 0.9333333333333333,
+        "kind_mismatches": 0,
+        "group_confirmed": 1
       }
     ],
     "disagreements": [
@@ -1528,28 +1555,11 @@
             ]
           ]
         ]
-      },
-      {
-        "unit": "AR 88a",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1597,6 +1607,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 9,
+      "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

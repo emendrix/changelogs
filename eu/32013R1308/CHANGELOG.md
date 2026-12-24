@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02013R1308-20260818` → `02013R1308-20300319`
 
 - **Act** `eu:32013R1308` · **In force** 2027-09-19, 2028-08-19, 2029-08-19, 2030-03-19 · **Detected** 2026-12-16
-- **Touched** 9 provisions — 9 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Touched** 9 provisions — 9 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 1 inserted · 8 modified · 0 deleted · 0 renumbered · 0 deferred · 167 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20260818` · `v2` = `02013R1308-20300319`
@@ -79,7 +79,7 @@ The revised text also adds a rule stating that when the area condition is no lon
 
 **INSERTED · Art. 88a — Optional terms for commercial modalities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32026R1739`
 
 This is a newly inserted article setting out optional terms, such as "fair or equitable" and "short supply chain", that may be used in labelling, presentation, advertising, or commercial documents for products in the sectors listed in Article 1(2), subject to conditions concerning stability, equitable pricing, and collective initiatives, or concerning direct or close connections between farmers and final consumers. [Art. 88a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_88a)
 
