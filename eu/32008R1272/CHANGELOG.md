@@ -3089,7 +3089,9 @@ Part C's section 1.4 (and related identification text) is updated to add referen
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the […truncated by emendrix: 197556 characters omitted…]
+> H200 Language 2.1 — Explosives, Unstable explosives
+> BG Нестабилен експлозив.
+> ES Ex […truncated by emendrix: 194157 characters omitted…]
 
 *after* (`02008R1272-20231201`)
 
@@ -3106,13 +3108,15 @@ Part C's section 1.4 (and related identification text) is updated to add referen
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the […truncated by emendrix: 197568 characters omitted…]
+> H200 Language 2.1 — Explosives, Unstable explosives
+> BG Нестабилен експлозив.
+> ES Ex […truncated by emendrix: 194169 characters omitted…]
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
 *within* `AN VI SCT 3` · *amended by* `32022R0692`
 
-Table entries: 39 added, 17 amended, 0 removed: Index No 014-001-00-9, Index No 014-052-00-7, Index No 023-001-00-8, Index No 035-005-00-7, Index No 050-032-00-4, Index No 050-033-00-X, Index No 052-001-00-0, Index No 052-002-00-6, Index No 056-005-00-3, Index No 601-024-00-X and 46 more
+Table entries: 39 added, 17 amended, 1 removed: Index No 014-001-00-9, Index No 014-052-00-7, Index No 023-001-00-8, Index No 035-005-00-7, Index No 050-032-00-4, Index No 050-033-00-X, Index No 052-001-00-0, Index No 052-002-00-6, Index No 056-005-00-3, Index No 601-024-00-X and 47 more
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
@@ -3127,7 +3131,7 @@ Table entries: 39 added, 17 amended, 0 removed: Index No 014-001-00-9, Index No 
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2025881 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1095791 characters omitted…]
 
 *after* (`02008R1272-20231201`)
 
@@ -3140,7 +3144,7 @@ Table entries: 39 added, 17 amended, 0 removed: Index No 014-001-00-9, Index No 
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2035174 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1104862 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20231201 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20230731 -->
