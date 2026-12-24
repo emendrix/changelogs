@@ -4851,9 +4851,7 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -4867,7 +4865,12 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 169356 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 166727 characters omitted…]
 
 *after* (`02008R1272-20181201`)
 
@@ -4882,9 +4885,7 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -4898,7 +4899,12 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 169350 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 166721 characters omitted…]
 
 **MODIFIED · Annex IV — LIST OF PRECAUTIONARY STATEMENTS** · applies from: unchanged
 
@@ -4922,7 +4928,7 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 > Precautionary statements — General
 > Code General precautionary statements Hazard class Hazard category Conditions for use
 > (1) (2) (3) (4) (5)
-> P101 If medical advice is needed, have product co […truncated by emendrix: 261431 characters omitted…]
+> P101 If medical advice is needed, have product co […truncated by emendrix: 221134 characters omitted…]
 
 *after* (`02008R1272-20181201`)
 
@@ -4938,7 +4944,7 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 > Precautionary statements — General
 > Code General precautionary statements Hazard class Hazard category Conditions for use
 > (1) (2) (3) (4) (5)
-> P101 If medical advice is needed, have product co […truncated by emendrix: 261419 characters omitted…]
+> P101 If medical advice is needed, have product co […truncated by emendrix: 221122 characters omitted…]
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
