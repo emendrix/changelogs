@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02013R1308-20260818` → `02013R1308-20300319`
 
 - **Act** `eu:32013R1308` · **In force** 2027-09-19, 2028-08-19, 2029-08-19, 2030-03-19 · **Detected** 2026-12-16
-- **Touched** 9 provisions — 8 substantive · 0 date-only · 1 with no text · **3 disputed**
-- **Diff** 1 inserted · 8 modified · 0 deleted · 0 renumbered · 0 deferred · 251 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 9 provisions — 9 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Diff** 1 inserted · 8 modified · 0 deleted · 0 renumbered · 0 deferred · 167 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20260818` · `v2` = `02013R1308-20300319`
 
 ---
@@ -28,34 +28,33 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The footnote identifying the second referenced regulation now attributes its title, repealing clauses, and page citation to Regulation (EU) 2021/2115 instead of Regulation (EU) 2021/2116. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
+The footnote identifying the referenced strategic plans regulation now attributes it to Regulation (EU) 2021/2115 instead of Regulation (EU) 2021/2116, and its repealing clause now reads as repealing Regulations (EU) No 1305/2013 and (EU) No 1307/2013 rather than naming them as separate regulations of the European Parliament and of the Council. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
 
-The wording of that footnote also changes slightly, referring to "the common agricultural policy" rather than "the Common agricultural policy" and to "Regulations (EU) No 1305/2013 and (EU) No 1307/2013" rather than listing them as separate instruments each tied to "of the European Parliament and of the Council". [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
+The page reference in the Official Journal citation changed from "p1" to "p. 1", and the word "Common" in the title of the agricultural policy was changed to lowercase "common". [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
 
 *before* (`02013R1308-20260818`)
 
 > Article 3
 > Definitions
 > 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
-> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
 > 3. The definitions set out in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115 of the European Parliament and of the Council
 > Regulation (EU) 2021/2116 of the European Parliament and of the Council of 2 December 2021 establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulation (EU) No 1305/2013 of the European Parliament and of the Council and Regulation (EU) No 1307/2013 of the European Parliament and of the Council (OJ L 435, 6.12.2021, p1). apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
 > 4. The Commission shall be empowered to adopt delegated acts, in accordance with Article 227, amending the definitions concerning the sectors set out in Annex II to the extent necessary to update the definitions in light of market developments without adding new definitions.
 > 5. For the purposes of this Regulation:
-> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) […truncated by emendrix: 1309 characters omitted…]
+> (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) of Regulation (EU) No 1303/2013 of the European Parliament and of the Council
+> Regulation (EU) No 1303/2013 of the European Parliament and […truncated by emendrix: 1172 characters omitted…]
 
 *after* (`02013R1308-20300319`)
 
 > Article 3
 > Definitions
 > 1. For the purposes of this Regulation, the definitions concerning certain sectors as set out in Annex II shall apply.
-> 2. The definitions set out in Section B of Part II of Annex II shall only apply until the end of the 2016/2017 marketing year for sugar.
 > 3. The definitions set out in Regulation (EU) 2021/2116 and Regulation (EU) 2021/2115 of the European Parliament and of the Council
 > Regulation (EU) 2021/2115 of the European Parliament and of the Council of 2 December 2021 establishing rules on support for strategic plans to be drawn up by Member States under the common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulations (EU) No 1305/2013 and (EU) No 1307/2013 (OJ L 435, 6.12.2021, p. 1). apply for the purposes of this Regulation, save as otherwise provided for in this Regulation.
 > 4. The Commission shall be empowered to adopt delegated acts, in accordance with Article 227, amending the definitions concerning the sectors set out in Annex II to the extent necessary to update the definitions in light of market developments without adding new definitions.
 > 5. For the purposes of this Regulation:
 > (a) "less developed regions" means those regions defined as such in point (a) of the first subparagraph of Article 90(2) of Regulation (EU) No 1303/2013 of the European Parliament and of the Council
-> Regulation (EU) No 130 […truncated by emendrix: 1209 characters omitted…]
+> Regulation (EU) No 1303/2013 of the European Parliament and of the Council of 17 December 2013 laying down common provisions on the European Regional Developme […truncated by emendrix: 1072 characters omitted…]
 
 **MODIFIED · Art. 67 — De minimis** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -99,13 +98,13 @@ The provision also empowers the Commission to adopt delegated acts adding equiva
 
 **MODIFIED · Art. 119 — Compulsory particulars** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 119 PA 1 ALN 1 PTA (a)`, `AR 119 PA 1 ALN 1 PTA (a) PTI (i)`, `AR 119 PA 1 ALN 1 PTA (a) PTI (ii)`, `AR 119 PA 1 ALN 1 PTA (j)`, `AR 119 PA 1 ALN 1 PTA (k)`, `AR 119 PA 1 ALN 2`, `AR 119 PA 6 ALN 1` · *dates* -2027-09-19 -2030-03-19 · *amended by* `32026R0471`
+*within* `AR 119 PA 1 ALN 1 PTA (a)`, `AR 119 PA 1 ALN 1 PTA (a) PTI (i)`, `AR 119 PA 1 ALN 1 PTA (a) PTI (ii)`, `AR 119 PA 1 ALN 1 PTA (i)`, `AR 119 PA 1 ALN 1 PTA (j)`, `AR 119 PA 1 ALN 1 PTA (k)`, `AR 119 PA 1 ALN 2`, `AR 119 PA 6 ALN 1` · *dates* -2027-09-19 -2030-03-19 · *amended by* `32026R0471`
 
-The terms used for de-alcoholised grapevine products changed from "de-alcoholised" and "partially de-alcoholised" to "alcohol-free" and "reduced alcohol", with the alcohol-free term now also requiring the expression 0,0% where strength does not exceed 0,05% by volume, and the reduced-alcohol term now requiring a reduction of at least 30% below the category minimum rather than merely being below it. [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
+The terms used for de-alcoholised grapevine products changed from "de-alcoholised" and "partially de-alcoholised" to "alcohol-free" (with an added 0,0% qualifier for products at or below 0,05% alcohol) and "reduced alcohol" (now requiring at least a 30% reduction below the category minimum), and the condition triggering these terms was broadened from products that have undergone de-alcoholisation to products where de-alcoholisation has been applied to the totality or part of the product. [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
 
-A new point (k) was added requiring the term "produced by de-alcoholisation" for grapevine products that underwent full or partial de-alcoholisation, and a new sentence was added stating that the obligation to indicate compulsory particulars on packaging applies only once in respect of that packaging. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
+A new point (k) was added requiring the term "produced by de-alcoholisation" for grapevine products that underwent full or partial de-alcoholisation, and a new sentence was added stating that the obligation to indicate compulsory particulars on packaging applies only once per packaging. [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
 
-Paragraph 6 was replaced: instead of stating that Article 1, point (8), applies from 19 March 2030 and Article 1, point (10)(a), applies from 19 September 2027, it now provides a derogation from paragraph 1 exempting wine products solely intended for export from the requirement to indicate the particulars referred to in points (h) and (i). [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
+Paragraph 6 no longer sets staggered application dates of 19 March 2030 and 19 September 2027 for other provisions, and instead now provides a derogation exempting wine products intended solely for export from the nutrition declaration and ingredient list requirements in points (h) and (i). [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_119)
 
 *before* (`02013R1308-20260818`)
 
@@ -121,7 +120,7 @@ Paragraph 6 was replaced: instead of stating that Article 1, point (8), applies 
 > (c) the actual alcoholic strength by volume;
 > (d) an indication of provenance;
 > (e) an indication of the bottler or, in the case of sparkling wine, aerated sparkling wine, quality sparkling wine or quality aromatic sparkling wine, the name of the producer or vendor;
-> (f) an indication of the i […truncated by emendrix: 3114 characters omitted…]
+> (f) an indication of the i […truncated by emendrix: 3110 characters omitted…]
 
 *after* (`02013R1308-20300319`)
 
@@ -136,7 +135,7 @@ Paragraph 6 was replaced: instead of stating that Article 1, point (8), applies 
 > (ii) the name of the protected designation of origin or the protected geographical indication;
 > (c) the actual alcoholic strength by volume;
 > (d) an indication of provenance;
-> (e) an indication of the bottler or, in the case of sparkling wine […truncated by emendrix: 3635 characters omitted…]
+> (e) an indication of the bottler or, in the case of sparkling wine […truncated by emendrix: 3627 characters omitted…]
 
 **MODIFIED · Art. 148 — Contractual relations in the milk and milk products sector** · applies from: unchanged
 
@@ -168,15 +167,43 @@ New paragraphs are introduced covering mediation mechanisms available to contrac
 > Such a written contract shall fulfil the conditions laid down in paragraphs 4 and 8.
 > After consulting the relevant representatives of farmers or the interbranch organisations recognised in accordance with Article 163(1), Member States may decide that the inclusion of indicators, indices or methods of calculation of the final price referred to in paragraph 4, point (c)(i), second indent, of this Article shall not be compulsory and that the delivery shall not be covered by the requirements in paragraph 4, point (c)(iii), regarding a revision clause if the effects of predictability, transparency and price transmission can be otherwise achieved for the milk or milk products concerned, or that the obligation to include the elements referred to in paragraph 4, point […truncated by emendrix: 8548 characters omitted…]
 
-**MODIFIED · Art. 153** · applies from: unknown
+**MODIFIED · Art. 153 — Statutes of producer organisations** · applies from: unchanged
 
-*amended by* `32026R1739`
+*within* `AR 153 PA 3` · *amended by* `32026R1739`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Paragraph 3, which stated that paragraphs 1, 2 and 2a do not apply to producer organisations in the milk and milk products sector, has been removed entirely. [Art. 153, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_153) [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_153)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R1308-20260818`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 153
+> Statutes of producer organisations
+> 1. The statutes of a producer organisation shall require its producer members, in particular, to:
+> (a) apply the rules adopted by the producer organisation relating to production reporting, production, marketing and protection of the environment;
+> (b) be members of only one producer organisation for any given product of the holding, where any given product refers to products which are sufficiently distinct, in particular on the basis of their characteristics or intended final uses;
+> however, Member States may derogate from this condition in duly justified cases where producer members hold two distinct production units located in different geographical areas;
+> (c) provide the information requested by the producer organisation for statistical purposes.
+> 2. The statutes of a producer organisation shall also provide for:
+> (a) procedures for determining, adopting and amending the rules referred to in point (a) of paragraph 1;
+> (b) the imposition on members of financial contributions needed to finance the producer organisation;
+> (c) rules enabling the farmer members producing agricultural products of the soil or of stockfarming to scrutinise democratically their organisation and its decisions as well as its accounts and budgets;
+> (d) penalties for infringement of obligations under the statutes, particularly for non-payment of financial contributions, or of the rules laid down by the producer organisation;
+> (e) rules on the admission of new membe […truncated by emendrix: 1155 characters omitted…]
+
+*after* (`02013R1308-20300319`)
+
+> Article 153
+> Statutes of producer organisations
+> 1. The statutes of a producer organisation shall require its producer members, in particular, to:
+> (a) apply the rules adopted by the producer organisation relating to production reporting, production, marketing and protection of the environment;
+> (b) be members of only one producer organisation for any given product of the holding, where any given product refers to products which are sufficiently distinct, in particular on the basis of their characteristics or intended final uses;
+> however, Member States may derogate from this condition in duly justified cases where producer members hold two distinct production units located in different geographical areas;
+> (c) provide the information requested by the producer organisation for statistical purposes.
+> 2. The statutes of a producer organisation shall also provide for:
+> (a) procedures for determining, adopting and amending the rules referred to in point (a) of paragraph 1;
+> (b) the imposition on members of financial contributions needed to finance the producer organisation;
+> (c) rules enabling the farmer members producing agricultural products of the soil or of stockfarming to scrutinise democratically their organisation and its decisions as well as its accounts and budgets;
+> (d) penalties for infringement of obligations under the statutes, particularly for non-payment of financial contributions, or of the rules laid down by the producer organisation;
+> (e) rules on the admission of new membe […truncated by emendrix: 1049 characters omitted…]
 
 **MODIFIED · Art. 168 — Contractual relations** · applies from: unchanged
 
@@ -218,11 +245,11 @@ The derogations and exemptions from the written contract requirement are reworde
 
 *within* `AN VII`, `AN VII PTA (d)`, `AN VII PTA (e)`, `AN VII PTA (e) PTI (i)`, `AN VII PTA (e) PTI (ii)`, `AN VII PTA (f)`, `AN VII PTA (f) PTI (i)`, `AN VII PTA (f) PTI (ii)`, `AN VII PTA (f) PTI (iii)`, `AN VII PTA (g)`, `AN VII PTA (h)`, `AN VII PTA (i)`, `AN VII PTA (j)`, `AN VII PTA (k)`, `AN VII PTA (l)`, `AN VII PTA (m)`, `AN VII PTA (n)`, `AN VII PTA (o)`, `AN VII PTA (p)`, `AN VII PTA (q)`, `AN VII PTA (r)`, `AN VII PTA (s)`, `AN VII PTA (t)`, `AN VII PTA (u)`, `AN VII PTA (v)`, `AN VII PTA (w)`, `AN VII PTA (x)`, `AN VII PTA (y)`, `AN VII PTA (z)`, `AN VII PTA (aa)`, `AN VII PTA (ab)`, `AN VII PTA (ac)`, `AN VII PTA (ad)`, `AN VII PTA (ae)`, `AN VII PTI (i)`, `AN VII PTI (ii)`, `AN VII PTI (iii)` · *dates* +2015-11-25 · *amended by* `32026R1739`
 
-A new Part Ia, titled "Meat and meat products designations," has been inserted after Part I, setting out definitions of meat and meat products and a reserved list of terms (such as beef, veal, pork, poultry, chicken, turkey, duck, goose, lamb, mutton, ovine, goat, and various cuts) to be used only for meat products or in combination with an animal species name. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
+The after text inserts an entirely new Part Ia, titled "Meat and meat products designations," immediately after Part I and before Part II, introducing definitions of meat and meat products and a reserved list of terms (such as beef, veal, pork, poultry, chicken, turkey, duck, goose, lamb, mutton, ovine, goat and various cuts) that are restricted to meat products or to products named using those terms together with the animal species of origin. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
 
-This new Part Ia also states that the term meat and the listed terms shall not be used to designate food consisting of, isolated from or produced from cell culture or tissue culture derived from animals, plants, micro-organisms, fungi or algae within the meaning of Regulation (EU) 2015/2283, and allows the listed terms to be combined to designate meat products or used with other words for composite products. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
+This new Part also states that the term meat and the listed terms may not be used to designate food consisting of, isolated from, or produced from cell culture or tissue culture derived from animals, plants, micro-organisms, fungi or algae within the meaning of Regulation (EU) 2015/2283, and sets out how the terms may be combined or used in composite product names. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
 
-The remainder of the Annex, including Parts I through VII as shown, is unchanged in wording between the two versions, and the AFTER text is truncated at the same point in Part VII as the BEFORE text, so no further differences beyond the insertion of Part Ia can be described. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
+The remainder of Annex VII shown, including Parts I through the start of Part VII, is unchanged between the before and after texts, and the visible after text is truncated before the end of Part VII's sales-description provisions, so no further comparison can be made past that point. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#anx_VII)
 
 *before* (`02013R1308-20260818`)
 
@@ -240,7 +267,7 @@ The remainder of the Annex, including Parts I through VII as shown, is unchanged
 > (B) Category Z: bovine animals aged from 8 months to less than 12 months
 > Category identification letter: Z.
 > This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
-> R […truncated by emendrix: 53207 characters omitted…]
+> R […truncated by emendrix: 53167 characters omitted…]
 
 *after* (`02013R1308-20300319`)
 
@@ -258,7 +285,7 @@ The remainder of the Annex, including Parts I through VII as shown, is unchanged
 > (B) Category Z: bovine animals aged from 8 months to less than 12 months
 > Category identification letter: Z.
 > This classification shall be carried out on the basis of the information contained in the passport accompanying the bovine animals or, failing this, on the basis of the data contained in the computerised database provided for in Article 5 of Regulation (EC) No 1760/2000 of the European Parliament and of the Council
-> R […truncated by emendrix: 55954 characters omitted…]
+> R […truncated by emendrix: 55914 characters omitted…]
 
 **MODIFIED · Annex X — PURCHASE TERMS FOR BEET DURING THE PERIODREFERRED TO IN ARTICLE 125(3)** · applies from: unchanged
 
