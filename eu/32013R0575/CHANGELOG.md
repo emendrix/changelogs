@@ -21672,7 +21672,7 @@ In point 7, the reference to the risk-weight chapter was reworded from "Chapter 
 ### `02013R0575-20200627` → `02013R0575-20201228`
 
 - **Act** `eu:32013R0575` · **In force** 2020-12-28 · **Detected** 2026-08-13
-- **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **2 disputed**
 - **Diff** 0 inserted · 7 modified · 1 deleted · 0 renumbered · 0 deferred · 628 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20200627` · `v2` = `02013R0575-20201228`
@@ -21711,8 +21711,6 @@ Paragraph 4 on central bodies becomes paragraph 5 and now also references Chapte
 **DELETED · Art. 12 — Financial holding company or mixed financial holding company with both a subsidiary credit institution and a subsidiary investment firm** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
 Article 12, which set out that when a financial holding company or mixed financial holding company had both a subsidiary credit institution and a subsidiary investment firm, the requirements applying on the consolidated basis of that holding company applied to the credit institution, no longer appears in the text. [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_12)
 

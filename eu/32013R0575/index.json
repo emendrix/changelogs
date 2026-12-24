@@ -1023,16 +1023,16 @@
         "2020-12-28"
       ],
       "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "schema_version": "1.4",
       "path": "eu/32013R0575/changes/02013R0575-20201228.json",
-      "sha256": "3ec2925e92c3fcda61686120e8d94be42be17cb9c33152398c8b7e15fd134d35",
+      "sha256": "3c39b47909705fdc5255381705aeabf835a054311c57c74cdf83e31390b80457",
       "diff_only": false,
       "counts": {
         "touched": 8,
         "substantive": 8,
         "date_only": 0,
         "textless": 0,
-        "disputed": 3,
+        "disputed": 2,
         "quoted": 0,
         "unexplained": 0
       },
@@ -1059,6 +1059,10 @@
         },
         {
           "kind": "evidence",
+          "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
           "repaired_on": "2026-12-24"
         }
       ],
@@ -3670,8 +3674,8 @@
         "version": "02013R0575-20201228",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "kind_mismatch",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
