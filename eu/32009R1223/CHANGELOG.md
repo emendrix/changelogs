@@ -2690,9 +2690,9 @@ Both texts are cut off before the substance table entries that these new stateme
 
 Table entries: 1 added, 1 amended, 0 removed: Reference number 23, Reference number 23a
 
-A new combined-use sentence is added stating that in case of combined use of Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and its nano form, the sum shall not exceed the limit given in column g. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_VI)
+A new introductory note is added stating that where Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and its nano form are used together, the sum must not exceed the limit given in column g. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_VI)
 
-Entry 23 for Bisoctrizole/Methylene Bis-Benzotriazolyl Tetramethylbutylphenol is retained, and a new entry 23a is added for the nanomaterial form of that substance, including a maximum concentration and a set of conditions covering inhalation exposure, purity, isomer fraction, solubility, partition coefficient, coating status, and particle size. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_VI) [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_VI)
+Entry 23 is restated to cover only the non-nano substance, and a new entry 23a is inserted for the nano form of the same substance, with its own maximum concentration, a restriction on inhalation exposure, and a list of required nanomaterial characteristics including purity, isomer fraction, solubility, partition coefficient, coating status, and particle size. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_VI)
 
 *before* (`02009R1223-20171225`)
 
@@ -2707,7 +2707,7 @@ Entry 23 for Bisoctrizole/Methylene Bis-Benzotriazolyl Tetramethylbutylphenol is
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82 […truncated by emendrix: 4869 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(as acid) 7 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule Terephthalylidene Dicamphor Sulfonic Acid 92761-26-7, 90457-82 […truncated by emendrix: 4797 characters omitted…]
 
 *after* (`02009R1223-20180711`)
 
@@ -2723,7 +2723,7 @@ Entry 23 for Bisoctrizole/Methylene Bis-Benzotriazolyl Tetramethylbutylphenol is
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5774 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5702 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20180711 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20171225 -->
