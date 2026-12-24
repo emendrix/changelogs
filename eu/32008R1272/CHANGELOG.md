@@ -3502,9 +3502,9 @@ Table entries: 37 added, 21 amended, 0 removed: Index No 007-004-00-1, Index No 
 
 *within* `AN II SCT 2`, `AN II SCT 2 SCT 2.12` · *amended by* `32021R0797`, `32020R0217`
 
-The introductory sentence of Part 2 now includes section 2.12 among the statements assigned to mixtures under Article 25(6), where before it only referenced sections 2.1 to 2.10. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_II)
+Section 2 now states that the statements in sections 2.1 to 2.10 and 2.12 are to be assigned to mixtures under Article 25(6), whereas previously only sections 2.1 to 2.10 were referenced. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_II)
 
-A new section 2.12 has been added covering mixtures containing titanium dioxide, setting out label statements EUH211 for liquid mixtures and EUH212 for solid mixtures containing 1% or more of titanium dioxide, and requiring statement EUH210 in addition for such mixtures not intended for the general public and not classified as hazardous. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_II)
+A new section 2.12 was added covering mixtures containing titanium dioxide, setting out the statements EUH211 for liquid mixtures and EUH212 for solid mixtures containing 1 % or more of titanium dioxide particles of the specified size, plus a rule requiring EUH210 on liquid and solid mixtures not intended for the general public and not classified as hazardous that bear EUH211 or EUH212. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_II)
 
 *before* (`02008R1272-20210510`)
 
@@ -3519,14 +3519,12 @@ A new section 2.12 has been added covering mixtures containing titanium dioxide,
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 14935 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 14546 characters omitted…]
 
 *after* (`02008R1272-20211001`)
 
@@ -3541,14 +3539,12 @@ A new section 2.12 has been added covering mixtures containing titanium dioxide,
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 15698 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 15309 characters omitted…]
 
 **MODIFIED · Annex III — LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS** · applies from: unchanged
 
@@ -3622,13 +3618,13 @@ A new section 2.12 has been added covering mixtures containing titanium dioxide,
 
 *within* `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.1`, `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.2`, `AN VI SCT 3` · *amended by* `32021R0797`, `32020R0217`, `32021R1962`
 
-Table entries: 17 added, 11 amended, 0 removed: Index No 015-189-00-5, Index No 022-006-00-2, Index No 027-001-00-9, Index No 028-018-00-4, Index No 080-012-00-0, Index No 601-090-00-X, Index No 601-091-00-5, Index No 603-023-00-X, Index No 603-236-00-8, Index No 605-005-00-7 and 18 more
+Table entries: 17 added, 11 amended, 2 removed: Index No 015-189-00-5, Index No 022-006-00-2, Index No 027-001-00-9, Index No 028-018-00-4, Index No 080-012-00-0, Index No 601-090-00-X, Index No 601-091-00-5, Index No 603-023-00-X, Index No 603-236-00-8, Index No 604-083-00-X and 20 more
 
-The list of notes on identification, classification and labelling of substances gains two new entries, Note V and Note W, which were not present before. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
+Two additional substance-related notes, Note V and Note W, have been inserted after Note U in section 1.1.3.1, addressing evaluation of fibres, particles with modified surface chemistry, and respirable dust carcinogenic hazard. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
 
-Note V addresses evaluation of the substance when placed on the market as fibres or particles meeting certain criteria, including consideration of a higher category or additional routes of exposure, while Note W describes a carcinogenic hazard arising from inhalation of respirable dust and states that it does not constitute a classification criterion. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
+Section 1.1.3.2 has gained a new Note 10 concerning classification as a carcinogen by inhalation for powder mixtures containing 1 percent or more of titanium dioxide in certain particle sizes, which was not present in the earlier text. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
 
-The notes relating to classification and labelling of mixtures also gain a new Note 10 concerning classification as a carcinogen by inhalation for powder mixtures containing titanium dioxide, and the truncated Table 3 material prevents further comparison of section 3 beyond what is shown. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI) [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI)
+Beyond these added notes, the visible portions of the Part 3 classification and labelling table in both versions appear unchanged, though both texts are truncated so further differences in Part 3 cannot be assessed from what is shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
 
 *before* (`02008R1272-20210510`)
 
@@ -3641,7 +3637,7 @@ The notes relating to classification and labelling of mixtures also gain a new N
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2001646 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1072271 characters omitted…]
 
 *after* (`02008R1272-20211001`)
 
@@ -3654,7 +3650,7 @@ The notes relating to classification and labelling of mixtures also gain a new N
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2006699 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1076940 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20211001 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20210510 -->
