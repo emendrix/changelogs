@@ -351,22 +351,22 @@ Point (e) of paragraph 6 is expanded from a single assessment of market liquidit
 ### `02013R0575-20240709` → `02013R0575-20250101`
 
 - **Act** `eu:32013R0575` · **In force** 2024-12-24, 2025-01-01 · **Detected** 2026-08-13
-- **Touched** 281 provisions — 268 substantive · 0 date-only · 13 with no text · **39 disputed**
-- **Diff** 44 inserted · 230 modified · 7 deleted · 0 renumbered · 0 deferred · 523 unchanged
-- **Gate** 0 sentences quoted verbatim · 13 changes shipped without an explanation
+- **Touched** 303 provisions — 301 substantive · 0 date-only · 2 with no text · **50 disputed**
+- **Diff** 44 inserted · 230 modified · 29 deleted · 0 renumbered · 0 deferred · 473 unchanged
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20240709` · `v2` = `02013R0575-20250101`
 
 ---
 
 **MODIFIED · Art. 4 — Definitions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 4 PA 1 ALN 1 PO 1 PTA (b)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (i)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (ii)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (iii)`, `AR 4 PA 1 ALN 1 PO 15`, `AR 4 PA 1 ALN 1 PO 15 PTA (a)`, `AR 4 PA 1 ALN 1 PO 15 PTA (b)`, `AR 4 PA 1 ALN 1 PO 16`, `AR 4 PA 1 ALN 1 PO 16 PTA (a)`, `AR 4 PA 1 ALN 1 PO 16 PTA (b)`, `AR 4 PA 1 ALN 1 PO 20`, `AR 4 PA 1 ALN 1 PO 20 PTA (a)`, `AR 4 PA 1 ALN 1 PO 20 PTA (b)`, `AR 4 PA 1 ALN 1 PO 20 PTA (c)`, `AR 4 PA 1 ALN 1 PO 20 PTA (d)`, `AR 4 PA 1 ALN 1 PO 20a`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 26 PTA (a)`, `AR 4 PA 1 ALN 1 PO 26 PTA (b)`, `AR 4 PA 1 ALN 1 PO 26a`, `AR 4 PA 1 ALN 1 PO 28`, `AR 4 PA 1 ALN 1 PO 35`, `AR 4 PA 1 ALN 1 PO 37`, `AR 4 PA 1 ALN 1 PO 52`, `AR 4 PA 1 ALN 1 PO 52a`, `AR 4 PA 1 ALN 1 PO 52b`, `AR 4 PA 1 ALN 1 PO 52c`, `AR 4 PA 1 ALN 1 PO 52d`, `AR 4 PA 1 ALN 1 PO 52e`, `AR 4 PA 1 ALN 1 PO 52f`, `AR 4 PA 1 ALN 1 PO 52g`, `AR 4 PA 1 ALN 1 PO 52h`, `AR 4 PA 1 ALN 1 PO 52i`, `AR 4 PA 1 ALN 1 PO 54`, `AR 4 PA 1 ALN 1 PO 55`, `AR 4 PA 1 ALN 1 PO 56`, `AR 4 PA 1 ALN 1 PO 58`, `AR 4 PA 1 ALN 1 PO 59`, `AR 4 PA 1 ALN 1 PO 60`, `AR 4 PA 1 ALN 1 PO 60a`, `AR 4 PA 1 ALN 1 PO 74a`, `AR 4 PA 1 ALN 1 PO 75`, `AR 4 PA 1 ALN 1 PO 75 PTA (a)`, `AR 4 PA 1 ALN 1 PO 75 PTA (b)`, `AR 4 PA 1 ALN 1 PO 75 PTA (c)`, `AR 4 PA 1 ALN 1 PO 75 PTA (d)`, `AR 4 PA 1 ALN 1 PO 75a`, `AR 4 PA 1 ALN 1 PO 75b`, `AR 4 PA 1 ALN 1 PO 75c`, `AR 4 PA 1 ALN 1 PO 75d`, `AR 4 PA 1 ALN 1 PO 75e`, `AR 4 PA 1 ALN 1 PO 75f`, `AR 4 PA 1 ALN 1 PO 78`, `AR 4 PA 1 ALN 1 PO 78a`, `AR 4 PA 1 ALN 1 PO 78b`, `AR 4 PA 1 ALN 1 PO 114`, `AR 4 PA 1 ALN 1 PO 126`, `AR 4 PA 1 ALN 1 PO 127 PTA (b)`, `AR 4 PA 1 ALN 1 PO 144`, `AR 4 PA 1 ALN 1 PO 145 PTA (f)`, `AR 4 PA 1 ALN 1 PO 151`, `AR 4 PA 1 ALN 1 PO 152`, `AR 4 PA 1 ALN 1 PO 153`, `AR 4 PA 1 ALN 1 PO 154`, `AR 4 PA 1 ALN 1 PO 155`, `AR 4 PA 1 ALN 2`, `AR 4 PA 1 ALN 3`, `AR 4 PA 1 ALN 4`, `AR 4 PA 1 ALN 5` · *dates* -1978-07-25 +2002-07-19 +2006-12-20 +2020-06-18 +2021-03-15 · *amended by* `32024R1623`
+*within* `AR 4 PA 1 ALN 1 PO 1 PTA (b)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (i)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (ii)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (iii)`, `AR 4 PA 1 ALN 1 PO 15`, `AR 4 PA 1 ALN 1 PO 15 PTA (a)`, `AR 4 PA 1 ALN 1 PO 15 PTA (b)`, `AR 4 PA 1 ALN 1 PO 16`, `AR 4 PA 1 ALN 1 PO 16 PTA (a)`, `AR 4 PA 1 ALN 1 PO 16 PTA (b)`, `AR 4 PA 1 ALN 1 PO 20`, `AR 4 PA 1 ALN 1 PO 20 PTA (a)`, `AR 4 PA 1 ALN 1 PO 20 PTA (b)`, `AR 4 PA 1 ALN 1 PO 20 PTA (c)`, `AR 4 PA 1 ALN 1 PO 20 PTA (d)`, `AR 4 PA 1 ALN 1 PO 20a`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 26 PTA (a)`, `AR 4 PA 1 ALN 1 PO 26 PTA (b)`, `AR 4 PA 1 ALN 1 PO 26a`, `AR 4 PA 1 ALN 1 PO 27 PTA (c)`, `AR 4 PA 1 ALN 1 PO 28`, `AR 4 PA 1 ALN 1 PO 35`, `AR 4 PA 1 ALN 1 PO 37`, `AR 4 PA 1 ALN 1 PO 52`, `AR 4 PA 1 ALN 1 PO 52a`, `AR 4 PA 1 ALN 1 PO 52b`, `AR 4 PA 1 ALN 1 PO 52c`, `AR 4 PA 1 ALN 1 PO 52d`, `AR 4 PA 1 ALN 1 PO 52e`, `AR 4 PA 1 ALN 1 PO 52f`, `AR 4 PA 1 ALN 1 PO 52g`, `AR 4 PA 1 ALN 1 PO 52h`, `AR 4 PA 1 ALN 1 PO 52i`, `AR 4 PA 1 ALN 1 PO 54`, `AR 4 PA 1 ALN 1 PO 55`, `AR 4 PA 1 ALN 1 PO 56`, `AR 4 PA 1 ALN 1 PO 58`, `AR 4 PA 1 ALN 1 PO 59`, `AR 4 PA 1 ALN 1 PO 60`, `AR 4 PA 1 ALN 1 PO 60a`, `AR 4 PA 1 ALN 1 PO 74a`, `AR 4 PA 1 ALN 1 PO 75`, `AR 4 PA 1 ALN 1 PO 75 PTA (a)`, `AR 4 PA 1 ALN 1 PO 75 PTA (b)`, `AR 4 PA 1 ALN 1 PO 75 PTA (c)`, `AR 4 PA 1 ALN 1 PO 75 PTA (d)`, `AR 4 PA 1 ALN 1 PO 75a`, `AR 4 PA 1 ALN 1 PO 75b`, `AR 4 PA 1 ALN 1 PO 75c`, `AR 4 PA 1 ALN 1 PO 75d`, `AR 4 PA 1 ALN 1 PO 75e`, `AR 4 PA 1 ALN 1 PO 75f`, `AR 4 PA 1 ALN 1 PO 78`, `AR 4 PA 1 ALN 1 PO 78a`, `AR 4 PA 1 ALN 1 PO 78b`, `AR 4 PA 1 ALN 1 PO 114`, `AR 4 PA 1 ALN 1 PO 126`, `AR 4 PA 1 ALN 1 PO 127 PTA (b)`, `AR 4 PA 1 ALN 1 PO 144`, `AR 4 PA 1 ALN 1 PO 145 PTA (f)`, `AR 4 PA 1 ALN 1 PO 151`, `AR 4 PA 1 ALN 1 PO 152`, `AR 4 PA 1 ALN 1 PO 153`, `AR 4 PA 1 ALN 1 PO 154`, `AR 4 PA 1 ALN 1 PO 155`, `AR 4 PA 1 ALN 1 PO 12`, `AR 4 PA 1 ALN 1 PO 79`, `AR 4 PA 1 ALN 2`, `AR 4 PA 1 ALN 3`, `AR 4 PA 1 ALN 4`, `AR 4 PA 1 ALN 5` · *dates* -1978-07-25 +2002-07-19 +2006-12-20 +2020-06-18 +2021-03-15 · *amended by* `32024R1623`
 
-The definitions of parent undertaking and subsidiary are shortened to short cross-references keyed to the reworked definition of control, replacing the earlier text that referred to Directive 83/349/EEC and to a dominant-influence test. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+The definitions of parent undertaking and subsidiary are shortened and now simply cross-reference the control definition instead of citing Directive 83/349/EEC, and the control definition itself is re-based on Article 22 of Directive 2013/34/EU and on Regulation (EC) No 1606/2002 rather than on the earlier directive. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
 
-The definitions of financial holding company and financial institution are rewritten with new multi-part conditions and lettered sub-points, and new definitions are added, including investment holding company, pure industrial holding company, several sub-definitions under operational risk (legal risk, model risk, ICT risk, and ESG-related risks), gold bullion, property value, an expanded residential property definition with new related property-exposure definitions, and land acquisition, development and construction exposure terms, while the participation and control definitions now reference Directive 2013/34/EU instead of the earlier company-law directives. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+The credit institution definition's asset-threshold tests add wording about assets of the undertaking and its branches and subsidiaries established in a third country, and add an exclusion for investment firms whose authorisation as a credit institution is waived under Article 8a of Directive 2013/36/EU. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
 
-The credit institution definition in point (1)(b) and its sub-points (i) to (iii) are revised to refer to assets of the undertaking established in the Union including branches and subsidiaries in third countries, and to add an exclusion for investment firms whose authorisation as a credit institution is waived under Article 8a of Directive 2013/36/EU; the text shown is truncated, so further differences in the remaining definitions cannot be described. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+The financial holding company, financial institution and financial sector entity definitions are rewritten with new multi-condition tests and a new pure industrial holding company definition is inserted, while operational risk, model risk, PD, LGD, conversion factor, funded and unfunded credit protection, cash assimilated instrument and the residential/commercial property-related definitions are reworded and expanded with several newly added numbered points such as legal risk, ICT risk, ESG-related risks, gold bullion, property value, commercial immovable property and ADC/non-ADC exposures. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
 
 *before* (`02013R0575-20240709`)
 
@@ -379,7 +379,7 @@ The credit institution definition in point (1)(b) and its sub-points (i) to (iii
 > Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)., where one of the following applies, but the undertaking is not a commodity and emission allowance dealer, a collective investment undertaking or an insurance undertaking:
 > (i) the total value of the consolidated assets of the undertaking is equal to or exceeds EUR 30 billion;
 > (ii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in that group that individually have total assets of less than EUR 30 billion and that carry out any of the activities referred to in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU is equal to or exceeds EUR 30 billion; or
-> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46883 characters omitted…]
+> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46410 characters omitted…]
 
 *after* (`02013R0575-20250101`)
 
@@ -391,7 +391,7 @@ The credit institution definition in point (1)(b) and its sub-points (i) to (iii
 > (b) to carry out any of the activities referred to in Annex I, Section A, points (3) and (6), to Directive 2014/65/EU of the European Parliament and of the Council
 > Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)., where one of the following applies, but the undertaking is not a commodity and emission allowance dealer, a collective investment undertaking, an insurance undertaking, or an investment firm for which the authorisation as a credit institution is waived in accordance with Article 8a of Directive 2013/36/EU:
 > (i) the total value of the consolidated assets of the undertaking established in the Union, including any of its branches and subsidiaries established in a third country, is equal to or exceeds EUR 30 billion;
-> (ii) the total value of the assets of the undertaking established in the Union, including any of its branches and subsidiaries established in a third country, is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in th […truncated by emendrix: 63043 characters omitted…]
+> (ii) the total value of the assets of the undertaking established in the Union, including any of its branches and subsidiaries established in a third country, is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in th […truncated by emendrix: 62110 characters omitted…]
 
 **MODIFIED · Art. 13 — Application of disclosure requirements on a consolidated basis** · applies from: unchanged
 
@@ -423,13 +423,13 @@ In paragraph 1, the list of articles whose information large subsidiaries of EU 
 
 **MODIFIED · Art. 18 — Methods of prudential consolidation** · applies from: unchanged
 
-*within* `AR 18 PA 4 ALN 1`, `AR 18 PA 6 ALN 2`, `AR 18 PA 7 ALN 1`, `AR 18 PA 8 ALN 1` · *amended by* `32024R1623`
+*within* `AR 18 PA 4 ALN 1`, `AR 18 PA 6 ALN 2`, `AR 18 PA 7 ALN 1`, `AR 18 PA 8 ALN 1`, `AR 18 PA 2` · *amended by* `32024R1623`
 
-Paragraph 4 rephrases the requirement for proportional consolidation, moving from language directing the consolidating supervisor to require such consolidation to language stating that the participations shall be consolidated proportionally, and the reference to 'the consolidating supervisor' requiring it is removed. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_18)
+Paragraph 2, which stated that ancillary services undertakings shall be included in consolidation in the cases and in accordance with the methods laid down in the Article, has been removed, and the former paragraph 3 now directly follows paragraph 1. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_18)
 
-Paragraph 6's second subparagraph drops the closing sentence stating that use of the Article 22(7)-(9) method does not constitute inclusion in consolidated supervision. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_18)
+Paragraph 4 is reworded so that the proportional consolidation of participations is stated as something that shall be consolidated proportionally, rather than as something the consolidating supervisor shall require. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_18)
 
-Paragraphs 7 and 8 narrow the description of excluded undertakings by removing the reference to 'ancillary services undertaking' alongside institution and financial institution, and paragraph 7 also rewords the phrase on applying the equity method to the subsidiary or participation. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_18)
+In paragraph 6, the closing sentence no longer states that the method does not constitute inclusion of the undertakings concerned in consolidated supervision, and paragraphs 7 and 8 drop references to financial institutions and ancillary services undertakings, narrowing the categories of undertakings mentioned in those provisions. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_18)
 
 *before* (`02013R0575-20240709`)
 
@@ -447,9 +447,8 @@ Paragraphs 7 and 8 narrow the description of excluded undertakings by removing t
 > Methods of prudential consolidation
 > 1. Institutions, financial holding companies and mixed financial holding companies that are required to comply with the requirements referred to in Section 1 of this Chapter on the basis of their consolidated situation shall carry out a full consolidation of all institutions and financial institutions that are their subsidiaries. Paragraphs 3 to 6 and paragraph 9 of this Article shall not apply where Part Six and point (d) of Article 430(1) apply on the basis of the consolidated situation of an institution, financial holding company or mixed financial holding company or on the sub-consolidated situation of a liquidity sub-group as set out in Articles 8 and 10.
 > For the purposes of Article 11(3a), institutions that are required to comply with the requirements referred to in Article 92a or 92b on a consolidated basis shall carry out a full consolidation of all institutions and financial institutions that are their subsidiaries in the relevant resolution groups.
-> 2. Ancillary services undertakings shall be included in consolidation in the cases, and in accordance with the methods, laid down in this Article.
 > 3. Where undertakings are related within the meaning of Article 22(7) of Directive 2013/34/EU, competent authorities shall determine how consolidation is to be carried out.
-> 4. Participations in institutions and financial institutions managed by an undertaking included in the consolidation together with one or more undertakings not […truncated by emendrix: 4580 characters omitted…]
+> 4. Participations in institutions and financial institutions managed by an undertaking included in the consolidation together with one or more undertakings not included in the consolidation shall be consolidated proportionally according to the share of capital held, where the liability of those undertaking […truncated by emendrix: 4433 characters omitted…]
 
 **MODIFIED · Art. 19 — Entities excluded from the scope of prudential consolidation** · applies from: unchanged
 
@@ -486,11 +485,13 @@ In paragraph 2, the same reference to an ancillary services undertaking as a sub
 
 **MODIFIED · Art. 20 — Joint decisions on prudential requirements** · applies from: unchanged
 
-*within* `AR 20 PA 1 ALN 1 PTA (a)`, `AR 20 PA 6 ALN 1` · *amended by* `32024R1623`
+*within* `AR 20 PA 1 ALN 1 PTA (a)`, `AR 20 PA 1 ALN 3`, `AR 20 PA 6 ALN 1` · *amended by* `32024R1623`
 
-In paragraph 1(a), the reference to Article 151(4) and (9) and Article 312(2) alongside Article 143(1), 283 and 363 has been replaced by a shorter list citing only Article 151(9), Article 283 and Article 325az alongside Article 143(1), removing the separate references to Article 151(4), Article 312(2) and Article 363. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_20)
+Point (a) of Article 20(1) no longer lists Article 151(4) and (9) together with a reference to permissions under Article 312(2), and instead refers to Article 151(9), Article 283 and Article 325az, removing the earlier mention of Article 151(4) and of Article 312(2) and Article 363. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_20)
 
-In paragraph 6, the reference to the Advanced Measurement Approach under Article 312(2) and the associated qualifying criteria in Articles 321 and 322 has been removed, leaving only the IRB Approach under Article 143 and the qualifying criteria in Part Three, Title II, Chapter 3, Section 6. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_20)
+The paragraph that previously required the Article 312(2) application to describe the methodology for allocating operational risk capital and to state how diversification effects would be factored into the risk measurement system has been removed from Article 20(1). [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_20)
+
+Article 20(6) no longer refers to the Advanced Measurement Approach under Article 312(2) or to the qualifying criteria in Articles 321 and 322, and now addresses only the IRB Approach under Article 143 and the criteria in Part Three, Title II, Chapter 3, Section 6. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_20)
 
 *before* (`02013R0575-20240709`)
 
@@ -513,10 +514,12 @@ In paragraph 6, the reference to the Advanced Measurement Approach under Article
 > (a) in the case of applications for the permissions referred to in Article 143(1), Article 151(9), Article 283 and Article 325az submitted by an EU parent institution and its subsidiaries, or jointly by the subsidiaries of an EU parent financial holding company or EU parent mixed financial holding company, to decide whether or not to grant the permission sought and to determine the terms and conditions, if any, to which such permission should be subject;
 > (b) for the purposes of determining whether the criteria for a specific intragroup treatment as referred to in Article 422(9) and Article 425(5) complemented by the EBA regulatory technical standards referred to in Article 422(10) and Article 425(6) are met.
 > Applications shall be submitted only to the consolidating supervisor.
-> The application referred to in Article 312(2), shall include a description of the methodology used for allocating operational risk capital between the different entities of the group. The application shall indicate whether and how diversification effects are intended to be factored in the risk measurement system.
 > 2. The competent authorities shall do everything within their power to reach a joint decision within six months on:
 > (a) the application referred to in point (a) of paragraph 1;
-> (b) the assessment of the criteria and the determination of the specific treatment referred to […truncated by emendrix: 4886 characters omitted…]
+> (b) the assessment of the criteria and the determination of the specific treatment referred to in point (b) of paragraph 1.
+> This joint decision shall be set out in a document containing the fully reasoned decision which shall be provided to the applicant by the competent authority referred to in paragraph 1.
+> 3. The period referred to in paragraph 2 shall begin:
+> (a) on the date of receipt of the complete ap […truncated by emendrix: 4571 characters omitted…]
 
 **MODIFIED · Art. 22 — Sub-consolidation in the case of entities in third countries** · applies from: unchanged
 
@@ -542,15 +545,42 @@ Paragraph 2 similarly adds subsidiary intermediate financial holding companies a
 > 1. Subsidiary institutions or subsidiary intermediate financial holding companies or subsidiary intermediate mixed financial holding companies shall apply the requirements laid down in Articles 89, 90 and 91 and Parts Three, Four and Seven and the associated reporting requirements laid down in Part Seven A on the basis of their sub-consolidated situation if they have an institution or a financial institution as a subsidiary in a third country, or hold a participation in such an undertaking.
 > 2. By way of derogation from paragraph 1 of this Article, subsidiary institutions or subsidiary intermediate financial holding companies or subsidiary intermediate mixed financial holding companies may choose not to apply the requirements laid down in Articles 89, 90 and 91 and Parts Three, Four and Seven and the associated reporting requirements laid down in Part Seven A on the basis of their sub-consolidated situation where the total assets and off-balance-sheet items of the subsidiaries and participations in third countries are less than 10 % of the total amount of the assets and off-balance-sheet items of the subsidiary institution or subsidiary intermediate financial holding company or subsidiary intermediate mixed financial holding company.
 
-**MODIFIED · Art. 27** · applies from: unknown
+**MODIFIED · Art. 27 — Capital instruments of mutuals, cooperative societies, savings institutions or similar institutions in Common Equity Tier 1 items** · applies from: unchanged
 
-*amended by* `32024R1623`
+*within* `AR 27 PA 1 ALN 1 PTA (a) PTI (v)` · *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+The provision no longer lists a credit institution wholly owned by a mutual, cooperative society, savings institution or similar institution, approved by the competent authority and held at 100% ownership by such an institution, as a type of institution qualifying under point (a). [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_27)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 27
+> Capital instruments of mutuals, cooperative societies, savings institutions or similar institutions in Common Equity Tier 1 items
+> 1. Common Equity Tier 1 items shall include any capital instrument issued by an institution under its statutory terms provided that the following conditions are met:
+> (a) the institution is of a type that is defined under applicable national law and which competent authorities consider to qualify as any of the following:
+> (i) a mutual;
+> (ii) a cooperative society;
+> (iii) a savings institution;
+> (iv) a similar institution;
+> (v) a credit institution which is wholly owned by one of the institutions referred to in points (i) to (iv) and has approval from the relevant competent authority to make use of the provisions in this Article, provided that, and for as long as, 100 % of the ordinary shares in issue in the credit institution are held directly or indirectly by an institution referred to in those points;
+> (b) the conditions laid down in Articles 28 or, where applicable, Article 29, are met.
+> Those mutuals, cooperative societies or savings institutions recognised as such under applicable national law prior to 31 December 2012 shall continue to be classified as such for the purposes of this Part, provided that they continue to meet the criteria that determined such recognition.
+> 2. EBA shall develop draft regulatory technical standards to specify the conditions according to which competent authorities may determine that a type of undertaking recogni […truncated by emendrix: 435 characters omitted…]
+
+*after* (`02013R0575-20250101`)
+
+> Article 27
+> Capital instruments of mutuals, cooperative societies, savings institutions or similar institutions in Common Equity Tier 1 items
+> 1. Common Equity Tier 1 items shall include any capital instrument issued by an institution under its statutory terms provided that the following conditions are met:
+> (a) the institution is of a type that is defined under applicable national law and which competent authorities consider to qualify as any of the following:
+> (i) a mutual;
+> (ii) a cooperative society;
+> (iii) a savings institution;
+> (iv) a similar institution;
+> (b) the conditions laid down in Articles 28 or, where applicable, Article 29, are met.
+> Those mutuals, cooperative societies or savings institutions recognised as such under applicable national law prior to 31 December 2012 shall continue to be classified as such for the purposes of this Part, provided that they continue to meet the criteria that determined such recognition.
+> 2. EBA shall develop draft regulatory technical standards to specify the conditions according to which competent authorities may determine that a type of undertaking recognised under applicable national law qualifies as a mutual, cooperative society, savings institution or similar institution for the purposes of this Part.
+> EBA shall submit those draft regulatory technical standards to the Commission by 28 July 2013.
+> Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Art […truncated by emendrix: 47 characters omitted…]
 
 **MODIFIED · Art. 34 — Additional value adjustments** · applies from: unchanged
 
@@ -582,13 +612,13 @@ Paragraph 4, referencing extraordinary circumstances and reductions under paragr
 
 **MODIFIED · Art. 36 — Deductions from Common Equity Tier 1 items** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 36 PA 1 ALN 1 PTA (d)`, `AR 36 PA 1 ALN 1 PTA (k) PTI (vi)`, `AR 36 PA 5` · *dates* +2028-12-31 · *amended by* `32024R1623`
+*within* `AR 36 PA 1 ALN 1 PTA (d)`, `AR 36 PA 1 ALN 1 PTA (k) PTI (vi)`, `AR 36 PA 1 ALN 1 PTA (k) PTI (v)`, `AR 36 PA 5` · *dates* +2028-12-31 · *amended by* `32024R1623`
 
-The deduction described in point (d) for institutions using the IRB Approach now refers to the IRB shortfall calculated under Article 159, replacing the earlier reference to negative amounts resulting from the calculation of expected loss amounts under Articles 158 and 159. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_36)
+Point (d) of Article 36(1) no longer refers to negative amounts resulting from the calculation of expected loss amounts under Articles 158 and 159, and instead refers to the IRB shortfall, where applicable, calculated in accordance with Article 159. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_36)
 
-A new item (vi) has been added to the list in point (k), covering exposures in the form of units or shares in a CIU that are assigned a risk weight of 1250 percent in accordance with Article 132(2), second subparagraph. [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_36)
+Within point (k) of Article 36(1), the item previously numbered (v) covering equity exposures under an internal models approach in accordance with Article 155(4) has been removed and replaced by a new item (vi) covering exposures in the form of units or shares in a CIU assigned a risk weight of 1250% in accordance with Article 132(2), second subparagraph. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_36)
 
-A new paragraph 5 has been added setting out a derogation from Article 47c under which the applicable amount of insufficient coverage for non-performing exposures purchased by a specialised debt restructurer is zero, defining the conditions for that status, requiring notification and EBA list maintenance, and calling for an EBA report to the Commission by 31 December 2028. [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_36)
+A new paragraph 5 has been added setting the applicable amount of insufficient coverage for non-performing exposures purchased by a specialised debt restructurer to zero under stated conditions, defining what qualifies an institution as a specialised debt restructurer, imposing notification duties toward the competent authority and EBA, and requiring EBA to maintain a public list and to report to the Commission by 31 December 2028. [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_36)
 
 *before* (`02013R0575-20240709`)
 
@@ -616,7 +646,7 @@ A new paragraph 5 has been added setting out a derogation from Article 47c under
 > (e) defined benefit pension fund assets on the balance sheet of the institution;
 > (f) direct, indirect and synthetic holdings by an institution of own Common Equity Tier 1 instruments, including own Common Equity Tier 1 instruments that an institution is under an actual or contingent obligation to purchase by virtue of an existing contractual obligation;
 > (g) direct, indirect and synthetic holdings of the Common Equity Tier 1 instruments of financial sector entities where those entities have a reciprocal cross holding with the institution that the competent authority considers to have been designed to inflate artificially the own funds of the institution;
-> (h) the applicable amount of direct, indirect and synthetic holdings by the institution of Common Equity Tier 1 instruments of financial sector entities where the institution does not have a significant investment in […truncated by emendrix: 6823 characters omitted…]
+> (h) the applicable amount of direct, indirect and synthetic holdings by the institution of Common Equity Tier 1 instruments of financial sector entities where the institution does not have a significant investment in […truncated by emendrix: 6732 characters omitted…]
 
 **MODIFIED · Art. 46 — Deduction of holdings of Common Equity Tier 1 instruments where an institution does not have a significant investment in a financial sector entity** · applies from: unchanged
 
@@ -1021,11 +1051,13 @@ A new Article 88b has been added, stating that for the purposes of the Title, th
 
 **MODIFIED · Art. 89 — Risk weighting and prohibition of qualifying holdings outside the financial sector** · applies from: unchanged
 
-*within* `AR 89 PA 1 ALN 1`, `AR 89 PA 1 ALN 1 PTA (a)`, `AR 89 PA 1 ALN 1 PTA (b)`, `AR 89 PA 2 ALN 1` · *amended by* `32024R1623`
+*within* `AR 89 PA 1 ALN 1`, `AR 89 PA 1 ALN 1 PTA (a)`, `AR 89 PA 1 ALN 1 PTA (b)`, `AR 89 PA 2 ALN 1`, `AR 89 PA 4` · *amended by* `32024R1623`
 
-Paragraph 1 no longer carves out an exception for undertakings whose activities a competent authority considers a direct extension of, or ancillary to, banking, or similar activities such as leasing, factoring, unit trust management or data processing; it now applies to any qualifying holding exceeding 15% of eligible capital in an undertaking that is not a financial sector entity. [Art. 89, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_89) [Art. 89, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_89)
+Paragraph 1 no longer carves out an exception for undertakings carrying on activities considered a direct extension of, or ancillary to, banking, or similar activities such as leasing, factoring, or management of unit trusts or data processing services; it now applies to any qualifying holding exceeding 15% of eligible capital in an undertaking that is not a financial sector entity. [Art. 89, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_89) [Art. 89, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_89)
 
-Correspondingly, paragraph 2 now refers only to undertakings other than those referred to in paragraph 1, removing its earlier reference to the deleted point (b) category of paragraph 1. [Art. 89, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_89) [Art. 89, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_89)
+Paragraph 2 correspondingly refers only to undertakings other than those referred to in paragraph 1, instead of referring to undertakings other than those described in former points (a) and (b) of paragraph 1. [Art. 89, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_89) [Art. 89, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_89)
+
+The former paragraph 4, which required EBA to issue guidelines defining direct extension of banking, ancillary activities, and similar activities, has been removed entirely. [Art. 89, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_89) [Art. 89, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_89)
 
 *before* (`02013R0575-20240709`)
 
@@ -1055,8 +1087,6 @@ Correspondingly, paragraph 2 now refers only to undertakings other than those re
 > (ii) the total amount of qualifying holdings referred to in paragraph 2 that exceed 60 % of the eligible capital of the institution;
 > (b) the competent authorities shall prohibit institutions from having qualifying holdings referred to in paragraphs 1 and 2 the amount of which exceeds the percentages of eligible capital laid down in those paragraphs.
 > Competent authorities shall publish their choice of (a) or (b).
-> 4. For the purposes of point (b) of paragraph 1, EBA shall issue guidelines specifying the following concepts:
-> (a) activities that are […truncated by emendrix: 188 characters omitted…]
 
 **MODIFIED · Art. 92 — Own funds requirements** · applies from: unchanged
 
@@ -1102,7 +1132,7 @@ The rules previously in paragraph 4 on aggregating and multiplying own funds req
 
 *within* `AR 92a PA 1 ALN 1 PTA (a)` · *amended by* `32024R1623`
 
-In point (a) of Article 92a(1), the reference to the total risk exposure amount calculated in accordance with Article 92(3) and (4) has been shortened to a reference to Article 92(3) alone, removing the mention of Article 92(4). [Art. 92a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_92a) [Art. 92a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_92a)
+In point (a) of paragraph 1, the reference used to calculate the total risk exposure amount was changed from Article 92(3) and (4) to Article 92(3) alone, removing the reference to Article 92(4). [Art. 92a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_92a) [Art. 92a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_92a)
 
 *before* (`02013R0575-20240709`)
 
@@ -1114,7 +1144,7 @@ In point (a) of Article 92a(1), the reference to the total risk exposure amount 
 > 2. The requirements laid down in paragraph 1 shall not apply in the following cases:
 > (a) within the three years following the date on which the institution or the group of which the institution is part has been identified as a G-SII;
 > (b) within the two years following the date on which the resolution authority has applied the bail-in tool in accordance with Directive 2014/59/EU;
-> (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution entity witho […truncated by emendrix: 533 characters omitted…]
+> (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution entity witho […truncated by emendrix: 39 characters omitted…]
 
 *after* (`02013R0575-20250101`)
 
@@ -1126,7 +1156,7 @@ In point (a) of Article 92a(1), the reference to the total risk exposure amount 
 > 2. The requirements laid down in paragraph 1 shall not apply in the following cases:
 > (a) within the three years following the date on which the institution or the group of which the institution is part has been identified as a G-SII;
 > (b) within the two years following the date on which the resolution authority has applied the bail-in tool in accordance with Directive 2014/59/EU;
-> (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution entity without the a […truncated by emendrix: 525 characters omitted…]
+> (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution entity without the a […truncated by emendrix: 31 characters omitted…]
 
 **MODIFIED · Art. 94 — Derogation for small trading book business** · applies from: unchanged
 
@@ -1258,27 +1288,22 @@ Paragraph 4 changes the stated purpose for assigning trading book positions to t
 
 **MODIFIED · Art. 104 — Inclusion in the trading book** · applies from: unchanged
 
-*within* `AR 104 PA 1 ALN 1`, `AR 104 PA 1 ALN 2`, `AR 104 PA 2 ALN 1`, `AR 104 PA 2 ALN 1 PTA (a)`, `AR 104 PA 2 ALN 1 PTA (b)`, `AR 104 PA 2 ALN 1 PTA (c)`, `AR 104 PA 2 ALN 1 PTA (c) PTI (i)`, `AR 104 PA 2 ALN 1 PTA (c) PTI (ii)`, `AR 104 PA 2 ALN 1 PTA (c) PTI (iii)`, `AR 104 PA 2 ALN 1 PTA (d)`, `AR 104 PA 2 ALN 1 PTA (e)`, `AR 104 PA 2 ALN 1 PTA (f)`, `AR 104 PA 2 ALN 1 PTA (g)`, `AR 104 PA 2 ALN 1 PTA (h)`, `AR 104 PA 2 ALN 1 PTA (i)`, `AR 104 PA 2 ALN 2`, `AR 104 PA 2 ALN 3`, `AR 104 PA 3`, `AR 104 PA 4`, `AR 104 PA 5`, `AR 104 PA 6`, `AR 104 PA 7`, `AR 104 PA 8` · *amended by* `32024R1623`
+*within* `AR 104 PA 1 ALN 1`, `AR 104 PA 1 ALN 2`, `AR 104 PA 2`, `AR 104 PA 3`, `AR 104 PA 4`, `AR 104 PA 5`, `AR 104 PA 6`, `AR 104 PA 7`, `AR 104 PA 8` · *amended by* `32024R1623`
 
-Paragraph 1 changes from describing institutions in general to describing an institution individually, adds a requirement that internal audit of policy compliance occur at least yearly and that the audit results be made available to competent authorities, and adds a new requirement for an independent risk control function to evaluate on an ongoing basis whether instruments are properly assigned to the trading book or non-trading book. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_104)
+Paragraph 1 now requires an institution to subject its policies and procedures to an internal audit at least yearly and to make the audit results available to competent authorities, and adds a requirement to have an independent risk control function that evaluates on an ongoing basis whether instruments are properly assigned to the trading or non-trading book. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_104)
 
-Paragraph 2, which previously listed policies and procedures for the overall management of the trading book (points a to g on trading activities, marking-to-market, marking-to-model risks, valuations, legal restrictions, active risk management, and transfers), is replaced by a list of specific instrument types that institutions shall assign to the trading book (points a to i, covering ACTP instruments, net short credit or equity positions, underwriting commitments, accounting-classified trading instruments, market-making instruments, CIU positions, listed equities, securities financing transactions, and embedded options or derivatives), together with new subparagraphs defining net short equity and credit positions and describing the splitting of embedded options or derivatives from own liabilities. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_104)
+The earlier text had no paragraphs 2 through 8, while the later text inserts detailed new paragraphs listing instruments that must be assigned to the trading book, instruments that must not be assigned to the trading book, derogation procedures requiring competent authority approval for reassignment, competent authority powers to require re-justification or reassignment of positions, and conditions for assigning CIU positions to the trading book. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_104)
 
-New paragraphs 3 through 8 are added, listing instrument types that institutions shall not assign to the trading book, setting out derogation procedures requiring competent authority approval for reassigning positions between books, giving competent authorities powers to request justification and require reassignment of positions, and setting conditions under which a CIU position held with trading intent must be assigned to the trading book. [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_104)
+Paragraph 9, concerning EBA's regulatory technical standards on net short credit or net short equity positions, remains worded the same in both versions. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_104)
 
 *before* (`02013R0575-20240709`)
 
 > Article 104
 > Inclusion in the trading book
 > 1. Institutions shall have in place clearly defined policies and procedures for determining which position to include in the trading book for the purposes of calculating their capital requirements, in accordance with the requirements set out in Article 102 and the definition of trading book in accordance with point (86) of Article 4(1), taking into account the institution's risk management capabilities and practices. The institution shall fully document its compliance with these policies and procedures and shall subject them to periodic internal audit.
-> 2. Institutions shall have in place clearly defined policies and procedures for the overall management of the trading book. These policies and procedures shall at least address:
-> (a) the activities the institution considers to be trading and as constituting part of the trading book for own funds requirement purposes;
-> (b) the extent to which a position can be marked-to-market daily by reference to an active, liquid two-way market;
-> (c) for positions that are marked-to-model, the extent to which the institution can:
-> (i) identify all material risks of the position;
-> (ii) hedge all material risks of the position with instruments for which an active, liquid two-way market exists;
-> (iii) derive reliable estimates for the key assumptions and parameters used in the model;
-> (d) the extent to which the institution can, and is required to, generate valuations for the position that can be validated exte […truncated by emendrix: 1090 characters omitted…]
+> 9. EBA shall develop draft regulatory technical standards to further specify the process that institutions are to use to calculate and monitor net short credit or net short equity positions in the non-trading book referred to in the paragraph 2, point (b).
+> EBA shall submit those draft regulatory technical standards to the Commission by 10 July 2027.
+> Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.
 
 *after* (`02013R0575-20250101`)
 
@@ -1741,15 +1766,37 @@ The revised text also adds a specific rule assigning a 50% risk weight to such e
 > (n) the Islamic Development Bank;
 > (o) the International Develop […truncated by emendrix: 430 characters omitted…]
 
-**MODIFIED · Art. 119** · applies from: unknown
+**MODIFIED · Art. 119 — Exposures to institutions** · applies from: unchanged
 
-*amended by* `32024R1623`
+*within* `AR 119 PA 2`, `AR 119 PA 3` · *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Paragraph 2, which assigned a risk weight one category less favourable than the preferential risk weight to short-term exposures to institutions denominated and funded in the borrower's national currency, has been removed entirely. [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_119)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Paragraph 3, which set a 20% floor on the risk weight for such short-term exposures, has also been removed, leaving the article to move directly from paragraph 1 to paragraph 4. [Art. 119, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_119) [Art. 119, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_119)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20240709`)
+
+> Article 119
+> Exposures to institutions
+> 1. Exposures to institutions for which a credit assessment by a nominated ECAI is available shall be risk-weighted in accordance with Article 120. Exposures to institutions for which a credit assessment by a nominated ECAI is not available shall be risk-weighted in accordance with Article 121.
+> 2. Exposures to institutions of a residual maturity of three months or less denominated and funded in the national currency of the borrower shall be assigned a risk weight that is one category less favourable than the preferential risk weight, as described in Article 114(4) to (7), assigned to exposures to the central government in which the institution is incorporated.
+> 3. No exposures with a residual maturity of three months or less denominated and funded in the national currency of the borrower shall be assigned a risk weight less than 20 %.
+> 4. Exposure to an institution in the form of minimum reserves required by the ECB or by the central bank of a Member State to be held by an institution may be risk-weighted as exposures to the central bank of the Member State in question provided:
+> (a) the reserves are held in accordance with Regulation (EC) No 1745/2003 of the European Central Bank of 12 September 2003 on the application of minimum reserves
+> OJ L 250, 2.10.2003, p. 10. or in accordance with national requirements in all material respects equivalent to that Regulation;
+> (b) in the event of the bankruptcy or insolvency of the institution where the […truncated by emendrix: 603 characters omitted…]
+
+*after* (`02013R0575-20250101`)
+
+> Article 119
+> Exposures to institutions
+> 1. Exposures to institutions for which a credit assessment by a nominated ECAI is available shall be risk-weighted in accordance with Article 120. Exposures to institutions for which a credit assessment by a nominated ECAI is not available shall be risk-weighted in accordance with Article 121.
+> 4. Exposure to an institution in the form of minimum reserves required by the ECB or by the central bank of a Member State to be held by an institution may be risk-weighted as exposures to the central bank of the Member State in question provided:
+> (a) the reserves are held in accordance with Regulation (EC) No 1745/2003 of the European Central Bank of 12 September 2003 on the application of minimum reserves
+> OJ L 250, 2.10.2003, p. 10. or in accordance with national requirements in all material respects equivalent to that Regulation;
+> (b) in the event of the bankruptcy or insolvency of the institution where the reserves are held, the reserves are fully repaid to the institution in a timely manner and are not made available to meet other liabilities of the institution.
+> 5. Exposures to financial institutions authorised and supervised by the competent authorities and subject to prudential requirements comparable to those applied to institutions in terms of robustness shall be treated as exposures to institutions.
+> For the purposes of this paragraph, the prudential requirements laid down in Regulation (EU) 2019/2033 shall be considered to be comparable to […truncated by emendrix: 53 characters omitted…]
 
 **MODIFIED · Art. 120 — Exposures to rated institutions** · applies from: unchanged
 
@@ -2104,13 +2151,13 @@ The 150% risk weight assignment is retained in the after text but is now applied
 
 **MODIFIED · Art. 129 — Exposures in the form of covered bonds** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 129 PA 1 ALN 4`, `AR 129 PA 3 ALN 2`, `AR 129 PA 4 ALN 1`, `AR 129 PA 5 ALN 1`, `AR 129 PA 5 ALN 1 PTA (aa)`, `AR 129 PA 5 ALN 1 PTA (ab)`, `AR 129 PA 5 ALN 1 PTA (b)`, `AR 129 PA 5 ALN 1 PTA (ba)` · *dates* +2027-07-01 · *amended by* `32024R1623`
+*within* `AR 129 PA 1 ALN 3`, `AR 129 PA 3 ALN 2`, `AR 129 PA 4 ALN 1`, `AR 129 PA 5 ALN 1`, `AR 129 PA 5 ALN 1 PTA (aa)`, `AR 129 PA 5 ALN 1 PTA (ab)`, `AR 129 PA 5 ALN 1 PTA (b)`, `AR 129 PA 5 ALN 1 PTA (ba)` · *dates* +2027-07-01 · *amended by* `32024R1623`
 
-A new subparagraph was added at the end of paragraph 1, stating that until 1 July 2027 indirect exposures to unrated credit institutions that guarantee mortgage loans pending their registration are to be treated as credit quality step 1 exposures for the purposes of point (c), subject to conditions on short-term grade A exposures under Article 121 and eventual eligibility of the underlying guaranteed loans under points (d), (e) and (f). [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_129)
+Paragraph 1 adds a new subparagraph treating certain indirect exposures to unrated credit institutions that guarantee mortgage loans until registration, as exposures qualifying for credit quality step 1 under point (c), subject to conditions on short-term exposures graded A under Article 121 and eventual eligibility of the guaranteed loans under points (d), (e) and (f). [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_129)
 
-Paragraph 3 now includes an added subparagraph permitting competent authorities designated under Directive (EU) 2019/2162 to allow valuation of immovable property at or below market value, or at mortgage lending value where rigorous statutory valuation criteria exist, without applying the limits in Article 229(1), point (e). [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_129)
+Paragraph 3 now includes an added subparagraph allowing competent authorities to permit valuation of immovable property at or below market value, or at mortgage lending value under rigorous statutory criteria, without applying the limits of Article 229(1), point (e). [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_129)
 
-In paragraphs 4 and 5, the reference to "a credit assessment" was changed to "a directly applicable credit assessment," the table reference was renamed from Table 6a to Table 1, and paragraph 5 gained new correspondence rows (aa), (ab) and (ba) while the risk weight assigned when the institution's exposure risk weight is 50% changed from 20% to 25%. [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_129) [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_129)
+Paragraphs 4 and 5 now refer to a "directly applicable" credit assessment and to Table 1 instead of Table 6a, and paragraph 5 adds new risk-weight correspondence entries (aa), (ab) and (ba) for institution risk weights of 30 %, 40 % and 75 %, while changing the risk weight assigned to a 50 % institution exposure from 20 % to 25 %. [Art. 129, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_129) [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_129)
 
 *before* (`02013R0575-20240709`)
 
@@ -2119,7 +2166,7 @@ In paragraphs 4 and 5, the reference to "a credit assessment" was changed to "a 
 > 1. To be eligible for the preferential treatment set out in paragraphs 4 and 5 of this Article, covered bonds as defined in point (1) of Article 3 of Directive (EU) 2019/2162 of the European Parliament and of the Council
 > Directive (EU) 2019/2162 of the European Parliament and of the Council of 27 November 2019 on the issue of covered bonds and covered bond public supervision and amending Directives 2009/65/EC and 2014/59/EU (OJ L 328, 18.12.2019, p. 29). shall meet the requirements set out in paragraphs 3, 3a and 3b of this Article and shall be collateralised by any of the following eligible assets:
 > (a) exposures to or guaranteed by central governments, the ESCB central banks, public sector entities, regional governments or local authorities in the Union;
-> (b) exposures to or guaranteed by third country central governments, third-country central banks, multilateral development banks, international organisations that qualify for the credit quality step 1 as set out in this Chapter, and exposures to or guaranteed by third-country public sector entities, third-country regional governments or third-country local authorities that are risk weighted as exposures to institutions or central governments and central banks in accordance with Article 115(1) or (2), or Article 116(1), (2) or (4) respectively and that qualify for the credit quality step 1 as set out in this Chapter, and exposures within the meaning of this point that qualify […truncated by emendrix: 10516 characters omitted…]
+> (b) exposures to or guaranteed by third country central governments, third-country central banks, multilateral development banks, international organisations that qualify for the credit quality step 1 as set out in this Chapter, and exposures to or guaranteed by third-country public sector entities, third-country regional governments or third-country local authorities that are risk weighted as exposures to institutions or central governments and central banks in accordance with Article 115(1) or (2), or Article 116(1), (2) or (4) respectively and that qualify for the credit quality step 1 as set out in this Chapter, and exposures within the meaning of this point that qualify […truncated by emendrix: 10048 characters omitted…]
 
 *after* (`02013R0575-20250101`)
 
@@ -2128,7 +2175,7 @@ In paragraphs 4 and 5, the reference to "a credit assessment" was changed to "a 
 > 1. To be eligible for the preferential treatment set out in paragraphs 4 and 5 of this Article, covered bonds as defined in point (1) of Article 3 of Directive (EU) 2019/2162 of the European Parliament and of the Council
 > Directive (EU) 2019/2162 of the European Parliament and of the Council of 27 November 2019 on the issue of covered bonds and covered bond public supervision and amending Directives 2009/65/EC and 2014/59/EU (OJ L 328, 18.12.2019, p. 29). shall meet the requirements set out in paragraphs 3, 3a and 3b of this Article and shall be collateralised by any of the following eligible assets:
 > (a) exposures to or guaranteed by central governments, the ESCB central banks, public sector entities, regional governments or local authorities in the Union;
-> (b) exposures to or guaranteed by third country central governments, third-country central banks, multilateral development banks, international organisations that qualify for the credit quality step 1 as set out in this Chapter, and exposures to or guaranteed by third-country public sector entities, third-country regional governments or third-country local authorities that are risk weighted as exposures to institutions or central governments and central banks in accordance with Article 115(1) or (2), or Article 116(1), (2) or (4) respectively and that qualify for the credit quality step 1 as set out in this Chapter, and exposures within the meaning of this point that qualify […truncated by emendrix: 12066 characters omitted…]
+> (b) exposures to or guaranteed by third country central governments, third-country central banks, multilateral development banks, international organisations that qualify for the credit quality step 1 as set out in this Chapter, and exposures to or guaranteed by third-country public sector entities, third-country regional governments or third-country local authorities that are risk weighted as exposures to institutions or central governments and central banks in accordance with Article 115(1) or (2), or Article 116(1), (2) or (4) respectively and that qualify for the credit quality step 1 as set out in this Chapter, and exposures within the meaning of this point that qualify […truncated by emendrix: 11598 characters omitted…]
 
 **MODIFIED · Art. 132a — Approaches for calculating risk-weighted exposure amounts of CIUs** · applies from: unchanged
 
@@ -2394,11 +2441,11 @@ Paragraph 2 expands the multilateral development bank exception by adding loans 
 
 *within* `AR 142 PA 1 ALN 1 PO 1a`, `AR 142 PA 1 ALN 1 PO 1b`, `AR 142 PA 1 ALN 1 PO 1c`, `AR 142 PA 1 ALN 1 PO 1d`, `AR 142 PA 1 ALN 1 PO 2`, `AR 142 PA 1 ALN 1 PO 4`, `AR 142 PA 1 ALN 1 PO 4 PTA (a)`, `AR 142 PA 1 ALN 1 PO 4 PTA (b)`, `AR 142 PA 1 ALN 1 PO 5`, `AR 142 PA 1 ALN 1 PO 5a`, `AR 142 PA 1 ALN 1 PO 7`, `AR 142 PA 1 ALN 1 PO 8a`, `AR 142 PA 1 ALN 1 PO 9`, `AR 142 PA 1 ALN 1 PO 10`, `AR 142 PA 1 ALN 1 PO 11`, `AR 142 PA 1 ALN 1 PO 12`, `AR 142 PA 1 ALN 2` · *amended by* `32024R1623`
 
-New definitions (1a) exposure class, (1b) corporate exposure, (1c) retail exposure and (1d) regional governments, local authorities and public sector entities exposure are added, each cross-referring to specific points of Article 147(2), and the definition of type of exposures in point (2) drops the words 'formed by a certain type of facilities'. [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_142)
+The list of definitions in paragraph 1 gains several new entries, including definitions for exposure class, corporate exposure, retail exposure, regional governments/local authorities/public sector entities exposure, large corporate, PD/LGD modelling adjustment approach, protection-provider-RW-floor, recognised unfunded credit protection, SA-CCF and IRB-CCF. [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_142)
 
-Point (4) renames the term to large regulated financial sector entity and changes its asset-threshold and prudential-requirement conditions, point (5) redefines unregulated financial sector entity by reference to the failure of the new point (4)(b) condition, and a new point (5a) defines large corporate by consolidated annual sales thresholds together with an added subparagraph on how those sales are assessed. [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_142)
+The definitions of type of exposures, large financial sector entity (renamed large regulated financial sector entity) and unregulated financial sector entity are reworded, with the large entity definition now referring to the entity's or its parent's total assets and to prudential requirements under specified acts, and the unregulated entity definition now tied to failing the condition in point (4)(b). [Art. 142, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_142) [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_142)
 
-Several further points are added after point (8), namely (8a) PD/LGD modelling adjustment approach, (9) protection-provider-RW-floor, (10) recognised unfunded credit protection with sub-points (a) and (b), (11) SA-CCF and (12) IRB-CCF, none of which appeared in the earlier text. [Art. 142, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_142) [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_142)
+A new closing subparagraph is added after the numbered list explaining how the sales threshold for large corporate is to be assessed from audited financial statements using three-year average or updated figures, while paragraph 2 on third-country equivalence decisions remains unchanged. [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_142)
 
 *before* (`02013R0575-20240709`)
 
@@ -2411,7 +2458,7 @@ Several further points are added after point (8), namely (8a) PD/LGD modelling a
 > (4) large financial sector entity means any financial sector entity which meets the following conditions:
 > (a) its total assets, calculated on an individual or consolidated basis, are greater than or equal to a EUR 70 billion threshold, using the most recent audited financial statement or consolidated financial statement in order to determine asset size; and
 > (b) it is, or one of its subsidiaries is, subject to prudential regulation in the Union or to the laws of a third country which applies prudential supervisory and regulatory requirements at least equivalent to those applied in the Union;
-> (5) unregulated financial sector entity means an entity that is not a regulate […truncated by emendrix: 1398 characters omitted…]
+> (5) unregulated financial sector entity means an entity that is not a regulate […truncated by emendrix: 1266 characters omitted…]
 
 *after* (`02013R0575-20250101`)
 
@@ -2425,7 +2472,7 @@ Several further points are added after point (8), namely (8a) PD/LGD modelling a
 > (1d) regional governments, local authorities and public sector entities exposure means an exposure assigned to any of the exposure classes referred to in Article 147(2), point (aa)(i) or (ii);
 > (2) type of exposures means a group of homogeneously managed exposures, which may be limited to a single entity or a single sub-set of entities within a group provided that the same type of exposures is managed differently in other entities of the group;
 > (3) business unit means any separate organisational or legal entities, business lines, geographical locations;
-> (4) large regulated finan […truncated by emendrix: 3898 characters omitted…]
+> (4) large regulated finan […truncated by emendrix: 3766 characters omitted…]
 
 **MODIFIED · Art. 143 — Permission to use the IRB Approach** · applies from: unchanged
 
@@ -2495,13 +2542,13 @@ Point (h) has dropped the separate clause about assigning exposures within the r
 
 **MODIFIED · Art. 147 — Methodology to assign exposures to exposure classes** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 147 PA 2 ALN 1 PTA (aa)`, `AR 147 PA 2 ALN 1 PTA (c)`, `AR 147 PA 2 ALN 1 PTA (c) PTI (i)`, `AR 147 PA 2 ALN 1 PTA (c) PTI (ii)`, `AR 147 PA 2 ALN 1 PTA (c) PTI (iii)`, `AR 147 PA 2 ALN 1 PTA (d)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (i)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (ii)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (iii)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (iv)`, `AR 147 PA 2 ALN 1 PTA (ea)`, `AR 147 PA 5 ALN 1 PTA (a) PTI (ii)`, `AR 147 PA 5 ALN 1 PTA (a) PTI (iii)`, `AR 147 PA 5 ALN 1 PTA (c)`, `AR 147 PA 5 ALN 3`, `AR 147 PA 5 ALN 4`, `AR 147 PA 5a`, `AR 147 PA 6 ALN 1`, `AR 147 PA 6 ALN 1 PTA (a)`, `AR 147 PA 6 ALN 1 PTA (b)`, `AR 147 PA 7 ALN 1`, `AR 147 PA 8 ALN 2`, `AR 147 PA 11`, `AR 147 PA 12` · *dates* +2026-07-10 +2027-07-10 · *amended by* `32024R1623`
+*within* `AR 147 PA 2 ALN 1 PTA (aa)`, `AR 147 PA 2 ALN 1 PTA (c)`, `AR 147 PA 2 ALN 1 PTA (c) PTI (i)`, `AR 147 PA 2 ALN 1 PTA (c) PTI (ii)`, `AR 147 PA 2 ALN 1 PTA (c) PTI (iii)`, `AR 147 PA 2 ALN 1 PTA (d)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (i)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (ii)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (iii)`, `AR 147 PA 2 ALN 1 PTA (d) PTI (iv)`, `AR 147 PA 2 ALN 1 PTA (ea)`, `AR 147 PA 3 ALN 1 PTA (a)`, `AR 147 PA 4 ALN 1 PTA (a)`, `AR 147 PA 4 ALN 1 PTA (b)`, `AR 147 PA 5 ALN 1 PTA (a) PTI (ii)`, `AR 147 PA 5 ALN 1 PTA (a) PTI (iii)`, `AR 147 PA 5 ALN 1 PTA (c)`, `AR 147 PA 5 ALN 3`, `AR 147 PA 5 ALN 4`, `AR 147 PA 5a`, `AR 147 PA 6 ALN 1`, `AR 147 PA 6 ALN 1 PTA (a)`, `AR 147 PA 6 ALN 1 PTA (b)`, `AR 147 PA 7 ALN 1`, `AR 147 PA 8 ALN 2`, `AR 147 PA 11`, `AR 147 PA 12` · *dates* +2026-07-10 +2027-07-10 · *amended by* `32024R1623`
 
-The list of exposure classes in paragraph 2 is expanded to add new points and sub-categories, including a separate class for regional governments, local authorities and public sector entities, subdivisions of the corporate and retail classes, and a new class for units or shares in a CIU. [Art. 147, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_147)
+The exposure classes in paragraph 2 are restructured, adding a new class for regional governments, local authorities and public sector entities, splitting corporate exposures into general corporates, specialised lending and purchased receivables, splitting retail exposures into qualifying revolving retail, residential-property-secured, purchased receivables and other retail, and adding a new class for CIU units or shares, with consequential removal of the prior point (a) and point (b) exposure listings in paragraphs 3 and 4. [Art. 147, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_147) [Art. 147, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_147)
 
-Paragraph 5's retail criteria are rewritten, notably adding a new residential-property-secured exposure category with conditions on natural persons and certain associations or cooperatives, and paragraph 5a is newly inserted to define qualifying revolving retail exposures and to require identification of QRRE transactors and revolvers. [Art. 147, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_147)
+Paragraph 5's SME and residential-property criteria are reworded, a new point on residential-property-secured exposures is added, new rules in paragraph 5a define qualifying revolving retail exposures and the transactor/revolver split, paragraph 6 now addresses CIU-related exposures, paragraph 7's residual catch-all is revised to reference the new sub-classes, and paragraph 8 gains a subparagraph assigning specialised lending exposures to the new specialised-lending class and categorising them into PF, OF, CF and IPRE. [Art. 147, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_147)
 
-Paragraphs 6 and 7 are reworded to reference the newly created exposure sub-classes, paragraph 8 adds a further sentence assigning specialised lending exposures to a specific sub-class and categorising them, and paragraphs 11 and 12 are newly added requiring EBA to submit draft regulatory technical standards to the Commission by 10 July 2026 and by 10 July 2027 respectively. [Art. 147, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_147)
+Two new paragraphs, 11 and 12, are added requiring EBA to develop draft regulatory technical standards and to submit them to the Commission, one by 10 July 2026 and the other by 10 July 2027. [Art. 147, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_147)
 
 *before* (`02013R0575-20240709`)
 
@@ -2549,18 +2596,19 @@ Paragraphs 6 and 7 are reworded to reference the newly created exposure sub-clas
 > (f) items representing securitisation positions;
 > (g) other non credit-obligation assets.
 > 3. The following exposures shall be assigned to the class laid down in point (a) of paragraph 2:
-> (a) exposures to regional governments, local authorities or public sector entities which are treated as exposures to central governments under Articles 115 and 116;
-> (b) exposures to multilateral developme […truncated by emendrix: 8302 characters omitted…]
+> (b) exposures to multilateral development banks referred to in Article 117(2);
+> (c) exposures to International Organisations which attract a risk weight of 0 % under Article 118.
+> 3a. By way of derogation f […truncated by emendrix: 7843 characters omitted…]
 
-**MODIFIED · Art. 148 — Conditions for implementing the IRB Approach across different classes of exposure and business units** · applies from: unchanged
+**MODIFIED · Art. 148 — Conditions for implementing the IRB Approach across different classes of exposure and business units** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 148 PA 1 ALN 1`, `AR 148 PA 1 ALN 2`, `AR 148 PA 1 ALN 3`, `AR 148 PA 2 ALN 1`, `AR 148 PA 3 ALN 1` · *amended by* `32024R1623`
+*within* `AR 148 PA 1 ALN 1`, `AR 148 PA 1 ALN 2`, `AR 148 PA 1 ALN 3`, `AR 148 PA 2 ALN 1`, `AR 148 PA 3 ALN 1`, `AR 148 PA 4`, `AR 148 PA 5`, `AR 148 PA 6` · *dates* -2013-01-01 -2014-12-31 · *amended by* `32024R1623`
 
-Paragraph 1 now requires an institution permitted to apply the IRB Approach under Article 107(1) to implement it, together with any parent undertaking and its subsidiaries, for at least one of a specifically enumerated set of exposure classes and sub-classes, and specifies that once implemented for a certain type of exposures within an exposure class it must be implemented for all exposures within that class, whereas the prior text simply required implementation for all exposures unless permission to use the Standardised Approach permanently had been granted. [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_148) [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_148)
+Paragraph 1 now requires an institution permitted to apply the IRB Approach under Article 107(1), together with any parent undertaking and its subsidiaries, to implement that approach for at least one of the specifically enumerated exposure classes and sub-types listed in Article 147(2), and to extend it to all exposures within that class once begun, replacing the earlier wording that spoke more generally of implementing the IRB Approach for all exposures across the classes referred to in Article 147. [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_148) [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_148)
 
-The sequencing rule in paragraph 1 has been reworded to permit sequential implementation across different types of exposures within a certain exposure class, and refers to use of own estimates of LGD or use of IRB-CCF, replacing the prior reference to sequential implementation across exposure classes, correlations categories, and own estimates of LGDs or conversion factors for corporates, institutions and central governments and central banks. [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_148) [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_148)
+The sequential implementation language in paragraph 1 and the period-setting language in paragraph 2 now refer to sequencing across types of exposures within an exposure class and to the use of own estimates of LGD or IRB-CCF, rather than to exposure classes generally and to own estimates of LGDs or conversion factors for corporates, institutions, and central governments and central banks, and the separate treatment of the retail exposure class referred to in Article 147(5) has been removed. [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_148) [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_148)
 
-Paragraphs 2 and 3 have been reworded to refer to types of exposures within an exposure class and to use of own estimates of LGD or IRB-CCF, replacing the earlier language about exposure classes and own estimates of LGDs and conversion factors. [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_148) [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_148)
+Paragraph 3 similarly now refers to types of exposures and to the use of own estimates of LGD or IRB-CCF instead of exposure classes and LGDs or conversion factors, and the former paragraphs 4, 5 and 6 of the Before text, including the 1 January 2013 transitional rule and the 31 December 2014 EBA mandate, are absent from the After text shown. [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_148) [Art. 148, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_148)
 
 *before* (`02013R0575-20240709`)
 
@@ -2577,7 +2625,7 @@ Paragraphs 2 and 3 have been reworded to refer to types of exposures within an e
 > Conditions for implementing the IRB Approach across different classes of exposure and business units
 > 1. An institution that is permitted to apply the IRB Approach in accordance with Article 107(1) shall, together with any parent undertaking and its subsidiaries, implement the IRB Approach for at least one of the exposure classes referred to in Article 147(2), point (a), point (aa)(i) or (ii), point (b), point (c)(i), (ii) or (iii), point (d)(i), (ii), (iii) or (iv), or point (g). Once an institution has implemented the IRB Approach for a certain type of exposures within an exposure class, it shall do so for all exposures within that exposure class, unless it has received the permission of the competent authority to use the Standardised Approach permanently in accordance with Article 150.
 > Subject to the prior permission of the competent authorities, implementation of the IRB Approach may be carried out sequentially across the different types of exposures within a certain exposure class within the same business unit and across different business units in the same group, or for the use of own estimates of LGD or for the use of IRB-CCF.
-> 2. Competent authorities shall determine the period over which an institution and any parent undertaking and its subsidiaries shall be required to implement the IRB Approach for all exposures within a certain exposure class across different types of exposures within the same business unit and across different business units in the same […truncated by emendrix: 2376 characters omitted…]
+> 2. Competent authorities shall determine the period over which an institution and any parent undertaking and its subsidiaries shall be required to implement the IRB Approach for all exposures within a certain exposure class across different types of exposures within the same business unit and across different business units in the same […truncated by emendrix: 861 characters omitted…]
 
 **MODIFIED · Art. 149 — Conditions to revert to the use of less sophisticated approaches** · applies from: unchanged
 
@@ -2609,13 +2657,13 @@ The remaining text of point (a), and paragraphs 2 and 3, are unchanged between t
 
 **MODIFIED · Art. 150 — Conditions for permanent partial use** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 150 PA 1 ALN 1`, `AR 150 PA 1 ALN 1 PTA (a)`, `AR 150 PA 1 ALN 1 PTA (b)`, `AR 150 PA 1 ALN 1 PTA (c)`, `AR 150 PA 1 ALN 1 PTA (d)`, `AR 150 PA 1 ALN 1 PTA (e)`, `AR 150 PA 1 ALN 1 PTA (f)`, `AR 150 PA 1 ALN 1 PTA (g)`, `AR 150 PA 1 ALN 1 PTA (h)`, `AR 150 PA 1 ALN 1 PTA (i)`, `AR 150 PA 1 ALN 1 PTA (j)`, `AR 150 PA 1 ALN 2`, `AR 150 PA 2a` · *dates* +2028-07-10 · *amended by* `32024R1623`
+*within* `AR 150 PA 1 ALN 1`, `AR 150 PA 1 ALN 1 PTA (a)`, `AR 150 PA 1 ALN 1 PTA (b)`, `AR 150 PA 1 ALN 1 PTA (c)`, `AR 150 PA 1 ALN 1 PTA (d)`, `AR 150 PA 1 ALN 1 PTA (e)`, `AR 150 PA 1 ALN 1 PTA (f)`, `AR 150 PA 1 ALN 1 PTA (g)`, `AR 150 PA 1 ALN 1 PTA (h)`, `AR 150 PA 1 ALN 1 PTA (i)`, `AR 150 PA 1 ALN 1 PTA (j)`, `AR 150 PA 1 ALN 2`, `AR 150 PA 2a`, `AR 150 PA 2`, `AR 150 PA 3`, `AR 150 PA 4` · *dates* -2014-12-31 +2028-07-10 · *amended by* `32024R1623`
 
-Paragraph 1 no longer sets out a permissive list of exposure categories that institutions may choose to treat under the Standardised Approach; instead it now requires institutions to apply the Standardised Approach to exposures under Article 147(2), point (e), and to any exposures or exposure classes for which prior IRB permission has not been obtained, removing the former items (a) through (j) on central governments, intragroup exposures, equity exposures, State guarantees and related conditions. [Art. 150, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_150) [Art. 150, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_150)
+Paragraph 1 was rewritten from a long list of permissive carve-outs allowing institutions, with competent authority permission, to use the Standardised Approach for specified exposure types, into a mandatory rule requiring institutions to apply the Standardised Approach for exposures under Article 147(2)(e) and for any exposure class or exposure type for which IRB permission has not been obtained. [Art. 150, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_150) [Art. 150, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_150)
 
-The former second subparagraph of paragraph 1 allowing permitted Standardised Approach treatment for equity exposures under points (g) and (h), and the related EBA publication duty, has been removed, and paragraph 1 now instead contains a subparagraph permitting partial Standardised Approach use for immaterial types of exposures within an approved exposure class. [Art. 150, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_150) [Art. 150, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_150)
+The former detailed items (a) through (j) of paragraph 1 and the related second-subparagraph text on equity exposures, along with paragraph 2's materiality threshold, paragraph 3's regulatory technical standards mandate due by 31 December 2014, and paragraph 4's 2018 EBA guidelines mandate on point (d), have all been removed and are not present in the later text. [Art. 150, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_150) [Art. 150, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_150)
 
-A new paragraph 2a has been added requiring EBA to issue guidelines on what constitutes immaterial types of exposures, and paragraph 4's former reference to point (d) of paragraph 1 remains even though that point no longer exists in the same form. [Art. 150, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_150)
+A new paragraph 2a was added requiring EBA to issue guidelines by 10 July 2028 on what constitutes immaterial types of exposures in terms of size and perceived risk profile, while paragraph 1a and the surrounding text on central government, intragroup, interbank and church exposures remain unchanged. [Art. 150, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_150)
 
 *before* (`02013R0575-20240709`)
 
@@ -2640,17 +2688,17 @@ A new paragraph 2a has been added requiring EBA to issue guidelines on what cons
 > An institution that is permitted to use the IRB Approach for the calculation of risk-weighted exposure amounts and expected loss amounts for a given exposure class may, subject to the competent authority’s prior permission, apply the Standardised Approach for some types of exposures within that exposure class, including exposures of foreign branches and different product groups, where those types of exposures are immaterial in terms of size and perceived risk profile.
 > 1a. In addition to the exposures referred to in paragraph 1, second subparagraph, an institution may, subject to the competent authority’s prior permission, apply the Standardised Approach for the following exposures where the IRB Approach is applied for other types of exposures within the same exposure class:
 > (a) exposures to central governments and central banks of the Member States and their regional governments, local authorities, and public sector entities, provided that:
-> (i) there is no […truncated by emendrix: 2850 characters omitted…]
+> (i) there is no […truncated by emendrix: 1613 characters omitted…]
 
 **MODIFIED · Art. 151 — Treatment by exposure class** · applies from: unchanged
 
-*within* `AR 151 PA 1 ALN 1`, `AR 151 PA 7 ALN 1`, `AR 151 PA 8 ALN 1`, `AR 151 PA 8 ALN 1 PTA (a)`, `AR 151 PA 8 ALN 1 PTA (b)`, `AR 151 PA 8 ALN 1 PTA (c)`, `AR 151 PA 9 ALN 1`, `AR 151 PA 11` · *amended by* `32024R1623`
+*within* `AR 151 PA 1 ALN 1`, `AR 151 PA 7 ALN 1`, `AR 151 PA 8 ALN 1`, `AR 151 PA 8 ALN 1 PTA (a)`, `AR 151 PA 8 ALN 1 PTA (b)`, `AR 151 PA 8 ALN 1 PTA (c)`, `AR 151 PA 9 ALN 1`, `AR 151 PA 11`, `AR 151 PA 4` · *amended by* `32024R1623`
 
-Paragraph 1 now lists the exposure classes it covers with more granular sub-point references, including new points such as (aa)(i) or (ii), (c)(i) to (iii) and (d)(i) to (iv), instead of the earlier simple range from point (a) to (e) and (g). [Art. 151, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_151) [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_151)
+Paragraph 1 now identifies the relevant exposure classes by a more granular set of sub-points of Article 147(2) rather than the earlier range of points (a) to (e) and (g), and paragraph 4 on the equity exposure class has been removed entirely. [Art. 151, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_151) [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_151)
 
-Paragraph 7 no longer refers only to LGD and conversion factor estimates for the exposure class in point (d); it now addresses retail exposures generally, referencing own estimates of LGD and IRB-CCF under Article 166(8) and (8b), and adds a rule requiring use of SA-CCFs where IRB-CCF is not permitted. [Art. 151, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_151) [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_151)
+Paragraphs 7 to 9 have been rewritten to speak of retail exposures and own estimates of LGD and IRB-CCF, replacing the prior reference to LGDs and conversion factors for the exposure class in point (d), and paragraph 8 is restructured into a lettered list covering exposures under point (b), financial sector entities and large corporates, with a further subparagraph addressing points (a), (aa) and (c). [Art. 151, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_151) [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_151)
 
-Paragraph 8 is restructured into a lettered list identifying specific exposures (to the class in point (b), to financial sector entities, and to large corporates outside point (c)(ii)) requiring LGD values and SA-CCFs, followed by a second subparagraph covering points (a), (aa)(i) or (ii) and (c)(i) to (iii) with a cross-reference to paragraph 9, while paragraph 9 and the new paragraph 11 correspondingly reference these revised categories and add a treatment for CIU shares or units under point (ea). [Art. 151, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_151) [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_151)
+A new paragraph 11 has been added covering exposures in the form of shares or units in a CIU under the exposure class in point (ea) of Article 147(2), directing application of the treatment in Article 152 unless deducted from own funds or subject to the treatment in Article 72e(5), first subparagraph. [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_151)
 
 *before* (`02013R0575-20240709`)
 
@@ -2668,7 +2716,8 @@ Paragraph 8 is restructured into a lettered list identifying specific exposures 
 > 1. The risk-weighted exposure amounts for credit risk for exposures belonging to one of the exposure classes referred to in Article 147(2), point (a), point (aa)(i) or (ii), point (b), point (c)(i), (ii) or (iii), point (d)(i), (ii), (iii) or (iv) or point (g), shall, unless those exposures are deducted from own funds or are subject to the treatment set out in Article 72e(5), first subparagraph, be calculated in accordance with Sub-section 2.
 > 2. The risk-weighted exposure amounts for dilution risk for purchased receivables shall be calculated in accordance with Article 157. Where an institution has full recourse to the seller of purchased receivables for default risk and for dilution risk, the provisions of this Article and Article 152 and Article 158(1) to (4) in relation to purchased receivables shall not apply and the exposure shall be treated as a collateralised exposure.
 > 3. The calculation of risk-weighted exposure amounts for credit risk and dilution risk shall be based on the relevant parameters associated with the exposure in question. These shall include PD, LGD, maturity (hereinafter referred to as M) and exposure value of the exposure. PD and LGD may be considered separately or jointly, in accordance with Section 4.
-> 4. Institutions shall calculate risk-weighted exposure amounts for credit risk for all exposures belonging to the exposure class equity referred to in point (e) of Article 147(2) in accordance with Article 155. In […truncated by emendrix: 2789 characters omitted…]
+> 5. The calculation of risk weighted exposure amounts for credit risk for specialised lending exposures may be calculated in accordance with Article 153(5).
+> 6. For exposures belonging to the exposure classes referr […truncated by emendrix: 2214 characters omitted…]
 
 **MODIFIED · Art. 152 — Treatment of exposures in the form of units or shares in CIUs** · applies from: unchanged
 
@@ -2700,13 +2749,13 @@ Point (a) of paragraph 4 no longer refers to the simple risk-weight approach und
 
 **MODIFIED · Art. 153 — Risk-weighted exposure amounts for exposures to central governments and central banks, exposures to regional governments, local authorities and public sector entities, exposures to institutions and exposures to corporates** · applies from: unchanged
 
-*within* `AR 153`, `AR 153 PA 1 ALN 1`, `AR 153 PA 1 ALN 1 PTI (iii)`, `AR 153 PA 2 ALN 1` · *amended by* `32024R1623`
+*within* `AR 153`, `AR 153 PA 1 ALN 1`, `AR 153 PA 1 ALN 1 PTI (iii)`, `AR 153 PA 2 ALN 1`, `AR 153 PA 3` · *amended by* `32024R1623`
 
-The article's title and the scope of paragraph 1 have been broadened from covering exposures to corporates, institutions and central governments and central banks to also expressly cover exposures to regional governments, local authorities and public sector entities, alongside the others. [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_153)
+The article heading and the scope of paragraph 1 were broadened to add exposures to central governments and central banks and to regional governments, local authorities and public sector entities alongside institutions and corporates, and the reference to specific treatments now cites paragraphs 2 and 4 instead of paragraphs 2, 3 and 4. [Art. 153, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_153) [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_153)
 
-Paragraph 1 no longer references paragraph 3 among the specific treatments subject to which the risk-weighted exposure amounts are calculated, and the maturity variable M is now separately defined as the maturity expressed in years determined in accordance with Article 162. [Art. 153, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_153) [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_153)
+Former paragraph 3, which allowed an adjusted risk-weighted exposure amount formula for exposures meeting Articles 202 and 217, has been removed, and paragraph 2 on the correlation multiplier was rewritten to refer to large regulated financial sector entities and unregulated financial sector entities rather than large financial sector entities and unregulated financial sector entities, with its wording restructured accordingly. [Art. 153, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_153) [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_153)
 
-Paragraph 2 has been reworded to refer to exposures to large regulated financial sector entities and to unregulated financial sector entities and to state that the coefficient of correlation R referred to in paragraph 1, point (iii), or paragraph 4, is multiplied by 1,25, replacing the prior wording that separately addressed large financial sector entities and unregulated financial sector entities and referred to coefficients in paragraph 1(iii) and paragraph 4. [Art. 153, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_153) [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_153)
+The formula presentation in point (iii) of paragraph 1 was reformatted, adding an explicit definition of M as the maturity determined in accordance with Article 162, while the definitions of N, G, R and b were restated in a different notation without changing the underlying correlation and maturity adjustment expressions. [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_153)
 
 *before* (`02013R0575-20240709`)
 
@@ -2749,17 +2798,17 @@ Paragraph 2 has been reworded to refer to exposures to large regulated financial
 > N
 > = the cumulative distribution function for a standard normal random variable, i.e. N(x) equals the probability that a normal random variable with mean of 0 and variance of 1, is less than or equal to x;
 > G
-> = the inverse cumulative distribution function for a standard normal random variable, i.e. if x = G(z), x is the value such […truncated by emendrix: 5516 characters omitted…]
+> = the inverse cumulative distribution function for a standard normal random variable, i.e. if x = G(z), x is the value such […truncated by emendrix: 4906 characters omitted…]
 
 **MODIFIED · Art. 154 — Risk-weighted exposure amounts for retail exposures** · applies from: unchanged
 
-*within* `AR 154 PA 1 ALN 1 PTI (ii)`, `AR 154 PA 3 ALN 1`, `AR 154 PA 3 ALN 2`, `AR 154 PA 4 ALN 1`, `AR 154 PA 4 ALN 2`, `AR 154 PA 4 ALN 2 PTA (a)`, `AR 154 PA 4 ALN 2 PTA (b)`, `AR 154 PA 4 ALN 2 PTA (c)`, `AR 154 PA 4 ALN 2 PTA (d)`, `AR 154 PA 4 ALN 2 PTA (e)`, `AR 154 PA 4 ALN 3`, `AR 154 PA 4 ALN 4` · *amended by* `32024R1623`
+*within* `AR 154 PA 1 ALN 1 PTI (ii)`, `AR 154 PA 3 ALN 1`, `AR 154 PA 3 ALN 2`, `AR 154 PA 4 ALN 1`, `AR 154 PA 4 ALN 2`, `AR 154 PA 4 ALN 2 PTA (a)`, `AR 154 PA 4 ALN 2 PTA (b)`, `AR 154 PA 4 ALN 2 PTA (c)`, `AR 154 PA 4 ALN 2 PTA (d)`, `AR 154 PA 4 ALN 2 PTA (e)`, `AR 154 PA 4 ALN 3`, `AR 154 PA 4 ALN 4`, `AR 154 PA 2` · *amended by* `32024R1623`
 
-Paragraph 1(ii) is reworded to describe the risk weight formula for exposures with PD less than 1 in more general terms, and the definitions of N, G and R are restated in a different explanatory style rather than as the earlier detailed formula text. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_154)
+Paragraph 1(ii) was rewritten so that it applies whenever PD is less than 1 rather than only for 0 < PD < 1, and the detailed exposition of the correlation formula itself was removed from the article text, leaving only the definitions of N, G and R. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_154)
 
-Paragraph 3 changes the description of the collateral condition from retail exposures secured by immovable property collateral to retail exposures that are not in default and are secured or partially secured by residential property, and adds a new sentence on how the risk weight applies to both the secured and unsecured parts of a partially secured exposure. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_154)
+Paragraph 2, which previously allowed SME retail exposures meeting Articles 202 and 217 to use the calculation in Article 153(3), is no longer present, and former paragraph 3 on immovable property collateral has been replaced by a new paragraph 3 that applies a 0,15 correlation figure only to retail exposures not in default that are secured or partially secured by residential property, adding a rule on applying the resulting risk weight to both secured and unsecured parts of a partially secured exposure. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_154)
 
-Paragraph 4 replaces the earlier list of conditions (a) to (e) for qualifying revolving retail exposures with a shorter condition referring to QRREs that are not in default, and the sentence on competent authorities' review of loss-rate volatility now refers to QRREs by exposure class and adds EBA as a recipient of the shared information. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_154)
+Paragraph 4 now limits the 0,04 correlation figure to QRREs that are not in default and removes the former detailed list of qualifying conditions (a) to (e) along with the wage-account derogation, replacing the supervisory review duty with one referring to QRREs within the same exposure type and across the aggregate QRRE exposure class, and adding EBA as a recipient of the shared information alongside Member States. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_154)
 
 *before* (`02013R0575-20240709`)
 
@@ -2802,29 +2851,42 @@ Paragraph 4 replaces the earlier list of conditions (a) to (e) for qualifying re
 > = the inverse cumulative distribution function for a standard normal random variable, i.e. if x = G(z), x is the value such that N(x) = z;
 > R
 > = the coefficient of correlation, which is defined as:
-> 2. The risk-weighted exposure amount for each exposure to an SME as referred to in Article 147(5) which meets the requirements set out in Articles 202 and 217 may be calculated in accordance with Article 153(3).
 > 3. For retail exposures that are not in default and are secured or partially secured by residential property, a coefficient of correlation R of 0,15 shall replace the figure produced by the coefficient of correlation formula in paragraph 1.
-> The risk weight calculated for an exposure partially secured by residential property pursuant to paragraph 1, po […truncated by emendrix: 2502 characters omitted…]
+> The risk weight calculated for an exposure partially secured by residential property pursuant to paragraph 1, point (ii), taking into account a coefficient of correlation R as set out in the first subparagraph of this paragraph, shall be applied both to the secured and the unsecured part of that exposure.
+> 4. For QRREs that […truncated by emendrix: 2290 characters omitted…]
 
-**DELETED · Art. 155** · applies from: unknown
+**DELETED · Art. 155 — Risk-weighted exposure amounts for equity exposures** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Article 155, which set out the methods for determining risk-weighted exposure amounts for equity exposures, including the simple risk weight approach, the PD/LGD approach, and the internal models approach, has been removed entirely from the text. [Art. 155, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_155)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 155
+> Risk-weighted exposure amounts for equity exposures
+> 1. Institutions shall determine their risk-weighted exposure amounts for equity exposures, excluding those deducted in accordance with Part Two or subject to a 250 % risk weight in accordance with Article 48, in accordance with the approaches set out in paragraphs 2, 3 and 4 of this Article. An institution may apply different approaches to different equity portfolios where the institution itself uses different approaches for internal risk management purposes. Where an institution uses different approaches, the choice of the PD/LGD approach or the internal models approach shall be made consistently, including over time and with the approach used for the internal risk management of the relevant equity exposure, and shall not be determined by regulatory arbitrage considerations.
+> Institutions may treat equity exposures to ancillary services undertakings in accordance with the treatment of other non credit- obligation assets.
+> 2. Under the simple risk weight approach, the risk-weighted exposure amount shall be calculated in accordance with the formula:
+> Risk – weighted exposure amount = RW * exposure value,
+> where:
+> Risk weight (RW)
+> 190 % for private equity exposures in sufficiently diversified portfolios.
+> Risk weight (RW)
+> 290 % for exchange traded equity exposures.
+> Risk weight (RW)
+> 370 % for all other equity exposures.
+> Short cash positions and derivative instruments held in the non-trading book are permitted to offset lo […truncated by emendrix: 2378 characters omitted…]
 
 **MODIFIED · Art. 158 — Treatment by exposure type** · applies from: unchanged
 
-*within* `AR 158 PA 5 ALN 1`, `AR 158 PA 5 ALN 2`, `AR 158 PA 5 ALN 3` · *amended by* `32024R1623`
+*within* `AR 158 PA 5 ALN 1`, `AR 158 PA 5 ALN 2`, `AR 158 PA 5 ALN 3`, `AR 158 PA 7`, `AR 158 PA 8`, `AR 158 PA 9` · *amended by* `32024R1623`
 
-Paragraph 5 now extends the listed exposure classes to include regional governments, local authorities and public sector entities alongside corporates, institutions, central governments and central banks and retail exposures. [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_158)
+Paragraph 5 now extends the listed exposure classes to also include regional governments, local authorities and public sector entities, alongside corporates, institutions, central governments and central banks and retail exposures. [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_158)
 
-The sentence stating that EL shall be 0 % for exposures subject to the treatment set out in Article 153(3) has been removed from paragraph 5. [Art. 158, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_158) [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_158)
+Paragraph 5 no longer contains the sentence stating that for exposures subject to the treatment set out in Article 153(3) the expected loss shall be 0%, which was present in the earlier text. [Art. 158, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_158) [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_158)
 
-The formula lines for expected loss and expected loss amount in paragraph 5 are now written with lower-case labelling and the cross-reference to Article 181(1)(h) is rendered as Article 181(1), point (h). [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_158)
+Paragraphs 7, 8 and 9, which previously set out formulae and EL values for equity exposures under the simple risk weight approach, the PD/LGD approach, and the internal models approach, are no longer present in the text. [Art. 158, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_158) [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_158)
 
 *before* (`02013R0575-20240709`)
 
@@ -2854,7 +2916,7 @@ The formula lines for expected loss and expected loss amount in paragraph 5 are 
 > expected loss (EL) = PD * LGD
 > expected loss amount = EL [multiplied by] exposure value.
 > For defaulted exposures (PD = 100 %) where institutions use own estimates of LGD, EL shall be ELBE, the institution’s best estimate of expected loss for the defaulted exposure in accordance with Article 181(1), point (h).
-> 6. The EL values for specialised lending exposures where institutions use the methods set out in Article 153(5) for assigning risk weights shall be assigned in accordance w […truncated by emendrix: 1519 characters omitted…]
+> 6. The EL values for specialised lending exposures where institutions use the methods set out in Article 153(5) for assigning risk weights shall be assigned in accordance w […truncated by emendrix: 540 characters omitted…]
 
 **MODIFIED · Art. 159 — Treatment of expected loss amounts, IRB shortfall and IRB excess** · applies from: unchanged
 
@@ -2899,13 +2961,13 @@ The same new text specifies that the remaining portion of the exposure not cover
 
 **MODIFIED · Art. 160 — Probability of default (PD)** · applies from: unchanged
 
-*within* `AR 160 PA 1 ALN 1`, `AR 160 PA 1a`, `AR 160 PA 4 ALN 1`, `AR 160 PA 4 ALN 1 PTA (a)`, `AR 160 PA 4 ALN 1 PTA (b)`, `AR 160 PA 6 ALN 1`, `AR 160 PA 7 ALN 1`, `AR 160 PA 7 ALN 2` · *amended by* `32024R1623`
+*within* `AR 160 PA 1 ALN 1`, `AR 160 PA 1a`, `AR 160 PA 4 ALN 1`, `AR 160 PA 4 ALN 1 PTA (a)`, `AR 160 PA 4 ALN 1 PTA (b)`, `AR 160 PA 6 ALN 1`, `AR 160 PA 7 ALN 1`, `AR 160 PA 7 ALN 2`, `AR 160 PA 5` · *amended by* `32024R1623`
 
-Paragraph 1 no longer sets a flat 0,03% PD floor for corporate and institution exposures generally, but instead sets a 0,05% PD input floor applicable specifically to exposures assigned to the exposure classes referenced in Article 147(2), point (b) or point (c)(i), (ii) or (iii), for use in the risk-weighted exposure amount and expected loss calculations under the specified articles. [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_160)
+Paragraph 1 is rewritten from a flat 0,03% PD floor for corporate and institution exposures into a PD input floor of 0,05% specifically for exposures in the classes referred to in Article 147(2), point (b) or point (c)(i), (ii) or (iii), applicable when calculating risk-weighted exposure amounts and expected loss amounts including for the purposes of Articles 153, 157 and 158(1), (5) and (10). [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_160) [Art. 160, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_160)
 
-A new paragraph 1a introduces a separate 0,03% PD input floor for exposures assigned to the exposure classes referenced in Article 147(2), point (aa)(i) or (ii), for the same calculation purposes. [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_160)
+A new paragraph 1a introduces a separate 0,03% PD input floor for exposures assigned to the classes in Article 147(2), point (aa)(i) or (ii), used when calculating risk-weighted exposure amounts and expected loss amounts for those exposures. [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_160)
 
-Paragraph 4 has been rewritten so that recognition of unfunded credit protection in the PD now applies only where an institution uses own LGD estimates under Article 143 for both the protected exposure and comparable direct exposures to the protection provider, and is recognised in accordance with Article 183, removing the prior wording on dilution risk conditions and the eligibility of the seller of purchased receivables and corporate entities as protection providers, with paragraphs 6 and 7 also dropping the references to those seller and corporate-entity eligibility provisions from paragraph 4. [Art. 160, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_160) [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_160)
+Former paragraph 4, which set out conditions under which the seller of purchased receivables could be treated as an eligible protection provider for dilution risk, and former paragraph 5 on recognising unfunded credit protection by adjusting PDs, have been replaced by a narrower paragraph 4 limited to institutions using own LGD estimates for both the protected exposure and comparable direct exposures to the protection provider, cross-referring to Article 183, and the dilution-risk wording in paragraphs 6 and 7 has been correspondingly shortened, removing the prior references to paragraph 4's eligibility conditions and to Article 201(1)(g). [Art. 160, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_160) [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_160)
 
 *before* (`02013R0575-20240709`)
 
@@ -2929,17 +2991,17 @@ Paragraph 4 has been rewritten so that recognition of unfunded credit protection
 > 2. For purchased corporate receivables in respect of which an institution is not able to estimate PDs or an institution's PD estimates do not meet the requirements set out in Section 6, the PDs for these exposures shall be determined in accordance with the following methods:
 > (a) for senior claims on purchased corporate receivables PD shall be the institutions estimate of EL divided by LGD for these receivables;
 > (b) for subordinated claims on purchased corporate receivables PD shall be the institution's estimate of EL;
-> (c) an […truncated by emendrix: 1768 characters omitted…]
+> (c) an […truncated by emendrix: 1643 characters omitted…]
 
 **MODIFIED · Art. 161 — Loss Given Default (LGD)** · applies from: unchanged
 
-*within* `AR 161 PA 1 ALN 1 PTA (a)`, `AR 161 PA 1 ALN 1 PTA (aa)`, `AR 161 PA 1 ALN 1 PTA (e)`, `AR 161 PA 1 ALN 1 PTA (g)`, `AR 161 PA 3 ALN 1`, `AR 161 PA 4 ALN 1`, `AR 161 PA 5`, `AR 161 PA 6`, `AR 161 PA 7` · *amended by* `32024R1623`
+*within* `AR 161 PA 1 ALN 1 PTA (a)`, `AR 161 PA 1 ALN 1 PTA (aa)`, `AR 161 PA 1 ALN 1 PTA (e)`, `AR 161 PA 1 ALN 1 PTA (g)`, `AR 161 PA 1 ALN 1 PTA (c)`, `AR 161 PA 3 ALN 1`, `AR 161 PA 4 ALN 1`, `AR 161 PA 5`, `AR 161 PA 6`, `AR 161 PA 7` · *amended by* `32024R1623`
 
-The LGD value for senior exposures without eligible collateral was split into separate categories, with 45% retained for exposures to central governments, central banks, financial sector entities, regional governments, local authorities and public sector entities, and a new 40% value introduced for senior exposures to corporates that are not financial sector entities. [Art. 161, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_161)
+The fixed LGD values were revised: point (a) now sets 45% only for senior exposures without eligible funded credit protection to central governments, central banks, financial sector entities and regional governments, local authorities and public sector entities, a new point (aa) sets 40% for such exposures to non-financial corporates, point (e) for senior purchased corporate receivables without reliable PD estimates changed from 45% to 40%, and point (g) for dilution risk of purchased corporate receivables changed from 75% to 100%, while former point (c) on recognising credit protection was removed from this list. [Art. 161, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_161) [Art. 161, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_161)
 
-The LGD for senior purchased corporate receivables where PDs cannot be estimated or PD estimates do not meet the Section 6 requirements was lowered from 45% to 40%, while the LGD for dilution risk of purchased corporate receivables was raised from 75% to 100%. [Art. 161, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_161) [Art. 161, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_161)
+Paragraph 3 was rewritten from a general rule on recognising unfunded credit protection by adjusting PD or LGD with a cap tied to the guarantor's risk weight, to a narrower rule allowing recognition of unfunded credit protection in the LGD, under Article 183, only where an institution uses own LGD estimates for both the covered exposure and comparable direct exposures to the protection provider. [Art. 161, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_161) [Art. 161, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_161)
 
-Paragraph 3 was rewritten to address recognition of unfunded credit protection in the LGD for institutions using own LGD estimates under Article 143, referencing Article 183, replacing the prior wording on adjusting PD or LGD for guaranteed exposures, and paragraph 4 was replaced with new text on LGD input floors for certain exposure classes, accompanied by new paragraphs 5, 6 and 7 covering further input-floor and unsecured-exposure provisions not present before. [Art. 161, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_161) [Art. 161, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_161)
+Paragraph 4, which previously addressed comparable direct exposures to a protection provider under Article 153(3), was replaced with new provisions introducing LGD input floors for certain exposure classes under Article 147(2), with accompanying new paragraphs 5, 6 and 7 adding further floor values, calculation rules, and treatment of funded credit protection with limited recovery data, none of which existed in the prior text. [Art. 161, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_161) [Art. 161, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_161)
 
 *before* (`02013R0575-20240709`)
 
@@ -2964,12 +3026,12 @@ Paragraph 3 was rewritten to address recognition of unfunded credit protection i
 > (a) senior exposures without eligible funded credit protection to central governments and central banks, to financial sector entities and to regional governments, local authorities and public sector entities: 45 %;
 > (aa) senior exposures without eligible funded credit protection to corporates which are not financial sector entities: 40 %;
 > (b) subordinated exposures without eligible collateral: 75 %;
-> (c) institutions may recognise funded and unfunded credit protection in the LGD in accordance with Chapter 4;
 > (d) covered bonds eligible for the treatment set out in Article 129(4) or (5) may be assigned an LGD value of 11,25 %;
 > (e) for senior purchased corporate receivables exposures where an institution is not able to estimate PDs or where the institution’s PD estimates do not meet the requirements set out in Section 6: 40 %;
 > (f) for subordinated purchased corporate receivables exposures where an institution is not able to estimate PDs or the institution's PD estimates do not meet the requirements set out in Section 6: 100 %;
 > (g) for dilution risk of purchased corporate receivables: 100 %.
-> 2. For dilution and default risk if an institution has received permission from the competent authority to use own LGD estimates for corporate exposures pursuant to Article 143 and it can decompose its EL estimates for purchased corporate receivables into PDs and LGDs in a manner the competent authority con […truncated by emendrix: 4061 characters omitted…]
+> 2. For dilution and default risk if an institution has received permission from the competent authority to use own LGD estimates for corporate exposures pursuant to Article 143 and it can decompose its EL estimates for purchased corporate receivables into PDs and LGDs in a manner the competent authority considers to be reliable, the LGD estimate for purchased corporate receivables may be used.
+> 3. For an exposure co […truncated by emendrix: 3951 characters omitted…]
 
 **MODIFIED · Art. 162 — Maturity** · applies from: unchanged
 
@@ -3035,13 +3097,13 @@ Paragraph 4 changed from a general statement that unfunded credit protection may
 
 **MODIFIED · Art. 164 — Loss Given Default (LGD)** · applies from: unchanged
 
-*within* `AR 164 PA 1 ALN 1`, `AR 164 PA 2 ALN 1`, `AR 164 PA 4 ALN 1`, `AR 164 PA 4 ALN 2`, `AR 164 PA 4a`, `AR 164 PA 6 ALN 1`, `AR 164 PA 6 ALN 2`, `AR 164 PA 6 ALN 3`, `AR 164 PA 7 ALN 1` · *amended by* `32024R1623`
+*within* `AR 164 PA 1 ALN 1`, `AR 164 PA 2 ALN 1`, `AR 164 PA 4 ALN 1`, `AR 164 PA 4 ALN 2`, `AR 164 PA 4a`, `AR 164 PA 6 ALN 1`, `AR 164 PA 6 ALN 2`, `AR 164 PA 6 ALN 3`, `AR 164 PA 7 ALN 1`, `AR 164 PA 3` · *amended by* `32024R1623`
 
-The dilution risk LGD value for purchased receivables has been changed from 75% to 100%, and paragraph 1 now refers to own estimates of LGD and expected loss rather than EL estimates decomposed into PDs and LGDs. [Art. 164, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_164) [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_164)
+The dilution risk LGD value used for purchased receivables was raised from 75% to 100%, and paragraph 1 now refers to institutions' own estimates of LGD rather than LGDs, with decomposition of expected loss estimates replacing decomposition of EL estimates. [Art. 164, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_164) [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_164)
 
-Paragraph 2 has been rewritten so that, instead of describing adjustment of PD or LGD estimates for unfunded credit protection subject to Article 183(1) to (3) with a floor tied to a comparable direct exposure to the guarantor, it now states that institutions using own LGD estimates under Article 143 for comparable direct exposures to the protection provider may recognise unfunded credit protection in the LGD in accordance with Article 183. [Art. 164, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_164) [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_164)
+Paragraph 2 was rewritten to tie recognition of unfunded credit protection to own LGD estimates for comparable direct exposures to the protection provider under Article 183, replacing the prior text on adjusting PD or LGD estimates and the restriction against assigning a lower adjusted risk weight than a comparable direct exposure, and the former paragraph 3 on comparable direct exposure LGD for guarantor/obligor default scenarios is no longer present in this form. [Art. 164, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_164) [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_164)
 
-Paragraph 4 no longer sets a single exposure-weighted average LGD floor of 10% for residential property and 15% for commercial immovable property retail exposures, replacing it with a table of LGD input floor values differentiated by exposure type and collateral, and a new paragraph 4a has been added setting out rules for applying those floors to exposures secured by funded credit protection, with corresponding wording changes in paragraphs 6 and 7 referring to LGD input floor values instead of minimum LGD values. [Art. 164, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_164) [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_164)
+Paragraph 4 no longer sets flat minimum exposure-weighted average LGD percentages for retail exposures secured by residential or commercial immovable property, replacing them with a table of LGD input floor values differentiated by collateral type, and a new paragraph 4a sets out rules for applying those floors, including the fixed 5% floor for residential property exposures; paragraphs 6 and 7 were correspondingly reworded to refer to LGD input floor values instead of minimum LGD values. [Art. 164, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_164) [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_164)
 
 *before* (`02013R0575-20240709`)
 
@@ -3057,18 +3119,42 @@ Paragraph 4 no longer sets a single exposure-weighted average LGD floor of 10% f
 > Loss Given Default (LGD)
 > 1. Institutions shall provide own estimates of LGD subject to the requirements specified in Section 6 of this Chapter and to permission of the competent authorities granted in accordance with Article 143. For dilution risk of purchased receivables, an LGD value of 100 % shall be used. Where an institution can decompose its expected loss estimates for dilution risk of purchased receivables into PDs and LGDs in a reliable manner, the institution may use its own estimates of LGD.
 > 2. Institutions using own estimates of LGD pursuant to Article 143 for comparable direct exposures to the protection provider may recognise the unfunded credit protection in the LGD in accordance with Article 183.
-> 3. For the purposes of Article 154(2), the LGD of a comparable direct exposure to the protection provider referred to in Article 153(3) shall either be the LGD associated with an unhedged facility to the guarantor or the unhedged facility of the obligor, depending upon whether, in the event both the guarantor and obligor default during the life of the hedged transaction, available evidence and the structure of the guarantee indicate that the amount recovered would depend on the financial condition of the guarantor or obligor, respectively.
-> 4. For the sole purpose of calculating risk-weighted exposure amounts and expected loss amounts for retail exposures, and in particular pursuant to Article 154(1), point (ii), Article 157, and Article 158(1), (5) and (10) […truncated by emendrix: 6942 characters omitted…]
+> 4. For the sole purpose of calculating risk-weighted exposure amounts and expected loss amounts for retail exposures, and in particular pursuant to Article 154(1), point (ii), Article 157, and Article 158(1), (5) and (10), the LGD values for each exposure used as an input of the risk-weighted exposure amounts and expected loss formulae shall not be less than the LGD input floor values set out in Table 1, calculated in accordance with paragraph 4a of this Article:
+> Table 1
+> LGD input floors (LGDfloor) for retail exposures
+> Exposure without FCP (LGDU-floor) Exposure secured by FCP (LGDS-floor)
+> Retail exposure secured by residential property N/A Retail exposure secured by residential property 5 %
+> QRRE 50 % QRRE N/A
+> Other retail exposure 30 % Other retail exposure […truncated by emendrix: 6396 characters omitted…]
+
+**DELETED · Art. 165 — Equity exposures subject to the PD/LGD method** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 165, which set out how PDs are determined for equity exposures under the PD/LGD method, including the minimum PD floors, the LGD values for private equity exposures, and the five-year maturity assumption, no longer appears in the later version of the text. [Art. 165, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_165)
+
+*before* (`02013R0575-20240709`)
+
+> Article 165
+> Equity exposures subject to the PD/LGD method
+> 1. PDs shall be determined in accordance with the methods for corporate exposures.
+> The following minimum PDs shall apply:
+> (a) 0,09 % for exchange traded equity exposures where the investment is part of a long-term customer relationship;
+> (b) 0,09 % for non-exchange traded equity exposures where the returns on the investment are based on regular and periodic cash flows not derived from capital gains;
+> (c) 0,40 % for exchange traded equity exposures including other short positions as set out in Article 155(2);
+> (d) 1,25 % for all other equity exposures including other short positions as set out in Article 155(2).
+> 2. Private equity exposures in sufficiently diversified portfolios may be assigned an LGD of 65 %. All other such exposures shall be assigned an LGD of 90 %.
+> 3. M assigned to all exposures shall be five years.
 
 **MODIFIED · Art. 166 — Exposures to corporates, institutions, central governments and central banks, regional governments, local authorities and public sector entities and retail exposures** · applies from: unchanged
 
-*within* `AR 166`, `AR 166 PA 8 ALN 1`, `AR 166 PA 8 ALN 1 PTA (a)`, `AR 166 PA 8 ALN 1 PTA (b)`, `AR 166 PA 8 ALN 1 PTA (c)`, `AR 166 PA 8 ALN 1 PTA (d)`, `AR 166 PA 8 ALN 2`, `AR 166 PA 8 ALN 3`, `AR 166 PA 8 ALN 4`, `AR 166 PA 8a`, `AR 166 PA 8b`, `AR 166 PA 8c` · *amended by* `32024R1623`
+*within* `AR 166`, `AR 166 PA 8 ALN 1`, `AR 166 PA 8 ALN 1 PTA (a)`, `AR 166 PA 8 ALN 1 PTA (b)`, `AR 166 PA 8 ALN 1 PTA (c)`, `AR 166 PA 8 ALN 1 PTA (d)`, `AR 166 PA 8 ALN 2`, `AR 166 PA 8 ALN 3`, `AR 166 PA 8 ALN 4`, `AR 166 PA 8a`, `AR 166 PA 8b`, `AR 166 PA 8c`, `AR 166 PA 10` · *amended by* `32024R1623`
 
-The article's heading now also names regional governments, local authorities and public sector entities alongside corporates, institutions, central governments, central banks and retail exposures. [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_166)
+The heading now also lists regional governments, local authorities and public sector entities among the exposure classes covered by this Article, alongside corporates, institutions, central governments and central banks and retail exposures. [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_166)
 
-Paragraph 8, which previously listed specific conversion factors of 0%, 20% and 75% for particular categories of off-balance-sheet items, has been replaced with a rule directing calculation of exposure value via IRB-CCF or SA-CCF as set out in new paragraphs 8a and 8b and Article 151(8), including a distinct rule for revolving facilities with securitised drawn balances and separate treatment for institutions with and without IRB-CCF permission. [Art. 166, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_166) [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_166)
+Paragraph 8 was rewritten: instead of setting fixed conversion factors of 0%, 20% and 75% for specific categories of credit lines and purchase commitments, it now directs that the exposure value of off-balance-sheet items other than Annex II contracts be calculated using either IRB-CCF or SA-CCF under new paragraphs 8a and 8b and Article 151(8), with separate rules for drawn balances of securitised revolving facilities and for institutions with or without permission to use IRB-CCF. [Art. 166, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_166) [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_166)
 
-New paragraphs 8a, 8b and 8c have been added, setting out how the SA-CCF and IRB-CCF are to be applied, defining revolving commitments, and introducing a CCF input floor formula combining the drawn amount and 50% of the undrawn amount calculated under the applicable SA-CCF. [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_166)
+New paragraphs 8a, 8b and 8c were added setting out the SA-CCF rules, the conditions and scope for using IRB-CCF including the definition of a revolving commitment, and a CCF input floor formula, while former paragraph 10 on percentage-based exposure values for other off-balance-sheet items according to risk category has been removed and the former paragraph 9 on extended commitments is retained as paragraph 9. [Art. 166, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_166) [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_166)
 
 *before* (`02013R0575-20240709`)
 
@@ -3090,17 +3176,20 @@ New paragraphs 8a, 8b and 8c have been added, setting out how the SA-CCF and IRB
 > For purchased assets, the difference between the amount owed and the accounting value remaining after specific credit risk adjustments have been applied that has been recorded on the balance-sheet of the institutions when purchasing the asset is denoted discount if the amount owed is larger, and premium if it is smaller.
 > 2. Where institutions use master netting agreements in relation to repurchase transactions or securities or commodities lending or borrowing transactions, the exposure value shall be calculated in accordance with Chapter 4 or 6.
 > 3. In order to calculate the exposure value for on-balance sheet netting of loans and deposits, institutions shall apply the methods set out in Chapter 4.
-> 4. The exposure value for leases shall be the discounted minimum lease payments. Minimum lease payments shall comprise the payments over the lease term that the lessee is or can be required to make and any bargain option (i.e. option the exercise of which is reasonably certain). If a party other than the lessee may be required to make a payment relat […truncated by emendrix: 5588 characters omitted…]
+> 4. The exposure value for leases shall be the discounted minimum lease payments. Minimum lease payments shall comprise the payments over the lease term that the lessee is or can be required to make and any bargain option (i.e. option the exercise of which is reasonably certain). If a party other than the lessee may be required to make a payment relat […truncated by emendrix: 5160 characters omitted…]
 
-**DELETED · Art. 167** · applies from: unknown
+**DELETED · Art. 167 — Equity exposures** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Article 167, which set out how to determine the exposure value of equity exposures and off-balance sheet equity exposures, has been removed entirely and no longer appears in the text. [Art. 167, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_167)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 167
+> Equity exposures
+> 1. The exposure value of equity exposures shall be the accounting value remaining after specific credit risk adjustment have been applied.
+> 2. The exposure value of off-balance sheet equity exposures shall be its nominal value after reducing its nominal value by specific credit risk adjustments for this exposure.
 
 **MODIFIED · Art. 169 — General principles** · applies from: unchanged
 
@@ -3330,13 +3419,11 @@ Paragraph 3 is rephrased to cover exposures for which own estimates of LGD or IR
 
 **MODIFIED · Art. 177 — Stress tests used in assessment of capital adequacy** · applies from: unchanged
 
-*within* `AR 177 PA 2a` · *amended by* `32024R1623`
+*within* `AR 177 PA 2a`, `AR 177 PA 3` · *amended by* `32024R1623`
 
-A new paragraph 2a has been added, requiring the scenarios used under paragraph 2 to also include ESG risk drivers, specifically physical risk and transition risk drivers stemming from climate change. [Art. 177, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_177)
+A new paragraph 2a has been added requiring that the scenarios used under paragraph 2 also include ESG risk drivers, specifically physical and transition risk drivers linked to climate change, and requiring EBA to issue guidelines under Article 16 of Regulation (EU) No 1093/2010 on applying paragraphs 2 and 2a. [Art. 177, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_177)
 
-The new paragraph also states that EBA shall issue guidelines, in accordance with Article 16 of Regulation (EU) No 1093/2010, on the application of paragraphs 2 and 2a. [Art. 177, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_177)
-
-Paragraphs 1 and 3 remain unchanged between the two versions. [Art. 177, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_177) [Art. 177, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_177)
+The former paragraph 3, which addressed stress testing for institutions using the treatment in Article 153(3) regarding deterioration in protection providers' credit quality, no longer appears in the text as shown. [Art. 177, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_177) [Art. 177, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_177)
 
 *before* (`02013R0575-20240709`)
 
@@ -3354,7 +3441,6 @@ Paragraphs 1 and 3 remain unchanged between the two versions. [Art. 177, v1](htt
 > 2. An institution shall regularly perform a credit risk stress test to assess the effect of certain specific conditions on its total capital requirements for credit risk. The test shall be one chosen by the institution, subject to supervisory review. The test to be employed shall be meaningful and consider the effects of severe, but plausible, recession scenarios. An institution shall assess migration in its ratings under the stress test scenarios. Stressed portfolios shall contain the vast majority of an institution's total exposure.
 > 2a. The scenarios used under paragraph 2 shall also include ESG risk drivers, in particular physical risk and transition risk drivers stemming from climate change.
 > EBA shall issue guidelines, in accordance with Article 16 of Regulation (EU) No 1093/2010, on the application of paragraph 2 and 2a.
-> 3. Institutions using the treatment set out in Article 153(3) shall consider as part of their stress testing framework the impact of a deterioration in the credit quality of protection providers, in particular the impact of protection […truncated by emendrix: 51 characters omitted…]
 
 **MODIFIED · Art. 178 — Default of an obligor or credit facility** · applies from: unchanged
 
@@ -3513,15 +3599,15 @@ Paragraph 2 now also lists regional governments, local authorities and public se
 > (d) in arriving at estimates of conversion factors institutions shall consider their specific policies and strategies adopted in respect of account monitoring and payment processing. Institutions shall also consider their ability and willingness to prevent further drawings in circumstances short of payment default, such as covenant violations or other technical default events;
 > (e) institutions shall have adequ […truncated by emendrix: 5938 characters omitted…]
 
-**MODIFIED · Art. 183 — Requirements for assessing the effect of unfunded credit protection for exposures to central governments and central banks, exposures to regional governments, local authorities and public sector entities, and exposures to corporates, where own estimates of LGD are used and for retail exposures** · applies from: unchanged
+**MODIFIED · Art. 183 — Requirements for assessing the effect of unfunded credit protection for exposures to central governments and central banks, exposures to regional governments, local authorities and public sector entities, and exposures to corporates, where own estimates of LGD are used and for retail exposures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 183`, `AR 183 PA 1 ALN 1 PTA (c)`, `AR 183 PA 1 ALN 1 PTA (d)`, `AR 183 PA 1 ALN 2`, `AR 183 PA 1 ALN 3`, `AR 183 PA 1a`, `AR 183 PA 3 ALN 3`, `AR 183 PA 4 ALN 1` · *amended by* `32024R1623`
+*within* `AR 183`, `AR 183 PA 1 ALN 1 PTA (c)`, `AR 183 PA 1 ALN 1 PTA (d)`, `AR 183 PA 1 ALN 2`, `AR 183 PA 1 ALN 3`, `AR 183 PA 1a`, `AR 183 PA 3 ALN 3`, `AR 183 PA 4 ALN 1`, `AR 183 PA 6` · *dates* -2014-12-31 · *amended by* `32024R1623`
 
-The heading is broadened from covering guarantees and credit derivatives for corporates, institutions and central governments/central banks to covering unfunded credit protection for central governments and central banks, regional governments, local authorities and public sector entities, and corporates. [Art. 183, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_183) [Art. 183, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_183)
+The heading and body now refer to unfunded credit protection rather than guarantees and credit derivatives generally, and the list of covered exposure types is changed to central governments and central banks, regional governments, local authorities and public sector entities, and corporates, dropping the earlier reference to institutions. [Art. 183, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_183) [Art. 183, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_183)
 
-Point (c) now adds a requirement that the guarantee be non-changeable as well as non-cancellable and drops the sentence on conditional guarantees, while a new point (d) requires the guarantee to be unconditional, with accompanying text defining an unconditional guarantee and describing when clauses on due diligence, fraud, or workout-first payment do not disqualify it. [Art. 183, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_183)
+Paragraph 1(c) is revised to require the guarantee to be non-changeable as well as non-cancellable, the prior conditional-guarantee sentence and competent-authority permission language is removed, and a new point (d) requiring the guarantee to be unconditional is added along with explanatory text on what counts as unconditional and on workout-dependent payment arrangements. [Art. 183, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_183) [Art. 183, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_183)
 
-A new paragraph 1a sets out two alternative approaches institutions may use to recognise unfunded credit protection, paragraph 3 adds text on first-to-default and nth-to-default credit derivatives, and paragraph 4 is replaced with a provision on a protection-provider-RW-floor tied to Article 236a, all of which were absent from the earlier text. [Art. 183, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_183) [Art. 183, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_183)
+A new paragraph 1a introduces a choice between the PD/LGD modelling adjustment approach and the substitution of risk parameters approach under A-IRB, paragraph 3 adds rules on first-to-default and nth-to-default credit derivatives, paragraph 4 is replaced with a protection-provider-RW-floor rule tied to the PD/LGD modelling adjustment approach, and the former paragraph 4 on Standardised Approach exemptions and paragraph 6 on EBA regulatory technical standards are removed, with the retail guarantee provision renumbered as paragraph 5. [Art. 183, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_183) [Art. 183, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_183)
 
 *before* (`02013R0575-20240709`)
 
@@ -3542,7 +3628,53 @@ A new paragraph 1a sets out two alternative approaches institutions may use to r
 > (b) for recognised guarantors the same rules as for obligors as set out in Articles 171, 172 and 173 shall apply;
 > (c) the guarantee shall be evidenced in writing, non-cancellable and non-changeable on the part of the guarantor, in force until the obligation is satisfied in full, to the extent of the amount and tenor of the guarantee, and legally enforceable against the guarantor in a jurisdiction where the guarantor has assets to attach and enforce a judgement;
 > (d) the guarantee shall be unconditional.
-> For the purposes of the first subparagraph, point (d), an unconditional guarantee means a guarantee where the credit protection contract does not contain any clause the fulfilment of which is outside the direct control of the lending institution and that could prevent the guarantor from being obliged to pay out in a timely manner pursuant to the qualifying default of the obligor or to the non-payment by the original obligor. A clause i […truncated by emendrix: 4193 characters omitted…]
+> For the purposes of the first subparagraph, point (d), an unconditional guarantee means a guarantee where the credit protection contract does not contain any clause the fulfilment of which is outside the direct control of the lending institution and that could prevent the guarantor from being obliged to pay out in a timely manner pursuant to the qualifying default of the obligor or to the non-payment by the original obligor. A clause i […truncated by emendrix: 3728 characters omitted…]
+
+**DELETED · Art. 186 — Own funds requirement and risk quantification** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 186, which set out standards for calculating own funds requirements and quantifying risk for equity exposures, including rules on loss estimation, model coverage of market and specific risk, mapping of positions to risk factors, and stress testing, has been removed and no longer appears in the text. [Art. 186, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_186)
+
+*before* (`02013R0575-20240709`)
+
+> Article 186
+> Own funds requirement and risk quantification
+> For the purpose of calculating own funds requirements institutions shall meet the following standards:
+> (a) the estimate of potential loss shall be robust to adverse market movements relevant to the long-term risk profile of the institution's specific holdings. The data used to represent return distributions shall reflect the longest sample period for which data is available and meaningful in representing the risk profile of the institution's specific equity exposures. The data used shall be sufficient to provide conservative, statistically reliable and robust loss estimates that are not based purely on subjective or judgmental considerations. The shock employed shall provide a conservative estimate of potential losses over a relevant long-term market or business cycle. The institution shall combine empirical analysis of available data with adjustments based on a variety of factors in order to attain model outputs that achieve appropriate realism and conservatism. In constructing value at risk (VaR) models estimating potential quarterly losses, institutions may use quarterly data or convert shorter horizon period data to a quarterly equivalent using an analytically appropriate method supported by empirical evidence and through a well-developed and documented thought process and analysis. Such an approach shall be applied conservatively and consistently over time. Where only limited relevant data is available the institu […truncated by emendrix: 1572 characters omitted…]
+
+**DELETED · Art. 187 — Risk management process and controls** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 187, which set out required policies, procedures and controls for the risk management process around internal models used for own funds requirement purposes, including integration into management systems, periodic independent review, investment limit monitoring, functional independence of units, and staffing qualifications, no longer appears in the later version of the text. [Art. 187, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_187)
+
+*before* (`02013R0575-20240709`)
+
+> Article 187
+> Risk management process and controls
+> With regard to the development and use of internal models for own funds requirement purposes, institutions shall establish policies, procedures, and controls to ensure the integrity of the model and modelling process. These policies, procedures, and controls shall include the following:
+> (a) full integration of the internal model into the overall management information systems of the institution and in the management of the non-trading book equity portfolio. Internal models shall be fully integrated into the institution's risk management infrastructure if they are particularly used in measuring and assessing equity portfolio performance including the risk-adjusted performance, allocating economic capital to equity exposures and evaluating overall capital adequacy and the investment management process;
+> (b) established management systems, procedures, and control functions for ensuring the periodic and independent review of all elements of the internal modelling process, including approval of model revisions, vetting of model inputs, and review of model results, such as direct verification of risk computations. These reviews shall assess the accuracy, completeness, and appropriateness of model inputs and results and focus on both finding and limiting potential errors associated with known weaknesses and identifying unknown model weaknesses. Such reviews may be conducted by an internal independent unit, or by an independent external […truncated by emendrix: 485 characters omitted…]
+
+**DELETED · Art. 188 — Validation and documentation** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 188, which set out requirements for institutions to validate and document the accuracy, consistency and performance of their internal equity models and modelling processes, no longer appears in the later version of the text. [Art. 188, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_188)
+
+All of its detailed provisions, including those on comparing actual equity returns with modelled estimates, use of quantitative validation tools, and documentation of model reviews and approval processes, have been removed without any replacement text shown. [Art. 188, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_188)
+
+*before* (`02013R0575-20240709`)
+
+> Article 188
+> Validation and documentation
+> Institutions shall have robust systems in place to validate the accuracy and consistency of their internal models and modelling processes. All material elements of the internal models and the modelling process and validation shall be documented.
+> The validation and documentation of institutions' internal models and modelling processes shall be subject to the following requirements:
+> (a) institutions shall use the internal validation process to assess the performance of its internal models and processes in a consistent and meaningful way;
+> (b) the methods and data used for quantitative validation shall be consistent over time. Changes in estimation and validation methods and changes to data sources and periods covered, shall be documented;
+> (c) institutions shall regularly compare actual equity returns computed using realised and unrealised gains and losses with modelled estimates. Such comparisons shall make use of historical data that cover as long a period as possible. The institution shall document the methods and data used in such comparisons. This analysis and documentation shall be updated at least annually;
+> (d) institutions shall make use of other quantitative validation tools and comparisons with external data sources. The analysis shall be based on data that are appropriate to the portfolio, are updated regularly, and cover a relevant observation period. Institutions' internal assessments of the performance of their models shall b […truncated by emendrix: 712 characters omitted…]
 
 **MODIFIED · Art. 192 — Definitions** · applies from: unchanged
 
@@ -3607,15 +3739,35 @@ The earlier version contained no equivalent paragraph 7 and ended with paragraph
 > (a) subdivide the exposure into parts covered by each type of credit risk mitigation tool;
 > (b) calculate the risk-weighted exposure amount for each part obtained in point (a) separately in […truncated by emendrix: 1043 characters omitted…]
 
-**MODIFIED · Art. 194** · applies from: unknown
+**MODIFIED · Art. 194 — Principles governing the eligibility of credit risk mitigation techniques** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*amended by* `32024R1623`
+*within* `AR 194 PA 10` · *dates* -2014-09-30 · *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Paragraph 10, which had directed EBA to develop draft regulatory technical standards on what constitutes sufficiently liquid assets and stable asset values for paragraph 3, and set a 30 September 2014 submission deadline and a delegation of power to the Commission, has been removed entirely. [Art. 194, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_194) [Art. 194, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_194)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 194
+> Principles governing the eligibility of credit risk mitigation techniques
+> 1. The technique used to provide the credit protection together with the actions and steps taken and procedures and policies implemented by the lending institution shall be such as to result in credit protection arrangements which are legally effective and enforceable in all relevant jurisdictions.
+> The lending institution shall provide, upon request of the competent authority, the most recent version of the independent, written and reasoned legal opinion or opinions that it used to establish whether its credit protection arrangement or arrangements meet the condition laid down in the first subparagraph.
+> 2. The lending institution shall take all appropriate steps to ensure the effectiveness of the credit protection arrangement and to address the risks related to that arrangement.
+> 3. Institutions may recognise funded credit protection in the calculation of the effect of credit risk mitigation only where the assets relied upon for protection meet both of the following conditions:
+> (a) they are included in the list of eligible assets set out in Articles 197 to 200, as applicable;
+> (b) they are sufficiently liquid and their value over time sufficiently stable to provide appropriate certainty as to the credit protection achieved having regard to the approach used to calculate risk-weighted exposure amounts and to the degree of recognition allowed.
+> 4. Institutions may recognise funded credit protecti […truncated by emendrix: 2855 characters omitted…]
+
+*after* (`02013R0575-20250101`)
+
+> Article 194
+> Principles governing the eligibility of credit risk mitigation techniques
+> 1. The technique used to provide the credit protection together with the actions and steps taken and procedures and policies implemented by the lending institution shall be such as to result in credit protection arrangements which are legally effective and enforceable in all relevant jurisdictions.
+> The lending institution shall provide, upon request of the competent authority, the most recent version of the independent, written and reasoned legal opinion or opinions that it used to establish whether its credit protection arrangement or arrangements meet the condition laid down in the first subparagraph.
+> 2. The lending institution shall take all appropriate steps to ensure the effectiveness of the credit protection arrangement and to address the risks related to that arrangement.
+> 3. Institutions may recognise funded credit protection in the calculation of the effect of credit risk mitigation only where the assets relied upon for protection meet both of the following conditions:
+> (a) they are included in the list of eligible assets set out in Articles 197 to 200, as applicable;
+> (b) they are sufficiently liquid and their value over time sufficiently stable to provide appropriate certainty as to the credit protection achieved having regard to the approach used to calculate risk-weighted exposure amounts and to the degree of recognition allowed.
+> 4. Institutions may recognise funded credit protecti […truncated by emendrix: 2357 characters omitted…]
 
 **MODIFIED · Art. 197 — Eligibility of collateral under all approaches and methods** · applies from: unchanged
 
@@ -3775,15 +3927,22 @@ Paragraph 2 is restructured so that internally rated corporate entities under th
 > For the purposes of the first subparagraph, point (fa), of this Article, regulated financial sector entity means a financial sector entity meeting the condition set out in Article 142(1), point (4)(b).
 > 2. In addition to the protection providers listed in paragraph 1, corporate entities that are internally rated by the institution in accordance with Chapter 3, Section 6, shall be […truncated by emendrix: 135 characters omitted…]
 
-**DELETED · Art. 202** · applies from: unknown
+**DELETED · Art. 202 — Eligibility of protection providers under the IRB Approach which qualify for the treatment set out in Article 153(3)** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Article 202, which set out the conditions under which institutions, investment firms, insurance and reinsurance undertakings and export credit agencies could be used as eligible providers of unfunded credit protection qualifying for the treatment in Article 153(3), has been removed entirely and no longer appears in the text. [Art. 202, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_202)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 202
+> Eligibility of protection providers under the IRB Approach which qualify for the treatment set out in Article 153(3)
+> An institution may use institutions, investment firms, insurance and reinsurance undertakings and export credit agencies as eligible providers of unfunded credit protection which qualify for the treatment set out in Article 153(3) where they meet all the following conditions:
+> (a) they have sufficient expertise in providing unfunded credit protection;
+> (b) they are regulated in a manner equivalent to the rules laid down in this Regulation, or had, at the time the credit protection was provided, a credit assessment by a recognised ECAI which had been determined by EBA to be associated with credit quality step 3 or above in accordance with the rules for the risk weighting of exposures to corporates set out in Chapter 2;
+> (c) they had, at the time the credit protection was provided, or for any period of time thereafter, an internal rating with a PD equivalent to or lower than that associated with credit quality step 2 or above in accordance with the rules for the risk weighting of exposures to corporates set out in Chapter 2;
+> (d) they have an internal rating with a PD equivalent to or lower than that associated with credit quality step 3 or above in accordance with the rules for the risk weighting of exposures to corporates set out in Chapter 2.
+> For the purpose of this Article, credit protection provided by export credit agencies shall not benefit from an […truncated by emendrix: 48 characters omitted…]
 
 **MODIFIED · Art. 204 — Eligible types of credit derivatives** · applies from: unchanged
 
@@ -3850,13 +4009,13 @@ The rest of the provision, including the revaluation frequency of at least once 
 
 **MODIFIED · Art. 208 — Requirements for immovable property collateral** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 208 PA 3 ALN 1 PTA (b)`, `AR 208 PA 3a`, `AR 208 PA 5 ALN 1`, `AR 208 PA 5 ALN 2` · *dates* +2025-01-01 · *amended by* `32024R1623`
+*within* `AR 208 PA 3 ALN 1 PTA (b)`, `AR 208 PA 3 ALN 2`, `AR 208 PA 3a`, `AR 208 PA 5 ALN 1`, `AR 208 PA 5 ALN 2` · *dates* +2025-01-01 · *amended by* `32024R1623`
 
-Paragraph 3(1)(b) now adds that ESG-related considerations, including limitations from relevant Union, Member State, and for internationally active institutions third-country regulatory objectives and legal acts, are to be treated as an indication that the property value might have declined materially relative to general market prices. [Art. 208, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_208)
+Point (b) of paragraph 3 now adds that ESG-related considerations, including limitations stemming from relevant Union, Member State, and where applicable third-country regulatory objectives and legal acts, are to be treated as an indication that property value may have declined materially relative to general market prices. [Art. 208, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_208)
 
-A new paragraph 3a permits institutions to monitor immovable property values and identify properties needing revaluation using advanced statistical or other mathematical models, subject to listed conditions on policy criteria, model granularity and validation, data quality, documentation, institutional responsibility, and independent validation consistent with Article 185. [Art. 208, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_208)
+A new paragraph 3a was inserted permitting institutions to monitor immovable property values and identify properties needing revaluation using advanced statistical or other mathematical models, subject to a set of listed conditions on policy criteria, model granularity, validation, documentation, IT capability and independent validation consistent with Article 185. [Art. 208, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_208)
 
-Paragraph 5 is reworded so that the immovable property itself must be adequately insured against damage while institutions monitor the adequacy of that insurance, and a new subparagraph adds a derogation from Article 92(5)(a)(ii), without prejudice to the derogation in Article 92(3) second subparagraph, for exposures secured by immovable property granted before 1 January 2025 for institutions using own LGD estimates under the IRB Approach, exempting them from applying the first subparagraph's provisions. [Art. 208, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_208)
+Paragraph 5 was reworded so that the adequacy of insurance against damage is stated directly rather than only as a monitoring obligation, and a new subparagraph was added allowing institutions using own LGD estimates under the IRB Approach to be excused from applying that first subparagraph for exposures secured by immovable property granted before 1 January 2025, by way of derogation from Article 92(5), point (a)(ii), and without prejudice to the derogation in Article 92(3), second subparagraph. [Art. 208, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_208)
 
 *before* (`02013R0575-20240709`)
 
@@ -3882,7 +4041,7 @@ Paragraph 5 is reworded so that the immovable property itself must be adequately
 > (c) the protection agreement and the legal process underpinning it enable the institution to realise the value of the protection within a reasonable timeframe.
 > 3. The following requirements on monitoring of property values and on property valuation shall be met:
 > (a) institutions monitor the value of the property on a frequent basis and at a minimum once every year for commercial immovable property and once every three years for residential property. Institutions carry out more frequent monitoring where the market is subject to significant changes in conditions;
-> (b) the property valuation is reviewed when information available to institutions indicates that the property value may have declined materially relative to general market prices and that review is carried out by a valuer who possesses the necessary qualifications, ability and experience to execute a valuation and who is independent from the credit decision process; ESG-related considerations, including those related t […truncated by emendrix: 3205 characters omitted…]
+> (b) the property valuation is reviewed when information available to institutions indicates that the property value may have declined materially relative to general market prices and that review is carried out by a valuer who possesses the necessary qualifications, ability and experience to execute a valuation and who is independent from the credit decision process; ESG-related considerations, including those related t […truncated by emendrix: 3058 characters omitted…]
 
 **MODIFIED · Art. 210 — Requirements for other physical collateral** · applies from: unchanged
 
@@ -4036,15 +4195,29 @@ Paragraphs 1 and 2 remain textually identical between the two versions. [Art. 21
 > (c) where the protection purchaser's right and ability to transfer the underlying obligation to the protection provider is required for settlement, the terms of the underlying obligation provide that any required consent to such transfer shall not be unreasonably withheld;
 > (d) the identity of the parties responsible for determining whether a credit […truncated by emendrix: 2110 characters omitted…]
 
-**DELETED · Art. 217** · applies from: unknown
+**DELETED · Art. 217 — Requirements to qualify for the treatment set out in Article 153(3)** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Article 217, which set out the conditions a guarantee or credit derivative had to meet to qualify for the treatment described in Article 153(3), has been removed entirely and no longer appears in the later version of the text. [Art. 217, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_217)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 217
+> Requirements to qualify for the treatment set out in Article 153(3)
+> 1. To be eligible for the treatment set out in Article 153(3), credit protection deriving from a guarantee or credit derivative shall meet the following conditions:
+> (a) the underlying obligation is to one of the following exposures:
+> (i) a corporate exposure as referred to in Article 147, excluding insurance and reinsurance undertakings;
+> (ii) an exposure to a regional government, local authority or public sector entity which is not treated as an exposure to a central government or a central bank in accordance with Article 147;
+> (iii) an exposure to an SME, classified as a retail exposure in accordance with Article 147(5);
+> (b) the underlying obligors are not members of the same group as the protection provider;
+> (c) the exposure is hedged by one of the following instruments:
+> (i) single-name unfunded credit derivatives or single-name guarantees;
+> (ii) first-to-default basket products;
+> (iii) nth-to-default basket products;
+> (d) the credit protection meets the requirements set out in Articles 213, 215 and 216, as applicable;
+> (e) the risk weight that is associated with the exposure prior to the application of the treatment set out in Article 153(3), does not already factor in any aspect of the credit protection;
+> (f) an institution has the right and expectation to receive payment from the protection provider without having to take legal action in order to pursue the counterparty for payment. To the extent po […truncated by emendrix: 1994 characters omitted…]
 
 **MODIFIED · Art. 219 — On-balance-sheet netting** · applies from: unchanged
 
@@ -4103,13 +4276,13 @@ Paragraph 3 replaces the earlier formula and its defined terms, which referenced
 
 **MODIFIED · Art. 221 — Using the internal models approach for master netting agreements** · applies from: unchanged
 
-*within* `AR 221 PA 1 ALN 1`, `AR 221 PA 2 ALN 1`, `AR 221 PA 2 ALN 1 PTA (a)`, `AR 221 PA 2 ALN 1 PTA (b)`, `AR 221 PA 3 ALN 1`, `AR 221 PA 3 ALN 2` · *amended by* `32024R1623`
+*within* `AR 221 PA 1 ALN 1`, `AR 221 PA 2 ALN 1`, `AR 221 PA 2 ALN 1 PTA (a)`, `AR 221 PA 2 ALN 1 PTA (b)`, `AR 221 PA 3 ALN 1`, `AR 221 PA 3 ALN 2`, `AR 221 PA 8` · *amended by* `32024R1623`
 
-Paragraph 1 now describes the internal model approach as available for securities financing transactions or other capital market-driven transactions other than derivatives covered by an eligible master netting agreement meeting Chapter 6, Section 7 requirements, with use conditioned on meeting paragraph 2, replacing the prior wording that framed the approach as an alternative to the Supervisory Volatility Adjustments Approach or Own Estimates Approach and separately addressed margin lending transactions. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_221)
+Paragraph 1 has been rewritten so that the use of an internal model approach now applies to securities financing transactions or other capital market-driven transactions other than derivatives covered by an eligible master netting agreement meeting the Chapter 6, Section 7 requirements, rather than being framed as an alternative to the Supervisory Volatility Adjustments Approach or Own Estimates Approach for a wider set of transaction types, and the former separate treatment of margin lending transactions in a distinct paragraph 2 has been removed. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_221)
 
-Paragraph 2 is rewritten to set out two conditions for use of the internal model approach, namely that it be applied only to exposures whose risk-weighted amounts are calculated under the IRB Approach in Chapter 3, and that the institution be granted permission by its competent authority, replacing the earlier text that allowed use for margin lending transactions under a bilateral master netting agreement meeting Chapter 6, Section 7 requirements. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_221)
+New paragraph 2 sets conditions for using the internal model approach, limiting it to exposures whose risk-weighted exposure amounts are calculated under the IRB Approach in Chapter 3 and requiring competent authority permission, replacing the former paragraph 3 text that allowed institutions to choose the internal models approach independently of their Standardised or IRB choice and described an existing permission under Title IV, Chapter 5. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_221)
 
-Paragraph 3 no longer states that an institution may choose the internal models approach independently of its choice between the Standardised Approach and the IRB Approach, nor does it mention obtaining permission under Title IV, Chapter 5 or applying separately for permission under this Article; it now simply requires the approach to be used for all counterparties and securities except immaterial portfolios, for which the Supervisory Volatility Adjustments Approach under Article 220 may be used, omitting the prior reference to the Own Estimates Approach as an alternative for such portfolios. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_221)
+The former paragraph 8, which stated that E* calculated under paragraph 6 is used as the exposure value for repurchase, securities or commodities lending/borrowing or other capital market-driven transactions under Article 113 or Chapter 3, has been removed, with the text now moving directly from paragraph 7 to paragraph 9. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_221)
 
 *before* (`02013R0575-20240709`)
 
@@ -4128,7 +4301,7 @@ Paragraph 3 no longer states that an institution may choose the internal models 
 > (a) the institution uses that approach only for exposures for which the risk-weighted exposures amounts are calculated under the IRB Approach set out in Chapter 3;
 > (b) the institution is granted the permission to use that approach by its competent authority.
 > 3. An institution that uses an internal model approach shall do so for all counterparties and securities, with the exception of immaterial portfolios for which it may use the Supervisory Volatility Adjustments Approach laid down in Article 220.
-> 4. Competent authorities shall permit an institution to use an internal models approach only where they are satisfied that the institution's system for managing the risks arising from the transactions covered by the master netting agreement is conceptually sound and implemented with integrity and where th […truncated by emendrix: 5516 characters omitted…]
+> 4. Competent authorities shall permit an institution to use an internal models approach only where they are satisfied that the institution's system for managing the risks arising from the transactions covered by the master netting agreement is conceptually sound and implemented with integrity and where th […truncated by emendrix: 4965 characters omitted…]
 
 **MODIFIED · Art. 222 — Financial Collateral Simple Method** · applies from: unchanged
 
@@ -4249,15 +4422,21 @@ Table 3's percentages for main index equities and convertible bonds, other liste
 > 3 < m ≤ 5 4,243 3 2,121 8,485 6 4,243 16,971 12 8,485
 > 5 < m […truncated by emendrix: 3906 characters omitted…]
 
-**DELETED · Art. 225** · applies from: unknown
+**DELETED · Art. 225 — Own estimates of volatility adjustments under the Financial Collateral Comprehensive Method** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Article 225, which set out the rules allowing institutions to use their own volatility estimates for collateral and exposures under the Financial Collateral Comprehensive Method, including the quantitative and qualitative criteria for such estimates, has been removed entirely and no longer appears in the text. [Art. 225, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_225)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 225
+> Own estimates of volatility adjustments under the Financial Collateral Comprehensive Method
+> 1. The competent authorities shall permit institutions to use their own volatility estimates for calculating the volatility adjustments to be applied to collateral and exposures where those institutions comply with the requirements set out in paragraphs 2 and 3. Institutions which have obtained permission to use their own volatility estimates shall not revert to the use of other methods except for demonstrated good cause and subject to the permission of the competent authorities.
+> For debt securities that have a credit assessment from an ECAI equivalent to investment grade or better, institutions may calculate a volatility estimate for each category of security.
+> For debt securities that have a credit assessment from an ECAI equivalent to below investment grade, and for other eligible collateral, institutions shall calculate the volatility adjustments for each individual item.
+> Institutions using the Own Estimates Approach shall estimate volatility of the collateral or foreign exchange mismatch without taking into account any correlations between the unsecured exposure, collateral or exchange rates.
+> In determining relevant categories, institutions shall take into account the type of issuer of the security, the external credit assessment of the securities, their residual maturity, and their modified duration. Volatility estimates shall be representative of the securities includ […truncated by emendrix: 4042 characters omitted…]
 
 **MODIFIED · Art. 226 — Scaling up of volatility adjustment under the Financial Collateral Comprehensive Method** · applies from: unchanged
 
@@ -4645,6 +4824,35 @@ This is a newly inserted provision setting out how institutions calculate risk-w
 > Calculating risk-weighted exposure amounts and expected loss amounts under the substitution approach where the guaranteed exposure is treated under the IRB Approach using own estimates of LGD and a comparable direct exposure to the protection provider is treated under the IRB Approach
 > 1. For an exposure with unfunded credit protection to which an institution applies the IRB Approach set out in Chapter 3 using its own estimates of LGD and where comparable direct exposures to the protection provider are treated under the IRB Approach set out in Chapter 3, but without using its own estimates of LGD, the institution shall determine the covered part of the exposure as the lower of the exposure value (E) and the adjusted value of the unfunded credit protection (GA), calculated in accordance with Article 235a(1). The institution shall calculate the risk-weighted exposure amount and the expected loss amount for the covered part of the exposure value by using the PD, the LGD and the same risk weight function as the ones used for a comparable direct exposure to the protection provider, and shall, where applicable, use the maturity (M) related to the underlying exposure, calculated in accordance with Article 162.
 > 2. Institutions that apply the IRB Approach set out in Chapter 3, but without using their own estimates of LGD to comparable direct exposures to the protection provider, shall determine the LGD in accordance with Article 161(1). For subordinated exposures and non-s […truncated by emendrix: 1716 characters omitted…]
+
+**DELETED · Art. 240 — First-to-default credit derivatives** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 240, which set out rules for first-to-default credit derivatives, including how an institution could amend the calculation of risk-weighted exposure amounts and expected loss amounts for a basket of exposures under a first-default credit protection contract, no longer appears in the text. [Art. 240, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_240)
+
+*before* (`02013R0575-20240709`)
+
+> Article 240
+> First-to-default credit derivatives
+> Where an institution obtains credit protection for a number of exposures under terms that the first default among the exposures shall trigger payment and that this credit event shall terminate the contract, the institution may amend the calculation of the risk-weighted exposure amount and, as relevant, the expected loss amount of the exposure which would, in the absence of the credit protection, produce the lowest risk-weighted exposure amount in accordance with this Chapter:
+> (a) for institutions using the Standardised Approach, the risk-weighted exposure amount shall be that calculated under the Standardised Approach;
+> (b) for institutions using the IRB Approach, the risk-weighted exposure amount shall be the sum of the risk-weighted exposure amount calculated under the IRB Approach and 12,5 times the expected loss amount.
+> The treatment set out in this Article applies only where the exposure value is less than or equal to the value of the credit protection.
+
+**DELETED · Art. 241 — Nth-to-default credit derivatives** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 241, which set out rules for recognising credit protection on nth-to-default credit derivatives for the purpose of calculating risk-weighted exposure amounts and expected loss amounts, no longer appears in the text. [Art. 241, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_241)
+
+*before* (`02013R0575-20240709`)
+
+> Article 241
+> Nth-to-default credit derivatives
+> Where the nth default among the exposures triggers payment under the credit protection, the institution purchasing the protection may only recognise the protection for the calculation of risk-weighted exposure amounts and, as applicable, expected loss amounts where protection has also been obtained for defaults 1 to n-1 or when n-1 defaults have already occurred. In such cases, the institution may amend the calculation of the risk-weighted exposure amount and, as applicable, the expected loss amount of the exposure which would, in the absence of the credit protection, produce the n-th lowest risk-weighted exposure amount in accordance with this Chapter. Institutions shall calculate the nth lowest amount as specified in points (a) and (b) of Article 240.
+> The treatment set out in this Article applies only where the exposure value is less than or equal to the value of the credit protection.
+> All exposures in the basket shall meet the requirements laid down in Article 204(2) and Article 216(1)(d).
 
 **MODIFIED · Art. 252 — Treatment of maturity mismatches in synthetic securitisations** · applies from: unchanged
 
@@ -5557,13 +5765,13 @@ Paragraphs 3, 4 and 5 have been rewritten to refer to the alternative standardis
 
 **MODIFIED · Art. 325a — Conditions for using the simplified standardised approach** · applies from: unchanged
 
-*within* `AR 325a`, `AR 325a PA 1 ALN 1`, `AR 325a PA 2 ALN 1 PTA (b)`, `AR 325a PA 2 ALN 1 PTA (f)`, `AR 325a PA 2 ALN 2`, `AR 325a PA 2 ALN 3`, `AR 325a PA 5 ALN 1`, `AR 325a PA 6 ALN 1` · *amended by* `32024R1623`
+*within* `AR 325a`, `AR 325a PA 1 ALN 1`, `AR 325a PA 2 ALN 1 PTA (b)`, `AR 325a PA 2 ALN 1 PTA (f)`, `AR 325a PA 2 ALN 2`, `AR 325a PA 2 ALN 3`, `AR 325a PA 5 ALN 1`, `AR 325a PA 6 ALN 1`, `AR 325a PA 8` · *amended by* `32024R1623`
 
-The heading and Article 1 no longer describe an exemption from reporting requirements under Article 430b but instead set conditions under which an institution may calculate own funds requirements for market risk using the simplified standardised approach referred to in Article 325(1), point (c). [Art. 325a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
+The heading and substance of the article shifted from an exemption from the specific market-risk reporting requirement under Article 430b to a set of conditions for using the simplified standardised approach referred to in Article 325(1), point (c), with paragraph 1 now phrased as a permission to use that approach rather than as a reporting exemption. [Art. 325a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
 
-Article 2, point (b) now excludes positions that are excluded from the calculation of own funds requirements for foreign exchange risk under Article 104c or deducted from own funds, and point (f) now refers to summing the absolute value of the aggregated long position with the absolute value of the aggregated short position, with two new subparagraphs defining long/short positions by reference to Article 94(3) and defining the aggregated position values. [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
+Paragraph 2 now excludes from the business-size calculation certain non-trading book positions tied to Article 104c or deducted from own funds, restates point (f) as summing aggregated long and short positions, and adds two subparagraphs defining long and short positions by reference to Article 94(3) and explaining how the aggregated position values are computed. [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
 
-Paragraphs 5 and 6 are reworded from describing cessation and reinstatement of the reporting exemption to describing cessation of, and permission to resume, calculating own funds requirements under the simplified standardised approach, with the one-year condition period wording changed from "full-year period" to "period of one year." [Art. 325a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
+Paragraphs 5 and 6 now speak of ceasing and resuming calculation of own funds requirements under the Article 325(1)(c) approach, with the uninterrupted compliance period in paragraph 6 specified as one year, and the former paragraph 8 exemption for institutions eligible under Article 94 has been removed, though the text shown is cut off before paragraph 7's continuation in the after version. [Art. 325a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
 
 *before* (`02013R0575-20240709`)
 
@@ -5587,17 +5795,7 @@ Paragraphs 5 and 6 are reworded from describing cessation and reinstatement of t
 > 2. Institutions shall calculate the size of their on- and off-balance-sheet business that is subject to market risk using data as of the last day of each month in accordance with the following requirements:
 > (a) all the positions assigned to the trading book shall be included, except credit derivatives that are recognised as internal hedges against non-trading book credit risk exposures and the credit derivative transactions that perfectly offset the market risk of the internal hedges as referred to in Article 106(3);
 > (b) all non-trading book positions that are subject to foreign exchange risk or commodity risk shall be included, except those positions that are excluded from the calculation of the own funds requirements for foreign exchange risk in accordance with Article 104c or that are deducted from the institutions’ own funds;
-> (c) all positions shall be valued at their market values on that date, except for pos […truncated by emendrix: 2781 characters omitted…]
-
-**MODIFIED · Art. 325ab** · applies from: unknown
-
-*amended by* `32024R1623`
-
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> (c) all positions shall be valued at their market values on that date, except for pos […truncated by emendrix: 2632 characters omitted…]
 
 **MODIFIED · Art. 325b — Permission for consolidated requirements** · applies from: unchanged
 
@@ -5951,6 +6149,25 @@ Paragraphs 1 through 5 remain unchanged between the two versions. [Art. 325y, v1
 > WtS
 > a ratio recognising a benefit for hedging relationships within a bucket, which shall be calculated as follows:WtS netJTDlong netJTDlongnetJTDshort
 > For the purposes of calculating the DRCb and the WtS, the long positions and short positions shall be aggregated for all positions within a […truncated by emendrix: 569 characters omitted…]
+
+**MODIFIED · Art. 325ab — Scope** · applies from: unchanged
+
+*within* `AR 325ab PA 2` · *amended by* `32024R1623`
+
+Paragraph 2, which set out that traded non-securitisation credit and equity derivatives have their JTD amounts by individual constituents determined by applying a look-through approach, has been removed, leaving only paragraph 1 in the provision. [Art. 325ab, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325ab, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
+
+*before* (`02013R0575-20240709`)
+
+> Article 325ab
+> Scope
+> 1. For the ACTP, the own funds requirements shall include the default risk for securitisation exposures and for non-securitisation hedges. Those hedges shall be removed from the default risk calculations for non-securitisation. There shall be no diversification benefit between the own funds requirements for the default risk for non-securitisations, the own funds requirements for the default risk for securitisations not included in the ACTP and own funds requirements for the default risk for securitisations included in the ACTP.
+> 2. For traded non-securitisation credit and equity derivatives, JTD amounts by individual constituents shall be determined by applying a look-through approach.
+
+*after* (`02013R0575-20250101`)
+
+> Article 325ab
+> Scope
+> 1. For the ACTP, the own funds requirements shall include the default risk for securitisation exposures and for non-securitisation hedges. Those hedges shall be removed from the default risk calculations for non-securitisation. There shall be no diversification benefit between the own funds requirements for the default risk for non-securitisations, the own funds requirements for the default risk for securitisations not included in the ACTP and own funds requirements for the default risk for securitisations included in the ACTP.
 
 **MODIFIED · Art. 325ad — Calculation of the own funds requirements for the default risk for the ACTP** · applies from: unchanged
 
@@ -6368,13 +6585,13 @@ Two new buckets, 3a for EU ETS carbon trading at 40% and 3b for non-EU ETS carbo
 
 **MODIFIED · Art. 325ax — Vega and curvature risk weights** · applies from: unchanged
 
-*within* `AR 325ax PA 1 ALN 1`, `AR 325ax PA 2 ALN 1`, `AR 325ax PA 6 ALN 1` · *amended by* `32024R1623`
+*within* `AR 325ax PA 1 ALN 1`, `AR 325ax PA 2 ALN 1`, `AR 325ax PA 6 ALN 1`, `AR 325ax PA 3` · *amended by* `32024R1623`
 
-Paragraph 1 now describes vega risk factor buckets as similar to the delta risk factor buckets established in Section 3, Subsection 1, rather than simply stating that vega risk factors use the delta buckets referred to in Subsection 1. [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
+Paragraph 1 now describes vega risk factor buckets as similar to the delta risk factor buckets established under Section 3, Subsection 1, rather than simply referring to the delta buckets of Subsection 1. [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
 
-A new paragraph 2 introduces a Table 1 assigning risk weights to vega risk factor sensitivities directly by risk class, and the former paragraph 2 and 3 content on determining the vega risk weight as a share of the risk factor's value, including the formula and Table 11, is renumbered as paragraph 3. [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
+Paragraph 2 and the former paragraph 3 formula and liquidity-horizon table have been replaced by a single table assigning fixed risk weights directly by risk class, without the risk-weight formula, the regulatory liquidity horizon concept, or the separate liquidity horizon column. [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
 
-Paragraph 6 now refers to the highest prescribed delta risk weight for the relevant risk bucket instead of for the relevant risk class. [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
+In paragraph 6, the closing reference to the relevant risk class has been changed to the relevant risk bucket. [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a) [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325a)
 
 *before* (`02013R0575-20240709`)
 
@@ -6417,22 +6634,9 @@ Paragraph 6 now refers to the highest prescribed delta risk weight for the relev
 > Equity (small cap and other sector) 100 %
 > Commodity 100 %
 > Foreign exchange 100 %
-> 3. The share referred to in paragraph 2 shall be made dependent on the presumed liquidity of each type of risk factor in accordance with the following formula:RWkValue of risk factor kminRWσLHrisk class10 ; 100%
-> where:
-> RWk = the risk weight for a given vega risk factor k;
-> RWσ shall be set at 55 %; and
-> LHrisk class is the regulatory liquidity horizon to be prescribed in the determination of each vega risk factor k. LHrisk class is determined in accordance with the following table:
-> Table 11
-> Risk class LHrisk class Risk weights
-> GIRR 60 100 %
-> CSR non-securitisations 120 100 %
-> CSR securitisations (ACTP) 120 100 %
-> CSR securitisations (non-ACTP) 120 100 %
-> Equity (large cap and indices) 20 77,78 %
-> Equity (small cap and other sector) 60 100 %
-> Commodity 120 100 %
-> Foreign exchange 40 100 %
-> 4. Buckets used in the context of delta risk in Subsection 1 shall be used in the curvature risk context unless speci […truncated by emendrix: 485 characters omitted…]
+> 4. Buckets used in the context of delta risk in Subsection 1 shall be used in the curvature risk context unless specified otherwise in this Chapter.
+> 5. For foreign exchange and equity curvature risk factors, the curvature risk weights shall be relative shifts equal to the delta risk weights referred to in Subsection 1.
+> 6. For general interest rate, credit spread and commodity curvature risk factors, the curvature risk weight shall be the parallel shift of all vertices for each curve on the basis of the highest prescribed delta risk weight referred to in Subsection 1 for the relevant risk bucket.
 
 **MODIFIED · Art. 325az — Alternative internal model approach and permission to use alternative internal models** · applies from: unchanged
 
@@ -6603,13 +6807,13 @@ Paragraph 8 removes the sentence requiring the institution to demonstrate to its
 
 **MODIFIED · Art. 325bg — Profit and loss attribution requirement** · applies from: unchanged
 
-*within* `AR 325bg PA 1 ALN 1`, `AR 325bg PA 2 ALN 1`, `AR 325bg PA 3 ALN 1`, `AR 325bg PA 4 ALN 1 PTA (a)`, `AR 325bg PA 4 ALN 1 PTA (b)` · *amended by* `32024R1623`
+*within* `AR 325bg PA 1 ALN 1`, `AR 325bg PA 2 ALN 1`, `AR 325bg PA 3 ALN 1`, `AR 325bg PA 4 ALN 1 PTA (a)`, `AR 325bg PA 4 ALN 1 PTA (b)`, `AR 325bg PA 4 ALN 1 PTA (e)` · *amended by* `32024R1623`
 
-Paragraph 1 now defines compliance itself as the theoretical changes in a trading desk's portfolio value being either close or sufficiently close to the hypothetical changes, rather than referring generally to compliance with the requirements set out in the article. [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b) [Art. 325bg, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b)
+Paragraph 1 now directly defines compliance as the theoretical changes being either close or sufficiently close to the hypothetical changes, whereas the earlier text simply stated compliance occurs when the trading desk meets requirements set out in the Article, with the 'sufficiently close' comparison located in a separate paragraph 2. [Art. 325bg, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b) [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b)
 
-Paragraph 2 no longer describes the general aim of the P&L attribution requirement to keep theoretical and hypothetical changes sufficiently close, and instead requires an institution to calculate an additional own funds requirement under Article 325ba(1) and (2) when, notwithstanding paragraph 1, the changes are only sufficiently close. [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b) [Art. 325bg, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b)
+Paragraph 2 is rewritten from a general statement of the purpose of the P&L attribution requirement into a rule requiring an institution to calculate an additional own funds requirement, under Article 325ba(1) and (2), when the theoretical and hypothetical changes are only sufficiently (not fully) close. [Art. 325bg, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b) [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b)
 
-Paragraph 3 now bases the identification of risk factors on the results of the paragraph 1 requirement and adds a duty for the institution to determine, document, and track changes to that list of risk factors, and point (b) of paragraph 4 now refers to the additional own funds requirement of paragraph 2 rather than to unspecified consequences of insufficient closeness under former paragraph 2. [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b) [Art. 325bg, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b)
+Paragraph 3 now requires the institution itself to determine and document the list of risk factors and to track changes to that list, rather than stating that compliance with the requirement leads to identification of such a list, and paragraph 4 drops the former points (b) and (e) on consequences and aggregation, replacing point (b) with a reference to the new additional own funds requirement while removing the taking-into-account language tied to the former point (b). [Art. 325bg, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b) [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b)
 
 *before* (`02013R0575-20240709`)
 
@@ -6631,17 +6835,17 @@ Paragraph 3 now bases the identification of risk factors on the results of the p
 > 2. Notwithstanding paragraph 1 of this Article, where the theoretical changes in the value of a trading desk’s portfolio, based on the institution’s risk-measurement model, are sufficiently close to the hypothetical changes in the value of that trading desk’s portfolio, based on the institution’s pricing model, the institution shall calculate, for all positions assigned to that trading desk, an additional own funds requirement to the own funds requirements referred to in Article 325ba(1) and (2).
 > 3. On the basis of the results of the P&L attribution requirement referred to in paragraph 1 of this Article, an institution shall determine and document a precise list of risk factors included in the institution’s risk-measurement model that are deemed appropriate for verifying the institution’s compliance with the back-testing requirement set out in Article 325bf. The institution shall track any change to the list of those risk factors.
 > 4. EBA shall develop draft regulatory technical standards to specify:
-> (a) the criteria specifying whether the theoretical changes in the value of […truncated by emendrix: 1185 characters omitted…]
+> (a) the criteria specifying whether the theoretical changes in the value of […truncated by emendrix: 863 characters omitted…]
 
-**MODIFIED · Art. 325bh — Requirements on risk measurement** · applies from: unchanged
+**MODIFIED · Art. 325bh — Requirements on risk measurement** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 325bh PA 1 ALN 1 PTA (d)`, `AR 325bh PA 1 ALN 1 PTA (h)`, `AR 325bh PA 1 ALN 1 PTA (i)`, `AR 325bh PA 2 ALN 1` · *amended by* `32024R1623`
+*within* `AR 325bh PA 1 ALN 1 PTA (d)`, `AR 325bh PA 1 ALN 1 PTA (h)`, `AR 325bh PA 1 ALN 1 PTA (i)`, `AR 325bh PA 2 ALN 1`, `AR 325bh PA 3` · *dates* -2020-09-28 · *amended by* `32024R1623`
 
-Point (d) no longer contains the sentence excluding from the internal models approach foreign exchange positions of a CIU that the institution is not aware of, treating them instead under Chapter 1a. [Art. 325bh, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b) [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b)
+Point (d) no longer carves out and treats separately under Chapter 1a the foreign exchange positions of a CIU of which the institution is not aware. [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b)
 
-A new point (i) is added to paragraph 1 setting out a weekly look-through obligation for CIU positions and conditions under which institutions may rely on third parties (depository institutions, CIU management companies, or third-party vendors) for the data, information or risk metrics needed, subject to external auditor confirmation and competent authority access. [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b)
+A new point (h) on look-through treatment of CIU positions has been added, setting out weekly look-through obligations and conditions for relying on a third party for data, information or risk metrics, and the former paragraph 3 requiring EBA to issue guidelines by 28 September 2020 has been removed. [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b) [Art. 325bh, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b)
 
-Paragraph 2 now refers to the actor as "an institution" rather than "institutions" and adds that the correlation-measurement approach may be consistent, to the satisfaction of the competent authority, with the base time horizon of 10 days set out in Article 325bc(1), as an alternative to the applicable liquidity horizons. [Art. 325bh, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b) [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b)
+Paragraph 2 now refers to the correlation-measurement approach being consistent with either the applicable liquidity horizons or, to the satisfaction of the competent authority, with the base time horizon of 10 days set out in Article 325bc(1), whereas the earlier text referred only to consistency with the applicable liquidity horizons. [Art. 325bh, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_325b) [Art. 325bh, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b)
 
 *before* (`02013R0575-20240709`)
 
@@ -6659,7 +6863,7 @@ Paragraph 2 now refers to the actor as "an institution" rather than "institution
 > 1. Institutions using an internal risk-measurement model that is used to calculate the own funds requirements for market risk as referred to in Article 325ba shall ensure that that model meets all the following requirements:
 > (a) the internal risk-measurement model shall capture a sufficient number of risk factors, which shall include at least the risk factors referred to in Subsection 1 of Section 3 of Chapter 1a unless the institution demonstrates to the competent authorities that the omission of those risk factors does not have a material impact on the results of the P&L attribution requirement referred to in Article 325bg; an institution shall be able to explain to the competent authorities why it has incorporated a risk factor in its pricing model but not in its internal risk-measurement model;
 > (b) the internal risk-measurement model shall capture nonlinearities for options and other products as well as correlation risk and basis risk;
-> (c) the internal risk-measurement model shall incorporate a set of risk factors that correspond to the interest rates in each currency in which the institution has interest rate sensitive on- or off-balance-sheet positions; the institution shall model the yield curves using one of the generally accepted approaches; the yield curve shall be divided into various maturity segments to capture the variations of volatility of rates along the yield curve; for material exposures to interest-rate risk i […truncated by emendrix: 5058 characters omitted…]
+> (c) the internal risk-measurement model shall incorporate a set of risk factors that correspond to the interest rates in each currency in which the institution has interest rate sensitive on- or off-balance-sheet positions; the institution shall model the yield curves using one of the generally accepted approaches; the yield curve shall be divided into various maturity segments to capture the variations of volatility of rates along the yield curve; for material exposures to interest-rate risk i […truncated by emendrix: 4835 characters omitted…]
 
 **MODIFIED · Art. 325bi — Qualitative requirements** · applies from: unchanged
 
@@ -6885,23 +7089,45 @@ The remaining wording, including the 2% threshold and the 8% multiplication, is 
 > De minimis and weighting for foreign exchange risk
 > If the sum of an institution’s overall net foreign exchange position and its net gold position, calculated in accordance with the procedure set out in Article 352, exceeds 2 % of its total own funds, the institution shall calculate an own funds requirement for foreign exchange risk. The own funds requirement for foreign exchange risk shall be the sum of its overall net foreign exchange position and its net gold position in the reporting currency, multiplied by 8 %.
 
-**MODIFIED · Art. 352** · applies from: unknown
+**MODIFIED · Art. 352 — Calculation of the overall net foreign exchange position** · applies from: unchanged
 
-*amended by* `32024R1623`
+*within* `AR 352 PA 2` · *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Paragraph 2, which allowed certain hedging positions related to the ratios in Article 92(1) and positions tied to items already deducted from own funds to be excluded from the net open currency position calculation subject to competent authority permission, has been removed entirely. [Art. 352, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_352) [Art. 352, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_352)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 352
+> Calculation of the overall net foreign exchange position
+> 1. The institution's net open position in each currency (including the reporting currency) and in gold shall be calculated as the sum of the following elements (positive or negative):
+> (a) the net spot position (i.e. all asset items less all liability items, including accrued interest, in the currency in question or, for gold, the net spot position in gold);
+> (b) the net forward position, which are all amounts to be received less all amounts to be paid under forward exchange and gold transactions, including currency and gold futures and the principal on currency swaps not included in the spot position;
+> (c) irrevocable guarantees and similar instruments that are certain to be called and likely to be irrecoverable;
+> (d) the net delta, or delta-based, equivalent of the total book of foreign-currency and gold options;
+> (e) the market value of other options.
+> The delta used for purposes of point (d) shall be that of the exchange concerned. For OTC options, or where delta is not available from the exchange concerned, the institution may calculate delta itself using an appropriate model, subject to permission by the competent authorities. Permission shall be granted if the model appropriately estimates the rate of change of the option's or warrant's value with respect to small changes in the market price of the underlying.
+> The institution may include net future income/expenses not yet accrued but already fully hedged if […truncated by emendrix: 2361 characters omitted…]
+
+*after* (`02013R0575-20250101`)
+
+> Article 352
+> Calculation of the overall net foreign exchange position
+> 1. The institution's net open position in each currency (including the reporting currency) and in gold shall be calculated as the sum of the following elements (positive or negative):
+> (a) the net spot position (i.e. all asset items less all liability items, including accrued interest, in the currency in question or, for gold, the net spot position in gold);
+> (b) the net forward position, which are all amounts to be received less all amounts to be paid under forward exchange and gold transactions, including currency and gold futures and the principal on currency swaps not included in the spot position;
+> (c) irrevocable guarantees and similar instruments that are certain to be called and likely to be irrecoverable;
+> (d) the net delta, or delta-based, equivalent of the total book of foreign-currency and gold options;
+> (e) the market value of other options.
+> The delta used for purposes of point (d) shall be that of the exchange concerned. For OTC options, or where delta is not available from the exchange concerned, the institution may calculate delta itself using an appropriate model, subject to permission by the competent authorities. Permission shall be granted if the model appropriately estimates the rate of change of the option's or warrant's value with respect to small changes in the market price of the underlying.
+> The institution may include net future income/expenses not yet accrued but already fully hedged if […truncated by emendrix: 1707 characters omitted…]
 
 **MODIFIED · Art. 361 — Extended maturity ladder approach** · applies from: unchanged
 
-*within* `AR 361 ALN 1 PTA (b)`, `AR 361 ALN 2` · *amended by* `32024R1623`
+*within* `AR 361 ALN 1 PTA (b)`, `AR 361 ALN 1 PTA (c)`, `AR 361 ALN 2` · *amended by* `32024R1623`
 
-Point (b) now ends with a full stop instead of a semicolon, a purely formatting change since point (c) still follows as a separate item. [Art. 361, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_361)
+Condition (c), which required institutions not yet to be in a position to use internal models for calculating the own funds requirement for commodities risk, has been removed, leaving only conditions (a) and (b). [Art. 361, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_361) [Art. 361, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_361)
 
-The closing sentence on notifying competent authorities no longer includes the phrase requiring evidence of efforts to implement an internal model for calculating the own funds requirement for commodities risk. [Art. 361, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_361) [Art. 361, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_361)
+The closing sentence no longer requires institutions to provide evidence of their efforts to implement an internal model for calculating the own funds requirement for commodities risk, retaining only the notification requirement to competent authorities. [Art. 361, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_361) [Art. 361, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_361)
 
 *before* (`02013R0575-20240709`)
 
@@ -6925,13 +7151,287 @@ The closing sentence on notifying competent authorities no longer includes the p
 > Institutions may use the minimum spread, carry and outright rates set out in the following Table 2 instead of those indicated in Article 359 provided that the institutions:
 > (a) undertake significant commodities business;
 > (b) have an appropriately diversified commodities portfolio.
-> (c) are not yet in a position to use internal models for the purpose of calculating the own funds requirement for commodities risk.
 > Table 2
 > Precious metals (except gold) Base metals Agricultural products (softs) Other, including energy products
 > Spread rate (%) 1,0 1,2 1,5 1,5
 > Carry rate (%) 0,3 0,5 0,6 0,6
 > Outright rate (%) 8 10 12 15
 > Institutions shall notify the use they make of this Article to their competent authorities.
+
+**DELETED · Art. 362 — Specific and general risks** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision defining the specific and general risk components for position risk on a traded debt instrument, equity instrument, or related derivative has been removed and no longer appears in the text. [Art. 362, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_362)
+
+*before* (`02013R0575-20240709`)
+
+> Article 362
+> Specific and general risks
+> Position risk on a traded debt instrument or equity instrument or derivative thereof may be divided into two components for purposes of this Chapter. The first shall be its specific risk component and shall encompass the risk of a price change in the instrument concerned due to factors related to its issuer or, in the case of a derivative, the issuer of the underlying instrument. The general risk component shall encompass the risk of a price change in the instrument due in the case of a traded debt instrument or debt derivative to a change in the level of interest rates or in the case of an equity or equity derivative to a broad equity-market movement unrelated to any specific attributes of individual securities.
+
+**DELETED · Art. 363 — Permission to use internal models** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision setting out the process for competent authorities to grant institutions permission to use internal models for calculating own funds requirements across risk categories such as equity, debt, foreign-exchange and commodities risk, along with the related rules on material changes, extensions and the EBA regulatory technical standards mandate, no longer appears in the text. [Art. 363, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_363)
+
+*before* (`02013R0575-20240709`)
+
+> Article 363
+> Permission to use internal models
+> 1. After having verified an institution's compliance with the requirements of Sections 2, 3 and 4 as relevant, competent authorities shall grant permission to institutions to calculate their own funds requirements for one or more of the following risk categories by using their internal models instead of or in combination with the methods in Chapters 2 to 4:
+> (a) general risk of equity instruments;
+> (b) specific risk of equity instruments;
+> (c) general risk of debt instruments;
+> (d) specific risk of debt instruments;
+> (e) foreign-exchange risk;
+> (f) commodities risk.
+> 2. For risk categories for which the institution has not been granted the permission referred to in paragraph 1 to use its internal models, that institution shall continue to calculate own funds requirements in accordance with those Chapters 2, 3 and 4 as relevant. Permission by the competent authorities for the use of internal models shall be required for each risk category and shall be granted only if the internal model covers a significant share of the positions of a certain risk category.
+> 3. Material changes to the use of internal models that the institution has received permission to use, the extension of the use of internal models that the institution has received permission to use, in particular to additional risk categories, and the initial calculation of stressed value-at-risk in accordance with Article 365(2) require a separate permission by the competent authority […truncated by emendrix: 931 characters omitted…]
+
+**DELETED · Art. 364 — Own funds requirements when using internal models** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 364, which set out the own funds requirements institutions had to fulfil when using an internal model, including the value-at-risk and stressed value-at-risk based formula, the additional requirement for specific risk of debt instruments, and the correlation trading portfolio calculation option, no longer appears in the later version of the text. [Art. 364, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_364)
+
+*before* (`02013R0575-20240709`)
+
+> Article 364
+> Own funds requirements when using internal models
+> 1. Each institution using an internal model shall fulfil, in addition to own funds requirements calculated in accordance with Chapters 2, 3 and 4 for those risk categories for which permission to use an internal model has not been granted, an own funds requirement expressed as the sum of points (a) and (b):
+> (a) the higher of the following values:
+> (i) its previous day's value-at-risk number calculated in accordance with Article 365(1) (VaRt-1);
+> (ii) an average of the daily value-at-risk numbers calculated in accordance with Article 365(1) on each of the preceding sixty business days (VaRavg), multiplied by the multiplication factor (mc) in accordance with Article 366;
+> (b) the higher of the following values:
+> (i) its latest available stressed-value-at-risk number calculated in accordance with Article 365(2) (sVaRt-1); and
+> (ii) an average of the stressed value-at-risk numbers calculated in the manner and frequency specified in Article 365(2) during the preceding sixty business days (sVaRavg), multiplied by the multiplication factor (ms) in accordance with Article 366;
+> 2. Institutions that use an internal model to calculate their own funds requirement for specific risk of debt instruments shall fulfil an additional own funds requirement expressed as the sum of the following points (a) and (b):
+> (a) the own funds requirement calculated in accordance with Article 337 and 338 for the specific risk of securitisation position […truncated by emendrix: 1337 characters omitted…]
+
+**DELETED · Art. 365 — VaR and stressed VaR Calculation** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 365, which set out the daily value-at-risk calculation requirements including the confidence interval, holding period, observation period and data update frequency, along with the weekly stressed value-at-risk calculation requirement, no longer appears in the text. [Art. 365, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_365)
+
+*before* (`02013R0575-20240709`)
+
+> Article 365
+> VaR and stressed VaR Calculation
+> 1. The calculation of the value-at-risk number referred to in Article 364 shall be subject to the following requirements:
+> (a) daily calculation of the value-at-risk number;
+> (b) a 99th percentile, one-tailed confidence interval;
+> (c) a 10-day holding period;
+> (d) an effective historical observation period of at least one year except where a shorter observation period is justified by a significant upsurge in price volatility;
+> (e) at least monthly data set updates.
+> The institution may use value-at-risk numbers calculated according to shorter holding periods than 10 days scaled up to 10 days by an appropriate methodology that is reviewed periodically.
+> 2. In addition, the institution shall at least weekly calculate a stressed value-at-risk of the current portfolio, in accordance with the requirements set out in the first paragraph, with value-at-risk model inputs calibrated to historical data from a continuous 12-month period of significant financial stress relevant to the institution's portfolio. The choice of such historical data shall be subject to at least annual review by the institution, which shall notify the outcome to the competent authorities. EBA shall monitor the range of practices for calculating stressed value at risk and shall, in accordance with Article 16 of Regulation (EU) No 1093/2010, issue guidelines on such practices.
+
+**DELETED · Art. 366 — Regulatory back testing and multiplication factors** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 366, which set out rules on regulatory back testing and multiplication factors including the formula for scaling value-at-risk results, the addend table tied to the number of overshootings, the method for counting overshootings, and the notification duty to competent authorities, no longer appears in the text. [Art. 366, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_366)
+
+*before* (`02013R0575-20240709`)
+
+> Article 366
+> Regulatory back testing and multiplication factors
+> 1. The results of the calculations referred to in Article 365 shall be scaled up by the multiplication factors (mc) and (ms).
+> 2. Each of the multiplication factors (mc) and (ms) shall be the sum of at least 3 and an addend between 0 and 1 in accordance with Table 1. That addend shall depend on the number of overshootings for the most recent 250 business days as evidenced by the institution's back-testing of the value-at-risk number as set out in Article 365(1).
+> Table 1
+> Number of overshootings addend
+> Fewer than 5 0,00
+> 5 0,40
+> 6 0,50
+> 7 0,65
+> 8 0,75
+> 9 0,85
+> 10 or more 1,00
+> 3. The institutions shall count daily overshootings on the basis of back-testing on hypothetical and actual changes in the portfolio's value. An overshooting is a one-day change in the portfolio's value that exceeds the related one-day value-at-risk number generated by the institution's model. For the purpose of determining the addend the number of overshootings shall be assessed at least quarterly and shall be equal to the higher of the number of overshootings under hypothetical and actual changes in the value of the portfolio.
+> Back-testing on hypothetical changes in the portfolio's value shall be based on a comparison between the portfolio's end-of-day value and, assuming unchanged positions, its value at the end of the subsequent day.
+> Back-testing on actual changes in the portfolio's value shall be based on a comparison between the portfolio's end- […truncated by emendrix: 674 characters omitted…]
+
+**DELETED · Art. 367 — Requirements on risk measurement** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 367, which set out requirements for internal models used to calculate capital requirements for position risk, foreign exchange risk, commodities risk and correlation trading, including rules on risk factors, yield curve modelling, and treatment of correlations, no longer appears in the later version of the text. [Art. 367, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_367)
+
+*before* (`02013R0575-20240709`)
+
+> Article 367
+> Requirements on risk measurement
+> 1. Any internal model used to calculate capital requirements for position risk, foreign exchange risk, commodities risk and any internal model for correlation trading shall meet all of the following requirements:
+> (a) the model shall capture accurately all material price risks;
+> (b) the model shall capture a sufficient number of risk factors, depending on the level of activity of the institution in the respective markets. Where a risk factor is incorporated into the institution's pricing model but not into the risk-measurement model, the institution shall be able to justify such an omission to the satisfaction of the competent authority. The risk- measurement model shall capture nonlinearities for options and other products as well as correlation risk and basis risk. Where proxies for risk factors are used they shall show a good track record for the actual position held.
+> 2. Any internal model used to calculate capital requirements for position risk, foreign exchange risk or commodities risk shall meet all of the following requirements:
+> (a) the model shall incorporate a set of risk factors corresponding to the interest rates in each currency in which the institution has interest rate sensitive on- or off-balance sheet positions. The institution shall model the yield curves using one of the generally accepted approaches. For material exposures to interest-rate risk in the major currencies and markets, the yield curve shall be divided i […truncated by emendrix: 2087 characters omitted…]
+
+**DELETED · Art. 368 — Qualitative requirements** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 368, which set out qualitative requirements for internal models used for position risk, foreign exchange risk and commodities risk, including the risk-control unit, management involvement, staffing, stress testing and internal review requirements, is no longer present in the later version of the text. [Art. 368, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_368)
+
+*before* (`02013R0575-20240709`)
+
+> Article 368
+> Qualitative requirements
+> 1. Any internal model used for purposes of this Chapter shall be conceptually sound and implemented with integrity and, in particular, all of the following qualitative requirements shall be met:
+> (a) any internal model used to calculate capital requirements for position risk, foreign exchange risk or commodities risk shall be closely integrated into the daily risk-management process of the institution and serve as the basis for reporting risk exposures to senior management;
+> (b) the institution shall have a risk control unit that is independent from business trading units and reports directly to senior management. The unit shall be responsible for designing and implementing any internal model used for purposes of this Chapter. The unit shall conduct the initial and on-going validation of any internal model used for purposes of this Chapter, being responsible for the overall risk management system. The unit shall produce and analyse daily reports on the output of any internal model used for calculating capital requirements for position risk, foreign exchange risk and commodities risk, and on the appropriate measures to be taken in terms of trading limits;
+> (c) the institution's management body and senior management shall be actively involved in the risk-control process and the daily reports produced by the risk-control unit are reviewed by a level of management with sufficient authority to enforce both reductions of positions taken by individu […truncated by emendrix: 3200 characters omitted…]
+
+**DELETED · Art. 369 — Internal Validation** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 369, which set out requirements for internal validation of internal models including independent review, periodic re-validation, and specific validation tests such as back-testing and the use of hypothetical portfolios, no longer appears in the later version of the text. [Art. 369, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_369)
+
+*before* (`02013R0575-20240709`)
+
+> Article 369
+> Internal Validation
+> 1. Institutions shall have processes in place to ensure that all their internal models used for purposes of this Chapter have been adequately validated by suitably qualified parties independent of the development process to ensure that they are conceptually sound and adequately capture all material risks. The validation shall be conducted when the internal model is initially developed and when any significant changes are made to the internal model. The validation shall also be conducted on a periodic basis but especially where there have been any significant structural changes in the market or changes to the composition of the portfolio which might lead to the internal model no longer being adequate. As techniques and best practices for internal validation evolve, institutions shall apply these advances. Internal model validation shall not be limited to back-testing, but shall, at a minimum, also include the following:
+> (a) tests to demonstrate that any assumptions made within the internal model are appropriate and do not underestimate or overestimate the risk;
+> (b) in addition to the regulatory back-testing programmes, institutions shall carry out their own internal model validation tests, including back-testing, in relation to the risks and structures of their portfolios;
+> (c) the use of hypothetical portfolios to ensure that the internal model is able to account for particular structural features that may arise, for example material basis risks […truncated by emendrix: 136 characters omitted…]
+
+**DELETED · Art. 370 — Requirements for modelling specific risk** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 370, which set out additional requirements for internal models used to calculate own funds requirements for specific risk and for correlation trading, no longer appears in the text. [Art. 370, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_370)
+
+The provisions listing those requirements, including the criteria on explaining historical price variation, capturing concentration, robustness, back-testing, name-related basis risk, and event risk, have been removed entirely. [Art. 370, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_370)
+
+*before* (`02013R0575-20240709`)
+
+> Article 370
+> Requirements for modelling specific risk
+> An internal model used for calculating own funds requirements for specific risk and an internal model for correlation trading shall meet the following additional requirements:
+> (a) it explains the historical price variation in the portfolio;
+> (b) it captures concentration in terms of magnitude and changes of composition of the portfolio;
+> (c) it is robust to an adverse environment;
+> (d) it is validated through back-testing aimed at assessing whether specific risk is being accurately captured. If the institution performs such back-testing on the basis of relevant sub-portfolios, these shall be chosen in a consistent manner;
+> (e) it captures name-related basis risk and shall in particular be sensitive to material idiosyncratic differences between similar but not identical positions;
+> (f) it captures event risk.
+
+**DELETED · Art. 371 — Exclusions from specific risk models** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 371, which allowed an institution to exclude certain positions from the specific risk own funds requirement calculated using an internal model, and which allowed an institution to choose not to capture default and migration risks for traded debt instruments where those risks were captured under the Section 4 requirements, no longer appears in the text. [Art. 371, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_371)
+
+*before* (`02013R0575-20240709`)
+
+> Article 371
+> Exclusions from specific risk models
+> 1. An institution may choose to exclude from the calculation of its specific risk own funds requirement using an internal model those positions for which it fulfils an own funds requirement for specific risk in accordance with Article 332(1)(e) or Article 337 with exception of those positions that are subject to the approach set out in Article 377.
+> 2. An institution may choose not to capture default and migration risks for traded debt instruments in its internal model where it is capturing those risks through the requirements set out in Section 4.
+
+**DELETED · Art. 372 — Requirement to have an internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 372, which required institutions using an internal model for specific risk of traded debt instruments to also maintain an internal incremental default and migration risk (IRC) model meeting specified standards, has been removed entirely and no longer appears in the text. [Art. 372, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_372)
+
+*before* (`02013R0575-20240709`)
+
+> Article 372
+> Requirement to have an internal IRC model
+> An institution that uses an internal model for calculating own funds requirements for specific risk of traded debt instruments shall also have an internal incremental default and migration risk (IRC) model in place to capture the default and migration risks of its trading book positions that are incremental to the risks captured by the value-at-risk measure as specified in Article 365(1). The institution shall demonstrate that its internal model meets the following standards under the assumption of a constant level of risk, and adjusted where appropriate to reflect the impact of liquidity, concentrations, hedging and optionality:
+> (a) the internal model provides a meaningful differentiation of risk and accurate and consistent estimates of incremental default and migration risk;
+> (b) the internal model's estimates for potential losses play an essential role in the risk management of the institution;
+> (c) the market and position data used for the internal model are up-to-date and subject to an appropriate quality assessment;
+> (d) the requirements in Article 367(3), Article 368, Article 369(1) and points (b), (c), (e) and (f) of Article 370 are met.
+> EBA shall issue guidelines on the requirements in Articles 373 to 376.
+
+**DELETED · Art. 373 — Scope of the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The provision that previously defined the scope of the internal IRC model, including which positions it covered and the option to include listed equity positions with competent authority permission, has been removed entirely. [Art. 373, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_373)
+
+*before* (`02013R0575-20240709`)
+
+> Article 373
+> Scope of the internal IRC model
+> The internal IRC model shall cover all positions subject to an own funds requirement for specific interest rate risk, including those subject to a 0 % specific risk capital charge under Article 336, but shall not cover securitisation positions and n-th-to-default credit derivatives.
+> The institution may, subject to permission by the competent authorities, choose to consistently include all listed equity positions and derivatives positions based on listed equities. The permission shall be granted if such inclusion is consistent with how the institution internally measures and manages risk.
+
+**DELETED · Art. 374 — Parameters of the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 374, which set out the parameters institutions were to use for the internal IRC model, including the confidence interval and time horizon for loss measurement, correlation and concentration assumptions, the constant level of risk assumption, and the rules for determining liquidity horizons, no longer appears in the text. [Art. 374, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_374)
+
+*before* (`02013R0575-20240709`)
+
+> Article 374
+> Parameters of the internal IRC model
+> 1. Institutions shall use the internal model to calculate a number which measures losses due to default and internal or external ratings migration at the 99,9 % confidence interval over a time horizon of one year. Institutions shall calculate this number at least weekly.
+> 2. Correlation assumptions shall be supported by analysis of objective data in a conceptually sound framework. The internal model shall appropriately reflect issuer concentrations. Concentrations that can arise within and across product classes under stressed conditions shall also be reflected.
+> 3. The internal IRC model shall reflect the impact of correlations between default and migration events. The impact of diversification between, on the one hand, default and migration events and, on the other hand, other risk factors shall not be reflected.
+> 4. The internal model shall be based on the assumption of a constant level of risk over the one-year time horizon, implying that given individual trading book positions or sets of positions that have experienced default or migration over their liquidity horizon are re-balanced at the end of their liquidity horizon to attain the initial level of risk. Alternatively, an institution may choose to consistently use a one-year constant position assumption.
+> 5. The liquidity horizons shall be set according to the time required to sell the position or to hedge all material relevant price risks in a stressed market, having parti […truncated by emendrix: 1328 characters omitted…]
+
+**DELETED · Art. 375 — Recognition of hedges in the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 375, which set out rules on recognising hedges within an institution's internal IRC model, including netting of offsetting positions and conditions for crediting dynamic hedging rebalancing, no longer appears in the later version of the text. [Art. 375, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_375)
+
+*before* (`02013R0575-20240709`)
+
+> Article 375
+> Recognition of hedges in the internal IRC model
+> 1. Hedges may be incorporated into an institution's internal model to capture the incremental default and migration risks. Positions may be netted when long and short positions refer to the same financial instrument. Hedging or diversification effects associated with long and short positions involving different instruments or different securities of the same obligor, as well as long and short positions in different issuers, may only be recognised by explicitly modelling gross long and short positions in the different instruments. Institutions shall reflect the impact of material risks that could occur during the interval between the hedge's maturity and the liquidity horizon as well as the potential for significant basis risks in hedging strategies by product, seniority in the capital structure, internal or external rating, maturity, vintage and other differences in the instruments. An institution shall reflect a hedge only to the extent that it can be maintained even as the obligor approaches a credit or other event.
+> 2. For positions that are hedged via dynamic hedging strategies, a rebalancing of the hedge within the liquidity horizon of the hedged position may be recognised provided that the institution:
+> (a) chooses to model rebalancing of the hedge consistently over the relevant set of trading book positions;
+> (b) demonstrates that the inclusion of rebalancing results in a better risk measurement;
+> (c) demonstrates […truncated by emendrix: 244 characters omitted…]
+
+**DELETED · Art. 376 — Particular requirements for the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The article setting out particular requirements for the internal IRC model, including provisions on nonlinear risk capture, data quality, independent validation, consistency with risk management methodologies, documentation, and conservative treatment of illiquid positions, no longer appears in the text. [Art. 376, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_376)
+
+*before* (`02013R0575-20240709`)
+
+> Article 376
+> Particular requirements for the internal IRC model
+> 1. The internal model to capture the incremental default and migration risks shall reflect the nonlinear impact of options, structured credit derivatives and other positions with material nonlinear behaviour with respect to price changes. The institution shall also have due regard to the amount of model risk inherent in the valuation and estimation of price risks associated with such products.
+> 2. The internal model shall be based on data that are objective and up-to-date.
+> 3. As part of the independent review and validation of their internal models used for purposes of this Chapter, inclusively for purposes of the risk measurement system, an institution shall in particular do all of the following:
+> (a) validate that its modelling approach for correlations and price changes is appropriate for its portfolio, including the choice and weights of its systematic risk factors;
+> (b) perform a variety of stress tests, including sensitivity analysis and scenario analysis, to assess the qualitative and quantitative reasonableness of the internal model, particularly with regard to the treatment of concentrations. Such tests shall not be limited to the range of events experienced historically;
+> (c) apply appropriate quantitative validation including relevant internal modelling benchmarks.
+> 4. The internal model shall be consistent with the institution's internal risk management methodologies for identifying, measuring, and managing […truncated by emendrix: 585 characters omitted…]
+
+**DELETED · Art. 377 — Requirements for an internal model for correlation trading** · applies from: unknown (a deleted provision has no application date to move)
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+Article 377, which set out the requirements an institution had to meet to use an internal model for the own funds requirement on a correlation trading portfolio, including the specific risks the model had to capture, the stress testing obligations, and the data and conservatism standards, no longer appears in the text. [Art. 377, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_377)
+
+*before* (`02013R0575-20240709`)
+
+> Article 377
+> Requirements for an internal model for correlation trading
+> 1. Competent authorities shall grant permission to use an internal model for the own funds requirement for the correlation trading portfolio instead of the own funds requirement in accordance with Article 338 to institutions that are allowed to use an internal model for specific risk of debt instruments and that meet the requirements in paragraphs 2 to 6 of this Article and in Article 367(1) and (3), Article 368, Article 369(1) and points (a), (b), (c), (e) and (f) of Article 370.
+> 2. Institutions shall use this internal model to calculate a number which adequately measures all price risks at the 99,9 % confidence interval over a time horizon of one year under the assumption of a constant level of risk, and adjusted where appropriate to reflect the impact of liquidity, concentrations, hedging and optionality. Institutions shall calculate this number at least weekly.
+> 3. The following risks shall be adequately captured by the model referred to in paragraph 1:
+> (a) the cumulative risk arising from multiple defaults, including different ordering of defaults, in tranched products;
+> (b) credit spread risk, including the gamma and cross-gamma effects;
+> (c) volatility of implied correlations, including the cross effect between spreads and correlations;
+> (d) basis risk, including both of the following:
+> (i) the basis between the spread of an index and those of its constituent single names;
+> (ii) the basis between the impl […truncated by emendrix: 2510 characters omitted…]
 
 **MODIFIED · Art. 381 — Meaning of credit valuation adjustment** · applies from: unchanged
 
@@ -8115,15 +8615,19 @@ Paragraph 3 now refers to paragraph 1, points (a) to (f), instead of points (a) 
 > (d) losses stemming from exposures for which an institution has recognised commercial immovable property as collateral, in each case up to the lower of the pledged amount and 55 % of the property value of the commercial immovable property, unless otherwise decided under Article 124(9), where applicable;
 > (e) overall losses stemming from exposures for which an institution has recognised commercial immovable property as collateral in each case up to the lower of the pledged amount and 100 % of the property value of t […truncated by emendrix: 1277 characters omitted…]
 
-**DELETED · Art. 430b** · applies from: unknown
+**DELETED · Art. 430b — Specific reporting requirements for market risk** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1623`
 
-**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
+Article 430b, which set out specific reporting requirements for market risk including the use of the alternative standardised approach, the alternative internal model approach, and related implementing technical standards, has been removed in its entirety. [Art. 430b, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_430b)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20240709`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 430b
+> Specific reporting requirements for market risk
+> 1. From the date of application of the delegated act referred to in Article 461a, credit institutions that do not meet the conditions set out in Article 94(1) nor the conditions set out in Article 325a(1) shall report, for all their trading book positions and all their non‐trading book positions that are subject to foreign exchange or commodity risks, the results of the calculations based on using the alternative standardised approach set out in Chapter 1a of Title IV of Part Three on the same basis as such institutions report the obligations laid down in points (b)(i) and (c) of Article 92(3).
+> 2. Institutions referred to in paragraph 1 of this Article shall report separately the calculations set out in points (a), (b) and (c) of Article 325c(2) for the portfolio of all trading book positions or non-trading book positions that are subject to foreign exchange and commodity risks.
+> 3. In addition to the requirement set out in paragraph 1 of this Article, from the end of a three-year-period following the date of entry into force of the latest regulatory technical standards referred to in Articles 325bd(7), 325be(3), 325bf(9), 325bg(4), institutions shall report, for those positions assigned to trading desks for which they have been granted permission by the competent authorities to use the alternative internal model approach in accordance with Article 325az(2), the results of the calculations based on using that approac […truncated by emendrix: 1878 characters omitted…]
 
 **MODIFIED · Art. 433 — Frequency and scope of disclosures** · applies from: unchanged
 
@@ -8599,7 +9103,9 @@ Paragraph 2 introduces aggregate disclosure of specific quantitative measures su
 
 *within* `AR 456 PA 1 ALN 1 PTA (d)` · *amended by* `32024R1623`
 
-In point (d) of Article 456(1), the cross-references to Article 123 and Article 147(5) were reformatted, with 'point (c) of Article 123' becoming 'Article 123(1), point (b)' and 'Article 147(5)(a)' becoming 'Article 147(5), point (a)'. [Art. 456, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_456) [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_456)
+In point (d), the cross-reference to point (c) of Article 123 was changed to Article 123(1), point (b), and the reference to Article 147(5)(a) was reformatted as Article 147(5), point (a). [Art. 456, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_456) [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_456)
+
+The rest of the provision, including the other cross-references in point (d) and all other points, remains worded the same. [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_456)
 
 *before* (`02013R0575-20240709`)
 
@@ -8611,10 +9117,9 @@ In point (d) of Article 456(1), the cross-references to Article 123 and Article 
 > (c) amendment of the list of exposure classes in Articles 112 and 147 in order to take account of developments on financial markets;
 > (d) the amount specified in point (c) of Article 123, Article 147(5)(a), Article 153(4) and Article 162(4), to take into account the effects of inflation;
 > (e) the list and classification of the off-balance sheet items in Annexes I and II, in order to take account of developments on financial markets;
-> (f) adjustment of the categories of investment firms in Article 95(1) and Article 96(1) to take account of developments on financial markets;
-> (g) clarification of the requirement laid down in Article 97 to ensure uniform application of this Regulation;
 > (h) amendment of the own funds requirements as set out in Articles 301 to 311 of this Regulation and Articles 50a to 50d of Regulation (EU) No 648/2012 to take account of developments or amendments of the international standards for exposures to a central counterparty;
-> (i) clarification of the […truncated by emendrix: 1290 characters omitted…]
+> (i) clarification of the terms referred to in the exemptions provided for in Article 400;
+> (j) amendment of the capital measure and the total exposure measure of the leverage ratio referred to in Article 429(2) in order to correct any shortcomings discovered on the basis of the […truncated by emendrix: 1037 characters omitted…]
 
 *after* (`02013R0575-20250101`)
 
@@ -8626,10 +9131,9 @@ In point (d) of Article 456(1), the cross-references to Article 123 and Article 
 > (c) amendment of the list of exposure classes in Articles 112 and 147 in order to take account of developments on financial markets;
 > (d) the amount specified in Article 123(1), point (b), Article 147(5), point (a), Article 153(4) and Article 162(4), to take into account the effects of inflation;
 > (e) the list and classification of the off-balance sheet items in Annexes I and II, in order to take account of developments on financial markets;
-> (f) adjustment of the categories of investment firms in Article 95(1) and Article 96(1) to take account of developments on financial markets;
-> (g) clarification of the requirement laid down in Article 97 to ensure uniform application of this Regulation;
 > (h) amendment of the own funds requirements as set out in Articles 301 to 311 of this Regulation and Articles 50a to 50d of Regulation (EU) No 648/2012 to take account of developments or amendments of the international standards for exposures to a central counterparty;
-> (i) clarificatio […truncated by emendrix: 1299 characters omitted…]
+> (i) clarification of the terms referred to in the exemptions provided for in Article 400;
+> (j) amendment of the capital measure and the total exposure measure of the leverage ratio referred to in Article 429(2) in order to correct any shortcomings discovered on the basi […truncated by emendrix: 1046 characters omitted…]
 
 **MODIFIED · Art. 465 — Transitional arrangements for the output floor** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -8669,9 +9173,9 @@ The new text also adds detailed notification, verification and limitation rules,
 
 *within* `AR 493 PA 3 ALN 1 PTA (i)` · *amended by* `32024R1623`
 
-Point (i) of Article 493(3) now describes the exempted off-balance-sheet items using the terms 'bucket 4' and 'bucket 3' instead of the earlier 'medium/low risk' classification for documentary credits and undrawn credit facilities. [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_493) [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_493)
+In point (i) of paragraph 3, the description of the off-balance-sheet documentary credits and undrawn credit facilities was changed from referring to medium/low risk categories to referring to bucket 4 and bucket 3 categories respectively. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_493)
 
-The revised text also adds a qualification limiting the undrawn credit facilities referred to Annex I to those with an original maturity of up to and including one year, a restriction absent from the earlier wording. [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_493)
+The revised text also adds a qualification that the bucket 3 off-balance-sheet undrawn credit facilities must have an original maturity of up to and including one year, a limitation not present in the earlier wording. [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_493)
 
 *before* (`02013R0575-20240709`)
 
@@ -8679,9 +9183,9 @@ The revised text also adds a qualification limiting the undrawn credit facilitie
 > Transitional provisions for large exposures
 > 1. Until 26 June 2021, the provisions on large exposures as laid down in Articles 387 to 403 of this Regulation shall not apply to investment firms, the main business of which consists exclusively of the provision of investment services or activities in relation to the financial instruments set out in points (5), (6), (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU and to which Directive 2004/39/EC of the European Parliament and of the Council
 > Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments amending Council Directives 85/611/EEC and 93/6/EEC and Directive 2000/12/EC of the European Parliament and of the Council and repealing Council Directive 93/22/EEC (OJ L 145, 30.4.2004, p. 1). did not apply on 31 December 2006.
-> 2. By 31 December 2015, the Commission shall, on the basis of public consultations and in the light of discussions with the competent authorities, report to the European Parliament and the Council on:
-> (a) an appropriate regime for the prudential supervision of investment firms whose main business consists exclusively of the provision of investment services or activities in relation to the commodity derivatives or derivatives contracts set out in points 5, 6, 7, 9 and 10 of Section C of Annex I to Directive 2004/39/EC;
-> (b) the desirability of amending Directive 2004/39/EC to create a further category of investment fi […truncated by emendrix: 7122 characters omitted…]
+> 3. By way of derogation from Article 400(2) and (3), Member States may, for a transitional period until the entry into force of any legal act following the review in accordance with Article 507, but not after 31 December 2028, fully or partially exempt the following exposures from the application of Article 395(1):
+> (a) covered bonds as referred to in Article 129;
+> (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those regional government […truncated by emendrix: 6156 characters omitted…]
 
 *after* (`02013R0575-20250101`)
 
@@ -8689,9 +9193,9 @@ The revised text also adds a qualification limiting the undrawn credit facilitie
 > Transitional provisions for large exposures
 > 1. Until 26 June 2021, the provisions on large exposures as laid down in Articles 387 to 403 of this Regulation shall not apply to investment firms, the main business of which consists exclusively of the provision of investment services or activities in relation to the financial instruments set out in points (5), (6), (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU and to which Directive 2004/39/EC of the European Parliament and of the Council
 > Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments amending Council Directives 85/611/EEC and 93/6/EEC and Directive 2000/12/EC of the European Parliament and of the Council and repealing Council Directive 93/22/EEC (OJ L 145, 30.4.2004, p. 1). did not apply on 31 December 2006.
-> 2. By 31 December 2015, the Commission shall, on the basis of public consultations and in the light of discussions with the competent authorities, report to the European Parliament and the Council on:
-> (a) an appropriate regime for the prudential supervision of investment firms whose main business consists exclusively of the provision of investment services or activities in relation to the commodity derivatives or derivatives contracts set out in points 5, 6, 7, 9 and 10 of Section C of Annex I to Directive 2004/39/EC;
-> (b) the desirability of amending Directive 2004/39/EC to create a further category of investment fi […truncated by emendrix: 7166 characters omitted…]
+> 3. By way of derogation from Article 400(2) and (3), Member States may, for a transitional period until the entry into force of any legal act following the review in accordance with Article 507, but not after 31 December 2028, fully or partially exempt the following exposures from the application of Article 395(1):
+> (a) covered bonds as referred to in Article 129;
+> (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those regional government […truncated by emendrix: 6200 characters omitted…]
 
 **INSERTED · Art. 494d — Reversion to less sophisticated approaches** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -8712,11 +9216,13 @@ A new Article 494d has been added, allowing an institution to revert to less sop
 
 **MODIFIED · Art. 495 — Treatment of equity exposures under the IRB Approach** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 495 PA 1 ALN 1`, `AR 495 PA 1 ALN 1 PTA (a)`, `AR 495 PA 1 ALN 1 PTA (b)`, `AR 495 PA 1 ALN 2`, `AR 495 PA 1 ALN 3`, `AR 495 PA 1 ALN 4`, `AR 495 PA 1 ALN 5`, `AR 495 PA 2 ALN 1`, `AR 495 PA 2 ALN 2`, `AR 495 PA 2 ALN 3`, `AR 495 PA 3 ALN 1`, `AR 495 PA 3 ALN 2`, `AR 495 PA 3 ALN 3`, `AR 495 PA 4` · *dates* -2007-12-31 -2014-06-30 -2017-12-31 +2024-07-08 +2024-12-31 +2029-12-31 · *amended by* `32024R1623`
+*within* `AR 495 PA 1 ALN 1`, `AR 495 PA 1 ALN 1 PTA (a)`, `AR 495 PA 1 ALN 1 PTA (b)`, `AR 495 PA 1 ALN 2`, `AR 495 PA 1 ALN 3`, `AR 495 PA 1 ALN 4`, `AR 495 PA 1 ALN 5`, `AR 495 PA 2`, `AR 495 PA 3 ALN 1`, `AR 495 PA 3 ALN 2`, `AR 495 PA 3 ALN 3`, `AR 495 PA 4` · *dates* -2007-12-31 -2014-06-30 -2017-12-31 +2024-07-08 +2024-12-31 +2029-12-31 · *amended by* `32024R1623`
 
-The provision no longer describes a competent-authority exemption for equity exposures held as at 31 December 2007 or a matching risk-weight rule for domestic-currency sovereign exposures, and it removes the earlier mandate for EBA to draft regulatory technical standards on that exemption by 30 June 2014. [Art. 495, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_495)
+The provision was rewritten from a temporary exemption mechanism, allowing competent authorities to exclude certain equity exposures held before 31 December 2007 from IRB treatment until 31 December 2017, into a new calculation framework requiring institutions with IRB permission for equity exposures to compute a risk-weighted exposure amount as the higher of two specified calculations until 31 December 2029. [Art. 495, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_495) [Art. 495, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_495)
 
-Instead the text now sets out, for institutions permitted to use the IRB Approach for equity exposures, a calculation of the risk-weighted exposure amount as the higher of two amounts referencing Article 495a and the version of the Regulation applicable on 8 July 2024, an alternative option to apply Article 133 treatment, an expected-loss calculation tied to the 8 July 2024 versions of Article 158 and related provisions, and a bar on competent authorities granting new IRB permission for equity exposures after 31 December 2024, all running until 31 December 2029. [Art. 495, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_495)
+The new text adds an alternative option to instead apply the treatment under Article 133 to all equity exposures until 31 December 2029, disapplies the reversion conditions of Article 149 in that case, and sets out expected loss and deduction calculations referencing the version of the Regulation applicable on 8 July 2024. [Art. 495, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_495)
+
+The former provisions on EBA's regulatory technical standards and the 30 June 2014 submission deadline were removed, and a new paragraph was added barring competent authorities from granting new permissions to use the IRB Approach for equity exposures after 31 December 2024. [Art. 495, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_495) [Art. 495, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_495)
 
 *before* (`02013R0575-20240709`)
 
@@ -8727,7 +9233,7 @@ Instead the text now sets out, for institutions permitted to use the IRB Approac
 > If an acquisition increases the proportional share of ownership in a specific holding the part of the holding which constitutes the excess shall not be subject to the exemption. Nor shall the exemption apply to holdings that were originally subject to the exemption, but have been sold and then bought back.
 > Equity exposures subject to this provision shall be subject to the capital requirements calculated in accordance with the Standardised Approach under Part Three, Title II, Chapter 2 and the requirements set out in Title IV of Part Three, as applicable.
 > Competent authorities shall notify the Commission and EBA of the implementation of this paragraph.
-> 2. In the calculation of risk-weighted exposure amounts for the purpos […truncated by emendrix: 790 characters omitted…]
+> 3. EBA shall develop draft regulatory technical standards to specify t […truncated by emendrix: 393 characters omitted…]
 
 *after* (`02013R0575-20250101`)
 

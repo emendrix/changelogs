@@ -142,19 +142,19 @@
         "2024-12-24",
         "2025-01-01"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32013R0575/changes/02013R0575-20250101.json",
-      "sha256": "f72d7acdfe211c42f4f32a59893677d09d029f8e83adbc1bb256fc588d09d4bb",
+      "sha256": "59ac46106168aa6915053ded82ac0a90023bbe7236c945b3968c7b38aaac6f37",
       "diff_only": false,
       "counts": {
-        "touched": 281,
-        "substantive": 268,
+        "touched": 303,
+        "substantive": 301,
         "date_only": 0,
-        "textless": 13,
-        "disputed": 39,
+        "textless": 2,
+        "disputed": 50,
         "quoted": 0,
-        "unexplained": 13
+        "unexplained": 2
       },
       "repairs": [
         {
@@ -172,23 +172,16 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
       "metadata_only_units": [
-        "AR 27",
-        "AR 119",
-        "AR 155",
-        "AR 167",
-        "AR 194",
-        "AR 202",
-        "AR 217",
-        "AR 225",
-        "AR 325ab",
         "AR 325bq",
-        "AR 325s",
-        "AR 352",
-        "AR 430b"
+        "AR 325s"
       ],
       "instruction_only_units": []
     },
@@ -2285,21 +2278,7 @@
         "changed_within": [
           "AR 104 PA 1 ALN 1",
           "AR 104 PA 1 ALN 2",
-          "AR 104 PA 2 ALN 1",
-          "AR 104 PA 2 ALN 1 PTA (a)",
-          "AR 104 PA 2 ALN 1 PTA (b)",
-          "AR 104 PA 2 ALN 1 PTA (c)",
-          "AR 104 PA 2 ALN 1 PTA (c) PTI (i)",
-          "AR 104 PA 2 ALN 1 PTA (c) PTI (ii)",
-          "AR 104 PA 2 ALN 1 PTA (c) PTI (iii)",
-          "AR 104 PA 2 ALN 1 PTA (d)",
-          "AR 104 PA 2 ALN 1 PTA (e)",
-          "AR 104 PA 2 ALN 1 PTA (f)",
-          "AR 104 PA 2 ALN 1 PTA (g)",
-          "AR 104 PA 2 ALN 1 PTA (h)",
-          "AR 104 PA 2 ALN 1 PTA (i)",
-          "AR 104 PA 2 ALN 2",
-          "AR 104 PA 2 ALN 3",
+          "AR 104 PA 2",
           "AR 104 PA 3",
           "AR 104 PA 4",
           "AR 104 PA 5",
@@ -3591,24 +3570,27 @@
         "version": "02013R0575-20250101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2025-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 119 PA 2",
+          "AR 119 PA 3"
+        ],
         "occurrence": 1
       },
       {
@@ -4641,7 +4623,7 @@
           "32024R1623"
         ],
         "changed_within": [
-          "AR 129 PA 1 ALN 4",
+          "AR 129 PA 1 ALN 3",
           "AR 129 PA 3 ALN 2",
           "AR 129 PA 4 ALN 1",
           "AR 129 PA 5 ALN 1",
@@ -5913,6 +5895,9 @@
           "AR 147 PA 2 ALN 1 PTA (d) PTI (iii)",
           "AR 147 PA 2 ALN 1 PTA (d) PTI (iv)",
           "AR 147 PA 2 ALN 1 PTA (ea)",
+          "AR 147 PA 3 ALN 1 PTA (a)",
+          "AR 147 PA 4 ALN 1 PTA (a)",
+          "AR 147 PA 4 ALN 1 PTA (b)",
           "AR 147 PA 5 ALN 1 PTA (a) PTI (ii)",
           "AR 147 PA 5 ALN 1 PTA (a) PTI (iii)",
           "AR 147 PA 5 ALN 1 PTA (c)",
@@ -5997,9 +5982,12 @@
         },
         "text": "both",
         "in_force": "2025-01-01",
-        "applies_from": "unchanged",
+        "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
+        "dates_removed": [
+          "2013-01-01",
+          "2014-12-31"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
@@ -6010,7 +5998,10 @@
           "AR 148 PA 1 ALN 2",
           "AR 148 PA 1 ALN 3",
           "AR 148 PA 2 ALN 1",
-          "AR 148 PA 3 ALN 1"
+          "AR 148 PA 3 ALN 1",
+          "AR 148 PA 4",
+          "AR 148 PA 5",
+          "AR 148 PA 6"
         ],
         "occurrence": 1
       },
@@ -6142,7 +6133,9 @@
         "dates_added": [
           "2028-07-10"
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "2014-12-31"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
@@ -6161,7 +6154,10 @@
           "AR 150 PA 1 ALN 1 PTA (i)",
           "AR 150 PA 1 ALN 1 PTA (j)",
           "AR 150 PA 1 ALN 2",
-          "AR 150 PA 2a"
+          "AR 150 PA 2a",
+          "AR 150 PA 2",
+          "AR 150 PA 3",
+          "AR 150 PA 4"
         ],
         "occurrence": 1
       },
@@ -6275,7 +6271,8 @@
           "AR 151 PA 8 ALN 1 PTA (b)",
           "AR 151 PA 8 ALN 1 PTA (c)",
           "AR 151 PA 9 ALN 1",
-          "AR 151 PA 11"
+          "AR 151 PA 11",
+          "AR 151 PA 4"
         ],
         "occurrence": 1
       },
@@ -6464,7 +6461,8 @@
           "AR 153",
           "AR 153 PA 1 ALN 1",
           "AR 153 PA 1 ALN 1 PTI (iii)",
-          "AR 153 PA 2 ALN 1"
+          "AR 153 PA 2 ALN 1",
+          "AR 153 PA 3"
         ],
         "occurrence": 1
       },
@@ -6619,7 +6617,8 @@
           "AR 154 PA 4 ALN 2 PTA (d)",
           "AR 154 PA 4 ALN 2 PTA (e)",
           "AR 154 PA 4 ALN 3",
-          "AR 154 PA 4 ALN 4"
+          "AR 154 PA 4 ALN 4",
+          "AR 154 PA 2"
         ],
         "occurrence": 1
       },
@@ -6707,20 +6706,20 @@
         "version": "02013R0575-20250101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2025-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
@@ -6891,7 +6890,10 @@
         "changed_within": [
           "AR 158 PA 5 ALN 1",
           "AR 158 PA 5 ALN 2",
-          "AR 158 PA 5 ALN 3"
+          "AR 158 PA 5 ALN 3",
+          "AR 158 PA 7",
+          "AR 158 PA 8",
+          "AR 158 PA 9"
         ],
         "occurrence": 1
       },
@@ -7113,7 +7115,8 @@
           "AR 160 PA 4 ALN 1 PTA (b)",
           "AR 160 PA 6 ALN 1",
           "AR 160 PA 7 ALN 1",
-          "AR 160 PA 7 ALN 2"
+          "AR 160 PA 7 ALN 2",
+          "AR 160 PA 5"
         ],
         "occurrence": 1
       },
@@ -7169,6 +7172,7 @@
           "AR 161 PA 1 ALN 1 PTA (aa)",
           "AR 161 PA 1 ALN 1 PTA (e)",
           "AR 161 PA 1 ALN 1 PTA (g)",
+          "AR 161 PA 1 ALN 1 PTA (c)",
           "AR 161 PA 3 ALN 1",
           "AR 161 PA 4 ALN 1",
           "AR 161 PA 5",
@@ -7433,7 +7437,8 @@
           "AR 164 PA 6 ALN 1",
           "AR 164 PA 6 ALN 2",
           "AR 164 PA 6 ALN 3",
-          "AR 164 PA 7 ALN 1"
+          "AR 164 PA 7 ALN 1",
+          "AR 164 PA 3"
         ],
         "occurrence": 1
       },
@@ -7533,6 +7538,28 @@
     ],
     "AR 165": [
       {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
+      {
         "version": "02013R0575-20130628",
         "change_type": "MODIFIED",
         "previous_location": null,
@@ -7591,7 +7618,8 @@
           "AR 166 PA 8 ALN 4",
           "AR 166 PA 8a",
           "AR 166 PA 8b",
-          "AR 166 PA 8c"
+          "AR 166 PA 8c",
+          "AR 166 PA 10"
         ],
         "occurrence": 1
       },
@@ -7630,20 +7658,20 @@
         "version": "02013R0575-20250101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2025-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
@@ -8007,7 +8035,8 @@
           "32024R1623"
         ],
         "changed_within": [
-          "AR 177 PA 2a"
+          "AR 177 PA 2a",
+          "AR 177 PA 3"
         ],
         "occurrence": 1
       }
@@ -8199,7 +8228,8 @@
           "AR 18 PA 4 ALN 1",
           "AR 18 PA 6 ALN 2",
           "AR 18 PA 7 ALN 1",
-          "AR 18 PA 8 ALN 1"
+          "AR 18 PA 8 ALN 1",
+          "AR 18 PA 2"
         ],
         "occurrence": 1
       },
@@ -8633,9 +8663,11 @@
         },
         "text": "both",
         "in_force": "2025-01-01",
-        "applies_from": "unchanged",
+        "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
+        "dates_removed": [
+          "2014-12-31"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
@@ -8649,7 +8681,8 @@
           "AR 183 PA 1 ALN 3",
           "AR 183 PA 1a",
           "AR 183 PA 3 ALN 3",
-          "AR 183 PA 4 ALN 1"
+          "AR 183 PA 4 ALN 1",
+          "AR 183 PA 6"
         ],
         "occurrence": 1
       },
@@ -8682,6 +8715,28 @@
     ],
     "AR 186": [
       {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
+      {
         "version": "02013R0575-20130628",
         "change_type": "MODIFIED",
         "previous_location": null,
@@ -8706,7 +8761,53 @@
         "occurrence": 1
       }
     ],
+    "AR 187": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
     "AR 188": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
       {
         "version": "02013R0575-20130628",
         "change_type": "MODIFIED",
@@ -8900,24 +9001,28 @@
         "version": "02013R0575-20250101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2025-01-01",
         "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "dates_removed": [
+          "2014-09-30"
+        ],
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 194 PA 10"
+        ],
         "occurrence": 1
       }
     ],
@@ -9247,6 +9352,7 @@
         ],
         "changed_within": [
           "AR 20 PA 1 ALN 1 PTA (a)",
+          "AR 20 PA 1 ALN 3",
           "AR 20 PA 6 ALN 1"
         ],
         "occurrence": 1
@@ -9429,20 +9535,20 @@
         "version": "02013R0575-20250101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2025-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
@@ -9608,6 +9714,7 @@
         ],
         "changed_within": [
           "AR 208 PA 3 ALN 1 PTA (b)",
+          "AR 208 PA 3 ALN 2",
           "AR 208 PA 3a",
           "AR 208 PA 5 ALN 1",
           "AR 208 PA 5 ALN 2"
@@ -9854,20 +9961,20 @@
         "version": "02013R0575-20250101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2025-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
@@ -10123,7 +10230,8 @@
           "AR 221 PA 2 ALN 1 PTA (a)",
           "AR 221 PA 2 ALN 1 PTA (b)",
           "AR 221 PA 3 ALN 1",
-          "AR 221 PA 3 ALN 2"
+          "AR 221 PA 3 ALN 2",
+          "AR 221 PA 8"
         ],
         "occurrence": 1
       },
@@ -10401,20 +10509,20 @@
         "version": "02013R0575-20250101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2025-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
@@ -11239,6 +11347,28 @@
     ],
     "AR 240": [
       {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
+      {
         "version": "02013R0575-20130628",
         "change_type": "MODIFIED",
         "previous_location": null,
@@ -11261,6 +11391,30 @@
           "AR 240 ALN 1",
           "AR 240 ALN 1 PTA (b)"
         ],
+        "occurrence": 1
+      }
+    ],
+    "AR 241": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
         "occurrence": 1
       }
     ],
@@ -12919,24 +13073,26 @@
         "version": "02013R0575-20250101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2025-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 27 PA 1 ALN 1 PTA (a) PTI (v)"
+        ],
         "occurrence": 1
       },
       {
@@ -16768,7 +16924,8 @@
           "AR 325a PA 2 ALN 2",
           "AR 325a PA 2 ALN 3",
           "AR 325a PA 5 ALN 1",
-          "AR 325a PA 6 ALN 1"
+          "AR 325a PA 6 ALN 1",
+          "AR 325a PA 8"
         ],
         "occurrence": 1
       },
@@ -16852,24 +17009,26 @@
         "version": "02013R0575-20250101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2025-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 325ab PA 2"
+        ],
         "occurrence": 1
       },
       {
@@ -18000,7 +18159,8 @@
         "changed_within": [
           "AR 325ax PA 1 ALN 1",
           "AR 325ax PA 2 ALN 1",
-          "AR 325ax PA 6 ALN 1"
+          "AR 325ax PA 6 ALN 1",
+          "AR 325ax PA 3"
         ],
         "occurrence": 1
       },
@@ -18702,7 +18862,8 @@
           "AR 325bg PA 2 ALN 1",
           "AR 325bg PA 3 ALN 1",
           "AR 325bg PA 4 ALN 1 PTA (a)",
-          "AR 325bg PA 4 ALN 1 PTA (b)"
+          "AR 325bg PA 4 ALN 1 PTA (b)",
+          "AR 325bg PA 4 ALN 1 PTA (e)"
         ],
         "occurrence": 1
       },
@@ -18775,9 +18936,11 @@
         },
         "text": "both",
         "in_force": "2025-01-01",
-        "applies_from": "unchanged",
+        "applies_from": "unknown",
         "dates_added": [],
-        "dates_removed": [],
+        "dates_removed": [
+          "2020-09-28"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
@@ -18787,7 +18950,8 @@
           "AR 325bh PA 1 ALN 1 PTA (d)",
           "AR 325bh PA 1 ALN 1 PTA (h)",
           "AR 325bh PA 1 ALN 1 PTA (i)",
-          "AR 325bh PA 2 ALN 1"
+          "AR 325bh PA 2 ALN 1",
+          "AR 325bh PA 3"
         ],
         "occurrence": 1
       },
@@ -20879,24 +21043,26 @@
         "version": "02013R0575-20250101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2025-01-01",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 352 PA 2"
+        ],
         "occurrence": 1
       },
       {
@@ -20977,6 +21143,7 @@
         "changed_within": [
           "AR 36 PA 1 ALN 1 PTA (d)",
           "AR 36 PA 1 ALN 1 PTA (k) PTI (vi)",
+          "AR 36 PA 1 ALN 1 PTA (k) PTI (v)",
           "AR 36 PA 5"
         ],
         "occurrence": 1
@@ -21168,6 +21335,7 @@
         ],
         "changed_within": [
           "AR 361 ALN 1 PTA (b)",
+          "AR 361 ALN 1 PTA (c)",
           "AR 361 ALN 2"
         ],
         "occurrence": 1
@@ -21197,7 +21365,125 @@
         "occurrence": 1
       }
     ],
+    "AR 362": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 363": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 364": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 365": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
     "AR 366": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
       {
         "version": "02013R0575-20130628",
         "change_type": "MODIFIED",
@@ -21220,6 +21506,78 @@
         "changed_within": [
           "AR 366 PA 5 ALN 1"
         ],
+        "occurrence": 1
+      }
+    ],
+    "AR 367": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 368": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 369": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
         "occurrence": 1
       }
     ],
@@ -21252,7 +21610,77 @@
         "occurrence": 1
       }
     ],
+    "AR 370": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 371": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
     "AR 372": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      },
       {
         "version": "02013R0575-20130628",
         "change_type": "MODIFIED",
@@ -21275,6 +21703,126 @@
         "changed_within": [
           "AR 372 ALN 1"
         ],
+        "occurrence": 1
+      }
+    ],
+    "AR 373": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 374": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 375": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 376": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
+        "occurrence": 1
+      }
+    ],
+    "AR 377": [
+      {
+        "version": "02013R0575-20250101",
+        "change_type": "DELETED",
+        "previous_location": null,
+        "disputed": true,
+        "dispute_reason": "metadata_silent",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "absent",
+          "instruction_parse": "unavailable"
+        },
+        "text": "before",
+        "in_force": null,
+        "applies_from": "unknown",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [],
+        "changed_within": [],
         "occurrence": 1
       }
     ],
@@ -23243,6 +23791,7 @@
           "AR 4 PA 1 ALN 1 PO 26 PTA (a)",
           "AR 4 PA 1 ALN 1 PO 26 PTA (b)",
           "AR 4 PA 1 ALN 1 PO 26a",
+          "AR 4 PA 1 ALN 1 PO 27 PTA (c)",
           "AR 4 PA 1 ALN 1 PO 28",
           "AR 4 PA 1 ALN 1 PO 35",
           "AR 4 PA 1 ALN 1 PO 37",
@@ -23288,6 +23837,8 @@
           "AR 4 PA 1 ALN 1 PO 153",
           "AR 4 PA 1 ALN 1 PO 154",
           "AR 4 PA 1 ALN 1 PO 155",
+          "AR 4 PA 1 ALN 1 PO 12",
+          "AR 4 PA 1 ALN 1 PO 79",
           "AR 4 PA 1 ALN 2",
           "AR 4 PA 1 ALN 3",
           "AR 4 PA 1 ALN 4",
@@ -27162,20 +27713,20 @@
         "version": "02013R0575-20250101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "unavailable"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2025-01-01",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R1623"
         ],
@@ -31209,9 +31760,7 @@
           "AR 495 PA 1 ALN 3",
           "AR 495 PA 1 ALN 4",
           "AR 495 PA 1 ALN 5",
-          "AR 495 PA 2 ALN 1",
-          "AR 495 PA 2 ALN 2",
-          "AR 495 PA 2 ALN 3",
+          "AR 495 PA 2",
           "AR 495 PA 3 ALN 1",
           "AR 495 PA 3 ALN 2",
           "AR 495 PA 3 ALN 3",
@@ -36797,7 +37346,8 @@
           "AR 89 PA 1 ALN 1",
           "AR 89 PA 1 ALN 1 PTA (a)",
           "AR 89 PA 1 ALN 1 PTA (b)",
-          "AR 89 PA 2 ALN 1"
+          "AR 89 PA 2 ALN 1",
+          "AR 89 PA 4"
         ],
         "occurrence": 1
       }
