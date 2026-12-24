@@ -2073,7 +2073,7 @@ The rest of the Annex text shown, including the numbered restriction entries, is
 
 - **Act** `eu:32006R1907` · **In force** 2018-05-24 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20180509` · `v2` = `02006R1907-20181201`
 
@@ -2085,9 +2085,11 @@ The rest of the Annex text shown, including the numbered restriction entries, is
 
 Table entries: 56 added, 1 amended, 0 removed: Entry 28, Entry 72, Index No 048-012-00-5, Index No 048-013-00-0, Index No 048-014-00-6, Index No 605-001-00-5, Index No 606-151-00-4, Index No 607-123-00-4, Index No 607-721-00-5, Index No 612-290-00-1 and 47 more
 
-Entries 28, 29 and 30 have been rewritten from a longer form listing separate table-based classification categories (Table 3.1 carcinogen/mutagen/reproductive toxicant categories 1A/1B and Table 3.2 categories 1/2) with each Appendix reference spelled out on its own line, into a single condensed sentence per entry that refers only to categories 1A or 1B in Part 3 of Annex VI and cites the corresponding Appendix pair. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20180509#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
+Entries 28, 29 and 30 were rewritten from separate multi-line descriptions naming both the Regulation (EC) No 1272/2008 category labels and the older Table 3.2 risk-phrase category labels, each pointing to its own Appendix, into a single shortened sentence per entry that refers only to the Regulation (EC) No 1272/2008 category 1A/1B classification and the corresponding pair of Appendices. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20180509#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
 
-The wood-treatment derogation text under entry 31 also differs, with the after text adding detail on permitted benzo[a]pyrene and water-extractable phenol concentrations, packaging size and labelling requirements for substances used in industrial installations or by professionals, but this portion of the text is truncated in both versions so the full extent of the change cannot be described. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20180509#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
+The wording that previously cross-referenced the carcinogen, mutagen and reproductive-toxicant Table 3.1 and Table 3.2 category terminology separately for each Appendix (1 through 6) no longer appears, and is replaced by the shorter phrasing naming the Appendices in pairs. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20180509#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
+
+The text shown is truncated beyond this point in both versions, so further differences appearing later in the Annex and its appendices cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
 
 *before* (`02006R1907-20180509`)
 
@@ -2111,7 +2113,7 @@ The wood-treatment derogation text under entry 31 also differs, with the after t
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 567458 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 514419 characters omitted…]
 
 *after* (`02006R1907-20181201`)
 
@@ -2135,7 +2137,7 @@ The wood-treatment derogation text under entry 31 also differs, with the after t
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 576175 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 523136 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20181201 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20180509 -->
