@@ -5998,7 +5998,7 @@ The after text adds a new paragraph 3 requiring Member States that grant such na
 ### `02013R1308-20170801` → `02013R1308-20180101`
 
 - **Act** `eu:32013R1308` · **In force** 2018-01-01 · **Detected** 2026-09-04
-- **Touched** 25 provisions — 25 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Touched** 25 provisions — 25 substantive · 0 date-only · 0 with no text · **4 disputed**
 - **Diff** 1 inserted · 21 modified · 3 deleted · 0 renumbered · 0 deferred · 221 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20170801` · `v2` = `02013R1308-20180101`
@@ -6521,8 +6521,6 @@ Paragraph 5 is reworded so the derogation now refers to paragraphs 1 and 1a and 
 
 *amended by* `32017R2393`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
-
 The provision setting out rules for contractual negotiations by recognised producer organisations in the olive oil sector, including the conditions under which such negotiations could occur and the thresholds and notification requirements attached to them, no longer appears in the later version of the text. [Art. 169, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_169)
 
 *before* (`02013R1308-20170801`)
@@ -6602,8 +6600,6 @@ All of its provisions, including the list of covered products, the conditions fo
 **INSERTED · Art. 172a — Value-sharing** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32017R2393`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This provision is entirely new, introducing a possibility for farmers, including associations of farmers, and their first purchaser to agree on value-sharing clauses covering market bonuses and losses, which set out how changes in relevant market prices for the products concerned or other commodity markets are to be allocated between them. [Art. 172a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#art_172a)
 
