@@ -62,10 +62,10 @@
       "in_force": [
         "2024-11-20"
       ],
-      "updated_on": "2026-09-04",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32019R1009/changes/02019R1009-20241120.json",
-      "sha256": "1eb506738e5bb674c696f729883c906e63d5bf1242c075179510261a99e7eaad",
+      "sha256": "f95d995a823413825da5f58896e03b07971ddd9bbb5332ff18f4d63847df5f64",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -76,8 +76,13 @@
         "quoted": 0,
         "unexplained": 0
       },
-      "repairs": [],
-      "evidence": false,
+      "repairs": [
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
+        }
+      ],
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     },

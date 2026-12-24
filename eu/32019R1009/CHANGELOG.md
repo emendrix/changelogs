@@ -239,14 +239,14 @@ In point 7(b), the reference to the requirements of Part II, section CMC 1, poin
 ### `02019R1009-20241117` → `02019R1009-20241120`
 
 - **Act** `eu:32019R1009` · **In force** 2024-11-20 · **Detected** 2026-09-04
-- **Touched** 3 provisions — 3 substantive · 0 date-only · **0 disputed**
+- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02019R1009-20241117` · `v2` = `02019R1009-20241120`
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — Product Function Categories (PFCs) of EU fertilising products** · applies from: unchanged
 
 *within* `AN I` · *amended by* `32024R2786`
 
@@ -344,15 +344,15 @@ The visible portion of the text is truncated at the same point in both versions,
 > 1. This Part sets out the requirements related to the PFCs to which EU fertilising products belong by virtue of their claimed function.
 > 2. The requirements l […truncated by emendrix: 41362 characters omitted…]
 
-**MODIFIED · Annex II — ANNEX II** · applies from: unchanged
+**MODIFIED · Annex II — Component Material Categories (CMCs)** · applies from: unchanged
 
 *within* `AN II`, `AN II PO 6`, `AN II PO 6 PTA (a)`, `AN II PO 6 PTA (b)`, `AN II PO 7`, `AN II PO 2a`, `AN II PO 8`, `AN II PO 10`, `AN II PO 15` · *amended by* `32024R2786`, `32024R2787`
 
-The AFTER text adds a new point 6 to CMC 3 allowing compliance with the PAH16 limit in point 4(a) to be presumed without testing where it certainly and uncontestably follows from the nature or recovery process of the compost or the manufacturing process, under the manufacturer's responsibility. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
+The CMC 3 compost provisions gain a new point 6 allowing compliance with the PAH16 limit in point 4(a) to be presumed without testing where this follows certainly and uncontestably from the nature or recovery process of the compost or the manufacturing process, under the manufacturer's responsibility. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
 
-A corresponding new point 7 is added to CMC 5 permitting the same presumption-without-verification approach for the PAH16 limit in point 4, applied to the digestate or its fraction. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
+The CMC 5 digestate provisions similarly gain a new point 7 permitting the same kind of presumption of compliance without verification for the PAH16 limit in point 4, covering the digestate or its fraction or the manufacturing process. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
 
-CMC 9 is expanded with a new point 1a allowing mulch film polymers for PFC 3 products, together with new points 2a and 4 setting biodegradability and earthworm chronic toxicity requirements for that polymer, and point 3 is revised to extend its toxicity testing requirements to the polymer referred to in point 1a, with a new Appendix 2 setting out detailed biodegradability criteria for mulch film polymers; none of this appears in the BEFORE text. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
+The CMC 9 provisions on polymers other than nutrient polymers add a new point 1a allowing mulch film polymers in PFC 3 products, a new point 2a applying the biodegradability criteria of a new Appendix 2 to such mulch film polymers, extended toxicity testing requirements in point 3 and a new earthworm chronic toxicity test in point 4, alongside the detailed new Appendix 2 setting out biodegradability test methods and criteria, none of which appear in the earlier text. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
 
 *before* (`02019R1009-20241117`)
 
@@ -382,7 +382,7 @@ CMC 9 is expanded with a new point 1a allowing mulch film polymers for PFC 3 pro
 > This Part defines the component materials of which EU fertilising products shall solely consist.
 > CMC 1: VIRGIN MATERIAL SUBSTANCES AND MIXTURES
 > 1. An EU fertilising product may contain substances and mixtures, except
-> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 70110 characters omitted…]
+> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 69552 characters omitted…]
 
 *after* (`02019R1009-20241120`)
 
@@ -412,17 +412,17 @@ CMC 9 is expanded with a new point 1a allowing mulch film polymers for PFC 3 pro
 > This Part defines the component materials of which EU fertilising products shall solely consist.
 > CMC 1: VIRGIN MATERIAL SUBSTANCES AND MIXTURES
 > 1. An EU fertilising product may contain substances and mixtures, except
-> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 77480 characters omitted…]
+> The exclusion of a material from CMC 1 does not prevent it from being an eligible component mat […truncated by emendrix: 76922 characters omitted…]
 
-**MODIFIED · Annex III — ANNEX III** · applies from: unchanged
+**MODIFIED · Annex III — Labelling requirements** · applies from: unchanged
 
 *within* `AN III`, `AN III PO 1 PTA (fa)` · *amended by* `32024R2786`, `32024R2787`
 
-A new point (fa) has been inserted into Part I, point 1 of Annex III, adding labelling requirements specific to products belonging to PFC 3 that contain a polymer referred to in Part II, section CMC 9, point 1a, of Annex II. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III)
+A new point (fa) has been inserted into Part I, point 1 of Annex III, adding labelling requirements for products belonging to PFC 3 that contain a polymer referred to in Part II, section CMC 9, point 1a, of Annex II. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III)
 
-This new point (fa) requires a stated functionality period tied to use instructions, an instruction on buffer zones or a default 3 m distance from surface water bodies, and an instruction on handling mulch films after their functionality period or, absent national measures, on incorporating and keeping the product buried in soil. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III)
+This new point requires stating the functionality period of the soil improver, an instruction on buffer zones or a minimum 3 m distance from surface water bodies, and an instruction on following national measures for handling mulch films or otherwise incorporating and keeping the product buried after its functionality period. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III)
 
-The remainder of Annex III, including the rest of Part I and Parts II and III as shown, is unchanged between the two versions. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III)
+No equivalent point (fa) appears in the earlier version of Part I, point 1 of this Annex. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
 
 *before* (`02019R1009-20241117`)
 
@@ -439,7 +439,7 @@ The remainder of Annex III, including the rest of Part I and Parts II and III as
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (g) any relevant information on measures recommended to manage risks to human, animal or plant health, to safety or to the environment; and
-> (h) a list of all ingredients ab […truncated by emendrix: 46619 characters omitted…]
+> (h) a list of all ingredients ab […truncated by emendrix: 45367 characters omitted…]
 
 *after* (`02019R1009-20241120`)
 
@@ -456,7 +456,7 @@ The remainder of Annex III, including the rest of Part I and Parts II and III as
 > (e) recommended storage conditions;
 > (f) for products containing a polymer belonging to CMC 9 in Part II of Annex II, the time period following use during which the nutrient release is being controlled or the water retention capacity is being increased (the functionality period), which shall not be longer than the period between two applications in accordance with the use instructions referred to in point (d);
 > (fa) for products belonging to PFC 3 containing a polymer referred to in Part II, section CMC 9, point 1a, of Annex II:
-> (a) the time period following use during which the s […truncated by emendrix: 47648 characters omitted…]
+> (a) the time period following use during which the s […truncated by emendrix: 46339 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1009-20241120 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1009-20241117 -->
