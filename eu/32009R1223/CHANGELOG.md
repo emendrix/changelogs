@@ -2396,13 +2396,13 @@ The text shown is truncated in both versions, so any further differences in the 
 
 *within* `AN III` · *dates* +2005-09-07 +2019-11-27 +2020-02-27 · *amended by* `32019R0831`, `32019R1966`, `32019R0698`
 
-Table entries: 3 added, 1 amended, 0 removed: Reference number 12, Reference number 310, Reference number 311, Reference number 312
+Table entries: 3 added, 1 amended, 5 removed: Reference number 1a, Reference number 1b, Reference number 7, Reference number 12, Reference number 13, Reference number 51, Reference number 310, Reference number 311, Reference number 312
 
-The footnote referencing Directive 2005/36/EC is expanded from a bare journal citation into a full description naming the Directive and its subject before giving the same Official Journal reference. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
+The BEFORE text includes several introductory footnote-style lines, such as a cross-reference to Annex V No. 5 and a note that a limit applies only above 0,05 % concentration, that are removed in the AFTER text, while a new footnote citing Directive 2005/36/EC by its full title and date is added along with new footnotes referencing Annex V entry 32 and application dates of 27 November 2019 and 27 February 2020 tied to 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
 
-Two new footnotes are added covering 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one, one stating a placing-on-the-market cutoff of 27 November 2019 and the other a making-available cutoff of 27 February 2020, along with a new footnote pointing to Annex V, entry 32 for preservative use. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
+Within the table itself, entry 1a/1b (boric acid, borates and tetraborates) and entry 7 (dichloromethane) are no longer present in the AFTER text, the heading of entry 12 now adds an exception for substances listed as Nos 1397, 1398 and 1399 in Annex II, and entry 13 (formaldehyde in nail hardening products) and entry 51 (quinolin-8-ol and its sulphate) are also absent from the AFTER text, while new entries 56, 57 and 58 appear covering magnesium fluoride, strontium chloride hexahydrate and strontium acetate hemihydrate. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
 
-Entry 12 on hydrogen peroxide and related compounds now carries an added exception excluding substances numbered 1397, 1398 and 1399 in Annex II, and its wording on dental-practitioner supervision is reformatted, whereas the earlier version contained neither the exclusion nor that reformatting. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
+The remainder of the table beyond entry 58 is cut off in the supplied AFTER text, so further differences past that point cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
 
 *before* (`02009R1223-20180801`)
 
@@ -2411,7 +2411,6 @@ Entry 12 on hydrogen peroxide and related compounds now carries an added excepti
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -2422,16 +2421,16 @@ Entry 12 on hydrogen peroxide and related compounds now carries an added excepti
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 158188 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 157951 characters omitted…]
 
 *after* (`02009R1223-20190617`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -2442,19 +2441,21 @@ Entry 12 on hydrogen peroxide and related compounds now carries an added excepti
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> Directive […truncated by emendrix: 159361 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maxim […truncated by emendrix: 157006 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN V`, `AN V SCT 2` · *dates* +2019-06-17 +2019-09-17 · *amended by* `32019R0831`, `32018R1847`
 
-Table entries: 0 added, 2 amended, 0 removed: Reference number 7, Reference number 28
+Table entries: 0 added, 2 amended, 4 removed: Reference number 5, Reference number 7, Reference number 28, Reference number 31, Reference number 40, Reference number 41
 
-The preamble text about formaldehyde-releasing substances in the finished-product warning rule was reworded slightly, dropping the phrase referring to formaldehyde itself as a substance in the list, and a new paragraph was added stating transition dates for cosmetic products containing Biphenyl-2-ol that do not comply with the conditions, one for placing on the market and one for making available on the market. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_V)
+Entry 7 for Biphenyl-2-ol (o-Phenylphenol) was rewritten, dropping its salts (sodium, potassium and MEA o-phenylphenate) and splitting the single 0,2% limit into separate maximum concentrations for rinse-off products (0,2% as phenol, with a warning to avoid eye contact) and leave-on products (0,15% as phenol). [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_V)
 
-Entry 7 for Biphenyl-2-ol was changed from covering biphenyl-2-ol together with its salts (sodium, potassium and MEA o-phenylphenate) at a single maximum concentration of 0,2% as phenol, to covering only Biphenyl-2-ol/o-Phenylphenol itself, with separate maximum concentrations of 0,2% for rinse-off products and 0,15% for leave-on products, and an added instruction to avoid contact with eyes. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_V)
+A new transitional statement was added to the preamble specifying that cosmetic products containing Biphenyl-2-ol not complying with those conditions shall not be placed on the Union market from 17 June 2019, and shall not be made available on the Union market from 17 September 2019. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_V)
 
-Entry 28 was changed from identifying the substance as Poly(methylene),.alpha.,.omega.-bis[[[(aminoiminomethyl)amino]iminomethyl]amino]-, dihydrochloride with three CAS numbers and no EC numbers or usage restriction, to identifying it as Polyhexamethylene biguanide hydrochloride with four CAS numbers, two EC numbers, and an added restriction against use in applications that may lead to exposure of the end-user's lungs by inhalation. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_V)
+Entry 28 on polyaminopropyl biguanide was changed from listing the substance generically with a 0,3% limit to naming it as Polyhexamethylene biguanide hydrochloride with additional CAS/EC identifiers, a reduced 0,1% limit, and a new restriction against use in applications that may expose the end-user's lungs to inhalation, while entries 6, 10, 31, 36, 40 and 41 are marked as moved or deleted or removed from the list and entry 2's wording on formaldehyde-releasing substances was shortened. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_V)
 
 *before* (`02009R1223-20180801`)
 
@@ -2490,7 +2491,6 @@ Entry 28 was changed from identifying the substance as Poly(methylene),.alpha.,.
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For use other than as a preservative, see Annex III, No. 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
 > For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
@@ -2500,7 +2500,8 @@ Entry 28 was changed from identifying the substance as Poly(methylene),.alpha.,.
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on […truncated by emendrix: 13627 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, […truncated by emendrix: 13117 characters omitted…]
 
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
@@ -2508,9 +2509,9 @@ Entry 28 was changed from identifying the substance as Poly(methylene),.alpha.,.
 
 Table entries: 1 added, 0 amended, 0 removed: Reference number 31
 
-A new entry, numbered 31, has been added to the table listing Phenylene Bis-Diphenyltriazine, identified by its chemical name, CAS number 55514-22-2 and EC number 700-823-1, with a maximum concentration of 5 % and a condition restricting use to avoid exposure of the end user's lungs by inhalation. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_VI)
+A new entry numbered 31 was added for the substance Phenylene Bis-Diphenyltriazine, identified by CAS 55514-22-2 and EC 700-823-1, with a maximum concentration of 5 % and a condition that it not be used in applications that may lead to exposure of the end user's lungs by inhalation. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_VI)
 
-This entry is not present in the earlier version of the annex, which ends its list of substances after entry 30a. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_VI)
+This entry does not appear in the earlier version of the list. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_VI)
 
 *before* (`02009R1223-20180801`)
 
@@ -2526,7 +2527,7 @@ This entry is not present in the earlier version of the annex, which ends its li
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5774 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5702 characters omitted…]
 
 *after* (`02009R1223-20190617`)
 
@@ -2542,7 +2543,7 @@ This entry is not present in the earlier version of the annex, which ends its li
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5982 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5910 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20190617 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20180801 -->
