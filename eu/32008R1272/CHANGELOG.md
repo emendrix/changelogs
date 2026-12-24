@@ -5396,15 +5396,15 @@ The entry for C; R34 changes its corresponding classification from Skin Corr. 1B
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
-*within* `AN VI`, `AN VI SCT 1 SCT 1.1 SCT 1.1.2`, `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.3`, `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.2`, `AN VI SCT 1 SCT 1.2`, `AN VI SCT 1 SCT 1.2 SCT 1.2.1`, `AN VI SCT 1 SCT 1.2 SCT 1.2.2`, `AN VI SCT 1 SCT 1.2 SCT 1.2.3`, `AN VI SCT 1 SCT 1.2 SCT 1.2.4`, `AN VI SCT 3` · *amended by* `32017R0776`
+*within* `AN VI`, `AN VI SCT 1 SCT 1.1 SCT 1.1.2`, `AN VI SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.3`, `AN VI SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.2`, `AN VI SCT 1 SCT 1.1 SCT 1.1.4`, `AN VI SCT 1 SCT 1.2`, `AN VI SCT 1 SCT 1.2 SCT 1.2.1`, `AN VI SCT 1 SCT 1.2 SCT 1.2.2`, `AN VI SCT 1 SCT 1.2 SCT 1.2.3`, `AN VI SCT 1 SCT 1.2 SCT 1.2.4`, `AN VI SCT 3` · *amended by* `32017R0776`
 
-Table entries: none changed.
+Table entries: 0 added, 0 amended, 4188 removed: Index No 001-001-00-9, Index No 001-002-00-4, Index No 001-003-00-X, Index No 001-004-00-5, Index No 003-001-00-4, Index No 003-002-00-X, Index No 003-003-00-5, Index No 004-001-00-7, Index No 004-002-00-2, Index No 004-003-00-8 and 4178 more
 
-The introductory text now refers to a single Table 3 rather than distinguishing Table 3.1 and Table 3.2, and references to Community level and Community-level dossiers in the introductory wording have become Union level in the corresponding places. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
+The introductory text and Part 1 now refer throughout to a single Table 3 instead of separate Tables 3.1 and 3.2, with the level wording changed from Community to Union and the reference to Annex I of Directive 67/548/EEC classifications removed from the Part 1 and Part 3 descriptions. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
 
-Section 1.1.2.3 has been retitled to add Acute Toxicity Estimates (ATE) alongside specific concentration limits and M-factors, and its text now describes harmonised ATE values being listed and used together with SCLs, including a reference to the additivity formula in section 3.1.3.6 of Annex I, replacing the prior wording about an asterisk marking specific concentration limits for acute toxicity under Directive 67/548/EEC. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
+Section 1.1.2.3 is retitled to include Acute Toxicity Estimates and its text now describes harmonised ATEs being listed alongside specific concentration limits, including a reference to the additivity formula in section 3.1.3.6 of Annex I and to establishing ATE values from available data, replacing the prior wording about an asterisk referencing Directive 67/548/EEC concentration limits. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
 
-Section 1.1.3.2 gains two additional notes, Note 8 and Note 9, concerning releasable formaldehyde concentrations for carcinogen and mutagen classification respectively, and sections 1.2 through 1.2.4 and Part 3's heading have been reworded to refer to Table 3 instead of Table 3.1, with the note on minimum classification concentration limits under Directive 67/548/EEC changed from present tense to past tense in section 1.2.1. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
+Section 1.1.3.2 adds two new notes, Note 8 and Note 9, concerning releasable formaldehyde thresholds for carcinogen and mutagen classification, and Part 3's heading and table reference are changed from referring to Tables 3.1 and 3.2 to a single Table 3 heading, with the surrounding text truncated before further entries could be compared. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI) [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_VI)
 
 *before* (`02008R1272-20170101`)
 
@@ -5417,7 +5417,7 @@ Section 1.1.3.2 gains two additional notes, Note 8 and Note 9, concerning releas
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1981503 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characterist […truncated by emendrix: 1973100 characters omitted…]
 
 *after* (`02008R1272-20170601`)
 
@@ -5430,7 +5430,7 @@ Section 1.1.3.2 gains two additional notes, Note 8 and Note 9, concerning releas
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1981959 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1051963 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20170601 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20170101 -->
