@@ -130,9 +130,9 @@ A new point (h) has been added, addressing the disadvantage for the person respo
 ### `02014R0596-20240109` → `02014R0596-20241204`
 
 - **Act** `eu:32014R0596` · **In force** 2024-12-04 · **Detected** 2026-08-13
-- **Touched** 18 provisions — 16 substantive · 0 date-only · 2 with no text · **2 disputed**
-- **Diff** 2 inserted · 15 modified · 1 deleted · 0 renumbered · 0 deferred · 28 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Touched** 18 provisions — 17 substantive · 0 date-only · 1 with no text · **1 disputed**
+- **Diff** 2 inserted · 15 modified · 1 deleted · 0 renumbered · 0 deferred · 27 unchanged
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02014R0596-20240109` · `v2` = `02014R0596-20241204`
 
 ---
@@ -245,13 +245,13 @@ The prior wording had framed this category specifically around persons tasked wi
 
 **MODIFIED · Art. 11 — Market soundings** · applies from: unchanged
 
-*within* `AR 11 PA 1 ALN 1`, `AR 11 PA 4 ALN 1`, `AR 11 PA 4 ALN 1 PTA (a)`, `AR 11 PA 4 ALN 1 PTA (b)`, `AR 11 PA 4 ALN 1 PTA (c)`, `AR 11 PA 4 ALN 1 PTA (d)`, `AR 11 PA 4 ALN 1 PTA (e)`, `AR 11 PA 4 ALN 1 PTA (f)`, `AR 11 PA 6 ALN 1`, `AR 11 PA 7 ALN 1` · *amended by* `32024R2809`
+*within* `AR 11 PA 1 ALN 1`, `AR 11 PA 4 ALN 1`, `AR 11 PA 4 ALN 1 PTA (a)`, `AR 11 PA 4 ALN 1 PTA (b)`, `AR 11 PA 4 ALN 1 PTA (c)`, `AR 11 PA 4 ALN 1 PTA (d)`, `AR 11 PA 4 ALN 1 PTA (e)`, `AR 11 PA 4 ALN 1 PTA (f)`, `AR 11 PA 6 ALN 1`, `AR 11 PA 7 ALN 1`, `AR 11 PA 5` · *amended by* `32024R2809`
 
-Paragraph 1 now qualifies the timing of the communication with the phrase "if any" describing the announcement of a transaction, and paragraph 4 has been rewritten so that a disclosing market participant is deemed to have disclosed inside information in the normal exercise of employment where it opts to comply with a new set of six listed conditions, lettered (a) to (f), instead of cross-referring to compliance with paragraphs 3 and 5 as before. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11)
+Paragraph 1 now adds the words "if any" after the reference to the announcement of a transaction, a timing phrase not present before. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11)
 
-Paragraph 6 adds a new sentence stating that the obligation to inform the recipient that information has ceased to be inside information does not apply where the information has otherwise been announced publicly. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11)
+Paragraph 4 is restructured: the prior version stated a disclosing market participant complying with paragraphs 3 and 5 is deemed to act normally, and listed separate obligations in paragraph 5 (points a to d) plus record-keeping language in that paragraph's second subparagraph, whereas the new version merges those conditions directly into paragraph 4 as points (a) through (f), rephrasing the consent and prohibition conditions in terms of "that person" and folding the record-making and record-providing duties into new points (e) and (f), while paragraph 5 itself is removed. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11) [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11)
 
-Paragraph 7 has been reworded from referring to "the person receiving the market sounding" assessing for itself whether it is or ceases to be in possession of inside information, to referring to "persons receiving the market sounding" assessing for themselves whether they possess inside information. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11)
+Paragraph 6 adds a sentence stating that the obligation to inform the recipient does not apply where the information has otherwise been announced publicly, and paragraph 7 changes its wording from describing a single person receiving the market sounding assessing possession of inside information to describing persons receiving the market sounding assessing whether they possess inside information, dropping the clause about assessing when such possession ceases. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11) [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11)
 
 *before* (`02014R0596-20240109`)
 
@@ -275,7 +275,7 @@ Paragraph 7 has been reworded from referring to "the person receiving the market
 > (c) an emission allowance market participant; or
 > (d) a third party acting on behalf or on the account of a person referred to in point (a), (b) or (c).
 > 1a. Where an offer of securities is addressed solely to qualified investors as defined in point (e) of Article 2 of Regulation (EU) 2017/1129 of the European Parliament and of the Council
-> Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (OJ L 168, 30.6.2017, p. 12)., communication of information to those qualified investors for the purposes of negotiating the contractual terms and conditions of their participation in an issuance of bonds by an issuer that has financial instruments admitted to trading on a trading venue, or by any person acting on its beha […truncated by emendrix: 7822 characters omitted…]
+> Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (OJ L 168, 30.6.2017, p. 12)., communication of information to those qualified investors for the purposes of negotiating the contractual terms and conditions of their participation in an issuance of bonds by an issuer that has financial instruments admitted to trading on a trading venue, or by any person acting on its beha […truncated by emendrix: 6318 characters omitted…]
 
 **MODIFIED · Art. 13 — Accepted market practices** · applies from: unchanged
 
@@ -341,13 +341,11 @@ A new paragraph 12 was added empowering the Commission to adopt a delegated act 
 
 **MODIFIED · Art. 18 — Insider lists** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 18 PA 6 ALN 2`, `AR 18 PA 9 ALN 1`, `AR 18 PA 9 ALN 2` · *dates* -2016-07-03 +2025-09-05 · *amended by* `32024R2809`
+*within* `AR 18 PA 6 ALN 2`, `AR 18 PA 6 ALN 4`, `AR 18 PA 6 ALN 5`, `AR 18 PA 6 ALN 6`, `AR 18 PA 9 ALN 1`, `AR 18 PA 9 ALN 2` · *dates* -2016-07-03 -2020-09-01 +2025-09-05 · *amended by* `32024R2809`
 
-In paragraph 6, the cross-reference to persons covered was rephrased from citing 'point (a) of paragraph 1' to citing 'paragraph 1, point (a)', without altering which persons are referenced. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_18) [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_18)
+Paragraph 6 drops the fourth and fifth subparagraphs that required ESMA to develop a separate lighter-format implementing technical standard for SME growth market insider lists and to submit it to the Commission by 1 September 2020, and its cross-reference to point (a) of paragraph 1 is reworded to the newer citation style. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_18)
 
-Paragraph 9 no longer instructs ESMA to develop draft implementing technical standards on the precise format of insider lists and their updates by 3 July 2016, and instead instructs ESMA to review the implementing technical standards on the alleviated format for SME growth market issuers so as to extend that format to all insider lists referred to in paragraph 1 and in paragraph 6, first and second subparagraphs, submitting those draft standards to the Commission by 5 September 2025. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_18)
-
-The reference in the third subparagraph of paragraph 9 to 'the implementing technical standards referred to in the first subparagraph' remains, but it now points to the review-and-extension mandate rather than to the original standard-setting mandate. [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_18)
+Paragraph 9 is rewritten from a general instruction to ESMA to develop implementing technical standards on the format of insider lists and updates, with a submission deadline of 3 July 2016, into an instruction for ESMA to review the existing alleviated SME growth market format with a view to extending its use to all insider lists under paragraphs 1 and 6, with a new submission deadline of 5 September 2025. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_18)
 
 *before* (`02014R0596-20240109`)
 
@@ -381,7 +379,7 @@ The reference in the third subparagraph of paragraph 9 to 'the implementing tech
 > (b) the reason for including that person in the insider list;
 > (c) the date and time at which that person obtained access to inside information; and
 > (d) the date on which the insider list was drawn up.
-> 4. Issuers and any person […truncated by emendrix: 3569 characters omitted…]
+> 4. Issuers and any person […truncated by emendrix: 2926 characters omitted…]
 
 **MODIFIED · Art. 19 — Managers’ transactions** · applies from: unchanged
 
@@ -522,15 +520,18 @@ The article further sets out that relevant competent authorities must provide in
 > ESMA may also, at the request of one or more competent authorities, coordinate on-site inspections. The competent authority of the home Member State as well as other relevant competent authorities of the collaboration platform may invite ESMA to participate in such on-site inspections.
 > ESMA may also, at the request of one or more competent authorities, set up a collaboration platform jointly with the Agency for the Cooperation of Energy Regulators (ACER) and the public bodies monitoring wholesale commodity markets where the concerns about market integrity and the orderly functioning of markets affect both financial and spot markets.
 
-**DELETED · Art. 28** · applies from: unknown
+**DELETED · Art. 28 — Data protection** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R2809`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Article 28, which set out rules on the processing of personal data by competent authorities and ESMA and a five-year retention limit, has been removed in its entirety. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_28)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02014R0596-20240109`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 28
+> Data protection
+> With regard to the processing of personal data within the framework of this Regulation, competent authorities shall carry out their tasks for the purposes of this Regulation in accordance with the national laws, regulations or administrative provisions transposing Directive 95/46/EC. With regard to the processing of personal data by ESMA within the framework of this Regulation, ESMA shall comply with the provisions of Regulation (EC) No 45/2001.
+> Personal data shall be retained for a maximum period of five years.
 
 **MODIFIED · Art. 29 — Disclosure of personal data to third countries** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -592,7 +593,7 @@ The remainder of the Article, covering paragraphs 1 through 3, is unchanged betw
 
 *amended by* `32024R2809`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
@@ -626,13 +627,13 @@ The starting date for the five-year conferral period in paragraph 2 was changed 
 
 **MODIFIED · Art. 38 — Reports** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 38`, `AR 38 ALN 1`, `AR 38 ALN 1 PTA (c)`, `AR 38 ALN 1 PTA (d)`, `AR 38 ALN 3`, `AR 38 ALN 4`, `AR 38 ALN 5` · *dates* -2019-07-03 +2028-12-05 +2031-12-05 · *amended by* `32024R2809`
+*within* `AR 38`, `AR 38 ALN 1`, `AR 38 ALN 1 PTA (c)`, `AR 38 ALN 1 PTA (d)`, `AR 38 ALN 1 PTA (e)`, `AR 38 ALN 3`, `AR 38 ALN 4`, `AR 38 ALN 5` · *dates* -2019-07-03 +2028-12-05 +2031-12-05 · *amended by* `32024R2809`
 
-The article heading changes from the singular 'Report' to the plural 'Reports', and the two reporting deadlines of 3 July 2019 are replaced with deadlines of 5 December 2028, with a further new report now due by 5 December 2031. [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38) [Art. 38, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_38)
+The article heading changes from the singular "Report" to the plural "Reports", and the first reporting deadline moves from 3 July 2019 to 5 December 2028. [Art. 38, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_38) [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38)
 
-Points (c) and (d) of the first report's assessment list are replaced: the former point (c) on the conditions for the Article 19(11) trading prohibition and point (d) on a possible Union cross-market order book surveillance framework are removed, and new points (c) on the balance struck by Article 17(1) regarding non-disclosure of inside information on intermediate steps and (d) on the proportionality of amounts in Article 30(2)(j)(iii) and (iv) for micro, small and medium-sized enterprises are inserted, while the former point (e) on benchmark provisions is retained. [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38) [Art. 38, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_38)
+Points (c) and (d) of the first subparagraph are replaced: the former text on trading-prohibition conditions under Article 19(11) and on a cross-market order book surveillance framework is removed, and new points instead address the balance struck by Article 17(1) on non-disclosure of inside information and the proportionality of the absolute amounts in Article 30(2), points (j)(iii) and (iv), for micro, small and medium-sized enterprises; the former point (e) on benchmark provisions is also removed. [Art. 38, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_38) [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38)
 
-A new standalone report obligation is added requiring the Commission to report by 5 December 2031 on the functioning, supervisory impact, enforcement, and possible extension to systematic internalisers of a cross-market order data surveillance mechanism, replacing the earlier report's assessment point on establishing such a framework. [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38)
+A new separate reporting obligation is added requiring the Commission to report by 5 December 2031 on the functioning of the cross-market order data surveillance mechanism, its supervisory impact, enforcement, and possible inclusion of systematic internalisers, while the threshold-review report under Article 19(1a) keeps its structure but its deadline is likewise updated from 3 July 2019 to 5 December 2028. [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38)
 
 *before* (`02014R0596-20240109`)
 
@@ -655,8 +656,7 @@ A new standalone report obligation is added requiring the Commission to report b
 > (b) whether the definition of inside information is sufficient to cover all information relevant for competent authorities to effectively combat market abuse;
 > (c) whether the provision on non-disclosure of inside information relating to intermediate steps in a protracted process in Article 17(1) strikes an adequate balance between reducing the burden for issuers and allowing investors to take informed investment decisions; and
 > (d) the proportionality of the absolute amounts, as expressed in Article 30(2), points (j)(iii) and (iv), and their appropriateness in relation to micro, small and medium-sized enterprises.
-> (e) the scope of the application of the benchmark provisions.
-> For the purposes of point (a) of the first subparagraph, ESMA shall undertake a mapping exercise of the application of administrative sanctions and, where Member States have decided, pursuant to the second subparagraph of Article 30(1), to lay down criminal sanctions as referred to therein for infringements of this Regulation, of the application of such criminal sanctions within […truncated by emendrix: 1185 characters omitted…]
+> For the purposes of point (a) of the first subparagraph, ESMA shall undertake a mapping exercise of the application of administrative sanctions and, where Member States have decided, pursuant to the second subparagraph of Article 30(1), to lay down criminal sanctions as referred to therein for infringements of this Regulation, of the application of such criminal sanctions within Member States. That exercise shall also include any data made […truncated by emendrix: 1123 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02014R0596-20241204 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02014R0596-20240109 -->

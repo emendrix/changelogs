@@ -67,19 +67,19 @@
       "in_force": [
         "2024-12-04"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32014R0596/changes/02014R0596-20241204.json",
-      "sha256": "b926e1618b7bd649a616e035b1609229d9bad363533659d5343861c1f9b4ac5b",
+      "sha256": "531638abd7a9fa9d066d8f45788e16777332fdfec73e37c64f44a1eb4b61b9ea",
       "diff_only": false,
       "counts": {
         "touched": 18,
-        "substantive": 16,
+        "substantive": 17,
         "date_only": 0,
-        "textless": 2,
-        "disputed": 2,
+        "textless": 1,
+        "disputed": 1,
         "quoted": 0,
-        "unexplained": 2
+        "unexplained": 1
       },
       "repairs": [
         {
@@ -89,11 +89,14 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
       "metadata_only_units": [
-        "AR 28",
         "AR 31"
       ],
       "instruction_only_units": []
@@ -242,7 +245,8 @@
           "AR 11 PA 4 ALN 1 PTA (e)",
           "AR 11 PA 4 ALN 1 PTA (f)",
           "AR 11 PA 6 ALN 1",
-          "AR 11 PA 7 ALN 1"
+          "AR 11 PA 7 ALN 1",
+          "AR 11 PA 5"
         ],
         "occurrence": 1
       },
@@ -443,7 +447,8 @@
           "2025-09-05"
         ],
         "dates_removed": [
-          "2016-07-03"
+          "2016-07-03",
+          "2020-09-01"
         ],
         "outcome": "passed",
         "unexplained_kind": "",
@@ -452,6 +457,9 @@
         ],
         "changed_within": [
           "AR 18 PA 6 ALN 2",
+          "AR 18 PA 6 ALN 4",
+          "AR 18 PA 6 ALN 5",
+          "AR 18 PA 6 ALN 6",
           "AR 18 PA 9 ALN 1",
           "AR 18 PA 9 ALN 2"
         ],
@@ -725,20 +733,20 @@
         "version": "02014R0596-20241204",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "before",
         "in_force": "2024-12-04",
         "applies_from": "unknown",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32024R2809"
         ],
@@ -1103,6 +1111,7 @@
           "AR 38 ALN 1",
           "AR 38 ALN 1 PTA (c)",
           "AR 38 ALN 1 PTA (d)",
+          "AR 38 ALN 1 PTA (e)",
           "AR 38 ALN 3",
           "AR 38 ALN 4",
           "AR 38 ALN 5"

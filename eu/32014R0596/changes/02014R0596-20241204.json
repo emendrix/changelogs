@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 18,
-    "unchanged_units": 28,
-    "disputed": 2
+    "unchanged_units": 27,
+    "disputed": 1
   },
   "counts": {
     "touched": 18,
-    "substantive": 16,
+    "substantive": 17,
     "date_only": 0,
-    "textless": 2,
-    "disputed": 2,
+    "textless": 1,
+    "disputed": 1,
     "quoted": 0,
-    "unexplained": 2
+    "unexplained": 1
   },
   "changes": [
     {
@@ -53,6 +53,7 @@
           "AR 3 PA 1 ALN 1 PO 35",
           "AR 3 PA 1 ALN 1 PO 36"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -89,7 +90,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -156,6 +158,7 @@
           "AR 5 PA 1 ALN 1 PTA (b)",
           "AR 5 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -192,7 +195,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed_on_retry",
       "sentences": [
@@ -271,6 +275,7 @@
         "changed_within": [
           "AR 7 PA 1 ALN 1 PTA (d)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -307,7 +312,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -368,7 +374,7 @@
         },
         "heading": "Market soundings",
         "before": "Article 11\nMarket soundings\n1. A market sounding comprises the communication of information, prior to the announcement of a transaction, in order to gauge the interest of potential investors in a possible transaction and the conditions relating to it such as its potential size or pricing, to one or more potential investors by:\n(a) an issuer;\n(b) a secondary offeror of a financial instrument, in such quantity or value that the transaction is distinct from ordinary trading and involves a selling method based on the prior assessment of potential interest from potential investors;\n(c) an emission allowance market participant; or\n(d) a third party acting on behalf or on the account of a person referred to in point (a), (b) or (c).\n1a. Where an offer of securities is addressed solely to qualified investors as defined in point (e) of Article 2 of Regulation (EU) 2017/1129 of the European Parliament and of the Council\nRegulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (OJ L 168, 30.6.2017, p. 12)., communication of information to those qualified investors for the purposes of negotiating the contractual terms and conditions of their participation in an issuance of bonds by an issuer that has financial instruments admitted to trading on a trading venue, or by any person acting on its behalf or on its account, shall not constitute a market sounding. Such communication shall be deemed to be made in the normal exercise of a person’s employment, profession or duties as provided for in Article 10(1) of this Regulation, and therefore shall not constitute unlawful disclosure of inside information. That issuer or any person acting on its behalf or on its account shall ensure that the qualified investors receiving the information are aware of, and acknowledge in writing, the legal and regulatory duties entailed and are aware of the sanctions applicable to insider dealing and unlawful disclosure of inside information.\n2. Without prejudice to Article 23(3), disclosure of inside information by a person intending to make a takeover bid for the securities of a company or a merger with a company to parties entitled to the securities, shall also constitute a market sounding, provided that:\n(a) the information is necessary to enable the parties entitled to the securities to form an opinion on their willingness to offer their securities: and\n(b) the willingness of parties entitled to the securities to offer their securities is reasonably required for the decision to make the takeover bid or merger.\n3. A disclosing market participant shall, prior to conducting a market sounding, specifically consider whether the market sounding will involve the disclosure of inside information. The disclosing market participant shall make a written record of its conclusion and the reasons therefor. It shall provide such written records to the competent authority upon request. This obligation shall apply to each disclosure of information throughout the course of the market sounding. The disclosing market participant shall update the written records referred to in this paragraph accordingly.\n4. For the purposes of Article 10(1), disclosure of inside information made in the course of a market sounding shall be deemed to be made in the normal exercise of a person’s employment, profession or duties where the disclosing market participant complies with paragraphs 3 and 5 of this Article.\n5. For the purposes of paragraph 4, the disclosing market participant shall, before making the disclosure:\n(a) obtain the consent of the person receiving the market sounding to receive inside information;\n(b) inform the person receiving the market sounding that he is prohibited from using that information, or attempting to use that information, by acquiring or disposing of, for his own account or for the account of a third party, directly or indirectly, financial instruments relating to that information;\n(c) inform the person receiving the market sounding that he is prohibited from using that information, or attempting to use that information, by cancelling or amending an order which has already been placed concerning a financial instrument to which the information relates; and\n(d) inform the person receiving the market sounding that by agreeing to receive the information he is obliged to keep the information confidential.\nThe disclosing market participant shall make and maintain a record of all information given to the person receiving the market sounding, including the information given in accordance with points (a) to (d) of the first subparagraph, and the identity of the potential investors to whom the information has been disclosed, including but not limited to the legal and natural persons acting on behalf of the potential investor, and the date and time of each disclosure. The disclosing market participant shall provide that record to the competent authority upon request.\n6. Where information that has been disclosed in the course of a market sounding ceases to be inside information according to the assessment of the disclosing market participant, the disclosing market participant shall inform the recipient accordingly, as soon as possible.\nThe disclosing market participant shall maintain a record of the information given in accordance with this paragraph and shall provide it to the competent authority upon request.\n7. Notwithstanding the provisions of this Article, the person receiving the market sounding shall assess for itself whether it is in possession of inside information or when it ceases to be in possession of inside information.\n8. The disclosing market participant shall keep the records referred to in this Article for a period of at least five years.\n9. In order to ensure consistent harmonisation of this Article, ESMA shall develop draft regulatory technical standards to determine appropriate arrangements, procedures and record keeping requirements for persons to comply with the requirements laid down in paragraphs 4, 5, 6 and 8.\nESMA shall submit those draft regulatory technical standards to the Commission by 3 July 2015.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n10. In order to ensure uniform conditions of application of this Article, ESMA shall develop draft implementing technical standards to specify the systems and notification templates to be used by persons to comply with the requirements established by paragraphs 4, 5, 6 and 8 of this Article, particularly the precise format of the records referred to in paragraphs 4 to 8 and the technical means for appropriate communication of the information referred to in paragraph 6 to the person receiving the market sounding.\nESMA shall submit those draft implementing technical standards to the Commission by 3 July 2015.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n11. ESMA shall issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to persons receiving market soundings, regarding:\n(a) the factors that such persons are to take into account when information is disclosed to them as part of a market sounding in order for them to assess whether the information amounts to inside information;\n(b) the steps that such persons are to take if inside information has been disclosed to them in order to comply with Articles 8 and 10 of this Regulation; and\n(c) the records that such persons are to maintain in order to demonstrate that they have complied with Articles 8 and 10 of this Regulation.",
-        "after": "Article 11\nMarket soundings\n1. A market sounding comprises the communication of information prior to the announcement of a transaction, if any, in order to gauge the interest of potential investors in a possible transaction and the conditions relating to it such as its potential size or pricing, to one or more potential investors by:\n(a) an issuer;\n(b) a secondary offeror of a financial instrument, in such quantity or value that the transaction is distinct from ordinary trading and involves a selling method based on the prior assessment of potential interest from potential investors;\n(c) an emission allowance market participant; or\n(d) a third party acting on behalf or on the account of a person referred to in point (a), (b) or (c).\n1a. Where an offer of securities is addressed solely to qualified investors as defined in point (e) of Article 2 of Regulation (EU) 2017/1129 of the European Parliament and of the Council\nRegulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (OJ L 168, 30.6.2017, p. 12)., communication of information to those qualified investors for the purposes of negotiating the contractual terms and conditions of their participation in an issuance of bonds by an issuer that has financial instruments admitted to trading on a trading venue, or by any person acting on its behalf or on its account, shall not constitute a market sounding. Such communication shall be deemed to be made in the normal exercise of a person’s employment, profession or duties as provided for in Article 10(1) of this Regulation, and therefore shall not constitute unlawful disclosure of inside information. That issuer or any person acting on its behalf or on its account shall ensure that the qualified investors receiving the information are aware of, and acknowledge in writing, the legal and regulatory duties entailed and are aware of the sanctions applicable to insider dealing and unlawful disclosure of inside information.\n2. Without prejudice to Article 23(3), disclosure of inside information by a person intending to make a takeover bid for the securities of a company or a merger with a company to parties entitled to the securities, shall also constitute a market sounding, provided that:\n(a) the information is necessary to enable the parties entitled to the securities to form an opinion on their willingness to offer their securities: and\n(b) the willingness of parties entitled to the securities to offer their securities is reasonably required for the decision to make the takeover bid or merger.\n3. A disclosing market participant shall, prior to conducting a market sounding, specifically consider whether the market sounding will involve the disclosure of inside information. The disclosing market participant shall make a written record of its conclusion and the reasons therefor. It shall provide such written records to the competent authority upon request. This obligation shall apply to each disclosure of information throughout the course of the market sounding. The disclosing market participant shall update the written records referred to in this paragraph accordingly.\n4. The disclosing market participant shall be deemed to have disclosed inside information in the course of a market sounding in the normal exercise of a person’s employment, profession or duties for the purposes of Article 10(1) where that market participant opts to comply with the following conditions:\n(a) it obtained the consent of the person receiving the market sounding to receive inside information;\n(b) it informed the person receiving the market sounding that that person is prohibited from using that information, or attempting to use that information, by acquiring or disposing of, for that person’s own account or for the account of a third party, directly or indirectly, financial instruments relating to that information;\n(c) it informed the person receiving the market sounding that that person is prohibited from using that information, or attempting to use that information, by cancelling or amending an order which has already been placed concerning a financial instrument to which the information relates;\n(d) it informed the person receiving the market sounding that by agreeing to receive the information that person is obliged to keep the information confidential;\n(e) it made and maintained a record of all information given to the person receiving the market sounding, including the information given in accordance with points (a) to (d), and the identity of the potential investors to whom the information has been disclosed, including but not limited to the legal and natural persons acting on behalf of the potential investor, and the date and time of each disclosure;\n(f) it provided that record to the competent authority upon request.\n5. For the purposes of paragraph 4, the disclosing market participant shall, before making the disclosure:\n(a) obtain the consent of the person receiving the market sounding to receive inside information;\n(b) inform the person receiving the market sounding that he is prohibited from using that information, or attempting to use that information, by acquiring or disposing of, for his own account or for the account of a third party, directly or indirectly, financial instruments relating to that information;\n(c) inform the person receiving the market sounding that he is prohibited from using that information, or attempting to use that information, by cancelling or amending an order which has already been placed concerning a financial instrument to which the information relates; and\n(d) inform the person receiving the market sounding that by agreeing to receive the information he is obliged to keep the information confidential.\nThe disclosing market participant shall make and maintain a record of all information given to the person receiving the market sounding, including the information given in accordance with points (a) to (d) of the first subparagraph, and the identity of the potential investors to whom the information has been disclosed, including but not limited to the legal and natural persons acting on behalf of the potential investor, and the date and time of each disclosure. The disclosing market participant shall provide that record to the competent authority upon request.\n6. Where information that has been disclosed in the course of a market sounding ceases to be inside information according to the assessment of the disclosing market participant, the disclosing market participant shall inform the recipient accordingly, as soon as possible. That obligation shall not apply in cases where the information has otherwise been announced publicly.\nThe disclosing market participant shall maintain a record of the information given in accordance with this paragraph and shall provide it to the competent authority upon request.\n7. Notwithstanding this Article, persons receiving the market sounding shall assess for themselves whether they possess inside information.\n8. The disclosing market participant shall keep the records referred to in this Article for a period of at least five years.\n9. In order to ensure consistent harmonisation of this Article, ESMA shall develop draft regulatory technical standards to determine appropriate arrangements, procedures and record keeping requirements for persons to comply with the requirements laid down in paragraphs 4, 5, 6 and 8.\nESMA shall submit those draft regulatory technical standards to the Commission by 3 July 2015.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n10. In order to ensure uniform conditions of application of this Article, ESMA shall develop draft implementing technical standards to specify the systems and notification templates to be used by persons to comply with the requirements established by paragraphs 4, 5, 6 and 8 of this Article, particularly the precise format of the records referred to in paragraphs 4 to 8 and the technical means for appropriate communication of the information referred to in paragraph 6 to the person receiving the market sounding.\nESMA shall submit those draft implementing technical standards to the Commission by 3 July 2015.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n11. ESMA shall issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to persons receiving market soundings, regarding:\n(a) the factors that such persons are to take into account when information is disclosed to them as part of a market sounding in order for them to assess whether the information amounts to inside information;\n(b) the steps that such persons are to take if inside information has been disclosed to them in order to comply with Articles 8 and 10 of this Regulation; and\n(c) the records that such persons are to maintain in order to demonstrate that they have complied with Articles 8 and 10 of this Regulation.",
+        "after": "Article 11\nMarket soundings\n1. A market sounding comprises the communication of information prior to the announcement of a transaction, if any, in order to gauge the interest of potential investors in a possible transaction and the conditions relating to it such as its potential size or pricing, to one or more potential investors by:\n(a) an issuer;\n(b) a secondary offeror of a financial instrument, in such quantity or value that the transaction is distinct from ordinary trading and involves a selling method based on the prior assessment of potential interest from potential investors;\n(c) an emission allowance market participant; or\n(d) a third party acting on behalf or on the account of a person referred to in point (a), (b) or (c).\n1a. Where an offer of securities is addressed solely to qualified investors as defined in point (e) of Article 2 of Regulation (EU) 2017/1129 of the European Parliament and of the Council\nRegulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (OJ L 168, 30.6.2017, p. 12)., communication of information to those qualified investors for the purposes of negotiating the contractual terms and conditions of their participation in an issuance of bonds by an issuer that has financial instruments admitted to trading on a trading venue, or by any person acting on its behalf or on its account, shall not constitute a market sounding. Such communication shall be deemed to be made in the normal exercise of a person’s employment, profession or duties as provided for in Article 10(1) of this Regulation, and therefore shall not constitute unlawful disclosure of inside information. That issuer or any person acting on its behalf or on its account shall ensure that the qualified investors receiving the information are aware of, and acknowledge in writing, the legal and regulatory duties entailed and are aware of the sanctions applicable to insider dealing and unlawful disclosure of inside information.\n2. Without prejudice to Article 23(3), disclosure of inside information by a person intending to make a takeover bid for the securities of a company or a merger with a company to parties entitled to the securities, shall also constitute a market sounding, provided that:\n(a) the information is necessary to enable the parties entitled to the securities to form an opinion on their willingness to offer their securities: and\n(b) the willingness of parties entitled to the securities to offer their securities is reasonably required for the decision to make the takeover bid or merger.\n3. A disclosing market participant shall, prior to conducting a market sounding, specifically consider whether the market sounding will involve the disclosure of inside information. The disclosing market participant shall make a written record of its conclusion and the reasons therefor. It shall provide such written records to the competent authority upon request. This obligation shall apply to each disclosure of information throughout the course of the market sounding. The disclosing market participant shall update the written records referred to in this paragraph accordingly.\n4. The disclosing market participant shall be deemed to have disclosed inside information in the course of a market sounding in the normal exercise of a person’s employment, profession or duties for the purposes of Article 10(1) where that market participant opts to comply with the following conditions:\n(a) it obtained the consent of the person receiving the market sounding to receive inside information;\n(b) it informed the person receiving the market sounding that that person is prohibited from using that information, or attempting to use that information, by acquiring or disposing of, for that person’s own account or for the account of a third party, directly or indirectly, financial instruments relating to that information;\n(c) it informed the person receiving the market sounding that that person is prohibited from using that information, or attempting to use that information, by cancelling or amending an order which has already been placed concerning a financial instrument to which the information relates;\n(d) it informed the person receiving the market sounding that by agreeing to receive the information that person is obliged to keep the information confidential;\n(e) it made and maintained a record of all information given to the person receiving the market sounding, including the information given in accordance with points (a) to (d), and the identity of the potential investors to whom the information has been disclosed, including but not limited to the legal and natural persons acting on behalf of the potential investor, and the date and time of each disclosure;\n(f) it provided that record to the competent authority upon request.\n6. Where information that has been disclosed in the course of a market sounding ceases to be inside information according to the assessment of the disclosing market participant, the disclosing market participant shall inform the recipient accordingly, as soon as possible. That obligation shall not apply in cases where the information has otherwise been announced publicly.\nThe disclosing market participant shall maintain a record of the information given in accordance with this paragraph and shall provide it to the competent authority upon request.\n7. Notwithstanding this Article, persons receiving the market sounding shall assess for themselves whether they possess inside information.\n8. The disclosing market participant shall keep the records referred to in this Article for a period of at least five years.\n9. In order to ensure consistent harmonisation of this Article, ESMA shall develop draft regulatory technical standards to determine appropriate arrangements, procedures and record keeping requirements for persons to comply with the requirements laid down in paragraphs 4, 5, 6 and 8.\nESMA shall submit those draft regulatory technical standards to the Commission by 3 July 2015.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n10. In order to ensure uniform conditions of application of this Article, ESMA shall develop draft implementing technical standards to specify the systems and notification templates to be used by persons to comply with the requirements established by paragraphs 4, 5, 6 and 8 of this Article, particularly the precise format of the records referred to in paragraphs 4 to 8 and the technical means for appropriate communication of the information referred to in paragraph 6 to the person receiving the market sounding.\nESMA shall submit those draft implementing technical standards to the Commission by 3 July 2015.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n11. ESMA shall issue guidelines in accordance with Article 16 of Regulation (EU) No 1095/2010, addressed to persons receiving market soundings, regarding:\n(a) the factors that such persons are to take into account when information is disclosed to them as part of a market sounding in order for them to assess whether the information amounts to inside information;\n(b) the steps that such persons are to take if inside information has been disclosed to them in order to comply with Articles 8 and 10 of this Regulation; and\n(c) the records that such persons are to maintain in order to demonstrate that they have complied with Articles 8 and 10 of this Regulation.",
         "previous_location": null,
         "changed_within": [
           "AR 11 PA 1 ALN 1",
@@ -380,8 +386,10 @@
           "AR 11 PA 4 ALN 1 PTA (e)",
           "AR 11 PA 4 ALN 1 PTA (f)",
           "AR 11 PA 6 ALN 1",
-          "AR 11 PA 7 ALN 1"
+          "AR 11 PA 7 ALN 1",
+          "AR 11 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -418,44 +426,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 now qualifies the timing of the communication with the phrase \"if any\" describing the announcement of a transaction, and paragraph 4 has been rewritten so that a disclosing market participant is deemed to have disclosed inside information in the normal exercise of employment where it opts to comply with a new set of six listed conditions, lettered (a) to (f), instead of cross-referring to compliance with paragraphs 3 and 5 as before.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32014R0596",
-                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
-                },
-                "version": "02014R0596-20240109",
-                "location": "AR 11"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11",
-              "label": "Art. 11, 02014R0596-20240109"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32014R0596",
-                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
-                },
-                "version": "02014R0596-20241204",
-                "location": "AR 11"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11",
-              "label": "Art. 11, 02014R0596-20241204"
-            }
-          ]
-        },
-        {
-          "text": "Paragraph 6 adds a new sentence stating that the obligation to inform the recipient that information has ceased to be inside information does not apply where the information has otherwise been announced publicly.",
+          "text": "Paragraph 1 now adds the words \"if any\" after the reference to the announcement of a transaction, a timing phrase not present before.",
           "fallback": false,
           "citations": [
             {
@@ -474,22 +451,9 @@
           ]
         },
         {
-          "text": "Paragraph 7 has been reworded from referring to \"the person receiving the market sounding\" assessing for itself whether it is or ceases to be in possession of inside information, to referring to \"persons receiving the market sounding\" assessing for themselves whether they possess inside information.",
+          "text": "Paragraph 4 is restructured: the prior version stated a disclosing market participant complying with paragraphs 3 and 5 is deemed to act normally, and listed separate obligations in paragraph 5 (points a to d) plus record-keeping language in that paragraph's second subparagraph, whereas the new version merges those conditions directly into paragraph 4 as points (a) through (f), rephrasing the consent and prohibition conditions in terms of \"that person\" and folding the record-making and record-providing duties into new points (e) and (f), while paragraph 5 itself is removed.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32014R0596",
-                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
-                },
-                "version": "02014R0596-20240109",
-                "location": "AR 11"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11",
-              "label": "Art. 11, 02014R0596-20240109"
-            },
             {
               "ref": {
                 "act": {
@@ -502,6 +466,51 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11",
               "label": "Art. 11, 02014R0596-20241204"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0596",
+                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
+                },
+                "version": "02014R0596-20240109",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11",
+              "label": "Art. 11, 02014R0596-20240109"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 6 adds a sentence stating that the obligation to inform the recipient does not apply where the information has otherwise been announced publicly, and paragraph 7 changes its wording from describing a single person receiving the market sounding assessing possession of inside information to describing persons receiving the market sounding assessing whether they possess inside information, dropping the clause about assessing when such possession ceases.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0596",
+                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
+                },
+                "version": "02014R0596-20241204",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_11",
+              "label": "Art. 11, 02014R0596-20241204"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0596",
+                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
+                },
+                "version": "02014R0596-20240109",
+                "location": "AR 11"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_11",
+              "label": "Art. 11, 02014R0596-20240109"
             }
           ]
         }
@@ -529,6 +538,7 @@
         "changed_within": [
           "AR 13 PA 12 ALN 1 PTA (d)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -565,7 +575,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -627,6 +638,7 @@
           "AR 17 PA 11 ALN 1",
           "AR 17 PA 12"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -663,7 +675,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -769,13 +782,17 @@
         },
         "heading": "Insider lists",
         "before": "Article 18\nInsider lists\n1. Issuers and any person acting on their behalf or on their account, shall each:\n(a) draw up a list of all persons who have access to inside information and who are working for them under a contract of employment, or otherwise performing tasks through which they have access to inside information, such as advisers, accountants or credit rating agencies (insider list);\n(b) promptly update the insider list in accordance with paragraph 4; and\n(c) provide the insider list to the competent authority as soon as possible upon its request.\n2. Issuers and any person acting on their behalf or on their account, shall take all reasonable steps to ensure that any person on the insider list acknowledges in writing the legal and regulatory duties entailed and is aware of the sanctions applicable to insider dealing and unlawful disclosure of inside information.\nWhere another person is requested by the issuer to draw up and update the issuer’s insider list, the issuer shall remain fully responsible for complying with this Article. The issuer shall always retain a right of access to the insider list that the other person is drawing up.\n3. The insider list shall include at least:\n(a) the identity of any person having access to inside information;\n(b) the reason for including that person in the insider list;\n(c) the date and time at which that person obtained access to inside information; and\n(d) the date on which the insider list was drawn up.\n4. Issuers and any person acting on their behalf or on their account shall each update their insider list promptly, including the date of the update, in the following circumstances:\n(a) where there is a change in the reason for including a person already on the insider list;\n(b) where there is a new person who has access to inside information and needs, therefore, to be added to the insider list; and\n(c) where a person ceases to have access to inside information.\nEach update shall specify the date and time when the change triggering the update occurred.\n5. Issuers and any person acting on their behalf or on their account shall each retain their insider list for a period of at least five years after it is drawn up or updated.\n6. Issuers whose financial instruments are admitted to trading on an SME growth market shall be entitled to include in their insider lists only those persons who, due to the nature of their function or position within the issuer, have regular access to inside information.\nBy way of derogation from the first subparagraph of this paragraph and where justified by specific national market integrity concerns, Member States may require issuers whose financial instruments are admitted to trading on an SME growth market to include in their insider lists all persons referred to in point (a) of paragraph 1. Those lists shall comprise information specified in the format determined by ESMA pursuant to the fourth subparagraph of this paragraph.\nThe insider lists referred to in the first and second subparagraphs of this paragraph shall be provided to the competent authority as soon as possible upon its request.\nESMA shall develop draft implementing technical standards to determine the precise format of the insider lists referred to in the second subparagraph of this paragraph. The format of the insider lists shall be proportionate and represent a lighter administrative burden compared to the format of insider lists referred to in paragraph 9.\nESMA shall submit those draft implementing technical standards to the Commission by 1 September 2020.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the fourth subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n7. This Article shall apply to issuers who have requested or approved admission of their financial instruments to trading on a regulated market in a Member State or, in the case of an instrument only traded on an MTF or an OTF, have approved trading of their financial instruments on an MTF or an OTF or have requested admission to trading of their financial instruments on an MTF in a Member State.\n8. Paragraphs 1 to 5 of this Article shall also apply to:\n(a) emission allowance market participants in relation to inside information concerning emission allowances that arises in relation to the physical operations of that emission allowance market participant;\n(b) any auction platform, auctioneer and auction monitor in relation to auctions of emission allowances or other auctioned products based thereon that are held pursuant to Regulation (EU) No 1031/2010.\n9. In order to ensure uniform conditions of application of this Article, ESMA shall develop draft implementing technical standards to determine the precise format of insider lists and the format for updating insider lists referred to in this Article.\nESMA shall submit those draft implementing technical standards to the Commission by 3 July 2016.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
-        "after": "Article 18\nInsider lists\n1. Issuers and any person acting on their behalf or on their account, shall each:\n(a) draw up a list of all persons who have access to inside information and who are working for them under a contract of employment, or otherwise performing tasks through which they have access to inside information, such as advisers, accountants or credit rating agencies (insider list);\n(b) promptly update the insider list in accordance with paragraph 4; and\n(c) provide the insider list to the competent authority as soon as possible upon its request.\n2. Issuers and any person acting on their behalf or on their account, shall take all reasonable steps to ensure that any person on the insider list acknowledges in writing the legal and regulatory duties entailed and is aware of the sanctions applicable to insider dealing and unlawful disclosure of inside information.\nWhere another person is requested by the issuer to draw up and update the issuer’s insider list, the issuer shall remain fully responsible for complying with this Article. The issuer shall always retain a right of access to the insider list that the other person is drawing up.\n3. The insider list shall include at least:\n(a) the identity of any person having access to inside information;\n(b) the reason for including that person in the insider list;\n(c) the date and time at which that person obtained access to inside information; and\n(d) the date on which the insider list was drawn up.\n4. Issuers and any person acting on their behalf or on their account shall each update their insider list promptly, including the date of the update, in the following circumstances:\n(a) where there is a change in the reason for including a person already on the insider list;\n(b) where there is a new person who has access to inside information and needs, therefore, to be added to the insider list; and\n(c) where a person ceases to have access to inside information.\nEach update shall specify the date and time when the change triggering the update occurred.\n5. Issuers and any person acting on their behalf or on their account shall each retain their insider list for a period of at least five years after it is drawn up or updated.\n6. Issuers whose financial instruments are admitted to trading on an SME growth market shall be entitled to include in their insider lists only those persons who, due to the nature of their function or position within the issuer, have regular access to inside information.\nBy way of derogation from the first subparagraph of this paragraph, and where justified by specific national market integrity concerns, Member States may require issuers whose financial instruments are admitted to trading on an SME growth market to include in their insider lists all persons referred to in paragraph 1, point (a).\nThe insider lists referred to in the first and second subparagraphs of this paragraph shall be provided to the competent authority as soon as possible upon its request.\nESMA shall develop draft implementing technical standards to determine the precise format of the insider lists referred to in the second subparagraph of this paragraph. The format of the insider lists shall be proportionate and represent a lighter administrative burden compared to the format of insider lists referred to in paragraph 9.\nESMA shall submit those draft implementing technical standards to the Commission by 1 September 2020.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the fourth subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n7. This Article shall apply to issuers who have requested or approved admission of their financial instruments to trading on a regulated market in a Member State or, in the case of an instrument only traded on an MTF or an OTF, have approved trading of their financial instruments on an MTF or an OTF or have requested admission to trading of their financial instruments on an MTF in a Member State.\n8. Paragraphs 1 to 5 of this Article shall also apply to:\n(a) emission allowance market participants in relation to inside information concerning emission allowances that arises in relation to the physical operations of that emission allowance market participant;\n(b) any auction platform, auctioneer and auction monitor in relation to auctions of emission allowances or other auctioned products based thereon that are held pursuant to Regulation (EU) No 1031/2010.\n9. ESMA shall review the implementing technical standards on the alleviated format of the insider lists for issuers admitted to trading on SME growth markets to extend the use of such a format to all insider lists referred to in paragraph 1 and in paragraph 6, first and second subparagraphs.\nESMA shall submit those draft implementing technical standards to the Commission by 5 September 2025.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
+        "after": "Article 18\nInsider lists\n1. Issuers and any person acting on their behalf or on their account, shall each:\n(a) draw up a list of all persons who have access to inside information and who are working for them under a contract of employment, or otherwise performing tasks through which they have access to inside information, such as advisers, accountants or credit rating agencies (insider list);\n(b) promptly update the insider list in accordance with paragraph 4; and\n(c) provide the insider list to the competent authority as soon as possible upon its request.\n2. Issuers and any person acting on their behalf or on their account, shall take all reasonable steps to ensure that any person on the insider list acknowledges in writing the legal and regulatory duties entailed and is aware of the sanctions applicable to insider dealing and unlawful disclosure of inside information.\nWhere another person is requested by the issuer to draw up and update the issuer’s insider list, the issuer shall remain fully responsible for complying with this Article. The issuer shall always retain a right of access to the insider list that the other person is drawing up.\n3. The insider list shall include at least:\n(a) the identity of any person having access to inside information;\n(b) the reason for including that person in the insider list;\n(c) the date and time at which that person obtained access to inside information; and\n(d) the date on which the insider list was drawn up.\n4. Issuers and any person acting on their behalf or on their account shall each update their insider list promptly, including the date of the update, in the following circumstances:\n(a) where there is a change in the reason for including a person already on the insider list;\n(b) where there is a new person who has access to inside information and needs, therefore, to be added to the insider list; and\n(c) where a person ceases to have access to inside information.\nEach update shall specify the date and time when the change triggering the update occurred.\n5. Issuers and any person acting on their behalf or on their account shall each retain their insider list for a period of at least five years after it is drawn up or updated.\n6. Issuers whose financial instruments are admitted to trading on an SME growth market shall be entitled to include in their insider lists only those persons who, due to the nature of their function or position within the issuer, have regular access to inside information.\nBy way of derogation from the first subparagraph of this paragraph, and where justified by specific national market integrity concerns, Member States may require issuers whose financial instruments are admitted to trading on an SME growth market to include in their insider lists all persons referred to in paragraph 1, point (a).\nThe insider lists referred to in the first and second subparagraphs of this paragraph shall be provided to the competent authority as soon as possible upon its request.\n7. This Article shall apply to issuers who have requested or approved admission of their financial instruments to trading on a regulated market in a Member State or, in the case of an instrument only traded on an MTF or an OTF, have approved trading of their financial instruments on an MTF or an OTF or have requested admission to trading of their financial instruments on an MTF in a Member State.\n8. Paragraphs 1 to 5 of this Article shall also apply to:\n(a) emission allowance market participants in relation to inside information concerning emission allowances that arises in relation to the physical operations of that emission allowance market participant;\n(b) any auction platform, auctioneer and auction monitor in relation to auctions of emission allowances or other auctioned products based thereon that are held pursuant to Regulation (EU) No 1031/2010.\n9. ESMA shall review the implementing technical standards on the alleviated format of the insider lists for issuers admitted to trading on SME growth markets to extend the use of such a format to all insider lists referred to in paragraph 1 and in paragraph 6, first and second subparagraphs.\nESMA shall submit those draft implementing technical standards to the Commission by 5 September 2025.\nPower is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [
           "AR 18 PA 6 ALN 2",
+          "AR 18 PA 6 ALN 4",
+          "AR 18 PA 6 ALN 5",
+          "AR 18 PA 6 ALN 6",
           "AR 18 PA 9 ALN 1",
           "AR 18 PA 9 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -784,7 +801,8 @@
           }
         ],
         "dates_removed": [
-          "2016-07-03"
+          "2016-07-03",
+          "2020-09-01"
         ],
         "dates_added": [
           "2025-09-05"
@@ -817,44 +835,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "In paragraph 6, the cross-reference to persons covered was rephrased from citing 'point (a) of paragraph 1' to citing 'paragraph 1, point (a)', without altering which persons are referenced.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32014R0596",
-                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
-                },
-                "version": "02014R0596-20241204",
-                "location": "AR 18"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_18",
-              "label": "Art. 18, 02014R0596-20241204"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32014R0596",
-                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
-                },
-                "version": "02014R0596-20240109",
-                "location": "AR 18"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_18",
-              "label": "Art. 18, 02014R0596-20240109"
-            }
-          ]
-        },
-        {
-          "text": "Paragraph 9 no longer instructs ESMA to develop draft implementing technical standards on the precise format of insider lists and their updates by 3 July 2016, and instead instructs ESMA to review the implementing technical standards on the alleviated format for SME growth market issuers so as to extend that format to all insider lists referred to in paragraph 1 and in paragraph 6, first and second subparagraphs, submitting those draft standards to the Commission by 5 September 2025.",
+          "text": "Paragraph 6 drops the fourth and fifth subparagraphs that required ESMA to develop a separate lighter-format implementing technical standard for SME growth market insider lists and to submit it to the Commission by 1 September 2020, and its cross-reference to point (a) of paragraph 1 is reworded to the newer citation style.",
           "fallback": false,
           "citations": [
             {
@@ -886,9 +873,22 @@
           ]
         },
         {
-          "text": "The reference in the third subparagraph of paragraph 9 to 'the implementing technical standards referred to in the first subparagraph' remains, but it now points to the review-and-extension mandate rather than to the original standard-setting mandate.",
+          "text": "Paragraph 9 is rewritten from a general instruction to ESMA to develop implementing technical standards on the format of insider lists and updates, with a submission deadline of 3 July 2016, into an instruction for ESMA to review the existing alleviated SME growth market format with a view to extending its use to all insider lists under paragraphs 1 and 6, with a new submission deadline of 5 September 2025.",
           "fallback": false,
           "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0596",
+                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
+                },
+                "version": "02014R0596-20240109",
+                "location": "AR 18"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_18",
+              "label": "Art. 18, 02014R0596-20240109"
+            },
             {
               "ref": {
                 "act": {
@@ -933,6 +933,7 @@
           "AR 19 PA 12 ALN 1 PTA (b)",
           "AR 19 PA 12a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -969,7 +970,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1080,6 +1082,7 @@
         "changed_within": [
           "AR 23 PA 2 ALN 1 PTA (g)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1116,7 +1119,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1163,6 +1167,7 @@
         "changed_within": [
           "AR 25 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1199,7 +1204,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1282,6 +1288,7 @@
         "after": "Article 25a\nMechanism to exchange order data\n1. Competent authorities supervising trading venues with a significant cross-border dimension shall, by 5 June 2026, set up a mechanism to permit the ongoing and timely exchange of order data on the financial instruments referred to in paragraph 4, point (a), and collected from those trading venues in accordance with Article 25 of Regulation (EU) No 600/2014. Competent authorities may delegate the set-up of the mechanism to ESMA.\nWhere a competent authority submits a request for data under paragraph 4, the requested competent authority shall request that data from the relevant trading venue in a timely manner and not later than four working days from the date of the request. The requested data shall be made available to the competent authority that submitted the first request as soon as possible and no later than the deadline determined in paragraph 6, point (c).\nThe ongoing and timely exchange of order data on the financial instruments referred to in paragraph 4, points (b) and (c), shall be made operational through the mechanism set up pursuant to the first subparagraph of this paragraph by 5 June 2028.\n2. The relevant trading venue shall establish and maintain appropriate arrangements, systems and procedures to permit the ongoing and timely exchange of order data by 5 June 2026.\n3. The request for ongoing order data from a competent authority may be submitted for a specific set of financial instruments.\n4. A competent authority may obtain order data originating from a trading venue that has a significant cross-border dimension when that competent authority is the competent authority of the most relevant market referred to in Article 26 of Regulation (EU) No 600/2014 and that data could be relevant for the supervisory activities of that authority for the following financial instruments:\n(a) shares;\n(b) bonds;\n(c) futures.\n5. A Member State may decide that its competent authority participates in the mechanism set up pursuant to paragraph 1 even if none of the trading venues under the supervision of such competent authority has a significant cross-border dimension. Such decision shall be communicated to ESMA which shall make it public on its website.\nWhere a Member State makes a decision pursuant to the first subparagraph, that Member State and its competent authority shall comply with this Article.\n6. ESMA shall develop draft implementing technical standards:\n(a) to specify the appropriate mechanism for the exchange of order data and in particular, to lay down the operational arrangements to ensure the swift transmission of information between competent authorities;\n(b) to determine appropriate arrangements, systems and procedures for trading venues to comply with paragraph 1, second subparagraph; and\n(c) to determine the format and the deadline for providing without delay the requested data in paragraph 1, second subparagraph.\nESMA shall submit those draft implementing technical standards to the Commission by 5 September 2025.\nPower is delegated to the Commission to supplement this Regulation by adopting the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.\n7. The Commission shall adopt delegated acts in accordance with Article 35 to establish a list of designated trading venues that have a significant cross-border dimension in the supervision of market abuse by taking into account, for each class of financial instruments, at least the following:\n(a) the trading volume on the trading venue; and\n(b) the trading volume on that trading venue in financial instruments for which the competent authority of the most relevant market referred to in Article 26 of Regulation (EU) No 600/2014 differs from the competent authority of the trading venue.\nWith regard to shares, the criterion referred to in the first subparagraph, point (a), shall be measured as turnover in shares aggregated at the level of the trading venue, and shall not be below EUR 100 billion per year in any of the last four years. The criterion referred to in the first subparagraph, point (b), shall be defined as the ratio between the turnover in shares for which the competent authority of the most relevant market referred to in Article 26 of Regulation (EU) No 600/2014 is different from the competent authority of the trading venue and the total turnover in all shares traded on that venue in a year. That ratio shall not be below 50 %.\n8. By 5 December 2027, ESMA shall submit a report to the Commission on the functioning of the mechanism set up pursuant to paragraph 1.\nThat report shall cover at least the following:\n(a) a description of technical challenges faced by trading venues, competent authorities and ESMA during the implementation of the mechanism for shares;\n(b) the costs incurred by competent authorities and ESMA in the set-up of the mechanism for shares;\n(c) the functioning of the thresholds referred to in paragraph 7, second subparagraph.\nThe report shall include a cost-benefit analysis linked to the future development of the mechanism set up pursuant to paragraph 1 with regard to the inclusion in its scope of possible relevant financial instruments, including bonds and futures. The report shall also include recommendations on the extension of the scope to the financial instruments referred to in paragraph 4, taking into account the added value, technical challenges and expected costs.\n9. The Commission shall adopt delegated acts in accordance with Article 35 to amend paragraphs 4 and 7 of this Article by updating the financial instruments and the list of designated trading venues with a significant cross-border dimension, and amending paragraph 1, third subparagraph, to postpone the extension of the scope of the mechanism set up pursuant to paragraph 1 to bonds and futures, taking into account the report mentioned in paragraph 8 of this Article, the developments in financial markets and the capacity of competent authorities to process the data on those financial instruments.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1319,7 +1326,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1383,6 +1391,7 @@
         "after": "Article 25b\nCollaboration platforms\n1. ESMA may, at the request of one or more competent authorities, in the case of serious concerns about market integrity or the orderly functioning of markets, set up and coordinate a collaboration platform.\n2. Without prejudice to Article 35 of Regulation (EU) No 1095/2010, at the request of ESMA, the relevant competent authorities shall provide all necessary information in a timely manner.\n3. Where two or more competent authorities of a collaboration platform disagree about the procedure or content of an action to be taken, or inaction, ESMA may, at the request of any relevant competent authority, assist the competent authorities in reaching an agreement in accordance with Article 19(1), first subparagraph, of Regulation (EU) No 1095/2010.\nESMA may also, at the request of one or more competent authorities, coordinate on-site inspections. The competent authority of the home Member State as well as other relevant competent authorities of the collaboration platform may invite ESMA to participate in such on-site inspections.\nESMA may also, at the request of one or more competent authorities, set up a collaboration platform jointly with the Agency for the Cooperation of Energy Regulators (ACER) and the public bodies monitoring wholesale commodity markets where the concerns about market integrity and the orderly functioning of markets affect both financial and spot markets.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1420,7 +1429,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1476,14 +1486,15 @@
             "key": "32014R0596",
             "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
           },
-          "version": "02014R0596-20241204",
+          "version": "02014R0596-20240109",
           "location": "AR 28"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Data protection",
+        "before": "Article 28\nData protection\nWith regard to the processing of personal data within the framework of this Regulation, competent authorities shall carry out their tasks for the purposes of this Regulation in accordance with the national laws, regulations or administrative provisions transposing Directive 95/46/EC. With regard to the processing of personal data by ESMA within the framework of this Regulation, ESMA shall comply with the provisions of Regulation (EC) No 45/2001.\nPersonal data shall be retained for a maximum period of five years.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1496,13 +1507,15 @@
         "in_force": "2024-12-04",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -1519,13 +1532,34 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 28, which set out rules on the processing of personal data by competent authorities and ESMA and a five-year retention limit, has been removed in its entirety.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0596",
+                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
+                },
+                "version": "02014R0596-20240109",
+                "location": "AR 28"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_28",
+              "label": "Art. 28, 02014R0596-20240109"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1548,6 +1582,7 @@
           "AR 29 PA 2 ALN 1",
           "AR 29 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1587,7 +1622,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1685,6 +1721,7 @@
         "changed_within": [
           "AR 30 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1724,7 +1761,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1801,6 +1839,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1836,7 +1875,8 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "textless_both_others"
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -1865,6 +1905,7 @@
           "AR 35 PA 3 ALN 1",
           "AR 35 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1906,7 +1947,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1980,17 +2022,19 @@
         },
         "heading": "Reports",
         "before": "Article 38\nReport\nBy 3 July 2019, the Commission shall submit a report to the European Parliament and to the Council on the application of this Regulation, together with a legislative proposal to amend it if appropriate. That report shall assess, inter alia:\n(a) the appropriateness of introducing common rules on the need for all Member States to provide for administrative sanctions for insider dealing and market manipulation;\n(b) whether the definition of inside information is sufficient to cover all information relevant for competent authorities to effectively combat market abuse;\n(c) the appropriateness of the conditions under which the prohibition on trading is mandated in accordance with Article 19(11) with a view to identifying whether there are any further circumstances under which the prohibition should apply;\n(d) the possibility of establishing a Union framework for cross-market order book surveillance in relation to market abuse, including recommendations for such a framework; and\n(e) the scope of the application of the benchmark provisions.\nFor the purposes of point (a) of the first subparagraph, ESMA shall undertake a mapping exercise of the application of administrative sanctions and, where Member States have decided, pursuant to the second subparagraph of Article 30(1), to lay down criminal sanctions as referred to therein for infringements of this Regulation, of the application of such criminal sanctions within Member States. That exercise shall also include any data made available under Article 33(1) and (2).\nBy 3 July 2019, the Commission shall, after consulting ESMA, submit a report to the European Parliament and to the Council on the level of the thresholds set out in Article 19(1a)(a) and (b) in relation to managers' transactions where the issuer's shares or debt instruments form part of a collective investment undertaking or provide exposure to a portfolio of assets, with a view to assessing whether that level is appropriate or should be adjusted.\nThe Commission shall be empowered to adopt delegated acts in accordance with Article 35 adjusting the thresholds in Article 19(1a)(a) and (b), if it determines in that report that those thresholds should be adjusted.",
-        "after": "Article 38\nReports\nBy 5 December 2028, the Commission shall submit a report to the European Parliament and to the Council on the application of this Regulation, together with a legislative proposal to amend it if appropriate. That report shall assess, inter alia:\n(a) the appropriateness of introducing common rules on the need for all Member States to provide for administrative sanctions for insider dealing and market manipulation;\n(b) whether the definition of inside information is sufficient to cover all information relevant for competent authorities to effectively combat market abuse;\n(c) whether the provision on non-disclosure of inside information relating to intermediate steps in a protracted process in Article 17(1) strikes an adequate balance between reducing the burden for issuers and allowing investors to take informed investment decisions; and\n(d) the proportionality of the absolute amounts, as expressed in Article 30(2), points (j)(iii) and (iv), and their appropriateness in relation to micro, small and medium-sized enterprises.\n(e) the scope of the application of the benchmark provisions.\nFor the purposes of point (a) of the first subparagraph, ESMA shall undertake a mapping exercise of the application of administrative sanctions and, where Member States have decided, pursuant to the second subparagraph of Article 30(1), to lay down criminal sanctions as referred to therein for infringements of this Regulation, of the application of such criminal sanctions within Member States. That exercise shall also include any data made available under Article 33(1) and (2).\nBy 5 December 2031, the Commission shall submit a report to the European Parliament and to the Council on the functioning of the cross-market order data surveillance mechanism, its impact on the ability of national competent authorities to ensure effective supervision, how to enforce such mechanism, and the merits of the potential inclusion of systematic internalisers in the scope of the mechanism.\nBy 5 December 2028, the Commission shall, after consulting ESMA, submit a report to the European Parliament and to the Council on the level of the thresholds set out in Article 19(1a), points (a) and (b), in relation to managers’ transactions where the issuer’s shares or debt instruments form part of a collective investment undertaking or provide exposure to a portfolio of assets, with a view to assessing whether that level is appropriate or should be adjusted.\nThe Commission shall be empowered to adopt delegated acts in accordance with Article 35 adjusting the thresholds in Article 19(1a)(a) and (b), if it determines in that report that those thresholds should be adjusted.",
+        "after": "Article 38\nReports\nBy 5 December 2028, the Commission shall submit a report to the European Parliament and to the Council on the application of this Regulation, together with a legislative proposal to amend it if appropriate. That report shall assess, inter alia:\n(a) the appropriateness of introducing common rules on the need for all Member States to provide for administrative sanctions for insider dealing and market manipulation;\n(b) whether the definition of inside information is sufficient to cover all information relevant for competent authorities to effectively combat market abuse;\n(c) whether the provision on non-disclosure of inside information relating to intermediate steps in a protracted process in Article 17(1) strikes an adequate balance between reducing the burden for issuers and allowing investors to take informed investment decisions; and\n(d) the proportionality of the absolute amounts, as expressed in Article 30(2), points (j)(iii) and (iv), and their appropriateness in relation to micro, small and medium-sized enterprises.\nFor the purposes of point (a) of the first subparagraph, ESMA shall undertake a mapping exercise of the application of administrative sanctions and, where Member States have decided, pursuant to the second subparagraph of Article 30(1), to lay down criminal sanctions as referred to therein for infringements of this Regulation, of the application of such criminal sanctions within Member States. That exercise shall also include any data made available under Article 33(1) and (2).\nBy 5 December 2031, the Commission shall submit a report to the European Parliament and to the Council on the functioning of the cross-market order data surveillance mechanism, its impact on the ability of national competent authorities to ensure effective supervision, how to enforce such mechanism, and the merits of the potential inclusion of systematic internalisers in the scope of the mechanism.\nBy 5 December 2028, the Commission shall, after consulting ESMA, submit a report to the European Parliament and to the Council on the level of the thresholds set out in Article 19(1a), points (a) and (b), in relation to managers’ transactions where the issuer’s shares or debt instruments form part of a collective investment undertaking or provide exposure to a portfolio of assets, with a view to assessing whether that level is appropriate or should be adjusted.\nThe Commission shall be empowered to adopt delegated acts in accordance with Article 35 adjusting the thresholds in Article 19(1a)(a) and (b), if it determines in that report that those thresholds should be adjusted.",
         "previous_location": null,
         "changed_within": [
           "AR 38",
           "AR 38 ALN 1",
           "AR 38 ALN 1 PTA (c)",
           "AR 38 ALN 1 PTA (d)",
+          "AR 38 ALN 1 PTA (e)",
           "AR 38 ALN 3",
           "AR 38 ALN 4",
           "AR 38 ALN 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2033,27 +2077,15 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "The article heading changes from the singular 'Report' to the plural 'Reports', and the two reporting deadlines of 3 July 2019 are replaced with deadlines of 5 December 2028, with a further new report now due by 5 December 2031.",
+          "text": "The article heading changes from the singular \"Report\" to the plural \"Reports\", and the first reporting deadline moves from 3 July 2019 to 5 December 2028.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32014R0596",
-                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
-                },
-                "version": "02014R0596-20241204",
-                "location": "AR 38"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38",
-              "label": "Art. 38, 02014R0596-20241204"
-            },
             {
               "ref": {
                 "act": {
@@ -2066,13 +2098,7 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_38",
               "label": "Art. 38, 02014R0596-20240109"
-            }
-          ]
-        },
-        {
-          "text": "Points (c) and (d) of the first report's assessment list are replaced: the former point (c) on the conditions for the Article 19(11) trading prohibition and point (d) on a possible Union cross-market order book surveillance framework are removed, and new points (c) on the balance struck by Article 17(1) regarding non-disclosure of inside information on intermediate steps and (d) on the proportionality of amounts in Article 30(2)(j)(iii) and (iv) for micro, small and medium-sized enterprises are inserted, while the former point (e) on benchmark provisions is retained.",
-          "fallback": false,
-          "citations": [
+            },
             {
               "ref": {
                 "act": {
@@ -2085,7 +2111,13 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38",
               "label": "Art. 38, 02014R0596-20241204"
-            },
+            }
+          ]
+        },
+        {
+          "text": "Points (c) and (d) of the first subparagraph are replaced: the former text on trading-prohibition conditions under Article 19(11) and on a cross-market order book surveillance framework is removed, and new points instead address the balance struck by Article 17(1) on non-disclosure of inside information and the proportionality of the absolute amounts in Article 30(2), points (j)(iii) and (iv), for micro, small and medium-sized enterprises; the former point (e) on benchmark provisions is also removed.",
+          "fallback": false,
+          "citations": [
             {
               "ref": {
                 "act": {
@@ -2098,11 +2130,24 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20240109#art_38",
               "label": "Art. 38, 02014R0596-20240109"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0596",
+                  "display_name": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
+                },
+                "version": "02014R0596-20241204",
+                "location": "AR 38"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20241204#art_38",
+              "label": "Art. 38, 02014R0596-20241204"
             }
           ]
         },
         {
-          "text": "A new standalone report obligation is added requiring the Commission to report by 5 December 2031 on the functioning, supervisory impact, enforcement, and possible extension to systematic internalisers of a cross-market order data surveillance mechanism, replacing the earlier report's assessment point on establishing such a framework.",
+          "text": "A new separate reporting obligation is added requiring the Commission to report by 5 December 2031 on the functioning of the cross-market order data surveillance mechanism, its supervisory impact, enforcement, and possible inclusion of systematic internalisers, while the threshold-review report under Article 19(1a) keeps its structure but its deadline is likewise updated from 3 July 2019 to 5 December 2028.",
           "fallback": false,
           "citations": [
             {
@@ -2151,6 +2196,7 @@
           "AR 25",
           "AR 25a",
           "AR 25b",
+          "AR 28",
           "AR 29",
           "AR 30",
           "AR 35",
@@ -3120,23 +3166,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 16,
+        "left_units": 17,
         "right_units": 18,
-        "shared": 16,
+        "shared": 17,
         "precision": 1.0,
-        "recall": 0.8888888888888888,
-        "f1": 0.9411764705882353,
+        "recall": 0.9444444444444444,
+        "f1": 0.9714285714285714,
         "kind_mismatches": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 16,
+        "left_units": 17,
         "right_units": 18,
-        "shared": 16,
+        "shared": 17,
         "precision": 1.0,
-        "recall": 0.8888888888888888,
-        "f1": 0.9411764705882353,
+        "recall": 0.9444444444444444,
+        "f1": 0.9714285714285714,
         "kind_mismatches": 0
       },
       {
@@ -3152,31 +3198,6 @@
       }
     ],
     "disagreements": [
-      {
-        "unit": "AR 28",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
       {
         "unit": "AR 31",
         "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
@@ -3204,9 +3225,9 @@
       }
     ],
     "metadata_only_units": [
-      "AR 28",
       "AR 31"
-    ]
+    ],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -3268,6 +3289,20 @@
         "schema_repairs": 3
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 4,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 27268,
+        "output_tokens": 2031,
+        "requests": 5,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -3279,7 +3314,7 @@
     {
       "location": "AR 11",
       "occurrence": 0,
-      "digest": "sha256:f9cb1c364b48965ad475f3efce50ba3895358dd54ea3ba34c96222812d34cc47"
+      "digest": "sha256:4175ba8ccb1ebea7b83664a7065a72d4b4b41cb49a2b15c91b2f2b6d614fcff7"
     },
     {
       "location": "AR 13",
@@ -3292,6 +3327,11 @@
       "digest": "sha256:4bea60f379157b465caedbdaae345afd2ed3ec84f9c8940ba556546d98d97c7f"
     },
     {
+      "location": "AR 18",
+      "occurrence": 0,
+      "digest": "sha256:fc0da2ca1d13254301ab89a62d9453d957e67780b5c81d00c1b7847642fcd87e"
+    },
+    {
       "location": "AR 19",
       "occurrence": 0,
       "digest": "sha256:8676751bcd762e9ac9494b04e9571ec55a545db0af7e6022f00899b2fc09d470"
@@ -3302,6 +3342,11 @@
       "digest": "sha256:937c028bf0d8db5e1915ad42f61e878a58a0ad769a1485efc36daff3e49caf02"
     },
     {
+      "location": "AR 28",
+      "occurrence": 0,
+      "digest": "sha256:ccd9512ffc64d21bddac1e395f896fb42857e6dd99fdab5d53942881d51e2686"
+    },
+    {
       "location": "AR 29",
       "occurrence": 0,
       "digest": "sha256:d1b0cec2c30e97416897fab0caea035cc8a94fe962691cad2c4f3706370a6b20"
@@ -3310,6 +3355,11 @@
       "location": "AR 30",
       "occurrence": 0,
       "digest": "sha256:7ad74f4ecf607c25e63ed7b8c6ab89eb6f1482020d89b1941cfd3cd869bc7972"
+    },
+    {
+      "location": "AR 38",
+      "occurrence": 0,
+      "digest": "sha256:ad44aaa4e8cc2484a34ee14948632ac19350be69e6e77cbffe8674140b2c1667"
     }
   ]
 }
