@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02016R0424-20160331` → `02016R0424-20260529`
 
 - **Act** `eu:32016R0424` · **In force** 2026-05-29 · **Detected** 2026-09-04
-- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 5 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 57 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02016R0424-20160331` · `v2` = `02016R0424-20260529`
@@ -60,8 +60,6 @@ The earlier version contains no equivalent points (28) or (29) and ends its list
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new article sets out the conditions under which Articles 43b to 43e apply, tying their operation to the Commission adopting an implementing act under Article 28 of Regulation (EU) 2024/2747, to subsystems and safety components designated as crisis-relevant goods under Article 18(4) of that Regulation, and to the activation of the internal market emergency mode under Article 18 of that Regulation. [Art. 43a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20260529#art_43a)
 
 It also states that Article 43c(7) continues to apply during the emergency mode and after its expiry or deactivation, and it empowers the Commission to adopt implementing acts on corrective or restrictive actions, procedures, and labelling and traceability requirements under Articles 43c and 43d, following the examination procedure in Article 44(3). [Art. 43a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20260529#art_43a)
@@ -80,8 +78,6 @@ It also states that Article 43c(7) continues to apply during the emergency mode 
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This new article sets out rules for prioritising conformity assessment of subsystems and safety components designated as crisis-relevant goods, covering the scope of application, the obligation on notified bodies to prioritise applications, a limit on resulting costs to manufacturers, and an effort to increase testing capacity. [Art. 43b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20260529#art_43b)
 
 *after* (`02016R0424-20260529`)
@@ -97,8 +93,6 @@ This new article sets out rules for prioritising conformity assessment of subsys
 
 *amended by* `32024R2748`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 43c is a newly inserted provision setting out a derogation from the conformity assessment procedures that normally require the mandatory involvement of a notified body, allowing a Member State to authorise placing on the market or incorporation of a specific subsystem or safety component on the basis of a duly justified request from an economic operator. [Art. 43c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20260529#art_43c)
 
 It also lays out the procedure for informing the Commission and other Member States, for the Commission to extend the authorisation's validity across the Union by implementing act, for urgent adoption of such acts, for the authorisation's territorial validity pending that act, for manufacturers' declarations of compliance, for the mandatory content of any authorisation including an end date tied to the internal market emergency mode, for exemption from CE marking, for market surveillance authorities' corrective powers, and for the non-effect of this procedure on the ordinary Article 18 conformity assessment procedures. [Art. 43c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20260529#art_43c)
@@ -113,8 +107,6 @@ It also lays out the procedure for informing the Commission and other Member Sta
 **INSERTED · Art. 43d — Presumption of conformity based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 43d has been inserted, empowering the Commission to adopt implementing acts listing standards or establishing common specifications for subsystems and safety components designated as crisis-relevant goods, applicable where harmonised standards are unpublished or unavailable within a reasonable time, or where severe internal market disruptions restrict manufacturers' use of already-published harmonised standards. [Art. 43d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20260529#art_43d)
 
@@ -132,8 +124,6 @@ The new article sets out how such implementing acts are adopted, how long they a
 **INSERTED · Art. 43e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2748`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This article is newly added and sets out that Member States are to prioritise market surveillance activities for the subsystems and safety components listed in the implementing act referred to in Article 43a(1), with the Commission facilitating coordination of that prioritisation through the Union Product Compliance Network. [Art. 43e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20260529#art_43e)
 

@@ -457,15 +457,15 @@
       "key": "32016R0424",
       "title": "Regulation (EU) 2016/424 of the European Parliament and of the Council of 9 March 2016 on cableway installations and repealing Directive 2000/9/EC (Text with EEA relevance)",
       "index": "eu/32016R0424/index.json",
-      "index_sha256": "7fa598fee629fe5bb43c7d2984fba41792ca40fbda73e51743352692b3c1be66",
+      "index_sha256": "92218708243bf8258bfe3ff4d606cbc8c234168afa75009b75b3ff4c34113551",
       "events": 2,
       "changes": 7,
       "provisions": 7,
-      "disputed": 5,
+      "disputed": 0,
       "newest_version": "02016R0424-20260529",
       "newest_in_force": "2026-05-29",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
