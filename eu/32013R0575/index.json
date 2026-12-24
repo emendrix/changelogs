@@ -110,10 +110,10 @@
       "in_force": [
         "2025-06-29"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32013R0575/changes/02013R0575-20250629.json",
-      "sha256": "97755f5ab3b7876681277d46d805de73d38615b831c22782b111c0553a4e4ca8",
+      "sha256": "d305b1a53a77e42b4bf40bfea3729f54946256ff2294730e12e12cb2e48bdfb1",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -128,9 +128,13 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     },
@@ -34104,7 +34108,9 @@
         "dates_added": [
           "2029-01-31"
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "2025-06-28"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
@@ -34115,7 +34121,9 @@
           "AR 510 PA 6 ALN 1 PTA (d)",
           "AR 510 PA 6 ALN 1 PTA (e)",
           "AR 510 PA 6 ALN 1 PTA (e) PTI (i)",
-          "AR 510 PA 6 ALN 1 PTA (e) PTI (ii)"
+          "AR 510 PA 6 ALN 1 PTA (e) PTI (ii)",
+          "AR 510 PA 7",
+          "AR 510 PA 8"
         ],
         "occurrence": 1
       },
