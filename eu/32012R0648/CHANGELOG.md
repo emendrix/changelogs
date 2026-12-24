@@ -3848,13 +3848,13 @@ It also describes continued application of the clearing obligation for counterpa
 
 **MODIFIED · Art. 5 — Clearing obligation procedure** · applies from: unchanged
 
-*within* `AR 5 PA 1 ALN 1`, `AR 5 PA 1 ALN 2`, `AR 5 PA 1 ALN 3`, `AR 5 PA 1 ALN 4`, `AR 5 PA 2 ALN 1 PTA (b)` · *amended by* `32019R0834`
+*within* `AR 5 PA 1 ALN 1`, `AR 5 PA 1 ALN 2`, `AR 5 PA 1 ALN 3`, `AR 5 PA 1 ALN 4`, `AR 5 PA 2 ALN 1 PTA (b)`, `AR 5 PA 2 ALN 1 PTA (c)` · *amended by* `32019R0834`
 
-Paragraph 1 now also covers the case where a CCP intends to start clearing a class of OTC derivatives already covered by an existing authorisation under Article 14 or 15, requiring the competent authority to notify ESMA of that class as well as of new authorisations, whereas the earlier text only required notification of a fresh authorisation. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_5)
+Paragraph 1 now also covers the situation where a CCP intends to start clearing a class of OTC derivatives already covered by an existing authorisation under Article 14 or 15, requiring the competent authority to notify ESMA of that class as well, whereas the earlier text only required notification of a new authorisation itself. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_5)
 
-The three subparagraphs at the end of former paragraph 1, which required ESMA to develop draft regulatory technical standards on notification details and to submit them to the Commission by 30 September 2012, along with the related delegation of power to the Commission, have been removed. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_5)
+The requirement in former paragraph 1 for ESMA to develop regulatory technical standards on notification details, with a submission deadline of 30 September 2012, has been removed. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_5)
 
-In paragraph 2, point (b) now ends with a full stop instead of a semicolon followed by "and", a purely formal punctuation change with no wording difference in substance. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_5)
+Paragraph 2 no longer includes the former point (c) on the minimum remaining maturity of OTC derivative contracts referred to in Article 4(1)(b)(ii), leaving only points (a) and (b). [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_5)
 
 *before* (`02012R0648-20190101`)
 
@@ -3877,15 +3877,16 @@ In paragraph 2, point (b) now ends with a full stop instead of a semicolon follo
 > 2. Within six months of receiving notification in accordance with paragraph 1 or accomplishing a procedure for recognition set out in Article 25, ESMA shall, after conducting a public consultation and after consulting the ESRB and, where appropriate, the competent authorities of third countries, develop and submit to the Commission for endorsement draft regulatory technical standards specifying the following:
 > (a) the class of OTC derivatives that should be subject to the clearing obligation referred to in Article 4;
 > (b) the date or dates from which the clearing obligation takes effect, including any phase in and the categories of counterparties to which the obligation applies.
-> (c) the minimum remaining maturity of the OTC derivative contracts referred to in Article 4(1)(b)(ii).
 > Power is delegated to the Commission to adopt regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.
-> In the developing of the draft regulatory technical standards under […truncated by emendrix: 3582 characters omitted…]
+> In the developing of the draft regulatory technical standards under this paragraph ESMA shall not prejudice the transitional provision relating to C6 energy derivative co […truncated by emendrix: 3479 characters omitted…]
 
 **MODIFIED · Art. 6 — Public register** · applies from: unchanged
 
-*within* `AR 6 PA 3 ALN 1` · *amended by* `32019R0834`
+*within* `AR 6 PA 2 ALN 1 PTA (e)`, `AR 6 PA 3 ALN 1` · *amended by* `32019R0834`
 
-In paragraph 3, the phrase referring to a given class of derivatives was changed to a specific class of OTC derivatives, and the pronoun referring to the CCP being removed from the register was changed to explicitly name that CCP rather than using 'it'. [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_6)
+Point (e), which referred to the minimum remaining maturity of derivative contracts under Article 4(1)(b)(ii), has been removed from the list of items the register must include. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_6)
+
+Paragraph 3 now refers to a CCP no longer authorised or recognised to clear a specific class of OTC derivatives, and to removing that CCP, rather than referring to a given class of derivatives and removing it. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_6)
 
 *before* (`02012R0648-20190101`)
 
@@ -3914,12 +3915,11 @@ In paragraph 3, the phrase referring to a given class of derivatives was changed
 > (b) the CCPs that are authorised or recognised for the purpose of the clearing obligation;
 > (c) the dates from which the clearing obligation takes effect, including any phased-in implementation;
 > (d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);
-> (e) the minimum remaining maturity of the derivative contracts referred to in Article 4(1)(b)(ii);
 > (f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them.
 > 3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from the public register in relation to that class of OTC derivatives.
 > 4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the details to be included in the public register referred to in paragraph 1.
 > ESMA shall submit any such draft regulatory technical standards to the Commission by 30 September 2012.
-> P […truncated by emendrix: 187 characters omitted…]
+> Power is delegated to the Commission to adopt the regulatory technical standards referred to in the […truncated by emendrix: 88 characters omitted…]
 
 **INSERTED · Art. 6a — Suspension of clearing obligation** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -4464,7 +4464,7 @@ A new second subparagraph was added to paragraph 1 stating that the clearing obl
 > The OTC derivative contracts, which would otherwise be subject to the clearing obligation under Article 4, entered into by those entities during this period shall be subject to the requirements laid down in Article 11.
 > 2. In relation to pension scheme arrangements referred to in Article 2(10)(c) and (d) the exemption referred to in paragraph 1 of this Article shall be granted by the relevant competent authority for types of entities or types of arrangements. After receiving the request, the competent authority shall notify ESMA and EIOPA. Within 30 calendar days of receipt of the notification ESMA, after consulting EIOPA, shall issue an opinion assessing compliance of the type of entities or the type of arrangements with Article 2(10)(c) or (d) as well as the reasons why an exemption is justified due to difficulties in meeting the variation margin requirements. The […truncated by emendrix: 7381 characters omitted…]
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — List of infringements referred to in Article 65(1)** · applies from: unchanged
 
 *within* `AN I PTI (i) PTA (h)`, `AN I PTI (i) PTA (i)`, `AN I PTI (i) PTA (j)`, `AN I PTI (i) PTA (k)`, `AN I PTI (iv) PTA (c)`, `AN I PTI (iv) PTA (d)` · *amended by* `32019R0834`
 

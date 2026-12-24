@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -59,6 +59,7 @@
           "AR 2 ALN 1 PO 8 PTA (f)",
           "AR 2 ALN 1 PO 8 PTA (g)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -207,6 +208,7 @@
           "AR 4 PA 1 ALN 1 PTA (b) PTI (i)",
           "AR 4 PA 1 ALN 1 PTA (b) PTI (ii)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -334,6 +336,7 @@
         "after": "Article 4a\nFinancial counterparties that are subject to the clearing obligation\n1. Every 12 months, a financial counterparty taking positions in OTC derivative contracts may calculate its aggregate month-end average position for the previous 12 months in accordance with paragraph 3.\nWhere a financial counterparty does not calculate its positions, or where the result of that calculation exceeds any of the clearing thresholds specified pursuant to point (b) of Article 10(4), the financial counterparty shall:\n(a) immediately notify ESMA and the relevant competent authority thereof, and, where relevant, indicate the period used for the calculation;\n(b) establish clearing arrangements within four months after the notification referred to in point (a) of this subparagraph; and\n(c) become subject to the clearing obligation referred to in Article 4 for all OTC derivative contracts pertaining to any class of OTC derivatives which is subject to the clearing obligation entered into or novated more than four months following the notification referred to in point (a) of this subparagraph.\n2. A financial counterparty that is subject to the clearing obligation referred to in Article 4 on 17 June 2019 or that becomes subject to the clearing obligation in accordance with the second subparagraph of paragraph 1, shall remain subject to that obligation and shall continue clearing until that financial counterparty demonstrates to the relevant competent authority that its aggregate month-end average position for the previous 12 months does not exceed the clearing threshold specified pursuant to point (b) of Article 10(4).\nThe financial counterparty shall be able to demonstrate to the relevant competent authority that the calculation of the aggregate month-end average position for the previous 12 months does not lead to a systematic underestimation of that position.\n3. In calculating the positions referred to in paragraph 1, the financial counterparty shall include all OTC derivative contracts entered into by that financial counterparty or entered into by other entities within the group to which that financial counterparty belongs.\nNotwithstanding the first subparagraph, for UCITS and AIFs, the positions referred to in paragraph 1 shall be calculated at the level of the fund.\nUCITS management companies which manage more than one UCITSs and AIFMs which manage more than one AIF shall be able to demonstrate to the relevant competent authority that the calculation of positions at the fund level does not lead to:\n(a) a systematic underestimation of the positions of any of the funds they manage or the positions of the manager; and\n(b) a circumvention of the clearing obligation.\nThe relevant competent authorities of the financial counterparty and of the other entities within the group shall establish cooperation procedures to ensure the effective calculation of the positions at the group level.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -433,15 +436,17 @@
         },
         "heading": "Clearing obligation procedure",
         "before": "Article 5\nClearing obligation procedure\n1. Where a competent authority authorises a CCP to clear a class of OTC derivatives under Article 14 or 15, it shall immediately notify ESMA of that authorisation.\nIn order to ensure consistent application of this Article, ESMA shall develop draft regulatory technical standards specifying the details to be included in the notifications referred to in the first subparagraph.\nESMA shall submit those draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the second subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n2. Within six months of receiving notification in accordance with paragraph 1 or accomplishing a procedure for recognition set out in Article 25, ESMA shall, after conducting a public consultation and after consulting the ESRB and, where appropriate, the competent authorities of third countries, develop and submit to the Commission for endorsement draft regulatory technical standards specifying the following:\n(a) the class of OTC derivatives that should be subject to the clearing obligation referred to in Article 4;\n(b) the date or dates from which the clearing obligation takes effect, including any phase in and the categories of counterparties to which the obligation applies; and\n(c) the minimum remaining maturity of the OTC derivative contracts referred to in Article 4(1)(b)(ii).\nPower is delegated to the Commission to adopt regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\nIn the developing of the draft regulatory technical standards under this paragraph ESMA shall not prejudice the transitional provision relating to C6 energy derivative contracts as laid down in Article 95 of Directive 2014/65/EU\nDirective 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)..\n3. ESMA shall, on its own initiative, after conducting a public consultation and after consulting the ESRB and, where appropriate, the competent authorities of third countries, identify, in accordance with the criteria set out in points (a), (b) and (c) of paragraph 4 and notify to the Commission the classes of derivatives that should be subject to the clearing obligation provided in Article 4, but for which no CCP has yet received authorisation.\nFollowing the notification, ESMA shall publish a call for a development of proposals for the clearing of those classes of derivatives.\n4. With the overarching aim of reducing systemic risk, the draft regulatory technical standards for the part referred to in paragraph 2(a) shall take into consideration the following criteria:\n(a) the degree of standardisation of the contractual terms and operational processes of the relevant class of OTC derivatives;\n(b) the volume and liquidity of the relevant class of OTC derivatives;\n(c) the availability of fair, reliable and generally accepted pricing information in the relevant class of OTC derivatives.\nIn preparing those draft regulatory technical standards, ESMA may take into consideration the interconnectedness between counterparties using the relevant classes of OTC derivatives, the anticipated impact on the levels of counterparty credit risk between counterparties as well as the impact on competition across the Union.\nIn order to ensure consistent application of this Article, ESMA shall develop draft regulatory technical standards further specifying the criteria referred to in points (a), (b) and (c) of the first subparagraph.\nESMA shall submit those draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt regulatory technical standards referred to in the third subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n5. The draft regulatory technical standards for the part referred to in paragraph 2(b) shall take into consideration the following criteria:\n(a) the expected volume of the relevant class of OTC derivatives;\n(b) whether more than one CCP already clear the same class of OTC derivatives;\n(c) the ability of the relevant CCPs to handle the expected volume and to manage the risk arising from the clearing of the relevant class of OTC derivatives;\n(d) the type and number of counterparties active, and expected to be active within the market for the relevant class of OTC derivatives;\n(e) the period of time a counterparty subject to the clearing obligation needs in order to put in place arrangements to clear its OTC derivative contracts through a CCP;\n(f) the risk management and the legal and operational capacity of the range of counterparties that are active in the market for the relevant class of OTC derivatives and that would be captured by the clearing obligation pursuant to Article 4(1).\n6. If a class of OTC derivative contracts no longer has a CCP which is authorised or recognised to clear those contracts under this Regulation, it shall cease to be subject to the clearing obligation referred to in Article 4, and paragraph 3 of this Article shall apply.",
-        "after": "Article 5\nClearing obligation procedure\n1. Where a competent authority authorises a CCP to clear a class of OTC derivatives under Article 14 or 15, or where a class of OTC derivatives which a CCP intends to start clearing is covered by an existing authorisation granted in accordance with Article 14 or 15, the competent authority shall immediately notify ESMA of that authorisation or of the class of OTC derivatives which the CCP intends to start clearing.\n2. Within six months of receiving notification in accordance with paragraph 1 or accomplishing a procedure for recognition set out in Article 25, ESMA shall, after conducting a public consultation and after consulting the ESRB and, where appropriate, the competent authorities of third countries, develop and submit to the Commission for endorsement draft regulatory technical standards specifying the following:\n(a) the class of OTC derivatives that should be subject to the clearing obligation referred to in Article 4;\n(b) the date or dates from which the clearing obligation takes effect, including any phase in and the categories of counterparties to which the obligation applies.\n(c) the minimum remaining maturity of the OTC derivative contracts referred to in Article 4(1)(b)(ii).\nPower is delegated to the Commission to adopt regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\nIn the developing of the draft regulatory technical standards under this paragraph ESMA shall not prejudice the transitional provision relating to C6 energy derivative contracts as laid down in Article 95 of Directive 2014/65/EU\nDirective 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)..\n3. ESMA shall, on its own initiative, after conducting a public consultation and after consulting the ESRB and, where appropriate, the competent authorities of third countries, identify, in accordance with the criteria set out in points (a), (b) and (c) of paragraph 4 and notify to the Commission the classes of derivatives that should be subject to the clearing obligation provided in Article 4, but for which no CCP has yet received authorisation.\nFollowing the notification, ESMA shall publish a call for a development of proposals for the clearing of those classes of derivatives.\n4. With the overarching aim of reducing systemic risk, the draft regulatory technical standards for the part referred to in paragraph 2(a) shall take into consideration the following criteria:\n(a) the degree of standardisation of the contractual terms and operational processes of the relevant class of OTC derivatives;\n(b) the volume and liquidity of the relevant class of OTC derivatives;\n(c) the availability of fair, reliable and generally accepted pricing information in the relevant class of OTC derivatives.\nIn preparing those draft regulatory technical standards, ESMA may take into consideration the interconnectedness between counterparties using the relevant classes of OTC derivatives, the anticipated impact on the levels of counterparty credit risk between counterparties as well as the impact on competition across the Union.\nIn order to ensure consistent application of this Article, ESMA shall develop draft regulatory technical standards further specifying the criteria referred to in points (a), (b) and (c) of the first subparagraph.\nESMA shall submit those draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt regulatory technical standards referred to in the third subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n5. The draft regulatory technical standards for the part referred to in paragraph 2(b) shall take into consideration the following criteria:\n(a) the expected volume of the relevant class of OTC derivatives;\n(b) whether more than one CCP already clear the same class of OTC derivatives;\n(c) the ability of the relevant CCPs to handle the expected volume and to manage the risk arising from the clearing of the relevant class of OTC derivatives;\n(d) the type and number of counterparties active, and expected to be active within the market for the relevant class of OTC derivatives;\n(e) the period of time a counterparty subject to the clearing obligation needs in order to put in place arrangements to clear its OTC derivative contracts through a CCP;\n(f) the risk management and the legal and operational capacity of the range of counterparties that are active in the market for the relevant class of OTC derivatives and that would be captured by the clearing obligation pursuant to Article 4(1).\n6. If a class of OTC derivative contracts no longer has a CCP which is authorised or recognised to clear those contracts under this Regulation, it shall cease to be subject to the clearing obligation referred to in Article 4, and paragraph 3 of this Article shall apply.",
+        "after": "Article 5\nClearing obligation procedure\n1. Where a competent authority authorises a CCP to clear a class of OTC derivatives under Article 14 or 15, or where a class of OTC derivatives which a CCP intends to start clearing is covered by an existing authorisation granted in accordance with Article 14 or 15, the competent authority shall immediately notify ESMA of that authorisation or of the class of OTC derivatives which the CCP intends to start clearing.\n2. Within six months of receiving notification in accordance with paragraph 1 or accomplishing a procedure for recognition set out in Article 25, ESMA shall, after conducting a public consultation and after consulting the ESRB and, where appropriate, the competent authorities of third countries, develop and submit to the Commission for endorsement draft regulatory technical standards specifying the following:\n(a) the class of OTC derivatives that should be subject to the clearing obligation referred to in Article 4;\n(b) the date or dates from which the clearing obligation takes effect, including any phase in and the categories of counterparties to which the obligation applies.\nPower is delegated to the Commission to adopt regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\nIn the developing of the draft regulatory technical standards under this paragraph ESMA shall not prejudice the transitional provision relating to C6 energy derivative contracts as laid down in Article 95 of Directive 2014/65/EU\nDirective 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)..\n3. ESMA shall, on its own initiative, after conducting a public consultation and after consulting the ESRB and, where appropriate, the competent authorities of third countries, identify, in accordance with the criteria set out in points (a), (b) and (c) of paragraph 4 and notify to the Commission the classes of derivatives that should be subject to the clearing obligation provided in Article 4, but for which no CCP has yet received authorisation.\nFollowing the notification, ESMA shall publish a call for a development of proposals for the clearing of those classes of derivatives.\n4. With the overarching aim of reducing systemic risk, the draft regulatory technical standards for the part referred to in paragraph 2(a) shall take into consideration the following criteria:\n(a) the degree of standardisation of the contractual terms and operational processes of the relevant class of OTC derivatives;\n(b) the volume and liquidity of the relevant class of OTC derivatives;\n(c) the availability of fair, reliable and generally accepted pricing information in the relevant class of OTC derivatives.\nIn preparing those draft regulatory technical standards, ESMA may take into consideration the interconnectedness between counterparties using the relevant classes of OTC derivatives, the anticipated impact on the levels of counterparty credit risk between counterparties as well as the impact on competition across the Union.\nIn order to ensure consistent application of this Article, ESMA shall develop draft regulatory technical standards further specifying the criteria referred to in points (a), (b) and (c) of the first subparagraph.\nESMA shall submit those draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt regulatory technical standards referred to in the third subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.\n5. The draft regulatory technical standards for the part referred to in paragraph 2(b) shall take into consideration the following criteria:\n(a) the expected volume of the relevant class of OTC derivatives;\n(b) whether more than one CCP already clear the same class of OTC derivatives;\n(c) the ability of the relevant CCPs to handle the expected volume and to manage the risk arising from the clearing of the relevant class of OTC derivatives;\n(d) the type and number of counterparties active, and expected to be active within the market for the relevant class of OTC derivatives;\n(e) the period of time a counterparty subject to the clearing obligation needs in order to put in place arrangements to clear its OTC derivative contracts through a CCP;\n(f) the risk management and the legal and operational capacity of the range of counterparties that are active in the market for the relevant class of OTC derivatives and that would be captured by the clearing obligation pursuant to Article 4(1).\n6. If a class of OTC derivative contracts no longer has a CCP which is authorised or recognised to clear those contracts under this Regulation, it shall cease to be subject to the clearing obligation referred to in Article 4, and paragraph 3 of this Article shall apply.",
         "previous_location": null,
         "changed_within": [
           "AR 5 PA 1 ALN 1",
           "AR 5 PA 1 ALN 2",
           "AR 5 PA 1 ALN 3",
           "AR 5 PA 1 ALN 4",
-          "AR 5 PA 2 ALN 1 PTA (b)"
+          "AR 5 PA 2 ALN 1 PTA (b)",
+          "AR 5 PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -484,7 +489,7 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 now also covers the case where a CCP intends to start clearing a class of OTC derivatives already covered by an existing authorisation under Article 14 or 15, requiring the competent authority to notify ESMA of that class as well as of new authorisations, whereas the earlier text only required notification of a fresh authorisation.",
+          "text": "Paragraph 1 now also covers the situation where a CCP intends to start clearing a class of OTC derivatives already covered by an existing authorisation under Article 14 or 15, requiring the competent authority to notify ESMA of that class as well, whereas the earlier text only required notification of a new authorisation itself.",
           "fallback": false,
           "citations": [
             {
@@ -516,7 +521,7 @@
           ]
         },
         {
-          "text": "The three subparagraphs at the end of former paragraph 1, which required ESMA to develop draft regulatory technical standards on notification details and to submit them to the Commission by 30 September 2012, along with the related delegation of power to the Commission, have been removed.",
+          "text": "The requirement in former paragraph 1 for ESMA to develop regulatory technical standards on notification details, with a submission deadline of 30 September 2012, has been removed.",
           "fallback": false,
           "citations": [
             {
@@ -548,7 +553,7 @@
           ]
         },
         {
-          "text": "In paragraph 2, point (b) now ends with a full stop instead of a semicolon followed by \"and\", a purely formal punctuation change with no wording difference in substance.",
+          "text": "Paragraph 2 no longer includes the former point (c) on the minimum remaining maturity of OTC derivative contracts referred to in Article 4(1)(b)(ii), leaving only points (a) and (b).",
           "fallback": false,
           "citations": [
             {
@@ -598,11 +603,13 @@
         },
         "heading": "Public register",
         "before": "Article 6\nPublic register\n1. ESMA shall establish, maintain and keep up to date a public register in order to identify the classes of OTC derivatives subject to the clearing obligation correctly and unequivocally. The public register shall be available on ESMA’s website.\n2. The register shall include:\n(a) the classes of OTC derivatives that are subject to the clearing obligation pursuant to Article 4;\n(b) the CCPs that are authorised or recognised for the purpose of the clearing obligation;\n(c) the dates from which the clearing obligation takes effect, including any phased-in implementation;\n(d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);\n(e) the minimum remaining maturity of the derivative contracts referred to in Article 4(1)(b)(ii);\n(f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them.\n3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a given class of derivatives, ESMA shall immediately remove it from the public register in relation to that class of OTC derivatives.\n4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the details to be included in the public register referred to in paragraph 1.\nESMA shall submit any such draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
-        "after": "Article 6\nPublic register\n1. ESMA shall establish, maintain and keep up to date a public register in order to identify the classes of OTC derivatives subject to the clearing obligation correctly and unequivocally. The public register shall be available on ESMA’s website.\n2. The register shall include:\n(a) the classes of OTC derivatives that are subject to the clearing obligation pursuant to Article 4;\n(b) the CCPs that are authorised or recognised for the purpose of the clearing obligation;\n(c) the dates from which the clearing obligation takes effect, including any phased-in implementation;\n(d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);\n(e) the minimum remaining maturity of the derivative contracts referred to in Article 4(1)(b)(ii);\n(f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them.\n3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from the public register in relation to that class of OTC derivatives.\n4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the details to be included in the public register referred to in paragraph 1.\nESMA shall submit any such draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
+        "after": "Article 6\nPublic register\n1. ESMA shall establish, maintain and keep up to date a public register in order to identify the classes of OTC derivatives subject to the clearing obligation correctly and unequivocally. The public register shall be available on ESMA’s website.\n2. The register shall include:\n(a) the classes of OTC derivatives that are subject to the clearing obligation pursuant to Article 4;\n(b) the CCPs that are authorised or recognised for the purpose of the clearing obligation;\n(c) the dates from which the clearing obligation takes effect, including any phased-in implementation;\n(d) the classes of OTC derivatives identified by ESMA in accordance with Article 5(3);\n(f) the CCPs that have been notified to ESMA by the competent authority for the purpose of the clearing obligation and the date of notification of each of them.\n3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from the public register in relation to that class of OTC derivatives.\n4. In order to ensure consistent application of this Article, ESMA may develop draft regulatory technical standards specifying the details to be included in the public register referred to in paragraph 1.\nESMA shall submit any such draft regulatory technical standards to the Commission by 30 September 2012.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [
+          "AR 6 PA 2 ALN 1 PTA (e)",
           "AR 6 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -645,9 +652,54 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "In paragraph 3, the phrase referring to a given class of derivatives was changed to a specific class of OTC derivatives, and the pronoun referring to the CCP being removed from the register was changed to explicitly name that CCP rather than using 'it'.",
+          "text": "Point (e), which referred to the minimum remaining maturity of derivative contracts under Article 4(1)(b)(ii), has been removed from the list of items the register must include.",
           "fallback": false,
           "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20190101",
+                "location": "AR 6"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_6",
+              "label": "Art. 6, 02012R0648-20190101"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20190617",
+                "location": "AR 6"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#art_6",
+              "label": "Art. 6, 02012R0648-20190617"
+            }
+          ]
+        },
+        {
+          "text": "Paragraph 3 now refers to a CCP no longer authorised or recognised to clear a specific class of OTC derivatives, and to removing that CCP, rather than referring to a given class of derivatives and removing it.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32012R0648",
+                  "display_name": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+                },
+                "version": "02012R0648-20190101",
+                "location": "AR 6"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190101#art_6",
+              "label": "Art. 6, 02012R0648-20190101"
+            },
             {
               "ref": {
                 "act": {
@@ -685,6 +737,7 @@
         "after": "Article 6a\nSuspension of clearing obligation\n1. ESMA may request that the Commission suspend the clearing obligation referred to in Article 4(1) for specific classes of OTC derivatives or for a specific type of counterparty, where one of the following conditions is met:\n(a) the specific classes of OTC derivatives are no longer suitable for central clearing in accordance with the criteria referred to in the first subparagraph of Article 5(4) and in Article 5(5);\n(b) a CCP is likely to cease clearing those specific classes of OTC derivatives and no other CCP is able to clear those specific classes of OTC derivatives without interruption;\n(c) the suspension of the clearing obligation for those specific classes of OTC derivatives or for a specific type of counterparty is necessary to avoid or address a serious threat to financial stability or to the orderly functioning of financial markets in the Union and that suspension is proportionate to those aims.\nFor the purposes of point (c) of the first subparagraph, prior to the request referred to in the first subparagraph, ESMA shall consult the ESRB and the competent authorities designated in accordance with Article 22.\nThe request referred to in the first subparagraph shall be accompanied by evidence that at least one of the conditions set out therein is met.\nWhere the suspension of the clearing obligation is considered by ESMA to be a material change in the criteria for the trading obligation to take effect referred to in Article 32(5) of Regulation (EU) No 600/2014, the request referred to in the first subparagraph of this paragraph may also include a request to suspend the trading obligation laid down in Article 28(1) and (2) of that Regulation for the same specific classes of OTC derivatives that are subject to the request to suspend the clearing obligation.\n2. Under the conditions set out in paragraph 1 of this Article, the competent authorities responsible for the supervision of clearing members and the competent authorities designated in accordance with Article 22 may request that ESMA submit a request for a suspension of the clearing obligation to the Commission. The request by the competent authority shall provide reasons and submit evidence showing that at least one of the conditions set out in the first subparagraph of paragraph 1 of this Article is met.\nESMA shall, within 48 hours of receipt of the request from the competent authority referred to in the first subparagraph of this paragraph, on the basis of the reasons and evidence provided by the competent authority, either request that the Commission suspend the clearing obligation referred to in Article 4(1) or reject the request referred to in the first subparagraph of this paragraph. ESMA shall inform the competent authority concerned of its decision. Where ESMA rejects the request by the competent authority, it shall provide reasons therefor in writing.\n3. The requests referred to in paragraphs 1 and 2 shall not be made public.\n4. The Commission shall, without undue delay after receipt of the request referred to in paragraph 1, on the basis of the reasons and evidence provided by ESMA, either suspend the clearing obligation for the specific classes of OTC derivatives or for the specific type of counterparty referred to in paragraph 1 by way of an implementing act, or reject the requested suspension. Where the Commission rejects the requested suspension, it shall provide reasons therefor in writing to ESMA. The Commission shall immediately inform the European Parliament and the Council thereof and forward them the reasons provided to ESMA. Such information shall not be made public.\nThe implementing act referred to in the first subparagraph of this paragraph shall be adopted in accordance with the procedure referred to in Article 86(3).\n5. Where requested by ESMA in accordance with the fourth subparagraph of paragraph 1 of this Article, the implementing act suspending the clearing obligation for specific classes of OTC derivatives may also suspend the trading obligation laid down in Article 28(1) and (2) of Regulation (EU) No 600/2014 for the same specific classes of OTC derivatives that are subject to the suspension of the clearing obligation.\n6. The suspension of the clearing obligation and, where applicable, the trading obligation shall be communicated to ESMA and shall be published in the Official Journal of the European Union, on the Commission's website and in the public register referred to in Article 6.\n7. The suspension of the clearing obligation referred to in paragraph 4 shall be valid for an initial period of no more than three months from the date of application of that suspension.\nThe suspension of the trading obligation referred to in paragraph 5 shall be valid for the same initial period.\n8. Where the grounds for the suspension continue to apply, the Commission may, by way of an implementing act, extend the suspension referred to in paragraph 4 for additional periods of no more than three months, with the total period of the suspension of no more than 12 months. Any extensions of the suspension shall be published in accordance with paragraph 6.\nThe implementing act referred to in the first subparagraph of this paragraph shall be adopted in accordance with the procedure referred to in Article 86(3).\nESMA shall, in sufficient time before the end of the suspension period referred to in paragraph 7 of this Article or of the extension period referred to in the first subparagraph of this paragraph, issue an opinion to the Commission on whether the grounds for the suspension continue to apply. For the purposes of point (c) of the first subparagraph of paragraph 1 of this Article, ESMA shall consult the ESRB and the competent authorities designated in accordance with Article 22. ESMA shall send a copy of that opinion to the European Parliament and to the Council. That opinion shall not be made public.\nThe implementing act extending the suspension of the clearing obligation may also extend the period of the suspension of the trading obligation referred to in paragraph 7.\nThe extension of the suspension of the trading obligation shall be valid for the same period as the extension of the suspension of the clearing obligation.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -790,6 +843,7 @@
           "AR 9 PA 6 ALN 3",
           "AR 9 PA 6 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -928,6 +982,7 @@
           "AR 10 PA 4 ALN 4",
           "AR 10 PA 4 ALN 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1070,6 +1125,7 @@
           "AR 11 PA 15 ALN 4",
           "AR 11 PA 15 ALN 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1221,6 +1277,7 @@
           "AR 56 PA 4 ALN 3",
           "AR 56 PA 4 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1361,6 +1418,7 @@
         "changed_within": [
           "AR 62 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1479,6 +1537,7 @@
           "AR 63 PA 2 ALN 1",
           "AR 63 PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1596,6 +1655,7 @@
           "AR 64 PA 4 ALN 1",
           "AR 64 PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1727,6 +1787,7 @@
           "AR 65 PA 2 ALN 1 PTA (b)",
           "AR 65 PA 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1863,6 +1924,7 @@
           "AR 67 PA 1 ALN 1",
           "AR 67 PA 1 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2011,6 +2073,7 @@
         "changed_within": [
           "AR 72 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2125,6 +2188,7 @@
         "after": "Article 76a\nMutual direct access to data\n1. Where necessary for the exercise of their duties, relevant authorities of third countries in which one or more trade repositories are established shall have direct access to information in trade repositories established in the Union, provided that the Commission has adopted an implementing act in accordance with paragraph 2 to that effect.\n2. Upon the submission of a request by the authorities referred to in paragraph 1 of this Article, the Commission may adopt implementing acts, in accordance with the examination procedure referred to in Article 86(2), determining whether the legal framework of the third country of the requesting authority fulfils all of the following conditions:\n(a) trade repositories established in that third country are duly authorised;\n(b) effective supervision and enforcement of trade repositories takes place in that third country on an ongoing basis;\n(c) guarantees of professional secrecy exist, including the protection of business secrets shared with third parties by the authorities, and they are at least equivalent to those set out in this Regulation;\n(d) trade repositories authorised in that third country are subject to a legally binding and enforceable obligation to grant the entities referred to in Article 81(3) direct and immediate access to the data.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2229,6 +2293,7 @@
         "changed_within": [
           "AR 80 PA 5a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2322,6 +2387,7 @@
           "AR 81 PA 5 ALN 3",
           "AR 81 PA 5 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2478,6 +2544,7 @@
           "AR 82 PA 4 ALN 1",
           "AR 82 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2634,6 +2701,7 @@
           "AR 85 PA 3 ALN 2",
           "AR 85 PA 3a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2783,6 +2851,7 @@
         "changed_within": [
           "AR 86 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2869,6 +2938,7 @@
           "AR 89 PA 1 ALN 2",
           "AR 89 PA 1 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2985,7 +3055,7 @@
           "version": "02012R0648-20190617",
           "location": "AN I"
         },
-        "heading": "ANNEX I",
+        "heading": "List of infringements referred to in Article 65(1)",
         "before": "ANNEX I\nList of infringements referred to in Article 65(1)\nI. Infringements relating to organisational requirements or conflicts of interest:\n(a) a trade repository infringes Article 78(1) by not having robust governance arrangements which include a clear organisational structure with well-defined, transparent and consistent lines of responsibility and adequate internal control mechanisms, including sound administrative and accounting procedures, which prevent the disclosure of confidential information;\n(b) a trade repository infringes Article 78(2) by not maintaining or operating effective written organisational and administrative arrangements to identify and manage any potential conflicts of interest concerning its managers, its employees, and any person directly or indirectly linked to them by close links;\n(c) a trade repository infringes Article 78(3) by not establishing adequate policies and procedures sufficient to ensure compliance, including that of its managers and employees, with all the provisions of this Regulation;\n(d) a trade repository infringes Article 78(4) by not maintaining or operating an adequate organisational structure to ensure continuity and orderly functioning of the trade repository in the performance of its services and activities;\n(e) a trade repository infringes Article 78(5) by not separating operationally its ancillary services from its function of centrally collecting and maintaining records of derivatives;\n(f) a trade repository infringes Article 78(6) by not ensuring that its senior management and the members of the board are of sufficiently good repute and experience so as to ensure the sound and prudent management of the trade repository;\n(g) a trade repository infringes Article 78(7) by not having objective non-discriminatory and publicly disclosed requirements for access by services providers and undertakings subject to the reporting obligation under Article 9;\n(h) a trade repository infringes Article 78(8) by not publicly disclosing the prices and fees associated with services provided under this Regulation, by not allowing reporting entities to access specific services separately or by charging prices and fees that are not cost related.\nII. Infringements relating to operational requirements:\n(a) a trade repository infringes Article 79(1) by not identifying sources of operational risk or by not minimising those risks through the development of appropriate systems, controls and procedures;\n(b) a trade repository infringes Article 79(2) by not establishing, implementing or maintaining an adequate business continuity policy and disaster recovery plan aimed at ensuring the maintenance of its functions, the timely recovery of operations and the fulfilment of the trade repository’s obligations;\n(c) a trade repository infringes Article 80(1) by not ensuring the confidentiality, integrity or protection of the information received under Article 9;\n(d) a trade repository infringes Article 80(2) by using the data that it receives under this Regulation for commercial purposes without the relevant counterparties having provided their consent;\n(e) a trade repository infringes Article 80(3) by not promptly recording the information received under Article 9 or by not maintaining it for at least 10 years following the termination of the relevant contracts or by not employing timely and efficient record-keeping procedures to document changes to recorded information;\n(f) a trade repository infringes Article 80(4) by not calculating the positions by class of derivatives and by reporting entity based on the details of the derivative contracts reported in accordance with Article 9;\n(g) a trade repository infringes Article 80(5) by not allowing the parties to a contract to access and correct the information on that contract in a timely manner;\n(h) a trade repository infringes Article 80(6) by not taking all reasonable steps to prevent any misuse of the information maintained in its systems.\nIII. Infringements relating to transparency and the availability of information:\n(a) a trade repository infringes Article 81(1) by not regularly publishing, in an easily accessible way, aggregate positions by class of derivatives on the contracts reported to it;\n(b) a trade repository infringes Article 81(2) by not allowing the entities referred to in Article 81(3) direct and immediate access to the details of derivatives contracts they need to fulfil their respective responsibilities and mandates.\nIV. Infringements relating to obstacles to the supervisory activities:\n(a) a trade repository infringes Article 61(1) by providing incorrect or misleading information in response to a simple request for information by ESMA in accordance with Article 61(2) or in response to a decision by ESMA requiring information in accordance with Article 61(3);\n(b) a trade repository provides incorrect or misleading answers to questions asked pursuant to Article 62(1)(c);\n(c) a trade repository does not comply in due time with a supervisory measure adopted by ESMA pursuant to Article 73.",
         "after": "ANNEX I\nList of infringements referred to in Article 65(1)\nI. Infringements relating to organisational requirements or conflicts of interest:\n(a) a trade repository infringes Article 78(1) by not having robust governance arrangements which include a clear organisational structure with well-defined, transparent and consistent lines of responsibility and adequate internal control mechanisms, including sound administrative and accounting procedures, which prevent the disclosure of confidential information;\n(b) a trade repository infringes Article 78(2) by not maintaining or operating effective written organisational and administrative arrangements to identify and manage any potential conflicts of interest concerning its managers, its employees, and any person directly or indirectly linked to them by close links;\n(c) a trade repository infringes Article 78(3) by not establishing adequate policies and procedures sufficient to ensure compliance, including that of its managers and employees, with all the provisions of this Regulation;\n(d) a trade repository infringes Article 78(4) by not maintaining or operating an adequate organisational structure to ensure continuity and orderly functioning of the trade repository in the performance of its services and activities;\n(e) a trade repository infringes Article 78(5) by not separating operationally its ancillary services from its function of centrally collecting and maintaining records of derivatives;\n(f) a trade repository infringes Article 78(6) by not ensuring that its senior management and the members of the board are of sufficiently good repute and experience so as to ensure the sound and prudent management of the trade repository;\n(g) a trade repository infringes Article 78(7) by not having objective non-discriminatory and publicly disclosed requirements for access by services providers and undertakings subject to the reporting obligation under Article 9;\n(h) a trade repository infringes Article 78(8) by not publicly disclosing the prices and fees associated with services provided under this Regulation, by not allowing reporting entities to access specific services separately or by charging prices and fees that are not cost related;\n(i) a trade repository infringes point (a) of Article 78(9) by not establishing adequate procedures for the effective reconciliation of data between trade repositories;\n(j) a trade repository infringes point (b) of Article 78(9) by not establishing adequate procedures to verify the completeness and correctness of the data reported;\n(k) a trade repository infringes point (c) of Article 78(9) by not establishing adequate policies for the orderly transfer of data to other trade repositories where requested by the counterparties and CCPs referred to in Article 9 or where otherwise necessary.\nII. Infringements relating to operational requirements:\n(a) a trade repository infringes Article 79(1) by not identifying sources of operational risk or by not minimising those risks through the development of appropriate systems, controls and procedures;\n(b) a trade repository infringes Article 79(2) by not establishing, implementing or maintaining an adequate business continuity policy and disaster recovery plan aimed at ensuring the maintenance of its functions, the timely recovery of operations and the fulfilment of the trade repository’s obligations;\n(c) a trade repository infringes Article 80(1) by not ensuring the confidentiality, integrity or protection of the information received under Article 9;\n(d) a trade repository infringes Article 80(2) by using the data that it receives under this Regulation for commercial purposes without the relevant counterparties having provided their consent;\n(e) a trade repository infringes Article 80(3) by not promptly recording the information received under Article 9 or by not maintaining it for at least 10 years following the termination of the relevant contracts or by not employing timely and efficient record-keeping procedures to document changes to recorded information;\n(f) a trade repository infringes Article 80(4) by not calculating the positions by class of derivatives and by reporting entity based on the details of the derivative contracts reported in accordance with Article 9;\n(g) a trade repository infringes Article 80(5) by not allowing the parties to a contract to access and correct the information on that contract in a timely manner;\n(h) a trade repository infringes Article 80(6) by not taking all reasonable steps to prevent any misuse of the information maintained in its systems.\nIII. Infringements relating to transparency and the availability of information:\n(a) a trade repository infringes Article 81(1) by not regularly publishing, in an easily accessible way, aggregate positions by class of derivatives on the contracts reported to it;\n(b) a trade repository infringes Article 81(2) by not allowing the entities referred to in Article 81(3) direct and immediate access to the details of derivatives contracts they need to fulfil their respective responsibilities and mandates.\nIV. Infringements relating to obstacles to the supervisory activities:\n(a) a trade repository infringes Article 61(1) by providing incorrect or misleading information in response to a simple request for information by ESMA in accordance with Article 61(2) or in response to a decision by ESMA requiring information in accordance with Article 61(3);\n(b) a trade repository provides incorrect or misleading answers to questions asked pursuant to Article 62(1)(c);\n(c) a trade repository does not comply in due time with a supervisory measure adopted by ESMA pursuant to Article 73;\n(d) a trade repository infringes Article 55(4) by not notifying ESMA in due time of any material changes to the conditions for its registration.",
         "previous_location": null,
@@ -2997,6 +3067,7 @@
           "AN I PTI (iv) PTA (c)",
           "AN I PTI (iv) PTA (d)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -4590,6 +4661,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 9271,
+        "output_tokens": 648,
+        "requests": 2,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -4606,7 +4691,12 @@
     {
       "location": "AR 5",
       "occurrence": 0,
-      "digest": "sha256:9bbb9894d240701fb0dce11b661daec0133d03ef208a479291ef16682c67864f"
+      "digest": "sha256:ba60bf52185d58384d420716dc6c177edc2265b6a838ed4f34ed47c03c50390f"
+    },
+    {
+      "location": "AR 6",
+      "occurrence": 0,
+      "digest": "sha256:1de9873d34042492e7005c74e4e9cde5e147b1a5873fd831babfec2f6a5e85f0"
     },
     {
       "location": "AR 9",
