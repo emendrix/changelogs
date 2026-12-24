@@ -5517,11 +5517,11 @@ Section 1.1.3.2 gains two additional notes, Note 8 and Note 9, concerning releas
 
 *within* `AN III SCT 1`, `AN III SCT 2`, `AN III SCT 3` · *amended by* `32016R0918`
 
-The Romanian-language phrase for H252 was reformatted with a semicolon separating the two clauses instead of a comma, without changing the wording itself. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
+The Romanian-language text for hazard statement H252 was reworded, moving the comma and adjusting phrasing while keeping the same meaning about self-heating in large quantities. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
 
-The German-language phrase for H281 was altered from describing the substance as 'tiefkalt' to 'tiefgekühlt' and the verb form for causing injuries was adjusted accordingly, while the Spanish version dropped the word 'un' before 'gas refrigerado'. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
+The Spanish, German and Portuguese entries for hazard statement H281 were also revised with minor wording changes, such as removing an article in Spanish and altering the German term for refrigerated gas. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
 
-Because the provided texts are truncated partway through Table 1.2, any further differences beyond the shown entries cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
+The remainder of Annex III, including the rest of sections 1, 2 and 3, was truncated in the material supplied, so no further differences can be described beyond these localized wording adjustments. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
 
 *before* (`02008R1272-20160401`)
 
@@ -5536,9 +5536,7 @@ Because the provided texts are truncated partway through Table 1.2, any further 
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -5552,7 +5550,12 @@ Because the provided texts are truncated partway through Table 1.2, any further 
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 169363 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 166734 characters omitted…]
 
 *after* (`02008R1272-20170101`)
 
@@ -5567,9 +5570,7 @@ Because the provided texts are truncated partway through Table 1.2, any further 
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -5583,17 +5584,22 @@ Because the provided texts are truncated partway through Table 1.2, any further 
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 169351 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 166722 characters omitted…]
 
 **MODIFIED · Annex IV — LIST OF PRECAUTIONARY STATEMENTS** · applies from: unchanged
 
 *within* `AN IV SCT 2` · *amended by* `32016R0918`
 
-In the P201 language table of section 2, the Spanish-language translation was changed from a phrase reading roughly 'Pedir instrucciones especiales antes del uso' to one reading 'Solicitar instrucciones especiales antes del uso.' [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
+Within the P201 translation table of Annex IV section 2, the Spanish-language precautionary statement text was changed from a shorter wording to a slightly reworded version, and the French-language text was similarly reworded with an added word. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
 
-The French-language entry for P201 was also altered, adding the word 'spéciales' so that it reads 'Se procurer les instructions spéciales avant utilisation' instead of the earlier wording without that word. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
+The rest of the visible text in both versions, including the tables of precautionary statement codes, hazard classes and categories, and the other language entries shown, remains the same. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
 
-The visible portion of the text is truncated, so only these two language-line edits within section 2 can be confirmed from the excerpts shown. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
+Both texts are cut off before the end, so any further differences beyond the point shown cannot be described. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
 
 *before* (`02008R1272-20160401`)
 
@@ -5613,7 +5619,7 @@ The visible portion of the text is truncated, so only these two language-line ed
 > P103 Read label before use. as appropriate Consumer products
 > Table 6.2
 > Precautionary statements — Prevention
-> Code Prevention […truncated by emendrix: 233678 characters omitted…]
+> Code Prevention […truncated by emendrix: 214059 characters omitted…]
 
 *after* (`02008R1272-20170101`)
 
@@ -5633,7 +5639,7 @@ The visible portion of the text is truncated, so only these two language-line ed
 > P103 Read label before use. as appropriate Consumer products
 > Table 6.2
 > Precautionary statements — Prevention
-> Code Prevention […truncated by emendrix: 233753 characters omitted…]
+> Code Prevention […truncated by emendrix: 214134 characters omitted…]
 
 **MODIFIED · Annex V** · applies from: unknown
 
