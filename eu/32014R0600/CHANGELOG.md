@@ -29,7 +29,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 - **Act** `eu:32014R0600` · **In force** 2025-01-17 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 2 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 93 unchanged
+- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 91 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02014R0600-20241204` · `v2` = `02014R0600-20250117`
 
@@ -39,9 +39,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AR 27g PA 4 ALN 1`, `AR 27g PA 8 ALN 1 PTA (c)` · *dates* +2022-12-14 · *amended by* `32022R2554`
 
-Paragraph 4 no longer sets out its own security-mechanism and back-up-resource requirements for APAs, replacing that text with a reference to compliance with the network and information systems security requirements set out in Regulation (EU) 2022/2554. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20250117#art_27g) [Art. 27g, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20241204#art_27g)
+Paragraph 4 no longer sets out its own security, resource and back-up requirements for APAs, and instead states that an APA shall comply with the network and information systems security requirements set out in Regulation (EU) 2022/2554. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20250117#art_27g) [Art. 27g, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20241204#art_27g)
 
-In paragraph 8(c), the cross-reference to the concrete organisational requirements now cites only paragraphs 3 and 5, dropping the earlier reference to paragraph 4. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20250117#art_27g) [Art. 27g, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20241204#art_27g)
+The cross-reference in point (c) of paragraph 8 to the concrete organisational requirements was changed from referring to paragraphs 3, 4 and 5 to referring only to paragraphs 3 and 5. [Art. 27g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20250117#art_27g) [Art. 27g, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20241204#art_27g)
 
 *before* (`02014R0600-20241204`)
 
@@ -57,7 +57,7 @@ In paragraph 8(c), the cross-reference to the concrete organisational requiremen
 > (f) the price notation of the transaction;
 > (g) the code for the trading venue the transaction was executed on, or where the transaction was executed via a systematic internaliser the code SI or otherwise the code OTC;
 > (h) if applicable, an indicator that the transaction was subject to specific conditions.
-> 3. An APA shall operate and maintain effective administrative arrangements designed to prevent conflicts of interest with its clients. In particular, an APA who is also a market operator or investment firm shall treat all information c […truncated by emendrix: 2817 characters omitted…]
+> 3. An APA shall operate and maintain effective administrative arrangements designed to prevent conflicts of interest with its clients. In particular, an APA who is also a market operator or investment firm shall treat all information c […truncated by emendrix: 2558 characters omitted…]
 
 *after* (`02014R0600-20250117`)
 
@@ -73,13 +73,13 @@ In paragraph 8(c), the cross-reference to the concrete organisational requiremen
 > (f) the price notation of the transaction;
 > (g) the code for the trading venue the transaction was executed on, or where the transaction was executed via a systematic internaliser the code SI or otherwise the code OTC;
 > (h) if applicable, an indicator that the transaction was subject to specific conditions.
-> 3. An APA shall operate and maintain effective administrative arrangements designed to prevent conflicts of interest with its clients. In particular, an APA who is also a market operator or investment firm shall treat all information c […truncated by emendrix: 2914 characters omitted…]
+> 3. An APA shall operate and maintain effective administrative arrangements designed to prevent conflicts of interest with its clients. In particular, an APA who is also a market operator or investment firm shall treat all information c […truncated by emendrix: 2655 characters omitted…]
 
 **MODIFIED · Art. 27h** · applies from: unknown
 
 *amended by* `32022R2554`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
