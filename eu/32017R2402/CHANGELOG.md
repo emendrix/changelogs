@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32017R2402` → `02017R2402-20210409`
 
 - **Act** `eu:32017R2402` · **In force** 2021-04-09 · **Detected** 2026-08-13
-- **Touched** 24 provisions — 24 substantive · 0 date-only · 0 with no text · **6 disputed**
+- **Touched** 24 provisions — 24 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 7 inserted · 16 modified · 1 deleted · 0 renumbered · 0 deferred · 31 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32017R2402` · `v2` = `02017R2402-20210409`
@@ -244,8 +244,6 @@ A new paragraph 6 is added requiring the ESAs, by 10 July 2021, to develop draft
 
 *amended by* `32021R0557`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a new article establishing that synthetic securitisations meeting the requirements of Articles 26b to 26e are to be considered STS on-balance-sheet securitisations. [Art. 26a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26a)
 
 It also provides that EBA, working closely with ESMA and EIOPA, may adopt guidelines and recommendations under Article 16 of Regulation (EU) No 1093/2010 on the harmonised interpretation and application of those requirements. [Art. 26a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26a)
@@ -260,8 +258,6 @@ It also provides that EBA, working closely with ESMA and EIOPA, may adopt guidel
 **INSERTED · Art. 26b — Requirements relating to simplicity** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32021R0557`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted article setting out detailed simplicity requirements for a securitisation, covering matters such as the originator's status, the origination and homogeneity of underlying exposures, prohibitions on active portfolio management and hedging, required representations and warranties, underwriting standards, exclusions relating to defaulted or credit-impaired debtors, and a mandate for EBA to develop related regulatory technical standards. [Art. 26b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26b)
 
@@ -283,8 +279,6 @@ This is a newly inserted article setting out detailed simplicity requirements fo
 
 *amended by* `32021R0557`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 26c is an entirely new provision setting out requirements relating to standardisation, covering matters such as risk retention, interest rate and currency risk mitigation, referenced interest payments, enforcement rights, loss allocation and amortisation, early amortisation triggers, servicing and documentation duties, and conflict-resolution provisions between classes of investors. [Art. 26c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26c)
 
 There is no prior version of this article to compare against, so the entire text of paragraphs 1 through 10 appears for the first time. [Art. 26c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26c)
@@ -305,8 +299,6 @@ There is no prior version of this article to compare against, so the entire text
 
 *amended by* `32021R0557`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 This is a newly inserted article setting out requirements relating to transparency, covering disclosure of historical default and loss performance data, external verification of a sample of underlying exposures, provision of a liability cash flow model, publication of environmental performance information for certain residential and auto loan or lease exposures, originator responsibility for compliance with Article 7 disclosures, and a mandate for the ESAs to develop draft regulatory technical standards on sustainability-related disclosure content and methodology. [Art. 26d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26d)
 
 The article specifies timing for various disclosures, including that certain information must be available before pricing, that final documentation must reach investors within a stated number of days after closing, and that the ESAs must produce draft technical standards by a stated date. [Art. 26d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26d)
@@ -325,8 +317,6 @@ The article specifies timing for various disclosures, including that certain inf
 **INSERTED · Art. 26e — Requirements concerning the credit protection agreement, the third-party verification agent and the synthetic excess spread** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32021R0557`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 26e is a newly added provision setting out detailed requirements for the credit protection agreement, the third-party verification agent and the synthetic excess spread in securitisations using these mechanisms, covering matters such as eligible credit events, calculation and timing of protection payments, appointment and duties of the verification agent, permitted early termination grounds, use of synthetic excess spread, and collateral and legal-opinion requirements. [Art. 26e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R2402-20210409#art_26e)
 
@@ -588,8 +578,6 @@ The prior version of the article, which listed only points (a) through (d) and c
 **DELETED · Art. 45 — Synthetic securitisations** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32021R0557`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
 Article 45, which required the EBA to publish a report by 2 July 2019 on a specific framework for simple, transparent and standardised synthetic securitisation, and required the Commission to submit a related report and possible legislative proposal to the European Parliament and Council by 2 January 2020, no longer appears in the text. [Art. 45, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2402#art_45)
 

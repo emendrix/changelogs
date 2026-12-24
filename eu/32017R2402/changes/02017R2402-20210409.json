@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 24,
     "unchanged_units": 31,
-    "disputed": 6
+    "disputed": 0
   },
   "counts": {
     "touched": 24,
     "substantive": 24,
     "date_only": 0,
     "textless": 0,
-    "disputed": 6,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -210,7 +210,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32021R0557 R; 32021R0557 J",
+            "detail": "32021R0557 J; 32021R0557 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -1035,7 +1035,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-04-09",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -1049,9 +1049,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "51 annotations in (the act itself, 2021-04-09]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via SCT 2a: 32021R0557 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -1061,8 +1063,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1136,7 +1138,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-04-09",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -1150,9 +1152,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "51 annotations in (the act itself, 2021-04-09]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via SCT 2a: 32021R0557 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -1162,8 +1166,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1218,7 +1222,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-04-09",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -1232,9 +1236,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "51 annotations in (the act itself, 2021-04-09]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via SCT 2a: 32021R0557 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -1244,8 +1250,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1319,7 +1325,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-04-09",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -1333,9 +1339,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "51 annotations in (the act itself, 2021-04-09]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via SCT 2a: 32021R0557 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -1345,8 +1353,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1438,7 +1446,7 @@
         ],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-04-09",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -1452,9 +1460,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "51 annotations in (the act itself, 2021-04-09]; 2 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via SCT 2a: 32021R0557 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "observed",
@@ -1464,8 +1474,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2522,7 +2532,7 @@
             "status": "observed",
             "detail": "32021R0557 A",
             "change_types": [
-              "INSERTED"
+              "DELETED"
             ]
           },
           "instruction_parse": {
@@ -2533,8 +2543,8 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2834,7 +2844,8 @@
           "AR 46"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -2860,10 +2871,10 @@
           "AR 45a",
           "AR 46"
         ],
-        "note": "51 annotations in (the act itself, 2021-04-09]; 2 annotations named a part, chapter, title or recital and are not counted as units",
+        "note": "51 annotations in (the act itself, 2021-04-09]; 1 annotations named a part, chapter, title or recital and are not counted as units",
         "claims": [
           {
-            "location": "AR 6 PA 7 ALN 1 PTA (g)",
+            "location": "AR 30 PA 2 PTA (e)",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -2874,95 +2885,7 @@
             }
           },
           {
-            "location": "AR 6 PA 7 ALN 2",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 31",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 PO 28",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 PO 25",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 28 PA 1 FR 1",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 27 PA 2 ALN 2 FR 1",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 27 PA 2 ALN 1 FR 1",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 1 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 30 PA 2 PTA (aa)",
+            "location": "AR 2 PO 26",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -2984,7 +2907,7 @@
             }
           },
           {
-            "location": "AR 46 ALN 2 PTA (f)",
+            "location": "AR 27 PA 1 ALN 2",
             "change_type": "MODIFIED",
             "in_force": "2021-04-09",
             "source": "32021R0557 R",
@@ -2995,18 +2918,7 @@
             }
           },
           {
-            "location": "AR 46 ALN 2 PTA (i)",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 27 PA 4 FR 1",
+            "location": "AR 27 PA 2 ALN 2 FR 1",
             "change_type": "MODIFIED",
             "in_force": "2021-04-09",
             "source": "32021R0557 R",
@@ -3017,40 +2929,7 @@
             }
           },
           {
-            "location": "AR 44 ALN 1 PTA (e)",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 45a",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 PO 31",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 PA 2 PTA (h)",
+            "location": "AR 29 PA 5 FR 2",
             "change_type": "MODIFIED",
             "in_force": "2021-04-09",
             "source": "32021R0557 R",
@@ -3061,7 +2940,7 @@
             }
           },
           {
-            "location": "AR 19 TIT",
+            "location": "AR 27 PA 2 ALN 1 FR 1",
             "change_type": "MODIFIED",
             "in_force": "2021-04-09",
             "source": "32021R0557 R",
@@ -3072,7 +2951,7 @@
             }
           },
           {
-            "location": "AR 22 PA 6",
+            "location": "AR 4 PTA (aa)",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -3083,7 +2962,7 @@
             }
           },
           {
-            "location": "AR 9 PA 1 ALN",
+            "location": "AR 43a",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -3105,10 +2984,10 @@
             }
           },
           {
-            "location": "AR 30 PA 2 PTA (e)",
-            "change_type": "INSERTED",
+            "location": "AR 32 PA 1 PTA (e)",
+            "change_type": "MODIFIED",
             "in_force": "2021-04-09",
-            "source": "32021R0557 J",
+            "source": "32021R0557 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3116,10 +2995,21 @@
             }
           },
           {
-            "location": "AR 6 PA 3a",
-            "change_type": "INSERTED",
+            "location": "AR 19 PA 1",
+            "change_type": "MODIFIED",
             "in_force": "2021-04-09",
-            "source": "32021R0557 J",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 30 PA 2 PTA (a)",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3138,10 +3028,230 @@
             }
           },
           {
+            "location": "AR 2 PO 27",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 32 PA 2 PTA (d)",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 1 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 46 ALN 2 PTA (f)",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 27 PA 7 ALN 2",
             "change_type": "MODIFIED",
             "in_force": "2021-04-09",
             "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 44 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2 PO 31",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 27 PA 5 FR 1",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 22 PA 4 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 27 PA 4 FR 1",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 32 PA 2 PTA (h)",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 45",
+            "change_type": "DELETED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 A",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2 PO 25",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 7 ALN 2",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 7 ALN 1 PTA (g)",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2 PO 28",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 28 PA 1 FR 1",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 19 TIT",
+            "change_type": "MODIFIED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 30 PA 2 PTA (d)",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 45a",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 1 PTA (f)",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3171,6 +3281,17 @@
             }
           },
           {
+            "location": "AR 9 PA 1 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 27 PA 6 ALN 2",
             "change_type": "MODIFIED",
             "in_force": "2021-04-09",
@@ -3182,18 +3303,7 @@
             }
           },
           {
-            "location": "AR 29 PA 5 FR 2",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 7 ALN 1 PTA (f)",
+            "location": "AR 4 ALN",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -3204,7 +3314,7 @@
             }
           },
           {
-            "location": "AR 43a",
+            "location": "AR 30 PA 2 PTA (aa)",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -3215,62 +3325,7 @@
             }
           },
           {
-            "location": "AR 27 PA 1 ALN 2",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 1 PTA (f)",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PTA (aa)",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 PO 27",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 PA 1 PTA (e)",
-            "change_type": "MODIFIED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 2 PO 26",
+            "location": "AR 44 ALN 1 PTA (e)",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -3292,43 +3347,10 @@
             }
           },
           {
-            "location": "AR 30 PA 2 PTA (d)",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 32 PA 2 PTA (d)",
+            "location": "AR 31",
             "change_type": "MODIFIED",
             "in_force": "2021-04-09",
             "source": "32021R0557 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 44 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 22 PA 4 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3347,18 +3369,7 @@
             }
           },
           {
-            "location": "AR 45",
-            "change_type": "INSERTED",
-            "in_force": "2021-04-09",
-            "source": "32021R0557 A",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 ALN",
+            "location": "AR 6 PA 7 ALN 1 PTA (f)",
             "change_type": "INSERTED",
             "in_force": "2021-04-09",
             "source": "32021R0557 J",
@@ -3369,10 +3380,10 @@
             }
           },
           {
-            "location": "AR 19 PA 1",
-            "change_type": "MODIFIED",
+            "location": "AR 6 PA 3a",
+            "change_type": "INSERTED",
             "in_force": "2021-04-09",
-            "source": "32021R0557 R",
+            "source": "32021R0557 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3380,10 +3391,10 @@
             }
           },
           {
-            "location": "AR 27 PA 5 FR 1",
-            "change_type": "MODIFIED",
+            "location": "AR 46 ALN 2 PTA (i)",
+            "change_type": "INSERTED",
             "in_force": "2021-04-09",
-            "source": "32021R0557 R",
+            "source": "32021R0557 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3391,10 +3402,30 @@
             }
           },
           {
-            "location": "AR 30 PA 2 PTA (a)",
-            "change_type": "MODIFIED",
+            "location": "AR 22 PA 6",
+            "change_type": "INSERTED",
             "in_force": "2021-04-09",
-            "source": "32021R0557 R",
+            "source": "32021R0557 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0557",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": [
+          {
+            "name": "SCT 2a",
+            "members": [
+              "AR 26a",
+              "AR 26b",
+              "AR 26c",
+              "AR 26d",
+              "AR 26e"
+            ],
+            "change_type": "INSERTED",
+            "in_force": "2021-04-09",
+            "source": "32021R0557 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3920,20 +3951,22 @@
               "display_name": "Regulation (EU) 2021/557 of the European Parliament and of the Council of 31 March 2021 amending Regulation (EU) 2017/2402 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation to help the recovery from the COVID-19 crisis (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 24,
+        "left_units": 19,
         "right_units": 19,
         "shared": 19,
-        "precision": 0.7916666666666666,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.8837209302325582,
-        "kind_mismatches": 1
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 5
       },
       {
         "left": "structural_diff",
@@ -3944,182 +3977,29 @@
         "precision": 1.0,
         "recall": 0.9230769230769231,
         "f1": 0.9600000000000001,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 19,
-        "right_units": 26,
+        "right_units": 21,
         "shared": 19,
         "precision": 1.0,
-        "recall": 0.7307692307692307,
-        "f1": 0.8444444444444443,
-        "kind_mismatches": 1
+        "recall": 0.9047619047619048,
+        "f1": 0.9500000000000001,
+        "kind_mismatches": 0,
+        "group_confirmed": 5
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 26a",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 26b",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 26c",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 26d",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 26e",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 45",
-        "reason": "signals disagree on the kind of change",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
     "instruction_only_units": [
       "SCT 1",
       "AN II"
-    ]
+    ],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -4209,6 +4089,20 @@
         "schema_repairs": 1
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 24,
+      "repaired": 7,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
