@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,7 +20,7 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 5,
-    "unchanged_units": 58,
+    "unchanged_units": 55,
     "disputed": 1
   },
   "counts": {
@@ -59,6 +59,7 @@
           "AR 3 PA 2c",
           "AR 3 PA 2d"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -181,6 +182,7 @@
           "AR 6 PA 7",
           "AR 6 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -315,6 +317,7 @@
           "AR 7 PA 7 ALN 1",
           "AR 7 PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -456,6 +459,7 @@
           "AR 13 PA 1a",
           "AR 13 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -579,8 +583,8 @@
           "location": "AR 27"
         },
         "heading": "Use of language",
-        "before": "Article 27\nUse of language\n1. Where an offer of securities to the public is made or admission to trading on a regulated market is sought only in the home Member State, the prospectus shall be drawn up in a language accepted by the competent authority of the home Member State.\n2. Where an offer of securities to the public is made or admission to trading on a regulated market is sought in more than one Member State including the home Member State or in one or more Member States excluding the home Member State, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home Member State, where relevant, and of each host Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market.\nThe summary referred to in Article 7 shall be available in the official language of each Member State, or at least one of the official languages of each Member State, or in another language accepted by the competent authority of each Member State. Member States shall not require the translation of any other part of the prospectus.\n3. Where an offer of securities to the public is made or an admission to trading on a regulated market is sought in more than one Member State including the home Member State, the prospectus shall be drawn up in a language accepted by the competent authority of the home Member State, and shall also be made available either in a language accepted by the competent authorities of each host Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror, or the person asking for admission to trading on a regulated market.\nThe competent authority of each host Member State shall require that the summary referred to in Article 7 be available in its official language or at least one of its official languages, or in another language accepted by the competent authority of that Member State, but it shall not require the translation of any other part of the prospectus.\n4. The final terms shall be drawn up in the same language as the language of the approved base prospectus.\nThe summary of the individual issue shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authority of that Member State.\nWhen, in accordance with Article 25(4), the final terms are communicated to the competent authority of the host Member State or, if there is more than one host Member State, to the competent authorities of the host Member States, the summary of the individual issue annexed to the final terms shall be available in the official language or at least one of the official languages of the host Member State, or in another language accepted by the competent authority of the host Member State in accordance with paragraph 2, second subparagraph.\n5. Where a prospectus relates to the admission to trading on a regulated market of non-equity securities and admission to trading on a regulated market is sought in one or more Member States, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home and host Member States or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market, provided that either:\n(a) such securities are to be traded only on a regulated market, or a specific segment thereof, to which only qualified investors can have access for the purposes of trading such securities; or\n(b) such securities have a denomination per unit of at least EUR 100000.",
-        "after": "Article 27\nUse of language\n1. Where an offer of securities to the public is made or admission to trading on a regulated market is sought only in the home Member State, the prospectus shall be drawn up either in a language accepted by the competent authority of the home Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market.\nBy way of derogation from the first subparagraph, a Member State may opt out and require that the prospectus for an offer of securities to the public or an admission to trading on a regulated market which is sought only in that Member State is drawn up in a language accepted by the competent authority of that Member State. In such a case, that Member State shall notify the Commission and ESMA of that decision.\nESMA shall publish on its website a list of the languages accepted by the competent authorities of each Member State for an offer of securities to the public or an admission to trading on a regulated market which is sought only in the home Member State.\nThe summary referred to in Article 7 shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authority of that Member State. That competent authority shall not require the translation of any other part of the prospectus.\n2. Where an offer of securities to the public is made or admission to trading on a regulated market is sought in more than one Member State including the home Member State or in one or more Member States excluding the home Member State, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home Member State, where relevant, and of each host Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market.\nThe summary referred to in Article 7 shall be available in the official language of each Member State, or at least one of the official languages of each Member State, or in another language accepted by the competent authority of each Member State. Member States shall not require the translation of any other part of the prospectus.\n3. Where an offer of securities to the public is made or an admission to trading on a regulated market is sought in more than one Member State including the home Member State, the prospectus shall be drawn up in a language accepted by the competent authority of the home Member State, and shall also be made available either in a language accepted by the competent authorities of each host Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror, or the person asking for admission to trading on a regulated market.\nThe competent authority of each host Member State shall require that the summary referred to in Article 7 be available in its official language or at least one of its official languages, or in another language accepted by the competent authority of that Member State, but it shall not require the translation of any other part of the prospectus.\n4. The final terms shall be drawn up in the same language as the language of the approved base prospectus.\nThe summary of the individual issue shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authority of that Member State.\nWhen, in accordance with Article 25(4), the final terms are communicated to the competent authority of the host Member State or, if there is more than one host Member State, to the competent authorities of the host Member States, the summary of the individual issue annexed to the final terms shall be available in the official language or at least one of the official languages of the host Member State, or in another language accepted by the competent authority of the host Member State in accordance with paragraph 2, second subparagraph.\n5. Where a prospectus relates to the admission to trading on a regulated market of non-equity securities and admission to trading on a regulated market is sought in one or more Member States, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home and host Member States or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market, provided that either:\n(a) such securities are to be traded only on a regulated market, or a specific segment thereof, to which only qualified investors can have access for the purposes of trading such securities; or\n(b) such securities have a denomination per unit of at least EUR 100000.",
+        "before": "Article 27\nUse of language\n1. Where an offer of securities to the public is made or admission to trading on a regulated market is sought only in the home Member State, the prospectus shall be drawn up in a language accepted by the competent authority of the home Member State.\n2. Where an offer of securities to the public is made or admission to trading on a regulated market is sought in more than one Member State including the home Member State or in one or more Member States excluding the home Member State, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home Member State, where relevant, and of each host Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market.\nThe summary referred to in Article 7 shall be available in the official language of each Member State, or at least one of the official languages of each Member State, or in another language accepted by the competent authority of each Member State. Member States shall not require the translation of any other part of the prospectus.\n4. The final terms shall be drawn up in the same language as the language of the approved base prospectus.\nThe summary of the individual issue shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authority of that Member State.\nWhen, in accordance with Article 25(4), the final terms are communicated to the competent authority of the host Member State or, if there is more than one host Member State, to the competent authorities of the host Member States, the summary of the individual issue annexed to the final terms shall be available in the official language or at least one of the official languages of the host Member State, or in another language accepted by the competent authority of the host Member State in accordance with paragraph 2, second subparagraph.\n5. Where a prospectus relates to the admission to trading on a regulated market of non-equity securities and admission to trading on a regulated market is sought in one or more Member States, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home and host Member States or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market, provided that either:\n(a) such securities are to be traded only on a regulated market, or a specific segment thereof, to which only qualified investors can have access for the purposes of trading such securities; or\n(b) such securities have a denomination per unit of at least EUR 100000.",
+        "after": "Article 27\nUse of language\n1. Where an offer of securities to the public is made or admission to trading on a regulated market is sought only in the home Member State, the prospectus shall be drawn up either in a language accepted by the competent authority of the home Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market.\nBy way of derogation from the first subparagraph, a Member State may opt out and require that the prospectus for an offer of securities to the public or an admission to trading on a regulated market which is sought only in that Member State is drawn up in a language accepted by the competent authority of that Member State. In such a case, that Member State shall notify the Commission and ESMA of that decision.\nESMA shall publish on its website a list of the languages accepted by the competent authorities of each Member State for an offer of securities to the public or an admission to trading on a regulated market which is sought only in the home Member State.\nThe summary referred to in Article 7 shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authority of that Member State. That competent authority shall not require the translation of any other part of the prospectus.\n2. Where an offer of securities to the public is made or admission to trading on a regulated market is sought in more than one Member State including the home Member State or in one or more Member States excluding the home Member State, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home Member State, where relevant, and of each host Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market.\nThe summary referred to in Article 7 shall be available in the official language of each Member State, or at least one of the official languages of each Member State, or in another language accepted by the competent authority of each Member State. Member States shall not require the translation of any other part of the prospectus.\n4. The final terms shall be drawn up in the same language as the language of the approved base prospectus.\nThe summary of the individual issue shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authority of that Member State.\nWhen, in accordance with Article 25(4), the final terms are communicated to the competent authority of the host Member State or, if there is more than one host Member State, to the competent authorities of the host Member States, the summary of the individual issue annexed to the final terms shall be available in the official language or at least one of the official languages of the host Member State, or in another language accepted by the competent authority of the host Member State in accordance with paragraph 2, second subparagraph.\n5. Where a prospectus relates to the admission to trading on a regulated market of non-equity securities and admission to trading on a regulated market is sought in one or more Member States, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home and host Member States or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market, provided that either:\n(a) such securities are to be traded only on a regulated market, or a specific segment thereof, to which only qualified investors can have access for the purposes of trading such securities; or\n(b) such securities have a denomination per unit of at least EUR 100000.",
         "previous_location": null,
         "changed_within": [
           "AR 27 PA 1 ALN 1",
@@ -588,6 +592,7 @@
           "AR 27 PA 1 ALN 3",
           "AR 27 PA 1 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -630,22 +635,9 @@
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 1 now permits a prospectus for an offer or admission sought only in the home Member State to be drawn up either in a language accepted by that Member State's competent authority or in a language customary in the sphere of international finance, at the choice of the issuer, offeror or person seeking admission, whereas previously only a language accepted by that authority was allowed.",
+          "text": "Paragraph 1 now allows the prospectus to be drawn up either in a language accepted by the home Member State's competent authority or in a language customary in the sphere of international finance, whereas previously only the home authority's accepted language was permitted.",
           "fallback": false,
           "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32017R1129",
-                  "display_name": "Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (Text with EEA relevance)"
-                },
-                "version": "02017R1129-20260605",
-                "location": "AR 27"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27",
-              "label": "Art. 27, 02017R1129-20260605"
-            },
             {
               "ref": {
                 "act": {
@@ -658,13 +650,7 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260305#art_27",
               "label": "Art. 27, 02017R1129-20260305"
-            }
-          ]
-        },
-        {
-          "text": "Paragraph 1 adds a mechanism allowing a Member State to opt out of this choice and instead require the language accepted by its own competent authority, with notification of that decision to the Commission and ESMA, and requires ESMA to publish a list of languages accepted by each Member State's competent authority for such single-Member-State offers.",
-          "fallback": false,
-          "citations": [
+            },
             {
               "ref": {
                 "act": {
@@ -681,7 +667,7 @@
           ]
         },
         {
-          "text": "Paragraph 1 also now specifies that the summary must be available in the official language, or one of the official languages, of the home Member State or another language accepted by its competent authority, and that this authority shall not require translation of any other part of the prospectus, a rule not present in paragraph 1 before.",
+          "text": "A new subparagraph lets a Member State opt out of this choice and instead require the home-authority-accepted language, with notification to the Commission and ESMA, and a further new subparagraph requires ESMA to publish on its website a list of the languages accepted by each Member State's competent authority for offers or admissions sought only in the home Member State.",
           "fallback": false,
           "citations": [
             {
@@ -696,7 +682,13 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27",
               "label": "Art. 27, 02017R1129-20260605"
-            },
+            }
+          ]
+        },
+        {
+          "text": "The summary language rule, previously tied to each Member State's official language where offers were made in multiple states, is now placed under paragraph 1 and refers specifically to the official language of the home Member State, with the prohibition on requiring translation of other parts of the prospectus now attributed to that competent authority rather than to Member States generally.",
+          "fallback": false,
+          "citations": [
             {
               "ref": {
                 "act": {
@@ -709,6 +701,19 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260305#art_27",
               "label": "Art. 27, 02017R1129-20260305"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32017R1129",
+                  "display_name": "Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (Text with EEA relevance)"
+                },
+                "version": "02017R1129-20260605",
+                "location": "AR 27"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27",
+              "label": "Art. 27, 02017R1129-20260605"
             }
           ]
         }
@@ -1992,6 +1997,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 4270,
+        "output_tokens": 444,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
@@ -2009,6 +2028,11 @@
       "location": "AR 13",
       "occurrence": 0,
       "digest": "sha256:48c4ebd1c5c56312484061c04510960d67b0ad7c0e455f1275cb75a38742f33d"
+    },
+    {
+      "location": "AR 27",
+      "occurrence": 0,
+      "digest": "sha256:1a02e36c26affdce6f1ac2f54592001b0111aef0cd527cd237f56e67c9b60078"
     }
   ]
 }

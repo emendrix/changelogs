@@ -65,7 +65,7 @@ The earlier version referred only to powers under Article 53(2), 59(2) or 63(1) 
 
 - **Act** `eu:32017R1129` · **In force** 2026-06-05 · **Detected** 2026-08-13
 - **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **1 disputed**
-- **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 0 deferred · 58 unchanged
+- **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02017R1129-20260305` · `v2` = `02017R1129-20260605`
 
@@ -223,11 +223,11 @@ A new paragraph 1a was added specifying that, for the purposes of the ESG-advert
 
 *within* `AR 27 PA 1 ALN 1`, `AR 27 PA 1 ALN 2`, `AR 27 PA 1 ALN 3`, `AR 27 PA 1 ALN 4` · *amended by* `32024R2809`
 
-Paragraph 1 now permits a prospectus for an offer or admission sought only in the home Member State to be drawn up either in a language accepted by that Member State's competent authority or in a language customary in the sphere of international finance, at the choice of the issuer, offeror or person seeking admission, whereas previously only a language accepted by that authority was allowed. [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27) [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260305#art_27)
+Paragraph 1 now allows the prospectus to be drawn up either in a language accepted by the home Member State's competent authority or in a language customary in the sphere of international finance, whereas previously only the home authority's accepted language was permitted. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260305#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27)
 
-Paragraph 1 adds a mechanism allowing a Member State to opt out of this choice and instead require the language accepted by its own competent authority, with notification of that decision to the Commission and ESMA, and requires ESMA to publish a list of languages accepted by each Member State's competent authority for such single-Member-State offers. [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27)
+A new subparagraph lets a Member State opt out of this choice and instead require the home-authority-accepted language, with notification to the Commission and ESMA, and a further new subparagraph requires ESMA to publish on its website a list of the languages accepted by each Member State's competent authority for offers or admissions sought only in the home Member State. [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27)
 
-Paragraph 1 also now specifies that the summary must be available in the official language, or one of the official languages, of the home Member State or another language accepted by its competent authority, and that this authority shall not require translation of any other part of the prospectus, a rule not present in paragraph 1 before. [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27) [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260305#art_27)
+The summary language rule, previously tied to each Member State's official language where offers were made in multiple states, is now placed under paragraph 1 and refers specifically to the official language of the home Member State, with the prohibition on requiring translation of other parts of the prospectus now attributed to that competent authority rather than to Member States generally. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260305#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_27)
 
 *before* (`02017R1129-20260305`)
 
@@ -236,7 +236,8 @@ Paragraph 1 also now specifies that the summary must be available in the officia
 > 1. Where an offer of securities to the public is made or admission to trading on a regulated market is sought only in the home Member State, the prospectus shall be drawn up in a language accepted by the competent authority of the home Member State.
 > 2. Where an offer of securities to the public is made or admission to trading on a regulated market is sought in more than one Member State including the home Member State or in one or more Member States excluding the home Member State, the prospectus shall be drawn up either in a language accepted by the competent authorities of the home Member State, where relevant, and of each host Member State or in a language customary in the sphere of international finance, at the choice of the issuer, the offeror or the person asking for admission to trading on a regulated market.
 > The summary referred to in Article 7 shall be available in the official language of each Member State, or at least one of the official languages of each Member State, or in another language accepted by the competent authority of each Member State. Member States shall not require the translation of any other part of the prospectus.
-> 3. Where an offer of securities to the public is made or an admission to trading on a regulated market is sought in more than one Member State including the home Member State, the prospectus shall be drawn up in a language accepted by the competent authority of the home Member State, and shall also be made avai […truncated by emendrix: 2278 characters omitted…]
+> 4. The final terms shall be drawn up in the same language as the language of the approved base prospectus.
+> The summary of the individual issue shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authori […truncated by emendrix: 1351 characters omitted…]
 
 *after* (`02017R1129-20260605`)
 
@@ -246,7 +247,7 @@ Paragraph 1 also now specifies that the summary must be available in the officia
 > By way of derogation from the first subparagraph, a Member State may opt out and require that the prospectus for an offer of securities to the public or an admission to trading on a regulated market which is sought only in that Member State is drawn up in a language accepted by the competent authority of that Member State. In such a case, that Member State shall notify the Commission and ESMA of that decision.
 > ESMA shall publish on its website a list of the languages accepted by the competent authorities of each Member State for an offer of securities to the public or an admission to trading on a regulated market which is sought only in the home Member State.
 > The summary referred to in Article 7 shall be available in the official language of the home Member State, or at least one of its official languages, or in another language accepted by the competent authority of that Member State. That competent authority shall not require the translation of any other part of the prospectus.
-> 2. Where an offer of securities to the public […truncated by emendrix: 3456 characters omitted…]
+> 2. Where an offer of securities to the public […truncated by emendrix: 2529 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02017R1129-20260605 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02017R1129-20260305 -->
