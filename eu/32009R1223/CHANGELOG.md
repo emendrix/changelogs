@@ -2744,11 +2744,11 @@ Entry 23 for Bisoctrizole/Methylene Bis-Benzotriazolyl Tetramethylbutylphenol is
 
 Table entries: 2 added, 0 amended, 0 removed: Reference number 306, Reference number 307
 
-The later text adds two new explanatory notes concerning peanut oil, extracts and derivatives, and hydrolyzed wheat proteins, each stating that cosmetic products containing the substance and not complying with the stated restriction shall not be placed on the Union market from 25 September 2018 and shall not be made available on the Union market from 25 December 2018. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_III)
+The after text inserts two new footnotes, one concerning peanut oil, extracts and derivatives and one concerning hydrolyzed wheat proteins, each stating a transition from a placing-on-the-market restriction effective 25 September 2018 to a making-available restriction effective 25 December 2018 for products not complying with the stated restriction. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_III)
 
-These two notes do not appear in the earlier version of the annex among its introductory footnotes. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_III)
+These two footnotes do not appear in the before text of the Annex. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_III)
 
-Both versions of the text shown are truncated before the substance-by-substance table entries relating to peanut oil and wheat proteins are reached, so no further comparison of those entries can be made. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_III)
+The remainder of the visible text, including the numbered substance entries, is unchanged between the two versions as far as can be seen before the text was truncated. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_III)
 
 *before* (`02009R1223-20170903`)
 
@@ -2757,7 +2757,6 @@ Both versions of the text shown are truncated before the substance-by-substance 
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -2768,7 +2767,10 @@ Both versions of the text shown are truncated before the substance-by-substance 
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 154182 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 153945 characters omitted…]
 
 *after* (`02009R1223-20171225`)
 
@@ -2777,7 +2779,6 @@ Both versions of the text shown are truncated before the substance-by-substance 
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -2788,7 +2789,10 @@ Both versions of the text shown are truncated before the substance-by-substance 
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 155718 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 155481 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20171225 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20170903 -->
