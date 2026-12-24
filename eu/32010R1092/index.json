@@ -34,7 +34,8 @@
       ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02010R1092-20191230",
@@ -43,10 +44,10 @@
       "in_force": [
         "2019-12-30"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32010R1092/changes/02010R1092-20191230.json",
-      "sha256": "ecdefc4f35d03ec47553b9191b5eb92821c504c6e196319c38191cade2d1f4ca",
+      "sha256": "b6f855060cacd945420defeacee677f3914bcf2f53849be0f1915685a1fe6261",
       "diff_only": false,
       "counts": {
         "touched": 17,
@@ -61,11 +62,16 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {

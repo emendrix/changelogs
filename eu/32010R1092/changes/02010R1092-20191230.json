@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 2 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -88,7 +89,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -149,6 +151,7 @@
           "AR 4 PA 2a",
           "AR 4 PA 3a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -188,7 +191,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -288,6 +292,7 @@
           "AR 5 PA 2 ALN 1",
           "AR 5 PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -327,7 +332,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -444,6 +450,7 @@
           "AR 6 PA 2 ALN 1 PTA (d)",
           "AR 6 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -471,7 +478,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R2176 R; 32019R2176 J",
+            "detail": "32019R2176 J; 32019R2176 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -484,7 +491,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -596,6 +604,7 @@
           "AR 7 PA 1 ALN 1",
           "AR 7 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -619,7 +628,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R2176 R; 32019R2176 J",
+            "detail": "32019R2176 J; 32019R2176 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -632,7 +641,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -713,6 +723,7 @@
           "AR 8 PA 2a",
           "AR 8 PA 2b"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -749,7 +760,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -849,6 +861,7 @@
           "AR 9 PA 5 ALN 1",
           "AR 9 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -885,7 +898,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1012,6 +1026,7 @@
           "AR 11 PA 1 ALN 1 PTA (d)",
           "AR 11 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1048,7 +1063,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1175,6 +1191,7 @@
           "AR 12 PA 3 ALN 1",
           "AR 12 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1211,7 +1228,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1326,6 +1344,7 @@
           "AR 13 PA 3 ALN 1",
           "AR 13 PA 4a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1349,7 +1368,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R2176 R; 32019R2176 J",
+            "detail": "32019R2176 J; 32019R2176 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -1362,7 +1381,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1473,6 +1493,7 @@
         "changed_within": [
           "AR 14 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1509,7 +1530,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1588,6 +1610,7 @@
         "changed_within": [
           "AR 15 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1624,7 +1647,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1704,6 +1728,7 @@
           "AR 16 PA 2 ALN 1",
           "AR 16 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1743,7 +1768,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1823,6 +1849,7 @@
           "AR 17 PA 1 ALN 1",
           "AR 17 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1859,7 +1886,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1983,6 +2011,7 @@
         "changed_within": [
           "AR 18 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2019,7 +2048,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2113,6 +2143,7 @@
           "AR 19 PA 2 ALN 1",
           "AR 19 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2136,7 +2167,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32019R2176 J; 32019R2176 R",
+            "detail": "32019R2176 R; 32019R2176 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -2149,7 +2180,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2260,6 +2292,7 @@
         "changed_within": [
           "AR 20 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2301,7 +2334,8 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -2439,7 +2473,8 @@
           "AR 20"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -2466,84 +2501,7 @@
         "note": "44 annotations in (the act itself, 2019-12-30]",
         "claims": [
           {
-            "location": "AR 8 PA 1 ALN",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 19 PA 6",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 19 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 2 PTA (a)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 16 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 2 PTA (c)",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 15 PA 7",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PA 2a",
+            "location": "AR 13 PA 4a",
             "change_type": "INSERTED",
             "in_force": "2019-12-30",
             "source": "32019R2176 J",
@@ -2565,175 +2523,10 @@
             }
           },
           {
-            "location": "AR 2 PTA (c)",
+            "location": "AR 12 PA 5",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 20",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 11 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 16 PA 3",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 17 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 12 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 9 PA 4",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 7 PA 1",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 11 PA 1 PTA (d)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PA 3a",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 11 PA 1 PTA (b)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 1 PTA (b)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 13 PA 1 PTA (f)",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 3",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 13 PA 1 PTA (fb)",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 13 PA 1 PTA (fa)",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
@@ -2752,10 +2545,10 @@
             }
           },
           {
-            "location": "AR 13 PA 3",
-            "change_type": "MODIFIED",
+            "location": "AR 7 PA 4",
+            "change_type": "INSERTED",
             "in_force": "2019-12-30",
-            "source": "32019R2176 R",
+            "source": "32019R2176 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
@@ -2763,7 +2556,18 @@
             }
           },
           {
-            "location": "AR 9 PA 6",
+            "location": "AR 6 PA 2 PTA (c)",
+            "change_type": "INSERTED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 16 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
@@ -2785,61 +2589,6 @@
             }
           },
           {
-            "location": "AR 12 PA 5",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 14",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 9 PA 5",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 13 PA 4a",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 8 PA 2b",
             "change_type": "INSERTED",
             "in_force": "2019-12-30",
@@ -2851,7 +2600,7 @@
             }
           },
           {
-            "location": "AR 12 PA 1",
+            "location": "AR 19 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
@@ -2862,7 +2611,7 @@
             }
           },
           {
-            "location": "AR 17 PA 1",
+            "location": "AR 7 PA 1",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
@@ -2873,7 +2622,7 @@
             }
           },
           {
-            "location": "AR 6 PA 1 PTA (c)",
+            "location": "AR 11 PA 1 PTA (b)",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
@@ -2884,7 +2633,7 @@
             }
           },
           {
-            "location": "AR 19 PA 1",
+            "location": "AR 20",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
@@ -2906,7 +2655,260 @@
             }
           },
           {
+            "location": "AR 14",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 11 PA 1 PTA (d)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 1 PTA (fa)",
+            "change_type": "INSERTED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 9 PA 6",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 8 PA 1 ALN",
+            "change_type": "INSERTED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 8",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 1 PTA (b)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 19 PA 6",
+            "change_type": "INSERTED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 2 PTA (a)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PA 3a",
+            "change_type": "INSERTED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 17 PA 1",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 9 PA 4",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 1 PTA (fb)",
+            "change_type": "INSERTED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 16 PA 3",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 12 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 15 PA 7",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 2 PTA (c)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 12 PA 1",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 3",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 19 PA 1",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 17 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 1 PTA (c)",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
             "location": "AR 5 PA 1",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 13 PA 1 PTA (f)",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
@@ -2928,18 +2930,7 @@
             }
           },
           {
-            "location": "AR 7 PA 4",
-            "change_type": "INSERTED",
-            "in_force": "2019-12-30",
-            "source": "32019R2176 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32019R2176",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 8",
+            "location": "AR 11 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2019-12-30",
             "source": "32019R2176 R",
@@ -2948,8 +2939,53 @@
               "key": "32019R2176",
               "display_name": null
             }
+          },
+          {
+            "location": "AR 9 PA 5",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 3",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PA 2a",
+            "change_type": "INSERTED",
+            "in_force": "2019-12-30",
+            "source": "32019R2176 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2176",
+              "display_name": null
+            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -2983,7 +3019,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -2994,7 +3030,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3005,7 +3041,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3016,7 +3052,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3027,7 +3063,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3038,7 +3074,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3049,7 +3085,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3060,7 +3096,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3071,7 +3107,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3082,7 +3118,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3093,7 +3129,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3104,7 +3140,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3115,7 +3151,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3126,7 +3162,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3137,7 +3173,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3148,7 +3184,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3159,7 +3195,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3170,7 +3206,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3181,7 +3217,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3192,7 +3228,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3203,7 +3239,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3214,7 +3250,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3225,7 +3261,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3236,7 +3272,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3247,7 +3283,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3258,7 +3294,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3269,7 +3305,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3280,7 +3316,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3291,7 +3327,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3302,7 +3338,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3313,7 +3349,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3324,7 +3360,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3335,7 +3371,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3346,7 +3382,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3357,7 +3393,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3368,7 +3404,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3379,7 +3415,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3390,7 +3426,7 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           },
           {
@@ -3401,10 +3437,11 @@
             "amending_act": {
               "corpus": "eu",
               "key": "32019R2176",
-              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance) (Text with EEA relevance)"
+              "display_name": "Regulation (EU) 2019/2176 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1092/2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -3417,7 +3454,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -3428,7 +3466,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -3439,11 +3478,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -3483,6 +3525,20 @@
       "repaired_on": "2026-09-05",
       "addressed": 17,
       "repaired": 0,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-24",
+      "addressed": 17,
+      "repaired": 4,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
