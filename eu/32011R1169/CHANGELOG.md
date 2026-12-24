@@ -80,20 +80,20 @@ The earlier version of point 10 listed mustard and products thereof with no such
 ### `02011R1169-20140219` → `02011R1169-20180101`
 
 - **Act** `eu:32011R1169` · **In force** 2015-12-31 · **Detected** 2026-09-04
-- **Touched** 3 provisions — 2 substantive · 0 date-only · 1 with no text · **2 disputed**
-- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 68 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 67 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02011R1169-20140219` · `v2` = `02011R1169-20180101`
 
 ---
 
 **MODIFIED · Art. 2 — Definitions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AR 2 PA 1 ALN 1 PTA (g)`, `AR 2 PA 1 ALN 1 PTA (h)` · *dates* +2015-11-25 · *amended by* `32015R2283`
+*within* `AR 2 PA 1 ALN 1 PTA (g)`, `AR 2 PA 1 ALN 1 PTA (h)`, `AR 2 PA 2 ALN 1 PTA (t)` · *dates* +2015-11-25 · *amended by* `32015R2283`
 
-Point (g) of Article 2(1)(1) now ends with a semicolon instead of a full stop, since it is followed by a new point. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#art_2)
+A new point (h) was added to Article 2(1), defining engineered nanomaterials by reference to point (f) of Article 3(2) of Regulation (EU) 2015/2283 on novel foods, and the preceding point (g) on advertising now ends with a semicolon instead of a full stop to accommodate this addition. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#art_2)
 
-A new point (h) is added to Article 2(1)(1), incorporating the definition of engineered nanomaterials as established by point (f) of Article 3(2) of Regulation (EU) 2015/2283 on novel foods. [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#art_2)
+The former point (t) in Article 2(2), which had separately defined engineered nanomaterial directly within this Regulation, including its two sub-points on nanoscale properties, was removed. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20140219#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#art_2)
 
 *before* (`02011R1169-20140219`)
 
@@ -125,23 +125,38 @@ A new point (h) is added to Article 2(1)(1), incorporating the definition of eng
 > OJ L 354, 31.12.2008, p. 16.;
 > (e) the definition of flavourings in point (a) of Article 3(2) of Regulation (EC) No 1334/2008 of the European Parliament and of the Council of 16 December 2008 on flavourings and certain food ingredients with flavouring properties for use in and on foods
 > OJ L 354, 31.12.2008, p. 34.;
-> (f) the definitions of meat, mechanically separated meat, meat preparations, fishery products and meat products in points […truncated by emendrix: 7152 characters omitted…]
+> (f) the definitions of meat, mechanically separated meat, meat preparations, fishery products and meat products in points […truncated by emendrix: 6432 characters omitted…]
 
-**MODIFIED · Art. 18** · applies from: unknown
+**MODIFIED · Art. 18 — List of ingredients** · applies from: unchanged
 
-*amended by* `32015R2283`
+*within* `AR 18 PA 5` · *amended by* `32015R2283`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 5, which empowered the Commission to adjust and adapt the definition of engineered nanomaterials through delegated acts, has been removed from the article. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20140219#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#art_18)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02011R1169-20140219`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 18
+> List of ingredients
+> 1. The list of ingredients shall be headed or preceded by a suitable heading which consists of or includes the word ingredients. It shall include all the ingredients of the food, in descending order of weight, as recorded at the time of their use in the manufacture of the food.
+> 2. Ingredients shall be designated by their specific name, where applicable, in accordance with the rules laid down in Article 17 and in Annex VI.
+> 3. All ingredients present in the form of engineered nanomaterials shall be clearly indicated in the list of ingredients. The names of such ingredients shall be followed by the word nano in brackets.
+> 4. Technical rules for applying paragraphs 1 and 2 of this Article are laid down in Annex VII.
+> 5. For the purposes of achieving the objectives of this Regulation, the Commission shall, by means of delegated acts in accordance with Article 51, adjust and adapt the definition of engineered nanomaterials referred to in point (t) of Article 2(2) to technical and scientific progress or to definitions agreed at international level.
 
-**MODIFIED · Annex VI — ANNEX VI** · applies from: unchanged
+*after* (`02011R1169-20180101`)
+
+> Article 18
+> List of ingredients
+> 1. The list of ingredients shall be headed or preceded by a suitable heading which consists of or includes the word ingredients. It shall include all the ingredients of the food, in descending order of weight, as recorded at the time of their use in the manufacture of the food.
+> 2. Ingredients shall be designated by their specific name, where applicable, in accordance with the rules laid down in Article 17 and in Annex VI.
+> 3. All ingredients present in the form of engineered nanomaterials shall be clearly indicated in the list of ingredients. The names of such ingredients shall be followed by the word nano in brackets.
+> 4. Technical rules for applying paragraphs 1 and 2 of this Article are laid down in Annex VII.
+
+**MODIFIED · Annex VI — NAME OF THE FOOD AND SPECIFIC ACCOMPANYING PARTICULARS** · applies from: unchanged
 
 *within* `AN VI PO 7`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The only change in this provision is to the Italian-language indication in point 7 of Part A, where the phrase used for meat or fish made of combined pieces was replaced with a different Italian wording. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20140219#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#anx_VI)
 

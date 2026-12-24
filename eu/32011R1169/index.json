@@ -47,19 +47,19 @@
       "in_force": [
         "2015-12-31"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32011R1169/changes/02011R1169-20180101.json",
-      "sha256": "cd350b8a7931097d5df0fd66a71fbf42ed94daa35a9a510f76691603e5df0f4c",
+      "sha256": "3b3ccb2653404fb0cf83008e6fa5a3c86feecbb686ab4156f7b08bd944a6cd00",
       "diff_only": false,
       "counts": {
         "touched": 3,
-        "substantive": 2,
+        "substantive": 3,
         "date_only": 0,
-        "textless": 1,
-        "disputed": 2,
+        "textless": 0,
+        "disputed": 1,
         "quoted": 0,
-        "unexplained": 1
+        "unexplained": 0
       },
       "repairs": [
         {
@@ -69,12 +69,14 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
-      "metadata_only_units": [
-        "AR 18"
-      ],
+      "evidence": true,
+      "metadata_only_units": [],
       "instruction_only_units": []
     },
     {
@@ -336,24 +338,26 @@
         "version": "02011R1169-20180101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "textless_both_others",
+        "disputed": false,
+        "dispute_reason": null,
         "signals": {
-          "structural_diff": "absent",
+          "structural_diff": "observed",
           "corpus_metadata": "observed",
           "instruction_parse": "observed"
         },
-        "text": "none",
+        "text": "both",
         "in_force": "2015-12-31",
-        "applies_from": "unknown",
+        "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "unexplained",
-        "unexplained_kind": "nothing_to_explain",
+        "outcome": "passed",
+        "unexplained_kind": "",
         "amending_acts": [
           "32015R2283"
         ],
-        "changed_within": [],
+        "changed_within": [
+          "AR 18 PA 5"
+        ],
         "occurrence": 1
       }
     ],
@@ -383,7 +387,8 @@
         ],
         "changed_within": [
           "AR 2 PA 1 ALN 1 PTA (g)",
-          "AR 2 PA 1 ALN 1 PTA (h)"
+          "AR 2 PA 1 ALN 1 PTA (h)",
+          "AR 2 PA 2 ALN 1 PTA (t)"
         ],
         "occurrence": 1
       }
