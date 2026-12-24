@@ -20,7 +20,7 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 1,
-    "unchanged_units": 157,
+    "unchanged_units": 152,
     "disputed": 0
   },
   "counts": {
@@ -582,6 +582,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 0,
+      "remaining": 1,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": []
