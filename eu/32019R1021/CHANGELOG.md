@@ -134,11 +134,11 @@ The remainder of paragraph 1 and paragraphs 2 through 5 are unchanged between th
 
 Table entries: 2 added, 0 amended, 0 removed: "Long chain perfluorocarboxylic acids (C9-C21 PFCAs), their salts and related compounds", "Medium-chain chlorinated paraffins (MCCPs)"
 
-The list of referenced legal instruments at the start of Part A now includes an additional entry for Council Directive 98/24/EC of 7 April 1998 on the protection of the health and safety of workers from the risks related to chemical agents at work, which was not present before. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
+The AFTER text adds a reference to Council Directive 98/24/EC of 7 April 1998 on the protection of the health and safety of workers from risks related to chemical agents at work to the list of referenced instruments at the start of Part A. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
 
-Part A also gains a new substance entry for Long chain perfluorocarboxylic acids (C9-C21 PFCAs), their salts and related compounds, following the existing Chlorpyrifos entry, complete with its own definitions, CAS and EC numbers, and specific exemption conditions. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
+The AFTER text also inserts an entirely new substance entry, for Long chain perfluorocarboxylic acids (C9-C21 PFCAs), their salts and related compounds, with its own identity numbers and a set of specific exemptions and concentration limits, which does not appear in the BEFORE text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
 
-The text describing this new entry is cut off before its conditions are fully shown, so no further difference beyond what appears before the truncation can be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
+The AFTER text is cut off partway through the exemptions for this new entry, so the remainder of that entry and any further changes following it cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
 
 *before* (`02019R1021-20260930`)
 
@@ -148,10 +148,10 @@ The text describing this new entry is cut off before its conditions are fully sh
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive) (OJ L 263, 9.10.2007, p.1).
 > Regulation (EC) No 216/2008 of the European Parliament and of the Council of 20 February 2008 on common rules in the field of civil aviation and establishing a European Aviation Safety Agency, and repealing Council Directive 91/670/EEC, Regulation (EC) No 1592/2002 and Directive 2004/36/EC (OJ L 79, 19.3.2008, p. 1).
-> Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 36274 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been replaced by chlorine atoms.
+> Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regul […truncated by emendrix: 33594 characters omitted…]
 
 *after* (`02019R1021-20261216`)
 
@@ -161,10 +161,10 @@ The text describing this new entry is cut off before its conditions are fully sh
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive) (OJ L 263, 9.10.2007, p.1).
 > Regulation (EC) No 216/2008 of the European Parliament and of the Council of 20 February 2008 on common rules in the field of civil aviation and establishing a European Aviation Safety Agency, and repealing Council Directive 91/670/EEC, Regulation (EC) No 1592/2002 and Directive 2004/36/EC (OJ L 79, 19.3.2008, p. 1).
-> Directive 2008/1/EC of the European Parliament and of the Council of 15 January 2008 concerning integrated pollution prevention and control (OJ L 24, 29.1.2008, p. 8).
 > Commission Regulation (EU) 2016/293 of 1 March 2016 amending Regulation (EC) No 850/2004 of the European Parliament and of the Council on persistent organic pollutants as regards Annex I (OJ L 55, 2.3.2016, p. 4).
 > OJ C 10, 13.1.2016, p. 3.
-> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been rep […truncated by emendrix: 49130 characters omitted…]
+> Polychlorinated naphthalenes means chemical compounds based on the naphthalene ring system, where one or more hydrogen atoms have been replaced by chlorine atoms.
+> Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regul […truncated by emendrix: 46450 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02019R1021-20261216 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02019R1021-20260930 -->
