@@ -4267,9 +4267,9 @@ The remainder of the visible text, including the substance entries themselves, i
 
 *within* `AR 25 PA 7` · *amended by* `32020R0011`, `32017R0542`
 
-A new paragraph 7 has been added requiring that, where a submitter creates a unique formula identifier under Annex VIII, that identifier be included in the supplemental information on the label in accordance with Section 5 of Part A of that Annex. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#art_25)
+A new paragraph 7 is added requiring that, where a submitter creates a unique formula identifier under Annex VIII, it be included in the supplemental information on the label in accordance with Section 5 of Part A of that Annex. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#art_25)
 
-This paragraph is not present in the earlier version of the article. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#art_25)
+All other paragraphs of the article remain textually unchanged between the two versions. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#art_25)
 
 *before* (`02008R1272-20191201`)
 
@@ -4281,7 +4281,7 @@ This paragraph is not present in the earlier version of the article. [Art. 25, v
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 850 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 566 characters omitted…]
 
 *after* (`02008R1272-20200101`)
 
@@ -4293,7 +4293,7 @@ This paragraph is not present in the earlier version of the article. [Art. 25, v
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 1065 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 781 characters omitted…]
 
 **MODIFIED · Art. 29 — Exemptions from labelling and packaging requirements** · applies from: unchanged
 
@@ -4359,7 +4359,7 @@ Table entries: 0 added, 1 amended, 0 removed: Index No 648-055-00-5
 > 1.1.1.1. Index numbers
 > Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1995697 characters omitted…]
 
-**INSERTED · Annex VIII — ANNEX VIII** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex VIII — Harmonised information relating to emergency health response and preventative measures** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32020R0011`, `32017R0542`
 
