@@ -1620,7 +1620,7 @@ New entries numbered 44 through 54 were added to the table, listing additional s
 
 - **Act** `eu:32006R1907` · **In force** 2020-01-01 · **Detected** 2026-08-13
 - **Touched** 9 provisions — 9 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 149 unchanged
+- **Diff** 0 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 144 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20191030` · `v2` = `02006R1907-20200101`
 
@@ -1630,11 +1630,11 @@ New entries numbered 44 through 54 were added to the table, listing additional s
 
 *within* `AN I SCT 0`, `AN I SCT 0 SCT 0.6`, `AN I SCT 1 SCT 1.0`, `AN I SCT 1 SCT 1.3`, `AN I SCT 2`, `AN I SCT 3 SCT 3.0`, `AN I SCT 3 SCT 3.2`, `AN I SCT 4 SCT 4.0`, `AN I SCT 4 SCT 4.2`, `AN I SCT 5 SCT 5.0`, `AN I SCT 5 SCT 5.2` · *amended by* `32018R1881`
 
-The after text adds repeated references to nanoforms of substances throughout the introduction and hazard/exposure assessment sections, requiring that chemical safety assessments, hazard assessments, exposure scenarios, exposure estimations and risk management measures address all nanoforms covered by the registration. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20200101#anx_I)
+The after text adds repeated references to nanoforms of a substance throughout Annex I, requiring that chemical safety assessments, hazard assessments, exposure assessments, PBT and vPvB assessments, and classification and labelling determinations address all nanoforms covered by the registration, including justification for when information on one form is used to demonstrate safety of other forms. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20200101#anx_I)
 
-New text also requires justification for using data from one nanoform to demonstrate safety of other forms, adds a provision on selecting an appropriate metric for presenting nanoform results, and adds specific technical requirements for nanoform emission estimation and characterisation of dissolution rate, particle aggregation, agglomeration and surface chemistry changes, none of which appear in the before text. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20200101#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20191030#anx_I)
+New text is inserted on grouping and read-across for nanoforms, on choice of metrics for presenting nanoform results, on testing strategy proposals covering different forms of the same substance, and on emission estimation and environmental fate characterisation addressing dissolution rate, particle aggregation, agglomeration and surface chemistry changes for nanoforms. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20200101#anx_I)
 
-The provided after text is cut off before the end of the Chemical Safety Report Format section, so any further differences beyond that point cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20200101#anx_I)
+The before text contains none of these nanoform-related passages or cross-references, and the supplied after text is cut short before the end of the provision, so further differences beyond the shown portion cannot be described. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20191030#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20200101#anx_I)
 
 *before* (`02006R1907-20191030`)
 
@@ -1643,7 +1643,7 @@ The provided after text is cut off before the end of the Chemical Safety Report 
 > 0. INTRODUCTION
 > 0.1. The purpose of this Annex is to set out how manufacturers and importers are to assess and document that the risks arising from the substance they manufacture or import are adequately controlled during manufacture and their own use(s) and that others further down the supply chain can adequately control the risks. This Annex shall also apply adapted as necessary to producers and importers of articles required to make a chemical safety assessment as part of a registration.
 > 0.2. The chemical safety assessment shall be prepared by one or more competent person(s) who have appropriate experience and received appropriate training, including refresher training.
-> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessment of an importer shall address all identified uses. The chemical safety assessment shall consider the use of the substance on its own (including any major impurities and additives), in a mixture and in an article, as defined by the identified uses. The assessment shall consider all stages of the life-cycle of the substance resulting from the manufacture and identified uses. The chemical safety assessment shall be based on a comparison of the potential adverse effects of a substance with the known or reasonably foreseeable exposure of man and/or the environment to t […truncated by emendrix: 36353 characters omitted…]
+> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessment of an importer shall address all identified uses. The chemical safety assessment shall consider the use of the substance on its own (including any major impurities and additives), in a mixture and in an article, as defined by the identified uses. The assessment shall consider all stages of the life-cycle of the substance resulting from the manufacture and identified uses. The chemical safety assessment shall be based on a comparison of the potential adverse effects of a substance with the known or reasonably foreseeable exposure of man and/or the environment to t […truncated by emendrix: 36209 characters omitted…]
 
 *after* (`02006R1907-20200101`)
 
@@ -1652,7 +1652,7 @@ The provided after text is cut off before the end of the Chemical Safety Report 
 > 0. INTRODUCTION
 > 0.1. The purpose of this Annex is to set out how manufacturers and importers are to assess and document that the risks arising from the substance they manufacture or import are adequately controlled during manufacture and their own use(s) and that others further down the supply chain can adequately control the risks. The chemical safety report shall also describe whether and which different nanoforms of substances as characterised in Annex VI are manufactured and imported, including an adequate justification for each information requirement describing when and how information on one form is used to demonstrate safety of other forms. The requirements speof the following hazard classes or categories setcific to nanoforms of a substance in this Annex apply to all nanoforms covered by the registration and without prejudice to requirements applicable to other forms of that substance. This Annex shall also apply adapted as necessary to producers and importers of articles required to make a chemical safety assessment as part of a registration.
 > 0.2. The chemical safety assessment shall be prepared by one or more competent person(s) who have appropriate experience and received appropriate training, including refresher training.
-> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessm […truncated by emendrix: 39555 characters omitted…]
+> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessm […truncated by emendrix: 39411 characters omitted…]
 
 **MODIFIED · Annex III — CRITERIA FOR SUBSTANCES REGISTERED IN QUANTITIES BETWEEN 1 AND 10 TONNES** · applies from: unchanged
 
