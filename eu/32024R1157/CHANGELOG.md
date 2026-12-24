@@ -67,11 +67,11 @@ Point (f) of Article 44(2) now adds an exception for Switzerland to the prohibit
 
 **MODIFIED · Annex III — LIST OF WASTES SUBJECT TO THE GENERAL INFORMATION REQUIREMENTS LAID DOWN IN ARTICLE 18 ( GREEN LISTED WASTE) AS REFERRED TO IN ARTICLE 4(4)(a)** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AN III` · *dates* +2026-12-31 · *amended by* `32024R3230`
+*within* `AN III`, `AN III PTA (e)` · *dates* +2026-12-31 · *amended by* `32024R3230`
 
-Two new footnote-style sentences are added to Part II stating that entry GC010 and entry GC020 apply only for waste shipped within the Union and only until 31 December 2026. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_III)
+Point (e), which stated that Basel entry B1110 does not apply and that OECD entries GC010 and GC020 in Part II apply instead, has been removed from the list of definitions for the purposes of this Regulation. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1157#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_III)
 
-The rest of the Annex, including the entries and descriptions themselves, remains textually identical between the two versions. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1157#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_III)
+Two new sentences have been added before the GC010 and GC020 entries in Part II stating that each of those entries applies only for waste shipped within the Union and only until 31 December 2026. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_III)
 
 *before* (`32024R1157`)
 
@@ -81,12 +81,14 @@ The rest of the Annex, including the entries and descriptions themselves, remain
 > (a) increases the risks associated with the wastes sufficiently to render them appropriate for submission to the procedure of prior written notification and consent, when taking into account the list of waste referred to in Article 7 of Directive 2008/98/EC as well as the hazardous properties listed in Annex III to that Directive; or
 > (b) prevents the recovery of the wastes in an environmentally sound manner.
 > Part I:
-> Wastes listed in Annex IX of the Basel ConventionAnnex IX to the Basel Convention is listed in this Regulation in Annex V, Part 1, List B..
+> Wastes listed in Annex IX of the Basel Convention
+> Annex IX to the Basel Convention is listed in this Regulation in Annex V, Part 1, List B..
 > For the purposes of this Regulation:
 > (a) any reference in Annex IX of the Basel Convention to list A shall be understood as a reference to Annex IV of this Regulation;
-> (b) in Basel entry B1020 the term bulk finished form includes all metallic non-dispersibleNon-dispersible does not include any wastes in the form of powder, sludge, dust or solid items containing encased hazardous waste liquids. forms of the scrap listed therein;
+> (b) in Basel entry B1020 the term bulk finished form includes all metallic non-dispersible
+> Non-dispersible does not include any wastes in the form of powder, sludge, dust or solid items containing encased hazardous waste liquids. forms of the scrap listed therein;
 > (c) Basel entry B1030 shall read: Residues containing refractory metals;
-> (d) the part of Basel entry B1100 that refers to Slags from copper p […truncated by emendrix: 4533 characters omitted…]
+> (d) the part of Basel entry B1100 that refers to Slags from copper […truncated by emendrix: 4541 characters omitted…]
 
 *after* (`02024R1157-20250109`)
 
@@ -96,27 +98,33 @@ The rest of the Annex, including the entries and descriptions themselves, remain
 > (a) increases the risks associated with the wastes sufficiently to render them appropriate for submission to the procedure of prior written notification and consent, when taking into account the list of waste referred to in Article 7 of Directive 2008/98/EC as well as the hazardous properties listed in Annex III to that Directive; or
 > (b) prevents the recovery of the wastes in an environmentally sound manner.
 > Part I:
-> Wastes listed in Annex IX of the Basel ConventionAnnex IX to the Basel Convention is listed in this Regulation in Annex V, Part 1, List B..
+> Wastes listed in Annex IX of the Basel Convention
+> Annex IX to the Basel Convention is listed in this Regulation in Annex V, Part 1, List B..
 > For the purposes of this Regulation:
 > (a) any reference in Annex IX of the Basel Convention to list A shall be understood as a reference to Annex IV of this Regulation;
-> (b) in Basel entry B1020 the term bulk finished form includes all metallic non-dispersibleNon-dispersible does not include any wastes in the form of powder, sludge, dust or solid items containing encased hazardous waste liquids. forms of the scrap listed therein;
+> (b) in Basel entry B1020 the term bulk finished form includes all metallic non-dispersible
+> Non-dispersible does not include any wastes in the form of powder, sludge, dust or solid items containing encased hazardous waste liquids. forms of the scrap listed therein;
 > (c) Basel entry B1030 shall read: Residues containing refractory metals;
-> (d) the part of Basel entry B1100 that refers to Slags from copper p […truncated by emendrix: 4725 characters omitted…]
+> (d) the part of Basel entry B1100 that refers to Slags from copper […truncated by emendrix: 4637 characters omitted…]
 
 **MODIFIED · Annex IV — LIST OF WASTES SUBJECT TO THE PROCEDURE OF PRIOR WRITTEN NOTIFICATION AND CONSENT ( AMBER LISTED WASTE) This list originates from the OECD Decision, Appendix 4. AS REFERRED TO IN ARTICLE 4(2)(a)** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN IV PTA (c)`, `AN IV PTA (g)` · *dates* +2026-12-31 · *amended by* `32024R3230`
 
-Point (c) no longer states that Basel entry A1180 does not apply, and no longer refers to OECD entry GC010 as an applicable substitute alongside GG040; it now only addresses Basel entry A2060, with OECD entry GG040 as the sole substitute. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1157#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_IV)
+Point (c) no longer excludes Basel entry A1180 or references OECD entries GC010 and GC020 as substitutes, leaving only Basel entry A2060 excluded with OECD entry GG040 applying instead when appropriate. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1157#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_IV)
 
-A new point (g) has been added stating that, for waste shipped within the Union until 31 December 2026, Basel entry Y49 shall not apply and entries GC010 and GC020 in Annex III Part II shall apply instead where appropriate. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_IV)
+A new point (g) has been added stating that, for waste shipped within the Union until 31 December 2026, Basel entry Y49 does not apply and entries GC010 and GC020 in Annex III Part II apply instead where appropriate. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_IV)
+
+*Applicability:* For waste shipped within the Union until 31 December 2026, Basel entry Y49 shall not apply and entries GC010 and GC020 in Annex III Part II shall apply instead where appropriate. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_IV)
 
 *before* (`32024R1157`)
 
 > ANNEX IV
-> LIST OF WASTES SUBJECT TO THE PROCEDURE OF PRIOR WRITTEN NOTIFICATION AND CONSENT (AMBER LISTED WASTE)This list originates from the OECD Decision, Appendix 4. AS REFERRED TO IN ARTICLE 4(2)(a)
+> LIST OF WASTES SUBJECT TO THE PROCEDURE OF PRIOR WRITTEN NOTIFICATION AND CONSENT (AMBER LISTED WASTE)
+> This list originates from the OECD Decision, Appendix 4. AS REFERRED TO IN ARTICLE 4(2)(a)
 > Part I
-> Wastes listed in Annexes II and VIII to the Basel ConventionAnnex VIII to the Basel Convention is listed in this Regulation in Annex V, Part 1, List A. Annex II to the Basel Convention is listed in Annex V, Part 2, List A..
+> Wastes listed in Annexes II and VIII to the Basel Convention
+> Annex VIII to the Basel Convention is listed in this Regulation in Annex V, Part 1, List A. Annex II to the Basel Convention is listed in Annex V, Part 2, List A..
 > For the purposes of this Regulation:
 > (a) Any reference in Annex VIII to the Basel Convention to list B shall be understood as a reference to Annex III to this Regulation.
 > (b) In Basel entry A1010, the term excluding such wastes specifically listed on List B (Annex IX) is a reference both to Basel entry B1020 and the note on B1020 in Annex III to this Regulation, Part I(b).
@@ -125,14 +133,16 @@ A new point (g) has been added stating that, for waste shipped within the Union 
 > (e) Basel entry A3210 does not apply and entry AC300 in Part II applies instead.
 > (f) For waste shipped within the Union, Basel entry Y48 does not apply and the following entry applies instead:
 > EU48
-> Plastic waste not covered by entry AC300 in Part II or by entr […truncated by emendrix: 2305 characters omitted…]
+> Plastic waste not covered by entry AC300 in Part II or by en […truncated by emendrix: 2307 characters omitted…]
 
 *after* (`02024R1157-20250109`)
 
 > ANNEX IV
-> LIST OF WASTES SUBJECT TO THE PROCEDURE OF PRIOR WRITTEN NOTIFICATION AND CONSENT (AMBER LISTED WASTE)This list originates from the OECD Decision, Appendix 4. AS REFERRED TO IN ARTICLE 4(2)(a)
+> LIST OF WASTES SUBJECT TO THE PROCEDURE OF PRIOR WRITTEN NOTIFICATION AND CONSENT (AMBER LISTED WASTE)
+> This list originates from the OECD Decision, Appendix 4. AS REFERRED TO IN ARTICLE 4(2)(a)
 > Part I
-> Wastes listed in Annexes II and VIII to the Basel ConventionAnnex VIII to the Basel Convention is listed in this Regulation in Annex V, Part 1, List A. Annex II to the Basel Convention is listed in Annex V, Part 2, List A..
+> Wastes listed in Annexes II and VIII to the Basel Convention
+> Annex VIII to the Basel Convention is listed in this Regulation in Annex V, Part 1, List A. Annex II to the Basel Convention is listed in Annex V, Part 2, List A..
 > For the purposes of this Regulation:
 > (a) Any reference in Annex VIII to the Basel Convention to list B shall be understood as a reference to Annex III to this Regulation.
 > (b) In Basel entry A1010, the term excluding such wastes specifically listed on List B (Annex IX) is a reference both to Basel entry B1020 and the note on B1020 in Annex III to this Regulation, Part I(b).
@@ -141,17 +151,17 @@ A new point (g) has been added stating that, for waste shipped within the Union 
 > (e) Basel entry A3210 does not apply and entry AC300 in Part II applies instead.
 > (f) For waste shipped within the Union, Basel entry Y48 does not apply and the following entry applies instead:
 > EU48
-> Plastic waste not covered by entry AC300 in Part II or by entry EU3011 in Part I of […truncated by emendrix: 2466 characters omitted…]
+> Plastic waste not covered by entry AC300 in Part II or by entry EU3011 in Part I o […truncated by emendrix: 2468 characters omitted…]
 
 **MODIFIED · Annex V — WASTE LISTS FOR THE PURPOSE OF ARTICLE 39** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32024R3230`
 
-Entry A1180 on List A, which covered waste electrical and electronic assemblies or scrap contaminated with certain hazardous constituents, has been replaced by a new entry A1181 describing electrical and electronic waste in more detailed terms, including waste equipment, waste components, and wastes arising from processing such equipment or components, each defined by reference to Annex I constituents and Annex III characteristics. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_V)
+A new entry A1181 covering electrical and electronic waste, its hazardous components, and wastes from processing such equipment has been added to List A of Part 1, replacing the prior entry A1180 on waste electrical and electronic assemblies or scrap. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_V) [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1157#anx_V)
 
-A corresponding new entry, Y49, has been added to List A of Part 2, describing electrical and electronic waste, waste components, and processing wastes that do not contain or are not contaminated with Annex I constituents to the extent of exhibiting an Annex III characteristic. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_V)
+The former List B entry B1110 on electrical and electronic assemblies and the entry B4030 on used single-use cameras have been removed from Part 1. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1157#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_V)
 
-The prior text did not contain either the A1181 entry or the Y49 entry. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1157#anx_V)
+A new entry Y49 on electrical and electronic waste not exhibiting Annex III characteristics has been added to List A of Part 2. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1157-20250109#anx_V)
 
 *before* (`32024R1157`)
 
@@ -162,7 +172,7 @@ The prior text did not contain either the A1181 entry or the Y49 entry. [Annex V
 > 2. This Annex consists of two parts. Article 39 further refers to the list of waste as referred to in Article 7 of Directive 2008/98/EC. For the purposes of this Regulation and to determine whether a specific waste is covered by the export prohibition in Article 39 of this Regulation, the list of waste as referred to in Article 7 of Directive 2008/98/EC applies only when List A of Part 1 of this Annex is not applicable. If a waste is not listed in List A of Part 1 of this Annex, and not listed as a hazardous waste in the list of waste as referred to in Article 7 of Directive 2008/98/EC, only then it must be checked if it is listed in Part 2 of this Annex.
 > 3. Wastes listed in List B of Part 1 or which are among the non-hazardous waste listed in the list of waste as referred to in Article 7 of Directive 2008/98/EC (i.e. wastes not marked with an asterisk) are covered by the export prohibition if they are contaminated by other materials to an extent which:
 > (a) increases the risks associated with the wastes sufficiently to render it appropriate for submission to the procedure of prior written notification and consent, when taking into account the list of waste referred to in Article 7 of Directive 2008/98/EC as well as the hazardous properties listed in Annex III to that Directive; or
-> (b) prevents the recovery of the waste in an environmentally sou […truncated by emendrix: 32224 characters omitted…]
+> (b) prevents the recovery of the waste in an environmentally sou […truncated by emendrix: 32258 characters omitted…]
 
 *after* (`02024R1157-20250109`)
 
@@ -173,6 +183,6 @@ The prior text did not contain either the A1181 entry or the Y49 entry. [Annex V
 > 2. This Annex consists of two parts. Article 39 further refers to the list of waste as referred to in Article 7 of Directive 2008/98/EC. For the purposes of this Regulation and to determine whether a specific waste is covered by the export prohibition in Article 39 of this Regulation, the list of waste as referred to in Article 7 of Directive 2008/98/EC applies only when List A of Part 1 of this Annex is not applicable. If a waste is not listed in List A of Part 1 of this Annex, and not listed as a hazardous waste in the list of waste as referred to in Article 7 of Directive 2008/98/EC, only then it must be checked if it is listed in Part 2 of this Annex.
 > 3. Wastes listed in List B of Part 1 or which are among the non-hazardous waste listed in the list of waste as referred to in Article 7 of Directive 2008/98/EC (i.e. wastes not marked with an asterisk) are covered by the export prohibition if they are contaminated by other materials to an extent which:
 > (a) increases the risks associated with the wastes sufficiently to render it appropriate for submission to the procedure of prior written notification and consent, when taking into account the list of waste referred to in Article 7 of Directive 2008/98/EC as well as the hazardous properties listed in Annex III to that Directive; or
-> (b) prevents the recovery of the waste in an environmentally sou […truncated by emendrix: 34225 characters omitted…]
+> (b) prevents the recovery of the waste in an environmentally sou […truncated by emendrix: 33138 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02024R1157-20250109 -->
 

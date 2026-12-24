@@ -43,10 +43,10 @@
       "in_force": [
         "2025-01-09"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32024R1157/changes/02024R1157-20250109.json",
-      "sha256": "e116efc2b7202fd41111d3fd2969e7e5479a0671feb1347926e9b8cabd7bba89",
+      "sha256": "d40ff4b4dea24013f3927918c72eb563d87e3d97c6edabd897833c45618d17ee",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -65,9 +65,13 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     }
@@ -98,7 +102,8 @@
           "32024R3230"
         ],
         "changed_within": [
-          "AN III"
+          "AN III",
+          "AN III PTA (e)"
         ],
         "occurrence": 1
       }
