@@ -236,11 +236,13 @@ The rest of Article 6, including paragraphs 2 through 8, remains identical betwe
 
 **MODIFIED · Art. 10 — Data and data governance** · applies from: unchanged
 
-*within* `AR 10 PA 1 ALN 1`, `AR 10 PA 6 ALN 1` · *amended by* `32026R1744`
+*within* `AR 10 PA 1 ALN 1`, `AR 10 PA 6 ALN 1`, `AR 10 PA 5` · *amended by* `32026R1744`
 
-Paragraph 1 now points to the quality criteria in paragraphs 2, 3 and 4 of Article 10 together with Article 4a(1), replacing the earlier reference to paragraphs 2 to 5. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_10)
+Paragraph 1 now points to paragraphs 2, 3 and 4 of this Article and to Article 4a(1), instead of to paragraphs 2 to 5, as the source of the applicable quality criteria. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_10) [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#art_10)
 
-Paragraph 6 likewise now limits application to the testing data sets by reference to paragraphs 2, 3 and 4 of Article 10 and Article 4a(1), instead of the earlier reference to paragraphs 2 to 5. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_10)
+The former paragraph 5, which allowed providers to process special categories of personal data under specified conditions for bias detection and correction, has been removed entirely. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_10)
+
+Paragraph 6 has been updated to refer to paragraphs 2, 3 and 4 of this Article together with Article 4a(1), rather than to paragraphs 2 to 5, as the provisions that apply only to testing data sets for systems not trained using AI models. [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_10) [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#art_10)
 
 *before* (`32024R1689`)
 
@@ -270,7 +272,7 @@ Paragraph 6 likewise now limits application to the testing data sets by referenc
 > (e) an assessment of the availability, quantity and suitability of the data sets that are needed;
 > (f) examination in view of possible biases that are likely to affect the health and safety of persons, have a negative impact on fundamental rights or lead to discrimination prohibited under Union law, especially where data outputs influence inputs for future operations;
 > (g) appropriate measures to detect, prevent and mitigate possible biases identified according to point (f);
-> (h) the identificati […truncated by emendrix: 3066 characters omitted…]
+> (h) the identificati […truncated by emendrix: 1133 characters omitted…]
 
 **MODIFIED · Art. 11 — Technical documentation** · applies from: unchanged
 
@@ -487,9 +489,9 @@ A new second subparagraph is added to paragraph 2 empowering the Commission to a
 
 *within* `AR 40 PA 2 ALN 4` · *dates* +2012-10-25 · *amended by* `32026R1744`
 
-A new subparagraph was added to paragraph 2 directing the Commission to request, in accordance with Regulation (EU) No 1025/2012 and without undue delay, that European standardisation organisations develop standardisation deliverables, including harmonised standards where appropriate, to facilitate joint compliance and presumption of conformity with requirements or obligations set out in Chapter III, Sections 2 and 3, and with corresponding requirements and obligations under the Union harmonisation legislation listed in Annex I. [Art. 40, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_40)
+A new subparagraph is added to paragraph 2 in which the Commission is to request the European standardisation organisations, under Regulation (EU) No 1025/2012, to develop standardisation deliverables, including harmonised standards where appropriate, to facilitate joint compliance and presumption of conformity with requirements or obligations in Chapter III, Sections 2 and 3, and with the relevant Union harmonisation legislation listed in Annex I. [Art. 40, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_40)
 
-This added text also spells out the full formal citation of Regulation (EU) No 1025/2012, including its date, title and Official Journal reference, which was previously referenced only by number. [Art. 40, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#art_40) [Art. 40, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_40)
+The added text also spells out the full title and Official Journal reference of Regulation (EU) No 1025/2012, which was previously referenced only by number in this article. [Art. 40, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#art_40) [Art. 40, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#art_40)
 
 *before* (`32024R1689`)
 
@@ -505,7 +507,7 @@ This added text also spells out the full formal citation of Regulation (EU) No 1
 > Harmonised standards and standardisation deliverables
 > 1. High-risk AI systems or general-purpose AI models which are in conformity with harmonised standards or parts thereof the references of which have been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012 shall be presumed to be in conformity with the requirements set out in Section 2 of this Chapter or, as applicable, with the obligations set out in of Chapter V, Sections 2 and 3, of this Regulation, to the extent that those standards cover those requirements or obligations.
 > 2. In accordance with Article 10 of Regulation (EU) No 1025/2012, the Commission shall issue, without undue delay, standardisation requests covering all requirements set out in Section 2 of this Chapter and, as applicable, standardisation requests covering obligations set out in Chapter V, Sections 2 and 3, of this Regulation. The standardisation request shall also ask for deliverables on reporting and documentation processes to improve AI systems’ resource performance, such as reducing the high-risk AI system’s consumption of energy and of other resources during its lifecycle, and on the energy-efficient development of general-purpose AI models. When preparing a standardisation request, the Commission shall consult the Board and relevant stakeholders, including the advisory forum.
-> When issuing a standardisation request to European standardisation organisations, the Commission shall speci […truncated by emendrix: 2445 characters omitted…]
+> When issuing a standardisation request to European standardisation organisations, the Commission shall speci […truncated by emendrix: 2446 characters omitted…]
 
 **MODIFIED · Art. 42 — Presumption of conformity with certain requirements** · applies from: unchanged
 
@@ -1193,13 +1195,13 @@ A new point (d) has been added stating that Articles 102 to 110 shall apply from
 
 **MODIFIED · Annex I — List of Union harmonisation legislation** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AN I SCT B PO 20`, `AN I SCT B PO 21` · *dates* +2023-06-14 · *amended by* `32026R1744`
+*within* `AN I SCT A PO 1`, `AN I SCT B PO 20`, `AN I SCT B PO 21` · *dates* -2006-05-17 +2023-06-14 · *amended by* `32026R1744`
 
-Item 20 in Section B now ends with a semicolon instead of a full stop, since a further entry follows it. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#anx_I)
+The entry for Directive 2006/42/EC of 17 May 2006 on machinery has been removed from Section A of the list. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#anx_I)
 
-A new item 21 has been added to Section B, listing Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery, which repeals Directive 2006/42/EC and Council Directive 73/361/EEC, with its Official Journal citation and ELI reference. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#anx_I)
+A new entry 21 has been added to Section B for Regulation (EU) 2023/1230 of 14 June 2023 on machinery, which also repeals Directive 2006/42/EC and Council Directive 73/361/EEC. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#anx_I)
 
-This entry is absent from the earlier list, which ended with item 20 on civil aviation. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#anx_I)
+The existing entry 20 on civil aviation in Section B is otherwise unchanged apart from the punctuation now joining it to the new entry 21. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#anx_I)
 
 *before* (`32024R1689`)
 
@@ -1219,19 +1221,21 @@ This entry is absent from the earlier list, which ended with item 20 on civil av
 > ANNEX I
 > List of Union harmonisation legislation
 > Section A. List of Union harmonisation legislation based on the New Legislative Framework
-> 1. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC (OJ L 157, 9.6.2006, p. 24);
 > 2. Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1);
 > 3. Directive 2013/53/EU of the European Parliament and of the Council of 20 November 2013 on recreational craft and personal watercraft and repealing Directive 94/25/EC (OJ L 354, 28.12.2013, p. 90);
 > 4. Directive 2014/33/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to lifts and safety components for lifts (OJ L 96, 29.3.2014, p. 251);
 > 5. Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (OJ L 96, 29.3.2014, p. 309);
 > 6. Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC (OJ L 153, 22.5.2014, p. 62);
-> 7. Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmo […truncated by emendrix: 4677 characters omitted…]
+> 7. Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (OJ L 189, 27.6.2014, p. 164);
+> 8. Regulation (EU) […truncated by emendrix: 4517 characters omitted…]
 
 **MODIFIED · Annex VIII — Information to be submitted upon the registration of high-risk AI systems in accordance with Article 49** · applies from: unchanged
 
-*within* `AN VIII SCT B PO 8` · *amended by* `32026R1744`
+*within* `AN VIII SCT B PO 8`, `AN VIII SCT B PO 7`, `AN VIII SCT B PO 9` · *amended by* `32026R1744`
 
-In Section B, point 8 now ends with a full stop instead of a semicolon, marking a purely formal punctuation change with no wording or substantive difference. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#anx_VIII)
+In Section B, the former point 7 requiring a short summary of the grounds on which the AI system is considered not-high-risk under the Article 6(3) procedure has been removed. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#anx_VIII)
+
+The former point 9 on the Member States where the AI system has been placed on the market, put into service or made available has also been removed, and the status-of-the-AI-system item is now numbered point 8 instead of point 8 remaining followed by a separate point 9. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727#anx_VIII)
 
 *before* (`32024R1689`)
 
@@ -1265,7 +1269,7 @@ In Section B, point 8 now ends with a full stop instead of a semicolon, marking 
 > 7. The status of the AI system (on the market, or in service; no longer placed on the market/in service, recalled);
 > 8. The type, number and expiry date of the certificate issued by the notified body and the name or identification number of that notified body, where applicable;
 > 9. A scanned copy of the certificate referred to in point 8, where applicable;
-> 10. Any Member States in which the AI system has been placed on the market, put int […truncated by emendrix: 2501 characters omitted…]
+> 10. Any Member States in which the AI system has been placed on the market, put int […truncated by emendrix: 2234 characters omitted…]
 
 **INSERTED · Annex XIV — ANNEX XIV** · applies from: unknown (an inserted provision states its own application date only in prose)
 

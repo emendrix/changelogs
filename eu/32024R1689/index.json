@@ -12,10 +12,10 @@
       "in_force": [
         "2026-07-27"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32024R1689/changes/02024R1689-20260727.json",
-      "sha256": "5f36f80436a7a3eccd2c636403b1166486474ccb591ff79ac1d4379017796410",
+      "sha256": "1fd6f3954b605c3f041f5e6173dabae213722b130f0ac819b89c17cb58284046",
       "diff_only": false,
       "counts": {
         "touched": 45,
@@ -38,9 +38,13 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     }
@@ -64,13 +68,16 @@
         "dates_added": [
           "2023-06-14"
         ],
-        "dates_removed": [],
+        "dates_removed": [
+          "2006-05-17"
+        ],
         "outcome": "passed",
         "unexplained_kind": "",
         "amending_acts": [
           "32026R1744"
         ],
         "changed_within": [
+          "AN I SCT A PO 1",
           "AN I SCT B PO 20",
           "AN I SCT B PO 21"
         ],
@@ -100,7 +107,9 @@
           "32026R1744"
         ],
         "changed_within": [
-          "AN VIII SCT B PO 8"
+          "AN VIII SCT B PO 8",
+          "AN VIII SCT B PO 7",
+          "AN VIII SCT B PO 9"
         ],
         "occurrence": 1
       }
@@ -184,7 +193,8 @@
         ],
         "changed_within": [
           "AR 10 PA 1 ALN 1",
-          "AR 10 PA 6 ALN 1"
+          "AR 10 PA 6 ALN 1",
+          "AR 10 PA 5"
         ],
         "occurrence": 1
       }
