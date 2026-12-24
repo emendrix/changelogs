@@ -26,13 +26,13 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AN I` · *amended by* `32026R1278`
 
-Table entries: 56 added, 3 amended, 0 removed: "2,2'-dichloro-4,4'-methylene-dianiline;", "2,4-di-tert-butyl-6-(5-chlorobenzotriazol-2-yl)phenol (UV-327)", "2-(2H-benzotriazol-2-yl)-4,6-di-tert-pentylphenol (UV-328)", "2-(2H-benzotriazol-2-yl)-4-(tert-butyl)-6-(sec-butyl)phenol (UV-350)", "2-benzotriazol-2-yl-4,6-di-tert-butylphenol (UV-320)", "4,4'-bis(dimethylamino)-4"-(methylamino)trityl alcohol", "5-sec-butyl-2-(2,4-dimethylcyclohex-3-en-1-yl)-5-methyl-1,3-dioxane [1], 5-sec-butyl-2-(4,6-dimethylcyclohex-3-en-1-yl)-5-methyl-1,3-dioxane [2]", "Abamectin", "Acids generated from chromium trioxide and their oligomers:", "Ammonium dichromate" and 49 more
+Table entries: 56 added, 3 amended, 1 removed: "2,2'-dichloro-4,4'-methylene-dianiline;", "2,4-di-tert-butyl-6-(5-chlorobenzotriazol-2-yl)phenol (UV-327)", "2-(2H-benzotriazol-2-yl)-4,6-di-tert-pentylphenol (UV-328)", "2-(2H-benzotriazol-2-yl)-4-(tert-butyl)-6-(sec-butyl)phenol (UV-350)", "2-benzotriazol-2-yl-4,6-di-tert-butylphenol (UV-320)", "4,4'-bis(dimethylamino)-4"-(methylamino)trityl alcohol", "5-sec-butyl-2-(2,4-dimethylcyclohex-3-en-1-yl)-5-methyl-1,3-dioxane [1], 5-sec-butyl-2-(4,6-dimethylcyclohex-3-en-1-yl)-5-methyl-1,3-dioxane [2]", "Abamectin", "Acids generated from chromium trioxide and their oligomers:", "Ammonium dichromate" and 50 more
 
-Part 1 and Part 2 of Annex I now list numerous additional chemical entries that were absent from the earlier version, including substances such as UV-350, UV-328, UV-320, UV-327, chromium trioxide and related chromium compounds, Dechlorane Plus, several phthalate and stannoate compounds, Dodemorph, Metribuzin, Fenpyrazamine, Flumetralin, Metaflumizone and others, each with its associated CAS, EC and CN identifiers and subcategory/use-limitation codes. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
+The list of chemicals in Part 1 and Part 2 of Annex I has been expanded with numerous additional entries, including substances such as benzotriazole-type UV stabilizers, chromium-based compounds, Dechlorane Plus, dibutyl phthalate, bis(2-ethylhexyl) phthalate, and several other named chemicals with their CAS, EC and CN code identifiers, subcategories and use limitations. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I)
 
-Some existing entries also show added or revised CAS/EC/CN identifiers or code details, for example under Abamectin, Carbendazim, and Cyanamide, while the overall structure and introductory notes of Part 1 and Part 2 remain the same. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I)
+Some existing entries were also updated with additional or amended details, such as Abamectin and Monomethyl-dibromo-diphenyl methane gaining extra CAS/EC numbers or code references, and Carbendazim and Flufenoxuron having revised subcategory and use-limitation codes. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I)
 
-The supplied text is truncated before the end of Part 2 and the whole of Part 3, so further differences beyond that point cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
+The text provided is truncated before the end of Part 3, so further differences beyond the shown portion cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I)
 
 *before* (`02012R0649-20250301`)
 
@@ -48,7 +48,7 @@ The supplied text is truncated before the end of Part 2 and the whole of Part 3,
 > Use limitation: sr — severe restriction, b — ban (for the subcategory or subcategories concerned) according to Union legislation.
 > An ex before a code implies that chemicals other than those referred to in the column Chemical may also fall under that subheading.
 > This entry does not affect the existing entry for 1,3-Dichloropropene (cis) (CAS No 10061-01-5).
-> Except motor fuels subject to Directive […truncated by emendrix: 42513 characters omitted…]
+> Except motor fuels subject to Directive […truncated by emendrix: 42270 characters omitted…]
 
 *after* (`02012R0649-20261001`)
 
@@ -64,9 +64,9 @@ The supplied text is truncated before the end of Part 2 and the whole of Part 3,
 > Use limitation: sr — severe restriction, b — ban (for the subcategory or subcategories concerned) according to Union legislation.
 > An ex before a code implies that chemicals other than those referred to in the column Chemical may also fall under that subheading.
 > This entry does not affect the existing entry for 1,3-Dichloropropene (cis) (CAS No 10061-01-5).
-> Except motor fuels subject to Directive […truncated by emendrix: 48591 characters omitted…]
+> Except motor fuels subject to Directive […truncated by emendrix: 48300 characters omitted…]
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unchanged
+**MODIFIED · Annex V — Chemicals and articles subject to export ban** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32026R1278`
 
