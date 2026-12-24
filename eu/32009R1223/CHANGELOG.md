@@ -4182,11 +4182,11 @@ Both excerpts are truncated before the end of the annex, so no comparison can be
 
 Table entries: 21 added, 11 amended, 0 removed: Reference number 8b, Reference number 9a, Reference number 12, Reference number 22, Reference number 203, Reference number 217, Reference number 229, Reference number 241, Reference number 242, Reference number 244 and 22 more
 
-Entry 8b now adds detailed labelling text for eyelash-colouring products, including warnings about severe allergic reactions, an age-16 restriction, henna-tattoo risk, conditions under which eyelashes should not be coloured, and an instruction to rinse eyes if contact occurs, none of which appeared before. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
+Entry 8b now carries added labelling text for products colouring eyelashes, including instructions to rinse eyes if contact occurs and rephrased warnings about allergic reactions and prior adverse reactions, where before it had only a brief 'For professional use only' notation. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
 
-Entry 9a's chemical name/INN and substance identification are changed from Toluene-2,5-diamine and its salts to 1,4-Benzenediamine, 2-methyl-/2,5-Diaminotoluene sulphate, and the maximum concentration for professional use is changed from 4 % calculated as free base to 2 % calculated as free base or 3,6 % calculated as sulfate salt. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
+Entry 9a's substance identification was expanded, adding the chemical name designation and listing CAS and EC numbers on separate lines, and its restriction wording now adds an alternative maximum concentration expressed as a sulfate salt alongside the free base figure. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
 
-Entry 12's column i wording is reorganised and expanded, notably by adding a specific labelling requirement for eyelash products (f) covering professional-use-only status, eye-contact avoidance, rinsing instructions and a hydrogen peroxide content statement; entry 22 similarly gains new eyelash-colouring warning text for point (b) that mirrors the added language in entry 8b. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
+Entry 12's row for hydrogen peroxide products was reorganised so that the glove-wearing and eye-contact warnings are consolidated into shared notes applying across several product categories, and entry (f) for eyelash products gained its own expanded labelling text covering professional use, eye contact and the presence of hydrogen peroxide, whereas entry 22's eyelash-colouring sub-entry similarly gained added warning and rinse instructions not present before; the visible text is truncated beyond this point so further differences cannot be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
 
 *before* (`02009R1223-20140401`)
 
@@ -4200,8 +4200,6 @@ Entry 12's column i wording is reorganised and expanded, notably by adding a spe
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
 >
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
->
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 >
@@ -4215,7 +4213,15 @@ Entry 12's column i wording is reorganised and expanded, notably by adding a spe
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8. […truncated by emendrix: 113270 characters omitted…]
+> For use as a preservative, see Annex V, No 8.
+>
+> OJ L 255, 30.9.2005, p. 22.
+>
+>
+> This limit applies to the substance and not to the finished cosmetic product.
+>
+>
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use pr […truncated by emendrix: 113032 characters omitted…]
 
 *after* (`02009R1223-20140701`)
 
@@ -4224,7 +4230,6 @@ Entry 12's column i wording is reorganised and expanded, notably by adding a spe
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
 > For use as a preservative, see Annex V, No. 5.
 > Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -4235,7 +4240,10 @@ Entry 12's column i wording is reorganised and expanded, notably by adding a spe
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
 > For use as a preservative, see Annex V, No 8.
-> OJ L 255, […truncated by emendrix: 133969 characters omitted…]
+> OJ L 255, 30.9.2005, p. 22.
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The […truncated by emendrix: 133732 characters omitted…]
 
 **MODIFIED · Annex V — LIST OF PRESERVATIVES ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
