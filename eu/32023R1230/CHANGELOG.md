@@ -125,9 +125,9 @@ Paragraph 6 likewise extends the non-objection entry-into-force procedure for de
 
 *within* `AR 3 ALN 1 PO 36`, `AR 3 ALN 1 PO 37`, `AR 3 ALN 1 PO 38` · *dates* +2024-10-09 · *amended by* `32024R2748`
 
-The list of definitions now includes two additional entries beyond the original 36: point 37 defining 'crisis-relevant goods' by reference to Article 3, point (6), of Regulation (EU) 2024/2747, and point 38 defining 'internal market emergency mode' by reference to Article 3, point (3), of the same Regulation. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_3)
+The later text changes the closing punctuation of point 36 from a full stop to a semicolon and then adds two new definitions, point 37 for crisis-relevant goods and point 38 for internal market emergency mode, both defined by cross-reference to Regulation (EU) 2024/2747. [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_3)
 
-Point 36, defining 'professional user', is unchanged in substance, with its ending punctuation adjusted from a full stop to a semicolon to accommodate the new points that follow. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20260529#art_3)
+The earlier text ends the list of definitions at point 36, professional user, with no equivalent points 37 or 38 present. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_3)
 
 *before* (`02023R1230-20230629`)
 
@@ -155,7 +155,7 @@ Point 36, defining 'professional user', is unchanged in substance, with its endi
 > (d) assemblies of machinery referred to in points (a), (b) and (c), or of partly completed machinery, which, in order to achieve the same end, are arranged and controlled so that they function as an integral whole;
 > (e) an assembly of linked parts or components, at least one of which moves, and which are joined together, intended for lifting loads and whose only power source is directly applied human effort;
 > (f) an assembly as referred to in points (a) to (e) missing only the uploading of the software intended for the specific application foreseen by the manufacturer;
-> (2) interchangeable equipment means a device which, after the putting into service of machinery or an agricultural or forestry tractor, is assembled with that machinery or agricultural or forestry tractor by the operator in order to change it […truncated by emendrix: 8562 characters omitted…]
+> (2) interchangeable equipment means a device which, after the putting into service of machinery or an agricultural or forestry tractor, is assembled with that machinery or agricultural or forestry tractor by the operator in order to change it […truncated by emendrix: 8563 characters omitted…]
 
 **INSERTED · Art. 25a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
 
