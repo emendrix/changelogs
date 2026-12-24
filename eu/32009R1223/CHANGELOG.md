@@ -3665,7 +3665,11 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1379
 
 > ANNEX II
 > LIST OF SUBSTANCES PROHIBITED IN COSMETIC PRODUCTS
-> OJ L 159, 29.6.1996, p. 1Modified INNM-name.OJ L 273, 10.10.2002, p. 1.for the individual ingredient see reference number 364 in Annex II.for the individual ingredient see reference number 413 in Annex II.
+> OJ L 159, 29.6.1996, p. 1
+> Modified INNM-name.
+> OJ L 273, 10.10.2002, p. 1.
+> for the individual ingredient see reference number 364 in Annex II.
+> for the individual ingredient see reference number 413 in Annex II.
 > Reference number Substance identification
 > Chemical name/INN CAS number EC number
 > a b c d
@@ -3684,13 +3688,17 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1379
 > 15 Rauwolfia serpentina L., alkaloids and their salts 90106-13-1 290-234-1
 > 16 Alkyne alcohols, their esters, ethers and salts 17 Isoprenaline (INN) 7683-59-2 231-687-7
 > 18 Allyl isothiocyanate 57-06-7 200-309-2
-> 19 Alloclamide (INN) and its sal […truncated by emendrix: 124623 characters omitted…]
+> 19 Alloclamide (INN) and its […truncated by emendrix: 124630 characters omitted…]
 
 *after* (`02009R1223-20150818`)
 
 > ANNEX II
 > LIST OF SUBSTANCES PROHIBITED IN COSMETIC PRODUCTS
-> OJ L 159, 29.6.1996, p. 1Modified INNM-name.OJ L 273, 10.10.2002, p. 1.for the individual ingredient see reference number 364 in Annex II.for the individual ingredient see reference number 413 in Annex II.
+> OJ L 159, 29.6.1996, p. 1
+> Modified INNM-name.
+> OJ L 273, 10.10.2002, p. 1.
+> for the individual ingredient see reference number 364 in Annex II.
+> for the individual ingredient see reference number 413 in Annex II.
 > Reference number Substance identification
 > Chemical name/INN CAS number EC number
 > a b c d
@@ -3709,7 +3717,7 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1379
 > 15 Rauwolfia serpentina L., alkaloids and their salts 90106-13-1 290-234-1
 > 16 Alkyne alcohols, their esters, ethers and salts 17 Isoprenaline (INN) 7683-59-2 231-687-7
 > 18 Allyl isothiocyanate 57-06-7 200-309-2
-> 19 Alloclamide (INN) and its sal […truncated by emendrix: 124671 characters omitted…]
+> 19 Alloclamide (INN) and its […truncated by emendrix: 124678 characters omitted…]
 
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
