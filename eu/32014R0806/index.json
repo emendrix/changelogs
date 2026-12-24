@@ -102,10 +102,10 @@
       "in_force": [
         "2024-11-14"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32014R0806/changes/02014R0806-20241114.json",
-      "sha256": "fae4facef82390588471309250cc7eab4d158b768be603017ce1d231ac5d28b8",
+      "sha256": "d6a508fdfc410a2e6b68e3f2f19ca2f91c705a6336b16c281a452cec4b8546cf",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -124,6 +124,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
       "evidence": true,
@@ -601,6 +605,8 @@
           "32024L1174"
         ],
         "changed_within": [
+          "AR 12d PA 2 ALN 2",
+          "AR 12d PA 2 ALN 3",
           "AR 12d PA 2a"
         ],
         "occurrence": 1
