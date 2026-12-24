@@ -1314,7 +1314,7 @@ Table entries: 6 added, 0 amended, 0 removed: Index No 604-016-00-4, Index No 60
 
 - **Act** `eu:32006R1907` · **In force** 2021-01-04 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
-- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 156 unchanged
+- **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20210101` · `v2` = `02006R1907-20210215`
 
@@ -1352,15 +1352,15 @@ Entry 42, concerning 4-(1,1,3,3-Tetramethylbutyl)phenol, ethoxylated, has had it
 
 **MODIFIED · Annex XVII — RESTRICTIONS ON THE MANUFACTURE, PLACING ON THE MARKET AND USE OF CERTAIN DANGEROUS SUBSTANCES, MIXTURES AND ARTICLES** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
-*within* `AN XVII`, `AN XVII APP 1`, `AN XVII APP 2`, `AN XVII APP 3`, `AN XVII APP 4`, `AN XVII APP 5`, `AN XVII APP 6`, `AN XVII APP 10`, `AN XVII APP 13` · *dates* +2009-11-30 +2021-01-04 +2021-02-15 +2021-08-15 +2022-01-04 +2023-01-04 +2023-02-15 +2023-08-15 +2024-02-15 · *amended by* `32020R2081`, `32019R1148`, `32021R0057`, `32020R2096`
+*within* `AN XVII`, `AN XVII APP 1`, `AN XVII APP 2`, `AN XVII APP 3`, `AN XVII APP 4`, `AN XVII APP 5`, `AN XVII APP 6`, `AN XVII APP 10`, `AN XVII APP 13` · *dates* -2011-12-01 -2014-06-01 -2014-07-01 -2019-03-02 -2020-07-04 -2022-07-04 -2023-07-04 -2027-03-02 -2032-07-04 +2009-11-30 +2021-01-04 +2021-02-15 +2021-08-15 +2022-01-04 +2023-01-04 +2023-02-15 +2023-08-15 +2024-02-15 · *amended by* `32020R2081`, `32019R1148`, `32021R0057`, `32020R2096`
 
-Table entries: 91 added, 3 amended, 0 removed: Entry 3, Entry 28, Entry 63, Entry 75, CAS No 50-32-8, 63466-71-7, CAS No 60-09-3, CAS No 60-11-7, CAS No 62-53-3, CAS No 67-56-1, CAS No 85-86-9 and 84 more
+Table entries: 91 added, 5 amended, 3 removed: Entry 3, Entry 22, Entry 28, Entry 46, Entry 58, Entry 63, Entry 67, Entry 68, Entry 75, CAS No 50-32-8, 63466-71-7 and 89 more
 
-A new reference to Regulation (EC) No 1223/2009 on cosmetic products has been added to the list of cited instruments at the start of the Annex. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
+The list of referenced Union acts in the introductory notes now includes an added citation to Regulation (EC) No 1223/2009 on cosmetic products, which was not present before. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
 
-In entry 3, the hazard labelling references were changed from citing both R65 and H304 to citing H304 alone in several places, and the phrase 'implementation of other Community provisions relating to the classification, packaging and labelling' was replaced with 'implementation of other Union provisions relating to the classification, labelling and packaging'. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210101#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
+In entry 3, the risk-phrase references to R65 have been removed, leaving only the H304 hazard statement in the conditions covering aspiration-hazard liquids, lamp oils and grill lighter fluids, and the derogation obligations tied to R65/H304 reporting and dossier requests that appeared in the earlier paragraphs 6 and 7 are no longer present. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210101#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
 
-In entry 30, a new derogation point covering devices covered by Regulation (EU) 2017/745 was added after the existing Appendix 11 derogation; the visible text is truncated beyond this point in both versions, so further differences in the appendices cannot be described. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
+Entry 22 on pentachlorophenol has been removed between the two versions, entry 24's cross-numbering now runs directly from entry 21 to entry 23, and a new derogation point covering devices under Regulation (EU) 2017/745 has been added to the exceptions for entries 28 to 30, while entry 31's restrictions on treated wood now list additional prohibited uses such as toys, playgrounds, and garden furniture manufacture. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210101#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
 
 *before* (`02006R1907-20210101`)
 
@@ -1384,7 +1384,7 @@ In entry 30, a new derogation point covering devices covered by Regulation (EU) 
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 587171 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 534390 characters omitted…]
 
 *after* (`02006R1907-20210215`)
 
@@ -1408,7 +1408,7 @@ In entry 30, a new derogation point covering devices covered by Regulation (EU) 
 > Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 604976 characters omitted…]
+> Regulation (EU) No 167/2013 of the European Parliament and of the Council o […truncated by emendrix: 544266 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20210215 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20210101 -->
