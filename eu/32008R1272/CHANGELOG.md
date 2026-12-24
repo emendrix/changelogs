@@ -1738,9 +1738,9 @@ Section 3.6's heading changes from referring to a mixture's composition conformi
 ### `02008R1272-20231201` → `02008R1272-20241210`
 
 - **Act** `eu:32008R1272` · **In force** 2024-12-10 · **Detected** 2026-09-04
-- **Touched** 38 provisions — 37 substantive · 0 date-only · 1 with no text · **20 disputed**
-- **Diff** 2 inserted · 36 modified · 0 deleted · 0 renumbered · 0 deferred · 38 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 38 provisions — 38 substantive · 0 date-only · 0 with no text · **19 disputed**
+- **Diff** 2 inserted · 36 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20231201` · `v2` = `02008R1272-20241210`
 
 ---
@@ -2122,9 +2122,9 @@ The provision on setting fee levels changes the procedure the Commission uses: i
 
 *within* `AR 25 PA 3 ALN 1`, `AR 25 PA 6 ALN 1`, `AR 25 PA 9` · *amended by* `32024R2865`
 
-Paragraph 3 now excludes information covered by paragraphs 6 to 9, not just paragraphs 1 and 2, from the supplemental information a supplier may add, and it rephrases the reference to Article 17(1) points (a) to (g). [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25)
+Paragraph 3 now excludes from its scope not only paragraphs 1 and 2 but also paragraphs 6 to 9, and its reference to Article 17(1)(a) to (g) is reformatted to refer to points (a) to (g). [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25)
 
-Paragraph 6 no longer states that a mixture containing any hazardous substance shall be labelled in accordance with Part 2 of Annex II, but instead states that the special labelling rules in Part 2 of Annex II apply to mixtures containing substances referred to in Part 2 of that Annex. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25)
+Paragraph 6 no longer states that a mixture containing any substance classified as hazardous shall be labelled in accordance with Part 2 of Annex II, but instead states that the special labelling rules in Part 2 of Annex II apply to mixtures containing substances referred to in Part 2 of that Annex. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25)
 
 A new paragraph 9 has been added stating that label elements resulting from requirements set out in other Union acts shall be placed in the section for supplemental information on the label. [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25)
 
@@ -2138,7 +2138,7 @@ A new paragraph 9 has been added stating that label elements resulting from requ
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 2263 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 1979 characters omitted…]
 
 *after* (`02008R1272-20241210`)
 
@@ -2150,7 +2150,7 @@ A new paragraph 9 has been added stating that label elements resulting from requ
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1, 2 and 6 to 9, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1), points (a) to (g), and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any othe […truncated by emendrix: 2445 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any othe […truncated by emendrix: 2161 characters omitted…]
 
 **MODIFIED · Art. 29 — Exemptions from labelling and packaging requirements** · applies from: unchanged
 
@@ -2243,15 +2243,34 @@ The text on label elements standing out from the background now specifies that t
 > 4. The shape, colour and the size of a hazard pictogram as well as the dimensions of the label shall be as set out in section 1.2.1 of Annex I.
 > 5. A label shall not be required when the label elements referred to in Article 17(1) are shown clearly on the packaging itself. In such cases, the requirements of this Chapter applicable to a label shall be applied to the information shown on the packaging.
 
-**MODIFIED · Art. 32** · applies from: unknown
+**MODIFIED · Art. 32 — Location of information on the label** · applies from: unchanged
 
-*amended by* `32024R2865`
+*within* `AR 32 PA 6` · *amended by* `32024R2865`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 6, which required label elements resulting from requirements in other Community acts to be placed in the supplemental information section referred to in Article 25, has been removed entirely. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_32)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02008R1272-20231201`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 32
+> Location of information on the label
+> 1. The hazard pictograms, signal word, hazard statements and precautionary statements shall be located together on the label.
+> 2. The supplier may decide the order of the hazard statements on the label. However, subject to paragraph 4, all hazard statements shall be grouped on the label by language.
+> The supplier may decide the order of the precautionary statements on the label. However, subject to paragraph 4, all precautionary statements shall be grouped on the label by language.
+> 3. Groups of hazard statements and groups of precautionary statements referred to in paragraph 2 shall be located together on the label by language.
+> 4. The supplemental information shall be placed in the supplemental information section referred to in Article 25, and shall be located with the other label elements specified in Article 17(1)(a) to (g).
+> 5. In addition to its use in hazard pictograms, colour may be used on other areas of the label to implement special labelling requirements.
+> 6. Label elements resulting from the requirements provided for in other Community acts shall be placed in the section for supplemental information on the label referred to in Article 25.
+
+*after* (`02008R1272-20241210`)
+
+> Article 32
+> Location of information on the label
+> 1. The hazard pictograms, signal word, hazard statements and precautionary statements shall be located together on the label.
+> 2. The supplier may decide the order of the hazard statements on the label. However, subject to paragraph 4, all hazard statements shall be grouped on the label by language.
+> The supplier may decide the order of the precautionary statements on the label. However, subject to paragraph 4, all precautionary statements shall be grouped on the label by language.
+> 3. Groups of hazard statements and groups of precautionary statements referred to in paragraph 2 shall be located together on the label by language.
+> 4. The supplemental information shall be placed in the supplemental information section referred to in Article 25, and shall be located with the other label elements specified in Article 17(1)(a) to (g).
+> 5. In addition to its use in hazard pictograms, colour may be used on other areas of the label to implement special labelling requirements.
 
 **MODIFIED · Art. 35 — Packaging** · applies from: unchanged
 
@@ -2707,9 +2726,9 @@ For that exception, Parts 1 and 2 of Annex VI may be amended together with Part 
 
 *within* `AR 54 PA 1 ALN 1`, `AR 54 PA 2 ALN 1` · *dates* +2011-02-16 · *amended by* `32024R2865`
 
-Paragraph 1 now describes the committee as being established by Article 133 of Regulation (EC) No 1907/2006 and adds a statement that it is a committee within the meaning of Regulation (EU) No 182/2011, with a citation to that Regulation's publication details. [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_54)
+The description of the committee was changed from being 'instituted by' Article 133 of Regulation (EC) No 1907/2006 to being 'established by' that same article, with an added statement that it is a committee within the meaning of Regulation (EU) No 182/2011, including a full citation to that Regulation. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_54)
 
-Paragraph 2 no longer refers to Articles 5 and 7 of Decision 1999/468/EC together with Article 8 and the three-month period under Article 5(6) of that Decision, and instead states that Article 5 of Regulation (EU) No 182/2011 applies where reference is made to that paragraph. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_54)
+The reference to Articles 5 and 7 of Decision 1999/468/EC and the provisions of Article 8 thereof was replaced with a reference to Article 5 of Regulation (EU) No 182/2011, and the sentence setting a three-month period under Article 5(6) of Decision 1999/468/EC was removed. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_54)
 
 *before* (`02008R1272-20231201`)
 
@@ -2718,8 +2737,6 @@ Paragraph 2 no longer refers to Articles 5 and 7 of Decision 1999/468/EC togethe
 > 1. The Commission shall be assisted by the Committee instituted by Article 133 of Regulation (EC) No 1907/2006.
 > 2. Where reference is made to this paragraph, Articles 5 and 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
 > The period laid down in Article 5 (6) of Decision 1999/468/EC shall be set at three months.
-> 3. Where reference is made to this paragraph, Article 5a(1) to (4) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
-> 4. Where reference is made to this paragraph, Article 5a(1), (2), (4) and (6) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
 
 *after* (`02008R1272-20241210`)
 
@@ -2728,8 +2745,6 @@ Paragraph 2 no longer refers to Articles 5 and 7 of Decision 1999/468/EC togethe
 > 1. The Commission shall be assisted by the Committee established by Article 133 of Regulation (EC) No 1907/2006. That committee shall be a committee within the meaning of Regulation (EU) No 182/2011 of the European Parliament and of the Council
 > Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (OJ L 55, 28.2.2011, p. 13)..
 > 2. Where reference is made to this paragraph, Article 5 of Regulation (EU) No 182/2011 shall apply.
-> 3. Where reference is made to this paragraph, Article 5a(1) to (4) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
-> 4. Where reference is made to this paragraph, Article 5a(1), (2), (4) and (6) and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
 
 **INSERTED · Art. 54a — Reporting and review** · applies from: unknown (an inserted provision states its own application date only in prose)
 
@@ -2786,11 +2801,11 @@ Paragraph 8 makes a parallel statement for substances and mixtures classified, l
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-Section 1.1.1.3 now describes weight of evidence determination with separated treatment of substance-related information (including category approach and (Q)SAR results) and mixture-related information tied to Article 9(4), and adds explicit mention of site of action and mechanism or mode of action study results, replacing the earlier single combined description. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_I)
+Section 1.1.1.1 is expanded in several places: it adds a new rule that for substances information from category approach (grouping, read-across) and (Q)SAR results is also considered, separates treatment of substance-related and mixture-related information with the latter tied to Article 9(4), and rephrases the handling of site of action and mechanism or mode of action information. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I)
 
-A new section 1.3.7 on ammunition has been added, allowing label elements for ammunition shot through a firearm to appear on intermediate packaging, or on outer packaging if there is no intermediate packaging. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I)
+A new section 1.3.7 on ammunition is added, allowing label elements for ammunition shot through a firearm to be placed on intermediate packaging, or on outer packaging if there is no intermediate packaging, instead of inner packaging. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I)
 
-Section 1.5.1 has been reworded to remove the fold-out label option and to require additional label content (signal words and product identifier or trade name/designation details) on inner packaging, section 1.5.2.4 on small inner packaging has been restructured with new conditions referencing Annex II and listed hazard classes, and a new section 1.6 has been added permitting supplemental information under Article 25(3) to be provided on a digital label only. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_I)
+Section 1.5.1 is rewritten to simplify the listed labelling options to tie-on tags or outer packaging and to expand what the inner packaging label must contain, including signal words and references to Article 18(2) and 18(3)(a); section 1.5.2.4.1 is restructured into points (a) to (c) adding conditions tied to Annex II labelling and a list of hazard classes and categories; and a new section 1.6 is added addressing label elements that may be provided only on a digital label, referencing Article 25(3). [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_I)
 
 *before* (`02008R1272-20231201`)
 
@@ -2811,7 +2826,7 @@ Section 1.5.1 has been reworded to remove the fold-out label option and to requi
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 370742 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 370174 characters omitted…]
 
 *after* (`02008R1272-20241210`)
 
@@ -2832,7 +2847,7 @@ Section 1.5.1 has been reworded to remove the fold-out label option and to requi
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 372509 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 371941 characters omitted…]
 
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
@@ -2840,9 +2855,9 @@ Section 1.5.1 has been reworded to remove the fold-out label option and to requi
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-A new section 3.4 has been added setting out conditions that a supplier must ensure are met when hazardous substances or mixtures are supplied through refill stations, covering matters such as labelling of the refill station, risk mitigation, staff training, and exclusion of certain hazard classes from refill supply. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II)
+A new section 3.4 has been added setting out conditions that apply when hazardous substances or mixtures are supplied through refill stations, covering matters such as labelling of the station, risk mitigation, staff training, availability of assistance, and a list of hazard classes for which supply through a refill station is excluded. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II)
 
-Part 5 has been changed from a bare list heading naming only ready mixed cement and concrete in the wet state to text stating that such cement and concrete shall be accompanied by a copy of the label elements under Article 17, and adding new text on providing label elements at filling stations for substances or mixtures pumped into vehicle receptacles or portable fuel receptacles. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II)
+Part 5, previously confined to a single line about ready mixed cement and concrete in the wet state, now also states that such cement and concrete shall be accompanied by a copy of the label elements under Article 17, and adds separate rules for substances or mixtures supplied at a filling station and pumped into vehicle receptacles or portable fuel receptacles, including provision of label elements at the pump and, for portable receptacles, a physical copy attached to the receptacle. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II)
 
 *before* (`02008R1272-20231201`)
 
@@ -2857,14 +2872,12 @@ Part 5 has been changed from a bare list heading naming only ready mixed cement 
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 15876 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 15487 characters omitted…]
 
 *after* (`02008R1272-20241210`)
 
@@ -2879,28 +2892,26 @@ Part 5 has been changed from a bare list heading naming only ready mixed cement 
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 19424 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 19035 characters omitted…]
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
-*within* `AN VI SCT 2`, `AN VI SCT 3` · *amended by* `32024R2865`
+*within* `AN VI SCT 2` · *amended by* `32024R2865`
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-Table entries: 0 added, 1 amended, 0 removed: Index No 649-207-00-3
+Table entries: none changed.
 
-Section 2 now adds a new dossier component requiring a scientific justification where a harmonised classification and labelling proposal is made for a group of substances, alongside the existing proposal and justification elements. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI)
+In Part 2, the proposal item now ends with a semicolon instead of a full stop, and the justification item's wording is adjusted to remove a comma after 'Part 1'. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI)
 
-The justification-for-other-effects paragraph in section 2 now lists additional excluded hazard categories, naming endocrine disruption for human health and the environment, persistent, bioaccumulative and toxic, very persistent and very bioaccumulative, persistent, mobile and toxic, and very persistent and very mobile, alongside the previously named carcinogenicity, mutagenicity, reprotoxicity and respiratory sensitisation. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI)
+A new intermediate heading and paragraph, 'Justification for the proposed grouping of substances for the purpose of harmonised classification and labelling', requiring a scientific justification when a proposal is made for a group of substances, has been inserted between the justification-for-classification paragraph and the justification-for-other-effects paragraph. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI)
 
-That paragraph also now refers to the Union level rather than Community level and cites the active-substance exclusion by reference to Regulation (EU) No 1107/2009 and Regulation (EU) No 528/2012 instead of Directive 91/414/EEC and Directive 98/8/EC, while section 3's Table 3 entries shown in both texts are truncated before any further differences can be identified. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI)
+The justification-for-other-effects paragraph now lists additional excluded effects (endocrine disruption for human health and the environment, PBT, vPvB, PMT and vPvM) alongside carcinogenicity, mutagenicity, reprotoxicity and respiratory sensitisation, refers to the Union level rather than the Community level, and cites Regulation (EU) No 1107/2009 and Regulation (EU) No 528/2012 in place of Directive 91/414/EEC and Directive 98/8/EC. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI)
 
 *before* (`02008R1272-20231201`)
 
@@ -2913,7 +2924,7 @@ That paragraph also now refers to the Union level rather than Community level an
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2035176 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1104862 characters omitted…]
 
 *after* (`02008R1272-20241210`)
 
@@ -2926,7 +2937,7 @@ That paragraph also now refers to the Union level rather than Community level an
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2035656 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1105344 characters omitted…]
 
 **MODIFIED · Annex VIII — HARMONISED INFORMATION RELATING TO EMERGENCY HEALTH RESPONSE AND PREVENTATIVE MEASURES** · applies from: unchanged
 
