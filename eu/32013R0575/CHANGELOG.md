@@ -9200,7 +9200,7 @@ Some wording was also altered, such as replacing the phrase 'without notice' wit
 
 - **Act** `eu:32013R0575` · **In force** 2024-07-09 · **Detected** 2026-08-13
 - **Touched** 74 provisions — 72 substantive · 2 date-only · 0 with no text · **16 disputed**
-- **Diff** 16 inserted · 56 modified · 0 deleted · 0 renumbered · 2 deferred · 673 unchanged
+- **Diff** 16 inserted · 56 modified · 0 deleted · 0 renumbered · 2 deferred · 656 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20240109` · `v2` = `02013R0575-20240709`
 
@@ -9210,11 +9210,11 @@ Some wording was also altered, such as replacing the phrase 'without notice' wit
 
 *within* `AR 4 PA 1 ALN 1 PO 18`, `AR 4 PA 1 ALN 1 PO 18 PTA (a)`, `AR 4 PA 1 ALN 1 PO 18 PTA (b)`, `AR 4 PA 1 ALN 1 PO 18 PTA (c)`, `AR 4 PA 5` · *dates* +2026-01-10 · *amended by* `32024R1623`
 
-The definition of "ancillary services undertaking" in point (18) is rewritten from a single descriptive sentence about owning or managing property, managing data-processing services, or a similar ancillary activity into a structured definition covering activities whether provided inside or outside the group, split into three lettered sub-points: a direct extension of banking, operational leasing or ownership/management of property or provision of data processing services or other activities ancillary to banking, and any other activity considered similar by EBA to the first two. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+The definition of 'ancillary services undertaking' in point (18) changed from a single-sentence description covering an undertaking whose principal activity consists of owning or managing property, managing data-processing services, or a similar ancillary activity, into a structured definition with three sub-points: a direct extension of banking, operational leasing or ownership/management of property or data processing services or other activities ancillary to banking, and any other activity considered similar by EBA to the first two. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
 
-The rest of the visible Article 4(1) definitions, including point (1) through the material subsidiary definition in point (135), remain textually identical between the two versions. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+The new version also adds wording specifying that the principal activity covered may be provided either to undertakings inside the group or to clients outside the group. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
 
-Both texts are cut off before the end of the article, so any differences in the remaining points of Article 4(1) or in Article 4(5) cannot be described from what is shown. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+The provided text is truncated before the remainder of Article 4(1)(1) and all of Article 4(5) can be compared, so no difference in those parts can be described beyond what is shown. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
 
 *before* (`02013R0575-20240109`)
 
@@ -9227,7 +9227,7 @@ Both texts are cut off before the end of the article, so any differences in the 
 > Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)., where one of the following applies, but the undertaking is not a commodity and emission allowance dealer, a collective investment undertaking or an insurance undertaking:
 > (i) the total value of the consolidated assets of the undertaking is equal to or exceeds EUR 30 billion;
 > (ii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in that group that individually have total assets of less than EUR 30 billion and that carry out any of the activities referred to in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU is equal to or exceeds EUR 30 billion; or
-> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46374 characters omitted…]
+> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 45901 characters omitted…]
 
 *after* (`02013R0575-20240709`)
 
@@ -9240,7 +9240,7 @@ Both texts are cut off before the end of the article, so any differences in the 
 > Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Directive 2002/92/EC and Directive 2011/61/EU (OJ L 173, 12.6.2014, p. 349)., where one of the following applies, but the undertaking is not a commodity and emission allowance dealer, a collective investment undertaking or an insurance undertaking:
 > (i) the total value of the consolidated assets of the undertaking is equal to or exceeds EUR 30 billion;
 > (ii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is part of a group in which the total value of the consolidated assets of all undertakings in that group that individually have total assets of less than EUR 30 billion and that carry out any of the activities referred to in points (3) and (6) of Section A of Annex I to Directive 2014/65/EU is equal to or exceeds EUR 30 billion; or
-> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46883 characters omitted…]
+> (iii) the total value of the assets of the undertaking is less than EUR 30 billion, and the undertaking is […truncated by emendrix: 46410 characters omitted…]
 
 **MODIFIED · Art. 5 — Definitions specific to capital requirements for credit risk** · applies from: unchanged
 
@@ -9447,39 +9447,26 @@ The earlier version of Article 94 contained no such paragraph 10 or any equivale
 
 *within* `AR 104 PA 9` · *dates* +2027-07-10 · *amended by* `32024R1623`
 
-A new paragraph 9 has been added requiring the EBA to develop draft regulatory technical standards further specifying the process institutions use to calculate and monitor net short credit or net short equity positions in the non-trading book referred to in paragraph 2, point (b). [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104)
+A new paragraph 9 has been added requiring EBA to develop draft regulatory technical standards specifying the process institutions use to calculate and monitor net short credit or net short equity positions in the non-trading book referred to in paragraph 2, point (b). [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104)
 
-This new paragraph also sets a submission deadline for those draft standards to the Commission and delegates power to the Commission to adopt them under Articles 10 to 14 of Regulation (EU) No 1093/2010, none of which appeared in the earlier version of Article 104. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104)
+The added text also states that EBA is to submit those draft standards to the Commission by 10 July 2027, and that the Commission is empowered to adopt them under Articles 10 to 14 of Regulation (EU) No 1093/2010. [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104)
 
-The added text states that EBA shall submit those draft regulatory technical standards to the Commission by 10 July 2027. [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104)
+Paragraph 1 remains unchanged between the two versions. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_104) [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_104)
 
 *before* (`02013R0575-20240109`)
 
 > Article 104
 > Inclusion in the trading book
 > 1. Institutions shall have in place clearly defined policies and procedures for determining which position to include in the trading book for the purposes of calculating their capital requirements, in accordance with the requirements set out in Article 102 and the definition of trading book in accordance with point (86) of Article 4(1), taking into account the institution's risk management capabilities and practices. The institution shall fully document its compliance with these policies and procedures and shall subject them to periodic internal audit.
-> 2. Institutions shall have in place clearly defined policies and procedures for the overall management of the trading book. These policies and procedures shall at least address:
-> (a) the activities the institution considers to be trading and as constituting part of the trading book for own funds requirement purposes;
-> (b) the extent to which a position can be marked-to-market daily by reference to an active, liquid two-way market;
-> (c) for positions that are marked-to-model, the extent to which the institution can:
-> (i) identify all material risks of the position;
-> (ii) hedge all material risks of the position with instruments for which an active, liquid two-way market exists;
-> (iii) derive reliable estimates for the key assumptions and parameters used in the model;
-> (d) the extent to which the institution can, and is required to, generate valuations for the position that can be validated exte […truncated by emendrix: 498 characters omitted…]
 
 *after* (`02013R0575-20240709`)
 
 > Article 104
 > Inclusion in the trading book
 > 1. Institutions shall have in place clearly defined policies and procedures for determining which position to include in the trading book for the purposes of calculating their capital requirements, in accordance with the requirements set out in Article 102 and the definition of trading book in accordance with point (86) of Article 4(1), taking into account the institution's risk management capabilities and practices. The institution shall fully document its compliance with these policies and procedures and shall subject them to periodic internal audit.
-> 2. Institutions shall have in place clearly defined policies and procedures for the overall management of the trading book. These policies and procedures shall at least address:
-> (a) the activities the institution considers to be trading and as constituting part of the trading book for own funds requirement purposes;
-> (b) the extent to which a position can be marked-to-market daily by reference to an active, liquid two-way market;
-> (c) for positions that are marked-to-model, the extent to which the institution can:
-> (i) identify all material risks of the position;
-> (ii) hedge all material risks of the position with instruments for which an active, liquid two-way market exists;
-> (iii) derive reliable estimates for the key assumptions and parameters used in the model;
-> (d) the extent to which the institution can, and is required to, generate valuations for the position that can be validated exte […truncated by emendrix: 1090 characters omitted…]
+> 9. EBA shall develop draft regulatory technical standards to further specify the process that institutions are to use to calculate and monitor net short credit or net short equity positions in the non-trading book referred to in the paragraph 2, point (b).
+> EBA shall submit those draft regulatory technical standards to the Commission by 10 July 2027.
+> Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.
 
 **MODIFIED · Art. 104a — Reclassification of a position** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -9668,13 +9655,13 @@ The paragraph also states that these guidelines are to take into account the spe
 
 **MODIFIED · Art. 127 — Exposures in default** · applies from: unchanged
 
-*within* `AR 127 PA 1 ALN 2`, `AR 127 PA 2 ALN 1`, `AR 127 PA 3 ALN 1` · *amended by* `32024R1623`
+*within* `AR 127 PA 1 ALN 2`, `AR 127 PA 2 ALN 1`, `AR 127 PA 3 ALN 1`, `AR 127 PA 4` · *amended by* `32024R1623`
 
-Paragraph 1 now adds a new subparagraph specifying that, when calculating the specific credit risk adjustments for an exposure purchased while already in default, institutions must include any positive difference between the amount owed by the obligor and the sum of the additional own funds reduction that would arise from a full write-off plus any existing own funds reductions on that exposure. [Art. 127, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_127)
+Paragraph 1 now adds a rule for exposures purchased while already in default, requiring institutions to include in the specific credit risk adjustment calculation any positive difference between the amount owed by the obligor and the sum of the additional own funds reduction that would apply if the exposure were fully written off plus any already existing own funds reductions on that exposure. [Art. 127, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_127)
 
-Paragraph 2 changes its wording from referring to the secured part of the "past due item" to the secured part of a "defaulted exposure," while still pointing to Chapter 4 for eligibility of collateral and guarantees. [Art. 127, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_127) [Art. 127, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_127)
+Paragraph 2 changes its wording from referring to "the past due item" and collateral and guarantees being "those eligible" for credit risk mitigation to referring to "a defaulted exposure" and collateral and guarantees being "eligible" for credit risk mitigation, under Chapter 4 in both versions. [Art. 127, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_127) [Art. 127, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_127)
 
-Paragraph 3 changes its scope from exposures fully and completely secured by mortgages on residential property under Article 125 to non-IPRE exposures secured by residential property or commercial immovable property under Articles 125 and 126 respectively. [Art. 127, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_127) [Art. 127, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_127)
+Former paragraphs 3 and 4, which separately set a 100% risk weight for exposures fully and completely secured by mortgages on residential property and on commercial immovable property, have been merged into a single paragraph 3 covering non-IPRE exposures secured by residential property or commercial immovable property under Articles 125 and 126 respectively, and the former paragraph 4 text no longer appears. [Art. 127, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_127) [Art. 127, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_127)
 
 *before* (`02013R0575-20240109`)
 
@@ -9696,7 +9683,7 @@ Paragraph 3 changes its scope from exposures fully and completely secured by mor
 > (b) 100 %, where the sum of the specific credit risk adjustments and of the amounts deducted in accordance with point (m) Article 36(1) is no less than 20 % of the unsecured part of the exposure value if those specific credit risk adjustments and deductions were not applied.
 > For the purpose of calculating the specific credit risk adjustments referred to in the first subparagraph for an exposure that is purchased when already in default, institutions shall include in the calculation any positive difference between the amount owed by the obligor on that exposure and the sum of the additional own funds reduction if that exposure were fully written off and any already existing own funds reductions related to that exposure.
 > 2. For the purpose of determining the secured part of a defaulted exposure, collateral and guarantees shall be eligible for credit risk mitigation purposes in accordance with Chapter 4.
-> 3. The exposure valu […truncated by emendrix: 580 characters omitted…]
+> 3. The exposure valu […truncated by emendrix: 291 characters omitted…]
 
 **MODIFIED · Art. 135 — Use of credit assessments by ECAIs** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -11142,7 +11129,7 @@ Paragraph 2 previously set out three separate factors f of 1, 0.7 and 0.4 applic
 
 *within* `AR 493 PA 3 ALN 1 PTA (a)` · *amended by* `32024R1623`
 
-The reference in point (a) of paragraph 3 was changed from covered bonds falling within Article 129(1), (3) and (6) to covered bonds as referred to in Article 129, removing the specific sub-paragraph citations. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_493)
+The description of covered bonds eligible for the exemption in point (a) was changed from a reference to covered bonds falling within Article 129(1), (3) and (6) to a reference to covered bonds as referred to in Article 129. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_493)
 
 *before* (`02013R0575-20240109`)
 
@@ -11150,9 +11137,9 @@ The reference in point (a) of paragraph 3 was changed from covered bonds falling
 > Transitional provisions for large exposures
 > 1. Until 26 June 2021, the provisions on large exposures as laid down in Articles 387 to 403 of this Regulation shall not apply to investment firms, the main business of which consists exclusively of the provision of investment services or activities in relation to the financial instruments set out in points (5), (6), (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU and to which Directive 2004/39/EC of the European Parliament and of the Council
 > Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments amending Council Directives 85/611/EEC and 93/6/EEC and Directive 2000/12/EC of the European Parliament and of the Council and repealing Council Directive 93/22/EEC (OJ L 145, 30.4.2004, p. 1). did not apply on 31 December 2006.
-> 2. By 31 December 2015, the Commission shall, on the basis of public consultations and in the light of discussions with the competent authorities, report to the European Parliament and the Council on:
-> (a) an appropriate regime for the prudential supervision of investment firms whose main business consists exclusively of the provision of investment services or activities in relation to the commodity derivatives or derivatives contracts set out in points 5, 6, 7, 9 and 10 of Section C of Annex I to Directive 2004/39/EC;
-> (b) the desirability of amending Directive 2004/39/EC to create a further category of investment fi […truncated by emendrix: 7135 characters omitted…]
+> 3. By way of derogation from Article 400(2) and (3), Member States may, for a transitional period until the entry into force of any legal act following the review in accordance with Article 507, but not after 31 December 2028, fully or partially exempt the following exposures from the application of Article 395(1):
+> (a) covered bonds falling within Article 129(1), (3) and (6);
+> (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those region […truncated by emendrix: 6169 characters omitted…]
 
 *after* (`02013R0575-20240709`)
 
@@ -11160,9 +11147,9 @@ The reference in point (a) of paragraph 3 was changed from covered bonds falling
 > Transitional provisions for large exposures
 > 1. Until 26 June 2021, the provisions on large exposures as laid down in Articles 387 to 403 of this Regulation shall not apply to investment firms, the main business of which consists exclusively of the provision of investment services or activities in relation to the financial instruments set out in points (5), (6), (7), (9), (10) and (11) of Section C of Annex I to Directive 2014/65/EU and to which Directive 2004/39/EC of the European Parliament and of the Council
 > Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments amending Council Directives 85/611/EEC and 93/6/EEC and Directive 2000/12/EC of the European Parliament and of the Council and repealing Council Directive 93/22/EEC (OJ L 145, 30.4.2004, p. 1). did not apply on 31 December 2006.
-> 2. By 31 December 2015, the Commission shall, on the basis of public consultations and in the light of discussions with the competent authorities, report to the European Parliament and the Council on:
-> (a) an appropriate regime for the prudential supervision of investment firms whose main business consists exclusively of the provision of investment services or activities in relation to the commodity derivatives or derivatives contracts set out in points 5, 6, 7, 9 and 10 of Section C of Annex I to Directive 2004/39/EC;
-> (b) the desirability of amending Directive 2004/39/EC to create a further category of investment fi […truncated by emendrix: 7122 characters omitted…]
+> 3. By way of derogation from Article 400(2) and (3), Member States may, for a transitional period until the entry into force of any legal act following the review in accordance with Article 507, but not after 31 December 2028, fully or partially exempt the following exposures from the application of Article 395(1):
+> (a) covered bonds as referred to in Article 129;
+> (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those regional government […truncated by emendrix: 6156 characters omitted…]
 
 **INSERTED · Art. 495b — Transitional arrangements for specialised lending exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
 
