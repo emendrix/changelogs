@@ -187,13 +187,13 @@ A new paragraph 2a has been inserted between paragraphs 2 and 3, stating that wh
 
 **MODIFIED · Annex V — ASSESSMENT AND VERIFICATION OF CONSTANCY OF PERFORMANCE** · applies from: unchanged
 
-*within* `AN V SCT 1`, `AN V SCT 1 PTA (a)`, `AN V SCT 1 PTA (b)`, `AN V SCT 1 SCT 1.6`, `AN V SCT 2 PO 3`, `AN V SCT 2 PO 4`, `AN V SCT 3 PO 6` · *amended by* `32024R2769`
+*within* `AN V SCT 1`, `AN V SCT 1 PTA (a)`, `AN V SCT 1 PTA (b)`, `AN V SCT 1 SCT 1.6`, `AN V SCT 2 PO 3`, `AN V SCT 2 PO 4`, `AN V SCT 3 PO 5`, `AN V SCT 3 PO 6` · *amended by* `32024R2769`
 
-The later text adds a new System 1.4a, System 3+, describing tasks the manufacturer must carry out based on data collection, assumptions and modelling, together with a set of validation tasks assigned to a notified assessment validation body. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20241117#anx_V)
+A new System 3+ (point 1.4a) is added, describing manufacturer tasks of assessing performance through data collection, input values, assumptions and modelling plus factory production control, together with a notified assessment validation body's tasks of validating those inputs, the manufacturer's assessment, the process used, software usage, and conducting an initial inspection of the manufacturing plant for company-specific data. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20241117#anx_V)
 
-Section 1.6 is updated to include System 3+ among the systems where notified bodies and manufacturers treat a European Technical Assessment as the performance assessment, adding a corresponding reference to point 1.4a.(a)(i) in the list of tasks not undertaken. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20241117#anx_V)
+Section 1.6 now also references System 3+ and adds point 1.4a.(a)(i) to the list of tasks that notified bodies and manufacturers need not undertake when a European Technical Assessment has been issued, whereas the earlier text only referred to Systems 1+, 1 and 3. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20210716#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20241117#anx_V)
 
-Section 2 adds a fourth category, the assessment validation body, defined as a body notified under Chapter VII to validate the assessment of construction product performance, and section 3 adds a sixth listed characteristic, environmental sustainability, neither of which appear in the earlier text. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20241117#anx_V) [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20210716#anx_V)
+Section 2 gains a new point (4) defining an assessment validation body, and section 3's list of essential characteristics gains a sixth item, environmental sustainability, which was not present before. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20210716#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0305-20241117#anx_V)
 
 *before* (`02011R0305-20210716`)
 
@@ -233,7 +233,7 @@ Section 2 adds a fourth category, the assessment validation body, defined as a b
 > 1.2. System 1
 > (a) The manufacturer shall carry out:
 > (i) factory production control;
-> (ii) further testing of samples taken at th […truncated by emendrix: 4877 characters omitted…]
+> (ii) further testing of samples taken at th […truncated by emendrix: 4876 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02011R0305-20241117 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02011R0305-20210716 -->

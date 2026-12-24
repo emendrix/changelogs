@@ -71,10 +71,10 @@
       "in_force": [
         "2024-11-17"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.3",
       "path": "eu/32011R0305/changes/02011R0305-20241117.json",
-      "sha256": "d17ea2245a42d4d0b702bf883709bb3713209ecb63e3cc933b27cd2abfe9918d",
+      "sha256": "ae8c072018fbf18bf42281042fb2903d1bf63dce2167d88f5e8e0f1bd43fa241",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -93,9 +93,13 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         }
       ],
-      "evidence": false,
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": []
     },
@@ -235,6 +239,7 @@
           "AN V SCT 1 SCT 1.6",
           "AN V SCT 2 PO 3",
           "AN V SCT 2 PO 4",
+          "AN V SCT 3 PO 5",
           "AN V SCT 3 PO 6"
         ],
         "occurrence": 1
