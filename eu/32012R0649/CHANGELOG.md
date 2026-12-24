@@ -601,15 +601,17 @@ Several existing entries in Part 2, such as those on cosmetic soaps, metallic me
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — LIST OF CHEMICALS** · applies from: unchanged
 
 *within* `AN I` · *amended by* `32020R1068`
 
 Table entries: 37 added, 0 amended, 0 removed: "Chlorothalonil", "Chlorpropham", "Clothianidin", "Desmedipham", "Dimethoate", "Diquat, including", "Ethoprophos", "Fenamidone", "Flurtamone", "Glufosinate, including glufosinate-ammonium" and 27 more
 
-The AFTER text adds numerous new chemical entries across Parts 1, 2 and 3 that were not present in the BEFORE text, including substances such as Chlorothalonil, Chlorpropham, Clothianidin, Desmedipham, Dimethoate, Diquat, Ethoprophos, Fenamidone, Flurtamone, Glufosinate, Imidacloprid, Oxasulfuron, Phorate, Propiconazole, Propineb, Pymetrozine, Quinoxyfen, Thiamethoxam and Thiram, along with their CAS numbers, codes, categories and use limitations. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20190501#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I)
+Part 1 of the list of chemicals subject to export notification now includes additional substance entries such as Chlorothalonil, Chlorpropham, Clothianidin, Desmedipham, Dimethoate, Diquat, Ethoprophos, Fenamidone, Flurtamone, Glufosinate, Imidacloprid, Oxasulfuron, Phorate, Propiconazole, Propineb, Pymetrozine, Quinoxyfen, Thiamethoxam and Thiram, each with its CAS, Einecs and CN code data and use-limitation codes. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I)
 
-Part 3 in the AFTER text also gains a new entry for Hexabromocyclododecane with its associated CAS numbers and HS code, listed as an industrial category chemical, which does not appear in the BEFORE text. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I)
+Part 2, the list of chemicals qualifying for PIC notification, correspondingly gains new entries for the same substances (Chlorothalonil, Chlorpropham, Clothianidin, Desmedipham, Dimethoate, Diquat, Ethoprophos, Fenamidone, Flurtamone, Glufosinate, Oxasulfuron, Propineb, Pymetrozine, Quinoxyfen, Thiamethoxam and Thiram) with their CAS numbers, codes and category/use-limitation markings. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I)
+
+Part 3, the list of chemicals subject to the PIC procedure, now additionally lists Hexabromocyclododecane and Phorate with their CAS numbers, HS codes and category, entries that were not present before. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20190501#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20200901#anx_I)
 
 *before* (`02012R0649-20190501`)
 
@@ -624,8 +626,7 @@ Part 3 in the AFTER text also gains a new entry for Hexabromocyclododecane with 
 > Sub-category: p(1) — pesticide in the group of plant protection products, p(2) — other pesticide including biocides. i(1) — industrial chemical for professional use and i(2) — industrial chemical for public use.
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
-> This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 28990 characters omitted…]
+> Except motor fuels subject to Directive 98/70/EC of the European Parliament and of the Council of 13 October 1998 relating to the quality of petrol and diesel fuels […truncated by emendrix: 27844 characters omitted…]
 
 *after* (`02012R0649-20200901`)
 
@@ -640,10 +641,9 @@ Part 3 in the AFTER text also gains a new entry for Hexabromocyclododecane with 
 > Sub-category: p(1) — pesticide in the group of plant protection products, p(2) — other pesticide including biocides. i(1) — industrial chemical for professional use and i(2) — industrial chemical for public use.
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
-> This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 31009 characters omitted…]
+> Except motor fuels subject to Directive 98/70/EC of the European Parliament and of the Council of 13 October 1998 relating to the quality of petrol and diesel fuels […truncated by emendrix: 29863 characters omitted…]
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unchanged
+**MODIFIED · Annex V — Chemicals and articles subject to export ban** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32020R1068`
 
