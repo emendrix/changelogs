@@ -430,7 +430,7 @@ The text also removes the earlier paragraphs 7 and 8, which had set out a Commis
 ### `02013R0575-20240709` → `02013R0575-20250101`
 
 - **Act** `eu:32013R0575` · **In force** 2024-12-24, 2025-01-01 · **Detected** 2026-08-13
-- **Touched** 303 provisions — 301 substantive · 0 date-only · 2 with no text · **50 disputed**
+- **Touched** 303 provisions — 301 substantive · 0 date-only · 2 with no text · **28 disputed**
 - **Diff** 44 inserted · 230 modified · 29 deleted · 0 renumbered · 0 deferred · 473 unchanged
 - **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20240709` · `v2` = `02013R0575-20250101`
@@ -3208,7 +3208,7 @@ Paragraph 4 no longer sets flat minimum exposure-weighted average LGD percentage
 
 **DELETED · Art. 165 — Equity exposures subject to the PD/LGD method** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 165, which set out how PDs are determined for equity exposures under the PD/LGD method, including the minimum PD floors, the LGD values for private equity exposures, and the five-year maturity assumption, no longer appears in the later version of the text. [Art. 165, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_165)
 
@@ -3711,7 +3711,7 @@ A new paragraph 1a introduces a choice between the PD/LGD modelling adjustment a
 
 **DELETED · Art. 186 — Own funds requirement and risk quantification** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 186, which set out standards for calculating own funds requirements and quantifying risk for equity exposures, including rules on loss estimation, model coverage of market and specific risk, mapping of positions to risk factors, and stress testing, has been removed and no longer appears in the text. [Art. 186, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_186)
 
@@ -3724,7 +3724,7 @@ Article 186, which set out standards for calculating own funds requirements and 
 
 **DELETED · Art. 187 — Risk management process and controls** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 187, which set out required policies, procedures and controls for the risk management process around internal models used for own funds requirement purposes, including integration into management systems, periodic independent review, investment limit monitoring, functional independence of units, and staffing qualifications, no longer appears in the later version of the text. [Art. 187, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_187)
 
@@ -3738,7 +3738,7 @@ Article 187, which set out required policies, procedures and controls for the ri
 
 **DELETED · Art. 188 — Validation and documentation** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 188, which set out requirements for institutions to validate and document the accuracy, consistency and performance of their internal equity models and modelling processes, no longer appears in the later version of the text. [Art. 188, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_188)
 
@@ -4906,7 +4906,7 @@ This is a newly inserted provision setting out how institutions calculate risk-w
 
 **DELETED · Art. 240 — First-to-default credit derivatives** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 240, which set out rules for first-to-default credit derivatives, including how an institution could amend the calculation of risk-weighted exposure amounts and expected loss amounts for a basket of exposures under a first-default credit protection contract, no longer appears in the text. [Art. 240, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_240)
 
@@ -4921,7 +4921,7 @@ Article 240, which set out rules for first-to-default credit derivatives, includ
 
 **DELETED · Art. 241 — Nth-to-default credit derivatives** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 241, which set out rules for recognising credit protection on nth-to-default credit derivatives for the purpose of calculating risk-weighted exposure amounts and expected loss amounts, no longer appears in the text. [Art. 241, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_241)
 
@@ -7239,7 +7239,7 @@ The closing sentence no longer requires institutions to provide evidence of thei
 
 **DELETED · Art. 362 — Specific and general risks** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 The provision defining the specific and general risk components for position risk on a traded debt instrument, equity instrument, or related derivative has been removed and no longer appears in the text. [Art. 362, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_362)
 
@@ -7251,7 +7251,7 @@ The provision defining the specific and general risk components for position ris
 
 **DELETED · Art. 363 — Permission to use internal models** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 The provision setting out the process for competent authorities to grant institutions permission to use internal models for calculating own funds requirements across risk categories such as equity, debt, foreign-exchange and commodities risk, along with the related rules on material changes, extensions and the EBA regulatory technical standards mandate, no longer appears in the text. [Art. 363, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_363)
 
@@ -7271,7 +7271,7 @@ The provision setting out the process for competent authorities to grant institu
 
 **DELETED · Art. 364 — Own funds requirements when using internal models** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 364, which set out the own funds requirements institutions had to fulfil when using an internal model, including the value-at-risk and stressed value-at-risk based formula, the additional requirement for specific risk of debt instruments, and the correlation trading portfolio calculation option, no longer appears in the later version of the text. [Art. 364, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_364)
 
@@ -7291,7 +7291,7 @@ Article 364, which set out the own funds requirements institutions had to fulfil
 
 **DELETED · Art. 365 — VaR and stressed VaR Calculation** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 365, which set out the daily value-at-risk calculation requirements including the confidence interval, holding period, observation period and data update frequency, along with the weekly stressed value-at-risk calculation requirement, no longer appears in the text. [Art. 365, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_365)
 
@@ -7310,7 +7310,7 @@ Article 365, which set out the daily value-at-risk calculation requirements incl
 
 **DELETED · Art. 366 — Regulatory back testing and multiplication factors** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 366, which set out rules on regulatory back testing and multiplication factors including the formula for scaling value-at-risk results, the addend table tied to the number of overshootings, the method for counting overshootings, and the notification duty to competent authorities, no longer appears in the text. [Art. 366, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_366)
 
@@ -7335,7 +7335,7 @@ Article 366, which set out rules on regulatory back testing and multiplication f
 
 **DELETED · Art. 367 — Requirements on risk measurement** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 367, which set out requirements for internal models used to calculate capital requirements for position risk, foreign exchange risk, commodities risk and correlation trading, including rules on risk factors, yield curve modelling, and treatment of correlations, no longer appears in the later version of the text. [Art. 367, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_367)
 
@@ -7351,7 +7351,7 @@ Article 367, which set out requirements for internal models used to calculate ca
 
 **DELETED · Art. 368 — Qualitative requirements** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 368, which set out qualitative requirements for internal models used for position risk, foreign exchange risk and commodities risk, including the risk-control unit, management involvement, staffing, stress testing and internal review requirements, is no longer present in the later version of the text. [Art. 368, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_368)
 
@@ -7366,7 +7366,7 @@ Article 368, which set out qualitative requirements for internal models used for
 
 **DELETED · Art. 369 — Internal Validation** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 369, which set out requirements for internal validation of internal models including independent review, periodic re-validation, and specific validation tests such as back-testing and the use of hypothetical portfolios, no longer appears in the later version of the text. [Art. 369, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_369)
 
@@ -7381,7 +7381,7 @@ Article 369, which set out requirements for internal validation of internal mode
 
 **DELETED · Art. 370 — Requirements for modelling specific risk** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 370, which set out additional requirements for internal models used to calculate own funds requirements for specific risk and for correlation trading, no longer appears in the text. [Art. 370, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_370)
 
@@ -7401,7 +7401,7 @@ The provisions listing those requirements, including the criteria on explaining 
 
 **DELETED · Art. 371 — Exclusions from specific risk models** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 371, which allowed an institution to exclude certain positions from the specific risk own funds requirement calculated using an internal model, and which allowed an institution to choose not to capture default and migration risks for traded debt instruments where those risks were captured under the Section 4 requirements, no longer appears in the text. [Art. 371, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_371)
 
@@ -7414,7 +7414,7 @@ Article 371, which allowed an institution to exclude certain positions from the 
 
 **DELETED · Art. 372 — Requirement to have an internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 372, which required institutions using an internal model for specific risk of traded debt instruments to also maintain an internal incremental default and migration risk (IRC) model meeting specified standards, has been removed entirely and no longer appears in the text. [Art. 372, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_372)
 
@@ -7431,7 +7431,7 @@ Article 372, which required institutions using an internal model for specific ri
 
 **DELETED · Art. 373 — Scope of the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 The provision that previously defined the scope of the internal IRC model, including which positions it covered and the option to include listed equity positions with competent authority permission, has been removed entirely. [Art. 373, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_373)
 
@@ -7444,7 +7444,7 @@ The provision that previously defined the scope of the internal IRC model, inclu
 
 **DELETED · Art. 374 — Parameters of the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 374, which set out the parameters institutions were to use for the internal IRC model, including the confidence interval and time horizon for loss measurement, correlation and concentration assumptions, the constant level of risk assumption, and the rules for determining liquidity horizons, no longer appears in the text. [Art. 374, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_374)
 
@@ -7460,7 +7460,7 @@ Article 374, which set out the parameters institutions were to use for the inter
 
 **DELETED · Art. 375 — Recognition of hedges in the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 375, which set out rules on recognising hedges within an institution's internal IRC model, including netting of offsetting positions and conditions for crediting dynamic hedging rebalancing, no longer appears in the later version of the text. [Art. 375, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_375)
 
@@ -7476,7 +7476,7 @@ Article 375, which set out rules on recognising hedges within an institution's i
 
 **DELETED · Art. 376 — Particular requirements for the internal IRC model** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 The article setting out particular requirements for the internal IRC model, including provisions on nonlinear risk capture, data quality, independent validation, consistency with risk management methodologies, documentation, and conservative treatment of illiquid positions, no longer appears in the text. [Art. 376, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_376)
 
@@ -7494,7 +7494,7 @@ The article setting out particular requirements for the internal IRC model, incl
 
 **DELETED · Art. 377 — Requirements for an internal model for correlation trading** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32024R1623`
 
 Article 377, which set out the requirements an institution had to meet to use an internal model for the own funds requirement on a correlation trading portfolio, including the specific risks the model had to capture, the stress testing obligations, and the data and conservatism standards, no longer appears in the text. [Art. 377, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_377)
 
@@ -7533,7 +7533,7 @@ The provision retains its original definition of credit valuation adjustment and
 
 **MODIFIED · Art. 382 — Scope** · applies from: unchanged
 
-*within* `AR 382 PA 2 ALN 1`, `AR 382 PA 4 ALN 1 PTA (aa)`, `AR 382 PA 4 ALN 1 PTA (b)`, `AR 382 PA 4a`, `AR 382 PA 4b`, `AR 382 PA 4c` · *amended by* `32024R1623`, `32024R2987`
+*within* `AR 382 PA 2 ALN 1`, `AR 382 PA 4 ALN 1 PTA (aa)`, `AR 382 PA 4 ALN 1 PTA (b)`, `AR 382 PA 4a`, `AR 382 PA 4b`, `AR 382 PA 4c` · *amended by* `32024R2987`, `32024R1623`
 
 Paragraph 2 now specifies that the securities financing transactions to be included are those fair-valued under the institution's applicable accounting framework, replacing the earlier wording that referred to a competent authority determination of materiality without that accounting qualifier. [Art. 382, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_382) [Art. 382, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_382)
 
