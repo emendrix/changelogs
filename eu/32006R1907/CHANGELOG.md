@@ -2214,7 +2214,7 @@ Table entries: 18 added, 1 amended, 0 removed: Index No 014-046-00-4, Index No 6
 
 - **Act** `eu:32006R1907` · **In force** 2017-12-01 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20171010` · `v2` = `02006R1907-20180131`
 
