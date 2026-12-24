@@ -2294,7 +2294,7 @@ A new paragraph 7 is added empowering the Commission to adopt a delegated act by
 ### `32016R1011` → `02016R1011-20191210`
 
 - **Act** `eu:32016R1011` · **In force** 2019-12-10 · **Detected** 2026-08-13
-- **Touched** 14 provisions — 14 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 14 provisions — 14 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 5 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 52 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32016R1011` · `v2` = `02016R1011-20191210`
@@ -2386,8 +2386,6 @@ Paragraphs 1(a) through (c), paragraph 2, and paragraphs 3 and 4 remain otherwis
 
 *amended by* `32019R2089`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 A new Article 19a is added establishing requirements for EU Climate Transition Benchmarks and EU Paris-aligned Benchmarks, applying the standards set out in Annex III on top of the existing Titles II, III and IV requirements. [Art. 19a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20191210#art_19a)
 
 It also empowers the Commission to adopt delegated acts specifying minimum standards covering underlying asset selection and exclusion criteria, weighting methodology, and the decarbonisation trajectory for EU Climate Transition Benchmarks, and states that administrators providing these benchmarks are to comply with the Regulation by 30 April 2020. [Art. 19a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20191210#art_19a)
@@ -2407,8 +2405,6 @@ It also empowers the Commission to adopt delegated acts specifying minimum stand
 
 *amended by* `32019R2089`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
-
 Article 19b is a new provision setting out requirements for EU Climate Transition Benchmarks, directing administrators to select, weight, or exclude underlying assets from companies following a decarbonisation trajectory by 31 December 2022, subject to disclosure of measurable carbon emission reduction targets, disaggregated emission reductions at subsidiary level, annual progress reporting, and a condition that related activities do not significantly harm other ESG objectives. [Art. 19b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20191210#art_19b)
 
 *after* (`02016R1011-20191210`)
@@ -2424,8 +2420,6 @@ Article 19b is a new provision setting out requirements for EU Climate Transitio
 **INSERTED · Art. 19c — Exclusions for EU Paris-aligned Benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2089`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 19c is added, giving the Commission power to adopt a delegated act supplementing the Regulation by identifying sectors to be excluded from EU Paris-aligned Benchmarks because they lack measurable carbon emission reduction targets aligned with the Paris Agreement's objectives, with that act to be adopted and updated periodically. [Art. 19c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20191210#art_19c)
 
@@ -2443,8 +2437,6 @@ It also states that the Commission is to take into account the work of the TEG w
 **INSERTED · Art. 19d — Endeavour to provide EU Climate Transition Benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2089`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 19d has been added, setting out that administrators located in the Union which provide significant benchmarks determined on the basis of the value of one or more underlying assets or prices shall endeavour to provide one or more EU Climate Transition Benchmarks by 1 January 2022. [Art. 19d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20191210#art_19d)
 
