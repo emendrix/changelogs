@@ -320,21 +320,26 @@
       "in_force": [
         "2019-01-01"
       ],
-      "updated_on": "2026-08-13",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32012R0978/changes/02012R0978-20190101.json",
-      "sha256": "9c4bfeb3b4bce6c566d2258f97cd745e0f975c863e86414be2a8d969fbf0863c",
+      "sha256": "a0c9ef54cf56eb6c1aef63db3134e6179c00cc00e1aeab4cb4e35a8cb5890c47",
       "diff_only": false,
       "counts": {
         "touched": 3,
-        "substantive": 3,
+        "substantive": 0,
         "date_only": 0,
-        "textless": 0,
+        "textless": 3,
         "disputed": 3,
         "quoted": 0,
         "unexplained": 3
       },
-      "repairs": [],
+      "repairs": [
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
+        }
+      ],
       "evidence": false,
       "metadata_only_units": [
         "AN II",
@@ -829,7 +834,7 @@
         "dates_added": [],
         "dates_removed": [],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "nothing_to_explain",
         "amending_acts": [
           "32018R0148"
         ],
@@ -1025,7 +1030,7 @@
         "dates_added": [],
         "dates_removed": [],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "nothing_to_explain",
         "amending_acts": [
           "32018R0148"
         ],
@@ -1510,7 +1515,7 @@
         "dates_added": [],
         "dates_removed": [],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "nothing_to_explain",
         "amending_acts": [
           "32020R0129"
         ],
