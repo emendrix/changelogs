@@ -595,11 +595,11 @@ Entry 25 (Triclosan) was restructured from separate (a) and (b) product categori
 
 Table entries: 5 added, 0 amended, 0 removed: Reference number 1725, Reference number 1726, Reference number 1727, Reference number 1728, Reference number 1729
 
-The AFTER text adds a new transitional sentence stating that from 1 February 2025 cosmetic products containing that substance shall not be placed on the Union market, and from 1 November 2025 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II)
+A new transitional sentence has been added to the introductory notes of Annex II stating that from 1 February 2025 cosmetic products containing that substance shall not be placed on the Union market, and from 1 November 2025 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II)
 
-This sentence does not appear in the BEFORE text, which ends its sequence of transitional statements with the 3 June 2022 date. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_II)
+This sentence does not appear in the earlier version of Annex II's introductory notes. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_II)
 
-The text shown is truncated before the end of the substance list in both versions, so any further differences beyond the visible portion cannot be described. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II)
+The remainder of the annex, including the numbered list of substances shown, is unchanged between the two texts as far as can be seen, and the text provided is truncated before the full extent of the list can be compared. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II)
 
 *before* (`02009R1223-20231201`)
 
@@ -615,7 +615,7 @@ The text shown is truncated before the end of the substance list in both version
 > From 1 May 2019 cosmetic products containing that substance shall not be placed on the Union market. From 1 August 2019 cosmetic products containing that substance shall not be made available on the Union market.
 > From 22 November 2019 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be placed on the Union market. From 22 February 2020 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be made available on the Union market.
 > From 3 September 2021 hair and eyelash dye products containing those substances shall not be placed on the Union market.
-> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 172516 characters omitted…]
+> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 172185 characters omitted…]
 
 *after* (`02009R1223-20240404`)
 
@@ -631,7 +631,7 @@ The text shown is truncated before the end of the substance list in both version
 > From 1 May 2019 cosmetic products containing that substance shall not be placed on the Union market. From 1 August 2019 cosmetic products containing that substance shall not be made available on the Union market.
 > From 22 November 2019 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be placed on the Union market. From 22 February 2020 hair dye products, including eyebrow dye products, and eyelash dye products containing those substances shall not be made available on the Union market.
 > From 3 September 2021 hair and eyelash dye products containing those substances shall not be placed on the Union market.
-> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 173375 characters omitted…]
+> From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market. […truncated by emendrix: 173044 characters omitted…]
 
 **MODIFIED · Annex III — LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -639,20 +639,17 @@ The text shown is truncated before the end of the substance list in both version
 
 Table entries: 1 added, 0 amended, 0 removed: Reference number 372
 
-The AFTER text adds a new footnote sentence stating that from 1 February 2025 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market, and that from 1 November 2025 such products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_III)
+A new footnote has been added to the list of explanatory notes stating that, from 1 February 2025, cosmetic products containing a certain substance and not complying with the restrictions shall not be placed on the Union market, and that from 1 November 2025 such products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_III)
 
-This footnote does not appear in the BEFORE text among the list of explanatory notes preceding the substance table. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_III)
+This footnote does not appear in the earlier version of Annex III among its introductory notes. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_III)
 
-Both versions were shown truncated, so any further differences in the substance table itself beyond the point of the cut cannot be described here. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_III)
+The remainder of the visible text, including the table entries shown, is unchanged between the two versions, and the comparison was cut off before the end of the annex, so further differences beyond this point cannot be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_III)
 
 *before* (`02009R1223-20231201`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -662,17 +659,16 @@ Both versions were shown truncated, so any further differences in the substance 
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 191801 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 186939 characters omitted…]
 
 *after* (`02009R1223-20240404`)
 
 > ANNEX III
 > LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN
 > These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.
-> For use as a preservative, see Annex V, No. 5.
-> Only if the concentration exceeds 0,05 %.
-> These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 2.
 > The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
 > The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
 > For use as a preservative, see Annex V, No. 34.
@@ -682,8 +678,10 @@ Both versions were shown truncated, so any further differences in the substance 
 > Solely for products which might be used for children under 3 years of age.
 > For use as a preservative, see Annex V, No 9.
 > For use as a preservative, see AnnexV, No 23.
-> For use as a preservative, see Annex V, No 8.
-> Directive 2005/36/EC of the European Parliament and of the Coun […truncated by emendrix: 192582 characters omitted…]
+> Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22).
+> This limit applies to the substance and not to the finished cosmetic product.
+> The sum of those substances used in combination should not exceed the limits given as Maximum concentration in ready for use preparation.
+> The free base and salts of this hair colouring ingre […truncated by emendrix: 187720 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20240404 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20231201 -->
