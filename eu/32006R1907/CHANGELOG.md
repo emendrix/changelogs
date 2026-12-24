@@ -3525,7 +3525,7 @@ Table entries: 3 added, 1 amended, 0 removed: Index No 015-200-00-3, Index No 01
 
 - **Act** `eu:32006R1907` · **In force** 2014-04-01 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20130701` · `v2` = `02006R1907-20140410`
 
@@ -3537,11 +3537,11 @@ Table entries: 3 added, 1 amended, 0 removed: Index No 015-200-00-3, Index No 01
 
 Table entries: 0 added, 1 amended, 0 removed: Entry 18a
 
-Entry 18a on mercury gains new paragraphs 5 through 8, adding a placing-on-market prohibition after 10 April 2014 for a list of mercury-containing measuring devices intended for industrial and professional use, including barometers, hygrometers, manometers, sphygmomanometers, plethysmograph strain gauges, tensiometers and thermometers, and extending the same prohibition to such devices sold empty but meant to be filled with mercury. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20140410#anx_XVII)
+Entry 18a on mercury-containing measuring devices gains new paragraphs 5 through 8, replacing the earlier text that ended at paragraph 3 (referencing a since-removed paragraph 4) with a listed set of industrial and professional measuring devices, such as barometers, hygrometers, manometers, sphygmomanometers, strain gauges, tensiometers and thermometers, that are stated to no longer be placed on the market after 10 April 2014. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130701#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20140410#anx_XVII)
 
-The new text also adds exceptions to that prohibition for certain ongoing epidemiological studies, reference standard use in clinical validation of mercury-free sphygmomanometers, thermometers used for standardised testing until 10 October 2017, and mercury triple point calibration cells, plus a further ban after 10 April 2014 on mercury pycnometers and mercury softening-point metering devices for professional and industrial use, itself subject to exemptions for devices over 50 years old or displayed for cultural and historical purposes. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20140410#anx_XVII)
+The new text also adds exceptions to that restriction for certain sphygmomanometers used in ongoing epidemiological studies or as reference standards, for thermometers used in standard-mandated tests until 10 October 2017, for mercury triple point calibration cells, and for devices over 50 years old or displayed for cultural and historical purposes. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20140410#anx_XVII)
 
-The rest of Annex XVII shown, including the surrounding entries, remains textually the same between the two versions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130701#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20140410#anx_XVII)
+The remainder of the Annex, including entries 1 through 18 and the start of entry 19, is unchanged between the two texts shown, and the provided excerpt is truncated before entry 34 so further differences cannot be described. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130701#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20140410#anx_XVII)
 
 *before* (`02006R1907-20130701`)
 
@@ -3572,7 +3572,7 @@ The rest of Annex XVII shown, including the surrounding entries, remains textual
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 542532 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 491188 characters omitted…]
 
 *after* (`02006R1907-20140410`)
 
@@ -3603,7 +3603,7 @@ The rest of Annex XVII shown, including the surrounding entries, remains textual
 > CAS No 75-01-4
 > EC No 200-831-0 Shall not be used as propellant in aerosols for any use.
 > Aerosols dispensers containing the substance as propellant shall not be placed on the market.
-> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 544031 characters omitted…]
+> 3. Liquid substances or mixtures which are regarded as dangerous i […truncated by emendrix: 491901 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20140410 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20130701 -->
