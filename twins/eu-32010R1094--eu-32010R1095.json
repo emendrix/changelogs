@@ -321,19 +321,19 @@
     {
       "a": "AR 8",
       "b": "AR 8",
-      "ratio": 0.945,
+      "ratio": 0.949,
       "identical": false,
       "numbering_only": false,
       "children": [
         {
           "a": "AR 8 PA 1",
           "b": "AR 8 PA 1",
-          "ratio": 0.924
+          "ratio": 0.93
         },
         {
           "a": "AR 8 PA 1 ALN 1",
           "b": "AR 8 PA 1 ALN 1",
-          "ratio": 0.924
+          "ratio": 0.929
         },
         {
           "a": "AR 8 PA 1 ALN 1 PTA (a)",
@@ -563,7 +563,7 @@
           "cut": false
         }
       ],
-      "passages_omitted": 10,
+      "passages_omitted": 9,
       "passages_withheld": false,
       "headings_equal": true
     },
@@ -815,12 +815,12 @@
         {
           "a": "AR 10 PA 1",
           "b": "AR 10 PA 1",
-          "ratio": 0.99
+          "ratio": 0.989
         },
         {
           "a": "AR 10 PA 1 ALN 1",
           "b": "AR 10 PA 1 ALN 1",
-          "ratio": 0.99
+          "ratio": 0.989
         },
         {
           "a": "AR 10 PA 2",
@@ -986,17 +986,12 @@
         {
           "a": "AR 13 PA 1",
           "b": "AR 13 PA 1",
-          "ratio": 0.996
+          "ratio": 0.99
         },
         {
           "a": "AR 13 PA 1 ALN 1",
           "b": "AR 13 PA 1 ALN 1",
           "ratio": 0.99
-        },
-        {
-          "a": "AR 13 PA 1 ALN 2",
-          "b": "AR 13 PA 1 ALN 2",
-          "ratio": 1.0
         },
         {
           "a": "AR 13 PA 2",
@@ -3248,16 +3243,6 @@
           "ratio": 0.982
         },
         {
-          "a": "AR 36 PA 3",
-          "b": "AR 36 PA 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 36 PA 3 ALN 1",
-          "b": "AR 36 PA 3 ALN 1",
-          "ratio": 1.0
-        },
-        {
           "a": "AR 36 PA 4",
           "b": "AR 36 PA 4",
           "ratio": 1.0
@@ -3296,22 +3281,12 @@
           "a": "AR 36 PA 5 ALN 3",
           "b": "AR 36 PA 5 ALN 3",
           "ratio": 1.0
-        },
-        {
-          "a": "AR 36 PA 6",
-          "b": "AR 36 PA 6",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 36 PA 6 ALN 1",
-          "b": "AR 36 PA 6 ALN 1",
-          "ratio": 1.0
         }
       ],
       "passages": [
         {
-          "a": "in particular information regarding individual financial institutions. 3. The Authority shall, in accordance",
-          "b": "in particular information regarding individual financial market participants. 3. The Authority shall, in accordance",
+          "a": "in particular information regarding individual financial institutions. 4. On receipt of a warning",
+          "b": "in particular information regarding individual financial market participants. 4. On receipt of a warning",
           "cut": false
         }
       ],
@@ -3680,26 +3655,6 @@
         {
           "a": "AR 43 PA 1 ALN 1",
           "b": "AR 43 PA 1 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 2",
-          "b": "AR 43 PA 2",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 2 ALN 1",
-          "b": "AR 43 PA 2 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 3",
-          "b": "AR 43 PA 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 43 PA 3 ALN 1",
-          "b": "AR 43 PA 3 ALN 1",
           "ratio": 1.0
         },
         {
@@ -4355,60 +4310,6 @@
       "headings_equal": true
     },
     {
-      "a": "AR 50",
-      "b": "AR 50",
-      "ratio": 0.983,
-      "identical": false,
-      "numbering_only": false,
-      "children": [
-        {
-          "a": "AR 50 PA 1",
-          "b": "AR 50 PA 1",
-          "ratio": 0.955
-        },
-        {
-          "a": "AR 50 PA 1 ALN 1",
-          "b": "AR 50 PA 1 ALN 1",
-          "ratio": 0.953
-        },
-        {
-          "a": "AR 50 PA 2",
-          "b": "AR 50 PA 2",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 50 PA 2 ALN 1",
-          "b": "AR 50 PA 2 ALN 1",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 50 PA 3",
-          "b": "AR 50 PA 3",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 50 PA 3 ALN 1",
-          "b": "AR 50 PA 3 ALN 1",
-          "ratio": 1.0
-        }
-      ],
-      "passages": [
-        {
-          "a": "fully respecting his independence. The Chairperson shall make a statement before the European",
-          "b": "fully respecting his independence. The Chairperson shall, make a statement before the European",
-          "cut": false
-        },
-        {
-          "a": "answer any questions put by its members whenever so requested. 2. The Chairperson",
-          "b": "answer any questions put by its members, whenever so requested. 2. The Chairperson",
-          "cut": false
-        }
-      ],
-      "passages_omitted": 0,
-      "passages_withheld": false,
-      "headings_equal": true
-    },
-    {
       "a": "AR 51",
       "b": "AR 51",
       "ratio": 0.992,
@@ -4613,7 +4514,7 @@
     {
       "a": "AR 54",
       "b": "AR 54",
-      "ratio": 0.973,
+      "ratio": 0.966,
       "identical": false,
       "numbering_only": false,
       "children": [
@@ -4638,16 +4539,6 @@
           "ratio": 0.958
         },
         {
-          "a": "AR 54 PA 2a",
-          "b": "AR 54 PA 2a",
-          "ratio": 1.0
-        },
-        {
-          "a": "AR 54 PA 2a ALN 1",
-          "b": "AR 54 PA 2a ALN 1",
-          "ratio": 1.0
-        },
-        {
           "a": "AR 54 PA 3",
           "b": "AR 54 PA 3",
           "ratio": 1.0
@@ -4668,35 +4559,9 @@
           "ratio": 0.933
         }
       ],
-      "passages": [
-        {
-          "a": "and the European Supervisory Authority (European Securities and Markets Authority), in particular regarding:",
-          "b": "and the European Supervisory Authority (European Insurance and Occupational Pensions Authority), in particular",
-          "cut": false
-        },
-        {
-          "a": "European Supervisory Authority (European Securities and Markets Authority), in particular regarding: financial conglomerates",
-          "b": "European Supervisory Authority (European Insurance and Occupational Pensions Authority), in particular regarding: financial conglomerates",
-          "cut": false
-        },
-        {
-          "a": "Committee established in accordance with Article 1(7), reporting and disclosure requirements and the",
-          "b": "Committee established in accordance with Article 1(6), reporting and disclosure requirements and the",
-          "cut": false
-        },
-        {
-          "a": "the collection of information from financial institutions. 2a. The Joint Committee may assist",
-          "b": "the collection of information from financial market participants. 2a. The Joint Committee may assist",
-          "cut": false
-        },
-        {
-          "a": "In the event that a financial institution reaches across different sectors, the Joint",
-          "b": "In the event that a financial market participant reaches across different sectors, the Joint",
-          "cut": false
-        }
-      ],
+      "passages": [],
       "passages_omitted": 0,
-      "passages_withheld": false,
+      "passages_withheld": true,
       "headings_equal": true
     },
     {
@@ -6108,11 +5973,6 @@
       "ratio": null
     },
     {
-      "unit": "AR 34",
-      "best": null,
-      "ratio": null
-    },
-    {
       "unit": "AR 37",
       "best": null,
       "ratio": null
@@ -6166,11 +6026,6 @@
     },
     {
       "unit": "AR 31b",
-      "best": null,
-      "ratio": null
-    },
-    {
-      "unit": "AR 34",
       "best": null,
       "ratio": null
     },
