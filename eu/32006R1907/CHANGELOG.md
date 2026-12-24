@@ -2751,7 +2751,7 @@ Table entries: 0 added, 1 amended (1 only in spacing, dash forms or accents), 0 
 
 - **Act** `eu:32006R1907` · **In force** 2016-07-13 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20160621` · `v2` = `02006R1907-20160714`
 
@@ -2763,11 +2763,11 @@ Table entries: 0 added, 1 amended (1 only in spacing, dash forms or accents), 0 
 
 Table entries: 1 added, 1 amended, 0 removed: Entry 6, Entry 65
 
-A new reference to Directive 2010/75/EU on industrial emissions has been added to the list of directives cited near the start of the Annex. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_XVII)
+A new reference to Directive 2010/75/EU on industrial emissions has been added to the list of underlying directives cited at the start of the Annex. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_XVII)
 
-In entry 6 on asbestos fibres, the exemption for diaphragms containing chrysotile used in electrolysis installations has been rewritten: rather than the earlier open-ended exemption tied to service life or availability of substitutes with a Commission-report mechanism, the text now conditions continued use until 1 July 2025 on the exemption having existed under the version of the paragraph in force until 13 July 2016, on compliance with permit conditions under Directive 2010/75/EU, and on annual reporting by downstream users to the relevant Member State, which forwards a copy to the Commission, including air-monitoring results where a Member State requires such monitoring. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160621#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_XVII)
+In entry 6 on asbestos fibres, the exemption wording for diaphragms containing chrysotile used in electrolysis installations has been replaced: instead of allowing Member States to exempt such diaphragms generally until end of service life or availability of substitutes, the text now ties continued non-application of the prohibition to installations in use on 13 July 2016 that had already been exempted under the prior wording, limits that non-application until 1 July 2025, requires compliance with permit conditions under Directive 2010/75/EU, and adds an annual reporting obligation by downstream users to the Member State, who must forward it to the Commission, including monitoring results where a Member State requires air monitoring. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160621#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_XVII)
 
-The remainder of the entry, including the earlier requirement for Member States to report by 1 June 2011 and for the Commission to request an Article 69 dossier, has been replaced by this new reporting and permit-based structure, though the text provided is truncated beyond this point. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160621#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_XVII)
+The earlier provisions requiring Member States to report to the Commission by 1 June 2011 on substitute availability and to request a dossier from the Agency on prohibiting chrysotile diaphragms have been removed from this entry. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160621#anx_XVII)
 
 *before* (`02006R1907-20160621`)
 
@@ -2795,7 +2795,7 @@ The remainder of the entry, including the earlier requirement for Member States 
 > Conditions of restriction
 > 1. Polychlorinated terphenyls (PCTs) Shall not be placed on the market, or used:
 > as substances,
-> in mixtures, including waste oils, or in equipme […truncated by emendrix: 552932 characters omitted…]
+> in mixtures, including waste oils, or in equipme […truncated by emendrix: 499893 characters omitted…]
 
 *after* (`02006R1907-20160714`)
 
@@ -2820,7 +2820,7 @@ The remainder of the entry, including the earlier requirement for Member States 
 > Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).
 > Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
 > Column 1
-> Designation of the substance, of the group of substances or of the […truncated by emendrix: 555210 characters omitted…]
+> Designation of the substance, of the group of substances or of the […truncated by emendrix: 502171 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20160714 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20160621 -->
