@@ -31,7 +31,8 @@
       "metadata_only_units": [
         "AN IV"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20270101",
@@ -59,7 +60,8 @@
       "metadata_only_units": [
         "AN II"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20250101",
@@ -96,7 +98,8 @@
       "metadata_only_units": [
         "AN IV"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20231128",
@@ -135,7 +138,8 @@
       ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20230101",
@@ -164,7 +168,8 @@
         "AN II",
         "AN VII"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20220101",
@@ -202,7 +207,8 @@
         "AN II",
         "AN III"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20210410",
@@ -239,7 +245,8 @@
       "metadata_only_units": [
         "AN III"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20210101",
@@ -268,7 +275,8 @@
         "AN II",
         "AN IV"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20200812",
@@ -302,7 +310,8 @@
         "AN II",
         "AN IV"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20190101",
@@ -332,7 +341,8 @@
         "AN III",
         "AN VII"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20180307",
@@ -366,7 +376,8 @@
         "AN V",
         "AN IX"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20180101",
@@ -399,7 +410,8 @@
       "metadata_only_units": [
         "AN II"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20170519",
@@ -436,7 +448,8 @@
       "metadata_only_units": [
         "AN III"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20170101",
@@ -469,7 +482,8 @@
       "metadata_only_units": [
         "AN II"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20160127",
@@ -506,7 +520,8 @@
       "metadata_only_units": [
         "AN III"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20160101",
@@ -515,28 +530,34 @@
       "in_force": [
         "2016-01-01"
       ],
-      "updated_on": "2026-08-13",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-24",
+      "schema_version": "1.4",
       "path": "eu/32012R0978/changes/02012R0978-20160101.json",
-      "sha256": "dbf47d74e5be05367f55395e8c5642e3bd872816301b5568da383921830cac50",
+      "sha256": "44dade3b85f4ef3f0633d51002d6405529c679535392df80504a5eda56a9cac7",
       "diff_only": false,
       "counts": {
         "touched": 3,
-        "substantive": 3,
+        "substantive": 0,
         "date_only": 0,
-        "textless": 0,
+        "textless": 3,
         "disputed": 3,
         "quoted": 0,
         "unexplained": 3
       },
-      "repairs": [],
+      "repairs": [
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-24"
+        }
+      ],
       "evidence": false,
       "metadata_only_units": [
         "AN II",
         "AN III",
         "AN IV"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20150101",
@@ -567,7 +588,8 @@
         "AN VI",
         "AN VII"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20141001",
@@ -596,7 +618,8 @@
         "AN II",
         "AN III"
       ],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     },
     {
       "to_version": "02012R0978-20140228",
@@ -631,7 +654,8 @@
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {
@@ -873,7 +897,7 @@
         "dates_added": [],
         "dates_removed": [],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "nothing_to_explain",
         "amending_acts": [
           "32014R1015",
           "32015R1979"
@@ -1069,7 +1093,7 @@
         "dates_added": [],
         "dates_removed": [],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "nothing_to_explain",
         "amending_acts": [
           "32015R1979"
         ],
@@ -1264,7 +1288,7 @@
         "dates_added": [],
         "dates_removed": [],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "nothing_to_explain",
         "amending_acts": [
           "32015R1979"
         ],

@@ -247,7 +247,7 @@
       "key": "32012R0978",
       "title": "Regulation (EU) No 978/2012 of the European Parliament and of the Council of 25 October 2012 applying a scheme of generalised tariff preferences and repealing Council Regulation (EC) No 732/2008",
       "index": "eu/32012R0978/index.json",
-      "index_sha256": "61fc5c5ce2bb342eee73ed44bbf4db29728efd6f03e4b248e3dbe4804842d5b6",
+      "index_sha256": "3befb6eb2c96ced8b69a9e9a375ce3828e928fb4c22d255df798efb66e998814",
       "events": 19,
       "changes": 40,
       "provisions": 11,
@@ -255,7 +255,7 @@
       "newest_version": "02012R0978-20290101",
       "newest_in_force": "2028-01-01",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-02"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",
