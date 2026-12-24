@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -47,12 +47,13 @@
           "location": "AR 34"
         },
         "heading": "Management of decisions relating to binding information",
-        "before": "Article 34\nManagement of decisions relating to binding information\n1. A BTI decision shall cease to be valid before the end of the period referred to in Article 33(3) where it no longer conforms to the law, as a result of either of the following:\n(a) the adoption of an amendment to the nomenclatures referred to in points (a) and (b) of Article 56(2);\n(b) the adoption of measures referred to in Article 57(4);\nwith effect from the date of application of such amendment or measures.\n2. A BOI decision shall cease to be valid before the end of the period referred to in Article 33(3) in any of the following cases:\n(a) where a regulation is adopted or an agreement is concluded by, and becomes applicable in, the Union, and the BOI decision no longer conforms to the law thereby laid down, with effect from the date of application of that regulation or agreement;\n(b) where it is no longer compatible with the Agreement on Rules of Origin established in the World Trade Organisation (WTO) or with the explanatory notes or an origin opinion adopted for the interpretation of that Agreement, with effect from the date of their publication in the Official Journal of the European Union.\n3. BTI or BOI decisions shall not cease to be valid with retroactive effect.\n4. By way of derogation from Article 23(3) and Article 27, BTI and BOI decisions shall be annulled where they are based on inaccurate or incomplete information from the applicants.\n5. BTI and BOI decisions shall be revoked in accordance with Article 23(3) and Article 28. However, such decisions shall not be revoked upon application by the holder of the decision.\n6. BTI and BOI decisions may not be amended.\n7. The customs authorities shall revoke BTI decisions:\n(a) where they are no longer compatible with the interpretation of any of the nomenclatures referred to in points (a) and (b) of Article 56(2) resulting from any of the following:\n(i) explanatory notes referred to in the second indent of point (a) of Article 9(1) of Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs TariffOJ L 256, 7.9.1987, p. 1., with effect from the date of their publication in the Official Journal of the European Union;\n(ii) a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union;\n(iii) classification decisions, classification opinions or amendments of the explanatory notes to the Nomenclature of the Harmonized Commodity Description and Coding System, adopted by the Organization set-up by the Convention establishing a Customs Co-operation Council, done at Brussels on 15 December 1950, with effect from the date of publication of the Commission Communication in the 'C' series of the Official Journal of the European Union; or\n(b) in other specific cases.\n8. BOI decisions shall be revoked:\n(a) where they are no longer compatible with a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union; or\n(b) in other specific cases.\n9. Where point (b) of paragraph 1 or paragraphs 2, 7 or 8 apply, a BTI or BOI decision may still be used in respect of binding contracts which were based upon that decision and were concluded before it ceased to be valid or was revoked. That extended use shall not apply where a BOI decision is taken for goods to be exported.\nThe extended use referred to in the first subparagraph shall not exceed six months from the date on which the BTI or BOI decision ceases to be valid or is revoked. However, a measure referred to in Article 57(4) or in Article 67 may exclude that extended use or lay down a shorter period of time. In the case of products for which an import or export certificate is submitted when customs formalities are carried out, the period of six months shall be replaced by the period of validity of the certificate.\nIn order to benefit from the extended use of a BTI or BOI decision, the holder of that decision shall lodge an application to the customs authority that took the decision within 30 days of the date on which it ceases to be valid or is revoked, indicating the quantities for which a period of extended use is requested and the Member State or Member States in which goods will be cleared under the period of extended use. That customs authority shall take a decision on the extended use and notify the holder, without delay, and at the latest within 30 days of the date on which it receives all the information required in order to enable it to take that decision.\n10. The Commission shall notify the customs authorities where:\n(a) the taking of BTI and BOI decisions, for goods whose correct and uniform tariff classification or determination of origin is not ensured, is suspended; or\n(b) the suspension referred to in point (a) is withdrawn.\n11. The Commission may adopt decisions requesting Member States to revoke BTI or BOI decisions, to ensure a correct and uniform tariff classification or determination of the origin of goods.",
-        "after": "Article 34\nManagement of decisions relating to binding information\n1. A BTI decision shall cease to be valid before the end of the period referred to in Article 33(3) where it no longer conforms to the law, as a result of either of the following:\n(a) the adoption of an amendment to the nomenclatures referred to in points (a) and (b) of Article 56(2);\n(b) the adoption of measures referred to in Article 57(4);\nwith effect from the date of application of such amendment or measures.\n2. A BOI decision shall cease to be valid before the end of the period referred to in Article 33(3) in any of the following cases:\n(a) where a regulation is adopted or an agreement is concluded by, and becomes applicable in, the Union, and the BOI decision no longer conforms to the law thereby laid down, with effect from the date of application of that regulation or agreement;\n(b) where it is no longer compatible with the Agreement on Rules of Origin established in the World Trade Organisation (WTO) or with the explanatory notes or an origin opinion adopted for the interpretation of that Agreement, with effect from the date of their publication in the Official Journal of the European Union.\n3. BTI or BOI decisions shall not cease to be valid with retroactive effect.\n4. By way of derogation from Article 23(3) and Article 27, BTI and BOI decisions shall be annulled where they are based on inaccurate or incomplete information from the applicants.\n5. BTI and BOI decisions shall be revoked in accordance with Article 23(3) and Article 28. However, such decisions shall not be revoked upon application by the holder of the decision.\n6. BTI and BOI decisions may not be amended.\n7. The customs authorities shall revoke BTI decisions:\n(a) where they are no longer compatible with the interpretation of any of the nomenclatures referred to in points (a) and (b) of Article 56(2) resulting from any of the following:\n(i) explanatory notes referred to in the second indent of point (a) of Article 9(1) of Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs TariffOJ L 256, 7.9.1987, p. 1., with effect from the date of their publication in the Official Journal of the European Union;\n(ii) a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union;\n(iii) classification decisions, classification opinions or amendments of the explanatory notes to the Nomenclature of the Harmonized Commodity Description and Coding System, adopted by the Organization set-up by the Convention establishing a Customs Co-operation Council, done at Brussels on 15 December 1950, with effect from the date of publication of the Commission Communication in the 'C' series of the Official Journal of the European Union; or\n(b) in other specific cases.\n8. BOI decisions shall be revoked:\n(a) where they are no longer compatible with a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union; or\n(b) in other specific cases.\n9. Where a BTI or BOI decision ceases to be valid in accordance with point (b) of paragraph 1 or with paragraph 2, or is revoked in accordance with paragraph 5, 7 or 8, the BTI or BOI decision may still be used in respect of binding contracts which were based upon that decision and were concluded before it ceased to be valid or was revoked. That extended use shall not apply where a BOI decision is taken for goods to be exported.\nThe extended use referred to in the first subparagraph shall not exceed six months from the date on which the BTI or BOI decision ceases to be valid or is revoked. However, a measure referred to in Article 57(4) or in Article 67 may exclude that extended use or lay down a shorter period of time. In the case of products for which an import or export certificate is submitted when customs formalities are carried out, the period of six months shall be replaced by the period of validity of the certificate.\nIn order to benefit from the extended use of a BTI or BOI decision, the holder of that decision shall lodge an application to the customs authority that took the decision within 30 days of the date on which it ceases to be valid or is revoked, indicating the quantities for which a period of extended use is requested and the Member State or Member States in which goods will be cleared under the period of extended use. That customs authority shall take a decision on the extended use and notify the holder, without delay, and at the latest within 30 days of the date on which it receives all the information required in order to enable it to take that decision.\n10. The Commission shall notify the customs authorities where:\n(a) the taking of BTI and BOI decisions, for goods whose correct and uniform tariff classification or determination of origin is not ensured, is suspended; or\n(b) the suspension referred to in point (a) is withdrawn.\n11. The Commission may adopt decisions requesting Member States to revoke BTI or BOI decisions, to ensure a correct and uniform tariff classification or determination of the origin of goods.",
+        "before": "Article 34\nManagement of decisions relating to binding information\n1. A BTI decision shall cease to be valid before the end of the period referred to in Article 33(3) where it no longer conforms to the law, as a result of either of the following:\n(a) the adoption of an amendment to the nomenclatures referred to in points (a) and (b) of Article 56(2);\n(b) the adoption of measures referred to in Article 57(4);\nwith effect from the date of application of such amendment or measures.\n2. A BOI decision shall cease to be valid before the end of the period referred to in Article 33(3) in any of the following cases:\n(a) where a regulation is adopted or an agreement is concluded by, and becomes applicable in, the Union, and the BOI decision no longer conforms to the law thereby laid down, with effect from the date of application of that regulation or agreement;\n(b) where it is no longer compatible with the Agreement on Rules of Origin established in the World Trade Organisation (WTO) or with the explanatory notes or an origin opinion adopted for the interpretation of that Agreement, with effect from the date of their publication in the Official Journal of the European Union.\n3. BTI or BOI decisions shall not cease to be valid with retroactive effect.\n4. By way of derogation from Article 23(3) and Article 27, BTI and BOI decisions shall be annulled where they are based on inaccurate or incomplete information from the applicants.\n5. BTI and BOI decisions shall be revoked in accordance with Article 23(3) and Article 28. However, such decisions shall not be revoked upon application by the holder of the decision.\n6. BTI and BOI decisions may not be amended.\n7. The customs authorities shall revoke BTI decisions:\n(a) where they are no longer compatible with the interpretation of any of the nomenclatures referred to in points (a) and (b) of Article 56(2) resulting from any of the following:\n(i) explanatory notes referred to in the second indent of point (a) of Article 9(1) of Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff\nOJ L 256, 7.9.1987, p. 1., with effect from the date of their publication in the Official Journal of the European Union;\n(ii) a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union;\n(iii) classification decisions, classification opinions or amendments of the explanatory notes to the Nomenclature of the Harmonized Commodity Description and Coding System, adopted by the Organization set-up by the Convention establishing a Customs Co-operation Council, done at Brussels on 15 December 1950, with effect from the date of publication of the Commission Communication in the 'C' series of the Official Journal of the European Union; or\n(b) in other specific cases.\n8. BOI decisions shall be revoked:\n(a) where they are no longer compatible with a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union; or\n(b) in other specific cases.\n9. Where point (b) of paragraph 1 or paragraphs 2, 7 or 8 apply, a BTI or BOI decision may still be used in respect of binding contracts which were based upon that decision and were concluded before it ceased to be valid or was revoked. That extended use shall not apply where a BOI decision is taken for goods to be exported.\nThe extended use referred to in the first subparagraph shall not exceed six months from the date on which the BTI or BOI decision ceases to be valid or is revoked. However, a measure referred to in Article 57(4) or in Article 67 may exclude that extended use or lay down a shorter period of time. In the case of products for which an import or export certificate is submitted when customs formalities are carried out, the period of six months shall be replaced by the period of validity of the certificate.\nIn order to benefit from the extended use of a BTI or BOI decision, the holder of that decision shall lodge an application to the customs authority that took the decision within 30 days of the date on which it ceases to be valid or is revoked, indicating the quantities for which a period of extended use is requested and the Member State or Member States in which goods will be cleared under the period of extended use. That customs authority shall take a decision on the extended use and notify the holder, without delay, and at the latest within 30 days of the date on which it receives all the information required in order to enable it to take that decision.\n10. The Commission shall notify the customs authorities where:\n(a) the taking of BTI and BOI decisions, for goods whose correct and uniform tariff classification or determination of origin is not ensured, is suspended; or\n(b) the suspension referred to in point (a) is withdrawn.\n11. The Commission may adopt decisions requesting Member States to revoke BTI or BOI decisions, to ensure a correct and uniform tariff classification or determination of the origin of goods.",
+        "after": "Article 34\nManagement of decisions relating to binding information\n1. A BTI decision shall cease to be valid before the end of the period referred to in Article 33(3) where it no longer conforms to the law, as a result of either of the following:\n(a) the adoption of an amendment to the nomenclatures referred to in points (a) and (b) of Article 56(2);\n(b) the adoption of measures referred to in Article 57(4);\nwith effect from the date of application of such amendment or measures.\n2. A BOI decision shall cease to be valid before the end of the period referred to in Article 33(3) in any of the following cases:\n(a) where a regulation is adopted or an agreement is concluded by, and becomes applicable in, the Union, and the BOI decision no longer conforms to the law thereby laid down, with effect from the date of application of that regulation or agreement;\n(b) where it is no longer compatible with the Agreement on Rules of Origin established in the World Trade Organisation (WTO) or with the explanatory notes or an origin opinion adopted for the interpretation of that Agreement, with effect from the date of their publication in the Official Journal of the European Union.\n3. BTI or BOI decisions shall not cease to be valid with retroactive effect.\n4. By way of derogation from Article 23(3) and Article 27, BTI and BOI decisions shall be annulled where they are based on inaccurate or incomplete information from the applicants.\n5. BTI and BOI decisions shall be revoked in accordance with Article 23(3) and Article 28. However, such decisions shall not be revoked upon application by the holder of the decision.\n6. BTI and BOI decisions may not be amended.\n7. The customs authorities shall revoke BTI decisions:\n(a) where they are no longer compatible with the interpretation of any of the nomenclatures referred to in points (a) and (b) of Article 56(2) resulting from any of the following:\n(i) explanatory notes referred to in the second indent of point (a) of Article 9(1) of Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff\nOJ L 256, 7.9.1987, p. 1., with effect from the date of their publication in the Official Journal of the European Union;\n(ii) a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union;\n(iii) classification decisions, classification opinions or amendments of the explanatory notes to the Nomenclature of the Harmonized Commodity Description and Coding System, adopted by the Organization set-up by the Convention establishing a Customs Co-operation Council, done at Brussels on 15 December 1950, with effect from the date of publication of the Commission Communication in the 'C' series of the Official Journal of the European Union; or\n(b) in other specific cases.\n8. BOI decisions shall be revoked:\n(a) where they are no longer compatible with a judgment of the Court of Justice of the European Union, with effect from the date of publication of the operative part of the judgment in the Official Journal of the European Union; or\n(b) in other specific cases.\n9. Where a BTI or BOI decision ceases to be valid in accordance with point (b) of paragraph 1 or with paragraph 2, or is revoked in accordance with paragraph 5, 7 or 8, the BTI or BOI decision may still be used in respect of binding contracts which were based upon that decision and were concluded before it ceased to be valid or was revoked. That extended use shall not apply where a BOI decision is taken for goods to be exported.\nThe extended use referred to in the first subparagraph shall not exceed six months from the date on which the BTI or BOI decision ceases to be valid or is revoked. However, a measure referred to in Article 57(4) or in Article 67 may exclude that extended use or lay down a shorter period of time. In the case of products for which an import or export certificate is submitted when customs formalities are carried out, the period of six months shall be replaced by the period of validity of the certificate.\nIn order to benefit from the extended use of a BTI or BOI decision, the holder of that decision shall lodge an application to the customs authority that took the decision within 30 days of the date on which it ceases to be valid or is revoked, indicating the quantities for which a period of extended use is requested and the Member State or Member States in which goods will be cleared under the period of extended use. That customs authority shall take a decision on the extended use and notify the holder, without delay, and at the latest within 30 days of the date on which it receives all the information required in order to enable it to take that decision.\n10. The Commission shall notify the customs authorities where:\n(a) the taking of BTI and BOI decisions, for goods whose correct and uniform tariff classification or determination of origin is not ensured, is suspended; or\n(b) the suspension referred to in point (a) is withdrawn.\n11. The Commission may adopt decisions requesting Member States to revoke BTI or BOI decisions, to ensure a correct and uniform tariff classification or determination of the origin of goods.",
         "previous_location": null,
         "changed_within": [
           "AR 34 PA 9 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -87,12 +88,13 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Paragraph 9 now expressly says that a BTI or BOI decision may still be used for binding contracts where it ceases to be valid under point (b) of paragraph 1 or under paragraph 2, or is revoked under paragraph 5, 7 or 8, whereas the earlier text referred only to paragraphs 2, 7 or 8 applying alongside point (b) of paragraph 1 without mentioning paragraph 5.",
+          "text": "The opening clause of paragraph 9 was reworded to explicitly distinguish between a BTI or BOI decision ceasing to be valid under point (b) of paragraph 1 or paragraph 2, and such a decision being revoked under paragraph 5, 7 or 8, whereas the earlier text referred collectively to paragraphs 1(b), 2, 7 or 8 'applying'.",
           "fallback": false,
           "citations": [
             {
@@ -124,9 +126,22 @@
           ]
         },
         {
-          "text": "The wording was also rephrased to state that the decision 'ceases to be valid' or 'is revoked in accordance with' the listed paragraphs, rather than simply saying those paragraphs 'apply'.",
+          "text": "The reference to paragraph 5 was added to the set of provisions triggering possible extended use of the decision, which was not present in the earlier version.",
           "fallback": false,
           "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0952",
+                  "display_name": "Regulation (EU) No 952/2013 of the European Parliament and of the Council of 9 October 2013 laying down the Union Customs Code (recast)"
+                },
+                "version": "02013R0952-20161224",
+                "location": "AR 34"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20161224#art_34",
+              "label": "Art. 34, 02013R0952-20161224"
+            },
             {
               "ref": {
                 "act": {
@@ -166,6 +181,7 @@
         "changed_within": [
           "AR 124 PA 1 ALN 1 PTA (h) PTI (i)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -200,7 +216,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -279,6 +296,7 @@
         "changed_within": [
           "AR 126 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -313,7 +331,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -394,6 +413,7 @@
           "AR 129 PA 2 ALN 1 PTA (a)",
           "AR 129 PA 2 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -428,7 +448,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -507,6 +528,7 @@
         "changed_within": [
           "AR 139 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -541,7 +563,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -622,6 +645,7 @@
           "AR 146 PA 2 ALN 1 PTA (a)",
           "AR 146 PA 2 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -656,7 +680,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -752,6 +777,7 @@
         "after": "Article 260a\nGoods repaired or altered in the context of international agreements\n1. Total relief from import duty shall be granted to processed products resulting from goods placed under the outward processing procedure where it is established to the satisfaction of the customs authorities that:\n(a) those goods have been repaired or altered in a country or territory outside the customs territory of the Union with which the Union has concluded an international agreement providing for such relief; and\n(b) the conditions for the relief from import duty laid down in the agreement referred to in point (a) are fulfilled.\n2. Paragraph 1 shall not apply to processed products resulting from equivalent goods as referred to in Article 223 and to replacement products as referred to in Articles 261 and 262.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -787,7 +813,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -855,6 +882,7 @@
           "AR 272 PA 2 ALN 1 PTA (a)",
           "AR 272 PA 2 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -889,7 +917,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -970,6 +999,7 @@
           "AR 275 PA 2 ALN 1 PTA (a)",
           "AR 275 PA 2 ALN 1 PTA (b)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1004,7 +1034,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1099,6 +1130,7 @@
           "AR 278 PA 3",
           "AR 278 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1137,7 +1169,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1233,6 +1266,7 @@
         "after": "Article 278a\nReporting obligations\n1. By 31 December 2019 and every year thereafter until the date on which the electronic systems referred to in Article 278 become fully operational, the Commission shall submit an annual report to the European Parliament and to the Council on progress in developing those electronic systems.\n2. The annual report shall assess the progress of the Commission and the Member States in developing each of the electronic systems, taking particular account of the following milestones:\n(a) the date of publication of the technical specifications for the external communication of the electronic system;\n(b) the period of conformance testing with economic operators; and\n(c) the expected and actual dates of deployment of the electronic systems.\n3. If the assessment shows that the progress is not satisfactory, the report shall also describe the mitigating actions to be taken to ensure the deployment of the electronic systems before the end of the applicable transitional period.\n4. The Member States shall provide the Commission, twice per year, with an updated table on their own progress in developing and deploying the electronic systems. The Commission shall publish such updated information on its website.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1268,7 +1302,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1334,6 +1369,7 @@
         "changed_within": [
           "AR 279 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1368,7 +1404,8 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
@@ -1614,7 +1651,8 @@
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1662,7 +1700,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 12165,
+        "output_tokens": 615,
+        "requests": 2,
+        "schema_repairs": 1
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 34",
+      "occurrence": 0,
+      "digest": "sha256:2a1d803ff71288f9c6dd5267e18c9b9c26bb22360802e06e5ea605d005fc3e1b"
+    }
+  ]
 }

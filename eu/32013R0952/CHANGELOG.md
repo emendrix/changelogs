@@ -175,9 +175,9 @@ In the description of the Italian Republic's territory, the exclusion of the mun
 
 *within* `AR 34 PA 9 ALN 1` · *amended by* `32019R0474`
 
-Paragraph 9 now expressly says that a BTI or BOI decision may still be used for binding contracts where it ceases to be valid under point (b) of paragraph 1 or under paragraph 2, or is revoked under paragraph 5, 7 or 8, whereas the earlier text referred only to paragraphs 2, 7 or 8 applying alongside point (b) of paragraph 1 without mentioning paragraph 5. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20161224#art_34) [Art. 34, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20190515#art_34)
+The opening clause of paragraph 9 was reworded to explicitly distinguish between a BTI or BOI decision ceasing to be valid under point (b) of paragraph 1 or paragraph 2, and such a decision being revoked under paragraph 5, 7 or 8, whereas the earlier text referred collectively to paragraphs 1(b), 2, 7 or 8 'applying'. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20161224#art_34) [Art. 34, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20190515#art_34)
 
-The wording was also rephrased to state that the decision 'ceases to be valid' or 'is revoked in accordance with' the listed paragraphs, rather than simply saying those paragraphs 'apply'. [Art. 34, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20190515#art_34)
+The reference to paragraph 5 was added to the set of provisions triggering possible extended use of the decision, which was not present in the earlier version. [Art. 34, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20161224#art_34) [Art. 34, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20190515#art_34)
 
 *before* (`02013R0952-20161224`)
 
@@ -192,7 +192,7 @@ The wording was also rephrased to state that the decision 'ceases to be valid' o
 > (b) where it is no longer compatible with the Agreement on Rules of Origin established in the World Trade Organisation (WTO) or with the explanatory notes or an origin opinion adopted for the interpretation of that Agreement, with effect from the date of their publication in the Official Journal of the European Union.
 > 3. BTI or BOI decisions shall not cease to be valid with retroactive effect.
 > 4. By way of derogation from Article 23(3) and Article 27, BTI and BOI decisions shall be annulled where they are based on inaccurate or incomplete information from the applicants.
-> 5. BTI and BOI decisions shall be revoked in accordance wi […truncated by emendrix: 3674 characters omitted…]
+> 5. BTI and BOI decisions shall be revoked in accordance wi […truncated by emendrix: 3675 characters omitted…]
 
 *after* (`02013R0952-20190515`)
 
@@ -207,7 +207,7 @@ The wording was also rephrased to state that the decision 'ceases to be valid' o
 > (b) where it is no longer compatible with the Agreement on Rules of Origin established in the World Trade Organisation (WTO) or with the explanatory notes or an origin opinion adopted for the interpretation of that Agreement, with effect from the date of their publication in the Official Journal of the European Union.
 > 3. BTI or BOI decisions shall not cease to be valid with retroactive effect.
 > 4. By way of derogation from Article 23(3) and Article 27, BTI and BOI decisions shall be annulled where they are based on inaccurate or incomplete information from the applicants.
-> 5. BTI and BOI decisions shall be revoked in accordance wi […truncated by emendrix: 3780 characters omitted…]
+> 5. BTI and BOI decisions shall be revoked in accordance wi […truncated by emendrix: 3781 characters omitted…]
 
 **MODIFIED · Art. 124 — Extinguishment** · applies from: unchanged
 
