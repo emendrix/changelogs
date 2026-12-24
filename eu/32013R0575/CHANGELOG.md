@@ -15,9 +15,9 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02013R0575-20260626` → `02013R0575-20270101`
 
 - **Act** `eu:32013R0575` · **In force** 2027-01-01 · **Detected** 2026-09-23
-- **Touched** 15 provisions — 14 substantive · 0 date-only · 1 with no text · **15 disputed**
-- **Diff** 15 inserted · 0 modified · 0 deleted · 0 renumbered · 0 deferred · 790 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 14 provisions — 14 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 14 inserted · 0 modified · 0 deleted · 0 renumbered · 0 deferred · 790 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20260626` · `v2` = `02013R0575-20270101`
 
 ---
@@ -25,8 +25,6 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 **INSERTED · Art. 495i — Transitional provisions as regards the profit and loss attribution test under the alternative internal model approach for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32026R1221`
-
-**DISPUTED** — seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 495i is added, setting out transitional provisions on the profit and loss attribution test under the alternative internal model approach for market risk. [Art. 495i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495i)
 
@@ -41,19 +39,9 @@ It also provides that, for those trading desks, institutions shall consider the 
 > 1. By way of derogation from Article 325az(2), point (d), and until 31 December 2029, institutions may use the alternative internal model approach to calculate their own funds requirements for market risk for trading desks that do not meet the requirements laid down in Article 325bg.
 > 2. For the purposes of paragraph 1, institutions shall consider that, for the trading desks in scope, the theoretical changes in the value of those trading desks’ portfolios, based on the institutions’ risk measurement models, are close to the hypothetical changes in the value of those trading desks’ portfolios, based on the institutions’ pricing models.
 
-**INSERTED · Art. 495i-495v** · applies from: unknown
-
-*amended by* `32026R1221`
-
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
-
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
-
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
-
 **INSERTED · Art. 495j — Transitional operational relief measure on own funds requirements for non-modellable risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 A new Article 495j has been added, permitting institutions, by derogation from Articles 1(1) and 4(2) of Delegated Regulation (EU) 2022/2060 and until 31 December 2029, to treat as modellable a risk factor for which at least two verifiable prices have been identified over the specified observation periods. [Art. 495j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495j)
 
@@ -70,7 +58,7 @@ The new article also sets out how a liquidity horizon is assigned to such risk f
 
 **INSERTED · Art. 495k — Transitional provisions on data requirements for the assessment of modellability of new issuances** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 This new provision sets out transitional rules on the data institutions consider when assessing whether risk factors from recently issued or created instruments are modellable, departing from Article 1(2) and Article 4 of Delegated Regulation (EU) 2022/2060 until 31 December 2029. [Art. 495k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495k)
 
@@ -86,7 +74,7 @@ It specifies that the observation period for such new risk factors begins on the
 
 **INSERTED · Art. 495l — Transitional provisions on own funds requirements under the internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 A new Article 495l has been added, setting out a transitional rule that departs from Article 325bp(5), point (a), by requiring institutions to apply a multiplier equal to 0 to probability of default estimates used in calculating own funds requirements for default risk under the internal default risk model, for all issuers or obligors whose exposures would attract a 0 % risk weight under the alternative standardised approach. [Art. 495l, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495l)
 
@@ -100,7 +88,7 @@ The provision states that this treatment applies until 31 December 2029. [Art. 4
 
 **INSERTED · Art. 495m — Transitional provisions on the calculation frequency for the alternative internal model approach** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 This provision is new, adding transitional rules that let institutions applying the market risk own funds requirement calculation under Article 325ba(1) compute certain average values over the preceding 12 weeks rather than over the preceding 60 business days, until 31 December 2029. [Art. 495m, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495m)
 
@@ -115,7 +103,7 @@ It also allows institutions subject to the disclosure requirements in Article 45
 
 **INSERTED · Art. 495n — Transitional provisions on own funds requirements for positions in CIUs under the alternative internal model approach** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 This is a newly inserted article that creates temporary derogations from the look-through requirement of Article 325bh(1), point (i), for positions in CIUs under the alternative internal model approach. [Art. 495n, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495n)
 
@@ -134,7 +122,7 @@ It allows institutions, until 31 December 2029, to look through only at least 50
 
 **INSERTED · Art. 495o — Transitional provisions on own funds requirements for positions in CIUs under the alternative standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 A new Article 495o has been added, permitting institutions, as a derogation from Article 325j(1), point (a), and until 31 December 2029, to look through at least 50% of the underlying positions in certain CIUs measured by market value and to look through the remaining underlying positions on a quarterly rather than monthly basis. [Art. 495o, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495o)
 
@@ -152,7 +140,7 @@ It also states that, as a derogation from Article 325j(1a) and (3) and until 31 
 
 **INSERTED · Art. 495p — Transitional provisions on own funds requirements for residual risk add-on under the alternative standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 A new Article 495p is added, setting out transitional provisions under which institutions apply a multiplier of 0 to own funds requirements for residual risks calculated under Article 325u for certain instruments, namely those referencing future realised volatility, options exercisable on a finite set of predetermined dates, and options on the difference between two constant maturity swap rates in the same currency, provided in each case that they would not otherwise attract a residual risk add-on. [Art. 495p, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495p)
 
@@ -169,7 +157,7 @@ The text states this multiplier applies until 31 December 2029. [Art. 495p, v2](
 
 **INSERTED · Art. 495q — Transitional provisions on the calculation of the own funds requirements for default risk under the alternative standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 This is a newly inserted provision allowing institutions, until 31 December 2029, to assign the same maturity as the hedged derivative to cash equity positions that hedge derivative instruments, or a three-month maturity to equity derivative exposures, as a derogation from Article 325x(4). [Art. 495q, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495q)
 
@@ -183,7 +171,7 @@ This is a newly inserted provision allowing institutions, until 31 December 2029
 
 **INSERTED · Art. 495r — Transitional provisions on the calculation of own funds requirements under the alternative standardised approach for instruments subject to EU ETS carbon trading risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 A new Article 495r is added, setting out a transitional rule that departs from Article 325at(2) by requiring institutions to divide the tenor correlation parameter set out there by 99.1% when calculating own funds requirements for market risk under the alternative standardised approach for instruments subject to EU ETS carbon trading delta commodity risk. [Art. 495r, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495r)
 
@@ -199,7 +187,7 @@ The text states that this derogation applies until 31 December 2029. [Art. 495r,
 
 **INSERTED · Art. 495s — Transitional provisions on the phase-in of the own funds requirements under the alternative standardised approach and simplified standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 A new Article 495s has been added, setting out transitional multipliers of 0,9 applied until 31 December 2029 to the own funds requirements for market risk calculated under the sensitivities-based method referenced in Article 325h(4), and under the simplified standardised approach referenced in Article 325(2). [Art. 495s, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495s)
 
@@ -212,7 +200,7 @@ A new Article 495s has been added, setting out transitional multipliers of 0,9 a
 
 **INSERTED · Art. 495t — Transitional provisions on the treatment of instruments in the ACTP portfolio** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 This is a newly inserted article allowing institutions to choose to also apply the treatment set out in Article 325i(1), points (a) and (b), to positions included in the ACTP, by way of derogation from that provision. [Art. 495t, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495t)
 
@@ -228,7 +216,7 @@ The text states this option is available until 31 December 2029. [Art. 495t, v2]
 
 **INSERTED · Art. 495u — Transitional provisions on the derogation for small trading book business institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 This is a newly inserted article allowing an institution that qualifies for the small trading book business treatment to use the approach described elsewhere in the Regulation for calculating own funds requirements for market risk on non-trading book positions exposed to foreign exchange or commodity risk. [Art. 495u, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495u)
 
@@ -244,7 +232,7 @@ The provision states this option applies until 31 December 2029. [Art. 495u, v2]
 
 **INSERTED · Art. 495v — Transitional provisions on the application of a multiplier to own funds requirements for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32026R1221`
 
 Article 495v is a newly added provision setting out transitional rules allowing an institution to apply a multiplier to its own funds requirements for market risk until 31 December 2029, based on comparing calculations made under different versions of the Regulation. [Art. 495v, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20270101#art_495v)
 
