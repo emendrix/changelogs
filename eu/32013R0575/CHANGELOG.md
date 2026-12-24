@@ -21196,9 +21196,9 @@ The paragraphs describing the Commission's reporting duty by 31 December 2015 an
 ### `02013R0575-20191225` → `02013R0575-20200627`
 
 - **Act** `eu:32013R0575` · **In force** 2020-06-27 · **Detected** 2026-08-13
-- **Touched** 16 provisions — 13 substantive · 0 date-only · 3 with no text · **7 disputed**
-- **Diff** 5 inserted · 11 modified · 0 deleted · 0 renumbered · 0 deferred · 631 unchanged
-- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
+- **Touched** 16 provisions — 16 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Diff** 5 inserted · 10 modified · 1 deleted · 0 renumbered · 0 deferred · 621 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20191225` · `v2` = `02013R0575-20200627`
 
 ---
@@ -21269,15 +21269,42 @@ The introductory phrase of paragraph 4 was also tightened to specify that the de
 > (iii) other own funds reductions;
 > (iv) for institutions calculating risk-weighted exposure amounts using the Internal Ratings Based Approach, the absolute value of the amounts deducted pursuant to point (d) of Article 36(1) which relate to non-performing exposures, where the absolute value attributable to each non-performing exposure is determined by multiplying the amounts deducted pursuant to point (d) of Article 36(1) by the contribution of the expected loss amount for the non-performing exposure to total expected loss amounts for d […truncated by emendrix: 6143 characters omitted…]
 
-**MODIFIED · Art. 114** · applies from: unknown
+**MODIFIED · Art. 114 — Exposures to central governments or central banks** · applies from: unchanged
 
-*amended by* `32020R0873`
+*within* `AR 114 PA 6` · *amended by* `32020R0873`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 6, which set out a phased schedule of risk weights of 20%, 50%, and 100% for exposures indicated in Article 495(2) for the years 2018, 2019, and 2020 onwards, has been removed entirely. [Art. 114, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_114) [Art. 114, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_114)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20191225`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 114
+> Exposures to central governments or central banks
+> 1. Exposures to central governments and central banks shall be assigned a 100 % risk weight, unless the treatments set out in paragraphs 2 to 7 apply.
+> 2. Exposures to central governments and central banks for which a credit assessment by a nominated ECAI is available shall be assigned a risk weight in accordance with Table 1 which corresponds to the credit assessment of the ECAI in accordance with Article 136.
+> Table 1
+> Credit quality step 1 2 3 4 5 6
+> Risk weight 0 % 20 % 50 % 100 % 100 % 150 %
+> 3. Exposures to the ECB shall be assigned a 0 % risk weight.
+> 4. Exposures to Member States' central governments, and central banks denominated and funded in the domestic currency of that central government and central bank shall be assigned a risk weight of 0 %.
+> 6. For exposures indicated in Article 495(2):
+> (a) in 2018 the risk weight applied to the exposure values shall be 20 % of the risk weight assigned to these exposures in accordance with paragraph 2;
+> (b) in 2019 the risk weight applied to the exposure values shall be 50 % of the risk weight assigned to these exposures in accordance with paragraph 2;
+> (c) in 2020 and onwards the risk weight applied to the exposure values shall be 100 % of the risk weight assigned to these exposures in accordance with paragraph 2.
+> 7. When the competent authorities of a third country which apply supervisory and regulatory arrangements at least equivalent to those applied in the Union assign […truncated by emendrix: 882 characters omitted…]
+
+*after* (`02013R0575-20200627`)
+
+> Article 114
+> Exposures to central governments or central banks
+> 1. Exposures to central governments and central banks shall be assigned a 100 % risk weight, unless the treatments set out in paragraphs 2 to 7 apply.
+> 2. Exposures to central governments and central banks for which a credit assessment by a nominated ECAI is available shall be assigned a risk weight in accordance with Table 1 which corresponds to the credit assessment of the ECAI in accordance with Article 136.
+> Table 1
+> Credit quality step 1 2 3 4 5 6
+> Risk weight 0 % 20 % 50 % 100 % 100 % 150 %
+> 3. Exposures to the ECB shall be assigned a 0 % risk weight.
+> 4. Exposures to Member States' central governments, and central banks denominated and funded in the domestic currency of that central government and central bank shall be assigned a risk weight of 0 %.
+> 7. When the competent authorities of a third country which apply supervisory and regulatory arrangements at least equivalent to those applied in the Union assign a risk weight which is lower than that indicated in paragraphs 1 and 2 to exposures to their central government and central bank denominated and funded in the domestic currency, institutions may risk weight such exposures in the same manner.
+> For the purposes of this paragraph, the Commission may adopt, by way of implementing acts, and subject to the examination procedure referred to in Article 464(2), a decision as to whether a third country applies supervisory and regulatory arrangements at least equivalent t […truncated by emendrix: 367 characters omitted…]
 
 **MODIFIED · Art. 123 — Retail exposures** · applies from: unchanged
 
@@ -21350,15 +21377,27 @@ The reference to a 0% risk weight being assigned under Article 495(2) has been r
 > (ii) exposures to central governments and central banks are assigned a 0 % risk weight under Article 114(2) or (4);
 > (e) exposures of an institution to a counterparty which is i […truncated by emendrix: 2871 characters omitted…]
 
-**MODIFIED · Art. 467** · applies from: unknown
+**DELETED · Art. 467 — Unrealised losses measured at fair value** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32020R0873`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says INSERTED, the instruction parse says DELETED
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+Article 467, which set out a phased derogation from Article 35 allowing institutions to include only a percentage of unrealised losses on fair-valued assets or liabilities in Common Equity Tier 1 calculations between 1 January 2014 and 31 December 2017, along with the applicable percentage ranges and the related treatment for certain central government exposures, no longer appears in the text. [Art. 467, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_467)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+*before* (`02013R0575-20191225`)
+
+> Article 467
+> Unrealised losses measured at fair value
+> 1. By way of derogation from Article 35, during the period from 1 January 2014 to 31 December 2017 institutions shall include in the calculation of their Common Equity Tier 1 items only the applicable percentage of unrealised losses related to assets or liabilities measured at fair value, and reported on the balance sheet, excluding those referred to in Article 33 and all other unrealised losses reported as part of the profit and loss account.
+> 2. The applicable percentage for the purposes of paragraph 1 shall fall within following ranges:
+> (a) 20 % to 100 % during the period from 1 January 2014 to 31 December 2014;
+> (b) 40 % to 100 % during the period from 1 January 2015 to 31 December 2015;
+> (c) 60 % to 100 % during the period from 1 January 2016 to 31 December 2016; and
+> (d) 80 % to 100 % for the period from 1 January 2017 to 31 December 2017.
+> By way of derogation from paragraph 1, the competent authorities may, in cases where such treatment was applied before 1 January 2014, allow institutions not to include in any element of own funds unrealised gains or losses on exposures to central governments classified in the Available for Sale category of EU-endorsed IAS 39.
+> The treatment set out in the second subparagraph shall be applied until the Commission has adopted a regulation on the basis of Regulation (EC) No 1606/2002 endorsing the International Financial Reporting Standard replacing IAS 39.
+> 3. Competent authorities shall d […truncated by emendrix: 107 characters omitted…]
 
 **MODIFIED · Art. 468 — Temporary treatment of unrealised gains and losses measured at fair value through other comprehensive income in view of the COVID-19 pandemic** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -21437,15 +21476,33 @@ Paragraph 6's phase-in factors and date ranges are replaced with new percentages
 > A2,SA
 > the amount calculated in accord […truncated by emendrix: 18018 characters omitted…]
 
-**MODIFIED · Art. 495** · applies from: unknown
+**MODIFIED · Art. 495 — Treatment of equity exposures under the IRB Approach** · applies from: unchanged
 
-*amended by* `32020R0873`
+*within* `AR 495 PA 2` · *amended by* `32020R0873`
 
-**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
+Paragraph 2, which had set a rule for risk-weighting exposures to central governments or central banks of Member States denominated and funded in domestic currency until 31 December 2017 for purposes of Article 114(4), has been removed entirely, leaving the article to proceed directly from paragraph 1 to paragraph 3. [Art. 495, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_495) [Art. 495, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_495)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02013R0575-20191225`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 495
+> Treatment of equity exposures under the IRB Approach
+> 1. Until 31 December 2017, the competent authorities may, by way of derogation from Chapter 3 of Part Three, exempt from the IRB treatment certain categories of equity exposures held by institutions and EU subsidiaries of institutions in that Member State as at 31 December 2007. The competent authority shall publish the categories of equity exposures which benefit from such treatment in accordance with Article 143 of Directive 2013/36/EU.
+> The exempted position shall be measured as the number of shares as at 31 December 2007 and any additional share arising directly as a result of owning those holdings, provided that they do not increase the proportional share of ownership in a portfolio company.
+> If an acquisition increases the proportional share of ownership in a specific holding the part of the holding which constitutes the excess shall not be subject to the exemption. Nor shall the exemption apply to holdings that were originally subject to the exemption, but have been sold and then bought back.
+> Equity exposures subject to this provision shall be subject to the capital requirements calculated in accordance with the Standardised Approach under Part Three, Title II, Chapter 2 and the requirements set out in Title IV of Part Three, as applicable.
+> Competent authorities shall notify the Commission and EBA of the implementation of this paragraph.
+> 2. In the calculation of risk-weighted exposure amounts for the purpos […truncated by emendrix: 790 characters omitted…]
+
+*after* (`02013R0575-20200627`)
+
+> Article 495
+> Treatment of equity exposures under the IRB Approach
+> 1. Until 31 December 2017, the competent authorities may, by way of derogation from Chapter 3 of Part Three, exempt from the IRB treatment certain categories of equity exposures held by institutions and EU subsidiaries of institutions in that Member State as at 31 December 2007. The competent authority shall publish the categories of equity exposures which benefit from such treatment in accordance with Article 143 of Directive 2013/36/EU.
+> The exempted position shall be measured as the number of shares as at 31 December 2007 and any additional share arising directly as a result of owning those holdings, provided that they do not increase the proportional share of ownership in a portfolio company.
+> If an acquisition increases the proportional share of ownership in a specific holding the part of the holding which constitutes the excess shall not be subject to the exemption. Nor shall the exemption apply to holdings that were originally subject to the exemption, but have been sold and then bought back.
+> Equity exposures subject to this provision shall be subject to the capital requirements calculated in accordance with the Standardised Approach under Part Three, Title II, Chapter 2 and the requirements set out in Title IV of Part Three, as applicable.
+> Competent authorities shall notify the Commission and EBA of the implementation of this paragraph.
+> 3. EBA shall develop draft regulatory technical standards to specify t […truncated by emendrix: 393 characters omitted…]
 
 **INSERTED · Art. 500a — Temporary treatment of public debt issued in the currency of another Member State** · applies from: unknown (an inserted provision states its own application date only in prose)
 

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -15,22 +15,22 @@
   "diff_only": false,
   "summary": {
     "inserted": 5,
-    "modified": 11,
-    "deleted": 0,
+    "modified": 10,
+    "deleted": 1,
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 16,
-    "unchanged_units": 631,
-    "disputed": 7
+    "unchanged_units": 621,
+    "disputed": 5
   },
   "counts": {
     "touched": 16,
-    "substantive": 13,
+    "substantive": 16,
     "date_only": 0,
-    "textless": 3,
-    "disputed": 7,
+    "textless": 0,
+    "disputed": 5,
     "quoted": 0,
-    "unexplained": 3
+    "unexplained": 0
   },
   "changes": [
     {
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 47a PA 6 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -139,6 +140,7 @@
         "changed_within": [
           "AR 47c PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -248,11 +250,14 @@
           "version": "02013R0575-20200627",
           "location": "AR 114"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Exposures to central governments or central banks",
+        "before": "Article 114\nExposures to central governments or central banks\n1. Exposures to central governments and central banks shall be assigned a 100 % risk weight, unless the treatments set out in paragraphs 2 to 7 apply.\n2. Exposures to central governments and central banks for which a credit assessment by a nominated ECAI is available shall be assigned a risk weight in accordance with Table 1 which corresponds to the credit assessment of the ECAI in accordance with Article 136.\nTable 1\nCredit quality step 1 2 3 4 5 6\nRisk weight 0 % 20 % 50 % 100 % 100 % 150 %\n3. Exposures to the ECB shall be assigned a 0 % risk weight.\n4. Exposures to Member States' central governments, and central banks denominated and funded in the domestic currency of that central government and central bank shall be assigned a risk weight of 0 %.\n6. For exposures indicated in Article 495(2):\n(a) in 2018 the risk weight applied to the exposure values shall be 20 % of the risk weight assigned to these exposures in accordance with paragraph 2;\n(b) in 2019 the risk weight applied to the exposure values shall be 50 % of the risk weight assigned to these exposures in accordance with paragraph 2;\n(c) in 2020 and onwards the risk weight applied to the exposure values shall be 100 % of the risk weight assigned to these exposures in accordance with paragraph 2.\n7. When the competent authorities of a third country which apply supervisory and regulatory arrangements at least equivalent to those applied in the Union assign a risk weight which is lower than that indicated in paragraphs 1 and 2 to exposures to their central government and central bank denominated and funded in the domestic currency, institutions may risk weight such exposures in the same manner.\nFor the purposes of this paragraph, the Commission may adopt, by way of implementing acts, and subject to the examination procedure referred to in Article 464(2), a decision as to whether a third country applies supervisory and regulatory arrangements at least equivalent to those applied in the Union. In the absence of such a decision, until 1 January 2015, institutions may continue to apply the treatment set out in this paragraph to the exposures to the central government or central bank of the third country where the relevant competent authorities had approved the third country as eligible for that treatment before 1 January 2014.",
+        "after": "Article 114\nExposures to central governments or central banks\n1. Exposures to central governments and central banks shall be assigned a 100 % risk weight, unless the treatments set out in paragraphs 2 to 7 apply.\n2. Exposures to central governments and central banks for which a credit assessment by a nominated ECAI is available shall be assigned a risk weight in accordance with Table 1 which corresponds to the credit assessment of the ECAI in accordance with Article 136.\nTable 1\nCredit quality step 1 2 3 4 5 6\nRisk weight 0 % 20 % 50 % 100 % 100 % 150 %\n3. Exposures to the ECB shall be assigned a 0 % risk weight.\n4. Exposures to Member States' central governments, and central banks denominated and funded in the domestic currency of that central government and central bank shall be assigned a risk weight of 0 %.\n7. When the competent authorities of a third country which apply supervisory and regulatory arrangements at least equivalent to those applied in the Union assign a risk weight which is lower than that indicated in paragraphs 1 and 2 to exposures to their central government and central bank denominated and funded in the domestic currency, institutions may risk weight such exposures in the same manner.\nFor the purposes of this paragraph, the Commission may adopt, by way of implementing acts, and subject to the examination procedure referred to in Article 464(2), a decision as to whether a third country applies supervisory and regulatory arrangements at least equivalent to those applied in the Union. In the absence of such a decision, until 1 January 2015, institutions may continue to apply the treatment set out in this paragraph to the exposures to the central government or central bank of the third country where the relevant competent authorities had approved the third country as eligible for that treatment before 1 January 2014.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 114 PA 6"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -264,14 +269,15 @@
         "dates_added": [],
         "in_force": "2020-06-27",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -288,14 +294,47 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Paragraph 6, which set out a phased schedule of risk weights of 20%, 50%, and 100% for exposures indicated in Article 495(2) for the years 2018, 2019, and 2020 onwards, has been removed entirely.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20191225",
+                "location": "AR 114"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_114",
+              "label": "Art. 114, 02013R0575-20191225"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20200627",
+                "location": "AR 114"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_114",
+              "label": "Art. 114, 02013R0575-20200627"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -316,6 +355,7 @@
         "changed_within": [
           "AR 123 ALN 5"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -441,6 +481,7 @@
         "changed_within": [
           "AR 150 PA 1 ALN 1 PTA (d) PTI (ii)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -540,21 +581,22 @@
     },
     {
       "change": {
-        "change_type": "MODIFIED",
+        "change_type": "DELETED",
         "provision": {
           "act": {
             "corpus": "eu",
             "key": "32013R0575",
             "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
           },
-          "version": "02013R0575-20200627",
+          "version": "02013R0575-20191225",
           "location": "AR 467"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Unrealised losses measured at fair value",
+        "before": "Article 467\nUnrealised losses measured at fair value\n1. By way of derogation from Article 35, during the period from 1 January 2014 to 31 December 2017 institutions shall include in the calculation of their Common Equity Tier 1 items only the applicable percentage of unrealised losses related to assets or liabilities measured at fair value, and reported on the balance sheet, excluding those referred to in Article 33 and all other unrealised losses reported as part of the profit and loss account.\n2. The applicable percentage for the purposes of paragraph 1 shall fall within following ranges:\n(a) 20 % to 100 % during the period from 1 January 2014 to 31 December 2014;\n(b) 40 % to 100 % during the period from 1 January 2015 to 31 December 2015;\n(c) 60 % to 100 % during the period from 1 January 2016 to 31 December 2016; and\n(d) 80 % to 100 % for the period from 1 January 2017 to 31 December 2017.\nBy way of derogation from paragraph 1, the competent authorities may, in cases where such treatment was applied before 1 January 2014, allow institutions not to include in any element of own funds unrealised gains or losses on exposures to central governments classified in the Available for Sale category of EU-endorsed IAS 39.\nThe treatment set out in the second subparagraph shall be applied until the Commission has adopted a regulation on the basis of Regulation (EC) No 1606/2002 endorsing the International Financial Reporting Standard replacing IAS 39.\n3. Competent authorities shall determine and publish the applicable percentage in the ranges specified in points (a) to (d) of paragraph 2;",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -567,13 +609,15 @@
         "in_force": "2020-06-27",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -591,13 +635,33 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "dispute_reason": "kind_mismatch"
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 467, which set out a phased derogation from Article 35 allowing institutions to include only a percentage of unrealised losses on fair-valued assets or liabilities in Common Equity Tier 1 calculations between 1 January 2014 and 31 December 2017, along with the applicable percentage ranges and the related treatment for certain central government exposures, no longer appears in the text.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20191225",
+                "location": "AR 467"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_467",
+              "label": "Art. 467, 02013R0575-20191225"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -630,6 +694,7 @@
           "AR 468 PA 4 ALN 1 PTA (b)",
           "AR 468 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -819,6 +884,7 @@
           "AR 473a PA 9 ALN 3",
           "AR 473a PA 9 ALN 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -983,11 +1049,14 @@
           "version": "02013R0575-20200627",
           "location": "AR 495"
         },
-        "heading": null,
-        "before": null,
-        "after": null,
+        "heading": "Treatment of equity exposures under the IRB Approach",
+        "before": "Article 495\nTreatment of equity exposures under the IRB Approach\n1. Until 31 December 2017, the competent authorities may, by way of derogation from Chapter 3 of Part Three, exempt from the IRB treatment certain categories of equity exposures held by institutions and EU subsidiaries of institutions in that Member State as at 31 December 2007. The competent authority shall publish the categories of equity exposures which benefit from such treatment in accordance with Article 143 of Directive 2013/36/EU.\nThe exempted position shall be measured as the number of shares as at 31 December 2007 and any additional share arising directly as a result of owning those holdings, provided that they do not increase the proportional share of ownership in a portfolio company.\nIf an acquisition increases the proportional share of ownership in a specific holding the part of the holding which constitutes the excess shall not be subject to the exemption. Nor shall the exemption apply to holdings that were originally subject to the exemption, but have been sold and then bought back.\nEquity exposures subject to this provision shall be subject to the capital requirements calculated in accordance with the Standardised Approach under Part Three, Title II, Chapter 2 and the requirements set out in Title IV of Part Three, as applicable.\nCompetent authorities shall notify the Commission and EBA of the implementation of this paragraph.\n2. In the calculation of risk-weighted exposure amounts for the purposes of Article 114(4), until 31 December 2017 the same risk weight shall be assigned in relation to exposures to the central governments or central banks of Member States denominated and funded in the domestic currency of any Member State as would be applied to such exposures denominated and funded in their domestic currency.\n3. EBA shall develop draft regulatory technical standards to specify the conditions according to which competent authorities shall afford the exemption referred to in paragraph 1.\nEBA shall submit those draft regulatory technical standards to the Commission by 30 June 2014.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+        "after": "Article 495\nTreatment of equity exposures under the IRB Approach\n1. Until 31 December 2017, the competent authorities may, by way of derogation from Chapter 3 of Part Three, exempt from the IRB treatment certain categories of equity exposures held by institutions and EU subsidiaries of institutions in that Member State as at 31 December 2007. The competent authority shall publish the categories of equity exposures which benefit from such treatment in accordance with Article 143 of Directive 2013/36/EU.\nThe exempted position shall be measured as the number of shares as at 31 December 2007 and any additional share arising directly as a result of owning those holdings, provided that they do not increase the proportional share of ownership in a portfolio company.\nIf an acquisition increases the proportional share of ownership in a specific holding the part of the holding which constitutes the excess shall not be subject to the exemption. Nor shall the exemption apply to holdings that were originally subject to the exemption, but have been sold and then bought back.\nEquity exposures subject to this provision shall be subject to the capital requirements calculated in accordance with the Standardised Approach under Part Three, Title II, Chapter 2 and the requirements set out in Title IV of Part Three, as applicable.\nCompetent authorities shall notify the Commission and EBA of the implementation of this paragraph.\n3. EBA shall develop draft regulatory technical standards to specify the conditions according to which competent authorities shall afford the exemption referred to in paragraph 1.\nEBA shall submit those draft regulatory technical standards to the Commission by 30 June 2014.\nPower is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
         "previous_location": null,
-        "changed_within": [],
+        "changed_within": [
+          "AR 495 PA 2"
+        ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -999,14 +1068,15 @@
         "dates_added": [],
         "in_force": "2020-06-27",
         "applies_from": {
-          "kind": "unknown",
-          "reason": null
+          "kind": "unchanged"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "MODIFIED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -1023,14 +1093,47 @@
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Paragraph 2, which had set a rule for risk-weighting exposures to central governments or central banks of Member States denominated and funded in domestic currency until 31 December 2017 for purposes of Article 114(4), has been removed entirely, leaving the article to proceed directly from paragraph 1 to paragraph 3.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20191225",
+                "location": "AR 495"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_495",
+              "label": "Art. 495, 02013R0575-20191225"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32013R0575",
+                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
+                },
+                "version": "02013R0575-20200627",
+                "location": "AR 495"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_495",
+              "label": "Art. 495, 02013R0575-20200627"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1049,6 +1152,7 @@
         "after": "Article 500a\nTemporary treatment of public debt issued in the currency of another Member State\n1. By way of derogation from Article 114(2), until 31 December 2024, for exposures to the central governments and central banks of Member States, where those exposures are denominated and funded in the domestic currency of another Member State, the following apply:\n(a) until 31 December 2022, the risk weight applied to the exposure values shall be 0 % of the risk weight assigned to those exposures in accordance with Article 114(2);\n(b) in 2023, the risk weight applied to the exposure values shall be 20 % of the risk weight assigned to those exposures in accordance with Article 114(2);\n(c) in 2024, the risk weight applied to the exposure values shall be 50 % of the risk weight assigned to those exposures in accordance with Article 114(2).\n2. By way of derogation from Articles 395(1) and 493(4), competent authorities may allow institutions to incur exposures referred to in paragraph 1 of this Article, up to the following limits:\n(a) 100 % of the institution’s Tier 1 capital until 31 December 2023;\n(b) 75 % of the institution’s Tier 1 capital between 1 January and 31 December 2024;\n(c) 50 % of the institution’s Tier 1 capital between 1 January and 31 December 2025.\nThe limits referred to in points (a), (b) and (c) of the first subparagraph of this paragraph shall apply to exposure values after taking into account the effect of the credit risk mitigation in accordance with Articles 399 to 403.\n3. By way of derogation from point (ii) of point (d) of Article 150(1), after receiving the prior permission of the competent authorities and subject to the conditions laid down in Article 150, institutions may also apply the Standardised Approach to exposures to central governments and central banks, where those exposures are assigned a 0 % risk weight under paragraph 1 of this Article.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1170,6 +1274,7 @@
         "after": "Article 500b\nTemporary exclusion of certain exposures to central banks from the total exposure measure in view of the COVID-19 pandemic\n1. By way of derogation from Article 429(4), until 27 June 2021, an institution may exclude from its total exposure measure the following exposures to the institution’s central bank, subject to the conditions set out in paragraphs 2 and 3 of this Article:\n(a) coins and banknotes constituting legal currency in the jurisdiction of the central bank;\n(b) assets representing claims on the central bank, including reserves held at the central bank.\nThe amount excluded by the institution shall not exceed the daily average amount of the exposures listed in points (a) and (b) of the first subparagraph over the most recent full reserve maintenance period of the institution’s central bank.\n2. An institution may exclude the exposures listed in paragraph 1 where the institution’s competent authority has determined, after consultation with the relevant central bank, and publicly declared that exceptional circumstances exist that warrant the exclusion in order to facilitate the implementation of monetary policies.\nThe exposures to be excluded under paragraph 1 shall meet both of the following conditions:\n(a) they are denominated in the same currency as the deposits taken by the institution;\n(b) their average maturity does not significantly exceed the average maturity of the deposits taken by the institution.\nAn institution that excludes exposures to its central bank from its total exposure measure in accordance with paragraph 1 shall also disclose the leverage ratio it would have if it did not exclude those exposures.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1253,6 +1358,7 @@
         "after": "Article 500c\nExclusion of overshootings from the calculation of the back-testing addend in view of the COVID-19 pandemic\nBy way of derogation from Article 366(3), competent authorities may, in exceptional circumstances and in individual cases, permit institutions to exclude the overshootings evidenced by the institution’s back-testing on hypothetical or actual changes from the calculation of the addend set out in Article 366(3), provided that those overshootings do not result from deficiencies in the internal model and provided that they occurred between 1 January 2020 and 31 December 2021.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1355,6 +1461,7 @@
         "after": "Article 500d\nTemporary calculation of the exposure value of regular-way purchases and sales awaiting settlement in view of the COVID-19 pandemic\n1. By way of derogation from Article 429(4), until 27 June 2021, institutions may calculate the exposure value of regular-way purchases and sales awaiting settlement in accordance with paragraphs 2, 3 and 4 of this Article.\n2. Institutions shall treat cash related to regular-way sales and securities related to regular-way purchases which remain on the balance sheet until the settlement date as assets in accordance with point (a) of Article 429(4).\n3. Institutions that, in accordance with the applicable accounting framework, apply trade date accounting to regular-way purchases and sales which are awaiting settlement shall reverse out any offsetting between cash receivables for regular-way sales awaiting settlement and cash payables for regular-way purchases awaiting settlement allowed under that accounting framework. After institutions have reversed out the accounting offsetting, they may offset between those cash receivables and cash payables where the related regular-way sales and purchases are both settled on a delivery-versus-payment basis.\n4. Institutions that, in accordance with the applicable accounting framework, apply settlement date accounting to regular-way purchases and sales which are awaiting settlement shall include in the total exposure measure the full nominal value of commitments to pay related to regular-way purchases.\nInstitutions may offset the full nominal value of commitments to pay related to regular-way purchases by the full nominal value of cash receivables related to regular-way sales awaiting settlement only where both of the following conditions are met:\n(a) both the regular-way purchases and sales are settled on a delivery-versus-payment basis;\n(b) the financial assets bought and sold that are associated with cash payables and receivables are measured at fair value through profit or loss and included in the institution’s trading book.\n5. For the purposes of this Article, regular-way purchase or sale means a purchase or sale of a security under a contract for which the terms require the delivery of the security within the period established generally by law or convention in the marketplace concerned.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1467,6 +1574,7 @@
           "AR 501 PA 4",
           "AR 501 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [
           "2016-06-28"
@@ -1623,6 +1731,7 @@
           "AR 501a PA 2",
           "AR 501a PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
         "dates_removed": [],
         "dates_added": [],
@@ -1714,6 +1823,7 @@
         "after": "Article 518b\nReport on overshootings and supervisory powers to limit distributions\nBy 31 December 2021, the Commission shall report to the European Parliament and to the Council on whether exceptional circumstances that trigger serious economic disturbance in the orderly functioning and integrity of financial markets justify:\n(a) during such periods, permitting competent authorities to exclude from institutions’ market risk internal models overshootings that do not result from deficiencies in those models;\n(b) during such periods, granting additional binding powers to competent authorities to impose restrictions on distributions by institutions.\nThe Commission shall consider further measures, if appropriate.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1815,10 +1925,13 @@
         "units": [
           "AR 47a",
           "AR 47c",
+          "AR 114",
           "AR 123",
           "AR 150",
+          "AR 467",
           "AR 468",
           "AR 473a",
+          "AR 495",
           "AR 500a",
           "AR 500b",
           "AR 500c",
@@ -2417,23 +2530,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 13,
+        "left_units": 16,
         "right_units": 12,
-        "shared": 9,
-        "precision": 0.6923076923076923,
-        "recall": 0.75,
-        "f1": 0.7199999999999999,
-        "kind_mismatches": 0
+        "shared": 12,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571,
+        "kind_mismatches": 1
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 13,
+        "left_units": 16,
         "right_units": 13,
-        "shared": 9,
-        "precision": 0.6923076923076923,
-        "recall": 0.6923076923076923,
-        "f1": 0.6923076923076923,
+        "shared": 12,
+        "precision": 0.75,
+        "recall": 0.9230769230769231,
+        "f1": 0.8275862068965517,
         "kind_mismatches": 0
       },
       {
@@ -2469,31 +2582,6 @@
         ]
       },
       {
-        "unit": "AR 114",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
         "unit": "AR 123",
         "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
@@ -2514,15 +2602,20 @@
       },
       {
         "unit": "AR 467",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
+        "reason": "signals disagree on the kind of change",
         "observed_by": [
+          "structural_diff",
           "corpus_metadata",
           "instruction_parse"
         ],
-        "absent_from": [
-          "structural_diff"
-        ],
+        "absent_from": [],
         "kinds": [
+          [
+            "structural_diff",
+            [
+              "DELETED"
+            ]
+          ],
           [
             "corpus_metadata",
             [
@@ -2533,31 +2626,6 @@
             "instruction_parse",
             [
               "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 495",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "MODIFIED"
             ]
           ]
         ]
@@ -2601,11 +2669,7 @@
         ]
       }
     ],
-    "metadata_only_units": [
-      "AR 114",
-      "AR 467",
-      "AR 495"
-    ],
+    "metadata_only_units": [],
     "instruction_only_units": [
       "AR 429a"
     ]
@@ -2684,9 +2748,38 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 3,
+      "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 10399,
+        "output_tokens": 543,
+        "requests": 3,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
   "evidence": [
+    {
+      "location": "AR 114",
+      "occurrence": 0,
+      "digest": "sha256:8d10a3b9baf4226cffedfc61a86a420df714d72b5efa5a1b137860581cbf4c75"
+    },
+    {
+      "location": "AR 467",
+      "occurrence": 0,
+      "digest": "sha256:47901236920f95678b717dc07f10323524f8e64eedbfcd10082da3ae5a25cb5b"
+    },
+    {
+      "location": "AR 495",
+      "occurrence": 0,
+      "digest": "sha256:336dec9be170f371d740e305acd2b22ac86ed066bcabbdf9f2fc9a853aaabe87"
+    },
     {
       "location": "AR 501",
       "occurrence": 0,
