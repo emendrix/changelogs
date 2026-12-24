@@ -2578,8 +2578,8 @@ Table entries: 1 added, 0 amended, 0 removed: Entry 66
 
 - **Act** `eu:32006R1907` · **In force** 2016-10-11 · **Detected** 2026-08-13
 - **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **4 disputed**
-- **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 0 deferred · 153 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 0 deferred · 148 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20160714` · `v2` = `02006R1907-20161011`
 
 ---
@@ -2652,15 +2652,35 @@ That list has been replaced with only two points: a single cut-off value referen
 > (d) persistent, bioaccumulative and toxic (PBT) and very persistent and very bioaccumulative (vPvB) assessment.
 > 4. If, as a result of carrying out steps (a) to (d) of paragraph 3, the registrant concludes that the substance fulfils the criteria for any of the following hazard classes or categ […truncated by emendrix: 1712 characters omitted…]
 
+**MODIFIED · Art. 65 — Obligation of holders of authorisations** · applies from: unchanged
+
+*within* `AR 65 ALN 1`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+The only difference between the two versions is a spacing adjustment before the final period in the first sentence, with no wording added or removed. [Art. 65, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#art_65) [Art. 65, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20161011#art_65)
+
+*before* (`02006R1907-20160714`)
+
+> Article 65
+> Obligation of holders of authorisations
+> Holders of an authorisation, as well as downstream users referred to in Article 56(2) including the substances in a mixture, shall include the authorisation number on the label before they place the substance or a mixture containing the substance on the market for an authorised use without prejudice to Directive 67/548/EEC and Regulation (EC) No 1272/2008. This shall be done without delay once the authorisation number has been made publicly available in accordance with Article 64(9).
+
+*after* (`02006R1907-20161011`)
+
+> Article 65
+> Obligation of holders of authorisations
+> Holders of an authorisation, as well as downstream users referred to in Article 56(2) including the substances in a mixture, shall include the authorisation number on the label before they place the substance or a mixture containing the substance on the market for an authorised use without prejudice to Directive 67/548/EEC and Regulation (EC) No 1272/2008 . This shall be done without delay once the authorisation number has been made publicly available in accordance with Article 64(9).
+
 **MODIFIED · Annex I — GENERAL PROVISIONS FOR ASSESSING SUBSTANCES AND PREPARING CHEMICAL SAFETY REPORTS** · applies from: unchanged
 
 *within* `AN I SCT 7 SCT 10`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The only visible difference between the two versions is a formatting correction in section 7's format table, where the entry reading "emissionelease sources" is rendered as "emission/release sources." [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20161011#anx_I)
+The only discernible difference between the two versions is a typographical correction in the final subheading of section 7's report format, where a stray slash-less rendering of 'emissionelease' was corrected to read 'emission/release'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20161011#anx_I)
 
-No other wording in the Annex, including section 10, differs between the two texts as shown. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20161011#anx_I)
+No other wording in section 7 or section 10 of the Annex appears to have changed between the two texts shown. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20161011#anx_I)
 
 *before* (`02006R1907-20160714`)
 
@@ -2669,7 +2689,7 @@ No other wording in the Annex, including section 10, differs between the two tex
 > 0. INTRODUCTION
 > 0.1. The purpose of this Annex is to set out how manufacturers and importers are to assess and document that the risks arising from the substance they manufacture or import are adequately controlled during manufacture and their own use(s) and that others further down the supply chain can adequately control the risks. This Annex shall also apply adapted as necessary to producers and importers of articles required to make a chemical safety assessment as part of a registration.
 > 0.2. The chemical safety assessment shall be prepared by one or more competent person(s) who have appropriate experience and received appropriate training, including refresher training.
-> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessment of an importer shall address all identified uses. The chemical safety assessment shall consider the use of the substance on its own (including any major impurities and additives), in a mixture and in an article, as defined by the identified uses. The assessment shall consider all stages of the life-cycle of the substance resulting from the manufacture and identified uses. The chemical safety assessment shall be based on a comparison of the potential adverse effects of a substance with the known or reasonably foreseeable exposure of man and/or the environment to t […truncated by emendrix: 36351 characters omitted…]
+> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessment of an importer shall address all identified uses. The chemical safety assessment shall consider the use of the substance on its own (including any major impurities and additives), in a mixture and in an article, as defined by the identified uses. The assessment shall consider all stages of the life-cycle of the substance resulting from the manufacture and identified uses. The chemical safety assessment shall be based on a comparison of the potential adverse effects of a substance with the known or reasonably foreseeable exposure of man and/or the environment to t […truncated by emendrix: 36207 characters omitted…]
 
 *after* (`02006R1907-20161011`)
 
@@ -2678,7 +2698,7 @@ No other wording in the Annex, including section 10, differs between the two tex
 > 0. INTRODUCTION
 > 0.1. The purpose of this Annex is to set out how manufacturers and importers are to assess and document that the risks arising from the substance they manufacture or import are adequately controlled during manufacture and their own use(s) and that others further down the supply chain can adequately control the risks. This Annex shall also apply adapted as necessary to producers and importers of articles required to make a chemical safety assessment as part of a registration.
 > 0.2. The chemical safety assessment shall be prepared by one or more competent person(s) who have appropriate experience and received appropriate training, including refresher training.
-> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessment of an importer shall address all identified uses. The chemical safety assessment shall consider the use of the substance on its own (including any major impurities and additives), in a mixture and in an article, as defined by the identified uses. The assessment shall consider all stages of the life-cycle of the substance resulting from the manufacture and identified uses. The chemical safety assessment shall be based on a comparison of the potential adverse effects of a substance with the known or reasonably foreseeable exposure of man and/or the environment to t […truncated by emendrix: 36353 characters omitted…]
+> 0.3. The chemical safety assessment of a manufacturer shall address the manufacture of a substance and all the identified uses. The chemical safety assessment of an importer shall address all identified uses. The chemical safety assessment shall consider the use of the substance on its own (including any major impurities and additives), in a mixture and in an article, as defined by the identified uses. The assessment shall consider all stages of the life-cycle of the substance resulting from the manufacture and identified uses. The chemical safety assessment shall be based on a comparison of the potential adverse effects of a substance with the known or reasonably foreseeable exposure of man and/or the environment to t […truncated by emendrix: 36209 characters omitted…]
 
 **MODIFIED · Annex VII — STANDARD INFORMATION REQUIREMENTS FOR SUBSTANCES MANUFACTURED OR IMPORTED IN QUANTITIES OF ONE TONNE OR MORE This Annex shall apply to producers of articles that are required to register in accordance with Article 7 and to other downstream users that are required to carry out tests under this Regulation adapted as necessary.** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
@@ -2715,34 +2735,6 @@ The after text also adds a statement that in vivo skin sensitisation studies car
 > Any other relevant physicochemical, toxicological and ecotoxicological information that is available shall be provided. For substances not meeting the criteria in Annex III only the physicochemical requirements as set out in section 7 of this Annex are required.
 > Column 2 of this Annex lists specific rules according to which the required standard information may be omitted, replaced by other information, provided at a different stage or adapted in another way. If the conditions are met under which column 2 of this Annex allows adaptations, the registrant shall clearly state this fact and the reasons for each adaptation under the appropriate headings in the registration dossier.
 > In addition to these specific rules, a registrant may adapt the required […truncated by emendrix: 13116 characters omitted…]
-
-**MODIFIED · Annex XVII — RESTRICTIONS ON THE MANUFACTURE, PLACING ON THE MARKET AND USE OF CERTAIN DANGEROUS SUBSTANCES, MIXTURES AND ARTICLES** · applies from: unchanged
-
-*within* `AN XVII APP 4`
-
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
-
-Table entries: 0 added, 1 amended (1 only in spacing, dash forms or accents), 0 removed: Index No 649-093-00-5
-
-*No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
-
-*before* (`02006R1907-20160714`)
-
-> ANNEX XVII
-> RESTRICTIONS ON THE MANUFACTURE, PLACING ON THE MARKET AND USE OF CERTAIN DANGEROUS SUBSTANCES, MIXTURES AND ARTICLES
-> For substances which have been incorporated in this Annex as a consequence of restrictions adopted in the framework of Directive 76/769/EEC (Entries 1 to 58), the restrictions shall not apply to storage, keeping, treatment, filling into containers, or transfer from one container to another of these substances for export, unless the manufacture of the substances is prohibited.
-> OJ L 256, 7.9.1987, p. 42.OJ L 147, 9.6.1975, p. 40.OJ L 37, 13.2.2003, p. 19.OJ L 263, 9.10.2007, p. 1.OJ L 171, 9.7.2003, p. 1.OJ L 124, 9.5.2002, p. 1.OJ L 24, 29.1.2008, p. 8.OJ L 104, 8.4.2004, p. 1.OJ L 399, 30.12.1989, p. 18.OJ L 304, 21.11.2003, p. 1.OJ L 121, 15.5.1993, p. 20.OJ L 270, 21.10.2003, p. 1.OJ L 365, 31.12.1994, p. 10.OJ L 326, 29.12.1969, p. 36.Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Column 1
-> Designation of the substance, of the group of substances or of the mixture Column […truncated by emendrix: 555177 characters omitted…]
-
-*after* (`02006R1907-20161011`)
-
-> ANNEX XVII
-> RESTRICTIONS ON THE MANUFACTURE, PLACING ON THE MARKET AND USE OF CERTAIN DANGEROUS SUBSTANCES, MIXTURES AND ARTICLES
-> For substances which have been incorporated in this Annex as a consequence of restrictions adopted in the framework of Directive 76/769/EEC (Entries 1 to 58), the restrictions shall not apply to storage, keeping, treatment, filling into containers, or transfer from one container to another of these substances for export, unless the manufacture of the substances is prohibited.
-> OJ L 256, 7.9.1987, p. 42.OJ L 147, 9.6.1975, p. 40.OJ L 37, 13.2.2003, p. 19.OJ L 263, 9.10.2007, p. 1.OJ L 171, 9.7.2003, p. 1.OJ L 124, 9.5.2002, p. 1.OJ L 24, 29.1.2008, p. 8.OJ L 104, 8.4.2004, p. 1.OJ L 399, 30.12.1989, p. 18.OJ L 304, 21.11.2003, p. 1.OJ L 121, 15.5.1993, p. 20.OJ L 270, 21.10.2003, p. 1.OJ L 365, 31.12.1994, p. 10.OJ L 326, 29.12.1969, p. 36.Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (OJ L 174, 1.7.2011, p. 88).Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (OJ L 334, 17.12.2010, p. 17).
-> Column 1
-> Designation of the substance, of the group of substances or of the mixture Column […truncated by emendrix: 555463 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02006R1907-20161011 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02006R1907-20160714 -->
