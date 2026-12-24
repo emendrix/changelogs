@@ -752,7 +752,7 @@
       "updated_on": "2026-12-24",
       "schema_version": "1.3",
       "path": "eu/32008R1272/changes/02008R1272-20200101.json",
-      "sha256": "afcff487da5a28eeccb3dfecc42eda71a618af02fe20ab4469397bf4004932e9",
+      "sha256": "cdd22fd375dcfb5f8527b65aea304722bfb90726d3b1190a181f2966517604a0",
       "diff_only": false,
       "counts": {
         "touched": 4,
@@ -767,6 +767,10 @@
         {
           "kind": "tables",
           "repaired_on": "2026-10-17"
+        },
+        {
+          "kind": "evidence",
+          "repaired_on": "2026-12-24"
         },
         {
           "kind": "evidence",
