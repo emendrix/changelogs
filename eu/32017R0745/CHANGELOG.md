@@ -309,9 +309,11 @@ Instead, the obligation for all Member States to apply the procedure is now tied
 
 **MODIFIED · Art. 120 — Transitional provisions** · applies from: unchanged
 
-*within* `AR 120 PA 13` · *amended by* `32024R1860`
+*within* `AR 120 PA 13`, `AR 120 PA 8` · *amended by* `32024R1860`
 
-The after text adds a new paragraph 13 stating that Article 10a also applies to devices referred to in paragraphs 3a and 3b of Article 120, a provision not present in the before text. [Art. 120, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_120)
+Paragraph 8, which set out transitional compliance arrangements under Directives 90/385/EEC and 93/42/EEC tied to deadlines in Article 123(3), has been removed entirely. [Art. 120, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_120) [Art. 120, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_120)
+
+A new paragraph 13 has been added, stating that Article 10a also applies to devices referred to in paragraphs 3a and 3b of this Article. [Art. 120, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_120)
 
 *before* (`02017R0745-20230320`)
 
@@ -329,17 +331,17 @@ The after text adds a new paragraph 13 stating that Article 10a also applies to 
 > 1. From 26 May 2021, any publication of a notification in respect of a notified body in accordance with Directives 90/385/EEC and 93/42/EEC shall become void.
 > 2. Certificates issued by notified bodies in accordance with Directives 90/385/EEC and 93/42/EEC prior to 25 May 2017 shall remain valid until the end of the period indicated on the certificate, except for certificates issued in accordance with Annex 4 to Directive 90/385/EEC or Annex IV to Directive 93/42/EEC which shall become void at the latest on 27 May 2022.
 > Certificates issued by notified bodies in accordance with Directives 90/385/EEC and 93/42/EEC from 25 May 2017 that were still valid on 26 May 2021 and that have not been withdrawn afterwards shall remain valid after the end of the period indicated on the certificate until the date set out in paragraph 3a of this Article applicable for the relevant risk class of the devices. Certificates issued by notified bodies in accordance with those Directives from 25 May 2017 that were still valid on 26 May 2021 and that have expired before 20 March 2023 shall be considered to be valid until the dates set out in paragraph 3a of this Article only if one of the following conditions is fulfilled:
-> (a) before the date of expiry of the certificate, the manufacturer and a notified body have signed a written agreement in accordance with Section 4.3, second subparagraph, of Annex VII to this Regulation for the conformity assessment in respect of […truncated by emendrix: 8857 characters omitted…]
+> (a) before the date of expiry of the certificate, the manufacturer and a notified body have signed a written agreement in accordance with Section 4.3, second subparagraph, of Annex VII to this Regulation for the conformity assessment in respect of […truncated by emendrix: 7892 characters omitted…]
 
 **MODIFIED · Art. 122 — Repeal** · applies from: unchanged
 
 *within* `AR 122 ALN 1` · *amended by* `32024R1860`
 
-The list of exceptions to the repeal of Directives 90/385/EEC and 93/42/EEC has been restructured, consolidating what were previously four separate indents covering vigilance, clinical investigation, registration and certificate notification provisions into two combined indents that merge the corresponding provisions of both Directives together. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_122)
+The four separate exception bullets covering vigilance and clinical-investigation obligations under both Directive 90/385/EEC and Directive 93/42/EEC, and the two bullets covering registration and certificate-notification obligations under those Directives, have each been merged into a single combined bullet for each category, now referring jointly to both Directives rather than listing them in separate items. [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122) [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_122)
 
-The repeal dates for these merged exceptions are no longer expressed as fixed offsets tied to Article 123(3)(d) alone, but instead as applying, as applicable, from the date referred to in Article 123(3)(d) in respect of the application of the obligations and requirements relating to specific electronic systems listed in Article 33(2), with different points of that Article assigned to each of the two merged indents. [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122) [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_122)
+The repeal dates for these merged categories are no longer expressed as "the later of the dates referred to in point (d) of Article 123(3)" or "18 months after" that date, but instead tie the repeal date to the date in Article 123(3), point (d), as applicable to specific electronic systems listed in Article 33(2), points (e) and (f) for the vigilance/clinical-investigation category and points (a) to (d) for the registration/certificate category. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_122)
 
-The final indent repealing Article 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC with effect from 24 April 2020 remains unchanged. [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_122)
+The bullet repealing Article 9(9) of Directive 90/385/EEC and Article 11(13) of Directive 93/42/EEC with effect from 24 April 2020 remains unchanged in both versions. [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_122) [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_122)
 
 *before* (`02017R0745-20230320`)
 
@@ -348,8 +350,8 @@ The final indent repealing Article 9(9) of Directive 90/385/EEC and Article 11(1
 > Without prejudice to Article 120(3) to (3e) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:
 > Articles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
 > Article 10a, point (a) of Article 10b(1) and Article 11(5) of Directive 90/385/EEC, and the obligations relating to registration of devices and economic operators, and to certificate notifications, provided for in the corresponding Annexes, which are repealed with effect from 18 months after the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
-> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation; and
-> Art […truncated by emendrix: 1199 characters omitted…]
+> Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation;
+> Article […truncated by emendrix: 1195 characters omitted…]
 
 *after* (`02017R0745-20240709`)
 
@@ -361,11 +363,13 @@ The final indent repealing Article 9(9) of Directive 90/385/EEC and Article 11(1
 
 **MODIFIED · Art. 123 — Entry into force and date of application** · applies from: unchanged
 
-*within* `AR 123 PA 3 ALN 1 PTA (d)`, `AR 123 PA 3 ALN 1 PTA (e)`, `AR 123 PA 3 ALN 1 PTA (e) PTI (i)`, `AR 123 PA 3 ALN 1 PTA (e) PTI (ii)`, `AR 123 PA 3 ALN 1 PTA (ea)`, `AR 123 PA 3 ALN 1 PTA (eb)`, `AR 123 PA 3 ALN 1 PTA (ec)` · *amended by* `32024R1860`
+*within* `AR 123 PA 3 ALN 1 PTA (d)`, `AR 123 PA 3 ALN 1 PTA (e)`, `AR 123 PA 3 ALN 1 PTA (e) PTI (i)`, `AR 123 PA 3 ALN 1 PTA (e) PTI (ii)`, `AR 123 PA 3 ALN 1 PTA (ea)`, `AR 123 PA 3 ALN 1 PTA (eb)`, `AR 123 PA 3 ALN 1 PTA (ec)`, `AR 123 PA 3 ALN 1 PTA (h)` · *amended by* `32024R1860`
 
-Point (d) no longer conditions the Eudamed-related application date on Eudamed failing to be fully functional by 26 May 2021, and instead ties the start of obligations for each electronic system referred to in Article 33(2) to six months after publication of the functionality notice under Article 34(3), with Article 56(5) and Article 78(1) to (13) added to the list of provisions affected and the reference to the six-month period in point (e) removed from this point. [Art. 123, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_123) [Art. 123, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_123)
+Point (d) now ties the application of Eudamed-related obligations to a notice confirming that the relevant electronic system referred to in Article 33(2) is functional and meets its functional specifications, rather than to Eudamed being 'fully functional' on 26 May 2021, and it adds Article 78(1) to (13) and Article 56(5) to the listed provisions while adjusting the wording on continued application of Directives 90/385/EEC and 93/42/EEC. [Art. 123, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_123) [Art. 123, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_123)
 
-Point (e), which previously set a fixed 18-month rule for Article 29(4) and Article 56(5), is replaced with new obligations on manufacturers to enter certain device information in Eudamed within 12 months of the relevant notice, and new points (ea), (eb) and (ec) are added imposing further time-linked obligations on notified bodies and manufacturers regarding certificate entry, summary and notification uploads, and device registration tied to PSUR and vigilance reporting. [Art. 123, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_123)
+Point (e), which previously set a timeline for Article 29(4) and Article 56(5) based on point (d) dates, is replaced with new manufacturer registration obligations tied to a 12-month deadline from the notice under Article 34(3), with sub-points (i) and (ii) specifying covered devices, and three new points (ea), (eb) and (ec) are introduced covering notified body entry obligations, summary and notification obligations, and registration duties linked to PSUR and vigilance reporting. [Art. 123, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_123) [Art. 123, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_123)
+
+Point (h), which set 26 May 2027 as the application date for the procedure in Article 78 without prejudice to Article 78(14), is removed, with the corresponding Article 78 timing now folded into the list under point (d). [Art. 123, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20230320#art_123) [Art. 123, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20240709#art_123)
 
 *before* (`02017R0745-20230320`)
 
@@ -421,7 +425,7 @@ Point (e), which previously set a fixed 18-month rule for Article 29(4) and Arti
 > Article 55(1),
 > Article 56(5),
 > Articles 70 to 77,
-> Article 78(1) to (13), without prejudice to Article 78(14) […truncated by emendrix: 4022 characters omitted…]
+> Article 78(1) to (13), without prejudice to Article 78(14) […truncated by emendrix: 3915 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02017R0745-20240709 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02017R0745-20230320 -->
