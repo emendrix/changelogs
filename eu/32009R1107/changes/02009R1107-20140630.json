@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -20,17 +20,17 @@
     "renumbered": 0,
     "deferred": 0,
     "touched_units": 1,
-    "unchanged_units": 89,
-    "disputed": 1
+    "unchanged_units": 88,
+    "disputed": 0
   },
   "counts": {
     "touched": 1,
-    "substantive": 0,
+    "substantive": 1,
     "date_only": 0,
-    "textless": 1,
-    "disputed": 1,
+    "textless": 0,
+    "disputed": 0,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 0
   },
   "changes": [
     {
@@ -42,14 +42,15 @@
             "key": "32009R1107",
             "display_name": "Regulation (EC) No 1107/2009 of the European Parliament and of the Council of 21 October 2009 concerning the placing of plant protection products on the market and repealing Council Directives 79/117/EEC and 91/414/EEC"
           },
-          "version": "02009R1107-20140630",
+          "version": "02009R1107-20130701",
           "location": "AR 76"
         },
-        "heading": null,
-        "before": null,
+        "heading": "Expenditure by the Commission",
+        "before": "Article 76\nExpenditure by the Commission\n1. The Commission may incur expenditure for activities contributing to the aims of this Regulation including the organisation of the following:\n(a) development of a harmonised system, including an appropriate database, for gathering and storing all information concerning active substances, safeners, synergists, co-formulants, plant protection products and adjuvants and for making such information available to the Member States, producers and other interested parties;\n(b) performance of studies needed to prepare and develop further legislation on the placing on the market and use of plant protection products and adjuvants;\n(c) performance of studies needed to harmonise procedures, decision-making criteria and data requirements;\n(d) coordination, if necessary by electronic means, of cooperation between Member States, the Commission and the Authority and measures to facilitate work sharing;\n(e) development and maintenance of a coordinated electronic submission and evaluation system aimed at promoting electronic document exchange and work sharing between the applicants, the Member States, the Commission and the Authority;\n(f) development of guidance to facilitate the day-to-day application of this Regulation;\n(g) travel and subsistence expenses that Member States’ experts incur as a result of the Commission appointing them to assist its experts in the framework of control activities laid down under Article 68;\n(h) training of control staff;\n(i) financing of other measures needed to ensure application of the Regulation adopted under Article 68.\n2. The appropriations required under paragraph 1 shall be subject to authorisation by the budgetary authority each financial year.",
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -62,13 +63,15 @@
         "in_force": "2014-06-30",
         "applies_from": {
           "kind": "unknown",
-          "reason": null
+          "reason": "a deleted provision has no application date to move"
         },
         "signals": {
           "structural_diff": {
-            "status": "absent",
+            "status": "observed",
             "detail": "structural_diff",
-            "change_types": []
+            "change_types": [
+              "DELETED"
+            ]
           },
           "corpus_metadata": {
             "status": "observed",
@@ -83,13 +86,34 @@
             ]
           }
         },
-        "disputed": true
+        "disputed": false,
+        "dispute_reason": null
       },
-      "outcome": "unexplained",
-      "sentences": [],
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "Article 76, which authorised the Commission to incur expenditure for activities such as harmonised data systems, studies, cooperation coordination, electronic submission systems, guidance development, travel costs for appointed experts, training of control staff, and other measures tied to Article 68, has been removed entirely, along with the provision that such appropriations required annual budgetary authority authorisation.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32009R1107",
+                  "display_name": "Regulation (EC) No 1107/2009 of the European Parliament and of the Council of 21 October 2009 concerning the placing of plant protection products on the market and repealing Council Directives 79/117/EEC and 91/414/EEC"
+                },
+                "version": "02009R1107-20130701",
+                "location": "AR 76"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20130701#art_76",
+              "label": "Art. 76, 02009R1107-20130701"
+            }
+          ]
+        }
+      ],
       "applicability_note": null,
-      "unexplained": "the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed",
-      "unexplained_kind": "nothing_to_explain"
+      "unexplained": "",
+      "unexplained_kind": ""
     }
   ],
   "corroboration": {
@@ -104,7 +128,9 @@
       {
         "signal": "structural_diff",
         "available": true,
-        "units": [],
+        "units": [
+          "AR 76"
+        ],
         "note": null,
         "claims": []
       },
@@ -155,23 +181,23 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 0,
+        "left_units": 1,
         "right_units": 1,
-        "shared": 0,
+        "shared": 1,
         "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "kind_mismatches": 0
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 1
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 0,
+        "left_units": 1,
         "right_units": 1,
-        "shared": 0,
+        "shared": 1,
         "precision": 1.0,
-        "recall": 0.0,
-        "f1": 0.0,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 0
       },
       {
@@ -186,30 +212,9 @@
         "kind_mismatches": 1
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 76",
-        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
-        "observed_by": [
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "structural_diff"
-        ],
-        "kinds": [
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      }
-    ],
-    "metadata_only_units": [
-      "AR 76"
-    ]
+    "disagreements": [],
+    "metadata_only_units": [],
+    "instruction_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -271,7 +276,27 @@
         "schema_repairs": 0
       },
       "coordinates_checked": false
+    },
+    {
+      "kind": "evidence",
+      "repaired_on": "2026-12-24",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 2832,
+        "output_tokens": 188,
+        "requests": 1,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": true
     }
   ],
-  "evidence": []
+  "evidence": [
+    {
+      "location": "AR 76",
+      "occurrence": 0,
+      "digest": "sha256:e4eae7687734b35c72a589990db023d03ccbae04c6baeb7dd0db56e5df757516"
+    }
+  ]
 }

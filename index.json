@@ -67,15 +67,15 @@
       "key": "32009R1107",
       "title": "Regulation (EC) No 1107/2009 of the European Parliament and of the Council of 21 October 2009 concerning the placing of plant protection products on the market and repealing Council Directives 79/117/EEC and 91/414/EEC",
       "index": "eu/32009R1107/index.json",
-      "index_sha256": "f81346733c9b9e7c0a80de4261641f226fac6d41f4d86d5c4272dc3d22e12c02",
+      "index_sha256": "53de30eda3fc5c4065ede221a684e6360afff9b21d12e4cfe0de66addd9e85e1",
       "events": 9,
       "changes": 17,
       "provisions": 14,
-      "disputed": 1,
+      "disputed": 0,
       "newest_version": "02009R1107-20260616",
       "newest_in_force": "2026-06-16",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-10-17"
+      "updated_on": "2026-12-24"
     },
     {
       "corpus": "eu",

@@ -612,22 +612,32 @@ New text also addresses naturally occurring substances and substances used for c
 ### `02009R1107-20130701` → `02009R1107-20140630`
 
 - **Act** `eu:32009R1107` · **In force** 2014-06-30 · **Detected** 2026-09-04
-- **Touched** 1 provisions — 0 substantive · 0 date-only · 1 with no text · **1 disputed**
-- **Diff** 0 inserted · 0 modified · 1 deleted · 0 renumbered · 0 deferred · 89 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 0 modified · 1 deleted · 0 renumbered · 0 deferred · 88 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02009R1107-20130701` · `v2` = `02009R1107-20140630`
 
 ---
 
-**DELETED · Art. 76** · applies from: unknown
+**DELETED · Art. 76 — Expenditure by the Commission** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32014R0652`
 
-**DISPUTED** — seen by corpus metadata, the instruction parse, not by the structural diff
+Article 76, which authorised the Commission to incur expenditure for activities such as harmonised data systems, studies, cooperation coordination, electronic submission systems, guidance development, travel costs for appointed experts, training of control staff, and other measures tied to Article 68, has been removed entirely, along with the provision that such appropriations required annual budgetary authority authorisation. [Art. 76, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1107-20130701#art_76)
 
-*No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
+*before* (`02009R1107-20130701`)
 
-*No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
+> Article 76
+> Expenditure by the Commission
+> 1. The Commission may incur expenditure for activities contributing to the aims of this Regulation including the organisation of the following:
+> (a) development of a harmonised system, including an appropriate database, for gathering and storing all information concerning active substances, safeners, synergists, co-formulants, plant protection products and adjuvants and for making such information available to the Member States, producers and other interested parties;
+> (b) performance of studies needed to prepare and develop further legislation on the placing on the market and use of plant protection products and adjuvants;
+> (c) performance of studies needed to harmonise procedures, decision-making criteria and data requirements;
+> (d) coordination, if necessary by electronic means, of cooperation between Member States, the Commission and the Authority and measures to facilitate work sharing;
+> (e) development and maintenance of a coordinated electronic submission and evaluation system aimed at promoting electronic document exchange and work sharing between the applicants, the Member States, the Commission and the Authority;
+> (f) development of guidance to facilitate the day-to-day application of this Regulation;
+> (g) travel and subsistence expenses that Member States’ experts incur as a result of the Commission appointing them to assist its experts in the framework of control activities laid down under Article 68;
+> (h) training of control staff […truncated by emendrix: 237 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1107-20140630 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1107-20130701 -->
