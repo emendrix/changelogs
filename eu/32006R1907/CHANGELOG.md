@@ -981,7 +981,7 @@ Table entries: 20 added, 0 amended, 0 removed: Index No 014-048-00-5, Index No 6
 
 - **Act** `eu:32006R1907` · **In force** 2021-12-12, 2021-12-14, 2022-01-08 · **Detected** 2026-08-13
 - **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **0 disputed**
-- **Diff** 0 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
+- **Diff** 0 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 146 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20211001` · `v2` = `02006R1907-20220108`
 
@@ -1053,11 +1053,11 @@ In section 9, a new sentence was added to the adsorption/desorption screening ad
 
 *within* `AN IX`, `AN IX SCT 7`, `AN IX SCT 8`, `AN IX SCT 9` · *amended by* `32021R0979`
 
-The introductory text gains a new paragraph on test methods that offer flexibility in study design, stating that testing shall be performed at appropriately high dose levels and requiring justification if dose selection is limited by physicochemical properties or biological effects. [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20220108#anx_IX)
+A new paragraph was added to the general introductory text requiring that, where a test method allows flexibility in study design such as dose level selection, the chosen design must ensure data adequate for hazard identification and risk assessment, that testing be performed at appropriately high dose levels, and that any limitation on dose selection be justified. [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20220108#anx_IX)
 
-In section 7, the dissociation constant adaptation rule gains an added ground concerning substances lacking a dissociable chemical group, and the viscosity entry adds a requirement to determine kinematic viscosity at 40 degrees Celsius for hydrocarbon substances. [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20220108#anx_IX)
+In section 7, an added condition allows dispensing with the dissociation constant study where the substance's structure shows no dissociable chemical group, and a new requirement specifies that kinematic viscosity for hydrocarbon substances be determined at 40 degrees Celsius. [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20220108#anx_IX)
 
-In sections 8 and 9, wording on repeated dose toxicity, reproductive toxicity classification criteria, nanoform toxicokinetic investigations, and bioaccumulation and adsorption waiver conditions has been revised and expanded with additional classification references and new limits on waiving studies based solely on octanol-water partition coefficient. [Annex IX, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20211001#anx_IX) [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20220108#anx_IX)
+In sections 8 and 9, the short-term repeated dose toxicity study requirement (8.6.1) was removed, several waiver and classification criteria were reworded (including references to STOT RE categories, germ cell mutagenicity and carcinogenicity classification categories, and toxicokinetic data standards), the nanoform toxicokinetics requirement for repeated dose toxicity was narrowed and qualified, and new restrictions were added on waiving bioaccumulation and adsorption/desorption studies based solely on octanol-water partition coefficient for surface-active or ionisable substances. [Annex IX, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20211001#anx_IX) [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20220108#anx_IX)
 
 *before* (`02006R1907-20211001`)
 
@@ -1075,7 +1075,7 @@ In sections 8 and 9, wording on repeated dose toxicity, reproductive toxicity cl
 > This Annex shall apply to producers of articles that are required to register in accordance with Article 7 and to other downstream users that are required to carry out tests under this Regulation adapted as necessary.
 > At the level of this Annex, the registrant must submit a proposal and a time schedule for fulfilling the information requirements of this Annex in accordance with Article 12(1)(d).
 > Column 1 of this Annex establishes the standard information required for all substances manufactured or imported in quantities of 100 tonnes or more in accordance with Article 12(1)(d). Accordingly, the information required in column 1 of this Annex is additional to that required in column 1 of Annexes VII and VIII. Any other relevant physicochemical, toxicological and ecotoxicological information that is available shall be provided. Column 2 of this Annex lists specific rules according to which the registrant may propose to omit the required standard information, replace it by other information, provide it at a later stage or adapt it in another way. If the conditions are met under which column 2 of this Annex allows an adaptation to be proposed, the registrant shall clearly state this fact and the reasons for proposing each adaptation under the appropriate headings in the registration dossier.
-> Without prejudice to the information submitted for other forms, any relev […truncated by emendrix: 18460 characters omitted…]
+> Without prejudice to the information submitted for other forms, any relev […truncated by emendrix: 18099 characters omitted…]
 
 **MODIFIED · Annex X — STANDARD INFORMATION REQUIREMENTS FOR SUBSTANCES MANUFACTURED OR IMPORTED IN QUANTITIES OF 1000 TONNES OR MORE This Annex shall apply to producers of articles that are required to register in accordance with Article 7 and to other downstream users that are required to carry out tests under this Regulation adapted as necessary.** · applies from: unchanged
 
