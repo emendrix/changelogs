@@ -772,15 +772,17 @@ Part 2 also gains three new entries, numbered 5, 6 and 7 in the text shown, cove
 
 ---
 
-**MODIFIED · Annex I — ANNEX I** · applies from: unchanged
+**MODIFIED · Annex I — LIST OF CHEMICALS** · applies from: unchanged
 
 *within* `AN I` · *amended by* `32019R0330`
 
-Table entries: 43 added, 23 amended, 0 removed: "Acetochlor", "Alachlor", "Aldicarb", "All tributyltin compounds, including:", "Amitrole", "Asulam", "Beta-cypermethrin", "Carbofuran", "Chloropicrin", "Dichlorvos" and 56 more
+Table entries: 43 added, 22 amended, 8 removed: "Acetochlor", "Alachlor", "Aldicarb", "All tributyltin compounds, including:", "Amitrole", "Asulam", "Beta-cypermethrin", "Bifenthrin", "Carbofuran", "Chloropicrin" and 63 more
 
-Annex I gained numerous new chemical entries across Parts 1, 2 and 3, including substances such as Acetochlor, Amitrole, Asulam, Beta-cypermethrin, Chloropicrin, DPX KE 459, Fipronil, Flufenoxuron, Iprodione, Isoproturon, Linuron, Maneb, Naled, Orthosulfamuron, Picoxystrobin, Propargite, Triasulfuron and Short-chain chlorinated paraffins, none of which appeared in the prior text. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20190501#anx_I)
+Part 1 of the list gained new chemical entries such as Acetochlor, Amitrole, Asulam, Beta-cypermethrin, Chloropicrin, DPX KE 459, Fipronil, Flufenoxuron, Iprodione, Isoproturon, Linuron, Maneb, Naled, Orthosulfamuron, Picoxystrobin, Propargite and Triasulfuron, alongside updated CN codes for several existing substances including Alachlor, Aldicarb, Carbofuran, Dichlorvos, Diphenylamine, Trichlorfon and the tributyltin compounds. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20190501#anx_I)
 
-A number of existing entries in Parts 1 through 3 had their CN or HS codes, subcategories, or use-limitation markings revised, for example Alachlor, Aldicarb, Carbofuran, Dichlorvos, Diphenylamine, Endosulfan, the tributyltin compound group, and Trichlorfon, compared with the corresponding entries in the earlier annex. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20190501#anx_I)
+Part 2 likewise added corresponding new entries for the same group of chemicals and updated CN codes and use-limitation markings for items such as Fipronil, Flufenoxuron, Isoproturon and the triorganostannic entries. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20190501#anx_I)
+
+Part 3 was expanded with additional substances, including Alachlor, Aldicarb, Carbofuran, Endosulfan and Short-chain chlorinated paraffins, and the HS codes and category markings for the tributyltin compounds and Trichlorfon were revised, none of which appeared in the earlier version. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20180401#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20190501#anx_I)
 
 *before* (`02012R0649-20180401`)
 
@@ -795,8 +797,7 @@ A number of existing entries in Parts 1 through 3 had their CN or HS codes, subc
 > Sub-category: p(1) — pesticide in the group of plant protection products, p(2) — other pesticide including biocides. i(1) — industrial chemical for professional use and i(2) — industrial chemical for public use.
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
-> This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 26803 characters omitted…]
+> Except motor fuels subject to Directive 98/70/EC of the European Parliament and of the Council of 13 October 1998 relating to the quality of petrol and diesel fuels […truncated by emendrix: 26028 characters omitted…]
 
 *after* (`02012R0649-20190501`)
 
@@ -811,10 +812,9 @@ A number of existing entries in Parts 1 through 3 had their CN or HS codes, subc
 > Sub-category: p(1) — pesticide in the group of plant protection products, p(2) — other pesticide including biocides. i(1) — industrial chemical for professional use and i(2) — industrial chemical for public use.
 > Use limitation: sr — severe restriction, b — ban (for the sub-category or sub-categories concerned) according to Union legislation.
 > This entry does not affect the existing entry for cis-1,3-dichloropropene (CAS No 10061-01-5).
-> This entry does not affect the existing entry for soluble liquid formulations of methamidophos that exceed 600 g active ingredient/l.
-> Except motor fuels subject to […truncated by emendrix: 28990 characters omitted…]
+> Except motor fuels subject to Directive 98/70/EC of the European Parliament and of the Council of 13 October 1998 relating to the quality of petrol and diesel fuels […truncated by emendrix: 27844 characters omitted…]
 
-**MODIFIED · Annex V — ANNEX V** · applies from: unchanged
+**MODIFIED · Annex V — Chemicals and articles subject to export ban** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32019R0330`
 
