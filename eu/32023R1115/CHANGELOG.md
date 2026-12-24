@@ -26,11 +26,11 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AN I` · *dates* +2001-11-06 +2004-03-31 +2018-12-11 +2027-12-30 · *amended by* `32026R2102`
 
-The later text adds species and scope clarifications for cattle, oil palm and rubber, stating which genera and species the Regulation applies to and which it excludes, and it adds an exclusion for bamboo, rattan and other woody materials from the wood commodity category. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20260918#anx_I)
+The revised Annex I adds species-specific scope clarifications for cattle, oil palm and rubber, and a statement excluding bamboo, rattan and other non-woody materials from the wood commodity category, along with two new exemptions for product samples and products used for testing or research purposes. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20260918#anx_I)
 
-It also adds a new exclusion for negligible-value samples and for products undergoing examination, analysis or testing, together with references to Directive 2001/83/EC, Regulation (EC) No 726/2004 and Regulation (EU) 2019/6. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20260918#anx_I)
+The table of commodity codes and product descriptions is substantially expanded and restructured compared to the earlier version, with many new or split tariff codes, added exclusions for waste, used or second-hand goods, single-use packaging, and medicinal-product uses, and several entries marked to apply only from 30 December 2027. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20260918#anx_I)
 
-The commodity tables are expanded with numerous new or restated CN/HS codes and product descriptions, many carrying added parenthetical exclusions such as for waste, used or second-hand products, or single-use packing materials, and several entries carry a note that they apply from a later date. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20260918#anx_I)
+The later text also adds references to Directive 2001/83/EC, Regulation (EC) No 726/2004 and Regulation (EU) 2019/6 that were not present before. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20260918#anx_I)
 
 *before* (`02023R1115-20251226`)
 
@@ -48,7 +48,7 @@ The commodity tables are expanded with numerous new or restated CN/HS codes and 
 > ex160250 Other prepared or preserved meat, meat offal, blood, of cattle
 > ex4101 Raw hides and skins of cattle (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split
 > ex4104 Tanned or crust hides and skins of cattle, without hair on, whether or not split, but not further prepared
-> ex4107 Leather of cattle, further prepared after tanning or crusting, including parchment-dressed leather, without hair on, whether or not split, other than leather of heading 411 […truncated by emendrix: 6515 characters omitted…]
+> ex4107 Leather of cattle, further prepared after tanning or crusting, including parchment-dressed leather, without hair on, whether or not split, other than leather of heading 411 […truncated by emendrix: 6383 characters omitted…]
 
 *after* (`02023R1115-20260918`)
 
@@ -59,7 +59,7 @@ The commodity tables are expanded with numerous new or restated CN/HS codes and 
 > This Regulation only applies to cattle of the genus Bos and its sub-generas: Bos, Bibos, Novibos, and Poephagus falling under HS subheadings 010221 and 010229. It does not apply to buffalo (Syncerus genus) or bison (Bison genus) or any other live bovine animals.
 > This Regulation applies to oil palm of Elaeis spp. (including Elaeis guineensis). It does not apply to babassu oil from genus Attalea spp. (including Attalea speciosa) and other vegetable oils from other palm tree species.
 > This Regulation applies to rubber of Hevea brasiliensis. It does not apply to balata, gutta-percha, guayule, chicle and similar natural gums produced with other species and to synthetic rubber products.
-> This Regulation does not apply to bamboo, rattan and other materials of a woody nature and therefore it does also not apply to relevant products listed under the re […truncated by emendrix: 21239 characters omitted…]
+> This Regulation does not apply to bamboo, rattan and other materials of a woody nature and therefore it does also not apply to relevant products listed under the re […truncated by emendrix: 20445 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02023R1115-20260918 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02023R1115-20251226 -->
