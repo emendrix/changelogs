@@ -3334,9 +3334,9 @@ Both texts are shown truncated partway through the substance listing table, so a
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-Both the before and after texts of Annex III section 1 are truncated in the material provided, and within the visible portion the only textual difference is a small formatting change to the H220 entry heading, where an en-dash spacing variant was adjusted. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_III)
+Comparing the visible portions of Annex III section 1 in both versions, the only textual variation found is a single punctuation change in the H270 entry's heading line, where a space before the en-dash was adjusted. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_III)
 
-All of the hazard statement codes, language entries, and translated phrases shown remain identical between the two versions as far as the text extends. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_III)
+Both texts are cut off before the end of section 1, so any further differences beyond the truncation point cannot be described here. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_III)
 
 *before* (`02008R1272-20220301`)
 
@@ -3351,9 +3351,7 @@ All of the hazard statement codes, language entries, and translated phrases show
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -3367,7 +3365,12 @@ All of the hazard statement codes, language entries, and translated phrases show
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 183774 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 180375 characters omitted…]
 
 *after* (`02008R1272-20221217`)
 
@@ -3382,9 +3385,7 @@ All of the hazard statement codes, language entries, and translated phrases show
 > In order to indicate the route of administration or exposure the combined hazard statements in Table 1.2 may be used.
 > Table 1.1
 > Hazard statements for physical hazards
-> The codification system for GHS hazard statements is still under discussion in the UN Committee of Experts and therefore amendments might be needed.
-> H200
-> Language 2.1 — Explosives, Unstable explosives
+> H200 Language 2.1 — Explosives, Unstable explosives
 > BG Нестабилен експлозив.
 > ES Explosivo inestable.
 > CS Nestabilní výbušnina.
@@ -3398,19 +3399,24 @@ All of the hazard statement codes, language entries, and translated phrases show
 > HR Nestabilni eksplozivi.
 > IT Esplosivo instabile.
 > LV Nestabili sprādzienbīstami materiāli.
-> LT Nestabilios sprog […truncated by emendrix: 183775 characters omitted…]
+> LT Nestabilios sprogios medžiagos.
+> HU Instabil robbanóanyagok.
+> MT Splussivi instabbli.
+> NL Instabiele ontplofbare stof.
+> PL Materiały wybuchowe niestabilne.
+> PT Explosivo i […truncated by emendrix: 180376 characters omitted…]
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
 *within* `AN VI SCT 3` · *amended by* `32021R0849`
 
-Table entries: 23 added, 53 amended (15 only in spacing, dash forms or accents), 2 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 006-069-00-3, Index No 006-076-00-1, Index No 015-113-00-0, Index No 028-007-00-4, Index No 029-002-00-X and 68 more
+Table entries: 23 added, 53 amended (15 only in spacing, dash forms or accents), 3 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 006-069-00-3, Index No 006-076-00-1, Index No 015-113-00-0, Index No 015-192-00-1, Index No 028-007-00-4 and 69 more
 
-In the visible portion of Section 3's table, several boron entries have been altered: the boric acid entry (005-007-00-2) and the diboron trioxide entry (005-008-00-8) drop the specific-concentration-limit notes and percentage thresholds for Repr. 1B / H360FD that appeared in the earlier text. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_VI)
+The entries for boric acid, diboron trioxide and related borate substances were consolidated and reworded: the earlier versions carried percentage-based specific concentration limit footnotes for Repr. 1B/H360FD classification, and separate entries existed for disodium tetraborate anhydrous, its hydrate forms and the decahydrate and pentahydrate variants, each with their own concentration-limit notes. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_VI)
 
-Entry 005-011-00-4, previously listed as disodium tetraborate anhydrous with two separate related entries for the decahydrate and pentahydrate forms (005-011-01-1 and 005-011-02-9), is replaced by a single consolidated entry combining tetraboron disodium heptaoxide hydrate, disodium tetraborate anhydrous, orthoboric acid sodium salt, disodium tetraborate decahydrate and disodium tetraborate pentahydrate as five components with corresponding EC and CAS numbers, without the earlier percentage-based concentration limit notes. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_VI)
+In the later text these separate borate entries are merged into a single combined entry covering the hydrate, anhydrous and other hydrated forms together, and the specific concentration limit notes that previously accompanied the boric acid and diboron trioxide entries are no longer present. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_VI)
 
-Because the provided texts are truncated partway through the table, only these changes within the shown fragment of Section 3 can be described, and any further differences elsewhere in the section cannot be determined from what was given. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_VI)
+The visible text is truncated before the end of Table 3, so further differences beyond these entries cannot be described. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_VI)
 
 *before* (`02008R1272-20220301`)
 
@@ -3423,7 +3429,7 @@ Because the provided texts are truncated partway through the table, only these c
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2017103 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1087132 characters omitted…]
 
 *after* (`02008R1272-20221217`)
 
@@ -3436,7 +3442,7 @@ Because the provided texts are truncated partway through the table, only these c
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2024412 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1094320 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02008R1272-20221217 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02008R1272-20220301 -->
