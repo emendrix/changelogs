@@ -2206,11 +2206,11 @@ The remainder of the visible text, including the truncated portion, appears unch
 
 Table entries: 1 added, 1 amended, 0 removed: Reference number 32, Reference number 60
 
-The preamble gains two new notes tied to entry 32, one cross-referencing Annex III entry 310 and the other giving two dates, 27 November 2019 and 27 February 2020, concerning cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one that do not comply with the stated conditions. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_V)
+The preamble gains new footnote text referencing Annex III entry 310 and setting out market placement and availability dates of 27 November 2019 and 27 February 2020 for cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one that do not comply with stated conditions. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_V)
 
-Entry 32 itself is rewritten from a single unrestricted 0,5% maximum concentration for Climbazole into four separate product-type rows (hair lotions, face creams, foot care products, and rinse-off shampoo) each with its own maximum concentration of 0,2% or 0,5%. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190813#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_V)
+Entry 32, for Climbazole, changes from a single undifferentiated maximum concentration of 0,5 % with no product-type breakdown into four separate product categories—hair lotions, face creams, foot care products, and rinse-off shampoo—each with its own maximum concentration of 0,2 %, 0,2 %, 0,2 % and 0,5 % respectively. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190813#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_V)
 
-A new entry 60 for Hydroxyethoxyphenyl Butanone is added at the end of the list, with its CAS and EC numbers and a maximum concentration of 0,7%. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_V)
+A new entry 60 is added for 4-(3-ethoxy-4-hydroxyphenyl)butan-2-one, identified as Hydroxyethoxyphenyl Butanone, with CAS number 569646-79-3, EC number 933-435-8, and a maximum concentration of 0,7 %. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_V)
 
 *before* (`02009R1223-20190813`)
 
@@ -2223,7 +2223,6 @@ A new entry 60 for Hydroxyethoxyphenyl Butanone is added at the end of the list,
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For use other than as a preservative, see Annex III, No. 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
 > For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
@@ -2233,7 +2232,8 @@ A new entry 60 for Hydroxyethoxyphenyl Butanone is added at the end of the list,
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on […truncated by emendrix: 13627 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, […truncated by emendrix: 13117 characters omitted…]
 
 *after* (`02009R1223-20191127`)
 
@@ -2246,7 +2246,6 @@ A new entry 60 for Hydroxyethoxyphenyl Butanone is added at the end of the list,
 > 2. All finished products containing substances in this Annex and which release formaldehyde must be labelled with the warning contains formaldehyde where the concentration of formaldehyde in the finished product exceeds 0,05 %
 > For use other than as a preservative, see Annex III, No. 98.
 > Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.
-> For use other than as a preservative, see Annex III, No. 13.
 > For use other than as a preservative, see Annex III. No. 101.
 > For use other than as a preservative, see Annex III, No. 99.
 > For use other than as a preservative, see Annex III, No. 100.
@@ -2256,7 +2255,8 @@ A new entry 60 for Hydroxyethoxyphenyl Butanone is added at the end of the list,
 > For use other than as a preservative, see Annex III, No. 65.
 > Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.
 > Solely for products which might be used for children under 3 years of age.
-> Concerns any products aimed to be applied on […truncated by emendrix: 14299 characters omitted…]
+> Concerns any products aimed to be applied on a large part of the body.
+> For other uses than preservatives, […truncated by emendrix: 13789 characters omitted…]
 
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
@@ -2264,11 +2264,11 @@ A new entry 60 for Hydroxyethoxyphenyl Butanone is added at the end of the list,
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 27a
 
-The entry for Titanium Dioxide (nano) under reference number 27a now lists three additional permitted coating combinations, each specifying maximum concentrations of the coating substances, alongside the previously listed coating agents. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_VI)
+In entry 27a for Titanium Dioxide (nano), the list of permitted coatings now also allows three additional coating combinations: Silica with Cetyl Phosphate, Alumina with Manganese Dioxide, and Alumina with Triethoxycaprylylsilane, each with specified maximum concentrations. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_VI)
 
-A new restriction has been added stating that face products containing Titanium Dioxide (nano) coated with the Alumina and Manganese Dioxide combination are not to be used on the lips. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_VI)
+A new restriction has been added stating that face products containing Titanium Dioxide (nano) coated with the Alumina and Manganese Dioxide combination are not to be used on the lips, and the condition text for Manganese Dioxide coating itself also notes it is not to be used in lip products. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_VI)
 
-The earlier version of the entry for reference number 27a did not include these additional coating combinations or the lip-use restriction. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190813#anx_VI)
+The corresponding entry in the earlier version contained none of these added coating combinations or the lip-use restriction, listing only the original set of coatings and conditions for entry 27a. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190813#anx_VI)
 
 *before* (`02009R1223-20190813`)
 
@@ -2284,7 +2284,7 @@ The earlier version of the entry for reference number 27a did not include these 
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5982 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 5910 characters omitted…]
 
 *after* (`02009R1223-20191127`)
 
@@ -2300,7 +2300,7 @@ The earlier version of the entry for reference number 27a did not include these 
 > a b c d e f g h i
 > 1 2 N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate Camphor Benzalkonium Methosulfate 52793-97-2 258-190-8 6 % 3 Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester/Homosalate Homosalate 118-56-9 204-260-8 10 % 4 2-Hydroxy-4-methoxybenzophenone/Oxybenzone Benzophenone-3 131-57-7 205-031-5 6 % Not more than 0,5 % to protect product formulation Contains Benzophenone-3
 > 5 Moved or deleted
-> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 6505 characters omitted…]
+> 6 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole Phenylbenzimidazole Sulfonic Acid 27503-81-7 248-502-0 8 %(a […truncated by emendrix: 6433 characters omitted…]
 <!-- emendrix:entry-end b7f4a1c2-9e3d 02009R1223-20191127 -->
 
 <!-- emendrix:entry b7f4a1c2-9e3d 02009R1223-20190813 -->
