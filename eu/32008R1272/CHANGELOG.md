@@ -1239,9 +1239,9 @@ The remaining list of hazard categories in that point is otherwise the same, wit
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-In paragraph 3, the reference to information excluded from the supplier's discretion was changed from paragraphs 1, 2 and 6 to 9 to just paragraphs 1 and 2. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#art_25)
+In paragraph 3, the reference to the exceptions covered by the provision was changed from "paragraphs 1, 2 and 6 to 9" to "paragraphs 1 and 2", narrowing the list of excluded paragraphs cited. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#art_25)
 
-The wording of the cross-reference to Article 17(1) points (a) to (g) was also slightly altered, dropping a comma before the point range. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#art_25)
+The reference to Article 17(1) was also reformatted slightly, from "Article 17(1), points (a) to (g)" to "Article 17(1) (a) to (g)", without any change in the points referenced. [Art. 25, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_25) [Art. 25, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#art_25)
 
 *before* (`02008R1272-20241210`)
 
@@ -1253,7 +1253,7 @@ The wording of the cross-reference to Article 17(1) points (a) to (g) was also s
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1, 2 and 6 to 9, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1), points (a) to (g), and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any othe […truncated by emendrix: 2445 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any othe […truncated by emendrix: 2161 characters omitted…]
 
 *after* (`02008R1272-20250201`)
 
@@ -1265,7 +1265,7 @@ The wording of the cross-reference to Article 17(1) points (a) to (g) was also s
 > 2. A statement shall be included in the section for supplemental information on the label where a substance or mixture classified as hazardous falls within the scope of Directive 91/414/EEC.
 > The statement shall be worded in accordance with Part 4 of Annex II and Part 3 of Annex III to this Regulation.
 > 3. The supplier may include supplemental information in the section for supplemental information on the label other than that referred to in paragraphs 1 and 2, provided that that information does not make it more difficult to identify the label elements referred to in Article 17(1) (a) to (g) and that it provides further details and does not contradict or cast doubt on the validity of the information specified by those elements.
-> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 2428 characters omitted…]
+> 4. Statements such as non-toxic, non-harmful, non-polluting, ecological or any other statements indicating that the substance or mixture is not hazardous or any other statements that […truncated by emendrix: 2144 characters omitted…]
 
 **MODIFIED · Art. 29 — Exemptions from labelling and packaging requirements** · applies from: unchanged
 
@@ -1552,11 +1552,11 @@ The provision requiring that distance sales offers clearly and visibly display t
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-Section 1.5.1.2 no longer refers to the signal words or to the trade name or designation for mixtures; it now requires only that the inner packaging label carry hazard pictograms, the product identifier referred to in Article 18, and the name and telephone number of the supplier. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_I)
+Section 1.5.1.2 was shortened: it no longer refers to signal words or to the product identifier and trade name provisions of Article 18(2) and 18(3)(a), and instead simply requires the inner packaging label to contain hazard pictograms, the product identifier under Article 18, and the supplier's name and telephone number. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_I)
 
-Section 1.5.2.4.1 has been restructured from a set of three lettered conditions with an extensive list of excluded hazard classes and categories into three simpler lettered conditions covering only the 10 ml content limit, supply for scientific research, development or quality control, and containment within compliant outer packaging. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_I)
+Section 1.5.2.4.1 was restructured from a set of three alternative conditions, including a detailed list of excluded hazard classes and categories in point (b) and a cross-reference to Part 1 or 2 of Annex II, into a single set of three cumulative conditions limited to the 10 ml content limit, supply for scientific research or quality control, and outer packaging meeting Article 17. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_I)
 
-Section 1.6, which had listed supplemental information referred to in Article 25(3) as label elements that may be provided on a digital label only, is no longer present in this part of the text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_I)
+Section 1.6, which in the earlier text allowed supplemental information under Article 25(3) to be provided only on a digital label, no longer appears in the later text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_I)
 
 *before* (`02008R1272-20241210`)
 
@@ -1577,7 +1577,7 @@ Section 1.6, which had listed supplemental information referred to in Article 25
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 372509 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 371941 characters omitted…]
 
 *after* (`02008R1272-20250201`)
 
@@ -1598,7 +1598,7 @@ Section 1.6, which had listed supplemental information referred to in Article 25
 > 1.1.0. Cooperation to meet the requirements in this Regulation
 > Suppliers in a supply chain shall cooperate to meet the requirements for classification, labelling and packaging set out in this Regulation.
 > Suppliers in an industry sector may cooperate to manage the transitional arrangements in Article 61 for substances and mixtures placed on the market.
-> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 371185 characters omitted…]
+> Suppliers in an industry sector may cooperate through formation of a network or by other means to share data and expertise when classifying substances and mixtures in accordance with Title II of […truncated by emendrix: 370617 characters omitted…]
 
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
@@ -1606,9 +1606,9 @@ Section 1.6, which had listed supplemental information referred to in Article 25
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-Section 3.4, which set out conditions for supplying hazardous substances or mixtures via refill stations, has been removed entirely from Annex II Part 3. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_II)
+Section 3.4, which had set out conditions for supplying hazardous substances or mixtures via refill stations, is no longer present in the later text. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_II)
 
-Part 5's heading changed from naming a list of hazardous substances and mixtures to describing itself as setting up such a list, and its content was shortened to a single line referring to ready mixed cement and concrete in the wet state, dropping the earlier text about the filling-station pump labelling requirements. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_II)
+Part 5 is shortened from a heading describing a list plus three paragraphs covering ready mixed cement and concrete and filling-station pump labelling requirements, to a heading without the word "list" followed only by a single sentence naming ready mixed cement and concrete in the wet state, with the filling-station pump provisions no longer appearing. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_II)
 
 *before* (`02008R1272-20241210`)
 
@@ -1623,14 +1623,12 @@ Part 5's heading changed from naming a list of hazardous substances and mixtures
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 19424 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 19035 characters omitted…]
 
 *after* (`02008R1272-20250201`)
 
@@ -1645,14 +1643,12 @@ Part 5's heading changed from naming a list of hazardous substances and mixtures
 > 1. PART 1: SUPPLEMENTAL HAZARD INFORMATION
 > The statements set out in sections 1.1 and 1.2 shall be assigned in accordance with Article 25(1) to substances and mixtures classified for physical, health or environmental hazards.
 > 1.1. Physical properties
-> 1.1.1. EUH001 — Explosive when dry
-> For explosive substances and mixtures as referred to in section 2.1 of Annex I, placed on the market wetted with water or alcohols or diluted with other substances to suppress their explosive properties.
-> 1.1.2. EUH006 — Explosive with or without contact with air
-> For substances and mixtures which are unstable at ambient temperatures, such as acetylene.
 > 1.1.1. EUH014 — Reacts violently with water
 > For substances and mixtures which react violently with water, such as acetyl chloride, alkali metals, titanium tetrachloride.
 > 1.1.2. EUH018 — In use, may form flammable/explosive vapour-air mixture
-> For substances and mixtures not classified as flammable themselves, which may form fla […truncated by emendrix: 15876 characters omitted…]
+> For substances and mixtures not classified as flammable themselves, which may form flammable/explosive vapour-air mixtures. For substances this might be the case for halogenated hydrocarbons and for mixtures this might be the case due to a volatile flammable component or due to the loss of a volatile non-flammable component.
+> 1.1.3. EUH019 — May form explosive peroxides
+> For substances and mixtures which may form explosive peroxides during storage, such as diethyl ether, 1 […truncated by emendrix: 15487 characters omitted…]
 
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
@@ -1660,11 +1656,9 @@ Part 5's heading changed from naming a list of hazardous substances and mixtures
 
 Table entries: 0 added, 4 amended, 0 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 607-230-00-6
 
-Several boron entries in Table 3 (boric acid, diboron trioxide, tetraboron disodium heptaoxide hydrate and related salts) now carry a Note 11 reference in the Notes column, which was absent for these entries before. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VI)
+In the entries for boric acid, diboron trioxide, tetraboron disodium heptaoxide and related borate substances, the Notes column now shows the reference 11 where it was previously blank. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VI)
 
-The entry for tetraboron disodium heptaoxide hydrate and its related salts also gained an added semicolon separating the listed salt names. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VI)
-
-The remainder of the text supplied is truncated, so no further differences beyond these can be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VI)
+The text provided is truncated, so any further differences in the remainder of Annex VI section 3 beyond these entries cannot be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VI)
 
 *before* (`02008R1272-20241210`)
 
@@ -1677,7 +1671,7 @@ The remainder of the text supplied is truncated, so no further differences beyon
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2035656 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1105344 characters omitted…]
 
 *after* (`02008R1272-20250201`)
 
@@ -1690,7 +1684,7 @@ The remainder of the text supplied is truncated, so no further differences beyon
 > 1.1. Information listed for each entry
 > 1.1.1. Numbering of entries and identification of a substance
 > 1.1.1.1. Index numbers
-> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 2035677 characters omitted…]
+> Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1105365 characters omitted…]
 
 **MODIFIED · Annex VIII — HARMONISED INFORMATION RELATING TO EMERGENCY HEALTH RESPONSE AND PREVENTATIVE MEASURES** · applies from: unchanged
 
