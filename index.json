@@ -937,7 +937,7 @@
       "key": "32023R1230",
       "title": "Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC of the European Parliament and of the Council and Council Directive 73/361/EEC (Text with EEA relevance)",
       "index": "eu/32023R1230/index.json",
-      "index_sha256": "dea1405abbeaa9b1eb4541fd0a514c100d480443d71f5741bd35b75ac3fa2494",
+      "index_sha256": "fda92a08182d61a6dc86125b6a2bb7bfc3b5ff74adaacd0a873f811149acf567",
       "events": 3,
       "changes": 16,
       "provisions": 15,
@@ -945,7 +945,7 @@
       "newest_version": "02023R1230-20260727",
       "newest_in_force": "2026-07-27",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",

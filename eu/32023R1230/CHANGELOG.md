@@ -246,7 +246,7 @@ It also newly provides that market surveillance authorities are to make best eff
 ### `32023R1230` → `02023R1230-20230629`
 
 - **Act** `eu:32023R1230` · **In force** not stated · **Detected** 2026-08-12
-- **Touched** 7 provisions — 7 substantive · 0 date-only · **0 disputed**
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 59 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32023R1230` · `v2` = `02023R1230-20230629`
@@ -256,6 +256,8 @@ It also newly provides that market surveillance authorities are to make best eff
 **MODIFIED · Art. 6 — Categories of machinery and related products listed in Annex I subject to relevant conformity assessment procedures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 6 PA 9 ALN 1`, `AR 6 PA 10 ALN 4` · *dates* -2024-07-14 -2025-07-14 +2024-07-20 +2025-07-20
+
+*The consolidated text marks every new edit here as a correction (32023R1230R(01)), not as an amendment.*
 
 The deadline in paragraph 9 for Member States to provide the data and information referred to in paragraph 5 was changed from 14 July 2025 to 20 July 2025. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_6)
 
@@ -283,6 +285,8 @@ The deadline in paragraph 10 for the Commission to adopt the first implementing 
 
 *within* `AR 47 PA 2 ALN 1` · *dates* -2023-07-13 +2023-07-19
 
+*The consolidated text marks every new edit here as a correction (32023R1230R(01)), not as an amendment.*
+
 The only change is the start date for the five-year delegation period, which moved from 13 July 2023 to 19 July 2023. [Art. 47, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_47) [Art. 47, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_47)
 
 *before* (`32023R1230`)
@@ -309,6 +313,8 @@ The only change is the start date for the five-year delegation period, which mov
 
 *within* `AR 50 PA 2 ALN 1` · *dates* -2026-10-14 +2026-10-20
 
+*The consolidated text marks every new edit here as a correction (32023R1230R(01)), not as an amendment.*
+
 The notification deadline by which Member States must inform the Commission of their penalty rules and measures was changed from 14 October 2026 to 20 October 2026. [Art. 50, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_50) [Art. 50, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_50)
 
 *before* (`32023R1230`)
@@ -328,6 +334,8 @@ The notification deadline by which Member States must inform the Commission of t
 **MODIFIED · Art. 51 — Repeals** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 51 PA 2 ALN 1` · *dates* -2027-01-14 +2027-01-20
+
+*The consolidated text marks every new edit here as a correction (32023R1230R(01)), not as an amendment.*
 
 The date on which Directive 2006/42/EC is stated to be repealed has changed from 14 January 2027 to 20 January 2027. [Art. 51, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_51) [Art. 51, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_51)
 
@@ -353,6 +361,8 @@ The date on which Directive 2006/42/EC is stated to be repealed has changed from
 
 *within* `AR 52 PA 1 ALN 1` · *dates* -2023-07-13 -2027-01-14 +2023-07-19 +2027-01-20
 
+*The consolidated text marks every new edit here as a correction (32023R1230R(01)), not as an amendment.*
+
 The date before which products placed on the market in conformity with Directive 2006/42/EC may not be impeded from being made available was changed from 14 January 2027 to 20 January 2027. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_52) [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_52)
 
 The date from which Chapter VI applies mutatis mutandis to such products instead of Article 11 of that Directive was changed from 13 July 2023 to 19 July 2023. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_52) [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_52)
@@ -374,6 +384,8 @@ The date from which Chapter VI applies mutatis mutandis to such products instead
 **MODIFIED · Art. 53 — Evaluation and review** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 53 PA 1 ALN 1`, `AR 53 PA 3 ALN 1` · *dates* -2026-07-14 -2028-07-14 +2026-07-20 +2028-07-20
+
+*The consolidated text marks every new edit here as a correction (32023R1230R(01)), not as an amendment.*
 
 The deadline in paragraph 1 for the Commission's evaluation and review report was changed from 14 July 2028 to 20 July 2028. [Art. 53, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_53)
 
@@ -412,6 +424,8 @@ The deadline in paragraph 3 for the Commission's specific report on Article 6(4)
 **MODIFIED · Art. 54 — Entry into force and application** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 54 ALN 2`, `AR 54 ALN 3 PTA (a)`, `AR 54 ALN 3 PTA (b)`, `AR 54 ALN 3 PTA (c)`, `AR 54 ALN 3 PTA (d)` · *dates* -2023-07-13 -2023-10-14 -2024-01-14 -2024-07-14 -2027-01-14 +2023-07-19 +2024-01-20 +2024-07-20 +2026-10-20 +2027-01-20
+
+*The consolidated text marks every new edit here as a correction (32023R1230R(01)), not as an amendment.*
 
 The general application date changed from 14 January 2027 to 20 January 2027. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1230-20230629#art_54)
 
