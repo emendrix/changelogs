@@ -360,10 +360,10 @@
       "in_force": [
         "2016-07-01"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32014R0600/changes/02014R0600-20160701.json",
-      "sha256": "81c2bc494f0ad32fbbb0b94e326533e924f491d028d9e52d39af224795bc076f",
+      "sha256": "a7711a5189bec9ca3b6a049ea2257426624776da823955442a82805915f614b4",
       "diff_only": false,
       "counts": {
         "touched": 15,
@@ -382,6 +382,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -3404,7 +3408,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32014R0600R(08)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",

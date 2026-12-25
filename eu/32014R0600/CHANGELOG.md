@@ -3165,7 +3165,9 @@ The only change in this provision is the date used to determine when a new bench
 
 *within* `AR 47 PA 3 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32014R0600R(08)), not as an amendment.*
 
 The only change in Article 47(3) is a minor punctuation and wording adjustment: a comma is inserted after the phrase about the legal and supervisory framework being recognised as effectively equivalent, and "and is authorised" becomes "and which is authorised". [Art. 47, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20140702#art_47) [Art. 47, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20160701#art_47)
 
