@@ -458,7 +458,7 @@ Table entries: 1 added, 0 amended, 0 removed: Entry 50a
 - **Act** `eu:32006R1907` · **In force** 2024-10-10 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20240606` · `v2` = `02006R1907-20241010`
 
 ---
@@ -469,11 +469,7 @@ Table entries: 1 added, 0 amended, 0 removed: Entry 50a
 
 Table entries: 1 added, 0 amended, 0 removed: Entry 79
 
-The list of referenced Union acts at the start of the Annex has been extended with two additional entries: Directive 2012/18/EU on the control of major-accident hazards involving dangerous substances, and Regulation (EU) 2019/1021 on persistent organic pollutants. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20241010#anx_XVII)
-
-The rest of the visible text, including the numbered substance entries and their restriction conditions, reads the same in both versions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20241010#anx_XVII)
-
-Both texts are cut off before the end of the Annex, so no comparison can be made of the portions beyond the truncation point. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20241010#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20240606`)
 
