@@ -4870,7 +4870,7 @@ Both provided excerpts are truncated before reaching the end of the annex, so an
 - **Act** `eu:32006R1907` · **In force** 2012-01-10, 2012-02-18 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20111210` · `v2` = `02006R1907-20120601`
 
 ---
@@ -5051,9 +5051,7 @@ The six entries already present in the earlier version are carried over with the
 
 Table entries: 383 added, 22 amended, 4 removed: Entry 28, Index No 028-003-00-2, Index No 028-006-00-9, Index No 028-007-00-4, Index No 028-008-00-X, Index No 028-009-00-5, Index No 028-010-00-0, Index No 028-011-00-6, Index No 028-012-00-1, Index No 028-013-00-7 and 399 more
 
-The derogation list under entries 28 to 30 gains a new exception, adding point (e) which exempts substances listed in Appendix 11, column 1, for the applications or uses listed in column 2, with the derogation running until any date specified there. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII)
-
-Aside from this addition and accompanying formatting adjustments throughout the entries, the substantive wording of the restrictions and conditions shown remains the same between the two versions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20111210#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120601#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20111210`)
 
