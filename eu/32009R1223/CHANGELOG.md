@@ -2403,7 +2403,7 @@ A preamble footnote referencing Annex III entry 98 was reworded from describing 
 - **Act** `eu:32009R1223` · **In force** 2019-12-18 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20191127` · `v2` = `02009R1223-20191218`
 
 ---
@@ -2414,11 +2414,7 @@ A preamble footnote referencing Annex III entry 98 was reworded from describing 
 
 Table entries: 18 added, 3 amended, 0 removed: Reference number 395, Reference number 1396, Reference number 1507, Reference number 1624, Reference number 1625, Reference number 1626, Reference number 1627, Reference number 1628, Reference number 1629, Reference number 1630 and 11 more
 
-Entry 395 in the list now names the substance as Hydroxy-8-quinoline and its sulphate, bis(8-hydroxyquinolinium) sulphate, except for the uses of the sulphate provided for in entry 51 of Annex III, whereas the earlier version simply named it as Hydroxy-8-quinoline and its sulphate. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_II) [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_II)
-
-The CAS number listed for that entry also changed from 148-24-2 to 148-24-3. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_II) [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_II)
-
-Both texts were truncated before reaching the end of the list, so any further differences beyond entry 395 cannot be described. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191127#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20191127`)
 
