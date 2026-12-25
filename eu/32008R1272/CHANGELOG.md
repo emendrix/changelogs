@@ -3068,6 +3068,8 @@ Part C's section 1.4 (and related identification text) is updated to add referen
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
+*The consolidated text marks every new edit here as a correction (32020R0217R(06)), not as an amendment.*
+
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
 *before* (`02008R1272-20230731`)
