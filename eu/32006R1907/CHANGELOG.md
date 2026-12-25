@@ -3048,7 +3048,7 @@ Because the difference lies beyond the truncation marker in both texts, no speci
 - **Act** `eu:32006R1907` · **In force** 2017-03-02 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20170102` · `v2` = `02006R1907-20170302`
 
 ---
@@ -3095,11 +3095,7 @@ A minor wording change also adds a colon after the phrase introducing the condit
 
 Table entries: 1 added, 0 amended, 0 removed: Entry 67
 
-The AFTER text adds three new reference instruments to the introductory list of legal citations at the start of the Annex: Regulation (EU) No 167/2013 on agricultural and forestry vehicles, Directive 2006/42/EC on machinery, and Regulation (EC) No 216/2008 on civil aviation. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
-
-The main body of the entries that is visible in both texts, covering entries 1 through 31 and their conditions, remains the same between the BEFORE and AFTER versions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170102#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
-
-Both texts are cut off before reaching the end of entry 31, so any further differences beyond that point cannot be described. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170102#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20170302#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20170102`)
 
