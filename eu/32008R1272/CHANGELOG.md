@@ -4480,7 +4480,7 @@ The Annex's own text states differing compliance dates for different categories 
 - **Act** `eu:32008R1272` · **In force** 2019-12-01 · **Detected** 2026-09-04
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **3 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 68 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20190726` · `v2` = `02008R1272-20191201`
 
 ---
@@ -4490,6 +4490,8 @@ The Annex's own text states differing compliance dates for different categories 
 *within* `AR 58 ALN 1 PO 16 PTA (b)`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The two texts of Article 58 are identical in substance, including the wording of point 16(b) on entry 40 of Annex XVII, with the only visible difference being the removal of a trailing double period after the final sentence. [Art. 58, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#art_58) [Art. 58, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#art_58)
 
@@ -4535,6 +4537,8 @@ The two texts of Article 58 are identical in substance, including the wording of
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
 The two texts are identical in substance, with the only visible difference being that the final entry ends with a single closing period rather than a double period mark. [Art. 59, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#art_59) [Art. 59, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#art_59)
 
 *before* (`02008R1272-20190726`)
@@ -4577,11 +4581,7 @@ The two texts are identical in substance, with the only visible difference being
 
 Table entries: 2 added, 1059 amended (650 only in spacing, dash forms or accents), 1 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-010-00-9, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 005-017-00-7, Index No 005-017-01-4, Index No 005-018-00-2, Index No 005-019-01-5 and 1052 more
 
-The heading of section 1.1.1.4 was changed from 'International Chemical Identification' to 'Chemical name', with the explanatory text beneath it left unchanged. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
-
-In the Table 3 header of Part 3, the column previously labelled 'International Chemical Identification' is now labelled 'Chemical name', and the column previously labelled 'Specific Conc. Limits, M-factors and ATE' is now labelled 'Specific Conc. Limits, M-factors' only. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
-
-Both versions are truncated before the full list of substance entries in Table 3 ends, so any further differences within the table entries themselves cannot be described from the text shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20190726#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20191201#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20190726`)
 
