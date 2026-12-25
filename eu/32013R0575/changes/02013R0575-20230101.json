@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -60,6 +60,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2022-11-14",
@@ -90,7 +91,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -168,6 +170,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2022-11-14",
@@ -198,7 +201,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -317,6 +321,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2022-11-14",
@@ -347,7 +352,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -423,6 +429,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2022-11-14",
@@ -446,14 +453,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 001 (5) (a); AR 001 (5) (b)",
+            "detail": "AR 001 (5) (a)",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -553,6 +561,7 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -574,12 +583,13 @@
           },
           "instruction_parse": {
             "status": "absent",
-            "detail": "32022R2036, 1.000 of its instruction clauses read, 1 dated outside the window, 10 undated and claimed",
+            "detail": "32022R2036, 1.000 of its instruction clauses read, 5 dated outside the window, 0 undated and claimed",
             "change_types": []
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -672,6 +682,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2022-11-14",
@@ -702,7 +713,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -800,6 +812,7 @@
             "display_name": "Regulation (EU) 2022/2036 of the European Parliament and of the Council of 19 October 2022 amending Regulation (EU) No 575/2013 and Directive 2014/59/EU as regards the prudential treatment of global systemically important institutions with a multiple-point-of-entry resolution strategy and methods for the indirect subscription of instruments eligible for meeting the minimum requirement for own funds and eligible liabilities (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2022-11-14",
@@ -831,7 +844,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -998,12 +1012,9 @@
           "AR 72b",
           "AR 72e",
           "AR 92a",
-          "AR 113",
-          "AR 151",
-          "AR 429a",
           "AR 477a"
         ],
-        "note": "32022R2036, 1.000 of its instruction clauses read, 1 dated outside the window, 10 undated and claimed",
+        "note": "32022R2036, 1.000 of its instruction clauses read, 5 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 4 PA 1",
@@ -1050,54 +1061,10 @@
             }
           },
           {
-            "location": "AR 72e PA 5",
-            "change_type": "INSERTED",
-            "in_force": null,
-            "source": "AR 001 (5) (b)",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32022R2036",
-              "display_name": "Regulation (EU) 2022/2036 of the European Parliament and of the Council of 19 October 2022 amending Regulation (EU) No 575/2013 and Directive 2014/59/EU as regards the prudential treatment of global systemically important institutions with a multiple-point-of-entry resolution strategy and methods for the indirect subscription of instruments eligible for meeting the minimum requirement for own funds and eligible liabilities (Text with EEA relevance)"
-            }
-          },
-          {
             "location": "AR 92a PA 3",
             "change_type": "DELETED",
             "in_force": null,
             "source": "AR 001 (6)",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32022R2036",
-              "display_name": "Regulation (EU) 2022/2036 of the European Parliament and of the Council of 19 October 2022 amending Regulation (EU) No 575/2013 and Directive 2014/59/EU as regards the prudential treatment of global systemically important institutions with a multiple-point-of-entry resolution strategy and methods for the indirect subscription of instruments eligible for meeting the minimum requirement for own funds and eligible liabilities (Text with EEA relevance)"
-            }
-          },
-          {
-            "location": "AR 113 PA 1",
-            "change_type": "MODIFIED",
-            "in_force": null,
-            "source": "AR 001 (7)",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32022R2036",
-              "display_name": "Regulation (EU) 2022/2036 of the European Parliament and of the Council of 19 October 2022 amending Regulation (EU) No 575/2013 and Directive 2014/59/EU as regards the prudential treatment of global systemically important institutions with a multiple-point-of-entry resolution strategy and methods for the indirect subscription of instruments eligible for meeting the minimum requirement for own funds and eligible liabilities (Text with EEA relevance)"
-            }
-          },
-          {
-            "location": "AR 151 PA 1",
-            "change_type": "MODIFIED",
-            "in_force": null,
-            "source": "AR 001 (8)",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32022R2036",
-              "display_name": "Regulation (EU) 2022/2036 of the European Parliament and of the Council of 19 October 2022 amending Regulation (EU) No 575/2013 and Directive 2014/59/EU as regards the prudential treatment of global systemically important institutions with a multiple-point-of-entry resolution strategy and methods for the indirect subscription of instruments eligible for meeting the minimum requirement for own funds and eligible liabilities (Text with EEA relevance)"
-            }
-          },
-          {
-            "location": "AR 429a PA 1",
-            "change_type": "INSERTED",
-            "in_force": null,
-            "source": "AR 001 (9)",
             "amending_act": {
               "corpus": "eu",
               "key": "32022R2036",
@@ -1136,11 +1103,11 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 7,
-        "right_units": 9,
+        "right_units": 6,
         "shared": 6,
         "precision": 0.8571428571428571,
-        "recall": 0.6666666666666666,
-        "f1": 0.75,
+        "recall": 1.0,
+        "f1": 0.923076923076923,
         "kind_mismatches": 0,
         "group_confirmed": 0
       },
@@ -1148,11 +1115,11 @@
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 5,
-        "right_units": 8,
+        "right_units": 5,
         "shared": 5,
         "precision": 1.0,
-        "recall": 0.625,
-        "f1": 0.7692307692307693,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 0,
         "group_confirmed": 1
       }
@@ -1179,11 +1146,7 @@
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": [
-      "AR 113",
-      "AR 151",
-      "AR 429a"
-    ],
+    "instruction_only_units": [],
     "group_only_units": []
   },
   "explain": {
@@ -1278,6 +1241,20 @@
     {
       "kind": "places",
       "repaired_on": "2026-12-24",
+      "addressed": 7,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
       "addressed": 7,
       "repaired": 2,
       "remaining": 0,

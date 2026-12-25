@@ -809,10 +809,10 @@
       "in_force": [
         "2022-11-14"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32013R0575/changes/02013R0575-20230101.json",
-      "sha256": "041a7524aa8d356673967bd8e1cdc0c858f04e10835f055d462253c1c2c27f10",
+      "sha256": "d2d4852725b8b51486dd2e073f714df8087fc2059e7b9fb11d038e2594915898",
       "diff_only": false,
       "counts": {
         "touched": 7,
@@ -843,15 +843,15 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": [
-        "AR 113",
-        "AR 151",
-        "AR 429a"
-      ],
+      "instruction_only_units": [],
       "group_only_units": []
     },
     {
