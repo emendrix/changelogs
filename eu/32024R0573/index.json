@@ -10,10 +10,10 @@
       "from_version": "32024R0573",
       "detected_on": "2026-09-05",
       "in_force": [],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32024R0573/changes/02024R0573-20240220.json",
-      "sha256": "fb60f05defb9807d12e91b36d1bf2d32a97a140563d74250223021233cea87b6",
+      "sha256": "c17004ed02bba6e98f11abd4ac98fa7753c70d21df8f0098c9f2b8918edeecd1",
       "diff_only": false,
       "counts": {
         "touched": 7,
@@ -24,10 +24,16 @@
         "quoted": 0,
         "unexplained": 0
       },
-      "repairs": [],
+      "repairs": [
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
+        }
+      ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {
@@ -38,6 +44,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32024R0573R(05)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -64,6 +74,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32024R0573R(05)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -92,6 +106,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32024R0573R(05)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -118,6 +136,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32024R0573R(05)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -148,6 +170,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32024R0573R(05)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -174,6 +200,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32024R0573R(05)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -200,6 +230,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32024R0573R(05)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
