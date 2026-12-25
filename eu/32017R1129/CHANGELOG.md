@@ -394,7 +394,7 @@ It also directs the Commission to adopt delegated acts specifying the reduced co
 ### `02017R1129-20240109` → `02017R1129-20241204`
 
 - **Act** `eu:32017R1129` · **In force** 2024-12-04 · **Detected** 2026-08-13
-- **Touched** 34 provisions — 33 substantive · 0 date-only · 1 with no text · **10 disputed**
+- **Touched** 34 provisions — 33 substantive · 0 date-only · 1 with no text · **1 disputed**
 - **Diff** 4 inserted · 29 modified · 1 deleted · 0 renumbered · 0 deferred · 29 unchanged
 - **Gate** 1 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02017R1129-20240109` · `v2` = `02017R1129-20241204`
@@ -561,8 +561,6 @@ The list of cross-referenced provisions in paragraph 1's introductory clause was
 **MODIFIED · Art. 7 — The prospectus summary** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 7 PA 14`, `AR 7 PA 15` · *dates* +2025-12-05 · *amended by* `32024R2809`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The after text adds a new paragraph 14 directing ESMA to develop guidelines on comprehensibility and on the use of plain language in summaries so that the information provided is concise, clear and user friendly. [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#art_7)
 
@@ -1145,8 +1143,6 @@ It further states that, as a derogation, prospectuses approved under Article 14 
 
 *within* `AN I`, `AN I PTA (a)`, `AN I PTA (b)`, `AN I PTA (i)`, `AN I PTA (ii)`, `AN I PTA (iii)`, `AN I PTA (iv)`, `AN I PTA (v)`, `AN I PTA (vi)`, `AN I PTA (vii)`, `AN I PTA (viii)`, `AN I PTA (ix)`, `AN I PTA (x)`, `AN I PTA (xi)` · *dates* +2024-10-23 · *amended by* `32024R2809`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The annex's list of prospectus sections has been rewritten entirely, replacing the earlier eleven headings (Identity of directors, Offer statistics, Essential information, Information on the company, Operating and financial review, Directors and employees, Major shareholders, Financial information, Details of the offer, Additional information) with a new set of seventeen headings covering topics such as purpose and persons responsible, strategy and performance, management report including sustainability reporting, working capital statement, risk factors, terms and conditions of securities, ESG-related information, corporate governance, shareholder and security holder information, dividend policy, guarantor information, underlying securities information, consent information, and documents available. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20240109#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_I)
 
 The descriptive purpose text accompanying each heading has also been changed to match the new subject matter, and the section on terms and conditions of securities now refers to information under Article 5 of Directive (EU) 2024/2810 concerning multiple-vote share structures. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_I)
@@ -1188,8 +1184,6 @@ The financial information section's description of the periods to be covered by 
 **MODIFIED · Annex II — REGISTRATION DOCUMENT** · applies from: unchanged
 
 *within* `AN II`, `AN II PTA (a)`, `AN II PTA (b)`, `AN II PTA (i)`, `AN II PTA (ii)`, `AN II PTA (iii)`, `AN II PTA (iv)`, `AN II PTA (v)`, `AN II PTA (vi)`, `AN II PTA (vii)`, `AN II PTA (viii)` · *amended by* `32024R2809`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The list of sections in Annex II is restructured, replacing the eight roman-numeral headings on directors and senior management, essential information, company information, operating and financial review, directors and employees, major shareholders and related-party transactions, financial information, and additional information with a new set of nine headings covering purpose and responsible persons, strategy and business environment, management report including sustainability reporting, risk factors, corporate governance, financial information, shareholder and security holder information, dividend policy, and documents available. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20240109#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_II)
 
@@ -1233,8 +1227,6 @@ The lettered sub-points that previously appeared under most headings (such as A 
 **MODIFIED · Annex III — SECURITIES NOTE** · applies from: unchanged
 
 *within* `AN III`, `AN III PTA (i)`, `AN III PTA (ii)`, `AN III PTA (iii)`, `AN III PTA (iv)`, `AN III PTA (v)`, `AN III PTA (vi)`, `AN III PTA (vii)` · *amended by* `32024R2809`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The seven-section structure of Annex III has been replaced with a nine-section structure, with new headings and purpose statements covering topics such as terms and conditions of the securities, ESG-related information, information on the guarantor, information on underlying securities, and information on consent. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20240109#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_III)
 
@@ -1284,8 +1276,6 @@ The later text also adds a reference stating that, where applicable, the terms a
 
 *within* `AN IV`, `AN IV PTI (i)`, `AN IV PTI (ii)`, `AN IV PTI (iii)`, `AN IV PTI (iv)`, `AN IV PTI (v)`, `AN IV PTI (vi)`, `AN IV PTA (i)`, `AN IV PTA (ii)`, `AN IV PTA (iii)`, `AN IV PTA (iv)`, `AN IV PTA (v)`, `AN IV PTA (vi)` · *dates* +2006-05-17 +2014-04-16 · *amended by* `32024R2809`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The annex's heading and entire content changed from the registration document for the EU Growth prospectus to the information required for the EU Follow-on prospectus for shares and equivalent transferable securities. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20240109#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_IV)
 
 The before text set out six broad thematic sections covering responsibility, strategy, corporate governance, financial statements, operating review and shareholder information, while the after text replaces these with sixteen detailed sections covering matters such as the summary, issuer information, responsibility and competent authority statements, risk factors, financial information, dividend policy, trend information, profit forecasts, offer details, essential information on the shares, reasons for the offer, lock-up agreements, working capital, conflicts of interest, dilution and available documents. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20240109#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_IV)
@@ -1324,8 +1314,6 @@ The after text also incorporates specific references to dated instruments, inclu
 
 *within* `AN V`, `AN V SCT 1`, `AN V SCT 2`, `AN V PTI (i)`, `AN V PTI (ii)`, `AN V PTI (iii)`, `AN V PTI (iv)`, `AN V PTI (v)`, `AN V PTI (vi)`, `AN V PTI (vii)`, `AN V PTA (a)`, `AN V PTA (b)`, `AN V PTA (i)`, `AN V PTA (ii)`, `AN V PTA (iii)`, `AN V PTA (iv)`, `AN V PTA (v)` · *amended by* `32024R2809`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The annex's heading changed from describing a securities note for the EU Growth prospectus to describing information for the EU Follow-on prospectus for securities other than shares or equivalent transferable securities. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_V) [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20240109#anx_V)
 
 The body of the annex was replaced: the earlier five short sections on responsibility, capitalisation/indebtedness and working capital, terms and conditions, offer details, and guarantor information were removed, and in their place the later text sets out eleven sections covering a summary, issuer information, responsibility and competent-authority statements, risk factors, financial information, trend information, offer details, essential securities information, reasons for the offer and ESG-related information, conflicts of interest, and available documents. [Annex V, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20240109#anx_V) [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_V)
@@ -1361,8 +1349,6 @@ The later text introduces numbered and lettered sub-points, such as items (i) th
 
 *amended by* `32024R2809`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 This annex is newly added and sets out the categories of information required in the EU Growth issuance prospectus for shares and equivalent transferable securities, covering topics from the summary and issuer identification through risk factors, financial information, offer details, use of proceeds, working capital, conflicts of interest, dilution and available documents. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_VII)
 
 *after* (`02017R1129-20241204`)
@@ -1381,8 +1367,6 @@ This annex is newly added and sets out the categories of information required in
 **INSERTED · Annex VIII — INFORMATION TO BE INCLUDED IN THE EU GROWTH ISSUANCE PROSPECTUS FOR SECURITIES OTHER THAN SHARES OR TRANSFERABLE SECURITIES EQUIVALENT TO SHARES IN COMPANIES** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2809`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 This Annex is newly added and sets out a complete list of headings and content requirements for an EU Growth issuance prospectus covering securities other than shares, including sections on the issuer, responsibility statements, risk factors, business strategy, corporate governance, financial information, offer details, essential securities information, use of proceeds, conflicts of interest, and documents available for inspection. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_VIII)
 
@@ -1403,8 +1387,6 @@ This Annex is newly added and sets out a complete list of headings and content r
 **INSERTED · Annex IX — INFORMATION TO BE INCLUDED IN THE DOCUMENT REFERRED TO IN ARTICLE 1(4), FIRST SUBPARAGRAPH, POINTS (DA) AND (DB), AND IN ARTICLE 1(5), FIRST SUBPARAGRAPH, POINT (BA)** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R2809`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex IX is newly added, setting out a list of information items to be included in the document referred to in Article 1(4), first subparagraph, points (da) and (db), and in Article 1(5), first subparagraph, point (ba), covering matters such as issuer identification, a responsibility declaration, the competent authority and non-prospectus status, compliance with reporting obligations, availability of regulated information, inside information disclosure, reasons for issuance, risk factors, securities characteristics, dilution, offer terms, and admission to trading on other markets. [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20241204#anx_IX)
 
