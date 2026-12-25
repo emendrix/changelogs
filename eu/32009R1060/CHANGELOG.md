@@ -3344,6 +3344,8 @@ It lists seven aggravating factors, each carrying its own numerical coefficient,
 
 *within* `AN I SCT C SCT 3 PTA (c)`
 
+*The consolidated text marks every new edit here as a correction (32009R1060R(02)), not as an amendment.*
+
 In Section C, point 3(c), the description of the natural persons with whom confidential information must not be shared now includes the qualifier that such persons are not directly involved in the credit rating activities, whereas the earlier version described them as being directly involved in those activities. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1060#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#anx_I)
 
 *before* (`32009R1060`)
