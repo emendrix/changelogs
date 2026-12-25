@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -31,7 +31,7 @@
     "textless": 0,
     "disputed": 0,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 2
   },
   "changes": [
     {
@@ -67,6 +67,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-08",
@@ -95,7 +96,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -169,6 +171,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-10-01",
@@ -197,7 +200,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -2136,6 +2140,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-08",
@@ -2164,97 +2169,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "Two additional substance-related notes, Note V and Note W, have been inserted after Note U in section 1.1.3.1, addressing evaluation of fibres, particles with modified surface chemistry, and respirable dust carcinogenic hazard.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20211001",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI",
-              "label": "Annex VI, 02008R1272-20211001"
-            }
-          ]
-        },
-        {
-          "text": "Section 1.1.3.2 has gained a new Note 10 concerning classification as a carcinogen by inhalation for powder mixtures containing 1 percent or more of titanium dioxide in certain particle sizes, which was not present in the earlier text.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20210510",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI",
-              "label": "Annex VI, 02008R1272-20210510"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20211001",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI",
-              "label": "Annex VI, 02008R1272-20211001"
-            }
-          ]
-        },
-        {
-          "text": "Beyond these added notes, the visible portions of the Part 3 classification and labelling table in both versions appear unchanged, though both texts are truncated so further differences in Part 3 cannot be assessed from what is shown.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20210510",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI",
-              "label": "Annex VI, 02008R1272-20210510"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20211001",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI",
-              "label": "Annex VI, 02008R1272-20211001"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     }
   ],
   "corroboration": {
@@ -2520,6 +2442,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 3,
       "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

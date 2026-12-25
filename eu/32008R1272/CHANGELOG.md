@@ -3577,7 +3577,7 @@ Table entries: 37 added, 21 amended, 2 removed: Index No 007-004-00-1, Index No 
 - **Act** `eu:32008R1272` · **In force** 2021-06-08, 2021-10-01 · **Detected** 2026-09-04
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 70 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20210510` · `v2` = `02008R1272-20211001`
 
 ---
@@ -3710,11 +3710,7 @@ A new section 2.12 was added covering mixtures containing titanium dioxide, sett
 
 Table entries: 17 added, 11 amended, 2 removed: Index No 015-189-00-5, Index No 022-006-00-2, Index No 027-001-00-9, Index No 028-018-00-4, Index No 080-012-00-0, Index No 601-090-00-X, Index No 601-091-00-5, Index No 603-023-00-X, Index No 603-236-00-8, Index No 604-083-00-X and 20 more
 
-Two additional substance-related notes, Note V and Note W, have been inserted after Note U in section 1.1.3.1, addressing evaluation of fibres, particles with modified surface chemistry, and respirable dust carcinogenic hazard. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
-
-Section 1.1.3.2 has gained a new Note 10 concerning classification as a carcinogen by inhalation for powder mixtures containing 1 percent or more of titanium dioxide in certain particle sizes, which was not present in the earlier text. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
-
-Beyond these added notes, the visible portions of the Part 3 classification and labelling table in both versions appear unchanged, though both texts are truncated so further differences in Part 3 cannot be assessed from what is shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20210510#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20211001#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20210510`)
 
