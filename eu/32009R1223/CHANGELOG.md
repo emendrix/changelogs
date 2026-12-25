@@ -862,7 +862,7 @@ Table entries: 30 added, 1 amended, 0 removed: Reference number 1024, Reference 
 - **Act** `eu:32009R1223` · **In force** 2023-08-16 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 49 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20221217` · `v2` = `02009R1223-20230816`
 
 ---
@@ -873,11 +873,7 @@ Table entries: 30 added, 1 amended, 0 removed: Reference number 1024, Reference 
 
 Table entries: 45 added, 17 amended, 10 removed: Reference number 45, Reference number 46, Reference number 70, Reference number 73, Reference number 86, Reference number 88, Reference number 109, Reference number 114, Reference number 122, Reference number 124 and 62 more
 
-Several new footnote-style entries have been added to the introductory list of general notes, including transitional statements allowing non-complying products to remain on the Union market until 31 July 2026 and to be made available until 31 July 2028, cross-references to Annex II entries for Verbena essential oils and Laurus nobilis oil, and a note tying a monoterpene substance to the peroxide value restriction in entry 130. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
-
-Within entry 45 (Benzyl alcohol), the prior split into a lettered subsection structure distinguishing solvent use from fragrance/aromatic use has been replaced by a single unlettered set of conditions combining the non-preservative use statement with the ingredient-labelling threshold language. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
-
-Entry 46 (6-Methylcoumarin) now carries an added labelling condition requiring the substance to be indicated in the ingredient list when its concentration exceeds stated thresholds in leave-on and rinse-off products, a condition not present before, and the common ingredient name is rendered with a space as 6-Methyl Coumarin. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20230816#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20221217`)
 
