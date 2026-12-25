@@ -198,7 +198,7 @@ Because both excerpts are truncated before the operative category lists conclude
 - **Act** `eu:32021R0821` · **In force** 2023-12-16 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02021R0821-20230526` · `v2` = `02021R0821-20231216`
 
 ---
@@ -207,11 +207,7 @@ Because both excerpts are truncated before the operative category lists conclude
 
 *within* `AN I`, `AN I PO 1`, `AN I PO 2`, `AN I PO 4`, `AN I PTA (a)`, `AN I PTA (c)`, `AN I PTA (h)`, `AN I PTA (i)`, `AN I PTA (k)`, `AN I PO 11`, `AN I PTA (p)`, `AN I PTA (r)` · *dates* -2008-07-06 · *amended by* `32023R2616`
 
-General Note 1 now names the Common Military List of the European Union, with an added description referencing Council Common Position 2008/944/CFSP, before referring to the Member States' own military goods control lists, whereas the earlier text referred only to those individually maintained lists. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
-
-Throughout the general notes and definitions, terms that previously appeared in plain or double-quoted form, such as family, circuit element, discrete component, active tooling unit, data device, secret parameter, fixed, cryptanalysis, monitoring tools, protective countermeasures and chip, are now rendered in single quotation marks, and cross-reference phrasing such as 'N.B.' and 'Definitions of Terms used in this Annex' has been restyled with single quotes or as 'NB:'. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
-
-Minor punctuation and formatting conventions were also adjusted, including the use of en-dashes instead of hyphens in the Contents list and in a few definitions, and 'e.g.' and date references rendered slightly differently. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20231216#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02021R0821-20230526`)
 
