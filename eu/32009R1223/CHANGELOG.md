@@ -4803,7 +4803,7 @@ Entry 25 for Triclosan now sets out separate maximum concentrations and specific
 - **Act** `eu:32009R1223` · **In force** 2014-04-01 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20130901` · `v2` = `02009R1223-20140401`
 
 ---
@@ -4813,6 +4813,8 @@ Entry 25 for Triclosan now sets out separate maximum concentrations and specific
 *within* `AN II`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 433
 
@@ -5020,11 +5022,7 @@ Both texts are truncated at the same later point, so no comparison can be made b
 
 Table entries: 2 added, 11 amended (2 only in spacing, dash forms or accents), 0 removed: Reference number 8b, Reference number 9a, Reference number 12, Reference number 22, Reference number 203, Reference number 217, Reference number 225, Reference number 229, Reference number 241, Reference number 242 and 3 more
 
-A new entry 8b was added for p-Phenylenediamine and its salts, covering products intended for colouring eyelashes, with a maximum applied concentration of 2% calculated as free base after mixing under oxidative conditions, restricted to professional use only. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
-
-Entry 12 on hydrogen peroxide and related compounds gained a new row (f) for products intended for eyelashes, setting a maximum of 2% H2O2 present or released and restricting such products to professional use only. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
-
-Entry 22 on Resorcinol was restructured so that the 1.25% concentration limit after mixing applies to both hair and eyelashes, and a new row (b) was added for products intended for colouring eyelashes restricted to professional use only, with the former row (b) on hair lotions and shampoos renumbered as row (c). [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20130901`)
 
