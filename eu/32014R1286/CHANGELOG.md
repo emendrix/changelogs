@@ -177,6 +177,8 @@ The date from which the Regulation applies changes from 31 December 2016 to 1 Ja
 
 *within* `AR 8 PA 1 ALN 1`, `AR 8 PA 5 ALN 3` · *dates* -2015-03-31 +2016-03-31
 
+*The consolidated text marks every new edit here as a correction (32014R1286R(01)), not as an amendment.*
+
 The deadline by which the ESAs must submit the draft regulatory technical standards to the Commission was changed from 31 March 2015 to 31 March 2016. [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R1286#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R1286-20141229#art_8)
 
 In paragraph 1, the title of the key information document is written without surrounding quotation marks in the later text, a purely formal wording change with no substantive difference. [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R1286-20141229#art_8)

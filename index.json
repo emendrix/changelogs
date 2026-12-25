@@ -397,7 +397,7 @@
       "key": "32014R1286",
       "title": "Regulation (EU) No 1286/2014 of the European Parliament and of the Council of 26 November 2014 on key information documents for packaged retail and insurance-based investment products (PRIIPs) (Text with EEA relevance)",
       "index": "eu/32014R1286/index.json",
-      "index_sha256": "a60eed00e1451dd5e1b23ab338459ed362cd57a59e960b7c493c2544d95b3343",
+      "index_sha256": "12e11516e87a2cfa580d7f7273ef0f5d4f4f1a6aaff67b8f6747b814116f26ef",
       "events": 5,
       "changes": 6,
       "provisions": 5,
@@ -405,7 +405,7 @@
       "newest_version": "02014R1286-20240109",
       "newest_in_force": "2024-01-09",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
