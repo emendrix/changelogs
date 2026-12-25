@@ -4515,7 +4515,7 @@ All other entries and wording in the list, as they appeared in the earlier versi
 - **Act** `eu:32009R1223` · **In force** 2014-04-30 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 47 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20140401` · `v2` = `02009R1223-20140701`
 
 ---
@@ -4526,11 +4526,7 @@ All other entries and wording in the list, as they appeared in the earlier versi
 
 Table entries: 5 added, 0 amended, 0 removed: Reference number 1374, Reference number 1375, Reference number 1376, Reference number 1377, Reference number 1378
 
-Both versions consist of the same numbered list of prohibited substances, and across the visible portion of the text the entries and their identifiers appear unchanged in substance. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_II)
-
-The visible difference is one of formatting only, with the earlier text laid out as a multi-column table with each field on its own line, while the later text presents the same rows as run-on text with fields separated by spaces rather than line breaks. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_II)
-
-Both excerpts are truncated before the end of the annex, so no comparison can be made about anything beyond the point where each text was cut off. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20140401`)
 
@@ -4666,11 +4662,7 @@ Both excerpts are truncated before the end of the annex, so no comparison can be
 
 Table entries: 21 added, 11 amended, 0 removed: Reference number 8b, Reference number 9a, Reference number 12, Reference number 22, Reference number 203, Reference number 217, Reference number 229, Reference number 241, Reference number 242, Reference number 244 and 22 more
 
-Entry 8b now carries added labelling text for products colouring eyelashes, including instructions to rinse eyes if contact occurs and rephrased warnings about allergic reactions and prior adverse reactions, where before it had only a brief 'For professional use only' notation. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
-
-Entry 9a's substance identification was expanded, adding the chemical name designation and listing CAS and EC numbers on separate lines, and its restriction wording now adds an alternative maximum concentration expressed as a sulfate salt alongside the free base figure. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
-
-Entry 12's row for hydrogen peroxide products was reorganised so that the glove-wearing and eye-contact warnings are consolidated into shared notes applying across several product categories, and entry (f) for eyelash products gained its own expanded labelling text covering professional use, eye contact and the presence of hydrogen peroxide, whereas entry 22's eyelash-colouring sub-entry similarly gained added warning and rinse instructions not present before; the visible text is truncated beyond this point so further differences cannot be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20140401`)
 
