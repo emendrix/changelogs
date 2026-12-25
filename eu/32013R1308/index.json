@@ -313,17 +313,17 @@
         "2021-01-01",
         "2021-12-07"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32013R1308/changes/02013R1308-20211207.json",
-      "sha256": "cd81e4e1ec1d2940a14b74675b65c5e77b9f68da87514d2145a296c35a64706e",
+      "sha256": "0961fb11f840ab47625e52b8b0455e2a7e8d3e8b0534979ad88761df0ee7c75d",
       "diff_only": false,
       "counts": {
         "touched": 105,
         "substantive": 104,
         "date_only": 0,
         "textless": 1,
-        "disputed": 8,
+        "disputed": 3,
         "quoted": 0,
         "unexplained": 1
       },
@@ -351,6 +351,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -358,8 +362,6 @@
         "AR 220a"
       ],
       "instruction_only_units": [
-        "PRT II",
-        "PRT V",
         "APP I"
       ],
       "group_only_units": [
@@ -1366,14 +1368,14 @@
         "version": "02013R1308-20211207",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2021-12-07",
@@ -1394,14 +1396,14 @@
         "version": "02013R1308-20211207",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2021-12-07",
@@ -4405,14 +4407,14 @@
         "version": "02013R1308-20211207",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "after",
         "in_force": "2021-12-07",
@@ -4647,14 +4649,14 @@
         "version": "02013R1308-20211207",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2021-12-07",
@@ -9016,14 +9018,14 @@
         "version": "02013R1308-20211207",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2021-12-07",

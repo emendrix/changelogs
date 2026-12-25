@@ -2704,7 +2704,7 @@ Annex VI, which listed the per-country, per-year budgetary limits for support pr
 ### `02013R1308-20201229` → `02013R1308-20211207`
 
 - **Act** `eu:32013R1308` · **In force** 2021-01-01, 2021-12-07 · **Detected** 2026-09-04
-- **Touched** 105 provisions — 104 substantive · 0 date-only · 1 with no text · **8 disputed**
+- **Touched** 105 provisions — 104 substantive · 0 date-only · 1 with no text · **3 disputed**
 - **Diff** 9 inserted · 59 modified · 37 deleted · 0 renumbered · 0 deferred · 148 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20201229` · `v2` = `02013R1308-20211207`
@@ -3468,8 +3468,6 @@ The provisions on notifying the Commission of consultation outcomes, repeating s
 **MODIFIED · Art. 99 — Decision on protection** · applies from: unchanged
 
 *within* `AR 99 PA 1`, `AR 99 PA 2`, `AR 99 PA 3`, `AR 99 ALN 1`, `AR 99 ALN 2` · *amended by* `32021R2117`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The earlier version described a single decision procedure in which the Commission adopts implementing acts either conferring or rejecting protection after completion of the objection procedure under Article 98, always following the examination procedure of Article 229(2). [Art. 99, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_99)
 
@@ -4577,8 +4575,6 @@ The party farmers may agree with is changed from their first purchaser to downst
 
 *amended by* `32021R2117`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 A new Article 172b is added, allowing interbranch organisations recognised under Article 157 that operate in the wine sector to issue non-mandatory price guidance indicators for the sale of grapes used to produce wines with a protected designation of origin or protected geographical indication, as a derogation from Article 101(1) TFEU. [Art. 172b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_172b)
 
 The text specifies that such guidance must not eliminate competition in respect of a substantial proportion of the products concerned. [Art. 172b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_172b)
@@ -4646,8 +4642,6 @@ Article 192, which set out exclusive import capacity rules for full-time sugar r
 **DELETED · Art. 193 — Suspension of import duties in the sugar sector** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32021R2117`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The provision that allowed the Commission to adopt implementing acts suspending, in whole or in part, import duties on certain quantities of sugar and isoglucose, until the end of the 2016-2017 marketing year, has been removed entirely. [Art. 193, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#art_193)
 
@@ -5539,8 +5533,6 @@ Annex XI, which set out purchase terms for beet during the period referred to in
 
 *amended by* `32021R2117`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The table setting out national and regional quotas for sugar, isoglucose and inulin syrup production for each Member State or region no longer appears in this version of the legislation. [Annex XII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#anx_XII)
 
 *before* (`02013R1308-20201229`)
@@ -5561,8 +5553,6 @@ The table setting out national and regional quotas for sugar, isoglucose and inu
 **DELETED · Annex XIII — DETAILED RULES ON TRANSFERS OF SUGAR OR ISOGLUCOSE QUOTAS IN ACCORDANCE WITH ARTICLE 138** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32021R2117`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex XIII, which set out detailed rules on transfers of sugar or isoglucose quotas under Article 138, including definitions and provisions on mergers, transfers, leases, closures and related Member State notification duties, has been removed in its entirety and no longer appears in the text. [Annex XIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#anx_XIII)
 
