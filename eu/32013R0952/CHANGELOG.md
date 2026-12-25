@@ -571,6 +571,8 @@ Each of the three new paragraphs conditions non-application on the goods having 
 
 *within* `AR 106 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
+
 The reference has been narrowed from point (d) of Article 102(1) generally to point (d) of the second subparagraph of Article 102(1). [Art. 106, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_106) [Art. 106, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_106)
 
 *before* (`32013R0952`)
@@ -588,6 +590,8 @@ The reference has been narrowed from point (d) of Article 102(1) generally to po
 **MODIFIED · Art. 116 — General provisions** · applies from: unchanged
 
 *within* `AR 116 PA 7 ALN 2`
+
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
 
 In the second subparagraph of paragraph 7, the cross-reference to interest paid under the second subparagraph of paragraph 5 has been changed to refer instead to interest paid under the second subparagraph of paragraph 6. [Art. 116, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_116)
 
@@ -627,6 +631,8 @@ In the second subparagraph of paragraph 7, the cross-reference to interest paid 
 
 *within* `AR 117 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
+
 The internal cross-reference in paragraph 1 was revised to point to point (c) or (d) of the second subparagraph of Article 102(1), rather than simply points (c) or (d) of Article 102(1). [Art. 117, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_117) [Art. 117, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_117)
 
 *before* (`32013R0952`)
@@ -651,6 +657,8 @@ The internal cross-reference in paragraph 1 was revised to point to point (c) or
 
 *within* `AR 131 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
+
 In point (a), the cross-reference to Article 127(2) was changed from point (c) to point (b). [Art. 131, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_131) [Art. 131, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_131)
 
 *before* (`32013R0952`)
@@ -674,6 +682,8 @@ In point (a), the cross-reference to Article 127(2) was changed from point (c) t
 **MODIFIED · Art. 145 — Temporary storage declaration** · applies from: unchanged
 
 *within* `AR 145 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
 
 In paragraph 3, the cross-reference to Article 139 was changed from Article 139(1) or (2) to Article 139(1) or (3). [Art. 145, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_145) [Art. 145, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_145)
 
@@ -707,6 +717,8 @@ In paragraph 3, the cross-reference to Article 139 was changed from Article 139(
 
 *within* `AR 158 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
+
 Paragraph 2 changes its internal cross-reference from Article 6(2) to Article 6(3), while the rest of the text of the paragraph is unchanged. [Art. 158, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_158) [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_158)
 
 *before* (`32013R0952`)
@@ -729,6 +741,8 @@ Paragraph 2 changes its internal cross-reference from Article 6(2) to Article 6(
 
 *within* `AR 217 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
+
 The internal cross-reference in the first paragraph was changed from Article 216 to Article 215, while the rest of the text remains the same. [Art. 217, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_217) [Art. 217, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_217)
 
 *before* (`32013R0952`)
@@ -749,6 +763,8 @@ The internal cross-reference in the first paragraph was changed from Article 216
 
 *within* `AR 241 PA 2`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
 The only change in Article 241(2) is the addition of a period after the paragraph number '2', which previously appeared without punctuation. [Art. 241, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_241) [Art. 241, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_241)
 
 *before* (`32013R0952`)
@@ -768,6 +784,8 @@ The only change in Article 241(2) is the addition of a period after the paragrap
 **MODIFIED · Art. 253 — Delegation of power** · applies from: unchanged
 
 *within* `AR 253 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
 
 The only change is the cross-reference to the article governing the delegated-acts procedure, which now points to Article 284 instead of Article 243. [Art. 253, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_253) [Art. 253, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_253)
 
@@ -790,6 +808,8 @@ The only change is the cross-reference to the article governing the delegated-ac
 **MODIFIED · Art. 257 — Period for discharge** · applies from: unchanged
 
 *within* `AR 257 PA 1 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
 
 The only change is that the cross-reference in paragraph 1 to the article governing discharge of a procedure was updated from Article 216 to Article 215. [Art. 257, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_257) [Art. 257, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_257)
 
@@ -821,6 +841,8 @@ The only change is that the cross-reference in paragraph 1 to the article govern
 
 *within* `AR 265 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
+
 In point (b), the internal cross-reference changed from point (c) of Article 263(2) to point (b) of Article 263(2). [Art. 265, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_265) [Art. 265, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_265)
 
 *before* (`32013R0952`)
@@ -843,6 +865,8 @@ In point (b), the internal cross-reference changed from point (c) of Article 263
 
 *within* `AR 281 ALN 3`
 
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
+
 The third paragraph's reference to where the implementing acts are described was changed from citing 'paragraph 1' to citing 'the first paragraph of this Article'. [Art. 281, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_281) [Art. 281, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_281)
 
 *before* (`32013R0952`)
@@ -864,6 +888,8 @@ The third paragraph's reference to where the implementing acts are described was
 **MODIFIED · Art. 284 — Exercise of the delegation** · applies from: unchanged
 
 *within* `AR 284 PA 2 ALN 1`, `AR 284 PA 3 ALN 1`, `AR 284 PA 5 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0952R(03)), not as an amendment.*
 
 In paragraphs 2, 3, and 5, the list of article numbers to which the delegation provisions apply now reads 216 in place of 213, with all other article numbers in the lists unchanged. [Art. 284, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_284)
 
@@ -888,6 +914,8 @@ In paragraphs 2, 3, and 5, the list of article numbers to which the delegation p
 **DEFERRED · Art. 288 — Application** · applies from: 2016-05-01
 
 *within* `AR 288 PA 2 ALN 1` · *dates* -2016-06-01 +2016-05-01
+
+*The consolidated text marks every new edit here as a correction (32013R0952R(01)), not as an amendment.*
 
 The date from which articles other than those listed in paragraph 1 apply was changed from 1 June 2016 to 1 May 2016, while the list of articles in paragraph 1 and their 30 October 2013 date remain unchanged. [Art. 288, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952#art_288) [Art. 288, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0952-20131030#art_288)
 

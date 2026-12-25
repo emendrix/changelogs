@@ -277,7 +277,7 @@
       "key": "32013R0952",
       "title": "Regulation (EU) No 952/2013 of the European Parliament and of the Council of 9 October 2013 laying down the Union Customs Code (recast)",
       "index": "eu/32013R0952/index.json",
-      "index_sha256": "716e4ad1189ff593580227b3b70f7dd844f1aac60c97bfe042f6ced5d245c16c",
+      "index_sha256": "67d08203828bd232a55d77f11e1f1b9d6f674d798d313920d6bf430f22b528af",
       "events": 5,
       "changes": 30,
       "provisions": 30,
@@ -285,7 +285,7 @@
       "newest_version": "02013R0952-20221212",
       "newest_in_force": "2022-12-12",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
