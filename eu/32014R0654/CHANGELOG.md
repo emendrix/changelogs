@@ -329,6 +329,8 @@ The provision that amended Article 13(2) of Regulation (EC) No 3286/94, insertin
 
 *within* `AR 11 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32014R0654R(01)), not as an amendment.*
+
 The provision now identifies the paragraph of Article 13 of Regulation (EC) No 3286/94 being replaced as paragraph 2, whereas the earlier text identified it as paragraph 3. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0654#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0654-20140627#art_11)
 
 Correspondingly, the replacement text itself is now introduced and numbered as paragraph 2 rather than paragraph 3, while the substantive wording of that replacement text is unchanged. [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0654-20140627#art_11)
