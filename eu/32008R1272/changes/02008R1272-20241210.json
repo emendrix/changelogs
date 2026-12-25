@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 16,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 1
   },
   "changes": [
     {
@@ -5077,82 +5077,11 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The revised Annex extends the application, purpose and derogation provisions of Part A sections 1 and 2 to distributors referred to in Article 45(1b) and (1c), in addition to importers and downstream users, and adds a new definition of a composition conforming with a standard formula in section 2.4.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20241210",
-                "location": "AN VIII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII",
-              "label": "Annex VIII, 02008R1272-20241210"
-            }
-          ]
-        },
-        {
-          "text": "Part B adds a new section 1.1a requiring the name and product description of the relevant standard formula or fuel name to be included in a submission, adds wording in section 3.1 requiring notification of standard-formula components even where the formula's range includes 0%, renames section 3.6 and Table 3's fuel column heading, and adds a further ground for a submission update in section 4.1 covering other changes relevant to the emergency health response under Article 45.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20241210",
-                "location": "AN VIII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII",
-              "label": "Annex VIII, 02008R1272-20241210"
-            }
-          ]
-        },
-        {
-          "text": "Part C's section 1.4 (and related identification text) is updated to add references to the standard formula name and product description and to a defined submitter contact point, alongside minor wording adjustments to the trade name and list descriptions, while the standard formula tables in Part D are relabelled with a separate \"Standard formula name\" field instead of embedding the formula number in the product description line.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20231201",
-                "location": "AN VIII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_VIII",
-              "label": "Annex VIII, 02008R1272-20231201"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20241210",
-                "location": "AN VIII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII",
-              "label": "Annex VIII, 02008R1272-20241210"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     }
   ],
   "corroboration": {
@@ -7342,6 +7271,20 @@
       "repaired_on": "2026-12-25",
       "addressed": 38,
       "repaired": 9,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

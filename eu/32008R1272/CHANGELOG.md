@@ -1806,7 +1806,7 @@ Section 3.6's heading changes from referring to a mixture's composition conformi
 - **Act** `eu:32008R1272` · **In force** 2024-12-10 · **Detected** 2026-09-04
 - **Touched** 38 provisions — 38 substantive · 0 date-only · 0 with no text · **16 disputed**
 - **Diff** 2 inserted · 36 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20231201` · `v2` = `02008R1272-20241210`
 
 ---
@@ -3005,11 +3005,7 @@ The justification-for-other-effects paragraph now lists additional excluded effe
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
-The revised Annex extends the application, purpose and derogation provisions of Part A sections 1 and 2 to distributors referred to in Article 45(1b) and (1c), in addition to importers and downstream users, and adds a new definition of a composition conforming with a standard formula in section 2.4. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII)
-
-Part B adds a new section 1.1a requiring the name and product description of the relevant standard formula or fuel name to be included in a submission, adds wording in section 3.1 requiring notification of standard-formula components even where the formula's range includes 0%, renames section 3.6 and Table 3's fuel column heading, and adds a further ground for a submission update in section 4.1 covering other changes relevant to the emergency health response under Article 45. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII)
-
-Part C's section 1.4 (and related identification text) is updated to add references to the standard formula name and product description and to a defined submitter contact point, alongside minor wording adjustments to the trade name and list descriptions, while the standard formula tables in Part D are relabelled with a separate "Standard formula name" field instead of embedding the formula number in the product description line. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20231201`)
 
