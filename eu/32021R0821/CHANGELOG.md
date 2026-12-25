@@ -277,7 +277,7 @@ Minor punctuation and formatting conventions were also adjusted, including the u
 - **Act** `eu:32021R0821` · **In force** 2023-05-26 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02021R0821-20230112` · `v2` = `02021R0821-20230526`
 
 ---
@@ -286,11 +286,7 @@ Minor punctuation and formatting conventions were also adjusted, including the u
 
 *within* `AN I`, `AN I PO 4`, `AN I PTA (k)` · *dates* +2008-07-06 · *amended by* `32023R0996`
 
-In the general note on chemicals listed by name and CAS number, the parenthetical example of chemical forms covered regardless of name or CAS number was expanded from just hydrates to also include isotopically-labelled forms and all possible stereoisomers. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
-
-The category heading for Category 2 had a space inserted before the dash, changing "Category 2" from "Part IV- Category 2" to "Part IV - Category 2". [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
-
-The definition of "Missiles" was changed by adding category reference 2 to its list of category numbers, and the text was truncated before any further differences could be observed. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230526#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02021R0821-20230112`)
 
