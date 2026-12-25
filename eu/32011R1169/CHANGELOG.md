@@ -317,7 +317,9 @@ The statement associated with point (3) of item 5.1 was changed from describing 
 
 *within* `AN VI PO 7`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32011R1169R(12)), not as an amendment.*
 
 In point 7 of Annex VI, the Spanish-language indication for meat and fish made of combined pieces was changed from combinado de piezas de carne and combinado de piezas de pescado to elaborado a partir de piezas de carne and elaborado a partir de piezas de pescado. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20131206#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20140219#anx_VI)
 

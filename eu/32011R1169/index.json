@@ -83,10 +83,10 @@
       "in_force": [
         "2014-02-19"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32011R1169/changes/02011R1169-20140219.json",
-      "sha256": "2d7bda05909d7de852aca737fc0cdb88b405bf33a1be5359bb1f1e9df05d3e44",
+      "sha256": "e7188ff950f894b8509b446bd74a3d3c4bfe1772143ffc2e20936e61731a1edc",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -105,6 +105,10 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": false,
@@ -302,7 +306,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32011R1169R(12)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
