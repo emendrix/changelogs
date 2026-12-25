@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -72,6 +72,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-03-05",
@@ -102,7 +103,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -219,6 +221,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-03-05",
@@ -250,7 +253,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -324,6 +328,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2026-03-05"
@@ -357,7 +362,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -487,6 +493,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-03-05",
@@ -518,7 +525,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -571,6 +579,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-03-05",
@@ -602,7 +611,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -689,7 +699,8 @@
           "AR 15a"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -704,7 +715,18 @@
         "note": "5 annotations in (2024-12-04, 2026-03-05]",
         "claims": [
           {
-            "location": "AR 14a",
+            "location": "AR 14",
+            "change_type": "DELETED",
+            "in_force": "2026-03-05",
+            "source": "32024R2809 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 7 PA 12a",
             "change_type": "MODIFIED",
             "in_force": "2026-03-05",
             "source": "32024R2809 R",
@@ -715,7 +737,18 @@
             }
           },
           {
-            "location": "AR 7 PA 12a",
+            "location": "AR 15a",
+            "change_type": "INSERTED",
+            "in_force": "2026-03-05",
+            "source": "32024R2809 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 14a",
             "change_type": "MODIFIED",
             "in_force": "2026-03-05",
             "source": "32024R2809 R",
@@ -735,30 +768,9 @@
               "key": "32024R2809",
               "display_name": null
             }
-          },
-          {
-            "location": "AR 15a",
-            "change_type": "INSERTED",
-            "in_force": "2026-03-05",
-            "source": "32024R2809 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2809",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 14",
-            "change_type": "DELETED",
-            "in_force": "2026-03-05",
-            "source": "32024R2809 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2809",
-              "display_name": null
-            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -793,9 +805,17 @@
           "AR 47",
           "AR 47a",
           "AR 48",
-          "AR 48a"
+          "AR 48a",
+          "AN I",
+          "AN II",
+          "AN III",
+          "AN IV",
+          "AN V",
+          "AN VII",
+          "AN VIII",
+          "AN IX"
         ],
-        "note": "32024R2809, 0.992 of its instruction clauses read, 0 dated outside the window, 70 undated and claimed",
+        "note": "32024R2809, 1.000 of its instruction clauses read, 0 dated outside the window, 84 undated and claimed; 1 ranges read as their first member",
         "claims": [
           {
             "location": "AR 1 PA 3",
@@ -1687,8 +1707,97 @@
               "key": "32024R2809",
               "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
             }
+          },
+          {
+            "location": "AN I",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN II",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN III",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN IV",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN V",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN VII",
+            "change_type": "INSERTED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN VIII",
+            "change_type": "INSERTED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN IX",
+            "change_type": "INSERTED",
+            "in_force": null,
+            "source": "AR 001 (31)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2809",
+              "display_name": "Regulation (EU) 2024/2809 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) 2017/1129, (EU) No 596/2014 and (EU) No 600/2014 to make public capital markets in the Union more attractive for companies and to facilitate access to capital for small and medium-sized enterprises (Text with EEA relevance)"
+            }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1701,29 +1810,32 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 5,
-        "right_units": 30,
+        "right_units": 38,
         "shared": 5,
         "precision": 1.0,
-        "recall": 0.16666666666666666,
-        "f1": 0.2857142857142857,
-        "kind_mismatches": 0
+        "recall": 0.13157894736842105,
+        "f1": 0.23255813953488372,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 5,
-        "right_units": 30,
+        "right_units": 38,
         "shared": 5,
         "precision": 1.0,
-        "recall": 0.16666666666666666,
-        "f1": 0.2857142857142857,
-        "kind_mismatches": 0
+        "recall": 0.13157894736842105,
+        "f1": 0.23255813953488372,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
@@ -1753,8 +1865,17 @@
       "AR 47",
       "AR 47a",
       "AR 48",
-      "AR 48a"
-    ]
+      "AR 48a",
+      "AN I",
+      "AN II",
+      "AN III",
+      "AN IV",
+      "AN V",
+      "AN VII",
+      "AN VIII",
+      "AN IX"
+    ],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1844,6 +1965,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 5,
+      "repaired": 0,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

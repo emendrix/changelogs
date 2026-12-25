@@ -114,10 +114,10 @@
       "in_force": [
         "2026-03-05"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32017R1129/changes/02017R1129-20260305.json",
-      "sha256": "eeffecc6dc8fee1178cb2ed27e6a0a6cb3fb8ed51801b18c9e2e7ffbe592b2c3",
+      "sha256": "47d663911905ef08baa814383ad08bca6f02f05b233d4d25bf666f5706f65674",
       "diff_only": false,
       "counts": {
         "touched": 5,
@@ -144,6 +144,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -173,7 +177,15 @@
         "AR 47",
         "AR 47a",
         "AR 48",
-        "AR 48a"
+        "AR 48a",
+        "AN I",
+        "AN II",
+        "AN III",
+        "AN IV",
+        "AN V",
+        "AN VII",
+        "AN VIII",
+        "AN IX"
       ],
       "group_only_units": []
     },
