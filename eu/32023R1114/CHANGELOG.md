@@ -28,6 +28,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
+*The consolidated text marks every new edit here as a correction (32023R1114R(03)), not as an amendment.*
+
 The only change is a cross-reference in paragraph 4, where the reference to Article 36 has been updated from Article 36(6) to Article 36(4). [Art. 45, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114#art_45) [Art. 45, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_45)
 
 *before* (`32023R1114`)
@@ -53,6 +55,8 @@ The only change is a cross-reference in paragraph 4, where the reference to Arti
 *within* `AR 81 PA 15 ALN 1 PTA (a)`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*The consolidated text marks every new edit here as a correction (32023R1114R(03)), not as an amendment.*
 
 In point (a) of paragraph 15, the internal cross-reference for the criteria on assessing knowledge and competence was changed from paragraph 2 to paragraph 7, and the subject of the assessment was described as knowledge and competence rather than client's knowledge and competence. [Art. 81, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114#art_81) [Art. 81, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_81)
 
@@ -83,6 +87,8 @@ In point (a) of paragraph 15, the internal cross-reference for the criteria on a
 *within* `AR 92 PA 2 ALN 3`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*The consolidated text marks every new edit here as a correction (32023R1114R(03)), not as an amendment.*
 
 The AFTER text adds a new sentence at the end of paragraph 2 stating that power is delegated to the Commission to supplement the Regulation by adopting the regulatory technical standards referred to in the first subparagraph of that paragraph, in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010. [Art. 92, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_92)
 
@@ -135,6 +141,8 @@ This is a newly inserted provision setting out requirements for making informati
 *within* `AR 111 PA 1 ALN 3` · *dates* +2025-06-30
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*The consolidated text marks every new edit here as a correction (32023R1114R(03)), not as an amendment.*
 
 The only change is in Article 111(1), third subparagraph, where the notification deadline for Member States to inform the Commission, EBA and ESMA of the rules referred to in the first and second subparagraphs was moved from 30 June 2024 to 30 June 2025. [Art. 111, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114#art_111) [Art. 111, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1114-20240109#art_111)
 

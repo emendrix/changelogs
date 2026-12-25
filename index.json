@@ -907,7 +907,7 @@
       "key": "32023R1114",
       "title": "Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023 on markets in crypto-assets, and amending Regulations (EU) No 1093/2010 and (EU) No 1095/2010 and Directives 2013/36/EU and (EU) 2019/1937 (Text with EEA relevance)",
       "index": "eu/32023R1114/index.json",
-      "index_sha256": "45ebcc284f0fec61e46eeb426edbd8c93f9ba0afc906f4fd694b65ad4c514ebe",
+      "index_sha256": "ab3436820e5d03d0987f695f09d5fde4bb08f6bd85d13ca627430ff8f45e4dbb",
       "events": 1,
       "changes": 5,
       "provisions": 5,
@@ -915,7 +915,7 @@
       "newest_version": "02023R1114-20240109",
       "newest_in_force": "2024-01-09",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
