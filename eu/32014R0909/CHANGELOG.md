@@ -1517,7 +1517,9 @@ The reference to the amendment laid down in Article 72 applying alongside these 
 
 *within* `AR 54 PA 8 ALN 3`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32014R0909R(04)), not as an amendment.*
 
 The only textual change is in the final subparagraph, where the reference to the regulation establishing EBA's powers changes from Regulation (EU) No 1095/2010 to Regulation (EU) No 1093/2010. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0909#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20160701#art_54)
 

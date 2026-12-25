@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,7 +52,11 @@
         "changed_within": [
           "AR 54 PA 8 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32014R0909R(04)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -78,7 +82,9 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -139,6 +145,7 @@
           "AR 76 PA 5 ALN 2 PTA (b)",
           "AR 76 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -146,6 +153,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2017-01-03",
           "2017-06-13"
@@ -182,7 +190,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -247,7 +257,8 @@
           "AR 76"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -279,7 +290,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -311,7 +323,8 @@
               "display_name": "Regulation (EU) 2016/1033 of the European Parliament and of the Council of 23 June 2016 amending Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) No 596/2014 on market abuse and Regulation (EU) No 909/2014 on improving securities settlement in the European Union and on central securities depositories (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -324,7 +337,8 @@
         "precision": 0.5,
         "recall": 1.0,
         "f1": 0.6666666666666666,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -335,7 +349,8 @@
         "precision": 0.5,
         "recall": 1.0,
         "f1": 0.6666666666666666,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -346,7 +361,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -370,7 +386,9 @@
         ]
       }
     ],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -408,6 +426,20 @@
     {
       "kind": "corroboration",
       "repaired_on": "2026-09-05",
+      "addressed": 2,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "corrections",
+      "repaired_on": "2026-12-25",
       "addressed": 2,
       "repaired": 1,
       "remaining": 0,
