@@ -1377,7 +1377,7 @@
       "updated_on": "2026-12-25",
       "schema_version": "1.5",
       "path": "eu/32008R1272/changes/02008R1272-20110419.json",
-      "sha256": "a1668d501664b2519c842b36f3ce18d5f4cb54d23344934cc1c6aaf3392dcea4",
+      "sha256": "8796dc2d17559d4aa67590891e3927e1c5d510b11ec1c36bd3708eaaedb8d19a",
       "diff_only": false,
       "counts": {
         "touched": 9,
@@ -1386,7 +1386,7 @@
         "textless": 0,
         "disputed": 0,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 4
       },
       "repairs": [
         {
@@ -1415,6 +1415,10 @@
         },
         {
           "kind": "places",
+          "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "withdraw",
           "repaired_on": "2026-12-25"
         }
       ],
@@ -2091,8 +2095,8 @@
         "dates_removed": [
           "2000-06-29"
         ],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32011R0286"
         ],
@@ -3002,8 +3006,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32011R0286"
         ],
@@ -3288,8 +3292,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32011R0286"
         ],
@@ -4257,8 +4261,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32011R0286"
         ],
