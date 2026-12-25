@@ -87,6 +87,8 @@ Both texts are truncated before the remainder of the Annex can be compared, so n
 
 *within* `AN II`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
 *before* (`02019R1009-20241120`)
@@ -152,6 +154,8 @@ Both texts are truncated before the remainder of the Annex can be compared, so n
 **MODIFIED · Annex III — Labelling requirements** · applies from: unchanged
 
 *within* `AN III PO 7 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32024R2770R(01)), not as an amendment.*
 
 In point 7(b), the reference to Part II, section CMC 1, point 1(f)(i), (ii), (iii) or (iv) of Annex II has been shortened to a reference to Part II, section CMC 1, point 1(f) of that Annex, dropping the sub-point letters (i) to (iv). [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20251230#anx_III)
 
