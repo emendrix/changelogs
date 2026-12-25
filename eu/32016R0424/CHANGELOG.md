@@ -142,7 +142,7 @@ It also provides that market surveillance authorities of the Member States are t
 ### `32016R0424` → `02016R0424-20160331`
 
 - **Act** `eu:32016R0424` · **In force** not stated · **Detected** 2026-09-04
-- **Touched** 1 provisions — 1 substantive · 0 date-only · **0 disputed**
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 57 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32016R0424` · `v2` = `02016R0424-20160331`
@@ -152,6 +152,8 @@ It also provides that market surveillance authorities of the Member States are t
 **MODIFIED · Annex II — ANNEX II** · applies from: unchanged
 
 *within* `AN II SCT 4 SCT 4.1 SCT 4.1.2`
+
+*The consolidated text marks every new edit here as a correction (32016R0424R(01)), not as an amendment.*
 
 Section 4.1.2 was reworded from a statement that it is not possible to prevent all risk of cable derailment into a conditional clause that speaks of if it is not possible to prevent all risk of cable derailment, before continuing with the same requirement that measures be taken to retrieve cables and shut down the installation without risk to persons. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0424#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0424-20160331#anx_II)
 
