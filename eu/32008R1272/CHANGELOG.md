@@ -6017,7 +6017,7 @@ Table entries: 1 added, 2 amended, 0 removed: Index No 601-015-00-0, Index No 64
 - **Act** `eu:32008R1272` · **In force** 2015-04-01, 2015-06-01 · **Detected** 2026-08-13
 - **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **7 disputed**
 - **Diff** 0 inserted · 10 modified · 0 deleted · 0 renumbered · 0 deferred · 59 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20150101` · `v2` = `02008R1272-20150601`
 
 ---
@@ -6129,11 +6129,7 @@ A new provision was added to paragraph 2 stating that where a liquid consumer la
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-A new section 1.3.6 was added exempting substances or mixtures classified as corrosive to metals but not corrosive to skin and/or eyes, when in the finished state as packaged for consumer use, from carrying the GHS05 hazard pictogram on the label. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
-
-New sections 1.5.2.4 and 1.5.2.5 were added, introducing a labelling exemption for inner packaging not exceeding 10 ml supplied for scientific research and development or quality control analysis, specifying which pictograms must still appear, and stating that this exemption does not apply to substances or mixtures within the scope of Regulation (EC) No 1107/2009 or (EU) No 528/2012. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
-
-Section 2.2 on flammable gases was retitled to include chemically unstable gases, its former single definition in 2.2.1 was split into numbered sections 2.2.1.1 and a new 2.2.1.2 defining a chemically unstable gas, and several cross-references to the UN Recommendations on the Transport of Dangerous Goods were shortened to the abbreviation UN RTDG; the excerpt is cut off before the remainder of section 2.2.2 can be compared. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20150101`)
 
@@ -6235,11 +6231,7 @@ A new section 3.3, with subsections 3.3.1 to 3.3.3 including points (i) to (iv),
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The heading for hazard code H222 and H223 changed from "Flammable aerosols" to "Aerosols", and the table entry for H223 dropped the Croatian (HR) translation line that was present before. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
-
-Two new hazard statement entries, H229 and H230/H231, were added after H228 with their full multilingual text, covering pressurised aerosol containers and flammable gases reacting explosively in the absence of air. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
-
-The remainder of the table, including entries such as H240 onward, otherwise retains the same wording as before, and the text supplied is truncated before any further differences can be seen. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20150101`)
 
@@ -6315,11 +6307,7 @@ The remainder of the table, including entries such as H240 onward, otherwise ret
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-The after text adds introductory explanatory notes describing how square brackets, the backslash/diagonal mark, and three full stops are to be read within column (2) of the precautionary statement tables, none of which appear in the before text. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
-
-Beyond that added explanatory passage, numerous individual entries across the prevention, response, storage and disposal tables have altered wording, hazard class/category references, and conditions for use, such as changes to codes P211, P220, P244, P251, P280, P284, P310 through P313, P340, P352, P361 through P364, P410 and P412, compared with the corresponding entries in the before text. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
-
-The text supplied is truncated before the end of the language tables in both versions, so further differences in the remaining multilingual phrase listings cannot be described. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_IV)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20150101`)
 
@@ -6495,11 +6483,7 @@ In section 3.1 the aquatic environment hazard labels are reworded, changing "Acu
 
 Table entries: 28 added, 186 amended (169 only in spacing, dash forms or accents), 3 removed: Index No 006-086-00-6, Index No 015-154-00-4, Index No 015-188-00-X, Index No 015-192-00-1, Index No 050-028-00-2, Index No 050-029-00-8, Index No 601-015-00-0, Index No 601-023-00-4, Index No 601-026-00-0, Index No 601-088-00-9 and 207 more
 
-Table 1.1 of section 1.1.2.1.1 adds new hazard class and category codes for chemically unstable gases and replaces the former flammable aerosol categories with a renamed aerosol class split into three categories instead of two. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
-
-Section 1.1.2.1.2 rewords the explanation of how letters are added to the hazard statement code without changing the list of additional codes themselves. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
-
-Section 1.2.3 rewrites the description of how hazard statements H360 and H361 relate to fertility and developmental effects, changing the wording about replacing the general hazard statement with a specific one and adding a reference to the obligations in Article 4(3) for differentiations not mentioned, in place of the prior wording about proven non-relevance. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150601#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20150101`)
 
