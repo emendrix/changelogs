@@ -67,7 +67,7 @@ The later text also adds references to Directive 2001/83/EC, Regulation (EC) No 
 ### `02023R1115-20241226` → `02023R1115-20251226`
 
 - **Act** `eu:32023R1115` · **In force** 2025-12-26 · **Detected** 2026-08-12
-- **Touched** 30 provisions — 30 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 30 provisions — 30 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 2 inserted · 28 modified · 0 deleted · 0 renumbered · 0 deferred · 12 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02023R1115-20241226` · `v2` = `02023R1115-20251226`
@@ -224,8 +224,6 @@ A new paragraph 6 introduces a verification step for non-SME downstream operator
 
 *within* `AR 6 PA 1 ALN 1`, `AR 6 PA 2 ALN 1`, `AR 6 PA 3 ALN 1` · *amended by* `32025R2650`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The revised text restricts paragraph 1 to operators alone, removing the earlier reference to traders, and adds that an authorised representative may also submit a simplified declaration under Article 4a(2) alongside the due diligence statement under Article 4(2). [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_6)
 
 Paragraph 2 now also covers copies of the simplified declaration, not only the due diligence statement, when provided to competent authorities. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_6)
@@ -305,6 +303,8 @@ In point (f), the recipient category to whom relevant products have been supplie
 *within* `AR 12 PA 2 ALN 1`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The only visible difference between the two versions of Article 12(2) is the addition of a full stop at the end of the sentence stating that operators shall keep a record of updates in their due diligence systems for five years. [Art. 12, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_12) [Art. 12, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_12)
 
@@ -415,8 +415,6 @@ Point (b) of paragraph 1 drops the reference to a non-SME trader making a produc
 **MODIFIED · Art. 19 — Checks on downstream operators and traders** · applies from: unchanged
 
 *within* `AR 19`, `AR 19 PA 1 ALN 1`, `AR 19 PA 2 ALN 1` · *amended by* `32025R2650`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The heading and the body of both paragraphs now refer to 'downstream operators and traders' instead of only 'SME traders'. [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#art_19) [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#art_19)
 
@@ -842,8 +840,6 @@ Paragraph 3 has also been reworded to describe eligible operators as natural per
 
 *within* `AN I` · *amended by* `32025R2650`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says MODIFIED, corpus metadata says MODIFIED, the instruction parse says DELETED
-
 Comparing the two texts line by line, the table of commodities, product codes and descriptions in Annex I is identical in both versions, except that the entry "ex 49 Printed books, newspapers, pictures and other products of the printing industry, manuscripts, typescripts and plans, of paper" present in the earlier text no longer appears in the later text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20241226#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_I)
 
 *before* (`02023R1115-20241226`)
@@ -909,8 +905,6 @@ Item 4, which in the earlier version covered the reference number for operators 
 **INSERTED · Annex III — Simplified declaration for micro or small primary operators** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32025R2650`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex III is a newly added section setting out the information required for the one-time simplified declaration that micro or small primary operators may submit, covering identification details, product codes and estimated quantities, production location or geolocation data, and a fixed declaratory statement of due diligence. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1115-20251226#anx_III)
 
