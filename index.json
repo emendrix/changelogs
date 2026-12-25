@@ -172,7 +172,7 @@
       "key": "32011R1169",
       "title": "Regulation (EU) No 1169/2011 of the European Parliament and of the Council of 25 October 2011 on the provision of food information to consumers, amending Regulations (EC) No 1924/2006 and (EC) No 1925/2006 of the European Parliament and of the Council, and repealing Commission Directive 87/250/EEC, Council Directive 90/496/EEC, Commission Directive 1999/10/EC, Directive 2000/13/EC of the European Parliament and of the Council, Commission Directives 2002/67/EC and 2008/5/EC and Commission Regulation (EC) No 608/2004 Text with EEA relevance",
       "index": "eu/32011R1169/index.json",
-      "index_sha256": "12723c05994019c4cc80e384101cbdad0b1d9d4054ec51cd971cbe11d3a1777a",
+      "index_sha256": "575e95fe2898e20c7892c4140d0c005a7b303452c7014b3afeff36e0ec09b069",
       "events": 5,
       "changes": 9,
       "provisions": 7,
@@ -180,7 +180,7 @@
       "newest_version": "02011R1169-20250401",
       "newest_in_force": "2025-04-01",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",

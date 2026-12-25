@@ -14,7 +14,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ## Regulation (EU) No 1169/2011 of the European Parliament and of the Council of 25 October 2011 on the provision of food […]
 ### `02011R1169-20180101` → `02011R1169-20250401`
 
-- **Act** `eu:32011R1169` · **In force** 2025-04-01 · **Detected** 2026-09-04
+- **Act** `eu:32011R1169` · **In force** 2025-04-01 · **Detected** 2026-12-25
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 69 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
@@ -22,13 +22,11 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 ---
 
-**MODIFIED · Annex II — ANNEX II** · applies from: unchanged
+**MODIFIED · Annex II — SUBSTANCES OR PRODUCTS CAUSING ALLERGIES OR INTOLERANCES** · applies from: unchanged
 
 *within* `AN II PO 10` · *amended by* `32024R2512`
 
-Point 10 on mustard and products thereof now adds an exception for behenic acid with a minimum of 85% purity, obtained after two distillation steps, used in manufacturing the emulsifiers E 470a, E 471 and E 477. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20250401#anx_II)
-
-The earlier version of point 10 listed mustard and products thereof with no such exception. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#anx_II)
+Point 10, covering mustard and products thereof, now includes an exception for behenic acid with a minimum purity of 85% obtained after two distillation steps, used in manufacturing the emulsifiers E 470a, E 471 and E 477, which was not present before. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20250401#anx_II) [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#anx_II)
 
 *before* (`02011R1169-20180101`)
 

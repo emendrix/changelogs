@@ -8,14 +8,14 @@
     {
       "to_version": "02011R1169-20250401",
       "from_version": "02011R1169-20180101",
-      "detected_on": "2026-09-04",
+      "detected_on": "2026-12-25",
       "in_force": [
         "2025-04-01"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.4",
       "path": "eu/32011R1169/changes/02011R1169-20250401.json",
-      "sha256": "8b33e1f4c1d29540f073f75d56170e54ec1c0d2b7d29c2bcf6e5a49867f4ebbc",
+      "sha256": "7d87af2740d71919955fc9110b0d6f63e64c8d11bd224eb6915525a5dfd2f172",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -26,17 +26,8 @@
         "quoted": 0,
         "unexplained": 0
       },
-      "repairs": [
-        {
-          "kind": "corroboration",
-          "repaired_on": "2026-09-04"
-        },
-        {
-          "kind": "corroboration",
-          "repaired_on": "2026-09-05"
-        }
-      ],
-      "evidence": false,
+      "repairs": [],
+      "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": [],
       "group_only_units": []

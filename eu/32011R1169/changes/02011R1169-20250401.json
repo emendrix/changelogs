@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.4",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -8,7 +8,7 @@
   },
   "from_version": "02011R1169-20180101",
   "to_version": "02011R1169-20250401",
-  "detected_on": "2026-09-04",
+  "detected_on": "2026-12-25",
   "in_force": [
     "2025-04-01"
   ],
@@ -45,13 +45,14 @@
           "version": "02011R1169-20250401",
           "location": "AN II"
         },
-        "heading": "ANNEX II",
+        "heading": "SUBSTANCES OR PRODUCTS CAUSING ALLERGIES OR INTOLERANCES",
         "before": "ANNEX II\nSUBSTANCES OR PRODUCTS CAUSING ALLERGIES OR INTOLERANCES\n1. Cereals containing gluten, namely: wheat (such as spelt and khorasan wheat), rye, barley, oats or their hybridised strains, and products thereof, except:\n(a) wheat based glucose syrups including dextrose\nAnd the products thereof, in so far as the process that they have undergone is not likely to increase the level of allergenicity assessed by the Authority for the relevant product from which they originated.;\n(b) wheat based maltodextrins\nAnd the products thereof, in so far as the process that they have undergone is not likely to increase the level of allergenicity assessed by the Authority for the relevant product from which they originated.;\n(c) glucose syrups based on barley;\n(d) cereals used for making alcoholic distillates including ethyl alcohol of agricultural origin;\n2. Crustaceans and products thereof;\n3. Eggs and products thereof;\n4. Fish and products thereof, except:\n(a) fish gelatine used as carrier for vitamin or carotenoid preparations;\n(b) fish gelatine or Isinglass used as fining agent in beer and wine;\n5. Peanuts and products thereof;\n6. Soybeans and products thereof, except:\n(a) fully refined soybean oil and fat\nAnd the products thereof, in so far as the process that they have undergone is not likely to increase the level of allergenicity assessed by the Authority for the relevant product from which they originated.;\n(b) natural mixed tocopherols (E306), natural D-alpha tocopherol, natural D-alpha tocopherol acetate, and natural D-alpha tocopherol succinate from soybean sources;\n(c) vegetable oils derived phytosterols and phytosterol esters from soybean sources;\n(d) plant stanol ester produced from vegetable oil sterols from soybean sources;\n7. Milk and products thereof (including lactose), except:\n(a) whey used for making alcoholic distillates including ethyl alcohol of agricultural origin;\n(b) lactitol;\n8. Nuts, namely: almonds (Amygdalus communis L.), hazelnuts (Corylus avellana), walnuts (Juglans regia), cashews (Anacardium occidentale), pecan nuts (Carya illinoinensis (Wangenh.) K. Koch), Brazil nuts (Bertholletia excelsa), pistachio nuts (Pistacia vera), macadamia or Queensland nuts (Macadamia ternifolia), and products thereof, except for nuts used for making alcoholic distillates including ethyl alcohol of agricultural origin;\n9. Celery and products thereof;\n10. Mustard and products thereof;\n11. Sesame seeds and products thereof;\n12. Sulphur dioxide and sulphites at concentrations of more than 10 mg/kg or 10 mg/litre in terms of the total SO2 which are to be calculated for products as proposed ready for consumption or as reconstituted according to the instructions of the manufacturers;\n13. Lupin and products thereof;\n14. Molluscs and products thereof.",
         "after": "ANNEX II\nSUBSTANCES OR PRODUCTS CAUSING ALLERGIES OR INTOLERANCES\n1. Cereals containing gluten, namely: wheat (such as spelt and khorasan wheat), rye, barley, oats or their hybridised strains, and products thereof, except:\n(a) wheat based glucose syrups including dextrose\nAnd the products thereof, in so far as the process that they have undergone is not likely to increase the level of allergenicity assessed by the Authority for the relevant product from which they originated.;\n(b) wheat based maltodextrins\nAnd the products thereof, in so far as the process that they have undergone is not likely to increase the level of allergenicity assessed by the Authority for the relevant product from which they originated.;\n(c) glucose syrups based on barley;\n(d) cereals used for making alcoholic distillates including ethyl alcohol of agricultural origin;\n2. Crustaceans and products thereof;\n3. Eggs and products thereof;\n4. Fish and products thereof, except:\n(a) fish gelatine used as carrier for vitamin or carotenoid preparations;\n(b) fish gelatine or Isinglass used as fining agent in beer and wine;\n5. Peanuts and products thereof;\n6. Soybeans and products thereof, except:\n(a) fully refined soybean oil and fat\nAnd the products thereof, in so far as the process that they have undergone is not likely to increase the level of allergenicity assessed by the Authority for the relevant product from which they originated.;\n(b) natural mixed tocopherols (E306), natural D-alpha tocopherol, natural D-alpha tocopherol acetate, and natural D-alpha tocopherol succinate from soybean sources;\n(c) vegetable oils derived phytosterols and phytosterol esters from soybean sources;\n(d) plant stanol ester produced from vegetable oil sterols from soybean sources;\n7. Milk and products thereof (including lactose), except:\n(a) whey used for making alcoholic distillates including ethyl alcohol of agricultural origin;\n(b) lactitol;\n8. Nuts, namely: almonds (Amygdalus communis L.), hazelnuts (Corylus avellana), walnuts (Juglans regia), cashews (Anacardium occidentale), pecan nuts (Carya illinoinensis (Wangenh.) K. Koch), Brazil nuts (Bertholletia excelsa), pistachio nuts (Pistacia vera), macadamia or Queensland nuts (Macadamia ternifolia), and products thereof, except for nuts used for making alcoholic distillates including ethyl alcohol of agricultural origin;\n9. Celery and products thereof;\n10. Mustard and products thereof, except:\nbehenic acid with a minimum of 85 % of purity and obtained after two distillation steps used in the manufacturing of the emulsifiers E 470a, E 471 and E 477;\n11. Sesame seeds and products thereof;\n12. Sulphur dioxide and sulphites at concentrations of more than 10 mg/kg or 10 mg/litre in terms of the total SO2 which are to be calculated for products as proposed ready for consumption or as reconstituted according to the instructions of the manufacturers;\n13. Lupin and products thereof;\n14. Molluscs and products thereof.",
         "previous_location": null,
         "changed_within": [
           "AN II PO 10"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -88,12 +89,13 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null
       },
       "outcome": "passed",
       "sentences": [
         {
-          "text": "Point 10 on mustard and products thereof now adds an exception for behenic acid with a minimum of 85% purity, obtained after two distillation steps, used in manufacturing the emulsifiers E 470a, E 471 and E 477.",
+          "text": "Point 10, covering mustard and products thereof, now includes an exception for behenic acid with a minimum purity of 85% obtained after two distillation steps, used in manufacturing the emulsifiers E 470a, E 471 and E 477, which was not present before.",
           "fallback": false,
           "citations": [
             {
@@ -108,13 +110,7 @@
               },
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20250401#anx_II",
               "label": "Annex II, 02011R1169-20250401"
-            }
-          ]
-        },
-        {
-          "text": "The earlier version of point 10 listed mustard and products thereof with no such exception.",
-          "fallback": false,
-          "citations": [
+            },
             {
               "ref": {
                 "act": {
@@ -152,7 +148,8 @@
           "AN II"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -173,7 +170,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -194,7 +192,8 @@
               "display_name": "Commission Delegated Regulation (EU) 2024/2512 of 17 April 2024 amending Annex II to Regulation (EU) No 1169/2011 of the European Parliament and of the Council on the provision of food information to consumers, as regards behenic acid from mustard seeds to be used in the manufacturing of certain emulsifiers"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -207,7 +206,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -218,7 +218,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -229,73 +230,53 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
-    "changes": 2,
+    "changes": 1,
     "explained": 1,
-    "unavailable": 1,
+    "unavailable": 0,
     "replayed": 0,
     "synthetic": 0,
     "truncated": 0,
     "no_evidence": 0,
     "model_failed": 0,
-    "nothing_to_explain": 1,
+    "nothing_to_explain": 0,
     "provider_unavailable": 0,
     "usage": {
-      "input_tokens": 4590,
-      "output_tokens": 200,
+      "input_tokens": 4576,
+      "output_tokens": 167,
       "requests": 1,
       "schema_repairs": 0
     }
   },
   "gate": {
-    "changes": 2,
+    "changes": 1,
     "passed_first": 1,
     "passed_on_retry": 0,
     "fallback": 0,
-    "unexplained": 1,
+    "unexplained": 0,
     "retries": 0,
-    "sentences": 2,
+    "sentences": 1,
     "citations": 2,
     "citations_rejected": 0,
     "notes_dropped": 0,
     "coordinates_unsupported": 0
   },
-  "repairs": [
+  "repairs": [],
+  "evidence": [
     {
-      "kind": "corroboration",
-      "repaired_on": "2026-09-04",
-      "addressed": 2,
-      "repaired": 2,
-      "remaining": 0,
-      "usage": {
-        "input_tokens": 0,
-        "output_tokens": 0,
-        "requests": 0,
-        "schema_repairs": 0
-      },
-      "coordinates_checked": false
-    },
-    {
-      "kind": "corroboration",
-      "repaired_on": "2026-09-05",
-      "addressed": 1,
-      "repaired": 0,
-      "remaining": 0,
-      "usage": {
-        "input_tokens": 0,
-        "output_tokens": 0,
-        "requests": 0,
-        "schema_repairs": 0
-      },
-      "coordinates_checked": false
+      "location": "AN II",
+      "occurrence": 0,
+      "digest": "sha256:735d381b5c300394486cda54fe94cf46e3798ab3e6cc0ef8b21f91a2e39b3758"
     }
-  ],
-  "evidence": []
+  ]
 }
