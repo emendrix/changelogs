@@ -885,7 +885,7 @@ The remainder of the visible text in both versions is otherwise identical, and b
 - **Act** `eu:32019R1009` · **In force** 2022-10-03 · **Detected** 2026-09-04
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 54 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02019R1009-20220716` · `v2` = `02019R1009-20221003`
 
 ---
@@ -894,9 +894,7 @@ The remainder of the visible text in both versions is otherwise identical, and b
 
 *within* `AN I` · *amended by* `32022R1519`
 
-In the list of organic carbon exclusions under PFC 1(C), point 2, the description of the substances covered was changed from referring to nitrification inhibitors, denitrification inhibitors or urease inhibitors to referring instead to nitrification, denitrification or urease inhibiting compounds. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_I)
-
-Both texts are cut off before the end of PFC 6(B), so any further differences beyond this wording change cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02019R1009-20220716`)
 
@@ -990,11 +988,7 @@ Both texts are cut off before the end of PFC 6(B), so any further differences be
 
 *within* `AN II`, `AN II PO 2`, `AN II PO 2 PTA (a)`, `AN II PO 4`, `AN II PO 4 PTA (a)`, `AN II PO 4 PTA (a) PTI (i)`, `AN II PO 4 PTA (a) PTI (ii)`, `AN II PO 4 PTA (b)`, `AN II PO 4 PTA (c)`, `AN II PTA (d) PTI (i)`, `AN II PTI (i)`, `AN II PO 3a`, `AN II PO 3b`, `AN II PO 3c`, `AN II PO 3d`, `AN II PO 6`, `AN II PO 13`, `AN II PO 13 PTA (a)`, `AN II PO 13 PTA (b)` · *amended by* `32022R1519`
 
-CMC 1 point 2 now excludes polymers from the registration requirement under Regulation (EC) No 1907/2006 and adds point 10 (only for magnesia) of Annex V to the list of exemption references, whereas the earlier text applied the registration requirement to all substances and only referenced points 6 to 9 of Annex V. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
-
-Throughout CMC 1 point 4 and CMCs 3, 4, 5, 6 and 11, the substances formerly called nitrification, denitrification and urease inhibitors are now termed nitrification, denitrification and urease inhibiting compounds, and the additive and by-product registration conditions in those CMCs are replaced by cross-references to the requirement in point 2 of CMC 1 rather than repeating the Annexes VI-VIII and chemical safety report wording. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
-
-CMC 4 and CMC 5 add new points 3a, 3b, 3c and 3d covering fractions obtained by mechanical separation of digestate, digestate or fractions with ammonium or phosphate removed, digestate or fractions with water removed, and additives used in that post-processing, and the subsequent stability, PAH16 and impurity criteria in those CMCs are reworded to refer to "the digestate or a fraction referred to in points 3a, 3b and 3c" instead of "both the solid and the liquid part of the digestate"; CMC 12 adds a new point 6 allowing precipitated phosphate salts from Category 2 or 3 materials subject to end-point and other conditions, and the text is truncated before the full extent of this new point can be seen. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02019R1009-20220716`)
 
@@ -1060,11 +1054,7 @@ CMC 4 and CMC 5 add new points 3a, 3b, 3c and 3d covering fractions obtained by 
 
 *within* `AN III`, `AN III PTA (b)`, `AN III PTA (c)`, `AN III PTA (d)`, `AN III PTI (ii)` · *amended by* `32022R1519`
 
-References to 'inhibitors' in the PFC 1 fertiliser rules, including the mineral fertiliser conditions and the PART III tolerance table, were replaced with references to 'inhibiting compounds'. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
-
-The PFC 5 (Inhibitor) labelling section was expanded from a single sentence on declaring ingredients into three numbered points, adding a requirement to declare the content of inhibiting compounds and to include use-instruction information on compatible fertiliser types and minimum/maximum recommended mixing concentrations for nitrification, denitrification and urease inhibitors. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
-
-A new sentence was added to the PFC 7 (Fertilising Product Blend) section stating that where the blend contains one or more inhibitors belonging to PFC 5, the use instructions referred to in point 3 of PFC 5 in Part II of the Annex shall not be added. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02019R1009-20220716`)
 
