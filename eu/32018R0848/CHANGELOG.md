@@ -837,7 +837,7 @@ Other date figures within the truncated sections were likewise shifted forward, 
 ### `32018R0848` → `02018R0848-20180614`
 
 - **Act** `eu:32018R0848` · **In force** not stated · **Detected** 2026-09-04
-- **Touched** 3 provisions — 2 substantive · 1 date-only · **0 disputed**
+- **Touched** 3 provisions — 2 substantive · 1 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 1 deferred · 64 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `32018R0848` · `v2` = `02018R0848-20180614`
@@ -847,6 +847,8 @@ Other date figures within the truncated sections were likewise shifted forward, 
 **MODIFIED · Art. 5 — General principles** · applies from: unchanged
 
 *within* `AR 5 ALN 1 PTA (e)`
+
+*The consolidated text marks every new edit here as a correction (32018R0848R(05)), not as an amendment.*
 
 In point (e), the word "processing" has been replaced with "preparation" when describing the stages of production and distribution of food and feed at which integrity of organic production is to be ensured. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0848#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#art_5)
 
@@ -884,6 +886,8 @@ In point (e), the word "processing" has been replaced with "preparation" when de
 
 *within* `AR 54 PA 2 ALN 1` · *dates* -2021-01-01 +2018-06-17
 
+*The consolidated text marks every new edit here as a correction (32018R0848R(04)), not as an amendment.*
+
 The five-year period during which the Commission's power to adopt delegated acts is conferred is stated to run from 17 June 2018 rather than from 1 January 2021. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0848#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#art_54)
 
 *before* (`32018R0848`)
@@ -905,6 +909,8 @@ The five-year period during which the Commission's power to adopt delegated acts
 **MODIFIED · Annex II — ANNEX II** · applies from: unchanged
 
 *within* `AN II SCT 1.9 SCT 1.9.4 SCT 1.9.4.1 PTA (f)`
+
+*The consolidated text marks every new edit here as a correction (32018R0848R(05)), not as an amendment.*
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 

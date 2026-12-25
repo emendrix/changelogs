@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -25,6 +25,7 @@
     "touched": 3,
     "substantive": 2,
     "date_only": 1,
+    "textless": 0,
     "disputed": 0,
     "quoted": 0,
     "unexplained": 1
@@ -49,7 +50,11 @@
         "changed_within": [
           "AR 5 ALN 1 PTA (e)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32018R0848R(05)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -75,7 +80,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -113,7 +120,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -134,7 +142,11 @@
         "changed_within": [
           "AR 54 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32018R0848R(04)"
+        ],
         "dates_removed": [
           "2021-01-01"
         ],
@@ -162,7 +174,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -200,7 +214,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -221,7 +236,11 @@
         "changed_within": [
           "AN II SCT 1.9 SCT 1.9.4 SCT 1.9.4.1 PTA (f)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32018R0848R(05)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -247,12 +266,15 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
       "applicability_note": null,
-      "unexplained": "the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested"
+      "unexplained": "the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested",
+      "unexplained_kind": ""
     }
   ],
   "corroboration": {
@@ -273,26 +295,31 @@
           "AN II"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
         "available": false,
         "units": [],
         "note": "0 annotations in (the act itself, 2018-06-14]",
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "no amending act in this window",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -305,6 +332,7 @@
     "no_evidence": 1,
     "model_failed": 0,
     "nothing_to_explain": 0,
+    "provider_unavailable": 0,
     "usage": {
       "input_tokens": 13081,
       "output_tokens": 417,
@@ -324,5 +352,22 @@
     "citations_rejected": 0,
     "notes_dropped": 0,
     "coordinates_unsupported": 0
-  }
+  },
+  "repairs": [
+    {
+      "kind": "corrections",
+      "repaired_on": "2026-12-25",
+      "addressed": 3,
+      "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    }
+  ],
+  "evidence": []
 }
