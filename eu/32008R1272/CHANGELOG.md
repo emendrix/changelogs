@@ -5554,7 +5554,7 @@ Section 1.1.3.2 adds two new notes, Note 8 and Note 9, concerning releasable for
 - **Act** `eu:32008R1272` · **In force** 2016-07-04 · **Detected** 2026-08-13
 - **Touched** 8 provisions — 4 substantive · 0 date-only · 4 with no text · **4 disputed**
 - **Diff** 0 inserted · 8 modified · 0 deleted · 0 renumbered · 0 deferred · 65 unchanged
-- **Gate** 0 sentences quoted verbatim · 6 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 8 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20160401` · `v2` = `02008R1272-20170101`
 
 ---
@@ -5572,6 +5572,8 @@ Section 1.1.3.2 adds two new notes, Note 8 and Note 9, concerning releasable for
 **MODIFIED · Annex I — CLASSIFICATION AND LABELLING REQUIREMENTS FOR HAZARDOUS SUBSTANCES AND MIXTURES** · applies from: unchanged
 
 *within* `AN I SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.6 SCT 3.1.3.6.2`, `AN I SCT 4 SCT 4.1 SCT 4.1.2 SCT 4.1.2.6` · *amended by* `32016R0918`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
@@ -5631,11 +5633,7 @@ Section 1.1.3.2 adds two new notes, Note 8 and Note 9, concerning releasable for
 
 *within* `AN III SCT 1`, `AN III SCT 2`, `AN III SCT 3` · *amended by* `32016R0918`
 
-The Romanian-language text for hazard statement H252 was reworded, moving the comma and adjusting phrasing while keeping the same meaning about self-heating in large quantities. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
-
-The Spanish, German and Portuguese entries for hazard statement H281 were also revised with minor wording changes, such as removing an article in Spanish and altering the German term for refrigerated gas. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
-
-The remainder of Annex III, including the rest of sections 1, 2 and 3, was truncated in the material supplied, so no further differences can be described beyond these localized wording adjustments. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20160401`)
 
@@ -5709,11 +5707,7 @@ The remainder of Annex III, including the rest of sections 1, 2 and 3, was trunc
 
 *within* `AN IV SCT 2` · *amended by* `32016R0918`
 
-Within the P201 translation table of Annex IV section 2, the Spanish-language precautionary statement text was changed from a shorter wording to a slightly reworded version, and the French-language text was similarly reworded with an added word. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
-
-The rest of the visible text in both versions, including the tables of precautionary statement codes, hazard classes and categories, and the other language entries shown, remains the same. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20160401#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
-
-Both texts are cut off before the end, so any further differences beyond the point shown cannot be described. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_IV)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20160401`)
 

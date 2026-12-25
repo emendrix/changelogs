@@ -1099,10 +1099,10 @@
       "in_force": [
         "2016-07-04"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32008R1272/changes/02008R1272-20170101.json",
-      "sha256": "ea77088b6bdab6cb4e31778a63ebcfb1234b5ed6c369533cd567bba23a833c85",
+      "sha256": "4457bfdace6e7cbd1667a1d4a537aa1612da773c4e77fcd31a7298af26ae76d1",
       "diff_only": false,
       "counts": {
         "touched": 8,
@@ -1111,7 +1111,7 @@
         "textless": 4,
         "disputed": 4,
         "quoted": 0,
-        "unexplained": 6
+        "unexplained": 8
       },
       "repairs": [
         {
@@ -1133,6 +1133,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "withdraw",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -2904,8 +2908,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32016R0918"
         ],
@@ -3192,8 +3196,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32016R0918"
         ],
