@@ -6579,7 +6579,7 @@ In Table 1.2, the row translating R6 under Directive 67/548/EEC into EUH006 unde
 - **Act** `eu:32008R1272` · **In force** not stated · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 66 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20131201` · `v2` = `02008R1272-20150101`
 
 ---
@@ -6588,9 +6588,7 @@ In Table 1.2, the row translating R6 under Directive 67/548/EEC into EUH006 unde
 
 *within* `AN IV SCT 1`
 
-In Table 6.2 of Annex IV section 1, the P210 entry's wording and its listed hazard categories were changed: the phrase covering heat, sparks, open flames and hot surfaces was reworded, the manufacturer/supplier instruction to specify applicable ignition sources was removed, and the Flammable aerosols category was replaced by a broader Aerosols category covering categories 1, 2 and 3. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV)
-
-The separate guidance notes previously attached to P220 regarding oxidising liquids and solids category 1 (specifying incompatible materials) and the note on specifying to keep away from clothing as well as other incompatible materials for categories 2 and 3 of Oxidising liquids were restructured in presentation in the after text, while the P391 entry's condition for Hazardous to the aquatic environment — long-term aquatic hazard was narrowed from categories 1, 2, 3, 4 to categories 1, 2. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_IV)
+*No explanation shipped — the explanation published here did not match the two texts and was withdrawn; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20131201`)
 
@@ -6842,11 +6840,7 @@ In section 2.3, the entry for skin sensitisation under Section 3.4 had a duplica
 
 Table entries: 45 added, 32 amended, 0 removed: Index No 015-004-00-8, Index No 015-005-00-3, Index No 015-123-00-5, Index No 030-012-00-1, Index No 031-001-00-4, Index No 050-025-00-6, Index No 050-026-00-1, Index No 050-027-00-7, Index No 601-087-00-3, Index No 602-006-00-4 and 67 more
 
-Both versions of Annex VI section 3 present the same introductory material and the same Table 3.1 entries covering hazard classifications from hydrogen through at least the carbamate and dithiocarbamate substances, with formatting such as line breaks and spacing altered between row fields without any visible change to the substances, index numbers, classifications, hazard statements or notes shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
-
-The AFTER text adds an EUH014 supplemental hazard statement entry for boron trifluoride (005-001-00-X) and for boron trichloride (005-002-00-5) and boron tribromide (005-003-00-0), where the BEFORE text had no such supplemental statement listed for those entries. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
-
-Both texts are cut off before the full table is shown, so any further differences beyond the point of truncation cannot be described. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20150101#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20131201`)
 
