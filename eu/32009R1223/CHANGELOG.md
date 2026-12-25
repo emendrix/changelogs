@@ -545,7 +545,7 @@ The table entry numbered 18, covering 3-(4-Methylbenzylidene) camphor/Enzacamene
 - **Act** `eu:32009R1223` · **In force** 2024-04-24 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 47 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20240404` · `v2` = `02009R1223-20240424`
 
 ---
@@ -556,11 +556,7 @@ The table entry numbered 18, covering 3-(4-Methylbenzylidene) camphor/Enzacamene
 
 Table entries: 1 added, 0 amended, 0 removed: Reference number 1730
 
-A new transitional sentence has been added to the header material of the Annex, stating that from 1 May 2025 products containing that substance shall not be placed on the Union market and from 1 May 2026 cosmetic products containing that substance shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240424#anx_II)
-
-This sentence does not appear in the earlier version of the Annex at all, which ends its list of transitional statements with the 1 February 2025 / 1 November 2025 wording. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II)
-
-The remainder of the substance list shown is unchanged between the two texts, and both excerpts are truncated before the full list concludes, so no further differences can be described beyond that point. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240424#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20240404`)
 
@@ -600,11 +596,7 @@ The remainder of the substance list shown is unchanged between the two texts, an
 
 Table entries: 6 added, 0 amended, 0 removed: Reference number 373, Reference number 374, Reference number 375, Reference number 376, Reference number 377, Reference number 378
 
-The introductory block of footnote-style conditions gains two additional entries concerning a substance subject to restrictions from 1 February 2025 and 1 November 2025, including a newly added statement that sets a further compliance date of 1 May 2027 for making such products available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240424#anx_III)
-
-The existing footnote about the substance with the 1 February 2025 and 1 November 2025 dates is also reworded so that the later date's prohibition is now expressed as not complying with the restrictions rather than simply stating the substance shall not be made available. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240424#anx_III)
-
-The text supplied is truncated before the substantive table entries conclude, so no further comparison can be drawn beyond what is shown. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240424#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20240404`)
 
