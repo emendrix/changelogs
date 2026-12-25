@@ -3128,7 +3128,7 @@ The remainder of the visible text, including the numbered substance entries, is 
 - **Act** `eu:32009R1223` · **In force** 2017-08-23, 2017-08-24, 2017-09-03 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 47 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20170727` · `v2` = `02009R1223-20170903`
 
 ---
@@ -3139,9 +3139,7 @@ The remainder of the visible text, including the numbered substance entries, is 
 
 Table entries: 3 added, 0 amended, 0 removed: Reference number 1380, Reference number 1381, Reference number 1382
 
-The AFTER text inserts a new introductory sentence stating that from 23 August 2019 cosmetic products containing that substance shall not be placed on the Union market, and from 23 August 2021 such products shall not be made available on the Union market, which is absent from the BEFORE text. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_II)
-
-The remainder of the numbered substance list appears unchanged between the two versions as far as the provided text extends, though both texts are truncated and further differences beyond the shown portion cannot be assessed. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170727#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20170727`)
 
