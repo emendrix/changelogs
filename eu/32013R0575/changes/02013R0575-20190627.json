@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 7,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 1
   },
   "changes": [
     {
@@ -412,95 +412,11 @@
         "dispute_reason": null,
         "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "Several definitions in Article 4(1) were revised or expanded, including the wording for collective investment undertaking, financial holding company, financial institution, parent institution in a Member State, cross-guarantee scheme, distributable items, recognised exchange, trade exposure, internal hedge and trading book, and the group of connected clients definition gained an added carve-out for exposures to the same CCP.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20190426",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_4",
-              "label": "Art. 4, 02013R0575-20190426"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20190627",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_4",
-              "label": "Art. 4, 02013R0575-20190627"
-            }
-          ]
-        },
-        {
-          "text": "New defined terms were inserted after point (29) and after point (129), covering items such as parent investment firm, EU parent investment firm, parent credit institution, EU parent credit institution, resolution authority, resolution entity, resolution group, global systemically important institution, non-EU G-SII, material subsidiary, G-SII entity, bail-in tool, group and securities financing transaction, and the text continues beyond the point shown here, so further additions in that run cannot be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20190627",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_4",
-              "label": "Art. 4, 02013R0575-20190627"
-            }
-          ]
-        },
-        {
-          "text": "Paragraph 4 of Article 4 also differs between the two versions, and the reference to Part Five of this Regulation in the eligible capital definition at point (71)(b) was removed.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20190426",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_4",
-              "label": "Art. 4, 02013R0575-20190426"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20190627",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_4",
-              "label": "Art. 4, 02013R0575-20190627"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -26903,6 +26819,20 @@
       "repaired_on": "2026-12-25",
       "addressed": 162,
       "repaired": 10,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

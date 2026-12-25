@@ -22457,7 +22457,7 @@ In paragraph 1, the word describing the entities subject to the reporting requir
 - **Act** `eu:32013R0575` · **In force** 2019-06-27 · **Detected** 2026-08-13
 - **Touched** 161 provisions — 161 substantive · 0 date-only · 0 with no text · **7 disputed**
 - **Diff** 101 inserted · 61 modified · 0 deleted · 0 renumbered · 0 deferred · 477 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20190426` · `v2` = `02013R0575-20190627`
 
 ---
@@ -22526,11 +22526,7 @@ The new paragraphs add a reference to powers under this Regulation itself for co
 
 *within* `AR 4 PA 1 ALN 1 PO 7`, `AR 4 PA 1 ALN 1 PO 20`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 28`, `AR 4 PA 1 ALN 1 PO 29a`, `AR 4 PA 1 ALN 1 PO 29b`, `AR 4 PA 1 ALN 1 PO 29c`, `AR 4 PA 1 ALN 1 PO 29d`, `AR 4 PA 1 ALN 1 PO 39`, `AR 4 PA 1 ALN 1 PO 41`, `AR 4 PA 1 ALN 1 PO 71 PTA (b)`, `AR 4 PA 1 ALN 1 PO 72 PTA (a)`, `AR 4 PA 1 ALN 1 PO 86`, `AR 4 PA 1 ALN 1 PO 91`, `AR 4 PA 1 ALN 1 PO 96`, `AR 4 PA 1 ALN 1 PO 127 PTA (a)`, `AR 4 PA 1 ALN 1 PO 128`, `AR 4 PA 1 ALN 1 PO 129`, `AR 4 PA 1 ALN 1 PO 130`, `AR 4 PA 1 ALN 1 PO 131`, `AR 4 PA 1 ALN 1 PO 132`, `AR 4 PA 1 ALN 1 PO 133`, `AR 4 PA 1 ALN 1 PO 134`, `AR 4 PA 1 ALN 1 PO 135`, `AR 4 PA 1 ALN 1 PO 136`, `AR 4 PA 1 ALN 1 PO 137`, `AR 4 PA 1 ALN 1 PO 138`, `AR 4 PA 1 ALN 1 PO 139`, `AR 4 PA 1 ALN 1 PO 140`, `AR 4 PA 1 ALN 1 PO 141`, `AR 4 PA 1 ALN 1 PO 142`, `AR 4 PA 1 ALN 1 PO 143`, `AR 4 PA 1 ALN 1 PO 144`, `AR 4 PA 1 ALN 1 PO 145`, `AR 4 PA 1 ALN 1 PO 146`, `AR 4 PA 1 ALN 1 PO 147`, `AR 4 PA 1 ALN 1 PO 148`, `AR 4 PA 1 ALN 1 PO 149`, `AR 4 PA 4` · *dates* -2007-11-13 +2004-12-15 +2013-06-26 +2014-05-15 +2015-11-25 +2020-06-28 · *amended by* `32019R0876`
 
-Several definitions in Article 4(1) were revised or expanded, including the wording for collective investment undertaking, financial holding company, financial institution, parent institution in a Member State, cross-guarantee scheme, distributable items, recognised exchange, trade exposure, internal hedge and trading book, and the group of connected clients definition gained an added carve-out for exposures to the same CCP. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_4)
-
-New defined terms were inserted after point (29) and after point (129), covering items such as parent investment firm, EU parent investment firm, parent credit institution, EU parent credit institution, resolution authority, resolution entity, resolution group, global systemically important institution, non-EU G-SII, material subsidiary, G-SII entity, bail-in tool, group and securities financing transaction, and the text continues beyond the point shown here, so further additions in that run cannot be described. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_4)
-
-Paragraph 4 of Article 4 also differs between the two versions, and the reference to Part Five of this Regulation in the eligible capital definition at point (71)(b) was removed. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_4)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02013R0575-20190426`)
 
