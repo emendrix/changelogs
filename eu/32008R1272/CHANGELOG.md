@@ -5453,7 +5453,7 @@ In the translation table, the entry for C; R34 changes its corresponding classif
 - **Act** `eu:32008R1272` · **In force** 2017-06-01 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 67 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20170101` · `v2` = `02008R1272-20170601`
 
 ---
@@ -5514,11 +5514,7 @@ In the translation table, the entry for C; R34 changes its corresponding classif
 
 Table entries: 0 added, 0 amended, 4188 removed: Index No 001-001-00-9, Index No 001-002-00-4, Index No 001-003-00-X, Index No 001-004-00-5, Index No 003-001-00-4, Index No 003-002-00-X, Index No 003-003-00-5, Index No 004-001-00-7, Index No 004-002-00-2, Index No 004-003-00-8 and 4178 more
 
-The introductory text and Part 1 now refer throughout to a single Table 3 instead of separate Tables 3.1 and 3.2, with the level wording changed from Community to Union and the reference to Annex I of Directive 67/548/EEC classifications removed from the Part 1 and Part 3 descriptions. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
-
-Section 1.1.2.3 is retitled to include Acute Toxicity Estimates and its text now describes harmonised ATEs being listed alongside specific concentration limits, including a reference to the additivity formula in section 3.1.3.6 of Annex I and to establishing ATE values from available data, replacing the prior wording about an asterisk referencing Directive 67/548/EEC concentration limits. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI)
-
-Section 1.1.3.2 adds two new notes, Note 8 and Note 9, concerning releasable formaldehyde thresholds for carcinogen and mutagen classification, and Part 3's heading and table reference are changed from referring to Tables 3.1 and 3.2 to a single Table 3 heading, with the surrounding text truncated before further entries could be compared. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170601#anx_VI) [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20170101#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20170101`)
 
