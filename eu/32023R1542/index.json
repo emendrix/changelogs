@@ -75,10 +75,10 @@
       "in_force": [
         "2025-07-31"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32023R1542/changes/02023R1542-20250731.json",
-      "sha256": "00c1be9e2c94056a39691bb38a314ec8e7a8a3a16b6d72095d912618863942a9",
+      "sha256": "fab23664e3fe7a3db0786da8bbdcc84a1bf3f4956d38b5ce2579fd1d84e8f1c4",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -93,6 +93,10 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": false,
@@ -223,7 +227,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32023R1542R(13)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -322,7 +328,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32023R1542R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",

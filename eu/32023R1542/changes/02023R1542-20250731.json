@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,7 +52,11 @@
         "changed_within": [
           "AR 32 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32023R1542R(11)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -78,7 +82,9 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -139,6 +145,7 @@
           "AR 48 PA 1 ALN 1",
           "AR 48 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -146,6 +153,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2025-02-18",
           "2025-08-18"
@@ -182,7 +190,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -274,7 +284,11 @@
         "changed_within": [
           "AN XIII SCT 1 PTA (q)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32023R1542R(13)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -300,7 +314,9 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -360,7 +376,8 @@
           "AN XIII"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -392,7 +409,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -424,7 +442,8 @@
               "display_name": "Regulation (EU) 2025/1561 of the European Parliament and of the Council of 18 July 2025 amending Regulation (EU) 2023/1542 as regards obligations of economic operators concerning battery due diligence policies (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -437,7 +456,8 @@
         "precision": 0.3333333333333333,
         "recall": 1.0,
         "f1": 0.5,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -448,7 +468,8 @@
         "precision": 0.3333333333333333,
         "recall": 1.0,
         "f1": 0.5,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -459,7 +480,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -502,7 +524,9 @@
         ]
       }
     ],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -540,6 +564,20 @@
     {
       "kind": "corroboration",
       "repaired_on": "2026-09-05",
+      "addressed": 3,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "corrections",
+      "repaired_on": "2026-12-25",
       "addressed": 3,
       "repaired": 2,
       "remaining": 0,

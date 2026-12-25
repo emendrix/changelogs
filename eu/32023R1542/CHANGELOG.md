@@ -126,7 +126,9 @@ For Lead, new points 3 through 8 are added covering portable batteries, electric
 
 *within* `AR 32 PA 4 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32023R1542R(11)), not as an amendment.*
 
 The only textual change in Article 32(4) is the cross-reference to the advisory procedure, which points to Article 74(2) in the earlier version and to Article 90(2) in the later version. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20240718#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20250731#art_32)
 
@@ -178,7 +180,9 @@ The deadline for the Commission to publish guidelines on the application of the 
 
 *within* `AN XIII SCT 1 PTA (q)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32023R1542R(13)), not as an amendment.*
 
 In point (q) of section 1, the cross-reference to the marking requirements changes from Article 13(3) and (4) to Article 13(4) and (5). [Annex XIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20240718#anx_XIII) [Annex XIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20250731#anx_XIII)
 
