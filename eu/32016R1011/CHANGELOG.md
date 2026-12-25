@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02016R1011-20250117` → `02016R1011-20260101`
 
 - **Act** `eu:32016R1011` · **In force** 2026-01-01 · **Detected** 2026-08-13
-- **Touched** 31 provisions — 31 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Touched** 31 provisions — 31 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 1 inserted · 29 modified · 1 deleted · 0 renumbered · 0 deferred · 55 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02016R1011-20250117` · `v2` = `02016R1011-20260101`
@@ -306,8 +306,6 @@ Paragraph 2 no longer sets a 31 December 2022 deadline for the public consultati
 
 *within* `AR 19`, `AR 19 ALN 1`, `AR 19 PA 1`, `AR 19 PA 2` · *amended by* `32025R0914`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The article's heading changes from a general reference to commodity benchmarks to a narrower one covering commodity benchmarks based on contributed input data. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_19)
 
 The earlier numbered structure with paragraphs 1 and 2, which set out an Annex II substitution regime with exceptions and a carve-out for gold, silver or platinum critical benchmarks, is replaced by a single unnumbered sentence stating that such commodity benchmarks shall comply with Article 10, Titles IV, V and VI, and the specific requirements set out in Annex II. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20260101#art_19)
@@ -443,8 +441,6 @@ No such paragraph existed in the earlier version of the Article. [Art. 25, v1](h
 **DELETED · Art. 26 — Non-significant benchmarks** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32025R0914`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 26, which set out rules allowing administrators to opt out of certain requirements for non-significant benchmarks and the related notification, compliance statement, review and technical standards provisions, is no longer present in the later version of the text. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20250117#art_26)
 

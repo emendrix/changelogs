@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 31,
     "unchanged_units": 55,
-    "disputed": 2
+    "disputed": 0
   },
   "counts": {
     "touched": 31,
     "substantive": 31,
     "date_only": 0,
     "textless": 0,
-    "disputed": 2,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -65,6 +65,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -95,7 +96,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -185,6 +187,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -215,7 +218,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -335,6 +339,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -365,7 +370,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -466,6 +472,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -496,7 +503,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -599,6 +607,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2020-04-30"
         ],
@@ -632,7 +641,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -765,6 +775,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -795,7 +806,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -895,6 +907,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -925,7 +938,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -999,6 +1013,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2022-12-31",
           "2023-06-15"
@@ -1028,14 +1043,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 001 (8); AR 001 (28) (b); AR 001 (28) (d); AR 001 (28) (f)",
+            "detail": "AR 001 (8)",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1154,9 +1170,10 @@
           {
             "corpus": "eu",
             "key": "32025R0914",
-            "display_name": null
+            "display_name": "Regulation (EU) 2025/914 of the European Parliament and of the Council of 7 May 2025 amending Regulation (EU) 2016/1011 as regards the scope of the rules for benchmarks, the use in the Union of benchmarks provided by an administrator located in a third country, and certain reporting requirements (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -1177,13 +1194,14 @@
             "change_types": []
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32025R0914, 0.969 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+            "status": "observed",
+            "detail": "AR 001 (9)",
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1316,6 +1334,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -1346,7 +1365,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1474,6 +1494,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2018-01-01"
         ],
@@ -1509,7 +1530,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1626,6 +1648,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -1657,7 +1680,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1731,6 +1755,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -1761,7 +1786,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1833,6 +1859,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -1856,13 +1883,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32025R0914, 0.969 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "via TITLE 3 CHAPTER 6: AR 001 (14)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1921,6 +1951,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2019-12-09",
           "2020-04-30",
@@ -1956,7 +1987,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2075,6 +2107,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -2105,7 +2138,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2180,6 +2214,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2017-06-14"
@@ -2213,7 +2248,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2331,6 +2367,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -2361,7 +2398,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2486,6 +2524,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -2516,7 +2555,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2640,6 +2680,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -2670,7 +2711,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2786,6 +2828,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -2816,7 +2859,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2923,6 +2967,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -2953,7 +2998,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3029,6 +3075,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -3059,7 +3106,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3135,6 +3183,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -3165,7 +3214,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3239,6 +3289,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -3269,7 +3320,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3357,6 +3409,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -3387,7 +3440,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3488,6 +3542,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2025-10-01",
@@ -3522,7 +3577,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3633,6 +3689,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2019-12-10",
           "2024-03-11"
@@ -3663,14 +3720,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 001 (28) (a) (i); AR 001 (28) (a) (ii); AR 001 (28) (a) (iii); AR 001 (28) (c); AR 001 (28) (e)",
+            "detail": "AR 001 (28) (a) (i); AR 001 (28) (a) (ii); AR 001 (28) (a) (iii); AR 001 (28) (b); AR 001 (28) (c); AR 001 (28) (d); AR 001 (28) (e); AR 001 (28) (f)",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3771,6 +3829,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2025-12-31",
@@ -3806,7 +3865,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3912,6 +3972,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-01-01",
@@ -3942,7 +4003,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4029,6 +4091,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2029-06-30"
@@ -4062,7 +4125,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5151,6 +5215,7 @@
           "AR 16",
           "AR 18",
           "AR 18a",
+          "AR 19",
           "AR 19a",
           "AR 24",
           "AR 24a",
@@ -5173,7 +5238,7 @@
           "AR 53",
           "AR 54"
         ],
-        "note": "32025R0914, 0.969 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "note": "32025R0914, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 2 PA 1a",
@@ -5378,6 +5443,17 @@
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (8)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": "Regulation (EU) 2025/914 of the European Parliament and of the Council of 7 May 2025 amending Regulation (EU) 2016/1011 as regards the scope of the rules for benchmarks, the use in the Union of benchmarks provided by an administrator located in a third country, and certain reporting requirements (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 19",
+            "change_type": null,
+            "in_force": null,
+            "source": "AR 001 (9)",
             "amending_act": {
               "corpus": "eu",
               "key": "32025R0914",
@@ -5759,7 +5835,7 @@
             }
           },
           {
-            "location": "AR 18a PA 2b",
+            "location": "AR 49 PA 2b",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (28) (b)",
@@ -5781,7 +5857,7 @@
             }
           },
           {
-            "location": "AR 18a PA 3a",
+            "location": "AR 49 PA 3a",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (28) (d)",
@@ -5803,7 +5879,7 @@
             }
           },
           {
-            "location": "AR 18a PA 6a",
+            "location": "AR 49 PA 6a",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (28) (f)",
@@ -5858,7 +5934,36 @@
             }
           }
         ],
-        "groups": []
+        "groups": [
+          {
+            "name": "TITLE 3 CHAPTER 3",
+            "members": [
+              "AR 19"
+            ],
+            "change_type": null,
+            "in_force": null,
+            "source": "AR 001 (9)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": "Regulation (EU) 2025/914 of the European Parliament and of the Council of 7 May 2025 amending Regulation (EU) 2016/1011 as regards the scope of the rules for benchmarks, the use in the Union of benchmarks provided by an administrator located in a third country, and certain reporting requirements (Text with EEA relevance)"
+            }
+          },
+          {
+            "name": "TITLE 3 CHAPTER 6",
+            "members": [
+              "AR 26"
+            ],
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (14)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025R0914",
+              "display_name": "Regulation (EU) 2025/914 of the European Parliament and of the Council of 7 May 2025 amending Regulation (EU) 2016/1011 as regards the scope of the rules for benchmarks, the use in the Union of benchmarks provided by an administrator located in a third country, and certain reporting requirements (Text with EEA relevance)"
+            }
+          }
+        ]
       }
     ],
     "agreements": [
@@ -5877,14 +5982,14 @@
       {
         "left": "structural_diff",
         "right": "instruction_parse",
-        "left_units": 31,
-        "right_units": 29,
-        "shared": 29,
-        "precision": 0.9354838709677419,
+        "left_units": 30,
+        "right_units": 30,
+        "shared": 30,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9666666666666666,
-        "kind_mismatches": 0,
-        "group_confirmed": 0
+        "f1": 1.0,
+        "kind_mismatches": 1,
+        "group_confirmed": 1
       },
       {
         "left": "corpus_metadata",
@@ -5896,55 +6001,10 @@
         "recall": 1.0,
         "f1": 1.0,
         "kind_mismatches": 0,
-        "group_confirmed": 0
+        "group_confirmed": 1
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 19",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 26",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
     "instruction_only_units": [],
     "group_only_units": []
@@ -6069,6 +6129,20 @@
     {
       "kind": "places",
       "repaired_on": "2026-12-24",
+      "addressed": 31,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
       "addressed": 31,
       "repaired": 4,
       "remaining": 0,

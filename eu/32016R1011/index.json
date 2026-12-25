@@ -12,17 +12,17 @@
       "in_force": [
         "2026-01-01"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32016R1011/changes/02016R1011-20260101.json",
-      "sha256": "f41725994cd4402b09c5994b12d2000ff28a3cf52a35da8036c0dac972128df7",
+      "sha256": "44dd35568f758ce0494a167eb45802d2c02eabc88d8dc48738c954db58561b39",
       "diff_only": false,
       "counts": {
         "touched": 31,
         "substantive": 31,
         "date_only": 0,
         "textless": 0,
-        "disputed": 2,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 0
       },
@@ -54,6 +54,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -619,14 +623,14 @@
         "version": "02016R1011-20260101",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2026-01-01",
@@ -1210,14 +1214,14 @@
         "version": "02016R1011-20260101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2026-01-01",
