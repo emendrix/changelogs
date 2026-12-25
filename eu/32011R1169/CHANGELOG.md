@@ -450,7 +450,7 @@ The list in paragraph 3(1) is also adjusted so that point (b) on suitability for
 ### `32011R1169` → `02011R1169-20111212`
 
 - **Act** `eu:32011R1169` · **In force** not stated · **Detected** 2026-09-04
-- **Touched** 1 provisions — 1 substantive · 0 date-only · **0 disputed**
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 69 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32011R1169` · `v2` = `02011R1169-20111212`
@@ -460,6 +460,10 @@ The list in paragraph 3(1) is also adjusted so that point (b) on suitability for
 **MODIFIED · Annex X — ANNEX X** · applies from: unchanged
 
 *within* `AN X PO 1 PTA (d)`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32011R1169R(01)), not as an amendment.*
 
 The list of exemptions in point 1(d) now ends with a full stop after the reference to chewing gums and similar chewing products, where it previously ended with a comma. [Annex X, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011R1169#anx_X) [Annex X, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20111212#anx_X)
 
