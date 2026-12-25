@@ -219,7 +219,7 @@
       "updated_on": "2026-12-25",
       "schema_version": "1.5",
       "path": "eu/32013R0575/changes/02013R0575-20240709.json",
-      "sha256": "0b8601c4d5f23c5377afc1da1ce392630283d3ee76b5b3548e8bed754bf3cf4f",
+      "sha256": "4fd685951646abe41c0ae1eadc79db3b1cfbf6d8caf284b316f9d4e088572e7f",
       "diff_only": false,
       "counts": {
         "touched": 74,
@@ -228,7 +228,7 @@
         "textless": 0,
         "disputed": 6,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 1
       },
       "repairs": [
         {
@@ -249,6 +249,10 @@
         },
         {
           "kind": "places",
+          "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "withdraw",
           "repaired_on": "2026-12-25"
         }
       ],
@@ -26282,8 +26286,8 @@
           "2026-01-10"
         ],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32024R1623"
         ],

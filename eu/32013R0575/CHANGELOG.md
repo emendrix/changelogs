@@ -9772,7 +9772,7 @@ Some wording was also altered, such as replacing the phrase 'without notice' wit
 - **Act** `eu:32013R0575` · **In force** 2024-07-09 · **Detected** 2026-08-13
 - **Touched** 74 provisions — 72 substantive · 2 date-only · 0 with no text · **6 disputed**
 - **Diff** 16 inserted · 56 modified · 0 deleted · 0 renumbered · 2 deferred · 656 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20240109` · `v2` = `02013R0575-20240709`
 
 ---
@@ -9781,11 +9781,7 @@ Some wording was also altered, such as replacing the phrase 'without notice' wit
 
 *within* `AR 4 PA 1 ALN 1 PO 18`, `AR 4 PA 1 ALN 1 PO 18 PTA (a)`, `AR 4 PA 1 ALN 1 PO 18 PTA (b)`, `AR 4 PA 1 ALN 1 PO 18 PTA (c)`, `AR 4 PA 5` · *dates* +2026-01-10 · *amended by* `32024R1623`
 
-The definition of 'ancillary services undertaking' in point (18) changed from a single-sentence description covering an undertaking whose principal activity consists of owning or managing property, managing data-processing services, or a similar ancillary activity, into a structured definition with three sub-points: a direct extension of banking, operational leasing or ownership/management of property or data processing services or other activities ancillary to banking, and any other activity considered similar by EBA to the first two. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
-
-The new version also adds wording specifying that the principal activity covered may be provided either to undertakings inside the group or to clients outside the group. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
-
-The provided text is truncated before the remainder of Article 4(1)(1) and all of Article 4(5) can be compared, so no difference in those parts can be described beyond what is shown. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02013R0575-20240109`)
 
