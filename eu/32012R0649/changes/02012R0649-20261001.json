@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 0,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 1
   },
   "changes": [
     {
@@ -2697,82 +2697,11 @@
         "dispute_reason": null,
         "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The list of chemicals in Part 1 and Part 2 of Annex I has been expanded with numerous additional entries, including substances such as benzotriazole-type UV stabilizers, chromium-based compounds, Dechlorane Plus, dibutyl phthalate, bis(2-ethylhexyl) phthalate, and several other named chemicals with their CAS, EC and CN code identifiers, subcategories and use limitations.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20261001",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I",
-              "label": "Annex I, 02012R0649-20261001"
-            }
-          ]
-        },
-        {
-          "text": "Some existing entries were also updated with additional or amended details, such as Abamectin and Monomethyl-dibromo-diphenyl methane gaining extra CAS/EC numbers or code references, and Carbendazim and Flufenoxuron having revised subcategory and use-limitation codes.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20250301",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I",
-              "label": "Annex I, 02012R0649-20250301"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20261001",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I",
-              "label": "Annex I, 02012R0649-20261001"
-            }
-          ]
-        },
-        {
-          "text": "The text provided is truncated before the end of Part 3, so further differences beyond the shown portion cannot be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20261001",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I",
-              "label": "Annex I, 02012R0649-20261001"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -3363,6 +3292,20 @@
       "repaired_on": "2026-12-25",
       "addressed": 2,
       "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

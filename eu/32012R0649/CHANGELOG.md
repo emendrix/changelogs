@@ -17,7 +17,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 - **Act** `eu:32012R0649` · **In force** 2026-10-01 · **Detected** 2026-09-11
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 36 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02012R0649-20250301` · `v2` = `02012R0649-20261001`
 
 ---
@@ -28,11 +28,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 Table entries: 56 added, 3 amended, 1 removed: "2,2'-dichloro-4,4'-methylene-dianiline;", "2,4-di-tert-butyl-6-(5-chlorobenzotriazol-2-yl)phenol (UV-327)", "2-(2H-benzotriazol-2-yl)-4,6-di-tert-pentylphenol (UV-328)", "2-(2H-benzotriazol-2-yl)-4-(tert-butyl)-6-(sec-butyl)phenol (UV-350)", "2-benzotriazol-2-yl-4,6-di-tert-butylphenol (UV-320)", "4,4'-bis(dimethylamino)-4"-(methylamino)trityl alcohol", "5-sec-butyl-2-(2,4-dimethylcyclohex-3-en-1-yl)-5-methyl-1,3-dioxane [1], 5-sec-butyl-2-(4,6-dimethylcyclohex-3-en-1-yl)-5-methyl-1,3-dioxane [2]", "Abamectin", "Acids generated from chromium trioxide and their oligomers:", "Ammonium dichromate" and 50 more
 
-The list of chemicals in Part 1 and Part 2 of Annex I has been expanded with numerous additional entries, including substances such as benzotriazole-type UV stabilizers, chromium-based compounds, Dechlorane Plus, dibutyl phthalate, bis(2-ethylhexyl) phthalate, and several other named chemicals with their CAS, EC and CN code identifiers, subcategories and use limitations. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I)
-
-Some existing entries were also updated with additional or amended details, such as Abamectin and Monomethyl-dibromo-diphenyl methane gaining extra CAS/EC numbers or code references, and Carbendazim and Flufenoxuron having revised subcategory and use-limitation codes. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I)
-
-The text provided is truncated before the end of Part 3, so further differences beyond the shown portion cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20261001#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02012R0649-20250301`)
 
