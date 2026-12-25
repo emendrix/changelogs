@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -31,7 +31,7 @@
     "textless": 5,
     "disputed": 5,
     "quoted": 0,
-    "unexplained": 6
+    "unexplained": 9
   },
   "changes": [
     {
@@ -59,6 +59,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -84,7 +85,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -117,6 +119,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -144,7 +147,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -186,6 +190,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -214,7 +219,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -247,6 +253,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -274,7 +281,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -316,6 +324,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -344,84 +353,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The after version inserts a Croatian-language (HR) translation line for each hazard statement entry throughout Annex III, alongside the existing language entries such as BG, ES, CS and the others.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III",
-              "label": "Annex III, 02008R1272-20131201"
-            }
-          ]
-        },
-        {
-          "text": "No wording of the hazard statements themselves in the other listed languages appears to have changed where visible; the addition is limited to the new HR rows inserted after the Irish (GA) entries.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20110419",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III",
-              "label": "Annex III, 02008R1272-20110419"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III",
-              "label": "Annex III, 02008R1272-20131201"
-            }
-          ]
-        },
-        {
-          "text": "Both provided texts are truncated before the end of the annex, so no difference beyond the visible HR insertions can be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III",
-              "label": "Annex III, 02008R1272-20131201"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -460,6 +399,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -488,84 +428,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The translated-statement tables in Annex IV section 2 now include a Croatian-language (HR) entry alongside the existing language entries for precautionary statements such as P101, P102, P103, P201 and P202.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV",
-              "label": "Annex IV, 02008R1272-20131201"
-            }
-          ]
-        },
-        {
-          "text": "The P410 entry in Table 6.4 also drops a blank line that previously separated the Gases under pressure hazard category rows from the Self-heating substances and mixtures row, though the substantive content is otherwise unchanged in the visible text.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20110419",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV",
-              "label": "Annex IV, 02008R1272-20110419"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV",
-              "label": "Annex IV, 02008R1272-20131201"
-            }
-          ]
-        },
-        {
-          "text": "Because both texts were cut off before the full set of translated statements could be compared, only the additions and formatting visible up to the truncation point can be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV",
-              "label": "Annex IV, 02008R1272-20131201"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -592,6 +462,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -619,7 +490,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -24014,6 +23886,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2012-07-31",
@@ -24042,97 +23915,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "In entry 005-007-00-2 for boric acid, the second component's description changed from \"boric acid, crude natural, containing not more than 85 per cent of H3BO3 calculated on the dry weight [2]\" to simply \"boric acid; [2]\", with the EC and CAS numbers for that entry unchanged.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20110419",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI",
-              "label": "Annex VI, 02008R1272-20110419"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI",
-              "label": "Annex VI, 02008R1272-20131201"
-            }
-          ]
-        },
-        {
-          "text": "For entries 005-017-00-7, 005-017-01-4, 005-019-00-8 and 005-019-01-5, the hazard class code for oxidising solids was shortened from \"Oxid. Sol.\" to \"Ox. Sol.\" while the associated category numbers and hazard statements remained the same.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20110419",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI",
-              "label": "Annex VI, 02008R1272-20110419"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI",
-              "label": "Annex VI, 02008R1272-20131201"
-            }
-          ]
-        },
-        {
-          "text": "The text provided is truncated before the end of Table 3.1, so further differences beyond entry 006-011-00-7 cannot be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32008R1272",
-                  "display_name": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)"
-                },
-                "version": "02008R1272-20131201",
-                "location": "AN VI"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI",
-              "label": "Annex VI, 02008R1272-20131201"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -24159,6 +23949,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2013-06-21",
@@ -24186,7 +23977,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -24214,7 +24006,8 @@
           "AN VI"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -24430,14 +24223,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "the window folds in 5 amending acts: 32012R0618, 32013R0487, 32013R0517, 32013R0758, 32013R0944",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -24450,7 +24245,8 @@
         "precision": 1.0,
         "recall": 0.4444444444444444,
         "f1": 0.6153846153846153,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -24545,7 +24341,8 @@
       "AN V",
       "AN VII"
     ],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -24677,6 +24474,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 3,
+      "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

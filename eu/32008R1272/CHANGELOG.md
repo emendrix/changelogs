@@ -6891,7 +6891,7 @@ Both texts are cut off before the full table is shown, so any further difference
 - **Act** `eu:32008R1272` · **In force** 2012-07-31, 2013-06-21 · **Detected** 2026-08-13
 - **Touched** 9 provisions — 4 substantive · 0 date-only · 5 with no text · **5 disputed**
 - **Diff** 0 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 65 unchanged
-- **Gate** 0 sentences quoted verbatim · 6 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 9 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20110419` · `v2` = `02008R1272-20131201`
 
 ---
@@ -7006,11 +7006,7 @@ Both texts are cut off before the full table is shown, so any further difference
 
 *within* `AN III SCT 1`, `AN III SCT 2`, `AN III SCT 3` · *amended by* `32013R0487`, `32013R0517`
 
-The after version inserts a Croatian-language (HR) translation line for each hazard statement entry throughout Annex III, alongside the existing language entries such as BG, ES, CS and the others. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
-
-No wording of the hazard statements themselves in the other listed languages appears to have changed where visible; the addition is limited to the new HR rows inserted after the Irish (GA) entries. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
-
-Both provided texts are truncated before the end of the annex, so no difference beyond the visible HR insertions can be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20110419`)
 
@@ -7180,11 +7176,7 @@ Both provided texts are truncated before the end of the annex, so no difference 
 
 *within* `AN IV SCT 2` · *amended by* `32013R0487`, `32013R0517`, `32013R0944`
 
-The translated-statement tables in Annex IV section 2 now include a Croatian-language (HR) entry alongside the existing language entries for precautionary statements such as P101, P102, P103, P201 and P202. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
-
-The P410 entry in Table 6.4 also drops a blank line that previously separated the Gases under pressure hazard category rows from the Self-heating substances and mixtures row, though the substantive content is otherwise unchanged in the visible text. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
-
-Because both texts were cut off before the full set of translated statements could be compared, only the additions and formatting visible up to the truncation point can be described. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_IV)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20110419`)
 
@@ -7360,11 +7352,7 @@ Because both texts were cut off before the full set of translated statements cou
 
 Table entries: 30 added, 251 amended, 0 removed: Index No 005-006-00-7, Index No 005-007-00-2, Index No 005-017-00-7, Index No 005-017-01-4, Index No 005-018-00-2, Index No 005-019-00-8, Index No 005-019-01-5, Index No 006-015-00-9, Index No 006-087-00-1, Index No 006-098-00-1 and 271 more
 
-In entry 005-007-00-2 for boric acid, the second component's description changed from "boric acid, crude natural, containing not more than 85 per cent of H3BO3 calculated on the dry weight [2]" to simply "boric acid; [2]", with the EC and CAS numbers for that entry unchanged. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
-
-For entries 005-017-00-7, 005-017-01-4, 005-019-00-8 and 005-019-01-5, the hazard class code for oxidising solids was shortened from "Oxid. Sol." to "Ox. Sol." while the associated category numbers and hazard statements remained the same. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20110419#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
-
-The text provided is truncated before the end of Table 3.1, so further differences beyond entry 006-011-00-7 cannot be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20131201#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20110419`)
 
