@@ -3279,7 +3279,7 @@ The separate application date for Article 37(1), (2) and (3) was changed from 3 
 ### `32014R0600` → `02014R0600-20140702`
 
 - **Act** `eu:32014R0600` · **In force** not stated · **Detected** 2026-08-13
-- **Touched** 1 provisions — 1 substantive · 0 date-only · **0 disputed**
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 54 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32014R0600` · `v2` = `02014R0600-20140702`
@@ -3289,6 +3289,8 @@ The separate application date for Article 37(1), (2) and (3) was changed from 3 
 **MODIFIED · Art. 55 — Entry into force and application** · applies from: unchanged
 
 *within* `AR 55 ALN 3`
+
+*The consolidated text marks every new edit here as a correction (32014R0600R(03)), not as an amendment.*
 
 The list of provisions that apply immediately following entry into force now also includes Article 4(6), which was not present in that list before. [Art. 55, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20140702#art_55)
 

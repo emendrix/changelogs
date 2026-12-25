@@ -322,7 +322,7 @@
       "key": "32014R0600",
       "title": "Regulation (EU) No 600/2014 of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amending Regulation (EU) No 648/2012  Text with EEA relevance",
       "index": "eu/32014R0600/index.json",
-      "index_sha256": "90a1ede3ca0eecb5d6cecf3c791464b33303387bde4c2bf1cc6546e6d1cf6332",
+      "index_sha256": "487e0a31bb48d6fb1967ba1d36a78e19340c9ea4b46d5eedf8d6a600fa3898ed",
       "events": 11,
       "changes": 118,
       "provisions": 78,
@@ -330,7 +330,7 @@
       "newest_version": "02014R0600-20251123",
       "newest_in_force": null,
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
