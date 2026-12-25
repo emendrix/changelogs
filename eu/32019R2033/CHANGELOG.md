@@ -60,6 +60,8 @@ It designates EBA as the collection body, tasks EBA with developing implementing
 
 *within* `AR 57 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32019R2033R(05)), not as an amendment.*
+
 In paragraph 2, the phrase describing the date of application to credit institutions was changed from referring to the date of application of the alternative standardised and internal model approaches to referring to the date of application of those approaches specifically for own funds requirements purposes. [Art. 57, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R2033#art_57) [Art. 57, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2033-20191205#art_57)
 
 *before* (`32019R2033`)
@@ -86,6 +88,8 @@ In paragraph 2, the phrase describing the date of application to credit institut
 **MODIFIED · Art. 62 — Amendments to Regulation (EU) No 575/2013** · applies from: unchanged
 
 *within* `AR 62 ALN 1 PO 10 PTA (a)`, `AR 62 ALN 1 PO 11 PTA (a)`, `AR 62 ALN 1 PO 12 PTA (a)`, `AR 62 ALN 1 PO 25`, `AR 62 ALN 1 PO 33`
+
+*The consolidated text marks every new edit here as a correction (32019R2033R(05)), not as an amendment.*
 
 In the amendments to Articles 84, 85 and 87 of Regulation (EU) No 575/2013, the reference to requirements laid down in Article 500 of that Regulation was removed from the lists of requirements used to calculate minority interests, qualifying Tier 1 capital and qualifying own funds, and the wording describing the denominator percentages for minority interests, qualifying Tier 1 capital and qualifying own funds was replaced with new formulations referring to Common Equity Tier 1 items, Additional Tier 1 items and Tier 2 items rather than to instruments plus share premium accounts, retained earnings and other reserves. [Art. 62, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R2033#art_62)
 
@@ -126,6 +130,8 @@ The amendment to Article 498 of Regulation (EU) No 575/2013 was changed from rep
 **MODIFIED · Art. 63 — Amendments to Regulation (EU) No 600/2014** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 63 ALN 1 PO 4 PTA (e)`, `AR 63 ALN 1 PO 4 PTA (f)`, `AR 63 ALN 1 PO 6a` · *dates* -2021-09-26 +2014-07-02 +2020-09-26
+
+*The consolidated text marks every new edit here as a correction (32019R2033R(02), 32019R2033R(05)), not as an amendment.*
 
 The deadline for ESMA to submit the draft regulatory technical standards under point 7 of Article 46, and the deadline for the draft implementing technical standards under point 8 of Article 46, are each changed from 26 September 2021 to 26 September 2020. [Art. 63, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R2033#art_63) [Art. 63, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2033-20191205#art_63)
 
@@ -174,6 +180,8 @@ A new point (6a) is added inserting amendments to Article 50 of Regulation (EU) 
 **MODIFIED · Art. 66 — Entry into force and date of application** · applies from: unchanged
 
 *within* `AR 66 PA 3 ALN 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32019R2033R(05)), not as an amendment.*
 
 In point (b), the list of points of Article 62 that apply from 25 December 2019 was expanded from just point (30) to points (30), (32) and (33). [Art. 66, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2033-20191205#art_66)
 
