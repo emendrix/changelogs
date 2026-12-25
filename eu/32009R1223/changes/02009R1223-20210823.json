@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 0,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 2
   },
   "changes": [
     {
@@ -139,6 +139,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-07-26",
@@ -167,7 +168,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -360,6 +362,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2022-01-26",
@@ -392,84 +395,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The after text adds a new footnote stating that from 26 January 2022 hair dye and self-tanning products containing a particular substance that do not comply with the restrictions shall not be placed on the Union market, and from 22 April 2022 such non-complying products shall not be made available on the Union market.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20210823",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III",
-              "label": "Annex III, 02009R1223-20210823"
-            }
-          ]
-        },
-        {
-          "text": "This footnote does not appear in the before text, which ends its list of general notes with the entry concerning products placed or made available from 3 June 2021 and 3 September 2021.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20210617",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III",
-              "label": "Annex III, 02009R1223-20210617"
-            }
-          ]
-        },
-        {
-          "text": "Both texts are truncated before the end of the Annex's substance table, so no further differences beyond this added note can be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20210617",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III",
-              "label": "Annex III, 02009R1223-20210617"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20210823",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III",
-              "label": "Annex III, 02009R1223-20210823"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     }
   ],
   "corroboration": {
@@ -659,6 +592,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 2,
       "repaired": 0,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

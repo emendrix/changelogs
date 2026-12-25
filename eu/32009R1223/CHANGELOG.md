@@ -1714,7 +1714,7 @@ The earlier version of entry 27 contained no such text, listing only the substan
 - **Act** `eu:32009R1223` · **In force** 2021-07-26 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20210617` · `v2` = `02009R1223-20210823`
 
 ---
@@ -1765,11 +1765,7 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1657
 
 Table entries: 1 added, 0 amended, 1 removed: Reference number 79, Reference number 321
 
-The after text adds a new footnote stating that from 26 January 2022 hair dye and self-tanning products containing a particular substance that do not comply with the restrictions shall not be placed on the Union market, and from 22 April 2022 such non-complying products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III)
-
-This footnote does not appear in the before text, which ends its list of general notes with the entry concerning products placed or made available from 3 June 2021 and 3 September 2021. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III)
-
-Both texts are truncated before the end of the Annex's substance table, so no further differences beyond this added note can be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210823#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20210617`)
 
