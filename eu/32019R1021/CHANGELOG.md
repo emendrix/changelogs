@@ -728,7 +728,7 @@ Point 5 of the PFOA entry no longer includes the sub-point on manufacture of PTF
 ### `02019R1021-20221213` → `02019R1021-20230610`
 
 - **Act** `eu:32019R1021` · **In force** 2023-06-10 · **Detected** 2026-09-04
-- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 1 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 27 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02019R1021-20221213` · `v2` = `02019R1021-20230610`
@@ -751,8 +751,6 @@ A new Article 21a has been added, setting out transitional limit values for fly 
 **MODIFIED · Annex IV — ANNEX IV** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN IV` · *dates* -2019-04-20 -2021-07-16 +2025-12-29 +2025-12-30 +2027-12-29 +2027-12-30 · *amended by* `32022R2400`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table entries: 6 added, 3 amended, 2 removed: "Alkanes C10-C13, chloro (short-chain chlorinated paraffins) (SCCPs)", "Bis(pentabromophenyl) ether (decabromodiphenyl ether; decaBDE) C12Br10O", "Decabromodiphenyl ether C12Br10O", "Dicofol", "Hexabromocyclododecane", "Pentachlorophenol, its salts and esters", "Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds", "Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds, as set out in Annex I", "Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)", "Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) and dioxin-like polychlorinated biphenyls (dl-PCBs)" and 1 more
 
@@ -811,8 +809,6 @@ New entries for pentachlorophenol and its salts and esters, dicofol, perfluorooc
 **MODIFIED · Annex V — ANNEX V** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32022R2400`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The maximum concentration limit entry for polychlorinated dibenzo-p-dioxins and dibenzofurans now also includes dioxin-like polychlorinated biphenyls (dl-PCBs) within the same 5 mg/kg limit, and the toxic equivalency factor table is expanded with a new dl-PCBs section listing TEF values for a series of named PCB congeners. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20230610#anx_V)
 

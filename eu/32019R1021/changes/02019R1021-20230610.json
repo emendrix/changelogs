@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 3,
     "unchanged_units": 27,
-    "disputed": 2
+    "disputed": 0
   },
   "counts": {
     "touched": 3,
     "substantive": 3,
     "date_only": 0,
     "textless": 0,
-    "disputed": 2,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -58,6 +58,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2023-06-10",
@@ -89,7 +90,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -688,6 +690,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2019-04-20",
           "2021-07-16"
@@ -713,19 +716,22 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32022R2400 J; 32022R2400 R",
+            "detail": "32022R2400 R; 32022R2400 J",
             "change_types": [
               "MODIFIED"
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32022R2400, 0.500 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (2)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -844,6 +850,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2023-06-10",
@@ -860,19 +867,22 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32022R2400 J; 32022R2400 R",
+            "detail": "32022R2400 R; 32022R2400 J",
             "change_types": [
               "MODIFIED"
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32022R2400, 0.500 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (2)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -970,7 +980,8 @@
           "AN V"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -983,21 +994,10 @@
         "note": "7 annotations in (2022-12-13, 2023-06-10]",
         "claims": [
           {
-            "location": "AN V PRT 2 ALN 2 COL 2 TXT",
-            "change_type": "INSERTED",
+            "location": "AN V PRT 2 PA 3",
+            "change_type": "MODIFIED",
             "in_force": "2023-06-10",
-            "source": "32022R2400 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32022R2400",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 21a",
-            "change_type": "INSERTED",
-            "in_force": "2023-06-10",
-            "source": "32022R2400 J",
+            "source": "32022R2400 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32022R2400",
@@ -1006,6 +1006,17 @@
           },
           {
             "location": "AN V PRT 2 ALN 2 COL 2 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2023-06-10",
+            "source": "32022R2400 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32022R2400",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN IV TAB TXT",
             "change_type": "MODIFIED",
             "in_force": "2023-06-10",
             "source": "32022R2400 R",
@@ -1027,6 +1038,17 @@
             }
           },
           {
+            "location": "AN V PRT 2 ALN 2 COL 2 TXT",
+            "change_type": "INSERTED",
+            "in_force": "2023-06-10",
+            "source": "32022R2400 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32022R2400",
+              "display_name": null
+            }
+          },
+          {
             "location": "AN IV TAB TXT",
             "change_type": "INSERTED",
             "in_force": "2023-06-10",
@@ -1038,36 +1060,28 @@
             }
           },
           {
-            "location": "AN V PRT 2 PA 3",
-            "change_type": "MODIFIED",
+            "location": "AR 21a",
+            "change_type": "INSERTED",
             "in_force": "2023-06-10",
-            "source": "32022R2400 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32022R2400",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN IV TAB TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2023-06-10",
-            "source": "32022R2400 R",
+            "source": "32022R2400 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32022R2400",
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": true,
         "units": [
-          "AR 21a"
+          "AR 21a",
+          "AN IV",
+          "AN V"
         ],
-        "note": "32022R2400, 0.500 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "note": "32022R2400, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 21a",
@@ -1079,8 +1093,31 @@
               "key": "32022R2400",
               "display_name": "Regulation (EU) 2022/2400 of the European Parliament and of the Council of 23 November 2022 amending Annexes IV and V to Regulation (EU) 2019/1021 on persistent organic pollutants (Text with EEA relevance)"
             }
+          },
+          {
+            "location": "AN IV",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (2)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32022R2400",
+              "display_name": "Regulation (EU) 2022/2400 of the European Parliament and of the Council of 23 November 2022 amending Annexes IV and V to Regulation (EU) 2019/1021 on persistent organic pollutants (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN V",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (2)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32022R2400",
+              "display_name": "Regulation (EU) 2022/2400 of the European Parliament and of the Council of 23 November 2022 amending Annexes IV and V to Regulation (EU) 2019/1021 on persistent organic pollutants (Text with EEA relevance)"
+            }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1093,85 +1130,38 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 3,
-        "right_units": 1,
-        "shared": 1,
-        "precision": 0.3333333333333333,
+        "right_units": 3,
+        "shared": 3,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.5,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 3,
-        "right_units": 1,
-        "shared": 1,
-        "precision": 0.3333333333333333,
+        "right_units": 3,
+        "shared": 3,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.5,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AN IV",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN V",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1225,6 +1215,20 @@
       "repaired_on": "2026-10-17",
       "addressed": 1,
       "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 3,
+      "repaired": 2,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
