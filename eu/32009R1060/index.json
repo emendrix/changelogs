@@ -259,17 +259,17 @@
       "in_force": [
         "2013-06-20"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32009R1060/changes/02009R1060-20130620.json",
-      "sha256": "9df38ae89479fc26ac2ba4dc34971b0703fff9ec5900823a35267ccf23390694",
+      "sha256": "e5dae1098999d73e22cab698069f4bd13826d31a46069b0a3d8de3ba27a261c7",
       "diff_only": false,
       "counts": {
         "touched": 34,
         "substantive": 33,
         "date_only": 0,
         "textless": 1,
-        "disputed": 15,
+        "disputed": 14,
         "quoted": 0,
         "unexplained": 1
       },
@@ -301,6 +301,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -519,13 +523,13 @@
         "change_type": "MODIFIED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "both_others_silent",
+        "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": null,
@@ -534,7 +538,9 @@
         "dates_removed": [],
         "outcome": "passed",
         "unexplained_kind": "",
-        "amending_acts": [],
+        "amending_acts": [
+          "32013R0462"
+        ],
         "changed_within": [
           "AN I SCT B SCT 1",
           "AN I SCT B SCT 3",
@@ -733,14 +739,14 @@
         "version": "02009R1060-20130620",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2013-06-20",

@@ -655,7 +655,7 @@ Paragraph 3, which required a credit rating agency to apply for registration und
 ### `02009R1060-20110721` → `02009R1060-20130620`
 
 - **Act** `eu:32009R1060` · **In force** 2013-06-20 · **Detected** 2026-08-13
-- **Touched** 34 provisions — 33 substantive · 0 date-only · 1 with no text · **15 disputed**
+- **Touched** 34 provisions — 33 substantive · 0 date-only · 1 with no text · **14 disputed**
 - **Diff** 11 inserted · 23 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20110721` · `v2` = `02009R1060-20130620`
@@ -1562,9 +1562,9 @@ It also requires a report by 31 December 2014 on a European creditworthiness ass
 
 **MODIFIED · Annex I — INDEPENDENCE AND AVOIDANCE OF CONFLICTS OF INTEREST** · applies from: unchanged
 
-*within* `AN I SCT B SCT 1`, `AN I SCT B SCT 3`, `AN I SCT B SCT 3 PTA (aa)`, `AN I SCT B SCT 3 PTA (ba)`, `AN I SCT B SCT 3 PTA (ca)`, `AN I SCT B SCT 3a`, `AN I SCT B SCT 3b`, `AN I SCT B SCT 3c`, `AN I SCT B SCT 4`, `AN I SCT B SCT 7 PTA (a)`, `AN I SCT B SCT 7 PTA (d)`, `AN I SCT B SCT 7 PTA (e)`, `AN I SCT C SCT 2`, `AN I SCT C SCT 3 PTA (b)`, `AN I SCT C SCT 7`, `AN I SCT C SCT 8`, `AN I SCT C SCT 8 PTA (a)`, `AN I SCT C SCT 8 PTA (b)`, `AN I SCT C SCT 8 PTA (b) PTI (i)`, `AN I SCT C SCT 8 PTA (b) PTI (ii)`, `AN I SCT C SCT 8 PTA (c)`, `AN I SCT D`, `AN I SCT D SCT 1`, `AN I SCT D SCT 2`, `AN I SCT D SCT 2 PTA (a)`, `AN I SCT D SCT 2 PTA (d)`, `AN I SCT D SCT 2 PTA (e)`, `AN I SCT D SCT 2 PTA (f)`, `AN I SCT D SCT 2a`, `AN I SCT D SCT 3`, `AN I SCT D SCT 4`, `AN I SCT D SCT 5`, `AN I SCT D SCT 6`, `AN I SCT D PO 1`, `AN I SCT D PO 2`, `AN I SCT D PO 3`, `AN I SCT D PO 4`, `AN I SCT E`, `AN I SCT E SCT 3`, `AN I SCT E PTA (a)`, `AN I SCT E PTA (aa)`
+*within* `AN I SCT B SCT 1`, `AN I SCT B SCT 3`, `AN I SCT B SCT 3 PTA (aa)`, `AN I SCT B SCT 3 PTA (ba)`, `AN I SCT B SCT 3 PTA (ca)`, `AN I SCT B SCT 3a`, `AN I SCT B SCT 3b`, `AN I SCT B SCT 3c`, `AN I SCT B SCT 4`, `AN I SCT B SCT 7 PTA (a)`, `AN I SCT B SCT 7 PTA (d)`, `AN I SCT B SCT 7 PTA (e)`, `AN I SCT C SCT 2`, `AN I SCT C SCT 3 PTA (b)`, `AN I SCT C SCT 7`, `AN I SCT C SCT 8`, `AN I SCT C SCT 8 PTA (a)`, `AN I SCT C SCT 8 PTA (b)`, `AN I SCT C SCT 8 PTA (b) PTI (i)`, `AN I SCT C SCT 8 PTA (b) PTI (ii)`, `AN I SCT C SCT 8 PTA (c)`, `AN I SCT D`, `AN I SCT D SCT 1`, `AN I SCT D SCT 2`, `AN I SCT D SCT 2 PTA (a)`, `AN I SCT D SCT 2 PTA (d)`, `AN I SCT D SCT 2 PTA (e)`, `AN I SCT D SCT 2 PTA (f)`, `AN I SCT D SCT 2a`, `AN I SCT D SCT 3`, `AN I SCT D SCT 4`, `AN I SCT D SCT 5`, `AN I SCT D SCT 6`, `AN I SCT D PO 1`, `AN I SCT D PO 2`, `AN I SCT D PO 3`, `AN I SCT D PO 4`, `AN I SCT E`, `AN I SCT E SCT 3`, `AN I SCT E PTA (a)`, `AN I SCT E PTA (aa)` · *amended by* `32013R0462`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Annex I now extends many organisational and operational requirements to cover rating outlooks alongside credit ratings, adding references to rating outlooks throughout Sections B, C, D and E where only credit ratings were mentioned before. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110721#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_I)
 
@@ -1686,8 +1686,6 @@ The remaining items in the list of information to be provided are unchanged in s
 **MODIFIED · Annex III — List of infringements referred to in Article 24(1) and Article 36a(1)** · applies from: unchanged
 
 *within* `AN III`, `AN III PO 19`, `AN III PO 20`, `AN III PO 20a`, `AN III PO 21`, `AN III PO 22`, `AN III PO 22a`, `AN III PO 26a`, `AN III PO 26b`, `AN III PO 33`, `AN III PO 36`, `AN III PO 38`, `AN III PO 39`, `AN III PO 40`, `AN III PO 42`, `AN III PO 42a`, `AN III PO 42b`, `AN III PO 46`, `AN III PO 46a`, `AN III PO 49a`, `AN III PO 55`, `AN III PO 56`, `AN III PO 57`, `AN III PO 58`, `AN III PO 59`, `AN III PO 60`, `AN III PO 61`, `AN III PO 62`, `AN III PO 3a`, `AN III PO 3b`, `AN III PO 3c`, `AN III PO 4a`, `AN III PO 4b`, `AN III PO 4c` · *amended by* `32013R0462`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex III adds numerous new infringement entries covering matters such as re-securitisation contract durations, shareholder or member breaches of ownership restrictions, use of information outside Article 8(2), non-compliant rating methodology changes, sovereign rating monitoring and calendar publication, research report obligations, notification of methodology errors, and disclosure of new or changed rating methodologies, among others. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20130620#anx_III)
 
