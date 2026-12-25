@@ -8383,7 +8383,7 @@ In the row for N; R59, the entry under "This Regulation" changes from the code E
 ### `32008R1272` → `02008R1272-20101201`
 
 - **Act** `eu:32008R1272` · **In force** 2010-12-01 · **Detected** 2026-08-13
-- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **3 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 65 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32008R1272` · `v2` = `02008R1272-20101201`
@@ -8392,9 +8392,11 @@ In the row for N; R59, the entry under "This Regulation" changes from the code E
 
 **MODIFIED · Annex I — CLASSIFICATION AND LABELLING REQUIREMENTS FOR HAZARDOUS SUBSTANCES AND MIXTURES** · applies from: unchanged
 
-*within* `AN I SCT 2 SCT 2.1 SCT 2.1.4 PTA (b)` · *amended by* `32009R0790`
+*within* `AN I SCT 2 SCT 2.1 SCT 2.1.4 PTA (b)`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 Both versions of Annex I are provided in full but are cut off before reaching the end, so any difference specifically within section 2.1.4(b) cannot be identified from the visible text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_I)
 
@@ -8458,9 +8460,9 @@ The portions of section 2.1 and its subsection 2.1.4 that are shown, including t
 
 **MODIFIED · Annex III — LIST OF HAZARD STATEMENTS, SUPPLEMENTAL HAZARD INFORMATION AND SUPPLEMENTAL LABEL ELEMENTS** · applies from: unchanged
 
-*within* `AN III SCT 1`, `AN III SCT 2`, `AN III SCT 3` · *amended by* `32009R0790`
+*within* `AN III SCT 1`, `AN III SCT 2`, `AN III SCT 3`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The visible portions of Annex III sections 1 through 3 in both versions contain the same hazard statement codes, category descriptions and translations across all listed languages, including the Romanian entries which merely show diacritical mark rendering differences (e.g. ș/ț versus ş/ţ) rather than substantive wording changes. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III)
 
@@ -8637,9 +8639,9 @@ Both texts are truncated before their end, so no conclusion can be drawn about a
 
 **MODIFIED · Annex IV — LIST OF PRECAUTIONARY STATEMENTS** · applies from: unchanged
 
-*within* `AN IV SCT 2` · *amended by* `32009R0790`
+*within* `AN IV SCT 2`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 Both versions carry the same set of precautionary statement tables and translated phrases in Annex IV section 2, and the visible content of the codes, hazard classes, categories and conditions for use appears unchanged between the two texts. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_IV)
 
@@ -8765,8 +8767,6 @@ Because both texts were cut short before their end, any further differences beyo
 **MODIFIED · Annex VI — Harmonised classification and labelling for certain hazardous substances** · applies from: unchanged
 
 *within* `AN VI SCT 1 SCT 1.1 SCT 1.1.4 SCT 1.1.4.4`, `AN VI SCT 3` · *amended by* `32009R0790`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table entries: 1527 added, 1152 amended (3 only in spacing, dash forms or accents), 19 removed: Index No 001-002-00-4, Index No 003-003-00-5, Index No 005-006-00-7, Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 005-013-00-5, Index No 005-014-00-0 and 2688 more
 

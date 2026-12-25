@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 4,
     "unchanged_units": 65,
-    "disputed": 4
+    "disputed": 3
   },
   "counts": {
     "touched": 4,
     "substantive": 4,
     "date_only": 0,
     "textless": 0,
-    "disputed": 4,
+    "disputed": 3,
     "quoted": 0,
     "unexplained": 0
   },
@@ -53,13 +53,8 @@
           "AN I SCT 2 SCT 2.1 SCT 2.1.4 PTA (b)"
         ],
         "table_entries": null,
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32009R0790",
-            "display_name": "Commission Regulation (EC) No 790/2009 of 10 August 2009 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
-          }
-        ],
+        "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -80,15 +75,14 @@
             "change_types": []
           },
           "instruction_parse": {
-            "status": "observed",
-            "detail": "AR 001 (1) (a)",
-            "change_types": [
-              "MODIFIED"
-            ]
+            "status": "absent",
+            "detail": "32009R0790, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+            "change_types": []
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": true
       },
       "outcome": "passed",
       "sentences": [
@@ -183,13 +177,8 @@
           "AN III SCT 3"
         ],
         "table_entries": null,
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32009R0790",
-            "display_name": "Commission Regulation (EC) No 790/2009 of 10 August 2009 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
-          }
-        ],
+        "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -210,15 +199,14 @@
             "change_types": []
           },
           "instruction_parse": {
-            "status": "observed",
-            "detail": "AR 001 (1) (c); AR 001 (2) (c)",
-            "change_types": [
-              "DELETED"
-            ]
+            "status": "absent",
+            "detail": "32009R0790, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+            "change_types": []
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -330,13 +318,8 @@
           "AN IV SCT 2"
         ],
         "table_entries": null,
-        "amending_acts": [
-          {
-            "corpus": "eu",
-            "key": "32009R0790",
-            "display_name": "Commission Regulation (EC) No 790/2009 of 10 August 2009 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
-          }
-        ],
+        "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -357,15 +340,14 @@
             "change_types": []
           },
           "instruction_parse": {
-            "status": "observed",
-            "detail": "AR 001 (2) (a)",
-            "change_types": [
-              "MODIFIED"
-            ]
+            "status": "absent",
+            "detail": "32009R0790, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+            "change_types": []
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -168458,6 +168440,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2010-12-01",
@@ -168480,13 +168463,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32009R0790, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (1) (a); AR 001 (1) (b); AR 001 (1) (c); AR 001 (2) (a); AR 001 (2) (b); AR 001 (2) (c)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -168585,7 +168571,8 @@
           "AN VI"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -168606,22 +168593,19 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": true,
         "units": [
-          "AN I",
-          "AN II",
-          "AN III",
-          "AN IV",
-          "AN V"
+          "AN VI"
         ],
         "note": "32009R0790, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
           {
-            "location": "AN I",
+            "location": "AN VI PRT 3",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (1) (a)",
@@ -168632,8 +168616,8 @@
             }
           },
           {
-            "location": "AN II",
-            "change_type": "MODIFIED",
+            "location": "AN VI PRT 3",
+            "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 001 (1) (b)",
             "amending_act": {
@@ -168643,7 +168627,7 @@
             }
           },
           {
-            "location": "AN III",
+            "location": "AN VI PRT 3",
             "change_type": "DELETED",
             "in_force": null,
             "source": "AR 001 (1) (c)",
@@ -168654,7 +168638,7 @@
             }
           },
           {
-            "location": "AN IV",
+            "location": "AN VI PRT 3",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (2) (a)",
@@ -168665,8 +168649,8 @@
             }
           },
           {
-            "location": "AN V",
-            "change_type": "MODIFIED",
+            "location": "AN VI PRT 3",
+            "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 001 (2) (b)",
             "amending_act": {
@@ -168676,7 +168660,7 @@
             }
           },
           {
-            "location": "AN III",
+            "location": "AN VI PRT 3",
             "change_type": "DELETED",
             "in_force": null,
             "source": "AR 001 (2) (c)",
@@ -168686,7 +168670,8 @@
               "display_name": "Commission Regulation (EC) No 790/2009 of 10 August 2009 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -168699,51 +168684,48 @@
         "precision": 0.25,
         "recall": 1.0,
         "f1": 0.4,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 4,
-        "right_units": 5,
-        "shared": 3,
-        "precision": 0.75,
-        "recall": 0.6,
-        "f1": 0.6666666666666665,
-        "kind_mismatches": 1
+        "right_units": 1,
+        "shared": 1,
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 1,
-        "right_units": 5,
-        "shared": 0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "kind_mismatches": 0
+        "right_units": 1,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
       {
         "unit": "AN I",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
-          "structural_diff",
-          "instruction_parse"
+          "structural_diff"
         ],
         "absent_from": [
-          "corpus_metadata"
+          "corpus_metadata",
+          "instruction_parse"
         ],
         "kinds": [
           [
             "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
             [
               "MODIFIED"
             ]
@@ -168752,48 +168734,17 @@
       },
       {
         "unit": "AN III",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
-          "structural_diff",
-          "instruction_parse"
+          "structural_diff"
         ],
         "absent_from": [
-          "corpus_metadata"
+          "corpus_metadata",
+          "instruction_parse"
         ],
         "kinds": [
           [
             "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN IV",
-        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff",
-          "instruction_parse"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
             [
               "MODIFIED"
             ]
@@ -168801,24 +168752,18 @@
         ]
       },
       {
-        "unit": "AN VI",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
+        "unit": "AN IV",
+        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
         "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
+          "structural_diff"
         ],
         "absent_from": [
+          "corpus_metadata",
           "instruction_parse"
         ],
         "kinds": [
           [
             "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
             [
               "MODIFIED"
             ]
@@ -168827,10 +168772,8 @@
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": [
-      "AN II",
-      "AN V"
-    ]
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -168934,6 +168877,20 @@
         "schema_repairs": 2
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 4,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
