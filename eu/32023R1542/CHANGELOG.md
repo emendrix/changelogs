@@ -294,6 +294,8 @@ This paragraph was not present in the earlier version of the article, which ende
 
 *within* `AR 1 PA 6 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32023R1542R(05)), not as an amendment.*
+
 The reference to the chapters that are exempted for equipment designed for nuclear installation safety was changed from Chapters III and VIII to Chapters III and IX. [Art. 1, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1542#art_1) [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20230728#art_1)
 
 *before* (`32023R1542`)
@@ -319,6 +321,8 @@ The reference to the chapters that are exempted for equipment designed for nucle
 **MODIFIED · Art. 92 — Amendment to Directive 2008/98/EC** · applies from: unchanged
 
 *within* `AR 92 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32023R1542R(05)), not as an amendment.*
 
 The internal cross-reference to the definition of batteries was changed from Article 2, point (1), to Article 3(1), point (1), of Regulation (EU) 2023/1542, and the wording was adjusted from 'of the European Parliament and of Council' to 'of the European Parliament and of the Council'. [Art. 92, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1542#art_92) [Art. 92, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1542-20230728#art_92)
 

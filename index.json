@@ -952,7 +952,7 @@
       "key": "32023R1542",
       "title": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)",
       "index": "eu/32023R1542/index.json",
-      "index_sha256": "57a4eea48fd0b4c0857fd65ffd1006ca654f50bb46653fdcd3a014213957f189",
+      "index_sha256": "5ce13b37760b30cce445ecf179c3e5f1f6f944b0518960d8f21dd9d5479608ab",
       "events": 5,
       "changes": 8,
       "provisions": 8,
@@ -960,7 +960,7 @@
       "newest_version": "02023R1542-20261111",
       "newest_in_force": "2026-11-11",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
