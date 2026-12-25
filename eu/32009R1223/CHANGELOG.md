@@ -1373,7 +1373,7 @@ The entries for Benzophenone-3 (reference 4) and Octocrylene (reference 10) were
 - **Act** `eu:32009R1223` · **In force** 2022-02-21, 2022-03-01 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 47 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20211001` · `v2` = `02009R1223-20220301`
 
 ---
@@ -1424,11 +1424,7 @@ Table entries: 23 added, 0 amended, 0 removed: Reference number 1658, Reference 
 
 Table entries: 1 added, 1 amended, 2 removed: Reference number 24, Reference number 83, Reference number 101, Reference number 323
 
-A new footnote sentence was added at the end of the list of introductory notes, stating that from 21 August 2022 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market, and from 21 November 2022 such products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
-
-The footnote referencing Annex V, No 8 for use of a substance as a preservative was removed from the list of introductory notes. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
-
-The cross-reference describing the exception for zinc pyrithione in entry 24 was changed from pointing to entry 101 and Annex V, entry 8, to pointing instead to Annex II, entry X. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20220301#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20211001`)
 
