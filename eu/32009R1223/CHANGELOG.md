@@ -702,7 +702,7 @@ Entry 25 (Triclosan) has been changed so the product type/body part column no lo
 - **Act** `eu:32009R1223` · **In force** 2024-04-04 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20231201` · `v2` = `02009R1223-20240404`
 
 ---
@@ -713,11 +713,7 @@ Entry 25 (Triclosan) has been changed so the product type/body part column no lo
 
 Table entries: 5 added, 0 amended, 0 removed: Reference number 1725, Reference number 1726, Reference number 1727, Reference number 1728, Reference number 1729
 
-A new transitional sentence has been added to the introductory notes of Annex II stating that from 1 February 2025 cosmetic products containing that substance shall not be placed on the Union market, and from 1 November 2025 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II)
-
-This sentence does not appear in the earlier version of Annex II's introductory notes. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_II)
-
-The remainder of the annex, including the numbered list of substances shown, is unchanged between the two texts as far as can be seen, and the text provided is truncated before the full extent of the list can be compared. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20231201`)
 
@@ -757,11 +753,7 @@ The remainder of the annex, including the numbered list of substances shown, is 
 
 Table entries: 1 added, 0 amended, 0 removed: Reference number 372
 
-A new footnote has been added to the list of explanatory notes stating that, from 1 February 2025, cosmetic products containing a certain substance and not complying with the restrictions shall not be placed on the Union market, and that from 1 November 2025 such products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_III)
-
-This footnote does not appear in the earlier version of Annex III among its introductory notes. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_III)
-
-The remainder of the visible text, including the table entries shown, is unchanged between the two versions, and the comparison was cut off before the end of the annex, so further differences beyond this point cannot be described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20231201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20240404#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20231201`)
 

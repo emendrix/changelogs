@@ -236,10 +236,10 @@
       "in_force": [
         "2024-04-04"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32009R1223/changes/02009R1223-20240404.json",
-      "sha256": "b144c19dec330b0e9555822ff4dfbf570af8ccbeacb804ba3df09571f088a3b1",
+      "sha256": "8b1e840732ce78910579ee1e45d83a3b9786ce7fd15820881614aac568bab28a",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -248,7 +248,7 @@
         "textless": 0,
         "disputed": 0,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 2
       },
       "repairs": [
         {
@@ -270,6 +270,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "withdraw",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -2153,8 +2157,8 @@
           "2025-11-01"
         ],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32024R0858"
         ],
@@ -2820,8 +2824,8 @@
           "2025-11-01"
         ],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32024R0858"
         ],
