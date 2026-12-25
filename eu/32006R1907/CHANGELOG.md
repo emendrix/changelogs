@@ -5212,6 +5212,8 @@ Numerous identification numbers (CAS and EC/EINECS numbers), cross-references to
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
+*The consolidated text marks every new edit here as a correction (32006R1907R(03)), not as an amendment.*
+
 In point 20(c), the earlier text tied placing on the market to a specific window between 18 September 1981 and 31 October 1993, whereas the later text instead ties placing on the market simply to before the entry into force of the Regulation, and moves the 18 September 1981 to 31 October 1993 date range into a new requirement for documentary evidence including proof that the substance was placed on the market by any manufacturer or importer within that window. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#art_3)
 
 *before* (`02006R1907-20090120`)
@@ -5318,6 +5320,8 @@ Section 3.3, which previously directed the Commission to adopt criteria defining
 *within* `AN XVII APP 1`, `AN XVII APP 2`, `AN XVII APP 4`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 Table entries: 0 added, 7 amended (7 only in spacing, dash forms or accents), 0 removed: Index No 649-087-00-2, Index No 649-088-00-8, Index No 649-089-00-3, Index No 649-087-00-2, Index No 649-089-00-3, Index No 649-087-00-2, Index No 649-089-00-3
 
