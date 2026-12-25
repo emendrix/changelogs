@@ -3911,7 +3911,7 @@ Part C's Section 1.4 heading and content are changed to address mixture componen
 - **Act** `eu:32008R1272` · **In force** 2020-10-17 · **Detected** 2026-09-04
 - **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 67 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20200501` · `v2` = `02008R1272-20201017`
 
 ---
@@ -3920,11 +3920,7 @@ Part C's Section 1.4 heading and content are changed to address mixture componen
 
 *within* `AN I SCT 1 SCT 1.1 SCT 1.1.2 SCT 1.1.2.2`, `AN I SCT 1 SCT 1.1 SCT 1.1.3 SCT 1.1.3.7`, `AN I SCT 1 SCT 1.3 SCT 1.3.2`, `AN I SCT 2 SCT 2.1 SCT 2.1.1 PTA (c)`, `AN I SCT 2 SCT 2.1 SCT 2.1.2 PTA (f)`, `AN I SCT 2 SCT 2.1 SCT 2.1.4`, `AN I SCT 2 SCT 2.1 SCT 2.1.4 PTA (c)`, `AN I SCT 2 SCT 2.2`, `AN I SCT 2 SCT 2.2 SCT 2.2.1`, `AN I SCT 2 SCT 2.2 SCT 2.2.2`, `AN I SCT 2 SCT 2.2 SCT 2.2.3`, `AN I SCT 2 SCT 2.2 SCT 2.2.4`, `AN I SCT 2 SCT 2.6 SCT 2.6.4`, `AN I SCT 2 SCT 2.7 SCT 2.7.2`, `AN I SCT 2 SCT 2.12 SCT 2.12.2`, `AN I SCT 2 SCT 2.17`, `AN I SCT 3 SCT 3.1 SCT 3.1.1`, `AN I SCT 3 SCT 3.1 SCT 3.1.2`, `AN I SCT 3 SCT 3.2 SCT 3.2.1 SCT 3.2.1.1`, `AN I SCT 3 SCT 3.3 SCT 3.3.1 SCT 3.3.1.1`, `AN I SCT 3 SCT 3.4 SCT 3.4.1`, `AN I SCT 3 SCT 3.4 SCT 3.4.2 SCT 3.4.2.1 SCT 3.4.2.1.3 SCT 3.4.2.1.3.1`, `AN I SCT 3 SCT 3.4 SCT 3.4.2 SCT 3.4.2.1 SCT 3.4.2.1.3 SCT 3.4.2.1.3.1 PTA (a)`, `AN I SCT 3 SCT 3.4 SCT 3.4.3 SCT 3.4.3.3`, `AN I SCT 3 SCT 3.5 SCT 3.5.1`, `AN I SCT 3 SCT 3.5 SCT 3.5.2 SCT 3.5.2.3`, `AN I SCT 3 SCT 3.6 SCT 3.6.1`, `AN I SCT 3 SCT 3.7 SCT 3.7.1`, `AN I SCT 3 SCT 3.7 SCT 3.7.2 SCT 3.7.2.5`, `AN I SCT 3 SCT 3.8 SCT 3.8.1`, `AN I SCT 3 SCT 3.8 SCT 3.8.3 SCT 3.8.3.4`, `AN I SCT 3 SCT 3.9 SCT 3.9.1`, `AN I SCT 3 SCT 3.9 SCT 3.9.3 SCT 3.9.3.4`, `AN I SCT 3 SCT 3.10 SCT 3.10.1`, `AN I SCT 3 SCT 3.10 SCT 3.10.3 SCT 3.10.3.3 SCT 3.10.3.3.1`, `AN I SCT 4 SCT 4.1 SCT 4.1.3 SCT 4.1.3.5 SCT 4.1.3.5.5 SCT 4.1.3.5.5.3 SCT 4.1.3.5.5.3.1` · *amended by* `32019R0521`
 
-Table 1.1 in section 1.1.2.2 gains a new reference to section 3.8.3.4.6 and adds generic cut-off values of 1% for specific target organ toxicity, single exposure, Category 3, and for aspiration toxicity, categories that were absent from the earlier table. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_I)
-
-Section 1.1.3.7 on aerosols now refers to the tested non-aerosolised form of the mixture and removes the earlier requirement for scientific evidence that the aerosolised form is not more hazardous than the non-aerosolised form. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_I)
-
-Section 2.1.4.1 replaces the description of explosive substances wetted, diluted or otherwise treated to suppress explosive properties with wording about substances wetted, diluted, dissolved or suspended that may be candidates for classification as desensitised explosives under section 2.17, and the decision logic in Figure 2.1.3 and the acceptance-procedure text in section 2.1.4.3 have also been reworded, including a new reference to special provision 347. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_I) [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20200501`)
 
@@ -4020,11 +4016,7 @@ In section 2.10, the clause about a substance classified as a skin or respirator
 
 *within* `AN III SCT 1`, `AN III SCT 2` · *amended by* `32019R0521`
 
-The after text adds new hazard statements H206, H207 and H208 covering desensitised explosives, each set out with translations across the listed languages, which do not appear in the before text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_III)
-
-The category labels for several existing statements are revised, including H220 now described as Hazard Category 1A, H221 as Hazard Category 1B, 2, and H230 and H231 as Hazard Category 1A with chemically unstable gas A or B, replacing the earlier Category A/B and Category 1/2 labelling. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_III)
-
-A new hazard statement H232, for pyrophoric gas under Hazard Category 1A, is introduced with its full set of language entries, which was not present before. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20200501`)
 
@@ -4098,11 +4090,7 @@ A new hazard statement H232, for pyrophoric gas under Hazard Category 1A, is int
 
 *within* `AN IV`, `AN IV SCT 1`, `AN IV SCT 2` · *amended by* `32019R0521`
 
-The introductory text before the tables adds new explanatory paragraphs describing the Annex as a matrix guiding selection of precautionary statements, encouraging combination and consolidation of phrases, and permitting minor textual variations in precautionary statements on labels or safety data sheets, none of which appeared in the earlier version. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_IV)
-
-Within Part 1, multiple entries in Tables 6.1 through 6.5 are changed or added, including a reworded P103 statement, new codes such as P212 and P503, new references to desensitised explosives under section 2.17 and to flammable gases category 1A/1B/2 across several codes, and revised wording and conditions for codes including P222, P230, P233, P280, P332, P377, P380, P381, P401, P403 and P501. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_IV)
-
-The remaining visible text of both versions, including the translated-language tables in Part 2, is truncated, so no further comparison can be drawn beyond what is shown. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20201017#anx_IV)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20200501`)
 
