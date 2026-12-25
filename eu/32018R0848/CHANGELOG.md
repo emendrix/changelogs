@@ -300,9 +300,9 @@ Point 8's date fields change their spacing, from a longer run of dots before and
 ### `02018R0848-20201114` → `02018R0848-20220101`
 
 - **Act** `eu:32018R0848` · **In force** 2022-01-01 · **Detected** 2026-09-04
-- **Touched** 5 provisions — 5 substantive · 0 date-only · **0 disputed**
+- **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 0 deferred · 62 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02018R0848-20201114` · `v2` = `02018R0848-20220101`
 
 ---
@@ -391,11 +391,7 @@ A new paragraph 2a is introduced listing specific grounds on which the Commissio
 
 *within* `AN II`, `AN II SCT 1 SCT 1.3`, `AN II SCT 1 SCT 1.3 PTA (a)`, `AN II SCT 1 SCT 1.3 PTA (b)`, `AN II SCT 1 SCT 1.8`, `AN II SCT 1 SCT 1.8 PTA (a)`, `AN II SCT 1 SCT 1.8 PTA (b)`, `AN II SCT 1 SCT 1.8 PTA (c)`, `AN II SCT 1 SCT 1.8 PTA (d)`, `AN II SCT 1 SCT 1.8 PTA (e)`, `AN II SCT 1 SCT 1.8 PTA (f)`, `AN II SCT 1 SCT 1.8 PTA (g)`, `AN II SCT 1 SCT 1.9`, `AN II SCT 1 SCT 1.10`, `AN II SCT 1 SCT 1.11`, `AN II SCT 1 SCT 1.12`, `AN II SCT 2 SCT 2.2`, `AN II SCT 1.1`, `AN II SCT 1.3 SCT 1.3.4 SCT 1.3.4.5`, `AN II SCT 1.4 SCT 1.4.4`, `AN II SCT 1.5 SCT 1.5.1 SCT 1.5.1.6`, `AN II SCT 1.5 SCT 1.5.2 SCT 1.5.2.7`, `AN II SCT 1.7 SCT 1.7.12`, `AN II SCT 1.9 SCT 1.9.4 SCT 1.9.4.4 PTA (c)`, `AN II SCT 1.9 SCT 1.9.6 SCT 1.9.6.2 PTA (b)`, `AN II SCT 1.9 SCT 1.9.6 SCT 1.9.6.6`, `AN II SCT 1.11`, `AN II SCT 2.2 SCT 2.2.2 PTA (c)`, `AN II SCT 2.3 SCT 2.3.2`, `AN II SCT 3 SCT 3.1 SCT 3.1.2 SCT 3.1.2.3`, `AN II SCT 3 SCT 3.1 SCT 3.1.2 SCT 3.1.2.4`, `AN II SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.3 PTA (e)`, `AN II SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.4`, `AN II SCT 3 SCT 3.1 SCT 3.1.3 SCT 3.1.3.5`, `AN II SCT 3 SCT 3.1 SCT 3.1.4 SCT 3.1.4.2 PTA (e)`, `AN II SCT 3 SCT 3.1 SCT 3.1.4 SCT 3.1.4.2 PTA (e) PTI (i)`, `AN II SCT 3 SCT 3.1 SCT 3.1.4 SCT 3.1.4.2 PTA (e) PTI (ii)`, `AN II SCT 3 SCT 3.1 SCT 3.1.4 SCT 3.1.4.2 PTA (e) PTI (iii)`, `AN II SCT 3 SCT 3.1 SCT 3.1.4 SCT 3.1.4.3`, `AN II SCT 3 SCT 3.1 SCT 3.1.5 SCT 3.1.5.3`, `AN II SCT 3 SCT 3.1 SCT 3.1.6 SCT 3.1.6.5`, `AN II PTA (a)` · *dates* +2022-06-30 +2023-06-30 +2036-12-31 · *amended by* `32021R1691`, `32020R0427`, `32020R1794`, `32021R0716`, `32022R0474`
 
-Section 1.3 on sprouted seeds and chicory heads was rewritten in much greater detail, now specifying that sprouted seeds must be organic and moistened in clear water with restrictions on growing medium, and that chicory heads require organic plant reproductive material with conditions on any growing medium used, matters the earlier text stated only in a single brief sentence. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20220101#anx_II)
-
-Section 1.8 on origin of plants and plant reproductive material, including its subpoints on use of in-conversion and non-organic material, was substantially expanded and reworded, adding new procedures, authorisation conditions, official lists to be kept by competent authorities, notification deadlines including 30 June 2022, 30 June 2023 and an authorisation expiry of 31 December 2036, and a new point 1.8.6 on authorising producers of plant reproductive material to use non-organic material. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20220101#anx_II)
-
-Several record-keeping provisions, including sections 1.9, 1.10, 1.11, 1.12 of Part I and section 1.1 and new section 1.3.4.5 of Part II, now require operators to keep additional or more detailed records, such as dates, product names, active substances, quantities, locations, and documentary evidence of derogations, which were not previously required, and the text is truncated before the remainder of the differences can be described. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20220101#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02018R0848-20201114`)
 
