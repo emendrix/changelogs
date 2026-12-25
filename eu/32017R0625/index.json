@@ -138,10 +138,10 @@
       "from_version": "32017R0625",
       "detected_on": "2026-09-04",
       "in_force": [],
-      "updated_on": "2026-09-04",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32017R0625/changes/02017R0625-20170407.json",
-      "sha256": "97ac40aeb451b88245e176810785acbfa7e8a79e79f389dc7e97c4d9df4a3232",
+      "sha256": "bb4308f076ea07201e8b8bddd544e973a4262d14cd42e4b5324429f49f2af377",
       "diff_only": false,
       "counts": {
         "touched": 12,
@@ -156,6 +156,10 @@
         {
           "kind": "explanations",
           "repaired_on": "2026-09-04"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": false,
@@ -172,6 +176,8 @@
         "previous_location": null,
         "disputed": true,
         "dispute_reason": "both_others_silent",
+        "same_letters": true,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -198,6 +204,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -230,6 +238,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -263,6 +273,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -289,6 +303,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -318,6 +336,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -344,6 +366,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -370,6 +396,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -396,6 +426,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -422,6 +456,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -449,6 +487,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -476,6 +518,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -503,6 +549,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -533,6 +583,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -565,6 +617,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -602,6 +658,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -634,6 +692,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -660,6 +720,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -688,6 +750,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -716,6 +780,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32017R0625R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",

@@ -360,7 +360,7 @@ The reference to a single earlier date to be determined by delegated act under p
 ### `32017R0625` → `02017R0625-20170407`
 
 - **Act** `eu:32017R0625` · **In force** not stated · **Detected** 2026-09-04
-- **Touched** 12 provisions — 12 substantive · 0 date-only · **0 disputed**
+- **Touched** 12 provisions — 12 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 12 modified · 0 deleted · 0 renumbered · 0 deferred · 160 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32017R0625` · `v2` = `02017R0625-20170407`
@@ -370,6 +370,8 @@ The reference to a single earlier date to be determined by delegated act under p
 **MODIFIED · Art. 76 — Cooperation between authorities in relation to consignments not subject to specific controls at borders** · applies from: unchanged
 
 *within* `AR 76 PA 4 ALN 1 PTA (a)`
+
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
 
 The only change is that the placeholder regulation number in the required invoice statement, previously shown as an incomplete citation ending in an ellipsis, was completed to read Regulation (EU) 2017/625. [Art. 76, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0625#art_76) [Art. 76, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_76)
 
@@ -396,6 +398,8 @@ The only change is that the placeholder regulation number in the required invoic
 **MODIFIED · Art. 151 — Amendments to Directive 98/58/EC** · applies from: unchanged
 
 *within* `AR 151 ALN 1 PO 1`
+
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
 
 The provisional regulation number placeholder 'Regulation (EU) 2017/…' was replaced with the finalized citation 'Regulation (EU) 2017/625' in the definition of competent authorities. [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_151)
 
@@ -430,6 +434,8 @@ The blank Official Journal reference placeholder was filled in with the actual p
 **MODIFIED · Art. 154 — Amendments to Regulation (EC) No 1/2005 and related transitional measures** · applies from: unchanged
 
 *within* `AR 154 PA 1 ALN 1 PO 1 PTA (a)`, `AR 154 PA 1 ALN 1 PO 1 PTA (b)`, `AR 154 PA 1 ALN 1 PO 1 PTA (c)`, `AR 154 PA 1 ALN 1 PO 1 PTA (d)`
+
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
 
 The placeholder references to Regulation (EU) 2017/… have been filled in with the finalized number 2017/625 throughout the amended points (a) through (d) of Article 2. [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_154)
 
@@ -468,6 +474,8 @@ No other wording of the provision, including the transitional dates and delegate
 
 *within* `AR 156 ALN 1 PO 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
+
 The placeholder regulation number "2017/…" used to refer to the Official Controls Regulation is replaced throughout point (1) with the final number 2017/625. [Art. 156, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0625#art_156)
 
 The blank Official Journal citation for that regulation is filled in with the specific reference OJ L 95, 7.4.2017, p. 1. [Art. 156, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_156)
@@ -504,6 +512,8 @@ The blank Official Journal citation for that regulation is filled in with the sp
 
 *within* `AR 157 ALN 1 PO 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
+
 The placeholder regulation number "2017/…" and its incomplete Official Journal reference are replaced with the finalized citation "2017/625" and the full Official Journal reference "OJ L 95, 7.4.2017, p. 1". [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_157)
 
 The rest of Article 157, including the text of Article 7 and the deletion of Article 9, is unchanged between the two versions. [Art. 157, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0625#art_157)
@@ -538,6 +548,8 @@ The rest of Article 157, including the text of Article 7 and the deletion of Art
 
 *within* `AR 158 ALN 1 PO 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
+
 The placeholder regulation number and blank Official Journal reference in the amended point (10) of Article 2 have been filled in with the finalized citation, Regulation (EU) 2017/625, and its official publication details. [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_158)
 
 *before* (`32017R0625`)
@@ -570,6 +582,8 @@ The placeholder regulation number and blank Official Journal reference in the am
 
 *within* `AR 159 ALN 1 PO 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
+
 The placeholder regulation number "2017/…" used to refer to the official controls regulation is replaced with the finalized number 2017/625 in both the internal reference and the regulation's title. [Art. 159, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0625#art_159)
 
 The placeholder Official Journal citation "(OJ L …, p. …)" is replaced with the specific citation "(OJ L 95, 7.4.2017, p. 1)". [Art. 159, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_159)
@@ -597,6 +611,8 @@ The placeholder Official Journal citation "(OJ L …, p. …)" is replaced with 
 **MODIFIED · Art. 160 — Amendments to Regulation (EC) No 1069/2009** · applies from: unchanged
 
 *within* `AR 160 ALN 1 PO 1 PTA (a)`, `AR 160 ALN 1 PO 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
 
 The placeholder regulation number "2017/…" is completed to read "2017/625" in both the competent authority definition and the transit definition. [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_160)
 
@@ -631,6 +647,8 @@ The blank official journal citation for the referenced regulation is filled in w
 **MODIFIED · Art. 162 — Amendments to Regulation (EU) No 1151/2012** · applies from: unchanged
 
 *within* `AR 162 ALN 1 PO 1 PTA (c)`, `AR 162 ALN 1 PO 2 PTA (a)`
+
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
 
 The placeholder references to Regulation (EU) 2017/… were filled in with the actual number 2017/625 in the amended text of Article 36(3) and Article 37(1)(a) and (b) of Regulation (EU) No 1151/2012. [Art. 162, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_162)
 
@@ -669,6 +687,8 @@ The blank Official Journal publication reference for that Regulation was also co
 
 *within* `AR 163 ALN 1 PO 1`, `AR 163 ALN 1 PO 2`
 
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
+
 The placeholder references to Regulation (EU) 2017/... are replaced with the finalized citation Regulation (EU) 2017/625 throughout the amended Article 30(1) and the inserted Article 30a. [Art. 163, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_163)
 
 The blank Official Journal publication reference for that Regulation is also filled in with a specific OJ volume, date and page number. [Art. 163, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0625#art_163)
@@ -698,6 +718,8 @@ The blank Official Journal publication reference for that Regulation is also fil
 **MODIFIED · Art. 164 — Amendments to Regulation (EU) 2016/429 and related transitional provisions** · applies from: unchanged
 
 *within* `AR 164 PA 1 ALN 1 PO 1 PTA (a)`, `AR 164 PA 1 ALN 1 PO 1 PTA (b)`, `AR 164 PA 1 ALN 1 PO 1 PTA (c)`, `AR 164 PA 1 ALN 1 PO 1 PTA (d)`, `AR 164 PA 1 ALN 1 PO 2`
+
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
 
 The placeholder references to Regulation (EU) 2017/… were completed with the final regulation number 2017/625 in the definitions of official control, Traces, official veterinarian, and competent authority, as well as in the cross-reference for consignment presentation. [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_164)
 
@@ -732,6 +754,8 @@ The blank Official Journal citation for that regulation was also filled in with 
 **MODIFIED · Art. 165 — Amendments to Regulation (EU) 2016/2031 and related transitional provisions** · applies from: unchanged
 
 *within* `AR 165 PA 1 ALN 1 PO 1`, `AR 165 PA 1 ALN 1 PO 2`, `AR 165 PA 1 ALN 1 PO 3`, `AR 165 PA 1 ALN 1 PO 4`, `AR 165 PA 1 ALN 1 PO 5`, `AR 165 PA 1 ALN 1 PO 6`, `AR 165 PA 1 ALN 1 PO 7`, `AR 165 PA 1 ALN 1 PO 8`, `AR 165 PA 1 ALN 1 PO 9`, `AR 165 PA 1 ALN 1 PO 10`, `AR 165 PA 1 ALN 1 PO 11`, `AR 165 PA 1 ALN 1 PO 16`
+
+*The consolidated text marks every new edit here as a correction (32017R0625R(01)), not as an amendment.*
 
 Throughout the listed sub-points, the placeholder reference "Regulation (EU) 2017/…" is replaced with the finalized citation "Regulation (EU) 2017/625" wherever it appears amending Regulation (EU) 2016/2031. [Art. 165, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0625-20170407#art_165)
 
