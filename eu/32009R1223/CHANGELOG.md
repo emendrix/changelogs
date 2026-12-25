@@ -2874,7 +2874,7 @@ This entry does not appear in the earlier version of the list. [Annex VI, v1](ht
 - **Act** `eu:32009R1223` · **In force** 2018-08-01 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20180711` · `v2` = `02009R1223-20180801`
 
 ---
@@ -2885,11 +2885,7 @@ This entry does not appear in the earlier version of the list. [Annex VI, v1](ht
 
 Table entries: 1 added, 0 amended, 0 removed: Reference number 1383
 
-The AFTER text inserts two additional sentences stating that from 1 May 2019 cosmetic products containing that substance shall not be placed on the Union market, and that from 1 August 2019 such products shall not be made available on the Union market, repeated twice, following the existing sentence about the 23 August 2019 and 23 August 2021 dates. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_II)
-
-The BEFORE text contains only the single pair of sentences referencing 23 August 2019 and 23 August 2021, without any reference to the 1 May 2019 or 1 August 2019 dates. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_II)
-
-The remainder of the numbered substance list shown is identical between the two texts, and the provided excerpt of both versions is truncated before the end of the annex. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20180711`)
 
@@ -2947,11 +2943,7 @@ The remainder of the numbered substance list shown is identical between the two 
 
 Table entries: 2 added, 0 amended, 0 removed: Reference number 308, Reference number 309
 
-The AFTER text adds four new footnote-style statements, each stating that from 1 May 2019 cosmetic products containing a given substance and not complying with the restrictions shall not be placed on the Union market, and that from 1 August 2019 such products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III)
-
-These four statements do not appear in the BEFORE text, which contains only the earlier footnotes concerning peanut oil and hydrolyzed wheat proteins with their own 2018 dates. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_III)
-
-The remainder of the visible table entries is unchanged between the two versions, and the text provided is truncated before the point where these new footnotes would be linked to specific substance entries. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180711#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20180711`)
 
