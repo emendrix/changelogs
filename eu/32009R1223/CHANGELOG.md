@@ -5104,7 +5104,7 @@ Entry 22 on Resorcinol was restructured so that the 1.25% concentration limit af
 - **Act** `eu:32009R1223` · **In force** 2013-07-31 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20130711` · `v2` = `02009R1223-20130901`
 
 ---
@@ -5317,11 +5317,7 @@ Table entries: 1 added, 0 amended, 0 removed: Reference number 1373
 
 Table entries: 19 added, 9 amended, 0 removed: Reference number 16, Reference number 22, Reference number 198, Reference number 199, Reference number 200, Reference number 206, Reference number 207, Reference number 208, Reference number 209, Reference number 210 and 18 more
 
-The chemical name for entry 16 changed from "1-Naphthol" to "1-Naphthalenol", and the restriction for its use as a hair dye substance changed from a maximum applied concentration of 1 % calculated as free base to a maximum applied concentration of 2,0 %, with the free-base calculation wording removed. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
-
-For entry 22 (Resorcinol), the restriction text changed from separate general-use and professional-use maximum concentrations of 2,5 % calculated as free base to a combined maximum applied concentration of 1,25 % for both uses, and the labelling text for general and professional use was restructured and reworded, including rearrangement of warning statements and addition of a "Do not use to dye eyelashes or eyebrows" statement under general use. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
-
-The entries also show minor spelling changes from "colourants" to "colorants" and small reformatting of surrounding text, such as in entries 60 and 62 where a line break was removed. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130901#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20130711`)
 
