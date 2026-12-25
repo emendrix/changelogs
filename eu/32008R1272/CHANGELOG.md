@@ -1088,7 +1088,7 @@ Table entries: 28 added, 25 amended (1 only in spacing, dash forms or accents), 
 - **Act** `eu:32008R1272` · **In force** 2025-02-01 · **Detected** 2026-09-04
 - **Touched** 20 provisions — 20 substantive · 0 date-only · 0 with no text · **19 disputed**
 - **Diff** 0 inserted · 19 modified · 1 deleted · 0 renumbered · 0 deferred · 55 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20241210` · `v2` = `02008R1272-20250201`
 
 ---
@@ -1728,9 +1728,7 @@ Part 5 is shortened from a heading describing a list plus three paragraphs cover
 
 Table entries: 0 added, 4 amended, 0 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 607-230-00-6
 
-In the entries for boric acid, diboron trioxide, tetraboron disodium heptaoxide and related borate substances, the Notes column now shows the reference 11 where it was previously blank. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VI)
-
-The text provided is truncated, so any further differences in the remainder of Annex VI section 3 beyond these entries cannot be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20241210`)
 
@@ -1764,11 +1762,7 @@ The text provided is truncated, so any further differences in the remainder of A
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-References to distributors acting under Article 45(1b) and (1c) are removed throughout Part A, so the obligations in sections 1.1 to 1.5 and 2.1 now name only importers and downstream users as the actors placing mixtures on the market. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VIII)
-
-Section 2.4's closing sentence drops the former point (6) defining a composition conforming with a standard formula, and section 3.1's third subparagraph removes the added text about standard-formula components remaining notifiable even at a 0% range, simplifying the notification-of-absent-components rule to depend only on interchangeable component group or range submission status. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VIII)
-
-Section 3.6's heading changes from referring to a mixture's composition conforming with a standard formula to referring to mixtures complying with standard formulas, section 4.1 drops the closing indent about other changes relevant for emergency health response, and Part C section 1.4 removes the standard formula name and product description line while section 1.2 restructures the product identifier and standard formula/fuel name entries; the standard formula tables in Part D are relabelled from "Standard formula name" plus a separate number line to a single "Cement Standard Formula – [number]" heading. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250201#anx_VIII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20241210`)
 
