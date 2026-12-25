@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -54,6 +54,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -80,7 +83,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -142,6 +146,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -168,7 +175,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -230,6 +238,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -256,7 +267,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -318,6 +330,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -344,7 +359,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -406,6 +422,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -432,7 +451,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -495,6 +515,10 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(02)",
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -521,7 +545,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -615,6 +640,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -641,7 +669,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -735,6 +764,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -761,7 +793,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -824,6 +857,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -850,7 +886,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -944,6 +981,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -970,7 +1010,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1068,6 +1109,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2014-01-01",
@@ -1099,7 +1141,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1177,6 +1220,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2014-06-30"
@@ -1210,7 +1254,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1310,6 +1355,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1336,7 +1384,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -1365,6 +1414,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1391,7 +1443,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1456,6 +1509,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [
           "1981-12-15",
@@ -1487,7 +1543,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1579,6 +1636,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1606,7 +1664,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1653,6 +1712,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1680,7 +1740,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1729,6 +1790,9 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32013R1308R(06)"
+        ],
         "dates_removed": [],
         "dates_added": [
           "2013-12-16"
@@ -1758,7 +1822,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2373,6 +2438,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 19,
       "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "corrections",
+      "repaired_on": "2026-12-25",
+      "addressed": 18,
+      "repaired": 14,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

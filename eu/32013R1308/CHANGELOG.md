@@ -7322,6 +7322,8 @@ This point did not appear in the earlier version of the Annex, which ended at po
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
+
 The only change is that the cross-reference in paragraph 1 was updated from Article 11 to Article 12. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_13)
 
 *before* (`32013R1308`)
@@ -7349,6 +7351,8 @@ The only change is that the cross-reference in paragraph 1 was updated from Arti
 *within* `AR 16 PA 2 ALN 1`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 The cross-reference in Article 16(2) was changed from Article 14(2) to Article 15(2) of the Regulation. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_16)
 
@@ -7379,6 +7383,8 @@ The cross-reference in Article 16(2) was changed from Article 14(2) to Article 1
 *within* `AR 41 PA 1 ALN 1`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 The only change is that the cross-reference to the eligible measures has been altered from Article 38 to Article 43. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_41) [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_41)
 
@@ -7411,6 +7417,8 @@ The only change is that the cross-reference to the eligible measures has been al
 *within* `AR 91 ALN 1 PTA (a)`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 In point (a), the reference to the sixth paragraph of Section I of Part VII of Annex VII was changed to refer instead to the sixth paragraph of point I of Part VII of Annex VII. [Art. 91, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_91) [Art. 91, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_91)
 
@@ -7448,6 +7456,8 @@ In point (a), the reference to the sixth paragraph of Section I of Part VII of A
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
+
 The reference in paragraph 1 to Part II of an Annex was changed from Annex VIII to Annex VII, while the list of point numbers referenced remains the same. [Art. 92, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_92) [Art. 92, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_92)
 
 *before* (`32013R1308`)
@@ -7475,6 +7485,8 @@ The reference in paragraph 1 to Part II of an Annex was changed from Annex VIII 
 *within* `AR 141 PA 2 ALN 1 PTA (a) PTI (ii)`, `AR 141 PA 5 ALN 1`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(02), 32013R1308R(06)), not as an amendment.*
 
 In paragraph 2(1)(a)(ii), the reference to isoglucose alongside beet sugar or inulin syrup being carried forward is removed, leaving only beet sugar or inulin syrup. [Art. 141, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_141) [Art. 141, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_141)
 
@@ -7513,6 +7525,8 @@ In paragraph 5, the cross-reference to storage measures is changed from Article 
 *within* `AR 152 PA 1 ALN 1 PTA (c) PTI (x)`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 The internal cross-reference within point (x) was changed from Article 31(2) to point (d) of Article 33(3) of the Regulation. [Art. 152, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_152) [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_152)
 
@@ -7556,6 +7570,8 @@ A semicolon was also added at the end of point (x) where the earlier text had no
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
+
 In point (f) of Article 173(1), the cross-reference to the sectors covered has been changed from Article 161 to Article 155. [Art. 173, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_173) [Art. 173, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_173)
 
 *before* (`32013R1308`)
@@ -7579,6 +7595,8 @@ In point (f) of Article 173(1), the cross-reference to the sectors covered has b
 *within* `AR 175 ALN 1 PTA (a)`, `AR 175 ALN 1 PTA (c)`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 Point (a) now cross-references point (d) of Article 173(1) instead of point (d) of Article 174(1). [Art. 175, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_175) [Art. 175, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_175)
 
@@ -7611,6 +7629,8 @@ Point (c) now cross-references point (i) of Article 173(1) and point (d) of Arti
 *within* `AR 181 PA 1 ALN 1`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 The only change is in the reference to the Council and Commission regulations establishing and implementing the Community Customs Code, where the abbreviation "EC" is replaced with "EEC" in both instances. [Art. 181, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#art_181) [Art. 181, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#art_181)
 
@@ -7698,6 +7718,8 @@ Point (h) was narrowed from referring to point 3(b) of Part III of Annex XV to r
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
+
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
 *before* (`32013R1308`)
@@ -7778,6 +7800,8 @@ Point (h) was narrowed from referring to point 3(b) of Part III of Annex XV to r
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
+
 In Part V, the CN code listed among those covering bovine animals changed from a plain code 01023100 to the prefixed form ex01023100. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_II)
 
 *before* (`32013R1308`)
@@ -7817,6 +7841,8 @@ In Part V, the CN code listed among those covering bovine animals changed from a
 *within* `AN VII`, `AN VII PTI (iii)`, `AN VII APP I`, `AN VII APP II` · *dates* +1981-12-15 +1986-03-01 +1998-03-01
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 The visible portions of Annex VII, including Parts I through VIII up to the definition of crude olive-pomace oil, are identical between the two versions, with only a minor spacing difference in the conductivity figure under Part II point (14)(a). [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_VII)
 
@@ -7923,6 +7949,8 @@ Appendix II, which set out the definitions and fat-content rules for spreadable 
 *within* `AN XIV` · *dates* +2013-12-16
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
 The introductory reference to a Council Regulation still to be adopted under Article 43(3) TFEU is replaced with a specific citation to Council Regulation (EU) No 1370/2013 of 16 December 2013, including its official journal reference. [Annex XIV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_XIV) [Annex XIV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_XIV)
 
