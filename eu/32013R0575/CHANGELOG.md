@@ -15447,7 +15447,7 @@ The rest of the paragraph, including the percentage figures and the 28 June 2025
 - **Act** `eu:32013R0575` · **In force** 2021-04-10, 2021-06-26, 2021-06-28 · **Detected** 2026-08-13
 - **Touched** 227 provisions — 223 substantive · 0 date-only · 4 with no text · **14 disputed**
 - **Diff** 83 inserted · 137 modified · 7 deleted · 0 renumbered · 0 deferred · 495 unchanged
-- **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 5 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20201228` · `v2` = `02013R0575-20210629`
 
 ---
@@ -15486,11 +15486,7 @@ Paragraphs 1 through 4, covering the powers and procedures of competent authorit
 
 *within* `AR 4 PA 1 ALN 1 PO 1`, `AR 4 PA 1 ALN 1 PO 1 PTA (a)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b)`, `AR 4 PA 1 ALN 1 PO 2`, `AR 4 PA 1 ALN 1 PO 2 PTA (a)`, `AR 4 PA 1 ALN 1 PO 2 PTA (b)`, `AR 4 PA 1 ALN 1 PO 2 PTA (c)`, `AR 4 PA 1 ALN 1 PO 3`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 29a`, `AR 4 PA 1 ALN 1 PO 29b`, `AR 4 PA 1 ALN 1 PO 51`, `AR 4 PA 1 ALN 1 PO 60`, `AR 4 PA 1 ALN 1 PO 72 PTA (a)`, `AR 4 PA 1 ALN 1 PO 149`, `AR 4 PA 1 ALN 1 PO 150`, `AR 4 PA 1 ALN 1 PO 4` · *amended by* `32019R0876`, `32019R2033`
 
-The definition of credit institution now covers not only an undertaking that takes deposits or repayable funds and grants credit for its own account, but also an undertaking that carries out dealing-on-own-account or underwriting/placing activities under points 3 and 6 of Section A of Annex I to Directive 2014/65/EU, subject to asset-size thresholds and group-level aggregation rules and exclusions for commodity and emission allowance dealers, collective investment undertakings and insurance undertakings. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
-
-The definitions of investment firm and institution are reworded to reference Directive 2014/65/EU and Article 8/8a of Directive 2013/36/EU instead of Directive 2004/39/EC, and the financial institution definition now expressly includes investment firms and investment holding companies and refers to a payment institution within the meaning of, rather than as defined in a specific article of, Directive (EU) 2015/2366. [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_4) [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
-
-Several other entries are also altered, including the cash assimilated instrument definition which now also covers instruments issued by an investment firm, the initial capital definition which drops the separate reference to Title IV of Directive 2013/36/EU for investment firms, and the parent investment firm and EU parent investment firm definitions which now refer to a parent undertaking and EU parent undertaking rather than a parent institution and EU parent institution; the remainder of the provision beyond this point is truncated and cannot be described further. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02013R0575-20201228`)
 

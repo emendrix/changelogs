@@ -32,7 +32,7 @@
     "textless": 4,
     "disputed": 14,
     "quoted": 0,
-    "unexplained": 4
+    "unexplained": 5
   },
   "changes": [
     {
@@ -236,82 +236,11 @@
         "dispute_reason": null,
         "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The definition of credit institution now covers not only an undertaking that takes deposits or repayable funds and grants credit for its own account, but also an undertaking that carries out dealing-on-own-account or underwriting/placing activities under points 3 and 6 of Section A of Annex I to Directive 2014/65/EU, subject to asset-size thresholds and group-level aggregation rules and exclusions for commodity and emission allowance dealers, collective investment undertakings and insurance undertakings.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20210629",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4",
-              "label": "Art. 4, 02013R0575-20210629"
-            }
-          ]
-        },
-        {
-          "text": "The definitions of investment firm and institution are reworded to reference Directive 2014/65/EU and Article 8/8a of Directive 2013/36/EU instead of Directive 2004/39/EC, and the financial institution definition now expressly includes investment firms and investment holding companies and refers to a payment institution within the meaning of, rather than as defined in a specific article of, Directive (EU) 2015/2366.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20201228",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20201228#art_4",
-              "label": "Art. 4, 02013R0575-20201228"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20210629",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4",
-              "label": "Art. 4, 02013R0575-20210629"
-            }
-          ]
-        },
-        {
-          "text": "Several other entries are also altered, including the cash assimilated instrument definition which now also covers instruments issued by an investment firm, the initial capital definition which drops the separate reference to Title IV of Directive 2013/36/EU for investment firms, and the parent investment firm and EU parent investment firm definitions which now refer to a parent undertaking and EU parent undertaking rather than a parent institution and EU parent institution; the remainder of the provision beyond this point is truncated and cannot be described further.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R0575",
-                  "display_name": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012  Text with EEA relevance"
-                },
-                "version": "02013R0575-20210629",
-                "location": "AR 4"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_4",
-              "label": "Art. 4, 02013R0575-20210629"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -31761,6 +31690,20 @@
       "repaired_on": "2026-12-25",
       "addressed": 227,
       "repaired": 44,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
