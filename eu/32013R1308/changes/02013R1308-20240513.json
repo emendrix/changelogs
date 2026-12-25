@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 21,
     "unchanged_units": 163,
-    "disputed": 4
+    "disputed": 2
   },
   "counts": {
     "touched": 21,
     "substantive": 21,
     "date_only": 0,
     "textless": 0,
-    "disputed": 4,
+    "disputed": 2,
     "quoted": 0,
     "unexplained": 0
   },
@@ -61,6 +61,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -91,7 +92,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -207,6 +209,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2024-04-11"
@@ -240,7 +243,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -386,6 +390,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -408,13 +413,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 084 (2)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -512,6 +520,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -543,7 +552,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -615,6 +625,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -646,7 +657,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -699,6 +711,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -730,7 +743,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -783,6 +797,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -814,7 +829,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -870,6 +886,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -900,7 +917,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1017,6 +1035,7 @@
             "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1046,7 +1065,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1092,7 +1112,14 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32024R1143",
+            "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1114,13 +1141,16 @@
             "change_types": []
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 084 (5)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1179,6 +1209,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -1209,7 +1240,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1281,6 +1313,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -1312,7 +1345,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1365,6 +1399,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -1396,7 +1431,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1449,6 +1485,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -1480,7 +1517,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1537,6 +1575,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-12-31"
         ],
@@ -1570,7 +1609,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1669,6 +1709,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -1699,7 +1740,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1797,6 +1839,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -1828,7 +1871,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1887,9 +1931,10 @@
           {
             "corpus": "eu",
             "key": "32024R1143",
-            "display_name": null
+            "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -1910,13 +1955,14 @@
             "change_types": []
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+            "status": "observed",
+            "detail": "AR 084 (11)",
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2049,6 +2095,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -2079,7 +2126,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2154,6 +2202,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-13",
@@ -2184,7 +2233,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2284,6 +2334,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2024-05-13"
@@ -2317,7 +2368,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2676,12 +2728,14 @@
         "units": [
           "AR 93",
           "AR 94",
+          "AR 95",
           "AR 96",
           "AR 97",
           "AR 98",
           "AR 99",
           "AR 100",
           "AR 101",
+          "AR 102",
           "AR 103",
           "AR 104",
           "AR 105",
@@ -2689,12 +2743,12 @@
           "AR 107",
           "AR 110",
           "AR 113a",
+          "AR 116a",
           "AR 120",
           "AR 166a",
-          "AR 231",
-          "PRT II"
+          "AR 231"
         ],
-        "note": "32024R1143, 0.933 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "note": "32024R1143, 0.947 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 93 PA 1 PTA (b)",
@@ -2709,6 +2763,17 @@
           },
           {
             "location": "AR 94",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 084 (2)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          },
+          {
+            "location": "AR 95",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 084 (2)",
@@ -2775,6 +2840,17 @@
           },
           {
             "location": "AR 101",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 084 (5)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          },
+          {
+            "location": "AR 102",
             "change_type": "DELETED",
             "in_force": null,
             "source": "AR 084 (5)",
@@ -2862,8 +2938,8 @@
             }
           },
           {
-            "location": "PRT II SCT 2",
-            "change_type": "MODIFIED",
+            "location": "AR 116a",
+            "change_type": null,
             "in_force": null,
             "source": "AR 084 (11)",
             "amending_act": {
@@ -2917,7 +2993,22 @@
             }
           }
         ],
-        "groups": []
+        "groups": [
+          {
+            "name": "PART 2 TITLE 2 CHAPTER 1 SECTION 2 SUBSECTION 4",
+            "members": [
+              "AR 116a"
+            ],
+            "change_type": null,
+            "in_force": null,
+            "source": "AR 084 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1143",
+              "display_name": "Regulation (EU) 2024/1143 of the European Parliament and of the Council of 11 April 2024 on geographical indications for wine, spirit drinks and agricultural products, as well as traditional specialities guaranteed and optional quality terms for agricultural products, amending Regulations (EU) No 1308/2013, (EU) 2019/787 and (EU) 2019/1753 and repealing Regulation (EU) No 1151/2012"
+            }
+          }
+        ]
       }
     ],
     "agreements": [
@@ -2937,53 +3028,28 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 21,
-        "right_units": 19,
-        "shared": 18,
-        "precision": 0.8571428571428571,
-        "recall": 0.9473684210526315,
-        "f1": 0.9,
-        "kind_mismatches": 0,
+        "right_units": 21,
+        "shared": 21,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 1,
         "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 18,
-        "right_units": 19,
-        "shared": 17,
-        "precision": 0.9444444444444444,
-        "recall": 0.8947368421052632,
-        "f1": 0.918918918918919,
+        "right_units": 20,
+        "shared": 18,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526316,
         "kind_mismatches": 0,
-        "group_confirmed": 0
+        "group_confirmed": 1
       }
     ],
     "disagreements": [
-      {
-        "unit": "AR 95",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
       {
         "unit": "AR 101",
         "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
@@ -3011,13 +3077,13 @@
       },
       {
         "unit": "AR 102",
-        "reason": "seen by structural_diff, not by corpus_metadata, instruction_parse",
+        "reason": "seen by structural_diff, instruction_parse, not by corpus_metadata",
         "observed_by": [
-          "structural_diff"
+          "structural_diff",
+          "instruction_parse"
         ],
         "absent_from": [
-          "corpus_metadata",
-          "instruction_parse"
+          "corpus_metadata"
         ],
         "kinds": [
           [
@@ -3025,33 +3091,18 @@
             [
               "DELETED"
             ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 116a",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
+          ],
           [
-            "structural_diff",
+            "instruction_parse",
             [
-              "MODIFIED"
+              "DELETED"
             ]
           ]
         ]
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": [
-      "PRT II"
-    ],
+    "instruction_only_units": [],
     "group_only_units": []
   },
   "explain": {
@@ -3148,6 +3199,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 21,
       "repaired": 8,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 21,
+      "repaired": 3,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

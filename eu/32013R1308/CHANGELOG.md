@@ -1235,7 +1235,7 @@ The rest of Annex VII, including Parts I through V and VII through VIII as shown
 ### `02013R1308-20231208` → `02013R1308-20240513`
 
 - **Act** `eu:32013R1308` · **In force** 2024-05-13 · **Detected** 2026-09-04
-- **Touched** 21 provisions — 21 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Touched** 21 provisions — 21 substantive · 0 date-only · 0 with no text · **2 disputed**
 - **Diff** 1 inserted · 11 modified · 9 deleted · 0 renumbered · 0 deferred · 163 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20231208` · `v2` = `02013R1308-20240513`
@@ -1341,8 +1341,6 @@ The sustainable development description clause is replaced with a reference to s
 **MODIFIED · Art. 95 — Single document** · applies from: unchanged
 
 *within* `AR 95`, `AR 95 PA 1 ALN 1`, `AR 95 PA 1 ALN 1 PTA (a)`, `AR 95 PA 1 ALN 1 PTA (b)`, `AR 95 PA 1 ALN 1 PTA (c)`, `AR 95 PA 1 ALN 1 PTA (d)`, `AR 95 PA 1 ALN 1 PTA (e)`, `AR 95 PA 1 ALN 1 PTA (f)`, `AR 95 PA 1 ALN 1 PTA (g)`, `AR 95 PA 1 ALN 1 PTA (h)`, `AR 95 PA 1 ALN 1 PTA (i)`, `AR 95 PA 1 ALN 1 PTA (j)`, `AR 95 PA 1 ALN 1 PTA (k)`, `AR 95 PA 2 ALN 1`, `AR 95 PA 3` · *amended by* `32024R1143`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The heading and content of Article 95 have been replaced entirely: the earlier version concerned who may apply for protection of a designation of origin or geographical indication, while the later version concerns the required content of a single document. [Art. 95, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_95) [Art. 95, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_95)
 
@@ -1491,7 +1489,9 @@ The provision setting out additional grounds for refusal of protection, covering
 
 **DELETED · Art. 102 — Relationship with trade marks** · applies from: unknown (a deleted provision has no application date to move)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32024R1143`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 102, which set out rules on the relationship between protected designations of origin or geographical indications and trade marks, including refusal and invalidation of later-filed conflicting trade marks and continued use of earlier good-faith trade marks, no longer appears in the text. [Art. 102, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_102)
 
@@ -1659,8 +1659,6 @@ A new Article 113a is added, setting out rules on how traditional terms relate t
 **MODIFIED · Art. 116a — Checks** · applies from: unchanged
 
 *within* `AR 116a PA 1 ALN 1`, `AR 116a PA 2 ALN 1`, `AR 116a PA 3 ALN 1`, `AR 116a PA 3 ALN 2`, `AR 116a PA 4 ALN 1`, `AR 116a PA 4 ALN 1 PTA (b)`, `AR 116a PA 4 ALN 1 PTA (c)`, `AR 116a PA 4 ALN 1 PTA (d)` · *amended by* `32024R1143`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Paragraph 1 now refers only to the unlawful use of protected traditional terms, removing the earlier reference to protected designations of origin and protected geographical indications. [Art. 116a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20231208#art_116a) [Art. 116a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20240513#art_116a)
 
