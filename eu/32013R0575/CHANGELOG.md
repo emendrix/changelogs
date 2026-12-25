@@ -30549,6 +30549,8 @@ Minor typographical changes also appear elsewhere, such as the spacing in the OJ
 
 *within* `AR 4 PA 1 ALN 1 PO 3`, `AR 4 PA 1 ALN 1 PO 19`, `AR 4 PA 1 ALN 1 PO 25 PTA (c)`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 27 PTA (h)`, `AR 4 PA 1 ALN 1 PO 27 PTA (i)`, `AR 4 PA 1 ALN 1 PO 27 PTA (j)`, `AR 4 PA 1 ALN 1 PO 39`, `AR 4 PA 1 ALN 1 PO 54`, `AR 4 PA 1 ALN 1 PO 71`, `AR 4 PA 1 ALN 1 PO 71 PTA (a)`, `AR 4 PA 1 ALN 1 PO 71 PTA (a) PTI (i)`, `AR 4 PA 1 ALN 1 PO 71 PTA (a) PTI (ii)`, `AR 4 PA 1 ALN 1 PO 71 PTA (b)`, `AR 4 PA 1 ALN 1 PO 71 PTA (b) PTI (i)`, `AR 4 PA 1 ALN 1 PO 71 PTA (b) PTI (ii)`, `AR 4 PA 1 ALN 1 PO 76`, `AR 4 PA 1 ALN 1 PO 82`, `AR 4 PA 1 ALN 1 PO 82 PTA (a)`, `AR 4 PA 1 ALN 1 PO 82 PTA (b)`, `AR 4 PA 1 ALN 1 PO 85 PTA (c)`, `AR 4 PA 1 ALN 1 PO 88`, `AR 4 PA 1 ALN 1 PO 91`, `AR 4 PA 1 ALN 1 PO 93`, `AR 4 PA 1 ALN 1 PO 98`, `AR 4 PA 1 ALN 1 PO 128`, `AR 4 PA 2 ALN 1`, `AR 4 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The definition of eligible capital in point (71) is restructured into two separate sums, one applying for the purposes of Title III of Part Two with Tier 1 capital calculated without applying a specified deduction, and another applying for the purposes of Article 97 and Part Four using the previously stated combination of Tier 1 and Tier 2 capital. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_4)
 
 Several other points receive small wording adjustments, including point (19) on asset management companies, point (26) and (27) on financial institutions and insurance holding companies with a corrected cross-reference, point (82) on repurchase agreements which is reworded into a single unbroken sentence rather than being split into two lettered limbs, point (88) which adds the abbreviation QCCP, point (91) which adds a reference to variation margin due to the client, and point (128) which changes "last financial year" to "latest financial year". [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_4)
@@ -30593,6 +30595,10 @@ Paragraph 2 rewords its opening phrase from referring to real estate or resident
 
 *within* `AR 5 ALN 1 PO 3`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (3), the phrase describing the time period was changed from "one year period" to "one-year period". [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_5)
 
 The remaining wording of the definitions in Article 5 is unchanged, aside from added spacing between the listed points. [Art. 5, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_5) [Art. 5, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_5)
@@ -30622,6 +30628,8 @@ The remaining wording of the definitions in Article 5 is unchanged, aside from a
 **MODIFIED · Art. 6 — General principles** · applies from: unchanged
 
 *within* `AR 6 PA 2 ALN 1`, `AR 6 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Paragraphs 2 and 3 have been reworded from "shall not be required to comply" to "shall be required to comply" using a "No institution ... shall be required" construction instead of the earlier "Every institution ... shall not be required" phrasing. [Art. 6, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_6) [Art. 6, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_6)
 
@@ -30655,6 +30663,8 @@ Both paragraphs also changed their cross-reference to the consolidation provisio
 **MODIFIED · Art. 7 — Derogation from the application of prudential requirements on an individual basis** · applies from: unchanged
 
 *within* `AR 7`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading changed from referring to a derogation 'to' the application of prudential requirements on an individual basis to a derogation 'from' that application. [Art. 7, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_7) [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_7)
 
@@ -30691,6 +30701,8 @@ The substantive text of paragraphs 1, 2 and 3, including all listed conditions, 
 **MODIFIED · Art. 8 — Derogation from the application of liquidity requirements on an individual basis** · applies from: unchanged
 
 *within* `AR 8`, `AR 8 PA 1 ALN 1 PTA (c)`, `AR 8 PA 1 ALN 2`, `AR 8 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading now reads "Derogation from the application of liquidity requirements on an individual basis" instead of "Derogation to the application of liquidity requirements on an individual basis". [Art. 8, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_8) [Art. 8, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_8)
 
@@ -30730,6 +30742,8 @@ Minor punctuation changes were also made, adding commas after "By 1 January 2014
 
 *within* `AR 9 PA 1 ALN 1`, `AR 9 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the phrase describing case-by-case permission changed from "case by case basis" to "case-by-case basis" and a comma was inserted after the reference to Article 6(1), with no other wording change. [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_9)
 
 In paragraph 2, the description of the absence of impediments was reworded from "no material practical or legal impediment, and none are foreseen" to "no current or foreseen material practical or legal impediment". [Art. 9, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_9) [Art. 9, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_9)
@@ -30756,6 +30770,8 @@ In paragraph 2, the description of the absence of impediments was reworded from 
 **MODIFIED · Art. 10 — Waiver for credit institutions permanently affiliated to a central body** · applies from: unchanged
 
 *within* `AR 10 PA 1 ALN 2`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The conjunction linking the reference to this Regulation and Directive 2013/36/EU in paragraph 1 was changed from "and" to "or". [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_10)
 
@@ -30792,6 +30808,8 @@ Paragraphs 1 and 2 also had their numbering placed on a separate line from the f
 
 *within* `AR 11 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The list of entities covered in paragraph 3 changed from 'EU parent institutions and institutions controlled by an EU parent financial holding company and institutions controlled by an EU parent mixed financial holding company' to 'EU parent institutions, institutions controlled by an EU parent financial holding company and institutions controlled by an EU parent mixed financial holding company', replacing the second 'and' with a comma. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_11)
 
 The reference to the Commission report in paragraph 3 was changed from 'Article 508(2)' to 'Article 508(2) of this Regulation', adding a specifying phrase without altering the article number cited. [Art. 11, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_11) [Art. 11, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_11)
@@ -30822,6 +30840,8 @@ The reference to the Commission report in paragraph 3 was changed from 'Article 
 
 *within* `AR 14 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of paragraph 2 changes the phrase referring to Articles 405 or 406 to instead refer to Article 405 or 406. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_14)
 
 The numbering of the paragraphs is also presented with the digit on its own line followed by a paragraph break, but the substantive text of paragraphs 1 and 3 is otherwise unchanged. [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_14)
@@ -30849,6 +30869,8 @@ The numbering of the paragraphs is also presented with the digit on its own line
 **MODIFIED · Art. 15 — Derogation from the application of own funds requirements on a consolidated basis for groups of investment firms** · applies from: unchanged
 
 *within* `AR 15`, `AR 15 PA 1 ALN 1 PTA (a)`, `AR 15 PA 1 ALN 1 PTA (b)`, `AR 15 PA 1 ALN 1 PTA (c)`, `AR 15 PA 1 ALN 1 PTA (d)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading now reads "Derogation from the application" instead of "Derogation to the application". [Art. 15, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_15) [Art. 15, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_15)
 
@@ -30886,6 +30908,8 @@ Points (a), (b) and (c) of paragraph 1 now add references to Article 96(2) or 96
 
 *within* `AR 16`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change is in the heading, where the wording was altered from 'Derogation to the application' to 'Derogation from the application', while the operative text of the article remains identical. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_16)
 
 *before* (`32013R0575`)
@@ -30903,6 +30927,8 @@ The only change is in the heading, where the wording was altered from 'Derogatio
 **MODIFIED · Art. 17 — Supervision of investment firms waived from the application of own funds requirements on a consolidated basis** · applies from: unchanged
 
 *within* `AR 17 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording in paragraph 2 describing the risk category of large exposures was changed from "notably" to "in particular", with no other change to the substance of that paragraph. [Art. 17, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_17) [Art. 17, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_17)
 
@@ -30928,6 +30954,8 @@ The wording in paragraph 2 describing the risk category of large exposures was c
 **MODIFIED · Art. 18 — Methods for prudential consolidation** · applies from: unchanged
 
 *within* `AR 18 PA 1 ALN 1`, `AR 18 PA 4 ALN 1`, `AR 18 PA 5 ALN 1`, `AR 18 PA 6 ALN 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 1, the phrase referring to the parent entity was changed from "mixed parent financial holding company" to "parent mixed financial holding company". [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_18) [Art. 18, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_18)
 
@@ -30970,6 +30998,8 @@ Paragraph 5's cross-reference was changed from citing paragraphs 1 and 2 to citi
 
 *within* `AR 19 PA 1 ALN 1`, `AR 19 PA 2 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the phrase describing an institution now reads as "a financial institution" rather than "financial institution", a minor wording change with no substantive effect on the listed euro or percentage thresholds. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_19)
 
 In point (b) of paragraph 2, the reference to monitoring "credit institutions" was changed to monitoring "institutions". [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_19)
@@ -31010,6 +31040,8 @@ In point (b) of paragraph 2, the reference to monitoring "credit institutions" w
 
 *within* `AR 20 PA 4 ALN 4`, `AR 20 PA 5 ALN 2`, `AR 20 PA 5 ALN 4`, `AR 20 PA 8 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording is unchanged in substance, with the only differences being formatting adjustments and the hyphenation of "six month" as "six-month" in several places within paragraphs 4 and 5, plus removal of a comma before "with regard to" in paragraph 8. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_20)
 
 *before* (`32013R0575`)
@@ -31048,6 +31080,8 @@ The wording is unchanged in substance, with the only differences being formattin
 
 *within* `AR 21 PA 1 ALN 2`, `AR 21 PA 2 ALN 2`, `AR 21 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording is identical in substance, with the only change being that "six months period" has been hyphenated to "six-month period" in each of the affected sub-provisions. [Art. 21, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_21) [Art. 21, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_21)
 
 *before* (`32013R0575`)
@@ -31073,6 +31107,8 @@ The wording is identical in substance, with the only change being that "six mont
 
 *within* `AR 22 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The reference has changed from Parts Three and Five to Parts Three and Four as the parts of the requirements that subsidiary institutions must apply on a sub-consolidated basis. [Art. 22, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_22) [Art. 22, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_22)
 
 *before* (`32013R0575`)
@@ -31090,6 +31126,8 @@ The reference has changed from Parts Three and Five to Parts Three and Four as t
 **MODIFIED · Art. 24 — Valuation of assets and off-balance sheet items** · applies from: unchanged
 
 *within* `AR 24 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The phrase referring to accounting standards was changed from capitalized "International Accounting Standards" to lower-case "international accounting standards". [Art. 24, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_24) [Art. 24, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_24)
 
@@ -31114,6 +31152,8 @@ The paragraph numbering format for paragraphs 1 and 2 was also adjusted, with th
 **MODIFIED · Art. 26 — Common Equity Tier 1 items** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 26 PA 1 ALN 1 PTA (a)`, `AR 26 PA 3 ALN 1`, `AR 26 PA 3 ALN 2`, `AR 26 PA 3 ALN 3`, `AR 26 PA 3 ALN 4`, `AR 26 PA 4 ALN 2` · *dates* -2014-12-31 -2015-02-01 +2013-06-28 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The reference date in paragraph 1(a) is unchanged in substance, with only minor wording tightened to add 'that' before the conditions clause. [Art. 26, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_26) [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_26)
 
@@ -31169,6 +31209,8 @@ In paragraph 4, the deadline for EBA to submit draft regulatory technical standa
 
 *within* `AR 27 PA 1 ALN 1`, `AR 27 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The deadline by which EBA must submit its draft regulatory technical standards to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_27)
 
 The introductory wording of paragraph 1 was slightly rephrased, from stating the conditions must be met to stating that the following conditions are met, with no change to the listed conditions themselves. [Art. 27, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_27) [Art. 27, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_27)
@@ -31216,6 +31258,8 @@ The introductory wording of paragraph 1 was slightly rephrased, from stating the
 **MODIFIED · Art. 28 — Common Equity Tier 1 instruments** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 28 PA 1 ALN 1 PTA (l)`, `AR 28 PA 5 ALN 1 PTA (b)`, `AR 28 PA 5 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (l) of paragraph 1 changes its wording from describing instruments as 'not secured, or subject to a guarantee' to describing them as 'neither secured nor subject to a guarantee' that enhances the seniority of the claim. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_28)
 
@@ -31277,6 +31321,8 @@ The deadline by which EBA must submit the draft regulatory technical standards t
 
 *within* `AR 29 PA 4 ALN 2`, `AR 29 PA 6 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The submission deadline for EBA's draft regulatory technical standards under paragraph 6 is changed from 1 February 2015 to 28 July 2013. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_29) [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_29)
 
 The word "recognize" in paragraph 4 is spelled "recognise" in the later text, with no other change to that paragraph's substance. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_29) [Art. 29, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_29)
@@ -31316,6 +31362,10 @@ The word "recognize" in paragraph 4 is spelled "recognise" in the later text, wi
 **MODIFIED · Art. 31 — Capital instruments subscribed by public authorities in emergency situations** · applies from: unchanged
 
 *within* `AR 31 PA 2 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording of paragraph 2 was adjusted only by adding a comma after "request by", so the phrase now reads "by, and in cooperation with," rather than "by and in cooperation with". [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_31)
 
@@ -31366,6 +31416,8 @@ No substantive wording elsewhere in the article changed, and the numbering and p
 
 *within* `AR 32 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The deadline by which EBA must submit the draft regulatory technical standards on the gain on sale concept to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_32)
 
 *before* (`32013R0575`)
@@ -31397,6 +31449,8 @@ The deadline by which EBA must submit the draft regulatory technical standards o
 **MODIFIED · Art. 33 — Cash flow hedges and changes in the value of own liabilities** · applies from: unchanged
 
 *within* `AR 33 PA 1 ALN 1 PTA (c)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (c) of Article 33(1) no longer refers to fair value gains and losses arising from the institution's own credit risk related to derivative liabilities, and instead describes fair value gains and losses on derivative liabilities of the institution that result from changes in the institution's own credit standing. [Art. 33, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_33) [Art. 33, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_33)
 
@@ -31444,6 +31498,8 @@ Point (c) of Article 33(1) no longer refers to fair value gains and losses arisi
 **DEFERRED · Art. 36 — Deductions from Common Equity Tier 1 items** · applies from: 2013-07-28
 
 *within* `AR 36 PA 2 ALN 2`, `AR 36 PA 3 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The deadline by which EBA must submit its draft regulatory technical standards under paragraph 2 was changed from 1 February 2015 to 28 July 2013. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_36)
 
@@ -31493,6 +31549,8 @@ The same deadline change from 1 February 2015 to 28 July 2013 was made to the su
 
 *within* `AR 38 PA 3 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only substantive wording change is in point (b) of paragraph 3, where the phrase referring to the same taxation authority was changed to refer to the same tax authority. [Art. 38, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_38) [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_38)
 
 The remaining paragraphs are unchanged in substance, with only formatting differences such as paragraph numbers appearing on their own line and additional line spacing around the listed points. [Art. 38, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_38)
@@ -31535,6 +31593,8 @@ The remaining paragraphs are unchanged in substance, with only formatting differ
 
 *within* `AR 39 PA 2 ALN 1 PTA (b)`, `AR 39 PA 2 ALN 2`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of point (b) in paragraph 2 changed from stating an institution 'shall be able' to offset a tax credit to stating an institution 'is able' to do so, with no change to the substance of the condition. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_39)
 
 The closing sentence of paragraph 2 now writes the reference to point (c) with a space before the closing parenthesis, correcting the earlier rendering that omitted the opening parenthesis. [Art. 39, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_39) [Art. 39, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_39)
@@ -31574,6 +31634,8 @@ The closing sentence of paragraph 2 now writes the reference to point (c) with a
 
 *within* `AR 40 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The cross-reference to where expected losses are defined was changed from Section 3 of Chapter 3 of Title I to Section 3 of Chapter 3 of Title II of Part Three. [Art. 40, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_40) [Art. 40, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_40)
 
 *before* (`32013R0575`)
@@ -31591,6 +31653,8 @@ The cross-reference to where expected losses are defined was changed from Sectio
 **MODIFIED · Art. 41 — Deduction of defined benefit pension fund assets** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 41 PA 1 ALN 1`, `AR 41 PA 1 ALN 1 PTA (b)`, `AR 41 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The submission deadline for EBA's draft regulatory technical standards was changed from 1 February 2015 to 28 July 2013. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_41) [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_41)
 
@@ -31626,6 +31690,8 @@ The wording of point (b) of paragraph 1 was lightly reformatted, splitting the s
 **MODIFIED · Art. 46 — Deduction of holdings of Common Equity Tier 1 instruments where an institution does not have a significant investment in a financial sector entity** · applies from: unchanged
 
 *within* `AR 46 PA 1 ALN 1 PTA (b)`, `AR 46 PA 3 ALN 1`, `AR 46 PA 5 ALN 1`, `AR 46 PA 5 ALN 1 PTA (b)`, `AR 46 PA 5 ALN 1 PTA (b) PTI (i)`, `AR 46 PA 5 ALN 1 PTA (b) PTI (ii)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 1(b), the divisor was changed from the aggregate amount of direct, indirect and synthetic holdings of own funds instruments of the relevant financial sector entities to the aggregate amount of direct, indirect and synthetic holdings of Common Equity Tier 1, Additional Tier 1 and Tier 2 instruments of those entities. [Art. 46, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_46)
 
@@ -31666,6 +31732,8 @@ Paragraph 5 was rewritten so that institutions determine the amount of each Comm
 
 *within* `AR 49 PA 5 ALN 1`, `AR 49 PA 6 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 5 now refers to method 1, 2 or 3 of Annex I to Directive 2002/87/EC, whereas it previously referred only to methods 1 or 2. [Art. 49, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_49) [Art. 49, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_49)
 
 The deadline in paragraph 6 for EBA, EIOPA and ESMA to submit the draft regulatory technical standards to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 49, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_49) [Art. 49, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_49)
@@ -31699,6 +31767,8 @@ The deadline in paragraph 6 for EBA, EIOPA and ESMA to submit the draft regulato
 **MODIFIED · Art. 52 — Additional Tier 1 instruments** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 52 PA 1 ALN 1 PTA (e)`, `AR 52 PA 1 ALN 2`, `AR 52 PA 2 ALN 1 PTA (e)`, `AR 52 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (e) is reworded from stating that instruments are not secured, or subject to a guarantee that enhances seniority, to stating that they are neither secured nor subject to such a guarantee. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_52) [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_52)
 
@@ -31770,6 +31840,8 @@ The deadline for EBA to submit the draft regulatory technical standards to the C
 
 *within* `AR 54 PA 3 ALN 1`, `AR 54 PA 5 ALN 1 PTA (c)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 3 now refers to the minimum amount of Common Equity Tier 1 items rather than the minimum amount Common Equity Tier 1 items, inserting the word "of" between the two phrases. [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_54)
 
 Point (c) of paragraph 5 changes the phrase describing the deadline from "no later than in one month" to "no later than within one month." [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_54)
@@ -31827,6 +31899,8 @@ Point (c) of paragraph 5 changes the phrase describing the deadline from "no lat
 
 *within* `AR 60 PA 1 ALN 1 PTA (a)`, `AR 60 PA 3 ALN 1`, `AR 60 PA 3 ALN 1 PTA (b)`, `AR 60 PA 3 ALN 1 PTA (b) PTI (i)`, `AR 60 PA 3 ALN 1 PTA (b) PTI (ii)`, `AR 60 PA 5 ALN 1`, `AR 60 PA 5 ALN 1 PTA (b)`, `AR 60 PA 5 ALN 1 PTA (b) PTI (i)`, `AR 60 PA 5 ALN 1 PTA (b) PTI (ii)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 1(a) now explicitly limits the aggregate holdings calculation to financial sector entities in which the institution does not have a significant investment, a qualifier not present in the earlier text. [Art. 60, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_60)
 
 Paragraph 3(b) is reworded from a formula dividing the total amount of the instrument by the aggregate holdings amount into a description of the proportion each Additional Tier 1 instrument represents of that aggregate, and the earlier separate sub-points (i) and (ii) are removed. [Art. 60, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_60) [Art. 60, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_60)
@@ -31869,6 +31943,10 @@ Paragraph 5 no longer refers to Common Equity Tier 1 instruments or their own se
 
 *within* `AR 62 ALN 1 PTA (d)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of point (d) is unchanged in substance, with the only difference being the hyphenation of "risk-weighted" in place of the earlier "risk weighted". [Art. 62, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_62) [Art. 62, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_62)
 
 *before* (`32013R0575`)
@@ -31900,6 +31978,8 @@ The wording of point (d) is unchanged in substance, with the only difference bei
 **MODIFIED · Art. 63 — Tier 2 instruments** · applies from: unchanged
 
 *within* `AR 63 ALN 1`, `AR 63 ALN 1 PTA (e)`, `AR 63 ALN 1 PTA (n)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The introductory clause of Article 63(1) now reads that the conditions are met, changing from the earlier wording that the conditions are met, a minor phrasing adjustment. [Art. 63, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_63)
 
@@ -31959,6 +32039,8 @@ Point (n) now states that both listed conditions are met, replacing the earlier 
 
 *within* `AR 70 PA 1 ALN 1 PTA (a)`, `AR 70 PA 1 ALN 1 PTA (a) PTI (i)`, `AR 70 PA 1 ALN 1 PTA (b)`, `AR 70 PA 3 ALN 1`, `AR 70 PA 3 ALN 1 PTA (b)`, `AR 70 PA 3 ALN 1 PTA (b) PTI (i)`, `AR 70 PA 3 ALN 1 PTA (b) PTI (ii)`, `AR 70 PA 5 ALN 1`, `AR 70 PA 5 ALN 1 PTA (b)`, `AR 70 PA 5 ALN 1 PTA (b) PTI (i)`, `AR 70 PA 5 ALN 1 PTA (b) PTI (ii)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 1(a) and 1(b) now specify that the holdings counted toward the 10% threshold and the divisor calculation are limited to financial sector entities in which the institution does not have a significant investment, a qualifier absent from the earlier text. [Art. 70, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_70) [Art. 70, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_70)
 
 Paragraph 3(b) no longer describes a fraction of the total Tier 2 instrument divided by aggregate qualifying holdings, but instead describes the proportion of aggregate qualifying holdings represented by each Tier 2 instrument held, and paragraph 3 as a whole is now framed as determining the amount deducted from each instrument rather than the portion of holdings deducted. [Art. 70, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_70) [Art. 70, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_70)
@@ -32001,6 +32083,8 @@ Paragraph 5 no longer computes the risk-weighted portion by dividing total Commo
 
 *within* `AR 73 PA 7 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only substantive change is the date by which EBA must submit the draft regulatory technical standards on broad market indices to the Commission, which moves from 1 February 2015 to 28 July 2013. [Art. 73, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_73) [Art. 73, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_73)
 
 *before* (`32013R0575`)
@@ -32038,6 +32122,8 @@ The only substantive change is the date by which EBA must submit the draft regul
 **MODIFIED · Art. 76 — Index holdings of capital instruments** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 76 PA 1 ALN 1`, `AR 76 PA 4 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The phrase introducing the conditions in paragraph 1 was changed from "provided the following conditions are met" to "provided that the following conditions are met", a wording adjustment with no change to the listed conditions. [Art. 76, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_76)
 
@@ -32081,6 +32167,8 @@ The deadline by which EBA must submit the draft regulatory technical standards t
 
 *within* `AR 78 PA 1 ALN 1`, `AR 78 PA 3 ALN 1`, `AR 78 PA 5 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the introductory phrase changed from referring to any of the following conditions to either of the following conditions. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_78)
 
 In paragraph 3, the waiver clause changed from stating the competent authority requires the institution to limit redemption to stating that the competent authority requires that the institution limit redemption, a wording adjustment with the same substance. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_78)
@@ -32117,6 +32205,8 @@ In paragraph 5, the deadline for EBA to submit draft regulatory technical standa
 
 *within* `AR 79`, `AR 79 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading changed from "Temporary waiver from deduction from own funds" to "Temporary waiver of deduction from own funds". [Art. 79, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_79) [Art. 79, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_79)
 
 The deadline by which EBA must submit the draft regulatory technical standards to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 79, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_79) [Art. 79, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_79)
@@ -32144,6 +32234,8 @@ The deadline by which EBA must submit the draft regulatory technical standards t
 **MODIFIED · Art. 83 — Qualifying Additional Tier 1 and Tier 2 capital issued by a special purpose entity** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 83 PA 1 ALN 1`, `AR 83 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The deadline by which EBA must submit its draft regulatory technical standards to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 83, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_83) [Art. 83, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_83)
 
@@ -32181,6 +32273,8 @@ Paragraph 1's introductory wording was also lightly reworded, referring to instr
 
 *within* `AR 84 PA 4 ALN 2`, `AR 84 PA 5 ALN 2` · *dates* -2014-12-31 -2015-02-01 +2013-06-28 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The deadline by which EBA must submit draft regulatory technical standards to the Commission under paragraph 4 was changed from 1 February 2015 to 28 July 2013. [Art. 84, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_84) [Art. 84, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_84)
 
 The date after which a parent financial holding company becoming a parent mixed financial holding company may still be granted the waiver under paragraph 5 was changed from 31 December 2014 to 28 June 2013. [Art. 84, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_84) [Art. 84, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_84)
@@ -32212,6 +32306,8 @@ The date after which a parent financial holding company becoming a parent mixed 
 
 *within* `AR 85 PA 1 ALN 1`, `AR 85 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the amount subtracted is now described as being taken from the undertaking's qualifying Tier 1 capital rather than from its own funds. [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_85)
 
 In paragraph 3, the wording changes from stating that the instruments shall not be recognised in own funds to stating that they shall not be recognised as own funds. [Art. 85, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_85)
@@ -32242,6 +32338,8 @@ In paragraph 3, the wording changes from stating that the instruments shall not 
 
 *within* `AR 86 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change is a small wording adjustment in the introductory cross-reference: the parenthetical reference to Article 84(5) and (6) now reads Article 84(5) or (6), along with a minor punctuation correction removing an extra closing parenthesis. [Art. 86, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_86) [Art. 86, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_86)
 
 *before* (`32013R0575`)
@@ -32259,6 +32357,8 @@ The only change is a small wording adjustment in the introductory cross-referenc
 **MODIFIED · Art. 87 — Qualifying own funds included in consolidated own funds** · applies from: unchanged
 
 *within* `AR 87 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 3, the phrase describing how own funds instruments within subsidiaries under a waiver are treated was changed from stating they shall not be recognised in own funds to stating they shall not be recognised as own funds. [Art. 87, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_87) [Art. 87, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_87)
 
@@ -32294,6 +32394,8 @@ The numbering of paragraphs 1, 2 and 3 was also reformatted, with each paragraph
 
 *within* `AR 88 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change is the replacement of the word "and" with "or" in the cross-reference to Article 84(5) and (6). [Art. 88, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_88) [Art. 88, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_88)
 
 *before* (`32013R0575`)
@@ -32311,6 +32413,8 @@ The only change is the replacement of the word "and" with "or" in the cross-refe
 **MODIFIED · Art. 92 — Own funds requirements** · applies from: unchanged
 
 *within* `AR 92 PA 3 ALN 1 PTA (a)`, `AR 92 PA 3 ALN 1 PTA (f)`, `AR 92 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The hyphenation of "risk weighted" was changed to "risk-weighted" in the description of the exposure amounts for credit and dilution risk. [Art. 92, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_92)
 
@@ -32372,6 +32476,8 @@ The introductory wording of paragraph 4 was changed from referring to the "total
 
 *within* `AR 94 PA 1 ALN 1 PTA (a)`, `AR 94 PA 1 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Points (a) and (b) of Article 94(1) now each begin with the word "it" before the verb, whereas the earlier version omitted that pronoun. [Art. 94, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_94) [Art. 94, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_94)
 
 Aside from this added pronoun and minor paragraph-numbering formatting, the wording of the conditions remains the same. [Art. 94, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_94) [Art. 94, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_94)
@@ -32411,6 +32517,8 @@ Aside from this added pronoun and minor paragraph-numbering formatting, the word
 
 *within* `AR 95 PA 2 ALN 3`, `AR 95 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The phrase "own fund requirements" in the paragraph on competent authorities' setting of requirements for certain firms was changed to "own funds requirements" in both of its occurrences. [Art. 95, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_95)
 
 The cross-reference to Directive 2013/36/EU was changed from Title VII, Chapter 3, Section II, Sub-section 1 to Title VII, Chapter 2, Section II, Sub-section 2. [Art. 95, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_95)
@@ -32444,6 +32552,8 @@ The cross-reference to Directive 2013/36/EU was changed from Title VII, Chapter 
 **MODIFIED · Art. 96 — Own funds requirements for investment firms which hold initial capital as laid down in Article 28(2) of Directive 2013/36/EU** · applies from: unchanged
 
 *within* `AR 96 PA 1 ALN 1 PTA (b) PTI (i)`, `AR 96 PA 1 ALN 1 PTA (b) PTI (ii)`, `AR 96 PA 1 ALN 1 PTA (b) PTI (iii)`, `AR 96 PA 1 ALN 1 PTA (b) PTI (iv)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording of the four conditions in point (b) was rephrased from an infinitive or participial form into a subject-verb form, so each condition now reads as a statement about what the firms do or have rather than a description starting with 'that' or 'for which'. [Art. 96, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_96) [Art. 96, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_96)
 
@@ -32496,6 +32606,8 @@ The condition at point (b)(iv) was reworded from describing execution and settle
 
 *within* `AR 99 PA 4 ALN 1`, `AR 99 PA 5 ALN 3`, `AR 99 PA 6 ALN 1`, `AR 99 PA 6 ALN 3`, `AR 99 PA 7 ALN 1` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The deadline for EBA to submit draft implementing technical standards to the Commission in paragraph 5 and paragraph 6 was changed from 1 February 2015 to 28 July 2013. [Art. 99, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_99)
 
 Paragraph 4's cross-reference was changed from citing paragraph 2 and the first subparagraph of paragraph 3 to citing paragraphs 2 and 3, and paragraph 6's cross-reference to institutions referred to elsewhere now reads paragraphs 2 and 3 instead of paragraphs 2 and 3 as previously phrased differently. [Art. 99, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_99) [Art. 99, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_99)
@@ -32530,6 +32642,8 @@ Paragraph 7 was changed to state that the competent authority shall notify EBA a
 **MODIFIED · Art. 101 — Specific reporting obligations** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 101 PA 1 ALN 1`, `AR 101 PA 1 ALN 1 PTA (a)`, `AR 101 PA 1 ALN 1 PTA (b)`, `AR 101 PA 1 ALN 1 PTA (c)`, `AR 101 PA 2 ALN 1`, `AR 101 PA 3 ALN 1`, `AR 101 PA 4 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 1 and points (a) to (c), the wording changes from 'national property market' and 'immovable residential property' to 'national immovable property market' and 'residential property', with the same rewording applied to the property market references in paragraphs 2 and 3. [Art. 101, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_101) [Art. 101, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_101)
 
@@ -32570,6 +32684,10 @@ The deadline for EBA to submit the draft implementing technical standards to the
 
 *within* `AR 102`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of paragraphs 1 through 4 is unchanged, with the only difference being formatting: the numeral for each paragraph now appears on its own line rather than immediately preceding the paragraph text. [Art. 102, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_102) [Art. 102, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_102)
 
 The heading also changes from title-case "Requirements for the Trading Book" to sentence-case "Requirements for the trading book". [Art. 102, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_102) [Art. 102, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_102)
@@ -32599,6 +32717,10 @@ The heading also changes from title-case "Requirements for the Trading Book" to 
 **MODIFIED · Art. 103 — Management of the trading book** · applies from: unchanged
 
 *within* `AR 103 ALN 1 PTA (b) PTI (v)`, `AR 103 ALN 1 PTA (b) PTI (vi)`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The word "hedge-ability" in point (v) is now spelled "hedgeability", without a hyphen. [Art. 103, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_103) [Art. 103, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_103)
 
@@ -32648,6 +32770,10 @@ In point (vi), "anti fraud" is now hyphenated as "anti-fraud". [Art. 103, v1](ht
 
 *within* `AR 104`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading changes capitalization, reading 'Inclusion in the trading book' instead of 'Inclusion in the Trading Book'. [Art. 104, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_104)
 
 The numbering of paragraphs 1 and 2 is reformatted onto separate lines, and spacing around the listed items is adjusted, with no wording changes to the substantive text. [Art. 104, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_104)
@@ -32693,6 +32819,8 @@ The numbering of paragraphs 1 and 2 is reformatted onto separate lines, and spac
 
 *within* `AR 105`, `AR 105 PA 2 ALN 1 PTA (b)`, `AR 105 PA 2 ALN 2`, `AR 105 PA 12 ALN 1`, `AR 105 PA 14 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading now uses lower-case wording ('prudent valuation') and paragraph 2(1)(b) merges the sentence stating the reporting line ultimately goes to the management body into the same subparagraph as the reporting-line requirement, rather than presenting it as a separate sentence. [Art. 105, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_105)
 
 Paragraph 12(2) rephrases the reference to establishing adjustments for less liquid positions from 'establishing adjustments' to 'establish adjustments', with no other change of substance. [Art. 105, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_105)
@@ -32729,6 +32857,8 @@ Paragraph 14(2) changes the deadline by which EBA must submit the draft regulato
 **MODIFIED · Art. 106 — Internal Hedges** · applies from: unchanged
 
 *within* `AR 106 PA 1 ALN 1 PTA (e)`, `AR 106 PA 1 ALN 2`, `AR 106 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (e) of Article 106(1) now states that monitoring shall be carried out in accordance with adequate procedures, merging the separate sentence that previously described how monitoring shall be ensured into the same clause. [Art. 106, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_106) [Art. 106, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_106)
 
@@ -32773,6 +32903,8 @@ The phrase 'risk weighted exposure amounts' in Article 106(3) is now written as 
 
 *within* `AR 107 PA 4 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording in paragraph 4 changes from stating that competent authorities "had approved" the third country as eligible to stating that they "have approved" it. [Art. 107, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_107) [Art. 107, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_107)
 
 The remaining text of the article, including the numbering and content of paragraphs 1 through 4, is otherwise unchanged aside from formatting of paragraph numbers and list items. [Art. 107, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_107)
@@ -32808,6 +32940,8 @@ The remaining text of the article, including the numbering and content of paragr
 **MODIFIED · Art. 110 — Treatment of credit risk adjustment** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 110 PA 3 ALN 1 PTA (a)`, `AR 110 PA 3 ALN 1 PTA (c)`, `AR 110 PA 4 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The deadline by which EBA must submit the draft regulatory technical standards to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 110, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_110)
 
@@ -32848,6 +32982,8 @@ Point (a) of paragraph 3 gained a comma after 'where applicable', and point (c) 
 
 *within* `AR 113`, `AR 113 PA 1 ALN 1`, `AR 113 PA 6 ALN 1 PTA (a)`, `AR 113 PA 7 ALN 1 PTA (h)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading now uses a hyphenated form of "risk-weighted" instead of the earlier unhyphenated wording, and paragraph 1 replaces the capitalized term "Export Credit Agencies" with the lower-case "export credit agencies". [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_113) [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_113)
 
 Point (a) of paragraph 6 removes the references to a financial holding company and a mixed financial holding company and to an asset management company, leaving only institution, financial institution or ancillary services undertaking as the listed counterparty types. [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_113) [Art. 113, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_113)
@@ -32886,6 +33022,8 @@ Point (h) of paragraph 7 changes only in capitalization, with "The institutional
 **MODIFIED · Art. 114 — Exposures to central governments or central banks** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 114 PA 2 ALN 1`, `AR 114 PA 6 ALN 1`, `AR 114 PA 6 ALN 1 PTA (a)`, `AR 114 PA 6 ALN 1 PTA (b)`, `AR 114 PA 6 ALN 1 PTA (c)`, `AR 114 PA 7 ALN 1`, `AR 114 PA 5` · *dates* -2017-12-31
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Paragraph 5, which set a temporary rule until 31 December 2017 for exposures to Member States' central governments and central banks denominated and funded in another Member State's domestic currency, has been removed entirely. [Art. 114, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_114) [Art. 114, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_114)
 
@@ -32954,6 +33092,8 @@ Paragraph 7 now refers to paragraphs 1 and 2 instead of paragraphs 1 to 2 when d
 
 *within* `AR 116 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording in paragraph 1 changes from stating that the risk weight is assigned "according to" the credit quality step to stating it is assigned "in accordance with" the credit quality step. [Art. 116, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_116) [Art. 116, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_116)
 
 The formatting of the paragraph numbers and the table layout also differs between the two versions, with the numbers and table entries placed on separate lines in the later text. [Art. 116, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_116)
@@ -33005,6 +33145,8 @@ The formatting of the paragraph numbers and the table layout also differs betwee
 **MODIFIED · Art. 120 — Exposures to rated institutions** · applies from: unchanged
 
 *within* `AR 120 PA 1 ALN 1`, `AR 120 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 1, the phrase describing the risk weight assignment was changed from stating that the risk weight is assigned 'according to Table 3' to stating it is assigned 'in accordance with Table 3'. [Art. 120, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_120) [Art. 120, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_120)
 
@@ -33079,6 +33221,8 @@ In paragraph 2, the corresponding phrase was likewise changed from 'according to
 
 *within* `AR 121 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of paragraph 1 changed from stating the risk weight is assigned "according to" the credit quality step to stating it is assigned "in accordance with" the credit quality step, with no other change to the substance of the rule. [Art. 121, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_121) [Art. 121, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_121)
 
 The remaining paragraphs and Table 5 are unchanged apart from formatting differences in how the paragraph numbers and table rows are laid out. [Art. 121, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_121) [Art. 121, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_121)
@@ -33129,6 +33273,8 @@ The remaining paragraphs and Table 5 are unchanged apart from formatting differe
 
 *within* `AR 122 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording describing how the risk weight is assigned changed from stating it corresponds according to Table 6 to stating it is assigned in accordance with Table 6, with the table's layout also reformatted with each value on its own line. [Art. 122, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_122) [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_122)
 
 *before* (`32013R0575`)
@@ -33171,6 +33317,8 @@ The wording describing how the risk weight is assigned changed from stating it c
 
 *within* `AR 123 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (a), the phrase "an natural person" was corrected to "a natural person", with no other wording change. [Art. 123, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_123) [Art. 123, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_123)
 
 *before* (`32013R0575`)
@@ -33203,6 +33351,8 @@ In point (a), the phrase "an natural person" was corrected to "a natural person"
 **MODIFIED · Art. 124 — Exposures secured by mortgages on immovable property** · applies from: unchanged
 
 *within* `AR 124 PA 1 ALN 1`, `AR 124 PA 2 ALN 6`, `AR 124 PA 5 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Paragraph 1 now refers to the conditions under Article 125 or 126 rather than Article 125 and Article 126, and refers simply to the mortgage value of the immovable property rather than the mortgage value of the property. [Art. 124, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_124)
 
@@ -33239,6 +33389,8 @@ Paragraph 5 now refers to exposures secured by mortgages on commercial and resid
 **MODIFIED · Art. 125 — Exposures fully and completely secured by mortgages on residential property** · applies from: unchanged
 
 *within* `AR 125 PA 2 ALN 1 PTA (b)`, `AR 125 PA 3 ALN 1 PTA (a)`, `AR 125 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 2(1)(b) the final punctuation after 'when granting the loan' changed from a full stop to a semicolon. [Art. 125, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_125)
 
@@ -33278,6 +33430,8 @@ Paragraph 4 now begins with 'Where' instead of 'If' to introduce the condition a
 
 *within* `AR 126 PA 2 ALN 1 PTA (d)`, `AR 126 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (d) of paragraph 2, the initial capitalisation of 'The 50 %' has been changed to lowercase 'the 50 %', with no other wording altered. [Art. 126, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_126) [Art. 126, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_126)
 
 In paragraph 3, the phrase describing the property has been changed from 'commercial property' to 'commercial immovable property'. [Art. 126, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_126) [Art. 126, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_126)
@@ -33313,6 +33467,8 @@ In paragraph 3, the phrase describing the property has been changed from 'commer
 **MODIFIED · Art. 128 — Items associated with particular high risk** · applies from: unchanged
 
 *within* `AR 128 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording of paragraph 3's introductory sentence changed from referring to "the paragraph 2" to referring to "paragraph 2", removing the definite article. [Art. 128, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_128) [Art. 128, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_128)
 
@@ -33361,6 +33517,8 @@ The wording of paragraph 3's introductory sentence changed from referring to "th
 
 *within* `AR 129 PA 1 ALN 1 PTA (a)`, `AR 129 PA 1 ALN 1 PTA (f)`, `AR 129 PA 4 ALN 1`, `AR 129 PA 7 ALN 1 PTA (a) PTI (iv)`, `AR 129 PA 7 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (a) the reference to the ESCB central banks now includes the definite article "the", a small wording change with no substantive alteration. [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_129)
 
 In point (f) the term "Loan to Value ratio" was changed to lowercase "loan to value ratio", and in paragraph 4 the phrase "a risk weight according to Table 6a" was changed to "a risk weight in accordance with Table 6a", with the table's layout also reformatted without altering the figures. [Art. 129, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_129)
@@ -33393,6 +33551,10 @@ In paragraph 7, "ninety days" was changed to "90 days" and "semi annually" was c
 
 *within* `AR 130 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change is a hyphenation adjustment: "Risk weighted" becomes "Risk-weighted", with no other wording altered. [Art. 130, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_130) [Art. 130, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_130)
 
 *before* (`32013R0575`)
@@ -33410,6 +33572,8 @@ The only change is a hyphenation adjustment: "Risk weighted" becomes "Risk-weigh
 **MODIFIED · Art. 131 — Exposures to institutions and corporates with a short-term credit assessment** · applies from: unchanged
 
 *within* `AR 131 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The phrase describing how the risk weight is assigned changes from stating it corresponds to Table 7 to stating it is assigned in accordance with Table 7. [Art. 131, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_131) [Art. 131, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_131)
 
@@ -33450,6 +33614,8 @@ The layout of Table 7 changes from a compact two-row table with values listed in
 **MODIFIED · Art. 132 — Exposures in the form of units or shares in CIUs** · applies from: unchanged
 
 *within* `AR 132 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 2, the phrase describing how the risk weight is assigned changed from stating it is assigned a risk weight 'according to Table 8' to stating it is assigned a risk weight 'in accordance with Table 8'. [Art. 132, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_132) [Art. 132, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_132)
 
@@ -33518,6 +33684,8 @@ In paragraph 2, the phrase describing how the risk weight is assigned changed fr
 
 *within* `AR 134 PA 1 ALN 1`, `AR 134 PA 7 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 1's reference to Directive 86/635/EEC changed from citing Article 4(10) to citing item 10 under the heading 'Assets' in Article 4, without altering the risk weight it prescribes. [Art. 134, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_134) [Art. 134, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_134)
 
 In paragraph 7, the phrase 'risk weighted exposure amounts' was changed to 'risk-weighted exposure amounts' with a hyphen inserted, and the rest of the paragraph is otherwise unchanged. [Art. 134, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_134) [Art. 134, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_134)
@@ -33553,6 +33721,8 @@ In paragraph 7, the phrase 'risk weighted exposure amounts' was changed to 'risk
 **MODIFIED · Art. 137 — Use of credit assessments by export credit agencies** · applies from: unchanged
 
 *within* `AR 137`, `AR 137 PA 1 ALN 1 PTA (a)`, `AR 137 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading changes capitalisation, referring to 'export credit agencies' in lowercase rather than 'Export Credit Agencies'. [Art. 137, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_137) [Art. 137, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_137)
 
@@ -33611,6 +33781,10 @@ Paragraph 2 now says the risk weight is assigned 'in accordance with' Table 9 ra
 
 *within* `AR 139 PA 2 ALN 1 PTA (a)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The word "otherwise", previously split as "other wise" in point (a), is now written as a single word. [Art. 139, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_139) [Art. 139, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_139)
 
 The remaining wording of the paragraphs and points is unchanged, with only formatting differences such as paragraph numbers appearing on separate lines. [Art. 139, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_139)
@@ -33648,6 +33822,8 @@ The remaining wording of the paragraphs and points is unchanged, with only forma
 **MODIFIED · Art. 142 — Definitions** · applies from: unchanged
 
 *within* `AR 142 PA 1 ALN 1 PO 4`, `AR 142 PA 1 ALN 1 PO 5`, `AR 142 PA 1 ALN 1 PO 7`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The definition of large financial sector entity no longer excludes the entities referred to in point (27)(j) of Article 4(1), so that exclusion is absent from the amended wording. [Art. 142, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_142) [Art. 142, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_142)
 
@@ -33694,6 +33870,8 @@ In the facility grade definition, a comma is added before the phrase describing 
 
 *within* `AR 143 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 2, the phrase changed from 'Prior permission to the use the IRB Approach' to 'Prior permission to use the IRB Approach', correcting the wording, and 'internal model approaches to equity exposures' was changed to 'internal models approaches to equity exposures'. [Art. 143, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_143) [Art. 143, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_143)
 
 *before* (`32013R0575`)
@@ -33734,6 +33912,8 @@ In paragraph 2, the phrase changed from 'Prior permission to the use the IRB App
 
 *within* `AR 145 PA 2 ALN 1`, `AR 145 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 2 the phrase describing consistency with the requirements for use of own estimates was changed from the past tense "was broadly consistent" to the present tense "is broadly consistent". [Art. 145, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_145) [Art. 145, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_145)
 
 In paragraph 3 the wording describing exposures that differ from the scope of existing coverage was changed from "significantly different to" to "significantly different from". [Art. 145, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_145) [Art. 145, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_145)
@@ -33760,6 +33940,8 @@ In paragraph 3 the wording describing exposures that differ from the scope of ex
 **MODIFIED · Art. 147 — Methodology to assign exposures to exposure classes** · applies from: unchanged
 
 *within* `AR 147`, `AR 147 PA 2 ALN 1 PTA (b)`, `AR 147 PA 4 ALN 1 PTA (b)`, `AR 147 PA 5 ALN 1 PTA (a)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The article heading and paragraph 1 text change from referring to assigning "exposure" to exposure classes to assigning "exposures" to exposure classes. [Art. 147, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_147) [Art. 147, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_147)
 
@@ -33836,6 +34018,8 @@ In paragraph 5, point (a) changes from stating that exposures "shall be to one o
 
 *within* `AR 148 PA 1 ALN 2`, `AR 148 PA 3 ALN 1`, `AR 148 PA 4 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 A comma was removed after the reference to Article 147 in paragraph 1, second subparagraph, without altering the described sequencing rule. [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_148)
 
 Paragraph 3 now states that institutions carry out implementation of the IRB Approach in accordance with conditions determined by the competent authorities, rather than according to such conditions. [Art. 148, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_148)
@@ -33865,6 +34049,8 @@ Paragraph 4 adds the word that before the phrase about institutions required by 
 **MODIFIED · Art. 150 — Conditions for permanent partial use** · applies from: unchanged
 
 *within* `AR 150 PA 1 ALN 1 PTA (d)`, `AR 150 PA 1 ALN 1 PTA (d) PTI (ii)`, `AR 150 PA 1 ALN 2`, `AR 150 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The introductory wording of point (d) adds the word "that" before the listed conditions, a purely formal tightening with no change of substance. [Art. 150, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_150)
 
@@ -33910,6 +34096,8 @@ Paragraph 2 now excludes equity exposures under point (h) of paragraph 1 rather 
 
 *within* `AR 151 PA 1 ALN 1`, `AR 151 PA 4 ALN 1`, `AR 151 PA 9 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the phrase referring to Common Equity Tier 1 items has been separated with a comma from Additional Tier 1 items, rather than the two being run together without punctuation. [Art. 151, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_151) [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_151)
 
 In paragraph 4, the word "that" has been inserted after "provided" before the clause about the institution meeting the requirements of Sub-section 4 of Section 6. [Art. 151, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_151) [Art. 151, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_151)
@@ -33942,6 +34130,8 @@ In paragraph 9, the cross-reference to Article 147(2) has been corrected, replac
 **MODIFIED · Art. 152 — Treatment of exposures in the form of units or shares in CIUs** · applies from: unchanged
 
 *within* `AR 152 PA 2 ALN 1`, `AR 152 PA 3 ALN 1`, `AR 152 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording of paragraph 3 was revised to describe the condition of not being aware of underlying exposures as covering the underlying exposures of a unit or share in a CIU which is itself an underlying exposure of the CIU, rather than an underlying exposure that is itself an exposure in the form of units or shares in a CIU. [Art. 152, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_152) [Art. 152, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_152)
 
@@ -33977,6 +34167,8 @@ The hyphenation of the term risk-weighted exposure amounts was made consistent i
 **MODIFIED · Art. 153 — Risk-weighted exposure amounts for exposures to corporates, institutions and central governments and central banks** · applies from: unchanged
 
 *within* `AR 153`, `AR 153 PA 1 ALN 1`, `AR 153 PA 2 ALN 1`, `AR 153 PA 3 ALN 1`, `AR 153 PA 4 ALN 1`, `AR 153 PA 5 ALN 1`, `AR 153 PA 8 ALN 1`, `AR 153 PA 9 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The provision's wording has been tightened in minor ways, such as hyphenating "risk-weighted" consistently and adding "in accordance with" or "in accordance with the following formula" in place of "according to" in a few places, without altering the substantive content. [Art. 153, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_153) [Art. 153, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_153)
 
@@ -34037,6 +34229,8 @@ Paragraph 3's formula now shows the added term in parentheses as "(0.15 + 160 ·
 **MODIFIED · Art. 154 — Risk-weighted exposure amounts for retail exposures** · applies from: unchanged
 
 *within* `AR 154`, `AR 154 PA 1 ALN 1`, `AR 154 PA 2 ALN 1`, `AR 154 PA 5 ALN 1 PTA (a)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading now uses a hyphenated form of "Risk-weighted" and paragraph markers such as 1., 2., 3. and 5. are set on their own line rather than run into the following text. [Art. 154, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_154) [Art. 154, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_154)
 
@@ -34100,6 +34294,8 @@ The introductory wording of paragraph 1 changes from stating the formulae are ca
 
 *within* `AR 155`, `AR 155 PA 1 ALN 1`, `AR 155 PA 1 ALN 2`, `AR 155 PA 2 ALN 1`, `AR 155 PA 3 ALN 1`, `AR 155 PA 3 ALN 2`, `AR 155 PA 4 ALN 1`, `AR 155 PA 4 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading and several internal terms are lightly restyled, such as the hyphenation of "risk-weighted" and "non-trading book" phrasing, and the phrase describing treatment of ancillary services undertakings exposures changes from "according to" to "in accordance with". [Art. 155, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_155) [Art. 155, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_155)
 
 Numbered paragraphs 1 through 4 are reformatted so the paragraph numbers stand on their own line before the text, with no substantive wording change to the risk-weight formulas, percentages, or cross-references in paragraphs 2, 3 and 4. [Art. 155, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_155) [Art. 155, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_155)
@@ -34145,6 +34341,8 @@ Numbered paragraphs 1 through 4 are reformatted so the paragraph numbers stand o
 
 *within* `AR 156`, `AR 156 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading and introductory sentence are reworded slightly, changing "Risk weighted" to "Risk-weighted" and "calculated according to" to "calculated in accordance with", with the underlying formula and exceptions for cash/gold bullion and residual value of leased assets unchanged. [Art. 156, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_156) [Art. 156, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_156)
 
 *before* (`32013R0575`)
@@ -34178,6 +34376,8 @@ The heading and introductory sentence are reworded slightly, changing "Risk weig
 
 *within* `AR 157`, `AR 157 PA 1 ALN 1`, `AR 157 PA 5 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading and the text of paragraph 1 now use a hyphenated form "risk-weighted" instead of "risk weighted", and paragraph 1 replaces the phrase "according to the formula" with "in accordance with the formula". [Art. 157, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_157) [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_157)
 
 Paragraph 5 similarly changes "risk weighted" to "risk-weighted", with no other change to its wording. [Art. 157, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_157) [Art. 157, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_157)
@@ -34210,6 +34410,8 @@ Paragraph 5 similarly changes "risk weighted" to "risk-weighted", with no other 
 **MODIFIED · Art. 158 — Treatment by exposure type** · applies from: unchanged
 
 *within* `AR 158 PA 5 ALN 1`, `AR 158 PA 6 ALN 1`, `AR 158 PA 7 ALN 1`, `AR 158 PA 8 ALN 1`, `AR 158 PA 9 ALN 1`, `AR 158 PA 10 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording in paragraphs 5 through 10 was altered from phrases such as "calculated according to" and "assigned according to" to "calculated in accordance with" and "assigned in accordance with", with no change to the underlying formulae or EL values. [Art. 158, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_158) [Art. 158, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_158)
 
@@ -34258,6 +34460,8 @@ The formatting of the numbering and the tables was also adjusted, splitting para
 
 *within* `AR 160 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 2, the phrase describing how PDs shall be determined was changed from "determined according to the following methods" to "determined in accordance with the following methods". [Art. 160, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_160) [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_160)
 
 Also in paragraph 2, the phrase "institution's PD estimates" was changed to "an institution's PD estimates". [Art. 160, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_160) [Art. 160, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_160)
@@ -34300,6 +34504,10 @@ Also in paragraph 2, the phrase "institution's PD estimates" was changed to "an 
 **MODIFIED · Art. 161 — Loss Given Default (LGD)** · applies from: unchanged
 
 *within* `AR 161 PA 1 ALN 1 PTA (g)`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (g) of paragraph 1, the word "For" at the start of the phrase about dilution risk of purchased corporate receivables was changed to lowercase "for", with no other wording change. [Art. 161, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_161) [Art. 161, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_161)
 
@@ -34347,6 +34555,8 @@ In point (g) of paragraph 1, the word "For" at the start of the phrase about dil
 
 *within* `AR 162 PA 1 ALN 1`, `AR 162 PA 2 ALN 1 PTA (a)`, `AR 162 PA 2 ALN 1 PTA (e)`, `AR 162 PA 2 ALN 1 PTA (f)`, `AR 162 PA 2 ALN 1 PTA (g)`, `AR 162 PA 3 ALN 2 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of several sub-points has been lightly rephrased without altering their substance, such as changing "a maturity value (M) of ... and to all other exposures an M of" to "and to all other exposures M of", and "calculated according to" or "greater than one year according to" to "calculated in accordance with". [Art. 162, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_162) [Art. 162, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_162)
 
 Point (e) now reads "provided that the facility contains" instead of "provided the facility contains", and point (f) now reads "for any instrument other than those referred to in this paragraph" and "at least one year" instead of "for any other instrument than those mentioned in this paragraph" and "at least 1 year", and point (b) of the qualifying short-term exposures list now says "trade finance transactions" instead of "trade financing transactions". [Art. 162, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_162) [Art. 162, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_162)
@@ -34383,6 +34593,8 @@ Point (e) now reads "provided that the facility contains" instead of "provided t
 
 *within* `AR 163 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of paragraph 1 is unchanged apart from a formatting difference, with the paragraph number and its text now presented on separate lines instead of a single line. [Art. 163, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_163) [Art. 163, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_163)
 
 *before* (`32013R0575`)
@@ -34410,6 +34622,8 @@ The wording of paragraph 1 is unchanged apart from a formatting difference, with
 **MODIFIED · Art. 164 — Loss Given Default (LGD)** · applies from: unchanged
 
 *within* `AR 164 PA 5 ALN 1`, `AR 164 PA 7 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 5, the phrase describing property market developments now reads 'immovable property' instead of 'property', and the reference to exposures secured by property is rephrased to specify 'residential property or commercial immovable property', with a further reference to 'property in their territory' changed to 'immovable property in their territory'. [Art. 164, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_164) [Art. 164, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_164)
 
@@ -34440,6 +34654,8 @@ In paragraph 7, the reference to exposures secured by 'property located in that 
 **MODIFIED · Art. 165 — Equity exposures subject to the PD/LGD method** · applies from: unchanged
 
 *within* `AR 165 PA 1 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The only textual change in this provision is that the first sentence of paragraph 1 now reads that PDs shall be determined "in accordance with" the methods for corporate exposures, replacing the earlier wording that they shall be determined "according to" those methods. [Art. 165, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_165) [Art. 165, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_165)
 
@@ -34481,6 +34697,8 @@ The only textual change in this provision is that the first sentence of paragrap
 
 *within* `AR 166 PA 2 ALN 1`, `AR 166 PA 6 ALN 1`, `AR 166 PA 8 ALN 1 PTA (a)`, `AR 166 PA 8 ALN 1 PTA (d)`, `AR 166 PA 8 ALN 1 PTA (e)`, `AR 166 PA 8 ALN 2`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The text merges point (e) of paragraph 8 into point (d), removing the separate lettered entry and joining its wording directly after the conversion factor rule for other credit lines, NIFs and RUFs, as an unlettered paragraph. [Art. 166, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_166) [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_166)
 
 Minor wording changes were made, including capitalising or lower-casing "master netting agreements", changing "risk weighted" to "risk-weighted" in paragraph 6, and changing "credit worthiness" to "creditworthiness" in paragraph 8(a). [Art. 166, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_166) [Art. 166, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_166)
@@ -34517,6 +34735,8 @@ Formatting of paragraph numbering was altered so that each numbered paragraph's 
 
 *within* `AR 170 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The cross-reference to the exemption for specialised lending exposures now spells out "Article 153(5)" instead of the bare number "153(5)". [Art. 170, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_170) [Art. 170, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_170)
 
 The minimum number of grades for non-defaulted obligors under that exemption is written out as "four" instead of the numeral "4". [Art. 170, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_170) [Art. 170, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_170)
@@ -34552,6 +34772,8 @@ The minimum number of grades for non-defaulted obligors under that exemption is 
 **MODIFIED · Art. 176 — Data maintenance** · applies from: unchanged
 
 *within* `AR 176 PA 4 ALN 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (b) of paragraph 4, the wording was changed from referring to the dates the ratings were assigned and the estimates were done, to referring to the dates on which the ratings were assigned and the estimates were made. [Art. 176, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_176) [Art. 176, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_176)
 
@@ -34615,6 +34837,8 @@ In point (b) of paragraph 4, the wording was changed from referring to the dates
 
 *within* `AR 178 PA 1 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (b) of paragraph 1, the phrase describing eligible collateral for the extended 180-day period was changed from 'residential or SME commercial real estate' to 'residential property or SME commercial immovable property', and a stray closing parenthesis after 'public sector entities' was removed. [Art. 178, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_178) [Art. 178, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_178)
 
 *before* (`32013R0575`)
@@ -34651,6 +34875,8 @@ In point (b) of paragraph 1, the phrase describing eligible collateral for the e
 
 *within* `AR 179 PA 2 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of point (a) in paragraph 2 was changed from describing other institutions' rating systems and criteria as being similar with its own to describing them as being similar to its own. [Art. 179, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_179) [Art. 179, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_179)
 
 This is a minor wording adjustment with no other change to the rest of the provision's text. [Art. 179, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_179)
@@ -34684,6 +34910,8 @@ This is a minor wording adjustment with no other change to the rest of the provi
 
 *within* `AR 180 PA 2 ALN 1 PTA (c)`, `AR 180 PA 2 ALN 1 PTA (d)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (c) of paragraph 2, the phrase describing the strong links requirement was changed from "provided the following strong links both exist" to "provided that the following strong links both exist". [Art. 180, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_180) [Art. 180, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_180)
 
 In point (d) of paragraph 2, the reference to deriving long run average estimates "for retail" was changed to "for retail exposures". [Art. 180, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_180) [Art. 180, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_180)
@@ -34716,6 +34944,8 @@ In point (d) of paragraph 2, the reference to deriving long run average estimate
 **MODIFIED · Art. 181 — Requirements specific to own-LGD estimates** · applies from: unchanged
 
 *within* `AR 181 PA 1 ALN 1 PTA (c)`, `AR 181 PA 2 ALN 2`, `AR 181 PA 3 ALN 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (1)(c), the phrasing describing dependence between the risk of the obligor and that of the collateral or collateral provider was corrected from an inconsistent construction to a parallel one using "and" instead of "with". [Art. 181, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_181) [Art. 181, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_181)
 
@@ -34755,6 +34985,10 @@ In paragraph 3(b), the cross-reference to institutions using relevant data cover
 
 *within* `AR 182 PA 1 ALN 1 PTA (f)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only substantive change is in point (f), where the phrase describing risk weighted exposure amounts is hyphenated as risk-weighted in the later version. [Art. 182, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_182) [Art. 182, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_182)
 
 The remaining wording of the paragraph, including all other points and paragraphs 2 through 4, is unchanged in substance, with only spacing and formatting differences around paragraph numbers. [Art. 182, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_182)
@@ -34787,6 +35021,8 @@ The remaining wording of the paragraph, including all other points and paragraph
 **MODIFIED · Art. 183 — Requirements for assessing the effect of guarantees and credit derivatives for exposures to corporates, institutions and central governments and central banks where own estimates of LGD are used and for retail exposures** · applies from: unchanged
 
 *within* `AR 183`, `AR 183 PA 1 ALN 1 PTA (a)`, `AR 183 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading now reads 'and for retail exposures' instead of 'and retail exposures', a wording tweak with no change of substance. [Art. 183, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_183)
 
@@ -34823,6 +35059,10 @@ The remaining paragraph text is otherwise unchanged, with only formatting differ
 
 *within* `AR 186 ALN 1 PTA (a)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (a), the capitalisation of the term "Value at Risk" was changed to lowercase "value at risk", with no other wording altered. [Art. 186, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_186) [Art. 186, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_186)
 
 The remaining points (b) through (g) are unchanged in substance, with only additional blank lines separating the points in the later text. [Art. 186, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_186)
@@ -34845,6 +35085,8 @@ The remaining points (b) through (g) are unchanged in substance, with only addit
 **MODIFIED · Art. 188 — Validation and documentation** · applies from: unchanged
 
 *within* `AR 188 ALN 2 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (b), the phrase describing consistency of methods and data was changed from 'consistent through time' to 'consistent over time'. [Art. 188, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_188)
 
@@ -34879,6 +35121,8 @@ The description of what must be documented was reworded from referring to change
 **MODIFIED · Art. 190 — Credit risk control** · applies from: unchanged
 
 *within* `AR 190 PA 2 ALN 1 PTA (b)`, `AR 190 PA 3 ALN 1 PTA (b)`, `AR 190 PA 3 ALN 1 PTA (c)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 2(1)(b) and paragraph 3(1)(b), the phrase describing summary reports was changed from reports 'from' the institution's rating systems to reports 'of' the institution's rating systems. [Art. 190, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_190) [Art. 190, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_190)
 
@@ -34935,6 +35179,8 @@ In paragraph 3(1)(c), the description of the outsourced task was changed from pr
 
 *within* `AR 197 PA 5 ALN 1 PTA (b)`, `AR 197 PA 6 ALN 2`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 5(1)(b), the cross-reference for instruments the CIU is limited to investing in was changed from paragraphs 1 and 2 to paragraphs 1 and 4. [Art. 197, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_197) [Art. 197, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_197)
 
 In paragraph 6, the second subparagraph's wording was tightened, changing the phrase referring to underlying CIUs having their own underlying CIUs and adding a closing period, without altering its substance. [Art. 197, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_197) [Art. 197, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_197)
@@ -34974,6 +35220,8 @@ In paragraph 6, the second subparagraph's wording was tightened, changing the ph
 **MODIFIED · Art. 199 — Additional eligibility for collateral under the IRB Approach** · applies from: unchanged
 
 *within* `AR 199 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 4's introductory sentence, the phrase describing the commercial property market changes from referring to a well-developed and long-established commercial property market to a well-developed and long-established commercial immovable property market. [Art. 199, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_199) [Art. 199, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_199)
 
@@ -35016,6 +35264,8 @@ Aside from this wording adjustment and the reformatting of paragraph numbering, 
 **MODIFIED · Art. 201 — Eligibility of protection providers under all approaches** · applies from: unchanged
 
 *within* `AR 201 PA 1 ALN 1 PTA (g)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (g), the wording describing the corporate entities covered was changed from referring to 'parent, subsidiary and affiliate corporate entities' to 'parent undertakings, subsidiaries and affiliated corporate entities'. [Art. 201, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_201) [Art. 201, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_201)
 
@@ -35072,6 +35322,10 @@ In point (g), the wording describing the corporate entities covered was changed 
 
 *within* `AR 202 ALN 1 PTA (b)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only textual change in point (b) is the removal of a comma after "credit quality step 3", which previously separated that phrase from "or above". [Art. 202, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_202) [Art. 202, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_202)
 
 *before* (`32013R0575`)
@@ -35104,6 +35358,8 @@ The only textual change in point (b) is the removal of a comma after "credit qua
 **MODIFIED · Art. 208 — Requirements for immovable property collateral** · applies from: unchanged
 
 *within* `AR 208 PA 3 ALN 1 PTA (a)`, `AR 208 PA 3 ALN 2`, `AR 208 PA 4 ALN 1`, `AR 208 PA 5 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording in paragraph 3 changes 'residential real estate' to 'residential property' and refers to 'immovable property' rather than 'property' when describing statistical monitoring methods. [Art. 208, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_208)
 
@@ -35147,6 +35403,8 @@ Paragraph 4 now refers to 'residential property and commercial immovable propert
 **MODIFIED · Art. 214 — Sovereign and other public sector counter-guarantees** · applies from: unchanged
 
 *within* `AR 214 PA 1 ALN 1`, `AR 214 PA 2 ALN 1 PTA (a)`, `AR 214 PA 2 ALN 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The introductory clause of paragraph 1 was reworded slightly, changing "provided all the following conditions" to "provided that all the following conditions", with no change to the listed conditions themselves. [Art. 214, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_214) [Art. 214, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_214)
 
@@ -35200,6 +35458,8 @@ In paragraph 2, points (a) and (b) were reworded to insert the article "a" befor
 
 *within* `AR 216 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The introductory wording of point (1) changes from the singular "Credit derivative shall qualify" to the plural "Credit derivatives shall qualify", with the remainder of the paragraph unchanged in substance. [Art. 216, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_216) [Art. 216, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_216)
 
 *before* (`32013R0575`)
@@ -35246,6 +35506,8 @@ The introductory wording of point (1) changes from the singular "Credit derivati
 
 *within* `AR 220 PA 1 ALN 1`, `AR 220 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The term 'fully adjusted exposure value' and the term 'Own Estimates Approach' are now enclosed in quotation marks where they first appear in paragraph 1. [Art. 220, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_220)
 
 Paragraph 3 replaces the phrase describing how institutions calculate E*, changing wording from calculating it 'according to' the formula to calculating it 'in accordance with' the formula. [Art. 220, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_220)
@@ -35285,6 +35547,8 @@ Paragraph 3 replaces the phrase describing how institutions calculate E*, changi
 
 *within* `AR 221`, `AR 221 PA 3 ALN 2`, `AR 221 PA 6 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The provision's heading now uses lower-case wording for "internal models approach" instead of title-case capitalisation. [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_221)
 
 In paragraph 3, the reference to permission for an internal model changes from an "internal risk-management model" to an "internal risk-measurement model". [Art. 221, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_221) [Art. 221, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_221)
@@ -35313,6 +35577,10 @@ In paragraph 6, the phrase describing how E* is calculated changes from "accordi
 **MODIFIED · Art. 222 — Financial Collateral Simple Method** · applies from: unchanged
 
 *within* `AR 222 PA 5 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 5, the phrase describing cash or cash-assimilated instruments changed from "cash-assimilated instruments" to "cash assimilated instruments", removing the hyphen, with no other wording altered. [Art. 222, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_222) [Art. 222, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_222)
 
@@ -35344,6 +35612,8 @@ In paragraph 5, the phrase describing cash or cash-assimilated instruments chang
 **MODIFIED · Art. 224 — Supervisory volatility adjustment under the Financial Collateral Comprehensive Method** · applies from: unchanged
 
 *within* `AR 224 PA 6 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording in paragraph 6 was changed from referring to credit quality steps 2 or 3 in the plural to credit quality step 2 or 3 in the singular form, with no other substantive change to the text. [Art. 224, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_224) [Art. 224, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_224)
 
@@ -35497,6 +35767,8 @@ The wording in paragraph 6 was changed from referring to credit quality steps 2 
 
 *within* `AR 225 PA 2 ALN 1 PTA (b) PTI (ii)`, `AR 225 PA 2 ALN 1 PTA (c)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (b)(ii) of paragraph 2, the wording was changed from the singular "repurchase transaction" to the plural "repurchase transactions". [Art. 225, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_225)
 
 In point (c) of paragraph 2, the phrase describing how volatility adjustment numbers are calculated was changed from "calculated according to" to "calculated in accordance with". [Art. 225, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_225)
@@ -35526,6 +35798,10 @@ In point (c) of paragraph 2, the phrase describing how volatility adjustment num
 **MODIFIED · Art. 226 — Scaling up of volatility adjustment under the Financial Collateral Comprehensive Method** · applies from: unchanged
 
 *within* `AR 226`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading now capitalizes "Method" as part of the title, whereas the earlier version used a lowercase "method". [Art. 226, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_226) [Art. 226, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_226)
 
@@ -35566,6 +35842,10 @@ The body text of the article is otherwise unchanged, aside from a formatting adj
 
 *within* `AR 227`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of Article 227 is unchanged aside from formatting adjustments, such as the heading capitalisation and paragraph numbers being placed on their own lines with added spacing between list items. [Art. 227, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_227) [Art. 227, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_227)
 
 *before* (`32013R0575`)
@@ -35603,6 +35883,8 @@ The wording of Article 227 is unchanged aside from formatting adjustments, such 
 
 *within* `AR 229 PA 1 ALN 2`, `AR 229 PA 1 ALN 3`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, references to the collateral as 'the property' were changed to 'the immovable property' in the passages about mortgage lending value and about prior claims. [Art. 229, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_229) [Art. 229, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_229)
 
 The numbering of paragraphs 1, 2 and 3 is now presented with the paragraph number on its own line rather than inline with the paragraph text, though the substantive wording of paragraphs 2 and 3 is otherwise unchanged. [Art. 229, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_229) [Art. 229, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_229)
@@ -35633,6 +35915,8 @@ The numbering of paragraphs 1, 2 and 3 is now presented with the paragraph numbe
 **MODIFIED · Art. 230 — Calculating risk-weighted exposure amounts and expected loss amounts for other eligible collateral under the IRB Approach** · applies from: unchanged
 
 *within* `AR 230 PA 2 ALN 1`, `AR 230 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In Table 5, the row previously labelled "Residential real estate/commercial real estate" is renamed to "Residential property/commercial immovable property", with the same figures retained. [Art. 230, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_230) [Art. 230, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_230)
 
@@ -35673,6 +35957,8 @@ Paragraph 3 now refers to the conditions in Article 199(3) or (4) being met, whe
 **MODIFIED · Art. 232 — Other funded credit protection** · applies from: unchanged
 
 *within* `AR 232 PA 1 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Paragraph 1 changed its wording from referring to deposits with third party institutions in the plural to referring to a deposit with a third party institution in the singular. [Art. 232, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_232) [Art. 232, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_232)
 
@@ -35717,6 +36003,10 @@ The remaining paragraphs 2 to 4 are unchanged in substance, with only formatting
 **MODIFIED · Art. 233 — Valuation** · applies from: unchanged
 
 *within* `AR 233 PA 4 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The text of paragraph 4 changes the capitalisation of the term used for one of the two approaches, from "Supervisory Volatility Adjustments approach" to "Supervisory Volatility Adjustments Approach". [Art. 233, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_233) [Art. 233, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_233)
 
@@ -35766,6 +36056,8 @@ The remaining wording of the article, including the substantive rules on unfunde
 
 *within* `AR 237 PA 2 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of point (a) changes from "1 year" to "one year", with no other change to the substance of that condition. [Art. 237, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_237) [Art. 237, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_237)
 
 *before* (`32013R0575`)
@@ -35793,6 +36085,8 @@ The wording of point (a) changes from "1 year" to "one year", with no other chan
 **MODIFIED · Art. 239 — Valuation of protection** · applies from: unchanged
 
 *within* `AR 239 PA 2 ALN 1`, `AR 239 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 2, the wording describing how institutions reflect maturity in the adjusted value of collateral was changed from referring to a formula "according to" it to a formula "in accordance with" it. [Art. 239, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_239) [Art. 239, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_239)
 
@@ -35843,6 +36137,10 @@ The same wording change was made in paragraph 3, where the adjusted value of cre
 
 *within* `AR 240 ALN 1`, `AR 240 ALN 1 PTA (b)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The text now writes the multiplier in point (b) as "12,5" instead of "12.5", a purely formal change in numeral notation. [Art. 240, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_240) [Art. 240, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_240)
 
 The phrase "lowest risk weighted exposure amount" in the introductory paragraph is rendered as "lowest risk-weighted exposure amount" with a hyphen added, and paragraph spacing before points (a) and (b) is adjusted. [Art. 240, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_240) [Art. 240, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_240)
@@ -35870,6 +36168,8 @@ The phrase "lowest risk weighted exposure amount" in the introductory paragraph 
 **MODIFIED · Art. 242 — Definitions** · applies from: unchanged
 
 *within* `AR 242 ALN 1 PO 9`, `AR 242 ALN 1 PO 14`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (9), the defined term is rephrased from "asset-backed commercial paper (ABCP) programme" to "asset-backed commercial paper programme or ABCP programme", with the same definition following. [Art. 242, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_242)
 
@@ -35915,6 +36215,8 @@ In point (14), the phrase "a securitisations of revolving exposures" is correcte
 
 *within* `AR 243 PA 2 ALN 1 PTA (a)`, `AR 243 PA 2 ALN 2`, `AR 243 PA 5 ALN 1 PTA (e) PTI (iii)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The hyphenation of "risk weighted" was corrected to "risk-weighted" in the provisions on mezzanine securitisation positions. [Art. 243, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_243)
 
 The wording describing the conditions for purchases or repurchases of securitisation positions beyond contractual obligations was changed from "at arms' lengths conditions" to "at arm's length". [Art. 243, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_243)
@@ -35952,6 +36254,8 @@ The wording describing the conditions for purchases or repurchases of securitisa
 
 *within* `AR 244 PA 2 ALN 1 PTA (a)`, `AR 244 PA 2 ALN 1 PTA (b)`, `AR 244 PA 2 ALN 1 PTA (c)`, `AR 244 PA 2 ALN 2`, `AR 244 PA 4 ALN 2 PTA (b)`, `AR 244 PA 5 ALN 1 PTA (e)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The former point (c) under paragraph 2(1), concerning cases where competent authorities may decide that significant credit risk is not treated as transferred, is no longer set out as a separate lettered point but is instead presented as a standalone sentence following point (b). [Art. 244, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_244) [Art. 244, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_244)
 
 A minor wording change replaces the hyphenless form of a term with a hyphenated form in several places, and the phrase describing arms' length dealings in point (e) of paragraph 5 is reworded from a plural possessive form to a different phrasing. [Art. 244, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_244) [Art. 244, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_244)
@@ -35988,6 +36292,8 @@ A minor wording change replaces the hyphenless form of a term with a hyphenated 
 
 *within* `AR 247 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only substantive wording change in paragraph 3 replaces the phrase 'according to the first sentence' with 'in accordance with the first sentence' when describing how institutions with IRB permission may assess eligibility based on PD equivalence. [Art. 247, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_247) [Art. 247, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_247)
 
 *before* (`32013R0575`)
@@ -36015,6 +36321,8 @@ The only substantive wording change in paragraph 3 replaces the phrase 'accordin
 **MODIFIED · Art. 248 — Implicit support** · applies from: unchanged
 
 *within* `AR 248 PA 1 ALN 1`, `AR 248 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 1, the phrase describing when a transaction is not considered to provide support was changed from referring to 'arm's length conditions' to referring simply to 'arm's length'. [Art. 248, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_248) [Art. 248, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_248)
 
@@ -36056,6 +36364,10 @@ In paragraph 2, the description of the guidelines EBA is to issue was correspond
 
 *within* `AR 258 ALN 2`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change in Article 258(2) is the formatting of the number twelve point five, written as '12.5' in the earlier text and as '12,5' in the later text. [Art. 258, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_258) [Art. 258, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_258)
 
 *before* (`32013R0575`)
@@ -36076,6 +36388,10 @@ The only change in Article 258(2) is the formatting of the number twelve point f
 
 *within* `AR 260 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The text of Article 260(1) is identical in both versions, with no wording, numerical, or cross-reference changes visible. [Art. 260, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_260) [Art. 260, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_260)
 
 *before* (`32013R0575`)
@@ -36093,6 +36409,10 @@ The text of Article 260(1) is identical in both versions, with no wording, numer
 **MODIFIED · Art. 262 — Supervisory Formula Method** · applies from: unchanged
 
 *within* `AR 262 PA 1 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The revised text reformats the numbering and spacing of paragraph 1 and its formula presentation, and changes the hyphenation of the term "re-securitisation" within the definition of LGDi to a consistent spelled-out form. [Art. 262, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_262) [Art. 262, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_262)
 
@@ -36152,6 +36472,10 @@ The substantive content of the formulas, definitions, and conditions in Article 
 
 *within* `AR 270 ALN 1 PTA (c)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only substantive change in point (c) is that the phrase referring to loss is written as 'first euro loss' with a lowercase 'euro' instead of 'first Euro loss'. [Art. 270, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_270) [Art. 270, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_270)
 
 *before* (`32013R0575`)
@@ -36186,6 +36510,8 @@ The only substantive change in point (c) is that the phrase referring to loss is
 **MODIFIED · Art. 272 — Definitions** · applies from: unchanged
 
 *within* `AR 272 ALN 1 PO 10`, `AR 272 ALN 1 PO 11`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (10), the reference to discounting over one year now reads as being within "the netting set" rather than "a netting set". [Art. 272, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_272)
 
@@ -36229,6 +36555,8 @@ In point (11), the phrase describing the applicable rules is now written as "cro
 
 *within* `AR 273 PA 3 ALN 2`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 3, the reference to the approach was reworded from "approach (ii) in point (h)" to "approach in point (h)(ii)" of Article 299(2), with no other change to the substance of that sentence. [Art. 273, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_273) [Art. 273, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_273)
 
 *before* (`32013R0575`)
@@ -36271,6 +36599,10 @@ In paragraph 3, the reference to the approach was reworded from "approach (ii) i
 **MODIFIED · Art. 274 — Mark-to-Market Method** · applies from: unchanged
 
 *within* `AR 274`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading changes capitalisation from "Mark-to-market Method" to "Mark-to-Market Method", and the numbered paragraphs and table content are reformatted with different line breaks and spacing. [Art. 274, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_274) [Art. 274, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_274)
 
@@ -36325,6 +36657,8 @@ The substantive wording of the paragraphs, the principles listed, and the figure
 
 *within* `AR 279`, `AR 279 ALN 1 PTA (a)`, `AR 279 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The treatment of collateral received from a counterparty is switched from being described as a claim under a derivative contract (long position) to being described as an obligation to the counterparty (short position). [Art. 279, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_279) [Art. 279, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_279)
 
 Correspondingly, collateral posted with the counterparty is switched from being described as an obligation (short position) to being described as a claim on the counterparty (long position). [Art. 279, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_279) [Art. 279, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_279)
@@ -36350,6 +36684,10 @@ Correspondingly, collateral posted with the counterparty is switched from being 
 **MODIFIED · Art. 282 — Hedging sets** · applies from: unchanged
 
 *within* `AR 282 PA 3 ALN 1 PTA (b)`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 3(1)(b), the semicolon that previously ended the sub-point has been replaced with a full stop. [Art. 282, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_282) [Art. 282, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_282)
 
@@ -36402,6 +36740,8 @@ The wording of the sub-point itself, listing underlying debt instruments with a 
 
 *within* `AR 284 PA 2 ALN 1`, `AR 284 PA 4 ALN 1`, `AR 284 PA 8 ALN 1`, `AR 284 PA 9 ALN 2`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 2, the reference to requirements for the IMM model was shortened by removing the word "model" so that it now refers to requirements for the IMM itself. [Art. 284, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_284) [Art. 284, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_284)
 
 In paragraph 4, the term "Specific Wrong-Way Risk" was changed to "Specific Wrong-Way risk", altering the capitalisation of the word "risk". [Art. 284, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_284) [Art. 284, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_284)
@@ -36445,6 +36785,8 @@ In paragraph 8, the reference to a measure calculated "by the model" was changed
 
 *within* `AR 285 PA 1 ALN 1`, `AR 285 PA 1 ALN 1 PTA (a)`, `AR 285 PA 1 ALN 1 PTA (b)`, `AR 285 PA 1 ALN 1 PTA (b) PTI (ii)`, `AR 285 PA 1 ALN 1 PTA (c)`, `AR 285 PA 1 ALN 2`, `AR 285 PA 7 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 1 now requires the institution to calculate Effective EPE and moves the model's-EE-measure permission language earlier in the text, stating that only an institution that has not received that permission must use one of the two listed Effective EPE measures, whereas the earlier version presented all three options, including the model's EE measure, as equal alternatives. [Art. 285, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_285) [Art. 285, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_285)
 
 Points (a) and (b) are reworded to describe both options as ways of calculating Effective EPE rather than as an unlabelled EPE measure and an add-on, and point (c), which separately set out the model's-EE-measure option, is removed as a standalone point since its content is folded into the introductory text of paragraph 1. [Art. 285, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_285) [Art. 285, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_285)
@@ -36483,6 +36825,8 @@ References to supervisory volatility adjustments in paragraph 1's closing text a
 **MODIFIED · Art. 286 — Management of CCR — Policies, processes and systems** · applies from: unchanged
 
 *within* `AR 286`, `AR 286 PA 1 ALN 2`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading's dash character is rendered differently and the word "polices" in paragraph 1 is corrected to "policies", with paragraph numbers reformatted onto their own line before the paragraph text. [Art. 286, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_286) [Art. 286, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_286)
 
@@ -36531,6 +36875,10 @@ The substantive text of paragraphs 1 through 8, including the listed points and 
 
 *within* `AR 289 PA 1 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the term "effective EPE" is capitalized to "Effective EPE", with no other wording change in that paragraph. [Art. 289, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_289) [Art. 289, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_289)
 
 *before* (`32013R0575`)
@@ -36561,6 +36909,10 @@ In paragraph 1, the term "effective EPE" is capitalized to "Effective EPE", with
 **MODIFIED · Art. 291 — Wrong-Way Risk** · applies from: unchanged
 
 *within* `AR 291 PA 2 ALN 1`, `AR 291 PA 3 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 2, the phrase referring to Wrong-Way risk changes from a capitalized "Wrong-Way Risk" to a lower-case "Wrong-Way risk". [Art. 291, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_291) [Art. 291, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_291)
 
@@ -36601,6 +36953,8 @@ In paragraph 3, the wording changes from "General Wrong-Way Risk" and "counterpa
 **MODIFIED · Art. 292 — Integrity of the modelling process** · applies from: unchanged
 
 *within* `AR 292 PA 1 ALN 1 PTA (e)`, `AR 292 PA 7 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (e) of paragraph 1, the phrase referring to the verification required by point (d) was changed to say the verification required under point (d), with no other change to that provision. [Art. 292, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_292) [Art. 292, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_292)
 
@@ -36648,6 +37002,10 @@ In paragraph 7, the abbreviation EEPE used for the institution's estimation was 
 
 *within* `AR 294 PA 1 ALN 1 PTA (d)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (d), the phrase referring to underestimation of the exposure measure now capitalises the term as 'Effective EPE' instead of the lowercase 'effective EPE' used previously. [Art. 294, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_294) [Art. 294, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_294)
 
 *before* (`32013R0575`)
@@ -36679,6 +37037,10 @@ In point (d), the phrase referring to underestimation of the exposure measure no
 **MODIFIED · Art. 296 — Recognition of contractual netting agreements** · applies from: unchanged
 
 *within* `AR 296 PA 2 ALN 1 PTA (d)`, `AR 296 PA 3 ALN 1 PTA (a)`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (d) of paragraph 2, the term "walk away clause" is now hyphenated as "walk-away clause". [Art. 296, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_296) [Art. 296, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_296)
 
@@ -36723,6 +37085,10 @@ In point (a) of paragraph 3, the defined term "Cross-Product Net Amount" is now 
 
 *within* `AR 299 PA 2 ALN 1 PTA (e)`, `AR 299 PA 2 ALN 1 PTA (f)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (e), the term "Supervisory volatility adjustments approach" was changed to "Supervisory Volatility Adjustments Approach," a capitalisation change only. [Art. 299, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_299) [Art. 299, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_299)
 
 In point (f), "Own Estimates of Volatility adjustments approach" was changed to "Own Estimates of Volatility adjustments Approach" and "Internal Models Approach" was changed to "internal models approach," again capitalisation changes only. [Art. 299, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_299) [Art. 299, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_299)
@@ -36758,6 +37124,10 @@ In point (f), "Own Estimates of Volatility adjustments approach" was changed to 
 **MODIFIED · Art. 301 — Material scope** · applies from: unchanged
 
 *within* `AR 301 PA 2 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording of Article 301 is unchanged between the two versions, with only spacing and paragraph-break formatting differing around the numbered paragraphs. [Art. 301, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_301) [Art. 301, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_301)
 
@@ -36806,6 +37176,8 @@ The wording of Article 301 is unchanged between the two versions, with only spac
 
 *within* `AR 303 ALN 1`, `AR 303 PA 1`, `AR 303 PA 2`, `AR 303 PA 3`, `AR 303 PA 4`, `AR 303 PA 5`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The provision has been reduced from five numbered paragraphs to a single unnumbered paragraph, retaining only the text that previously formed paragraph 1 on calculating own funds requirements for a clearing member's exposures to a CCP in accordance with Article 301(2) and (3). [Art. 303, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_303) [Art. 303, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_303)
 
 The former paragraphs 2 through 5, which addressed a clearing member's own funds requirements for CCP-related transactions with clients, a client's own funds requirements for transactions with a clearing member, an alternative calculation method with segregation and portability conditions, and the zero exposure value attribution for certain contractual arrangements, no longer appear in the text. [Art. 303, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_303)
@@ -36829,6 +37201,8 @@ The former paragraphs 2 through 5, which addressed a clearing member's own funds
 **MODIFIED · Art. 304 — Treatment of clearing members' exposures to clients** · applies from: unchanged
 
 *within* `AR 304 PA 3 ALN 1`, `AR 304 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 3, the phrase describing the requirement being calculated was changed from 'own fund requirement' to 'own funds requirement'. [Art. 304, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_304)
 
@@ -36861,6 +37235,10 @@ In paragraph 4, the same phrase was likewise changed from 'own fund requirement'
 
 *within* `AR 305 PA 2 ALN 1 PTA (d)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The text of Article 305, including point (d) of paragraph 2, is unchanged in substance between the two versions, with the only difference being formatting: paragraph numbers now appear on their own line before the paragraph text. [Art. 305, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_305) [Art. 305, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_305)
 
 *before* (`32013R0575`)
@@ -36889,6 +37267,10 @@ The text of Article 305, including point (d) of paragraph 2, is unchanged in sub
 **MODIFIED · Art. 306 — Own funds requirements for trade exposures** · applies from: unchanged
 
 *within* `AR 306 PA 4 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The only change in Article 306(4) is a wording tightening from 'risk weighted' to 'risk-weighted', with no substantive change to the calculation described. [Art. 306, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_306) [Art. 306, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_306)
 
@@ -36927,6 +37309,10 @@ The only change in Article 306(4) is a wording tightening from 'risk weighted' t
 
 *within* `AR 307 ALN 1 PTA (a)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of points (a) and (b) of Article 307 is unchanged; the only visible difference is the addition of blank lines separating the introductory sentence and the two listed points. [Art. 307, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_307) [Art. 307, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_307)
 
 *before* (`32013R0575`)
@@ -36950,6 +37336,10 @@ The wording of points (a) and (b) of Article 307 is unchanged; the only visible 
 **MODIFIED · Art. 308 — Own funds requirements for pre-funded contributions to the default fund of a QCCP** · applies from: unchanged
 
 *within* `AR 308`, `AR 308 PA 1 ALN 1`, `AR 308 PA 3 ALN 1`, `AR 308 PA 4 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The paragraph numbering format was adjusted so that each numbered paragraph (1 through 5) is presented on its own line rather than run into the following text, with no change to the substantive wording of paragraphs 1, 3 or 4. [Art. 308, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_308) [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_308)
 
@@ -37019,6 +37409,10 @@ In the definitions list under paragraph 3, the symbol previously labelled as DF�
 
 *within* `AR 309 PA 3 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of paragraph 3 changed only in the hyphenation of the term risk-weighted exposure amounts, with no other alteration to its substance. [Art. 309, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_309) [Art. 309, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_309)
 
 *before* (`32013R0575`)
@@ -37047,6 +37441,8 @@ The wording of paragraph 3 changed only in the hyphenation of the term risk-weig
 
 *within* `AR 310`, `AR 310 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
 *before* (`32013R0575`)
@@ -37064,6 +37460,8 @@ The wording of paragraph 3 changed only in the hyphenation of the term risk-weig
 **MODIFIED · Art. 314 — Combined use of different approaches** · applies from: unchanged
 
 *within* `AR 314 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 4, the word describing the period for applying the Standardised Approach was changed from "transition period" to "transitional period", with no other wording changed. [Art. 314, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_314) [Art. 314, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_314)
 
@@ -37102,6 +37500,10 @@ In paragraph 4, the word describing the period for applying the Standardised App
 **MODIFIED · Art. 338 — Own funds requirement for the correlation trading portfolio** · applies from: unchanged
 
 *within* `AR 338 PA 2 ALN 1 PTA (a)`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The only textual change in this provision is the removal of a stray apostrophe after the phrase referring to exposures secured by mortgages on immovable property in paragraph 2(a), with formatting adjustments to paragraph numbering spacing but no wording change of substance. [Art. 338, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_338) [Art. 338, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_338)
 
@@ -37146,6 +37548,8 @@ The only textual change in this provision is the removal of a stray apostrophe a
 
 *within* `AR 344 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 2 now refers institutions to the treatment set out in the second sentence of paragraph 4, rather than to the treatment set out in paragraphs 3 and 4. [Art. 344, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_344) [Art. 344, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_344)
 
 *before* (`32013R0575`)
@@ -37179,6 +37583,8 @@ Paragraph 2 now refers institutions to the treatment set out in the second sente
 
 *within* `AR 347 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (a), the phrase referring to Table 1 in Article 336 was changed from "according to" to "in accordance with", with no other wording altered. [Art. 347, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_347) [Art. 347, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_347)
 
 *before* (`32013R0575`)
@@ -37202,6 +37608,8 @@ In point (a), the phrase referring to Table 1 in Article 336 was changed from "a
 **MODIFIED · Art. 349 — General criteria for CIUs** · applies from: unchanged
 
 *within* `AR 349 ALN 1 PTA (a) PTI (i)`, `AR 349 ALN 1 PTA (c)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (a)(i), the phrasing describing the categories of assets the CIU may invest in was reworded from "the CIU is authorised to invest in" to "in which the CIU is authorised to invest," without changing the substance. [Art. 349, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_349)
 
@@ -37253,6 +37661,8 @@ In point (c), the wording changed from stating that the shares or units of the C
 
 *within* `AR 352 PA 1 ALN 4`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the phrase describing how composite currencies may be broken down into component currencies was changed from "according to the quotas in force" to "in accordance with the quotas in force," with no other substantive change to that provision. [Art. 352, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_352) [Art. 352, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_352)
 
 *before* (`32013R0575`)
@@ -37292,6 +37702,10 @@ In paragraph 1, the phrase describing how composite currencies may be broken dow
 
 *within* `AR 354 PA 6 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The paragraph numbering throughout Article 354 has been reformatted so that each numeral appears on its own line rather than directly preceding the paragraph text, with no change to the wording of paragraphs 1 through 5. [Art. 354, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_354) [Art. 354, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_354)
 
 In paragraph 6, the punctuation mark separating the introductory clause has been changed from a hyphen to an em dash, while the remaining text of the paragraph is unchanged. [Art. 354, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_354) [Art. 354, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_354)
@@ -37319,6 +37733,10 @@ In paragraph 6, the punctuation mark separating the introductory clause has been
 **MODIFIED · Art. 361 — Extended maturity ladder approach** · applies from: unchanged
 
 *within* `AR 361 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording and requirements of Article 361(1) remain the same, with only formatting changes such as capitalisation of 'Table 2' and reformatting of the table layout with line breaks between column headers and values. [Art. 361, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_361) [Art. 361, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_361)
 
@@ -37379,6 +37797,8 @@ The wording and requirements of Article 361(1) remain the same, with only format
 
 *within* `AR 366 PA 5 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The text of paragraph 5 corrects a typographical error, changing "result form their back-testing programme" to "result from their back-testing programme". [Art. 366, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_366) [Art. 366, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_366)
 
 The remaining paragraphs and Table 1 are unchanged in substance, with only formatting differences in how paragraph numbers and table rows are laid out. [Art. 366, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_366) [Art. 366, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_366)
@@ -37438,6 +37858,8 @@ The remaining paragraphs and Table 1 are unchanged in substance, with only forma
 
 *within* `AR 372 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only textual change is a grammatical correction in the opening sentence, from "An institution that use" to "An institution that uses". [Art. 372, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_372) [Art. 372, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_372)
 
 *before* (`32013R0575`)
@@ -37470,6 +37892,10 @@ The only textual change is a grammatical correction in the opening sentence, fro
 
 *within* `AR 381`, `AR 381 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading and the first use of the term within the body text change from title case ('Credit Valuation Adjustment') to lower case ('credit valuation adjustment'), while the rest of the wording is unchanged. [Art. 381, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_381) [Art. 381, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_381)
 
 *before* (`32013R0575`)
@@ -37487,6 +37913,8 @@ The heading and the first use of the term within the body text change from title
 **MODIFIED · Art. 382 — Scope** · applies from: unchanged
 
 *within* `AR 382 PA 4 ALN 1 PTA (d)`, `AR 382 PA 4 ALN 2`, `AR 382 PA 4 ALN 3`, `AR 382 PA 5 ALN 1`, `AR 382 PA 5 ALN 2`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (d) of paragraph 4 now refers to Article 1(4) and (5) of Regulation (EU) No 648/2012 generally, and to Article 114(4) and Article 115(2) of this Regulation, in place of the earlier reference to Article 1(4)(a) and (b) and Article 1(5)(a), (b) and (c) of that Regulation and Article 115 of this Regulation. [Art. 382, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_382)
 
@@ -37526,6 +37954,8 @@ The wording in paragraph 4 and paragraph 5 was also adjusted to refer to the "CV
 
 *within* `AR 383 PA 1 ALN 3`, `AR 383 PA 2 ALN 1 PTA (b)`, `AR 383 PA 5 ALN 1`, `AR 383 PA 5 ALN 1 PTA (a)`, `AR 383 PA 5 ALN 1 PTA (b)`, `AR 383 PA 5 ALN 1 PTA (c)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The label used for the formula input in paragraph 2(b), previously written as Regulatory CS01, is now enclosed in quotation marks as 'Regulatory CS01'. [Art. 383, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_383)
 
 In paragraph 5 and its points (a) to (c), the terms Value-at-Risk and multiplier are replaced with value-at-risk and multiplication factor, and the phrase CVA charge is replaced with CVA risk charge. [Art. 383, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_383)
@@ -37563,6 +37993,8 @@ Paragraph numbering formatting changes such that the numeral of each paragraph n
 **MODIFIED · Art. 384 — Standardised method** · applies from: unchanged
 
 *within* `AR 384 PA 1 ALN 1`, `AR 384 PA 1 ALN 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The formatting of decimal weights in point (b) was changed from a period-style notation (1.0 %, 3.0 %) to a comma-style notation (1,0 %, 3,0 %), with no change to the values themselves. [Art. 384, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_384) [Art. 384, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_384)
 
@@ -37610,6 +38042,8 @@ The phrase describing the fully adjusted exposure value under Article 223(5) no 
 
 *within* `AR 386 PA 1 ALN 1 PTA (b)`, `AR 386 PA 1 ALN 2`, `AR 386 PA 1 ALN 4`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (b) of paragraph 1, the reference to the basis being reflected in the Value-at-Risk was changed to a reference to it being reflected in the value-at-risk and the stressed value-at-risk. [Art. 386, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_386) [Art. 386, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_386)
 
 The following paragraph, addressing the use of a proxy for a counterparty's spread, and the paragraph on the 50% notional treatment when the basis is not satisfactorily reflected, were both updated in the same way, replacing the single reference to the Value-at-Risk with a reference to the value-at-risk and the stressed value-at-risk. [Art. 386, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_386) [Art. 386, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_386)
@@ -37647,6 +38081,8 @@ The following paragraph, addressing the use of a proxy for a counterparty's spre
 
 *within* `AR 390 PA 3 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (a) of paragraph 3, the phrase describing how the net position in each instrument is calculated was changed from "calculated according to the methods" to "calculated in accordance with the methods". [Art. 390, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_390) [Art. 390, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_390)
 
 The remainder of the provision is otherwise unchanged in wording, with only formatting differences such as paragraph numbers appearing on separate lines. [Art. 390, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_390)
@@ -37682,6 +38118,8 @@ The remainder of the provision is otherwise unchanged in wording, with only form
 **MODIFIED · Art. 394 — Reporting requirements** · applies from: unchanged
 
 *within* `AR 394 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 2, the phrase describing the ten largest exposures now refers to 'unregulated financial sector entities' rather than 'unregulated financial entities'. [Art. 394, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_394) [Art. 394, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_394)
 
@@ -37726,6 +38164,8 @@ In paragraph 2, the phrase describing the ten largest exposures now refers to 'u
 
 *within* `AR 395 PA 6 ALN 2` · *dates* +2013-06-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 6, the start date of the period during which competent authorities may require a large exposure limit below 25% but not lower than 15% was changed from 31 December 2014 to 28 June 2013. [Art. 395, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_395) [Art. 395, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_395)
 
 *before* (`32013R0575`)
@@ -37752,6 +38192,8 @@ In paragraph 6, the start date of the period during which competent authorities 
 
 *within* `AR 396 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 2, the word describing how the individual or sub-consolidated obligations are set aside was changed from 'disapplied' to 'waived', while the rest of the sentence is unchanged. [Art. 396, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_396) [Art. 396, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_396)
 
 Paragraphs 1 and 2 also now have their numbering placed on a separate line from the following text, a formatting change with no wording difference in paragraph 1. [Art. 396, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_396) [Art. 396, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_396)
@@ -37777,6 +38219,8 @@ Paragraphs 1 and 2 also now have their numbering placed on a separate line from 
 **MODIFIED · Art. 400 — Exemptions** · applies from: unchanged
 
 *within* `AR 400 PA 2 ALN 1 PTA (j)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (j) of paragraph 2, the phrase describing the guarantee condition was changed from "provided the guarantee is not used" to "provided that the guarantee is not used", a purely wording-level tightening with no change of substance. [Art. 400, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_400) [Art. 400, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_400)
 
@@ -37811,6 +38255,8 @@ In point (j) of paragraph 2, the phrase describing the guarantee condition was c
 **MODIFIED · Art. 402 — Exposures arising from mortgage lending** · applies from: unchanged
 
 *within* `AR 402 PA 1 ALN 1`, `AR 402 PA 1 ALN 1 PTA (a)`, `AR 402 PA 2 ALN 1`, `AR 402 PA 2 ALN 1 PTA (a)`, `AR 402 PA 2 ALN 1 PTA (b) PTI (ii)`, `AR 402 PA 2 ALN 1 PTA (d)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 1, the wording changes references from 'real estate property' and 'residential real estate' to 'immovable property' and 'residential property' respectively, including in the introductory clause and point (a). [Art. 402, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_402)
 
@@ -37852,6 +38298,8 @@ In paragraph 2, the wording similarly changes references from 'real estate prope
 
 *within* `AR 415 PA 3 ALN 2`, `AR 415 PA 5 ALN 1` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The deadline in paragraph 3 for EBA to submit draft implementing technical standards on the items in point (a) was changed from 1 February 2015 to 28 July 2013. [Art. 415, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_415)
 
 In paragraph 5, the cross-reference to the Directive 2013/36/EU provision governing consolidated supervision was changed from Article 112 to Article 111. [Art. 415, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_415)
@@ -37883,6 +38331,8 @@ In paragraph 5, the cross-reference to the Directive 2013/36/EU provision govern
 **MODIFIED · Art. 416 — Reporting on liquid assets** · applies from: unchanged
 
 *within* `AR 416 PA 3 ALN 2`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In Article 416(3), the second subparagraph now exempts assets referred to in points (a), (e) and (f) of paragraph 1 from the conditions in points (c), (d) and (e) of the first subparagraph, whereas previously only the assets referred to in point (e) of paragraph 1 were exempted. [Art. 416, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_416) [Art. 416, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_416)
 
@@ -37930,6 +38380,8 @@ In Article 416(3), the second subparagraph now exempts assets referred to in poi
 
 *within* `AR 417 ALN 1 PTA (d)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (d), the list of exceptions from Article 416(1) that are excluded from the periodic liquidation requirement was expanded to add references to points (e) and (f), where the earlier version referred only to points (a), (c) and (e). [Art. 417, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_417) [Art. 417, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_417)
 
 *before* (`32013R0575`)
@@ -37967,6 +38419,10 @@ In point (d), the list of exceptions from Article 416(1) that are excluded from 
 **MODIFIED · Art. 422 — Outflows on other liabilities** · applies from: unchanged
 
 *within* `AR 422 PA 4 ALN 2`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The only textual change identified in this provision is a formatting adjustment within paragraph 4, point (2), where the hyphenation of "30 day" was changed to "30-day" in describing the horizon for withdrawal of amounts legally due. [Art. 422, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_422) [Art. 422, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_422)
 
@@ -38010,6 +38466,10 @@ The only textual change identified in this provision is a formatting adjustment 
 
 *within* `AR 423`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of the provision is unchanged; the only differences are formatting adjustments, such as the heading's capitalisation and paragraph numbers being placed on their own lines with line breaks added around them. [Art. 423, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_423) [Art. 423, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_423)
 
 *before* (`32013R0575`)
@@ -38037,6 +38497,8 @@ The wording of the provision is unchanged; the only differences are formatting a
 
 *within* `AR 424 PA 6 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 6, the cross-reference to Article 425(2) was changed from point (d) to point (g). [Art. 424, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_424)
 
 *before* (`32013R0575`)
@@ -38062,6 +38524,8 @@ In paragraph 6, the cross-reference to Article 425(2) was changed from point (d)
 **MODIFIED · Art. 425 — Inflows** · applies from: unchanged
 
 *within* `AR 425 PA 2 ALN 1 PTA (f)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (f) of Article 425(2), the wording was changed from stating there is no double counting with liquid assets to stating that there is no double counting with liquid assets, adding the word 'that' before 'there is'. [Art. 425, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_425) [Art. 425, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_425)
 
@@ -38089,6 +38553,8 @@ The rest of Article 425, including its numbered paragraphs and other points, rem
 **MODIFIED · Art. 427 — Items providing stable funding** · applies from: unchanged
 
 *within* `AR 427 PA 1 ALN 1 PTA (b) PTI (iv)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (b)(iv), the cross-reference to Article 421 for deposit guarantees was changed from Article 421(2) to Article 421(1). [Art. 427, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_427) [Art. 427, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_427)
 
@@ -38144,6 +38610,8 @@ In point (b)(iv), the cross-reference to Article 421 for deposit guarantees was 
 **MODIFIED · Art. 428 — Items requiring stable funding** · applies from: unchanged
 
 *within* `AR 428 PA 1 ALN 1 PTA (h) PTI (i)`, `AR 428 PA 1 ALN 1 PTA (h) PTI (ii)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (h)(i), the wording describing the collateral type changes from "commercial real estate" to "commercial immovable property", while retaining the same abbreviation CRE. [Art. 428, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_428)
 
@@ -38212,6 +38680,8 @@ In point (h)(ii), the wording describing the collateral type changes from "resid
 
 *within* `AR 430 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The deadline by which EBA must submit the draft implementing technical standards to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 430, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_430) [Art. 430, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_430)
 
 *before* (`32013R0575`)
@@ -38241,6 +38711,8 @@ The deadline by which EBA must submit the draft implementing technical standards
 **DEFERRED · Art. 437 — Own funds** · applies from: 2013-07-28
 
 *within* `AR 437 PA 2 ALN 2` · *dates* -2015-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The deadline by which EBA must submit the draft implementing technical standards to the Commission was changed from 1 February 2015 to 28 July 2013. [Art. 437, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_437) [Art. 437, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_437)
 
@@ -38292,6 +38764,10 @@ The deadline by which EBA must submit the draft implementing technical standards
 
 *within* `AR 439 ALN 1 PTA (c)`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (c), the phrase describing the risk type changed capitalisation, from lowercase "wrong-way" to capitalised "Wrong-Way", with the rest of the wording unchanged. [Art. 439, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_439) [Art. 439, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_439)
 
 *before* (`32013R0575`)
@@ -38335,6 +38811,10 @@ In point (c), the phrase describing the risk type changed capitalisation, from l
 
 *within* `AR 443 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only visible differences are a formal typographic change from a hyphen to an em dash in the reference to Recommendation D, and the addition of an extra blank line between paragraphs, with no change to the wording or substance of the provision. [Art. 443, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_443) [Art. 443, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_443)
 
 *before* (`32013R0575`)
@@ -38361,6 +38841,8 @@ The only visible differences are a formal typographic change from a hyphen to an
 **MODIFIED · Art. 447 — Exposures in equities not included in the trading book** · applies from: unchanged
 
 *within* `AR 447 ALN 1 PTA (e)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (e) now refers to amounts included in Common Equity Tier 1 capital, replacing the earlier reference to amounts included in the original or additional own funds. [Art. 447, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_447)
 
@@ -38394,6 +38876,10 @@ Point (e) now refers to amounts included in Common Equity Tier 1 capital, replac
 **MODIFIED · Art. 449 — Exposure to securitisation positions** · applies from: unchanged
 
 *within* `AR 449 ALN 1`, `AR 449 ALN 1 PTA (h)`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The introductory sentence of Article 449(1) changes the hyphenation of 'risk weighted' to 'risk-weighted' when referring to exposure amounts. [Art. 449, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_449) [Art. 449, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_449)
 
@@ -38438,6 +38924,8 @@ Point (h) similarly changes 'risk weighted' to 'risk-weighted' in describing the
 **MODIFIED · Art. 452 — Use of the IRB Approach to credit risk** · applies from: unchanged
 
 *within* `AR 452 ALN 1 PTA (d)`, `AR 452 ALN 1 PTA (e)`, `AR 452 ALN 1 PTA (e) PTI (i)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (d), a comma was added after the phrase about institutions using own estimates of LGDs or conversion factors for calculating risk-weighted exposure amounts. [Art. 452, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_452)
 
@@ -38501,6 +38989,8 @@ Aside from these wording adjustments and some spacing changes between sub-points
 
 *within* `AR 456 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of Article 456(2) changed from referring to 'own fund requirements' to 'own funds requirements' when describing what EBA monitors for credit valuation adjustment risk. [Art. 456, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_456) [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_456)
 
 Aside from this wording change and formatting differences in paragraph numbering, the remaining text of the article is unchanged. [Art. 456, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_456) [Art. 456, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_456)
@@ -38550,6 +39040,8 @@ Aside from this wording change and formatting differences in paragraph numbering
 
 *within* `AR 458 PA 2 ALN 1 PTA (d) PTI (vi)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (d)(vi) of paragraph 2, the description of the property sector targeted for risk weights was changed from covering the residential and commercial property sector to covering the residential property and commercial immovable property sector. [Art. 458, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_458) [Art. 458, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_458)
 
 *before* (`32013R0575`)
@@ -38587,6 +39079,8 @@ In point (d)(vi) of paragraph 2, the description of the property sector targeted
 
 *within* `AR 462 PA 2 ALN 1` · *dates* -2014-12-31 +2013-06-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The start date from which the power to adopt delegated acts under Articles 456 to 460 is conferred for an indeterminate period was changed from 31 December 2014 to 28 June 2013. [Art. 462, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_462) [Art. 462, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_462)
 
 *before* (`32013R0575`)
@@ -38618,6 +39112,8 @@ The start date from which the power to adopt delegated acts under Articles 456 t
 
 *within* `AR 466 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change is a wording adjustment from "International Accounting Standards" to "the international accounting standards", with no other alteration to the text. [Art. 466, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_466) [Art. 466, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_466)
 
 *before* (`32013R0575`)
@@ -38635,6 +39131,8 @@ The only change is a wording adjustment from "International Accounting Standards
 **MODIFIED · Art. 468 — Unrealised gains measured at fair value** · applies from: unchanged
 
 *within* `AR 468 PA 2 ALN 3`, `AR 468 PA 3 ALN 1`, `AR 468 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 2, the rule changes from a permissive statement that a competent authority 'may not' set an applicable percentage of unrealised gains exceeding the applicable percentage of unrealised losses, to a mandatory statement that the authority 'shall not' set a percentage resulting in included unrealised gains exceeding the applicable percentage of unrealised losses. [Art. 468, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_468)
 
@@ -38676,6 +39174,8 @@ Paragraph 4 changes from requiring institutions to include the applicable percen
 
 *within* `AR 473 PA 2 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In point (b) of paragraph 2, the phrasing was changed from saying values are determined 'according to the rules set out in' Regulation (EC) No 1126/2008 to saying they are determined 'in accordance with the rules set out in' that Regulation. [Art. 473, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_473) [Art. 473, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_473)
 
 Also in point (b), the closing phrase was changed from 'determined according to the same accounting rules' to 'determined in accordance with the same accounting rules'. [Art. 473, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_473) [Art. 473, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_473)
@@ -38706,6 +39206,8 @@ Also in point (b), the closing phrase was changed from 'determined according to 
 **MODIFIED · Art. 478 — Applicable percentages for deduction from Common Equity Tier 1, Additional Tier 1 and Tier 2 items** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 478 PA 2 ALN 1`, `AR 478 PA 2 ALN 1 PTA (a)`, `AR 478 PA 2 ALN 1 PTA (b)`, `AR 478 PA 2 ALN 1 PTA (c)`, `AR 478 PA 2 ALN 1 PTA (d)`, `AR 478 PA 2 ALN 1 PTA (e)`, `AR 478 PA 2 ALN 1 PTA (f)`, `AR 478 PA 2 ALN 1 PTA (g)`, `AR 478 PA 2 ALN 1 PTA (h)`, `AR 478 PA 2 ALN 1 PTA (i)`, `AR 478 PA 2 ALN 1 PTA (j)` · *dates* -2015-01-02 -2016-01-02 -2017-01-02 -2018-01-02 -2019-01-02 -2020-01-02 -2021-01-02 -2022-01-02 -2023-01-02 -2024-01-02 +2018-01-01 +2018-12-31 +2019-01-01 +2019-12-31 +2020-01-01 +2020-12-31 +2021-01-01 +2021-12-31 +2022-01-01 +2022-12-31 +2023-01-01 +2023-12-31
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The unresolved placeholder date marking when the pre-existing items in point (c) of Article 36(1) must have existed has been filled in as 1 January 2014. [Art. 478, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_478)
 
@@ -38772,6 +39274,8 @@ The time bands listed in points (a) through (j) of paragraph 2, which previously
 
 *within* `AR 481 PA 2 ALN 1`, `AR 481 PA 6 ALN 2` · *dates* -2014-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 2 no longer refers to Article 49(1) and (3) but only to Article 49(1), and it drops the reference to point (e) of Article 49(1), retaining only point (b) as the condition that is not met. [Art. 481, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_481)
 
 The deadline by which EBA must submit its draft regulatory technical standards to the Commission under paragraph 6 was changed from 1 February 2014 to 28 July 2013. [Art. 481, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_481)
@@ -38800,6 +39304,8 @@ The deadline by which EBA must submit its draft regulatory technical standards t
 **MODIFIED · Art. 483 — Grandfathering of State aid instruments** · applies from: unchanged
 
 *within* `AR 483 PA 1 ALN 1`, `AR 483 PA 1 ALN 1 PTA (c)`, `AR 483 PA 1 ALN 1 PTA (d)`, `AR 483 PA 1 ALN 2`, `AR 483 PA 3 ALN 1`, `AR 483 PA 3 ALN 2`, `AR 483 PA 4 ALN 1`, `AR 483 PA 5 ALN 1`, `AR 483 PA 5 ALN 2`, `AR 483 PA 6 ALN 1`, `AR 483 PA 7 ALN 1`, `AR 483 PA 7 ALN 2`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (d) of paragraph 1 has been removed as a separate lettered point and its content on partial redemption of instruments subscribed by the Member State has been merged directly into point (c). [Art. 483, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_483)
 
@@ -38842,6 +39348,8 @@ The numbered paragraphs 1 through 8 are also reformatted with the paragraph numb
 
 *within* `AR 484 PA 1 ALN 1`, `AR 484 PA 2 ALN 1`, `AR 484 PA 3 ALN 1`, `AR 484 PA 4 ALN 1`, `AR 484 PA 5 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 1 now specifies that qualifying instruments and items must have been issued on or prior to 31 December 2011 and were eligible as own funds on that same date, rather than simply having been issued or eligible prior to that date. [Art. 484, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_484)
 
 Paragraph 2 rewords the period of application from a phrase describing a period running from 1 January 2014 to 31 December 2021 to a phrase saying the Article applies from 1 January 2014 to 31 December 2021, without altering the dates given. [Art. 484, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_484)
@@ -38878,6 +39386,10 @@ Paragraphs 3, 4 and 5 rephrase the wording about unmet conditions and excluded i
 
 *within* `AR 485 PA 2 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The numbered paragraphs are now formatted with the paragraph number on its own line before the text begins, rather than the number and text running together on the same line. [Art. 485, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_485) [Art. 485, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_485)
 
 In paragraph 2, the comma that previously appeared after the reference to Article 22 of Directive 86/635/EEC has been removed. [Art. 485, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_485)
@@ -38901,6 +39413,8 @@ In paragraph 2, the comma that previously appeared after the reference to Articl
 **MODIFIED · Art. 486 — Limits for grandfathering of items within Common Equity Tier 1, Additional Tier 1 and Tier 2 items** · applies from: unchanged
 
 *within* `AR 486 PA 1 ALN 1`, `AR 486 PA 4 ALN 1 PTA (c)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In paragraph 1, the phrase describing the applicable period was changed from "During the period from" to "From", with the same start and end dates retained. [Art. 486, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_486)
 
@@ -38948,6 +39462,8 @@ In paragraph 4, point (c), a specific year (2012) was added after "31 December" 
 
 *within* `AR 487 PA 1 ALN 1`, `AR 487 PA 2 ALN 1`, `AR 487 PA 3 ALN 2` · *dates* -2014-02-01 +2013-07-28
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraphs 1 and 2 rephrase the sentence order, moving the derogation clause from the start to the middle of the sentence, without changing the referenced articles or percentage limits. [Art. 487, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_487) [Art. 487, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_487)
 
 Paragraph 3 changes the submission deadline for EBA's draft regulatory technical standards from 1 February 2014 to 28 July 2013. [Art. 487, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_487) [Art. 487, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_487)
@@ -38981,6 +39497,8 @@ Paragraph 3 changes the submission deadline for EBA's draft regulatory technical
 **MODIFIED · Art. 489 — Hybrid instruments with a call and incentive to redeem** · applies from: unchanged
 
 *within* `AR 489 PA 1 ALN 1`, `AR 489 PA 2 ALN 1`, `AR 489 PA 3 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Paragraph 1 no longer refers to a defined period from 1 January 2014 to 31 December 2021 as being subject to requirements in paragraphs 2 to 7, but instead refers to instruments being subject to the whole Article from 1 January 2014 to 31 December 2021. [Art. 489, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_489) [Art. 489, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_489)
 
@@ -39035,6 +39553,8 @@ These wording adjustments are formatting and phrasing changes without altering t
 
 *within* `AR 490 PA 1 ALN 1`, `AR 490 PA 2 ALN 1`, `AR 490 PA 3 ALN 1`, `AR 490 PA 4 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 1 now says the items are subject to the whole Article rather than specifically to paragraphs 2 to 7. [Art. 490, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_490)
 
 Paragraph 4 changes the date from which items shall not qualify as Tier 2 items, from 1 January 2013 to 1 January 2014. [Art. 490, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_490)
@@ -39088,6 +39608,8 @@ Paragraphs 2 and 3 add the word "that" after "provided", a wording adjustment wi
 
 *within* `AR 491 ALN 1 PTA (a)`, `AR 491 ALN 1 PTA (b)`, `AR 491 ALN 1 PTA (c)`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The wording of points (a), (b) and (c) was tightened by removing the phrase "it is" before describing the relevant date, with the same dates and cross-references retained. [Art. 491, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_491) [Art. 491, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_491)
 
 *before* (`32013R0575`)
@@ -39115,6 +39637,8 @@ The wording of points (a), (b) and (c) was tightened by removing the phrase "it 
 **MODIFIED · Art. 492 — Disclosure of own funds** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 492 PA 2 ALN 1`, `AR 492 PA 3 ALN 1`, `AR 492 PA 3 ALN 1 PTA (b)`, `AR 492 PA 4 ALN 1`, `AR 492 PA 5 ALN 2` · *dates* -2014-02-01 +2013-07-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The deadline by which EBA must submit the draft implementing technical standards to the Commission was changed from 1 February 2014 to 28 July 2013. [Art. 492, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_492)
 
@@ -39160,6 +39684,8 @@ In point (b) of paragraph 3, the reference to 'Section 4 of Chapter 1' was alter
 
 *within* `AR 493 PA 2 ALN 2`, `AR 493 PA 3 ALN 1`, `AR 493 PA 3 ALN 1 PTA (j)` · *dates* -2029-01-02 +2028-12-31
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The transitional exemption period for large exposures under Article 493(3) now ends no later than 31 December 2028, replacing the earlier cut-off of 2 January 2029. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_493)
 
 The wording in paragraph 2 was lightly reworded, changing 'this report' to 'that report' and 'submit proposals for amendments to this Regulation' to 'submit proposals to amend this Regulation', without changing its substance. [Art. 493, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_493) [Art. 493, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_493)
@@ -39194,6 +39720,8 @@ Point (j) of paragraph 3 was reworded slightly by inserting the word 'that' afte
 
 *within* `AR 494 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The introductory sentence of Article 494(1) now refers to points (71)(a)(ii) and (b)(ii) of Article 4(1) instead of point (71)(b) of Article 4(1). [Art. 494, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_494) [Art. 494, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_494)
 
 The amounts and periods listed in points (a), (b) and (c) remain the same in both versions. [Art. 494, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_494) [Art. 494, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_494)
@@ -39222,6 +39750,8 @@ The amounts and periods listed in points (a), (b) and (c) remain the same in bot
 **MODIFIED · Art. 495 — Treatment of equity exposures under the IRB Approach** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 495 PA 1 ALN 1`, `AR 495 PA 1 ALN 2`, `AR 495 PA 2 ALN 1` · *dates* -2015-12-31
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The date until which the same risk weight applies to certain domestic-currency exposures to central governments or central banks under paragraph 2 was extended from 31 December 2015 to 31 December 2017. [Art. 495, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_495)
 
@@ -39255,6 +39785,8 @@ Paragraph 1's opening sentence was rephrased so that the derogation from Chapter
 **MODIFIED · Art. 496 — Own funds requirements for covered bonds** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 496 PA 1 ALN 1`, `AR 496 PA 1 ALN 1 PTA (a)`, `AR 496 PA 2 ALN 1`, `AR 496 PA 3 ALN 1` · *dates* +2013-06-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The reference in paragraph 1 changes from points (d) and (e) of Article 129(1) to points (d) and (f) of Article 129(1), and point (a) now refers to securitised residential property or commercial immovable property exposures rather than securitised residential or commercial immovable property exposures. [Art. 496, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_496) [Art. 496, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_496)
 
@@ -39290,6 +39822,8 @@ In paragraphs 2 and 3, the phrase referring to institutions' senior unsecured ex
 
 *within* `AR 497 PA 1 ALN 1`, `AR 497 PA 2 ALN 1`, `AR 497 PA 4 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 Paragraph 1 now identifies the relevant regulatory technical standards by listing specific article numbers of Regulation (EU) No 648/2012, and adds a condition that the CCP was authorised in its Member State of establishment to provide clearing services under that Member State's national law before a further, differently enumerated set of technical standards had been adopted. [Art. 497, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_497)
 
 Paragraph 2 similarly replaces the earlier reference to a count of ten regulatory technical standards with a list of specific article numbers of Regulation (EU) No 648/2012. [Art. 497, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_497)
@@ -39322,6 +39856,8 @@ Paragraph 4 rephrases the condition for a CCP lacking a default fund and a bindi
 
 *within* `AR 498 PA 1 ALN 1`, `AR 498 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 In paragraph 1, the wording describing which investment firms are covered changed from referring to firms whose main business consists exclusively of certain investment services and to whom a directive did not apply, to firms the main business of which consists exclusively of those services and to which that directive did not apply. [Art. 498, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_498) [Art. 498, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_498)
 
 In paragraph 3, the phrase about the Commission submitting proposals was changed from proposals for amendments to this Regulation to proposals to amend this Regulation. [Art. 498, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_498) [Art. 498, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_498)
@@ -39353,6 +39889,8 @@ In paragraph 3, the phrase about the Commission submitting proposals was changed
 **MODIFIED · Art. 500 — Transitional provisions — Basel I floor** · applies from: unchanged
 
 *within* `AR 500`, `AR 500 PA 2 ALN 1`, `AR 500 PA 5 ALN 1`, `AR 500 PA 6 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The heading punctuation changed from an en dash rendering to an em dash, and the numbered paragraphs are reflowed onto their own lines without altering their substance. [Art. 500, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_500) [Art. 500, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_500)
 
@@ -39390,6 +39928,8 @@ In paragraph 6, the opening wording is reordered so that the date phrase now pre
 **MODIFIED · Art. 501 — Capital requirements deduction for credit risk on exposures to SMEs** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 501 PA 2 ALN 1 PTA (c)`, `AR 501 PA 4 ALN 1`, `AR 501 PA 5 ALN 1`, `AR 501 PA 5 ALN 1 PTA (a)`, `AR 501 PA 5 ALN 1 PTA (b)` · *dates* -2017-01-02 +2016-06-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The reporting deadline for the Commission's report on SME and natural-person lending impacts was changed from 2 January 2017 to 28 June 2016. [Art. 501, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_501) [Art. 501, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_501)
 
@@ -39435,6 +39975,8 @@ The wording of points (a) and (b) under paragraph 5 was altered to add the artic
 
 *within* `AR 502 ALN 1`, `AR 502 ALN 2`, `AR 502 ALN 3`, `AR 502 ALN 4`, `AR 502 ALN 5`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The provision restructures the first paragraph into two separate paragraphs, splitting off the sentence about EBA's report into its own paragraph and rephrasing it from 'if and how' to 'whether, and if so how'. [Art. 502, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_502) [Art. 502, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_502)
 
 Minor punctuation is added around 'together with Directive 2013/36/EU' and around the review and proposal clauses in the fourth paragraph. [Art. 502, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_502) [Art. 502, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_502)
@@ -39463,6 +40005,8 @@ The final paragraph replaces the phrase 'potential elimination of the Article 33
 **MODIFIED · Art. 503 — Own funds requirements for exposures in the form of covered bonds** · applies from: unchanged
 
 *within* `AR 503 PA 2 ALN 1`, `AR 503 PA 3 ALN 1`, `AR 503 PA 4 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The phrase instructing that the report and proposals 'shall have regard to' certain matters was changed to say they shall 'take into account' those matters. [Art. 503, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_503)
 
@@ -39499,6 +40043,8 @@ In paragraph 4, a comma was added after 'permanent' before 'or make legislative 
 
 *within* `AR 504 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change is a wording substitution: the report is now to address whether the treatment in Article 31 needs to be amended or deleted, rather than amended or removed. [Art. 504, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_504) [Art. 504, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_504)
 
 *before* (`32013R0575`)
@@ -39516,6 +40062,10 @@ The only change is a wording substitution: the report is now to address whether 
 **MODIFIED · Art. 506 — Credit risk — definition of default** · applies from: unchanged
 
 *within* `AR 506`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The only visible change is in the heading punctuation, where the hyphen between "Credit risk" and "definition of default" has been replaced with a dash character; the body text of the article remains identical. [Art. 506, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_506) [Art. 506, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_506)
 
@@ -39537,6 +40087,10 @@ The only visible change is in the heading punctuation, where the hyphen between 
 
 *within* `AR 507 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change in Article 507(1) is the insertion of a comma before the phrase "if appropriate" in the sentence about submitting a legislative proposal. [Art. 507, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_507) [Art. 507, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_507)
 
 *before* (`32013R0575`)
@@ -39556,6 +40110,10 @@ The only change in Article 507(1) is the insertion of a comma before the phrase 
 **MODIFIED · Art. 508 — Level of application** · applies from: unchanged
 
 *within* `AR 508 PA 1 ALN 1`, `AR 508 PA 2 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording of paragraphs 1 and 2 has been adjusted only with minor punctuation changes, such as added commas around "and report on" and before "if appropriate", with no change to the substance of the text. [Art. 508, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_508) [Art. 508, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_508)
 
@@ -39583,6 +40141,8 @@ Paragraph 3 remains textually identical between the two versions. [Art. 508, v1]
 **MODIFIED · Art. 509 — Liquidity requirements** · applies from: unchanged
 
 *within* `AR 509 PA 1 ALN 1`, `AR 509 PA 1 ALN 2`, `AR 509 PA 2 ALN 1`, `AR 509 PA 2 ALN 1 PTA (k)`, `AR 509 PA 2 ALN 1 PTA (m)`, `AR 509 PA 3 ALN 3 PTA (b)`, `AR 509 PA 3 ALN 3 PTA (c)`, `AR 509 PA 4 ALN 1`, `AR 509 PA 5 ALN 1`, `AR 509 PA 5 ALN 1 PTA (b) PTI (ii)`, `AR 509 PA 5 ALN 1 PTA (c)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The changes are minor wording and punctuation adjustments rather than substantive amendments, such as adding a comma after 'ESCB central banks', changing 'risk based' to 'risk-based', rephrasing 'assess the following in particular' to 'assess the following, in particular', and inserting the word 'an' before 'established operational relationship' in point (k). [Art. 509, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_509) [Art. 509, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_509)
 
@@ -39614,6 +40174,8 @@ Paragraph 4 rephrases 'and if, to what extent' as 'and if so to what extent', pa
 
 *within* `AR 510 PA 2 ALN 1`, `AR 510 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The text has been reformatted with paragraph numbers set on their own line and the listed sub-points separated by blank lines, without altering their wording. [Art. 510, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_510)
 
 In paragraph 2, a comma was added after "Title III and", and in paragraph 3 the phrase "and taking into account" was shortened to "taking into account" by removing the word "and". [Art. 510, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_510)
@@ -39643,6 +40205,8 @@ In paragraph 2, a comma was added after "Title III and", and in paragraph 3 the 
 **MODIFIED · Art. 511 — Leverage** · applies from: unchanged
 
 *within* `AR 511 PA 3 ALN 1 PTA (a)`, `AR 511 PA 3 ALN 1 PTA (d)`, `AR 511 PA 3 ALN 1 PTA (i)`, `AR 511 PA 3 ALN 1 PTA (j)`, `AR 511 PA 3 ALN 1 PTA (k)`, `AR 511 PA 3 ALN 1 PTA (l)`, `AR 511 PA 4 ALN 1 PTA (a) PTI (iii)`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 Point (a) now describes the goal as eliminating the risk of excessive leverage rather than suppressing it, and adds a reference to Articles 87 and 98 of Directive 2013/36/EU being 'by' rather than simply 'and' those articles. [Art. 511, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_511) [Art. 511, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_511)
 
@@ -39682,6 +40246,10 @@ Point (l) replaces 'according to' with 'in accordance with' and 'transition peri
 
 *within* `AR 512 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change in Article 512(1) is the insertion of a comma after the date '31 December 2014', with no other wording altered. [Art. 512, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_512) [Art. 512, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_512)
 
 *before* (`32013R0575`)
@@ -39699,6 +40267,8 @@ The only change in Article 512(1) is the insertion of a comma after the date '31
 **MODIFIED · Art. 513 — Macroprudential rules** · applies from: unchanged
 
 *within* `AR 513 PA 2 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The wording in paragraph 2 changed from referring to a report based on 'the consultation with the ESRB and EBA' to 'the consultation of the ESRB and EBA'. [Art. 513, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_513) [Art. 513, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_513)
 
@@ -39734,6 +40304,10 @@ The paragraph and sub-paragraph markers are also formatted with line breaks in t
 
 *within* `AR 514`, `AR 514 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The heading's capitalization changed from 'Counterparty Credit Risk' to 'Counterparty credit risk', and a comma was added after the date '31 December 2016'. [Art. 514, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_514) [Art. 514, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_514)
 
 *before* (`32013R0575`)
@@ -39751,6 +40325,8 @@ The heading's capitalization changed from 'Counterparty Credit Risk' to 'Counter
 **MODIFIED · Art. 515 — Monitoring and evaluation** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 515 PA 1 ALN 1`, `AR 515 PA 3 ALN 1` · *dates* -2015-01-02 +2014-06-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The deadline in paragraph 1 for the joint EBA and ESMA report changed from 2 January 2015 to 28 June 2014. [Art. 515, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_515) [Art. 515, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_515)
 
@@ -39779,6 +40355,10 @@ Paragraph 3's wording on the Commission's review and report was adjusted with co
 
 *within* `AR 516 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The only change is the insertion of a comma after the date '31 December 2015', with no other wording altered. [Art. 516, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_516) [Art. 516, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_516)
 
 *before* (`32013R0575`)
@@ -39796,6 +40376,10 @@ The only change is the insertion of a comma after the date '31 December 2015', w
 **MODIFIED · Art. 517 — Definition of eligible capital** · applies from: unchanged
 
 *within* `AR 517 ALN 1`
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The only change is punctuation, with commas inserted after "2014" and around "and report on" in the sentence describing the Commission's review obligation. [Art. 517, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_517) [Art. 517, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_517)
 
@@ -39815,6 +40399,10 @@ The only change is punctuation, with commas inserted after "2014" and around "an
 
 *within* `AR 518 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
+
 The text is unchanged in substance, with only minor punctuation added around the phrases 'and report on' and 'if appropriate'. [Art. 518, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_518) [Art. 518, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_518)
 
 *before* (`32013R0575`)
@@ -39832,6 +40420,8 @@ The text is unchanged in substance, with only minor punctuation added around the
 **MODIFIED · Art. 519 — Deduction of defined benefit pension fund assets from Common Equity Tier 1 items** · applies from: unchanged
 
 *within* `AR 519 ALN 1`, `AR 519 ALN 2`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 The first paragraph now leads with the date phrase "By 30 June 2014" before naming EBA, rather than placing that date after the subject as in the earlier wording. [Art. 519, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_519)
 
@@ -39854,6 +40444,8 @@ The second paragraph now describes the Commission's report as being prepared "fo
 **MODIFIED · Art. 520 — Amendment of Regulation (EU) No 648/2012** · applies from: unchanged
 
 *within* `AR 520 ALN 1 PO 1`, `AR 520 ALN 1 PO 3`
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In the inserted Article 50a(1), the wording changed from applying only where a CCP has received the notification referred to in Article 301(2)(b) of Regulation (EU) No 575/2013 to applying without any reference to that notification, and Article 50a(2) gained a new sentence specifying that all values in the KCCP formula relate to the valuation at the end of the day before the margin called on the final margin call of that day is exchanged. [Art. 520, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_520)
 
@@ -39923,6 +40515,8 @@ In the inserted Article 89(5a), the cross-references to the regulatory technical
 **DEFERRED · Art. 521 — Entry into force and date of application** · applies from: 2013-06-28
 
 *within* `AR 521 PA 2 ALN 1 PTA (c)` · *dates* -2014-12-31 +2013-06-28
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(02)), not as an amendment.*
 
 In point (c) of paragraph 2, the date from which provisions requiring ESAs to submit draft technical standards and provisions empowering the Commission to adopt delegated or implementing acts apply was changed from 31 December 2014 to 28 June 2013. [Art. 521, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575#art_521) [Art. 521, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20130628#art_521)
 
