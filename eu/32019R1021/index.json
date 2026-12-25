@@ -607,10 +607,10 @@
       "from_version": "32019R1021",
       "detected_on": "2026-09-04",
       "in_force": [],
-      "updated_on": "2026-10-17",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32019R1021/changes/02019R1021-20190625.json",
-      "sha256": "be5ec6b653531fa3a5df2127b8ccd58ab63e602a08c0a124ee4b0661ab7023a4",
+      "sha256": "dfde8a728981ae4a06afc2e9e1b372cc76131826429865ef27519f420c361394",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -625,6 +625,10 @@
         {
           "kind": "tables",
           "repaired_on": "2026-10-17"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": false,
@@ -641,6 +645,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -679,6 +685,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -705,6 +713,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -741,6 +751,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -771,6 +783,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -813,6 +827,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -844,6 +860,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -872,6 +890,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -903,6 +923,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -929,6 +951,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -955,6 +979,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -983,6 +1009,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1013,6 +1041,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1049,6 +1079,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32019R1021R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -1075,6 +1109,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32019R1021R(01)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -1101,6 +1139,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1127,6 +1167,8 @@
         "previous_location": null,
         "disputed": true,
         "dispute_reason": "instruction_silent",
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1163,6 +1205,8 @@
         "previous_location": null,
         "disputed": true,
         "dispute_reason": "instruction_silent",
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1191,6 +1235,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1217,6 +1263,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1246,6 +1294,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1274,6 +1324,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1308,6 +1360,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1339,6 +1393,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1365,6 +1421,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1391,6 +1449,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1419,6 +1479,8 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",

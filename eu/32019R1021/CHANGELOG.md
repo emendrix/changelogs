@@ -1110,6 +1110,8 @@ Part A of Annex I gains an entirely new entry for Perfluorooctanoic acid (PFOA),
 
 *within* `AN I`
 
+*The consolidated text marks every new edit here as a correction (32019R1021R(01)), not as an amendment.*
+
 Table entries: 1 added, 5 amended, 1 removed: "1 Hexabromocyclododecane", "Bis(pentabromophenyl) ether (decabromodiphenyl ether; decaBDE)", "Heptabromodiphenyl ether", "Hexabromocyclododecane", "Hexabromodiphenyl ether", "Pentabromodiphenyl ether", "Tetrabromodiphenyl ether"
 
 References to Directive 2011/65/EC in the entries for tetra-, penta-, hexa- and heptabromodiphenyl ether and decaBDE were corrected to Directive 2011/65/EU, and lowercase forms of the substance names replaced some initial-capitalised forms in those entries. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1021#anx_I)
@@ -1147,6 +1149,8 @@ The numeral "1" preceding the Hexabromocyclododecane entry heading was removed. 
 **MODIFIED · Annex III — ANNEX III** · applies from: unchanged
 
 *within* `AN III`
+
+*The consolidated text marks every new edit here as a correction (32019R1021R(01)), not as an amendment.*
 
 In Part B of Annex III, a header line reading "Substance (CAS No)" was added directly above the Hexachlorobenzene entry, matching the header already present in Part A. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1021#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20190625#anx_III)
 
