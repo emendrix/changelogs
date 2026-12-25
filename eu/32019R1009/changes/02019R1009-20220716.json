@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 0,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 3
   },
   "changes": [
     {
@@ -67,6 +67,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "1993-02-08",
           "2002-05-07",
@@ -103,7 +104,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -276,6 +278,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "1986-06-12",
@@ -312,84 +315,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The Part I list of designated CMCs now includes four additional categories beyond the original eleven: precipitated phosphate salts and derivates, thermal oxidation materials and derivates, pyrolysis and gasification materials, and recovered high purity materials.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II",
-              "label": "Annex II, 02019R1009-20220716"
-            }
-          ]
-        },
-        {
-          "text": "Within CMC 1 and CMC 11, the exclusion of polymers is narrowed by carving out naturally-polymerised unmodified substances, biodegradable polymers, and polymers above a stated water-solubility threshold, and new excluded categories are added for precipitated phosphate salts, thermal oxidation materials, pyrolysis and gasification materials, and certain recovered salts, sulphur, carbonate or oxide derived from waste.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II",
-              "label": "Annex II, 02019R1009-20220716"
-            }
-          ]
-        },
-        {
-          "text": "CMC 3 and CMC 5 add a new point 1a allowing compost or digestate from Category 2 or Category 3 materials under Regulation (EC) No 1069/2009 subject to stated conditions, the input-material exceptions are reworded and renumbered, the stability wording for chelating agents in CMC 1 is changed from a fixed pH range to a declared pH range, the CMC 2 processing list gains fiberisation as an allowed method, and the text is truncated after the start of the new CMC 12 provisions on precipitated phosphate salts.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II",
-              "label": "Annex II, 02019R1009-20220716"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "32019R1009",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_II",
-              "label": "Annex II, 32019R1009"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -440,6 +373,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "1993-02-08",
@@ -474,110 +408,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The ingredient-listing rule in point 1(h) now also covers listing by volume or, for liquid products, by dry weight, drops the express cross-reference to Article 18 of Regulation (EC) No 1272/2008 as a qualifier tied to CMC designations and instead states identification under that Article as a separate sentence, and adds that naturally occurring substances may be identified by their mineral names.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "32019R1009",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_III",
-              "label": "Annex III, 32019R1009"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III",
-              "label": "Annex III, 02019R1009-20220716"
-            }
-          ]
-        },
-        {
-          "text": "Point 3 is rewritten from a single reference to maximum residue limits under four named instruments into a longer provision naming additional instruments (including Regulation (EU) No 1831/2003), describing when a component material would have been subject to such limits if placed on the market as food or feed, and requiring indication of the maximum concentration of an exceeding substance together with a warning, rather than simply requiring that use instructions prevent exceedance.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "32019R1009",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_III",
-              "label": "Annex III, 32019R1009"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III",
-              "label": "Annex III, 02019R1009-20220716"
-            }
-          ]
-        },
-        {
-          "text": "New provisions 7a, 7b, (ca) and 2a are added covering manganese declaration for certain thermal/pyrolysis materials, selenium and chloride declaration for high-purity materials, pH-range declaration for chelated micronutrients, and related labelling detail, while point 7 is expanded to also cover growing media, and several tolerance tables in Part III (including for PFC 1(C) nitrogen, phosphorus, potassium, magnesium/calcium/sulphur oxides, granulometry and micronutrients) are given different percentage and point values, with the remainder of the text truncated before it can be fully described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "32019R1009",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_III",
-              "label": "Annex III, 32019R1009"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III",
-              "label": "Annex III, 02019R1009-20220716"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -634,6 +472,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2022-07-16",
@@ -662,110 +501,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "In section 1.1 of Part I, the entry for micro-organisms as specified in CMC 7 has been removed from the list of component materials for which Module A may be used.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV",
-              "label": "Annex IV, 02019R1009-20220716"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "32019R1009",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_IV",
-              "label": "Annex IV, 32019R1009"
-            }
-          ]
-        },
-        {
-          "text": "In section 3.2, the separate listing of an inhibitor under PFC 5 and a plant biostimulant under PFC 6 has been dropped, leaving only the fertilising product blend under PFC 7 as a use case for Module B followed by Module C.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV",
-              "label": "Annex IV, 02019R1009-20220716"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "32019R1009",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_IV",
-              "label": "Annex IV, 32019R1009"
-            }
-          ]
-        },
-        {
-          "text": "In the Module A and Module B technical documentation lists, point (g) no longer refers to calculations demonstrating conformity with point 5 of Part II of Annex I, and point (j) on total chromium content now specifies the threshold as 200 mg/kg dry matter rather than simply 200 mg/kg; the text is truncated beyond this point so further differences in Module B and later sections cannot be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "02019R1009-20220716",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV",
-              "label": "Annex IV, 02019R1009-20220716"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32019R1009",
-                  "display_name": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)"
-                },
-                "version": "32019R1009",
-                "location": "AN IV"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_IV",
-              "label": "Annex IV, 32019R1009"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     }
   ],
   "corroboration": {
@@ -787,7 +530,8 @@
           "AN IV"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1966,14 +1710,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "the window folds in 5 amending acts: 32021R2087, 32021R2086, 32021R2088, 32022R1171, 32021R1768",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1986,12 +1732,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -2053,6 +1801,20 @@
         "schema_repairs": 2
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 3,
+      "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

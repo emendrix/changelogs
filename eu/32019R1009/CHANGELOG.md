@@ -1156,7 +1156,7 @@ The remainder of the shown text in both versions is identical, and the supplied 
 - **Act** `eu:32019R1009` · **In force** 2022-07-16 · **Detected** 2026-09-04
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 54 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `32019R1009` · `v2` = `02019R1009-20220716`
 
 ---
@@ -1263,11 +1263,7 @@ A new point 2a has been added to the growing medium provisions, stating that by 
 
 *within* `AN II`, `AN II PO 1 PTA (f)`, `AN II PO 1 PTA (g)`, `AN II PO 1 PTA (h)`, `AN II PO 1 PTA (i)`, `AN II PO 1 PTA (j)`, `AN II PO 1 PTA (k)`, `AN II PO 1 PTA (l)`, `AN II PO 3 PTA (a)`, `AN II PTA (c)`, `AN II PTA (c) PTI (i)`, `AN II PTA (c) PTI (ii)`, `AN II PTA (c) PTI (iii)`, `AN II PTA (e)`, `AN II PO 1a`, `AN II PTA (b)`, `AN II PTI (iii)`, `AN II PTA (g)`, `AN II PTA (h)`, `AN II PO 7`, `AN II PO 8`, `AN II PO 9`, `AN II PO 10`, `AN II PO 11`, `AN II PO 12`, `AN II PO 13`, `AN II PO 14`, `AN II PTA (i)`, `AN II PTA (j)`, `AN II PTI (iv)`, `AN II PTI (v)`, `AN II PTI (vi)`, `AN II PTI (vii)`, `AN II PTI (viii)`, `AN II PTI (ix)` · *dates* +1986-06-12 +1991-05-21 +2009-04-23 +2009-10-21 +2010-11-24 +2012-05-22 · *amended by* `32021R2087`, `32021R2086`, `32021R2088`, `32022R1171`, `32021R1768`
 
-The Part I list of designated CMCs now includes four additional categories beyond the original eleven: precipitated phosphate salts and derivates, thermal oxidation materials and derivates, pyrolysis and gasification materials, and recovered high purity materials. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II)
-
-Within CMC 1 and CMC 11, the exclusion of polymers is narrowed by carving out naturally-polymerised unmodified substances, biodegradable polymers, and polymers above a stated water-solubility threshold, and new excluded categories are added for precipitated phosphate salts, thermal oxidation materials, pyrolysis and gasification materials, and certain recovered salts, sulphur, carbonate or oxide derived from waste. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II)
-
-CMC 3 and CMC 5 add a new point 1a allowing compost or digestate from Category 2 or Category 3 materials under Regulation (EC) No 1069/2009 subject to stated conditions, the input-material exceptions are reworded and renumbered, the stability wording for chelating agents in CMC 1 is changed from a fixed pH range to a declared pH range, the CMC 2 processing list gains fiberisation as an allowed method, and the text is truncated after the start of the new CMC 12 provisions on precipitated phosphate salts. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_II) [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32019R1009`)
 
@@ -1329,11 +1325,7 @@ CMC 3 and CMC 5 add a new point 1a allowing compost or digestate from Category 2
 
 *within* `AN III`, `AN III PO 1 PTA (h)`, `AN III PO 3`, `AN III PO 7`, `AN III PO 7a`, `AN III PO 7b`, `AN III PTA (ca)`, `AN III PO 2a` · *dates* +1993-02-08 +2002-05-07 +2003-09-22 +2005-02-23 · *amended by* `32021R2087`, `32021R2088`, `32022R1171`, `32021R1768`
 
-The ingredient-listing rule in point 1(h) now also covers listing by volume or, for liquid products, by dry weight, drops the express cross-reference to Article 18 of Regulation (EC) No 1272/2008 as a qualifier tied to CMC designations and instead states identification under that Article as a separate sentence, and adds that naturally occurring substances may be identified by their mineral names. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III)
-
-Point 3 is rewritten from a single reference to maximum residue limits under four named instruments into a longer provision naming additional instruments (including Regulation (EU) No 1831/2003), describing when a component material would have been subject to such limits if placed on the market as food or feed, and requiring indication of the maximum concentration of an exceeding substance together with a warning, rather than simply requiring that use instructions prevent exceedance. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III)
-
-New provisions 7a, 7b, (ca) and 2a are added covering manganese declaration for certain thermal/pyrolysis materials, selenium and chloride declaration for high-purity materials, pH-range declaration for chelated micronutrients, and related labelling detail, while point 7 is expanded to also cover growing media, and several tolerance tables in Part III (including for PFC 1(C) nitrogen, phosphorus, potassium, magnesium/calcium/sulphur oxides, granulometry and micronutrients) are given different percentage and point values, with the remainder of the text truncated before it can be fully described. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32019R1009`)
 
@@ -1373,11 +1365,7 @@ New provisions 7a, 7b, (ca) and 2a are added covering manganese declaration for 
 
 *within* `AN IV`, `AN IV SCT 1 PTA (d)`, `AN IV SCT 3`, `AN IV PTA (g)`, `AN IV PTA (j)`, `AN IV PTA (k)`, `AN IV PTA (ga)`, `AN IV PTA (fa)`, `AN IV PTA (fb)` · *amended by* `32021R2087`, `32021R2086`, `32021R2088`, `32022R1171`, `32021R1768`
 
-In section 1.1 of Part I, the entry for micro-organisms as specified in CMC 7 has been removed from the list of component materials for which Module A may be used. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV) [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_IV)
-
-In section 3.2, the separate listing of an inhibitor under PFC 5 and a plant biostimulant under PFC 6 has been dropped, leaving only the fertilising product blend under PFC 7 as a use case for Module B followed by Module C. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV) [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_IV)
-
-In the Module A and Module B technical documentation lists, point (g) no longer refers to calculations demonstrating conformity with point 5 of Part II of Annex I, and point (j) on total chromium content now specifies the threshold as 200 mg/kg dry matter rather than simply 200 mg/kg; the text is truncated beyond this point so further differences in Module B and later sections cannot be described. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20220716#anx_IV) [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1009#anx_IV)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32019R1009`)
 
