@@ -48,6 +48,7 @@
         "corrected_by": [
           "32022R1925R(02)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",

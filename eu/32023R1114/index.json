@@ -64,6 +64,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -94,6 +95,7 @@
         "corrected_by": [
           "32023R1114R(03)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -126,6 +128,7 @@
         "corrected_by": [
           "32023R1114R(03)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -156,6 +159,7 @@
         "corrected_by": [
           "32023R1114R(03)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -186,6 +190,7 @@
         "corrected_by": [
           "32023R1114R(03)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",

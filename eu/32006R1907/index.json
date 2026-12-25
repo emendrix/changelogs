@@ -2792,6 +2792,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2830,6 +2831,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -2856,6 +2858,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -2882,6 +2885,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -2910,6 +2914,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3046,6 +3051,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3102,6 +3108,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3131,6 +3138,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3159,6 +3167,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3189,6 +3198,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3221,6 +3231,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3252,6 +3263,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3282,6 +3294,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3314,6 +3327,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3342,6 +3356,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3369,6 +3384,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3405,6 +3421,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3435,6 +3452,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3469,6 +3487,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3497,6 +3516,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3526,6 +3546,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3556,6 +3577,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3587,6 +3609,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3617,6 +3640,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3648,6 +3672,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3678,6 +3703,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3707,6 +3733,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3737,6 +3764,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3768,6 +3796,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3796,6 +3825,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3826,6 +3856,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3855,6 +3886,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3884,6 +3916,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3913,6 +3946,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3945,6 +3979,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3981,6 +4016,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4014,6 +4050,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4049,6 +4086,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4077,6 +4115,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -4105,6 +4144,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Entry 4, \"Bis(2-ethylhexyl) phthalate[…]\", CAS 117-81-7. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4138,6 +4178,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 5 rows it did not have before: Entry 55, \"Tetraethyllead[…]\", CAS 78-00-2; Entry 56, \"4,4'-bis(dimethylamino)-4\"-(methylamino)trityl alcohol (with ≥ 0,1 % of Michler’[…]\", CAS 561-41-1; Entry 57, \"Reaction products of 1,3,4-thiadiazolidine-2,5-dithione, formaldehyde and 4-hept[…]\"; Entry 58, \"2-ethylhexyl 10-ethyl-4,4-dioctyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate[…]\", CAS 15571-58-1; Entry 59, \"Reaction mass of 2-ethylhexyl 10-ethyl-4,4-dioctyl-7-oxo-8-oxa-3,5-dithia-4-stan[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4169,6 +4210,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "4 rows read differently: Entry 4, \"Bis(2-ethylhexyl) phthalate[…]\", CAS 117-81-7; Entry 5, \"Benzyl butyl phthalate[…]\", CAS 85-68-7; Entry 6, \"Dibutyl phthalate[…]\", CAS 84-74-2; Entry 7, \"Diisobutyl phthalate[…]\", CAS 84-69-5. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4201,6 +4243,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -4233,6 +4276,7 @@
         "corrected_by": [
           "32020R0171R(01)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -4259,6 +4303,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4301,6 +4346,7 @@
         "dispute_reason": "textless_metadata_only",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "absent",
           "corpus_metadata": "observed",
@@ -4327,6 +4373,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4364,6 +4411,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 9 rows it did not have before: Entry 23, \"Formaldehyde, oligomeric reaction products with aniline (technical MDA)[…]\", CAS 25214-70-4; Entry 24, \"Arsenic acid[…]\", CAS 7778-39-4; Entry 25, \"Bis(2-methoxyethyl) ether (diglyme)[…]\", CAS 111-96-6; Entry 26, \"1,2-dichloroethane (EDC)[…]\", CAS 107-06-2; Entry 27, \"2,2′-dichloro-4,4′-methylenedianiline (MOCA)[…]\", CAS 101-14-4; Entry 28, \"Dichromium tris(chromate)[…]\", CAS 24613-89-6; Entry 29, \"Strontium chromate[…]\", CAS 7789-06-2; Entry 30, \"Potassium hydroxyoctaoxodizincatedichromate[…]\", CAS 11103-86-9; Entry 31, \"Pentazinc chromate octahydroxide[…]\", CAS 49663-84-5. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4399,6 +4447,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 8 rows it did not have before: Entry 15, \"Trichloroethylene[…]\", CAS 79-01-6; Entry 16, \"Chromium trioxide[…]\", CAS 1333-82-0; Entry 17, \"Acids generated from chromium trioxide and their oligomers[…]\"; Entry 18, \"Sodium dichromate[…]\", EC 234-190-3; Entry 19, \"Potassium dichromate[…]\", CAS 7778-50-9; Entry 20, \"Ammonium dichromate[…]\", CAS 7789-09-5; Entry 21, \"Potassium chromate[…]\", CAS 7789-00-6; Entry 22, \"Sodium chromate[…]\", CAS 7775-11-3. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4432,6 +4481,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 8 rows it did not have before: Entry 7, \"Diisobutyl phthalate (DIBP)[…]\", CAS 84-69-5; Entry 8, \"Diarsenic trioxide[…]\", CAS 1327-53-3; Entry 9, \"Diarsenic pentaoxide[…]\", CAS 1303-28-2; Entry 10, \"Lead chromate[…]\", CAS 7758-97-6; Entry 11, \"Lead sulfochromate yellow[…]\", CAS 1344-37-2; Entry 12, \"Lead chromate molybdate sulphate red[…]\", CAS 12656-85-8; Entry 13, \"Tris (2-chloroethyl) phosphate[…]\", CAS 115-96-8; Entry 14, \"2,4-Dinitrotoluene (2,4-DNT)[…]\", CAS 121-14-2. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4465,6 +4515,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4496,6 +4547,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Entry 78, \"Synthetic polymer microparticles:[…]\". 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -4522,6 +4574,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4556,6 +4609,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 82, \"Per- and polyfluoroalkyl substances (PFAS) defined as: any substance that contai[…]\". 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4590,6 +4644,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4621,6 +4676,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 2 rows it did not have before: Entry 80, \"N,N-dimethylacetamide (DMAC)[…]\", CAS 127-19-5; Entry 81, \"1-ethylpyrrolidin-2-one (NEP)[…]\", CAS 2687-91-4. 1 row reads differently: Entry 78, \"Synthetic polymer microparticles:[…]\". For 2 of the 2 added rows, an identifier was already printed in the earlier text. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4652,6 +4708,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 50a, \"Polycyclic aromatic hydrocarbons (PAHs)[…]\". An identifier of the added row was already printed in the earlier text. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4682,6 +4739,7 @@
         "dispute_reason": "textless_metadata_only",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "absent",
           "corpus_metadata": "observed",
@@ -4708,6 +4766,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4743,6 +4802,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4776,6 +4836,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4826,6 +4887,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4859,6 +4921,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "5 rows read differently: in Annex XVII appendix 1, table 1: Index No 033-005-00-1, \"Arsenic acid and its salts, except those specified elsewhere in Annex VI to Regu[…]\"; in Annex XVII appendix 2, table 1: Index No 650-017-00-8, \"Refractory Ceramic Fibres, Special Purpose Fibres, except those specified elsewh[…]\"; in Annex XVII appendix 5, table 1: Index No 082-001-00-6, \"Lead compounds, except those specified elsewhere in Annex VI to Regulation (EC)[…]\"; in Annex XVII appendix 6, table 1: Index No 050-008-00-3, \"Tributyltin compounds, except those specified elsewhere in Annex VI to Regulatio[…]\"; Index No 609-026-00-2, \"Salts and esters of dinoseb, except those specified elsewhere in Annex VI to Reg[…]\". 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4890,6 +4953,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Entry 63, \"Lead[…]\", CAS 7439-92-1. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4925,6 +4989,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The tables now have 9 rows they did not have before: in Annex XVII appendix 2, table 1: Index No 602-110-00-X, \"Tetrafluoroethylene\", CAS 116-14-3; Index No 603-024-00-5, \"1,4-Dioxane\", CAS 123-91-1; Index No 603-066-00-4, \"7-Oxa-3-oxiranylbicyclo[4.1.0]heptane; 1,2-epoxy-4-epoxyethylcyclohexane; 4-viny[…]\", CAS 106-87-6; in Annex XVII appendix 6, table 1: Index No 006-076-00-1, \"Mancozeb (ISO); manganese ethylenebis(dithiocarbamate) (polymeric) complex with[…]\", CAS 8018-01-7; Index No 603-066-00-4, \"7-Oxa-3-oxiranylbicyclo[4.1.0]heptane; 1,2-epoxy-4-epoxyethylcyclohexane; 4-viny[…]\", CAS 106-87-6; Index No 604-095-00-5, \"6,6'-Di-tert-butyl-2,2'-methylenedi-p-cresol; [DBMC]\", CAS 119-47-1; Index No 613-102-00-0, \"Dimethomorph (ISO); (E,Z)-4-(3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)acryloyl)[…]\", CAS 110488-70-5; Index No 613-111-00-X, \"1,2,4-Triazole\", CAS 288-88-0; Index No 613-339-00-X, \"3-Methylpyrazole\", CAS 1453-58-3. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4954,6 +5019,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The tables now have 21 rows they did not have before: in Annex XVII, table 1: Entry 68, \"Linear and branched perfluorocarboxylic acids of the formula CnF2n+1-C(= O)OH wh[…]\"; in Annex XVII appendix 2, table 1: Index No 014-048-00-5, \"Silicon carbide fibres (with diameter < 3 μm, length > 5 μm and aspect ratio ≥ 3[…]\", EC 206-991-8; Index No 601-092-00-0, \"Dibenzo[def,p]chrysene; dibenzo[a,l]pyrene\", CAS 191-30-0; Index No 603-065-00-9, \"m-bis(2,3-epoxypropoxy)benzene; resorcinol diglycidyl ether\", CAS 101-90-6; Index No 603-240-00-X, \"2,2-bis(bromomethyl)propane-1,3-diol\", CAS 3296-90-0; Index No 607-746-00-1, \"Sodium N-(hydroxymethyl)glycinate; [formaldehyde released from sodium N-(hydroxy[…]\", CAS 70161-44-3; Index No 616-014-00-0, \"Butanone oxime; ethyl methyl ketoxime; ethyl methyl ketone oxime\", CAS 96-29-7; Index No 616-230-00-5, \"N-(hydroxymethyl)acrylamide; methylolacrylamide; [NMA]\", CAS 924-42-5; in Annex XVII appendix 4, table 1: Index No 603-240-00-X, \"2,2-bis(bromomethyl)propane-1,3-diol\", CAS 3296-90-0; Index No 616-230-00-5, \"N-(hydroxymethyl)acrylamide; methylolacrylamide; [NMA]\", CAS 924-42-5; and 11 more. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4996,6 +5062,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 76, CAS 68-12-2. An identifier of the added row was already printed in the earlier text. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5028,6 +5095,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The tables now have 11 rows they did not have before: in Annex XVII appendix 2, table 1: Index No 027-001-00-9, \"Cobalt\", CAS 7440-48-4; Index No 601-090-00-X, \"Benzo[rst]pentaphene\", CAS 189-55-9; Index No 601-091-00-5, \"Dibenzo[b,def]chrysene; dibenzo[a,h]pyrene\", CAS 189-64-0; in Annex XVII appendix 5, table 1: Index No 080-012-00-0, \"Methylmercuric chloride\", CAS 115-09-3; in Annex XVII appendix 6, table 1: Index No 027-001-00-9, \"Cobalt\", CAS 7440-48-4; Index No 603-023-00-X, \"Ethylene oxide; oxirane\", CAS 75-21-8; Index No 603-236-00-8, \"Ethanol, 2,2'-iminobis-, N-(C13-15 branched and linear alkyl) derivs.\", CAS 97925-95-6; Index No 607-737-00-2, \"Diisohexyl phthalate\", CAS 71850-09-4; Index No 613-329-00-5, \"Halosulfuron-methyl (ISO);[…]\", CAS 100784-20-1; Index No 613-330-00-0, \"2-methylimidazole\", CAS 693-98-1; and 1 more. For 3 of the 11 added rows, an identifier was already printed in the earlier text. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5058,6 +5126,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Entry 50, \"Polycyclic-aromatic hydrocarbons (PAH)[…]\". 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5090,6 +5159,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The tables now have 6 rows they did not have before: in Annex XVII appendix 2, table 1: Index No 604-016-00-4, \"1,2-dihydroxybenzene; pyrocatechol\", CAS 120-80-9; Index No 605-003-00-6, \"acetaldehyde; ethanal\", CAS 75-07-0; Index No 607-730-00-4, \"spirodiclofen (ISO); 3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en-4-yl 2[…]\", CAS 148477-71-8; in Annex XVII appendix 6, table 1: Index No 606-047-00-9, \"2-benzyl-2-dimethylamino-4'-morpholinobutyrophenone\", CAS 119313-12-1; Index No 613-205-00-0, \"propiconazole (ISO); (2RS,4RS;2RS,4SR)-1-{[2-(2,4-dichlorophenyl)-4-propyl-1,3-d[…]\", CAS 60207-90-1; Index No 613-328-00-X, \"1-vinylimidazole\", CAS 1072-63-5. 6 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5119,6 +5189,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5178,6 +5249,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 74, \"Diisocyanates, O = C=N-R-N = C=O, with R an aliphatic or aromatic hydrocarbon un[…]\". 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5210,6 +5282,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 73, \"(3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl) silanetriol[…]\". 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5240,6 +5313,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5273,6 +5347,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5311,6 +5386,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 2 rows it did not have before: Entry 69, \"Methanol[…]\", CAS 67-56-1; Entry 71, \"1-methyl-2-pyrrolidone[…]\", CAS 872-50-4. For 1 of the 2 added rows, an identifier was already printed in the earlier text. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5344,6 +5420,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The tables now have 18 rows they did not have before: in Annex XVII appendix 2, table 1: Index No 014-046-00-4, \"E-glass microfibers of representative composition; [Calcium-aluminium-silicate f[…]\"; Index No 602-020-00-0, \"1,2-dichloropropane; propylene dichloride\", CAS 78-87-5; in Annex XVII appendix 4, table 1: Index No 608-067-00-3, \"3,7-dimethylocta-2,6-dienenitrile\", CAS 5146-66-7; in Annex XVII appendix 5, table 1: Index No 082-013-00-1, \"Lead powder;[…]\", CAS 7439-92-1; Index No 082-014-00-7, \"Lead massive:[…]\", CAS 7439-92-1; Index No 607-172-00-1, \"Brodifacoum (ISO);[…]\", CAS 56073-10-0; in Annex XVII appendix 6, table 1: Index No 005-020-00-3, \"Disodium octaborate anhydrous; [1][…]\", EC 234-541-0; Index No 604-030-00-0, \"Bisphenol A; 4,4′-isopropylidenediphenol\", CAS 80-05-7; Index No 604-092-00-9, \"Phenol, dodecyl-, branched; [1][…]\", EC 310-154-3; Index No 606-014-00-9, \"Chlorophacinone (ISO);2-[(4-chlorophenyl)(phenyl)acetyl]-1H-indene-1,3(2H)-dione\", CAS 3691-35-8; and 8 more. 1 row reads differently. For 3 of the 18 added rows, an identifier was already printed in the earlier text. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5375,6 +5452,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 70, \"Octamethylcyclotetrasiloxane (D4)[…]\". 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5406,6 +5484,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The tables now have 6 rows they did not have before: in Annex XVII, table 1: Entry 62, \"(a) Phenylmercury acetate[…]\"; in Annex XVII appendix 6, table 1: Index No 031-001-00-4, \"Gallium arsenide\", CAS 1303-00-0; Index No 050-008-00-3, \"Tributyltin compounds, with the exception of those specified elsewhere in this A[…]\"; Index No 603-061-00-7, \"Tetrahydro-2-furyl-methanol; tetrahydrofurfuryl alcohol\", CAS 97-99-4; Index No 607-710-00-5, \"1,2-benzenedicarboxylic acid, dihexyl ester, branched and linear\", CAS 68515-50-4; Index No 613-319-00-0, \"Imidazole\", CAS 288-32-4. 1 row reads differently: in Annex XVII appendix 6, table 1: Index No 613-166-00-X, \"Flumioxazin (ISO); 2-[7-fluoro-3-oxo-4- (prop-2-yn-1-yl)-3,4-dihydro-2H-1,4-benz[…]\", CAS 103361-09-7. For 1 of the 6 added rows, an identifier was already printed in the earlier text. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5436,6 +5515,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 68, \"Perfluorooctanoic acid (PFOA)[…]\", CAS 335-67-1. An identifier of the added row was already printed in the earlier text. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5469,6 +5549,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5503,6 +5584,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 66, \"Bisphenol A[…]\", CAS 80-05-7. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5533,6 +5615,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5568,6 +5651,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5599,6 +5683,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Entry 23, \"Cadmium[…]\", CAS 7440-43-9. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5627,6 +5712,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5657,6 +5743,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Entry 50, \"Polycyclic-aromatic hydrocarbons (PAH)[…]\". 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5688,6 +5775,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "3 rows read differently: Entry 50, \"Polycyclic-aromatic hydrocarbons (PAH)[…]\"; Entry 51, \"The following phthalates (or other CAS and EC numbers covering the substance):[…]\"; Entry 52, \"The following phthalates (or other CAS- and EC numbers covering the substance):[…]\". 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5720,6 +5808,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5749,6 +5838,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -5776,6 +5866,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Entry 18a, \"Mercury[…]\", CAS 7439-97-6. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5809,6 +5900,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5840,6 +5932,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 63, \"Lead[…]\", CAS 7439-92-1. 1 row reads differently: Entry 23, \"Cadmium[…]\", CAS 7440-43-9. Text outside these rows also changed. 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5873,6 +5966,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Entry 61, \"Dimethylfumarate (DMF)[…]\", CAS 624-49-7. 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5901,6 +5995,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -5938,6 +6033,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6001,6 +6097,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6029,6 +6126,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6065,6 +6163,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6093,6 +6192,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6121,6 +6221,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6149,6 +6250,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6177,6 +6279,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6205,6 +6308,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6233,6 +6337,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6261,6 +6366,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6291,6 +6397,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6320,6 +6427,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6348,6 +6456,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6376,6 +6485,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6404,6 +6514,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6440,6 +6551,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6477,6 +6589,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6512,6 +6625,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6545,6 +6659,7 @@
         "corrected_by": [
           "32006R1907R(03)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6571,6 +6686,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6605,6 +6721,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6649,6 +6766,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6680,6 +6798,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6709,6 +6828,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6737,6 +6857,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6766,6 +6887,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6799,6 +6921,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6827,6 +6950,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6860,6 +6984,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6888,6 +7013,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6921,6 +7047,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -6949,6 +7076,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -6980,6 +7108,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7006,6 +7135,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7035,6 +7165,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7063,6 +7194,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7089,6 +7221,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7117,6 +7250,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7145,6 +7279,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7174,6 +7309,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7203,6 +7339,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7231,6 +7368,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -7261,6 +7399,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -7294,6 +7433,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -7322,6 +7462,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",

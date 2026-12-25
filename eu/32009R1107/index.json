@@ -349,6 +349,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -379,6 +380,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -415,6 +417,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -464,6 +467,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -496,6 +500,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 12 rows it did not have before: No 145, \"Acetaldehyde\", CAS 75-07-0; No 146, \"Propylene oxide\", CAS 75-56-9; No 147, \"Cumene\", CAS 98-82-8; No 148, \"Dodecamethylcyclohexasiloxane; (D6)\", CAS 540-97-6; No 149, \"Decamethylcyclopentasiloxane; (D5)\", CAS 541-02-6; No 150, \"Octamethylcyclotetrasiloxane; (D4)\", CAS 556-67-2; No 151, \"2-(2'-hydroxy-3'-tert-butyl-5'-methylphenyl)-5-chlorobenzotriazole\", CAS 3896-11-5; No 152, \"Distillates (petroleum) solvent-dewaxed light paraffinic with a content of ≥ 3,0[…]\", CAS 64742-56-9; No 153, \"3,5,7-Triaza-1-azoniatricyclo[3.3.1.1 3,7] decane,1-(3-chloro-2-propen-1-yl)-, c[…]\", CAS 4080-31-3; No 154, \"Phosphinic acid, bis(perfluoro-C6-12-alkyl) derivatives\", CAS 68412-69-1; and 2 more. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -524,6 +529,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -556,6 +562,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -587,6 +594,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -617,6 +625,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -649,6 +658,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -679,6 +689,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -710,6 +721,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -754,6 +766,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -786,6 +799,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -819,6 +833,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -847,6 +862,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -878,6 +894,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",

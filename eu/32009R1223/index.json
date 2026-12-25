@@ -2006,6 +2006,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -2034,6 +2035,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2065,6 +2067,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2093,6 +2096,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 21 rows it did not have before: Reference number 1731, \"diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide; INCI: Trimethylbenzoyl Diphenyl[…]\", CAS 75980-60-8; Reference number 1732, \"2,2',6,6'-tetrabromo-4,4'-isopropylidenediphenol; tetrabromobisphenol-A\", CAS 79-94-7; Reference number 1733, \"transfluthrin (ISO); 2,3,5,6-tetrafluorobenzyl (1R,3S)-3-(2,2-dichlorovinyl)-2,2[…]\", CAS 118712-89-3; Reference number 1734, \"clothianidin (ISO); (E)-1-(2-chloro-1,3-thiazol-5-ylmethyl)-3-methyl-2-nitroguan[…]\", CAS 210880-92-5; Reference number 1735, \"benzyl(diethylamino)diphenylphosphonium 4-[1,1,1,3,3,3-hexafluoro-2-(4-hydroxyph[…]\", CAS 577705-90-9; Reference number 1736, \"benzyltriphenylphosphonium, salt with 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)e[…]\", CAS 75768-65-9; Reference number 1737, \"reaction mass of 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol an[…]\"; Reference number 1738, \"reaction mass of 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol an[…]\"; Reference number 1739, \"dimethyl propylphosphonate\", CAS 18755-43-6; Reference number 1740, \"dibutyltin maleate\", CAS 78-04-6; and 11 more. 1 row reads differently. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2121,6 +2125,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2152,6 +2157,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2183,6 +2189,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 30 rows it did not have before: Reference number 1695, \"Ammonium bromide\", CAS 12124-97-9; Reference number 1696, \"Dibutyltin bis(2-ethylhexanoate)\", CAS 2781-10-4; Reference number 1697, \"Dibutyltin di(acetate)\", CAS 1067-33-0; Reference number 1698, \"Tellurium dioxide\", CAS 7446-07-3; Reference number 1699, \"Barium diboron tetraoxide\", CAS 13701-59-2; Reference number 1700, \"2,2-dimethylpropan-1-ol,tribromo derivative; 3-bromo-2,2-bis(bromomethyl)propan-[…]\", EC 253-057-0; Reference number 1701, \"2,4,6-tri-tert-butylphenol\", CAS 732-26-3; Reference number 1702, \"4,4’-sulphonyldiphenol; bisphenol S\", CAS 80-09-1; Reference number 1703, \"Benzophenone\", CAS 119-61-9; Reference number 1704, \"Quinoclamine (ISO); 2-amino-3-chloro-1,4-naphthoquinone\", CAS 2797-51-5; and 20 more. 1 row reads differently. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2211,6 +2218,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2239,6 +2247,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table no longer has a row under this number: Reference number 1669, \"Sodium N-(hydroxymethyl)glycinate; [formaldehyde released from sodium N-(hydroxy[…]\", CAS 70161-44-3. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2267,6 +2276,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 23 rows it did not have before: Reference number 1658, \"Silicon carbide fibres (with diameter < 3 μm, length > 5 μm and aspect ratio ≥ 3[…]\", EC 206-991-8; Reference number 1659, \"Tris(2-methoxyethoxy) vinylsilane; 6-(2-methoxyethoxy)- 6-vinyl-2,5,7,10-tetraox[…]\", CAS 1067-53-4; Reference number 1660, \"Dioctyltin dilaurate; [1][…]\", CAS 3648-18-8; Reference number 1661, \"Dibenzo[def,p]chrysene; dibenzo[a,l]pyrene\", CAS 191-30-0; Reference number 1662, \"Ipconazole (ISO); (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-chlorobenzyl)-5-isopropyl-1- (1[…]\"; Reference number 1663, \"Bis(2-(2-methoxyethoxy)ethyl)ether; tetraglyme\", CAS 143-24-8; Reference number 1664, \"Paclobutrazol (ISO); (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl- 2-(1H-1,2,4-tria[…]\", CAS 76738-62-0; Reference number 1665, \"2,2-bis(bromomethyl) propane-1,3-diol\", CAS 3296-90-0; Reference number 1666, \"2-(4-tert-butylbenzyl) propionaldehyde\", CAS 80-54-6; Reference number 1667, \"Diisooctyl phthalate\", CAS 27554-26-3; and 13 more. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2295,6 +2305,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 12 rows it did not have before: Reference number 1645, \"Cobalt\", CAS 7440-48-4; Reference number 1646, \"Metaldehyde (ISO); 2,4,6,8-tetramethyl- 1,3,5,7-tetraoxacyclooctane\", CAS 108-62-3; Reference number 1647, \"Methylmercuric chloride\", CAS 115-09-3; Reference number 1648, \"Benzo[rst]pentaphene\", CAS 189-55-9; Reference number 1649, \"Dibenzo[b,def]chrysene; dibenzo[a,h]pyrene\", CAS 189-64-0; Reference number 1650, \"Ethanol, 2,2'-iminobis-, N- (C13-15-branched and linear alkyl) derivs.\", CAS 97925-95-6; Reference number 1651, \"Cyflumetofen (ISO); 2-methoxyethyl (RS)-2- (4-tert-butylphenyl)-2-cyano-3-oxo-3-[…]\", CAS 400882-07-7; Reference number 1652, \"Diisohexyl phthalate\", CAS 71850-09-4; Reference number 1653, \"halosulfuron-methyl (ISO); methyl 3-chloro-5-{[(4,6- dimethoxypyrimidin-2-yl) ca[…]\", CAS 100784-20-1; Reference number 1654, \"2-methylimidazole\", CAS 693-98-1; and 2 more. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2323,6 +2334,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 1657, \"4-[(tetrahydro-2H-pyran-2-yl)oxy]phenol (Deoxyarbutin, Tetrahydropyranyloxy Phen[…]\", CAS 53936-56-4. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2351,6 +2363,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2379,6 +2392,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2410,6 +2424,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 12 rows it did not have before: Reference number 1612, \"Phosmet (ISO); S-[(1,3-dioxo-1,3-dihydro-2H- isoindol-2-yl)methyl]-O,O-dimethyl[…]\", CAS 732-11-6; Reference number 1613, \"Potassium permanganate\", CAS 7722-64-7; Reference number 1614, \"2-Benzyl-2-dimethylamino-4′- morpholinobutyrophenone\", CAS 119313-12-1; Reference number 1615, \"Quizalofop-p-tefuryl (ISO);[…]\", CAS 200509-41-7; Reference number 1616, \"Propiconazole (ISO); (2RS,4RS;2RS,4SR)-1-{[2-(2,4- dichlorophenyl)-4-propyl-1,3-[…]\", CAS 60207-90-1; Reference number 1617, \"Pinoxaden (ISO); 8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydro-7H-pyra[…]\", CAS 243973-20-8; Reference number 1618, \"Tetramethrin (ISO);[…]\", CAS 7696-12-0; Reference number 1619, \"(1,3,4,5,6,7-Hexahydro-1,3-dioxo-2H-isoindol-2-yl)methyl (1R-trans)-2,2-dimethyl[…]\", CAS 1166-46-7; Reference number 1620, \"Spirodiclofen (ISO);[…]\", CAS 148477-71-8; Reference number 1621, \"Reaction mass of 1-[2-(2-aminobutoxy)ethoxy]but-2-ylamine and 1-({[2-(2-aminobut[…]\", CAS 897393-42-9; and 2 more. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2438,6 +2453,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 18 rows it did not have before: Reference number 1624, \"Pirimicarb (ISO); 2-(dimethylamino)-5,6-dimethylpyrimidin-4-yl dimethylcarbamate\", CAS 23103-98-2; Reference number 1625, \"1,2-Dichloropropane; propylene dichloride\", CAS 78-87-5; Reference number 1626, \"Phenol, dodecyl-, branched [1]\"; Reference number 1627, \"Coumatetralyl (ISO); 4- hydroxy-3-(1,2,3,4-tetrahydro-1-naphthyl) coumarin\", CAS 5836-29-3; Reference number 1628, \"Difenacoum (ISO); 3-(3- biphenyl-4-yl-1,2,3,4- tetrahydro-1-naphthyl)- 4-hydroxy[…]\", CAS 56073-07-5; Reference number 1629, \"Brodifacoum (ISO); 4-hydroxy-3-(3-(4′-bromo-4-biphenylyl)-1,2,3,4-tetrahydro-1-n[…]\", CAS 56073-10-0; Reference number 1630, \"Flocoumafen (ISO); reaction mass of: cis-4- hydroxy-3-(1,2,3,4-tetrahydro-3-(4-([…]\", CAS 90035-08-8; Reference number 1631, \"Acetochlor (ISO); 2- chloro-N-(ethoxymethyl)-N-(2-ethyl-6- methylphenyl)acetamid[…]\", CAS 34256-82-1; Reference number 1632, \"e-Glass microfibres of representative composition\"; Reference number 1633, \"Glass microfibres of representative composition\"; and 8 more. 3 rows read differently. 3 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2466,6 +2482,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2499,6 +2516,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2530,6 +2548,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2561,6 +2580,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 1379, \"3-Benzylidene Camphor\", CAS 15087-24-8. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2589,6 +2609,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 5 rows it did not have before: Reference number 1374, \"Isopropyl 4-hydroxybenzoate (INCI: Isopropylparaben)[…]\", CAS 4191-73-5; Reference number 1375, \"Isobutyl 4-hydroxybenzoate (INCI: Isobutylparaben)\"; Reference number 1376, \"Phenyl 4-hydroxybenzoate (INCI: Phenylparaben)\", CAS 17696-62-7; Reference number 1377, \"Benzyl 4-hydroxybenzoate (INCI: Benzylparaben)\", CAS 94-18-8; Reference number 1378, \"Pentyl 4-hydroxybenzoate (INCI: Pentylparaben)\", CAS 6521-29-5. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2617,6 +2638,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -2643,6 +2665,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 1373, \"N-(2-Nitro-4-aminophenyl)-allylamine (HC Red No 16) and its salts\", CAS 160219-76-1. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2671,6 +2694,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2701,6 +2725,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2733,6 +2758,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 2 rows it did not have before: Reference number 379, \"Silver (powder) [100 nm < particle diameter < 1 mm]\", CAS 7440-22-4; Reference number 380, \"Hexyl 2-hydroxybenzoate\", CAS 6259-76-3. 3 rows read differently: Reference number 157, \"1-(2,6,6-trimethyl-2- cyclohexen-1-yl)-2-buten-1-one\"; Reference number 364, \"Pelargonium graveolens oil\", EC 290-140-0; Reference number 365, \"Pogostemon cablin oil\", EC 282-493-4. 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2761,6 +2787,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "2 rows read differently: Reference number 157, \"1-(2,6,6-trimethyl-2-cyclohexen-1-yl)-2-buten-1-one\"; Reference number 325, \"2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol\", CAS 128-37-0. The table no longer has a row under this number: Reference number 311, \"Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide\", CAS 75980-60-8. 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2789,6 +2816,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2819,6 +2847,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2850,6 +2879,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2882,6 +2912,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2914,6 +2945,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2946,6 +2978,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 322, \"1,3-Dihydroxy-2-propanone\", CAS 96-26-4. 1 row reads differently: Reference number 321, \"Titanium dioxide in powder form containing 1 % or more of particles with aerodyn[…]\". An identifier of the added row was already printed in the earlier text. 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -2974,6 +3007,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3006,6 +3040,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 98, \"Benzoic acid, 2-hydroxy-\", CAS 69-72-7. 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3034,6 +3069,7 @@
         "dispute_reason": null,
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -3060,6 +3096,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3093,6 +3130,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 98, \"Benzoic acid, 2-hydroxy-\", CAS 69-72-7. Text outside these rows also changed. 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3121,6 +3159,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 51, \"Bis(8-hydroxyquinolinium) sulphate\", CAS 134-31-6. 1 row reads differently: Reference number 9, \"Methylphenylenediamines, their N- substituted derivatives and their salts[…]\". 2 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3149,6 +3188,7 @@
         "dispute_reason": "textless_metadata_only",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "absent",
           "corpus_metadata": "observed",
@@ -3175,6 +3215,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3209,6 +3250,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3240,6 +3282,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3271,6 +3314,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 10 rows it did not have before: Reference number 8c, \"Ethanol, 2,2′-[(2-nitro-1,4-phenylene)diimino]bis-(9CI)\", CAS 84041-77-0; Reference number 9b, \"1-Methyl-2,6-bis-(2-hydroxyethylamino)-benzene\", CAS 149330-25-6; Reference number 298, \"Di[2-[4-[(E)-2-[4-[bis(2-hydroxyethyl)aminophenyl]vinyl]pyridin-1-ium] butanoyl][…]\", CAS 1449471-67-3; Reference number 299, \"Di[2-[4-[(E)-2-[2,4,5-trimethoxyphenyl]vinyl]pyridinin-1-ium]butanoyl]aminoethyl[…]\", CAS 1450801-55-4; Reference number 300, \"1H-Pyrazole-4,5-diamine, 1-hexyl-, sulfate (2:1)\", CAS 1361000-03-4; Reference number 301, \"4-Hydroxy-2,5,6-triaminopyrimidine sulfate\", CAS 1603-02-7; Reference number 302, \"2-[(3-Aminopyrazolo[1,5-a]pyridin-2-yl)oxy]ethanol hydrochloride\", CAS 1079221-49-0; Reference number 303, \"Phenol, 3-amino-2,6-dimethyl\", CAS 6994-64-5; Reference number 304, \"2-Naphthalenaminium, 8-[(4-amino-3-nitrophenyl)azo]-7-hydroxy-N,N,N-trimethyl-,[…]\", CAS 68391-32-2; Reference number 305, \"3-Amino-7-(dimethylamino)-2-methoxyphenoxazin-5-ium chloride\", CAS 67846-56-4. 7 rows read differently. 4 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3304,6 +3348,7 @@
         "corrected_by": [
           "32016R0314R(01)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3330,6 +3375,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 9 rows it did not have before: Reference number 288, \"3-[(4-amino-3-methyl-9,10-dioxo-9,10-dihydroanthracen-1-yl)amino]-N,N,N -trimeth[…]\", CAS 16517-75-2; Reference number 289, \"Phosphoric acid compound with 4-[(2,6-dichlorophenyl) (4-imino-3,5-dimethyl-2,5-[…]\", CAS 74578-10-2; Reference number 290, \"Disodium 2,2′-(9,10-dioxoanthracene-1,4-diyldiimino)bis(5-methylsulphonate)\", CAS 4403-90-1; Reference number 291, \"Sodium, 4-[(9,10-dihydro-4-hydroxy-9,10-dioxo-1-anthryl)amino]toluene-3-sulphona[…]\", CAS 4430-18-6; Reference number 292, \"1,4-Benzenediamine, 2-(methoxymethyl)[…]\"; Reference number 293, \"1-N-Methylmorpholiniumpropylamino-4-hydroxyanthraquinone, methyl sulfate\", CAS 38866-20-5; Reference number 294, \"Ethanol, 2,2′-[[3-methyl-4-[(E)-(4-nitrophenyl)azo]phenyl]imino]bis-\", CAS 3179-89-3; Reference number 295, \"4-Amino-5-hydroxy-3-(4-nitrophenylazo)-6-(phenylazo)-2,7-naphthalenedisulfonic a[…]\", CAS 1064-48-8; Reference number 296, \"Disodium 3-hydroxy-4-[(E)-(4-methyl-2-sulfonatophenyl)diazenyl]-2-naphthoate\", CAS 5858-81-1. 4 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3356,6 +3402,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3384,6 +3431,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number x, \"2-(2-Ethoxyethoxy)ethanol[…]\", CAS 111-90-0. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3412,6 +3460,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 2a, \"Thioglycolic acid and its salts\", CAS 68-11-1. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3440,6 +3489,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3466,6 +3516,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3494,6 +3545,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 21 rows it did not have before: Reference number 265, \"1,4-Diaminoanthraquinone\", CAS 128-95-0; Reference number 266, \"Ethanol, 2-((4-amino-2-nitrophenyl)amino)-\", CAS 2871-01-4; Reference number 267, \"[7-Hydroxy-8-[(2-methoxyphenyl)azo]-2-naphthyl]trimethylammonium chloride\", CAS 68391-30-0; Reference number 268, \"2-[[4-(Dimethylamino)phenyl]azo]-1,3-dimethyl-1H-imidazolium chloride\", CAS 77061-58-6; Reference number 269, \"Phenol, 2-Amino-5-Ethyl-, Hydrochloride\", CAS 149861-22-3; Reference number 270, \"Fluorescein, 2',4',5',7'-tetrabromo-4,5,6,7-tetrachloro-, disodium salt (CI 4541[…]\", CAS 18472-87-2; Reference number 271, \"Mixture of (1), (2) & (3) in dispersing agent (lignosulphate):\"; Reference number 272, \"4-Aminophenol\", CAS 123-30-8; Reference number 273, \"4,5-Diamino-1-(2-hydroxyethyl)-1H-pyrazole sulfate (1:1)\", CAS 155601-30-2; Reference number 274, \"Quinolinium, 4-formyl-1-methyl-, salt with 4-methylbenzenesulfonic acid (1:1)\", CAS 223398-02-5; and 11 more. 11 rows read differently. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3520,6 +3572,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3548,6 +3601,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 19 rows it did not have before: Reference number 198, \"2,2'-[(4-Aminophenyl)imino]bis(ethanol) sulphate\", CAS 54381-16-7; Reference number 199, \"1,3-Benzenediol, 4-chloro-\", CAS 95-88-5; Reference number 200, \"2,4,5,6-Tetraaminopyrimidine sulphate\", CAS 5392-28-9; Reference number 206, \"3-(2-Hydroxyethyl)-p-phenylenediammonium sulphate\", CAS 93841-25-9; Reference number 207, \"1H-Indole-5,6-diol\", CAS 3131-52-0; Reference number 208, \"5-Amino-4-chloro-2-methylphenol hydrochloride\", CAS 110102-85-7; Reference number 209, \"1H-Indol-6-ol\", CAS 2380-86-1; Reference number 210, \"1H-Indole-2,3-Dione\", CAS 91-56-5; Reference number 211, \"2-Aminopyridin-3-ol\", CAS 16867-03-1; Reference number 212, \"2-Methyl-1-naphthyl acetate\", CAS 5697-02-9; and 9 more. 9 rows read differently. 5 rows without a number or name of their own were not compared. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3576,6 +3630,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3609,6 +3664,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 142, \"Silver (powder) [100 nm < particle diameter < 1 mm]\", CAS 7440-22-4. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3637,6 +3693,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 143, \"Titanium dioxide\", EC 236-675-5. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3665,6 +3722,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3693,6 +3751,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 126a, \"Carbon black\". 1 row reads differently: Reference number 126, \"Carbon black\". An identifier of the added row was already printed in the earlier text. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3723,6 +3782,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 61, \"Silver zinc zeolite\", CAS 130328-20-0. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3751,6 +3811,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 7, \"Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3779,6 +3840,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3811,6 +3873,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -3837,6 +3900,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 51, \"Sodium N-(hydroxymethyl)glycinate\", CAS 70161-44-3. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3865,6 +3929,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3897,6 +3962,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3925,6 +3991,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 3, \"Salicylic acid[…]\". Text outside these rows also changed. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3953,6 +4020,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -3985,6 +4053,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4018,6 +4087,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 57, \"2-Methyl-2H-isothiazol-3-one\", CAS 2682-20-4. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4046,6 +4116,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -4072,6 +4143,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 57, \"2-Methyl-2H-isothiazol-3-one\", CAS 2682-20-4. Text outside these rows also changed. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4100,6 +4172,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 58, \"Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride\", CAS 60372-77-2. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4128,6 +4201,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4156,6 +4230,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 12a, \"Butyl 4-hydroxybenzoate and its salts[…]\". 1 row reads differently: Reference number 12, \"4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts\". An identifier of the added row was already printed in the earlier text. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4184,6 +4259,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4212,6 +4288,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "2 rows read differently: Reference number 12, \"4-Hydroxybenzoic acid and its salts and esters, other than the esters of isoprop[…]\"; Reference number 25, \"5-Chloro-2- (2,4- dichlorophenoxy) phenol\", CAS 3380-34-5. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4240,6 +4317,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4270,6 +4348,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4301,6 +4380,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table no longer has a row under this number: Reference number 18, \"3-(4-Methylbenzylidene)-d1 camphor/Enzacamene\", EC 253-242-6. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4329,6 +4409,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4360,6 +4441,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 10, \"2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octocrylene\", CAS 6197-30-4. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -4386,6 +4468,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4418,6 +4501,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 27, \"Titanium dioxide\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4446,6 +4530,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 32, \"2-ethoxyethyl (2Z)-2-cyano-2-[3-(3-methoxypropylamino) cyclohex-2-en-1-ylidene]a[…]\", CAS 1419401-88-9. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4474,6 +4559,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 27a, \"Titanium dioxide\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4502,6 +4588,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 31, \"3,3′-(1,4-Phenylene)bis(5,6-diphenyl-1,2,4-triazine)\", CAS 55514-22-2. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4530,6 +4617,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4558,6 +4646,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: Reference number 4, \"2-Hydroxy-4-methoxybenzophenone/Oxybenzone\", CAS 131-57-7. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4586,6 +4675,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4614,6 +4704,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4642,6 +4733,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table no longer has a row under this number: Reference number 19, \"3-Benzylidene camphor\", CAS 15087-24-8. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4670,6 +4762,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: Reference number 29, \"1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-, including as nanomaterial\", CAS 31274-51-8. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4698,6 +4791,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "2 rows read differently: Reference number 1; Reference number 28, \"Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-. Hexylester\", CAS 302776-68-7. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -4728,6 +4822,7 @@
         "dispute_reason": "metadata_silent",
         "same_letters": true,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -4756,6 +4851,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -4782,6 +4878,7 @@
         "dispute_reason": "textless_metadata_only",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "absent",
           "corpus_metadata": "observed",

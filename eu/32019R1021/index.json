@@ -655,6 +655,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -695,6 +696,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: \"Chlorpyrifos\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -723,6 +725,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -761,6 +764,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: \"Dechlorane Plus[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -793,6 +797,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -837,6 +842,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: \"Methoxychlor[…]\". 1 row reads differently: \"Hexabromocyclododecane[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -870,6 +876,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: \"Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -900,6 +907,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: \"Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -933,6 +941,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: \"Hexachlorobenzene\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -961,6 +970,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: \"Pentachlorophenol and its salts and esters\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -989,6 +999,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "1 row reads differently: \"Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1019,6 +1030,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: \"Dicofol\". 1 row reads differently: \"Perfluorooctane sulfonic acid and its derivatives (PFOS)[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1051,6 +1063,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1091,6 +1104,7 @@
         "corrected_by": [
           "32019R1021R(01)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -1121,6 +1135,7 @@
         "corrected_by": [
           "32019R1021R(01)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -1149,6 +1164,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "5 rows read differently: \"Alkanes C10-C13, chloro (short-chain chlorinated paraffins) (SCCPs)\"; \"Hexabromocyclododecane\"; \"Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds\"; \"Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds, as set out[…]\"; \"Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) and dioxin-like[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1177,6 +1193,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1215,6 +1232,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1245,6 +1263,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1273,6 +1292,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1304,6 +1324,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1334,6 +1355,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1370,6 +1392,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1403,6 +1426,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1431,6 +1455,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1459,6 +1484,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -1489,6 +1515,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",

@@ -77,6 +77,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -107,6 +108,7 @@
         "corrected_by": [
           "32019R2033R(05)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -137,6 +139,7 @@
         "corrected_by": [
           "32019R2033R(05)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -172,6 +175,7 @@
           "32019R2033R(02)",
           "32019R2033R(05)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -209,6 +213,7 @@
         "corrected_by": [
           "32019R2033R(05)"
         ],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",

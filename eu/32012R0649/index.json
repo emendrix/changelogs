@@ -446,6 +446,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -474,6 +475,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -502,6 +504,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -530,6 +533,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -558,6 +562,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The tables now have 37 rows they did not have before: in Annex I, table 1: \"Chlorothalonil\"; \"Chlorpropham\"; \"Clothianidin\"; \"Desmedipham\"; \"Dimethoate\"; \"Diquat, including[…]\"; \"Ethoprophos\"; \"Fenamidone\"; \"Flurtamone\"; \"Glufosinate, including glufosinate-ammonium\"; and 27 more. For 2 of the 37 added rows, an identifier was already printed in the earlier text. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -586,6 +591,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -614,6 +620,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -642,6 +649,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -670,6 +678,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -701,6 +710,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 3 rows it did not have before: \"2-(2H-benzotriazol-2-yl)-4,6-di-tert-pentylphenol (UV-328)\"; \"Dechlorane Plus[…]\"; \"Methoxychlor[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -729,6 +739,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has a row it did not have before: \"Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds\". 1 row reads differently: \"Endosulfan\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -757,6 +768,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -791,6 +803,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 4 rows it did not have before: No 5, \"Compact fluorescent lamps (CFLs) for general lighting purposes:[…]\"; No 6, \"The following linear fluorescent lamps for general lighting purposes:[…]\"; No 7, \"High pressure mercury vapour lamps for general lighting purposes.\"; No 8, \"The following mercury-added cold cathode fluorescent lamps and external electrod[…]\". 1 row reads differently: No 3, \"The following mercury compounds except where they are exported for laboratory-sc[…]\". As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -819,6 +832,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -847,6 +861,7 @@
         "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "The table now has 7 rows it did not have before: \"Heptabromodiphenyl ether\"; \"Hexabromocyclododecane\"; \"Hexabromodiphenyl ether\"; \"Hexachlorobutadiene\"; \"Pentabromodiphenyl ether\"; \"Polychlorinated naphthalenes\"; \"Tetrabromodiphenyl ether\". For 4 of the 7 added rows, an identifier was already printed in the earlier text. 1 table was not read. As printed in the consolidated text; computed from the table rows, not written by a model.",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
@@ -875,6 +890,7 @@
         "dispute_reason": "textless_metadata_only",
         "same_letters": false,
         "corrected_by": [],
+        "row_note": "",
         "signals": {
           "structural_diff": "absent",
           "corpus_metadata": "observed",
