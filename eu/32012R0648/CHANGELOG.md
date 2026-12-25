@@ -3834,7 +3834,7 @@ The rest of Article 39, covering paragraphs 1 through 10, remains unchanged betw
 ### `02012R0648-20190101` → `02012R0648-20190617`
 
 - **Act** `eu:32012R0648` · **In force** 2019-06-17 · **Detected** 2026-08-13
-- **Touched** 24 provisions — 24 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 24 provisions — 24 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 3 inserted · 21 modified · 0 deleted · 0 renumbered · 0 deferred · 77 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02012R0648-20190101` · `v2` = `02012R0648-20190617`
@@ -4550,8 +4550,6 @@ A new second subparagraph was added to paragraph 1 stating that the clearing obl
 **MODIFIED · Annex I — List of infringements referred to in Article 65(1)** · applies from: unchanged
 
 *within* `AN I PTI (i) PTA (h)`, `AN I PTI (i) PTA (i)`, `AN I PTI (i) PTA (j)`, `AN I PTI (i) PTA (k)`, `AN I PTI (iv) PTA (c)`, `AN I PTI (iv) PTA (d)` · *amended by* `32019R0834`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The list of infringements relating to organisational requirements or conflicts of interest gains three new entries covering a trade repository's failure to establish adequate procedures for data reconciliation between trade repositories, failure to establish adequate procedures to verify the completeness and correctness of reported data, and failure to establish adequate policies for the orderly transfer of data to other trade repositories, each tied to a specific point of Article 78(9). [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20190617#anx_I)
 
