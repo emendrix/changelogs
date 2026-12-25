@@ -111,7 +111,7 @@ All other wording in these paragraphs, including the references to Article 24(4b
 ### `32014R0910` → `02014R0910-20240520`
 
 - **Act** `eu:32014R0910` · **In force** 2024-05-20 · **Detected** 2026-08-12
-- **Touched** 79 provisions — 79 substantive · 0 date-only · 0 with no text · **11 disputed**
+- **Touched** 79 provisions — 79 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 36 inserted · 41 modified · 2 deleted · 0 renumbered · 0 deferred · 13 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32014R0910` · `v2` = `02014R0910-20240520`
@@ -646,8 +646,6 @@ The former point (b) of paragraph 2 is moved into a new paragraph 3, restating t
 
 *within* `AR 15`, `AR 15 ALN 1` · *amended by* `32024R1183`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The heading now adds a reference to special needs alongside persons with disabilities. [Art. 15, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_15)
 
 The operative sentence changes from a feasibility-qualified accessibility requirement for trust services and end-user products to a requirement that electronic identification means, trust services and end-user products be made available in plain and intelligible language, referencing the United Nations Convention on the Rights of Persons with Disabilities and the accessibility requirements of Directive (EU) 2019/882, and mentioning benefit to persons with functional limitations, elderly people, and persons with limited access to digital technologies. [Art. 15, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_15) [Art. 15, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_15)
@@ -667,8 +665,6 @@ The operative sentence changes from a feasibility-qualified accessibility requir
 **MODIFIED · Art. 16 — Penalties** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 16 PA 1`, `AR 16 PA 2`, `AR 16 PA 3`, `AR 16 ALN 1` · *dates* +2022-12-14 · *amended by* `32024R1183`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The single-paragraph provision requiring Member States to lay down effective, proportionate and dissuasive penalties has become paragraph 1, now prefaced by a reference to Article 31 of Directive (EU) 2022/2555 and otherwise rephrasing the penalty description as 'those penalties' rather than 'the penalties provided for'. [Art. 16, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_16) [Art. 16, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_16)
 
@@ -713,8 +709,6 @@ Article 17, which set out the designation, powers, and reporting duties of the n
 **DELETED · Art. 18 — Mutual assistance** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 18, which set out rules on mutual assistance between supervisory bodies, including cooperation on good practice, grounds for refusing a request for assistance, and the possibility for Member States to authorise joint investigations, has been removed entirely and no longer appears in the text. [Art. 18, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#art_18)
 
@@ -884,8 +878,6 @@ The remaining paragraphs 1 and 2 are unchanged in wording. [Art. 25, v2](https:/
 **MODIFIED · Art. 26 — Requirements for advanced electronic signatures** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 26 PA 1`, `AR 26 PA 2`, `AR 26 ALN 1` · *dates* +2026-05-21 · *amended by* `32024R1183`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The original list of requirements for advanced electronic signatures is now numbered as paragraph 1, with its four points unchanged. [Art. 26, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_26)
 
@@ -1846,8 +1838,6 @@ Paragraph 3 no longer concerns a certification-service-provider's submission of 
 
 *within* `AN I PTA (i)` · *amended by* `32024R1183`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Point (i) now refers to the information or the location of the services that can be used to enquire about the validity status of the qualified certificate, whereas the earlier version referred only to the location of such services. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_I)
 
 *before* (`32014R0910`)
@@ -1890,8 +1880,6 @@ Point (i) now refers to the information or the location of the services that can
 
 *within* `AN II PO 3`, `AN II PO 4` · *amended by* `32024R1183`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The revised text removes point 3, which had stated that only a qualified trust service provider may generate or manage electronic signature creation data on behalf of the signatory. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_II)
 
 It also removes point 4, which had set out the conditions under which qualified trust service providers could duplicate such data for back-up purposes. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_II)
@@ -1924,8 +1912,6 @@ It also removes point 4, which had set out the conditions under which qualified 
 **MODIFIED · Annex III — REQUIREMENTS FOR QUALIFIED CERTIFICATES FOR ELECTRONIC SEALS** · applies from: unchanged
 
 *within* `AN III PTA (i)` · *amended by* `32024R1183`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Point (i) now refers to the information or the location of the services usable to enquire about the validity status of the qualified certificate, whereas the earlier text referred only to the location of the services that can be used to enquire as to that validity status. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_III)
 
@@ -1969,8 +1955,6 @@ Point (i) now refers to the information or the location of the services usable t
 
 *within* `AN IV PTA (c)`, `AN IV PTA (ca)`, `AN IV PTA (j)` · *amended by* `32024R1183`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Point (c) now ends the natural-person description with a semicolon and moves the legal-person description, previously combined in point (c), into a new separate point (ca), which adds the phrase describing a unique set of data unambiguously representing the legal person before restating the name and, where applicable, registration number requirement. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_IV)
 
 Point (j) changes from referring only to the location of the certificate validity status services to referring to the information or the location of those services, and changes the phrase about enquiring as to the validity status to enquiring about the validity status. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0910#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_IV)
@@ -2012,8 +1996,6 @@ Point (j) changes from referring only to the location of the certificate validit
 
 *amended by* `32024R1183`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says INSERTED, the instruction parse says MODIFIED
-
 Annex V is newly added and sets out a list of items that a qualified electronic attestation of attributes must contain, covering an indication of its qualified status, identifying data for both the issuing qualified trust service provider and the entity to which the attributes refer, the attested attributes, the validity period, an attestation identity code, the qualified electronic signature or seal, the location of the supporting certificate, and information on how to check the attestation's validity status. [Annex V, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_V)
 
 *after* (`02014R0910-20240520`)
@@ -2035,8 +2017,6 @@ Annex V is newly added and sets out a list of items that a qualified electronic 
 **INSERTED · Annex VI — MINIMUM LIST OF ATTRIBUTES** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex VI is new text setting out a minimum list of attributes, including address, age, gender, civil status, family composition, nationality or citizenship, educational and professional qualifications, powers and mandates to represent persons, public permits and licences, and financial and company data for legal persons. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_VI)
 
@@ -2062,8 +2042,6 @@ It states that, pursuant to Article 45e, Member States shall ensure that measure
 **INSERTED · Annex VII — REQUIREMENTS FOR ELECTRONIC ATTESTATION OF ATTRIBUTES ISSUED BY OR ON BEHALF OF A PUBLIC BODY RESPONSIBLE FOR AN AUTHENTIC SOURCE** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32024R1183`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex VII is a newly added annex setting out the content that an electronic attestation of attributes issued by or on behalf of a public body responsible for an authentic source must contain, listing items from an indication of the attestation's issuance basis through issuer identification, subject identification, attested attributes, validity period, attestation identity code, qualified electronic signature or seal, certificate location, and validity-status enquiry information. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#anx_VII)
 
