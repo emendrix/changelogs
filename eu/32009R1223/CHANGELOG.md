@@ -3349,7 +3349,7 @@ In entry 57, the maximum concentration allowed for Methylisothiazolinone in rins
 - **Act** `eu:32009R1223` · **In force** 2017-03-03 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20160812` · `v2` = `02009R1223-20170303`
 
 ---
@@ -3360,11 +3360,7 @@ In entry 57, the maximum concentration allowed for Methylisothiazolinone in rins
 
 Table entries: 10 added, 7 amended, 0 removed: Reference number 8c, Reference number 9, Reference number 9a, Reference number 9b, Reference number 200, Reference number 206, Reference number 211, Reference number 243, Reference number 272, Reference number 298 and 7 more
 
-A new entry 8c for the substance N,N'-Bis(2-Hydroxyethyl)-2-Nitro-p-Phenylenediamine has been added, setting concentration limits and conditions for its use in oxidative and non-oxidative hair dye products with dates specified as 3 September 2017 and 3 March 2018 within the entry's own text. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
-
-Entry 9 now excludes two reference substances, 9a and 9b, instead of only 9a, and entry 9a's text and labelling conditions have been expanded and restructured, including separate wording for general and professional use and for eyelash colouring. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
-
-A new entry 9b for 2,6-Dihydroxyethylaminotoluene has been added with its own concentration limit, prohibition on use with nitrosating agents, maximum nitrosamine content, and labelling requirements, again tied to the dates 3 September 2017 and 3 March 2018 as stated in that entry. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160812#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170303#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20160812`)
 
@@ -3415,6 +3411,8 @@ A new entry 9b for 2,6-Dihydroxyethylaminotoluene has been added with its own co
 *within* `AN V`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 Table entries: 0 added, 1 amended (1 only in spacing, dash forms or accents), 0 removed: Reference number 12
 
