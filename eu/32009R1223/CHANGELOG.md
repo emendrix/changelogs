@@ -4350,7 +4350,7 @@ A new entry 12a was added covering butyl and propyl 4-hydroxybenzoate and their 
 - **Act** `eu:32009R1223` · **In force** 2014-08-29 · **Detected** 2026-08-13
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 47 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20140701` · `v2` = `02009R1223-20140829`
 
 ---
@@ -4361,11 +4361,7 @@ A new entry 12a was added covering butyl and propyl 4-hydroxybenzoate and their 
 
 Table entries: 2 added, 0 amended, 0 removed: Reference number 286, Reference number 287
 
-The footnote list at the start of the Annex gains an additional entry referring to Annex V, entry No 44, as a cross-reference for use as a preservative, which was not present before. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140829#anx_III)
-
-Elsewhere in the visible portion of the Annex the table entries and their wording appear unchanged between the two versions, aside from this added footnote. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140701#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140829#anx_III)
-
-Both texts are cut off before the end of the Annex, so any further differences beyond the shown portion cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20140829#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20140701`)
 
