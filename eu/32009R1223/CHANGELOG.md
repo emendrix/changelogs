@@ -2023,7 +2023,7 @@ Both texts are truncated at the same point, so any differences beyond what is sh
 - **Act** `eu:32009R1223` · **In force** 2020-05-26, 2020-12-03 · **Detected** 2026-08-13
 - **Touched** 4 provisions — 3 substantive · 0 date-only · 1 with no text · **1 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 47 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20200501` · `v2` = `02009R1223-20201203`
 
 ---
@@ -2044,9 +2044,7 @@ Both texts are truncated at the same point, so any differences beyond what is sh
 
 Table entries: 3 added, 0 amended, 0 removed: Reference number 1642, Reference number 1643, Reference number 1644
 
-The AFTER text adds two new sentences to the introductory notes stating that from 3 September 2021 hair and eyelash dye products containing those substances shall not be placed on the Union market, and that from 3 June 2022 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20201203#anx_II)
-
-This addition follows the existing set of introductory market-restriction statements that remain unchanged from the BEFORE text. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20201203#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20200501`)
 
@@ -2089,11 +2087,7 @@ This addition follows the existing set of introductory market-restriction statem
 
 Table entries: 8 added, 1 amended, 0 removed: Reference number 292, Reference number 313, Reference number 314, Reference number 315, Reference number 316, Reference number 317, Reference number 318, Reference number 319, Reference number 320
 
-Two additional footnote-style statements were inserted after the existing market-placement and availability footnotes, each stating that from 3 June 2021 products containing a given substance not complying with certain conditions shall not be placed on the Union market, and that from 3 September 2021 such products shall not be made available on the Union market. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20201203#anx_III)
-
-The rest of the introductory footnotes and the substance table shown remain the same wording as in the earlier version. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20201203#anx_III)
-
-Both texts are cut off before the end of the Annex, so any further differences beyond the visible portion cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20201203#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20200501`)
 
