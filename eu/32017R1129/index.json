@@ -328,10 +328,10 @@
       "in_force": [
         "2021-03-18"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32017R1129/changes/02017R1129-20210318.json",
-      "sha256": "8378973c4f6f5980b574150639e147407b2908e5ee56398e4e351d8be3a419cd",
+      "sha256": "337f7fc9e6aa6b800a455585ae53a954416c9ba065cf26940a579a62fc81ce22",
       "diff_only": false,
       "counts": {
         "touched": 10,
@@ -358,6 +358,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -762,13 +766,13 @@
         "change_type": "INSERTED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "textless_metadata_only",
+        "dispute_reason": "textless_both_others",
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "absent",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "none",
         "in_force": "2021-03-18",

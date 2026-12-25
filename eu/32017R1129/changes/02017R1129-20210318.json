@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -55,6 +55,7 @@
           "AR 1 PA 5 ALN 1 PTA (j) PTI (vi)",
           "AR 1 PA 5 ALN 1 PTA (k)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -62,6 +63,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2021-03-18",
@@ -95,7 +97,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -180,6 +184,7 @@
         "changed_within": [
           "AR 6 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -187,6 +192,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -216,7 +222,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -276,6 +284,7 @@
         "changed_within": [
           "AR 7 PA 12a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -283,6 +292,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -312,7 +322,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -395,6 +407,7 @@
         "after": "Article 14a\nEU Recovery prospectus\n1. The following persons may choose to draw up an EU Recovery prospectus under the simplified disclosure regime set out in this Article in the case of an offer of shares to the public or of an admission to trading of shares on a regulated market:\n(a) issuers whose shares have been admitted to trading on a regulated market continuously for at least the last 18 months and who issue shares fungible with existing shares which have been previously issued;\n(b) issuers whose shares have already been traded on an SME growth market continuously for at least the last 18 months, provided that a prospectus has been published for the offer of those shares, and who issue shares fungible with existing shares which have been previously issued;\n(c) offerors of shares admitted to trading on a regulated market or an SME growth market continuously for at least the last 18 months.\nIssuers may only draw up an EU Recovery prospectus provided that the number of shares intended to be offered represents, together with the number of shares already offered via an EU Recovery prospectus over a period of 12 months, if any, no more than 150 % of the number of shares already admitted to trading on a regulated market or an SME growth market, as the case may be, on the date of approval of the EU Recovery prospectus.\nThe period of 12 months referred to in the second subparagraph shall begin on the date of approval of the EU Recovery prospectus.\n2. By way of derogation from Article 6(1), and without prejudice to Article 18(1), the EU Recovery prospectus shall contain the relevant reduced information which is necessary to enable investors to understand:\n(a) the prospects and financial performance of the issuer and the significant changes in the financial and business position of the issuer that have occurred since the end of the last financial year, if any, as well as its financial and non-financial long-term business strategy and objectives, including, if applicable, a specific reference of not less than 400 words to the business and financial impact of the COVID-19 pandemic on the issuer and the anticipated future impact of the same;\n(b) the essential information on the shares, including the rights attached to those shares and any limitations on those rights, the reasons for the issuance and its impact on the issuer, including on the overall capital structure of the issuer, as well as a disclosure of capitalisation and indebtedness, a working capital statement, and the use of proceeds.\n3. The information contained in the EU Recovery prospectus shall be written and presented in an easily analysable, concise and comprehensible form and shall enable investors, especially retail investors, to make an informed investment decision, taking into account the regulated information that has already been disclosed to the public pursuant to Directive 2004/109/EC, where applicable, Regulation (EU) No 596/2014 and, where applicable, information referred to in Commission Delegated Regulation (EU) 2017/565\nCommission Delegated Regulation (EU) 2017/565 of 25 April 2016 supplementing Directive 2014/65/EU of the European Parliament and of the Council as regards organisational requirements and operating conditions for investment firms and defined terms for the purposes of that Directive (OJ L 87, 31.3.2017, p. 1)..\n4. The EU Recovery prospectus shall be drawn up as a single document containing the minimum information set out in Annex Va. It shall be of a maximum length of 30 sides of A4-sized paper when printed and shall be presented and laid out in a way that is easy to read, using characters of readable size.\n5. Neither the summary nor the information incorporated by reference in accordance with Article 19 shall be taken into account as regards the maximum length referred to in paragraph 4 of this Article.\n6. Issuers may decide the order in which the information set out in Annex Va is set out in the EU Recovery prospectus.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -402,6 +415,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -432,7 +446,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -498,6 +514,7 @@
         "changed_within": [
           "AR 20 PA 6a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -505,6 +522,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -534,7 +552,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -613,6 +633,7 @@
         "changed_within": [
           "AR 21 PA 5a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -620,6 +641,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -649,7 +671,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -735,6 +759,7 @@
           "AR 23 PA 2a",
           "AR 23 PA 3a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -742,6 +767,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2021-03-18",
@@ -775,7 +801,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -871,6 +899,7 @@
         "after": "Article 47a\nTime limitation of the EU Recovery prospectus regime\nThe EU Recovery prospectus regime set out in Article 7(12a), Article 14a, Article 20(6a) and Article 21(5a) expires on 31 December 2022.\nEU Recovery prospectuses approved between 18 March 2021 and 31 December 2022 shall continue to be governed in accordance with Article 14a until the end of their validity or until 12 months have elapsed after 31 December 2022, whichever occurs first.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -878,6 +907,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -908,7 +938,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -981,6 +1013,7 @@
           "AR 48 PA 2 ALN 1 PTA (f)",
           "AR 48 PA 2 ALN 1 PTA (g)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -988,6 +1021,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -1017,7 +1051,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1081,6 +1117,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1088,6 +1125,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-03-18",
@@ -1109,12 +1147,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R0337, 0.923 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (11)",
+            "change_types": [
+              "INSERTED"
+            ]
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "textless_both_others",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -1147,7 +1189,8 @@
           "AR 48"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1167,7 +1210,7 @@
         "note": "12 annotations in (2019-12-31, 2021-03-18]",
         "claims": [
           {
-            "location": "AR 1 PA 5 ALN 1 PTA (k)",
+            "location": "AR 23 PA 3a",
             "change_type": "INSERTED",
             "in_force": "2021-03-18",
             "source": "32021R0337 J",
@@ -1200,7 +1243,29 @@
             }
           },
           {
-            "location": "AR 21 PA 5a",
+            "location": "AR 20 PA 6a",
+            "change_type": "INSERTED",
+            "in_force": "2021-03-18",
+            "source": "32021R0337 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0337",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN Va",
+            "change_type": "INSERTED",
+            "in_force": "2021-03-18",
+            "source": "32021R0337 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0337",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 1 PA 4 PTA (l)",
             "change_type": "INSERTED",
             "in_force": "2021-03-18",
             "source": "32021R0337 J",
@@ -1222,51 +1287,7 @@
             }
           },
           {
-            "location": "AR 6 PA 1 ALN 1 TXT",
-            "change_type": "MODIFIED",
-            "in_force": "2021-03-18",
-            "source": "32021R0337 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0337",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 1 PA 4 PTA (l)",
-            "change_type": "INSERTED",
-            "in_force": "2021-03-18",
-            "source": "32021R0337 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0337",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 20 PA 6a",
-            "change_type": "INSERTED",
-            "in_force": "2021-03-18",
-            "source": "32021R0337 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0337",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 23 PA 3a",
-            "change_type": "INSERTED",
-            "in_force": "2021-03-18",
-            "source": "32021R0337 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0337",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 7 PA 12a",
+            "location": "AR 1 PA 5 ALN 1 PTA (k)",
             "change_type": "INSERTED",
             "in_force": "2021-03-18",
             "source": "32021R0337 J",
@@ -1288,7 +1309,7 @@
             }
           },
           {
-            "location": "AN Va",
+            "location": "AR 21 PA 5a",
             "change_type": "INSERTED",
             "in_force": "2021-03-18",
             "source": "32021R0337 J",
@@ -1297,8 +1318,31 @@
               "key": "32021R0337",
               "display_name": null
             }
+          },
+          {
+            "location": "AR 7 PA 12a",
+            "change_type": "INSERTED",
+            "in_force": "2021-03-18",
+            "source": "32021R0337 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0337",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 1 ALN 1 TXT",
+            "change_type": "MODIFIED",
+            "in_force": "2021-03-18",
+            "source": "32021R0337 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0337",
+              "display_name": null
+            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -1312,9 +1356,10 @@
           "AR 21",
           "AR 23",
           "AR 47a",
-          "AR 48"
+          "AR 48",
+          "AN Va"
         ],
-        "note": "32021R0337, 0.923 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "note": "32021R0337, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 1 PA 4",
@@ -1436,8 +1481,20 @@
               "key": "32021R0337",
               "display_name": "Regulation (EU) 2021/337 of the European Parliament and of the Council of 16 February 2021 amending Regulation (EU) 2017/1129 as regards the EU Recovery prospectus and targeted adjustments for financial intermediaries and Directive 2004/109/EC as regards the use of the single electronic reporting format for annual financial reports, to support the recovery from the COVID-19 crisis (Text with EEA relevance)"
             }
+          },
+          {
+            "location": "AN Va",
+            "change_type": "INSERTED",
+            "in_force": null,
+            "source": "AR 001 (11)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0337",
+              "display_name": "Regulation (EU) 2021/337 of the European Parliament and of the Council of 16 February 2021 amending Regulation (EU) 2017/1129 as regards the EU Recovery prospectus and targeted adjustments for financial intermediaries and Directive 2004/109/EC as regards the use of the single electronic reporting format for annual financial reports, to support the recovery from the COVID-19 crisis (Text with EEA relevance)"
+            }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1450,45 +1507,54 @@
         "precision": 1.0,
         "recall": 0.9,
         "f1": 0.9473684210526316,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 9,
-        "right_units": 9,
+        "right_units": 10,
         "shared": 9,
         "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0,
-        "kind_mismatches": 0
+        "recall": 0.9,
+        "f1": 0.9473684210526316,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 10,
-        "right_units": 9,
-        "shared": 9,
-        "precision": 0.9,
+        "right_units": 10,
+        "shared": 10,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9473684210526316,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
       {
         "unit": "AN Va",
-        "reason": "seen by corpus_metadata, not by structural_diff, instruction_parse",
+        "reason": "seen by corpus_metadata, instruction_parse, not by structural_diff",
         "observed_by": [
-          "corpus_metadata"
+          "corpus_metadata",
+          "instruction_parse"
         ],
         "absent_from": [
-          "structural_diff",
-          "instruction_parse"
+          "structural_diff"
         ],
         "kinds": [
           [
             "corpus_metadata",
+            [
+              "INSERTED"
+            ]
+          ],
+          [
+            "instruction_parse",
             [
               "INSERTED"
             ]
@@ -1498,7 +1564,9 @@
     ],
     "metadata_only_units": [
       "AN Va"
-    ]
+    ],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1588,6 +1656,20 @@
         "schema_repairs": 1
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 10,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

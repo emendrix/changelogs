@@ -1798,7 +1798,7 @@ Five new points, (c) through (g), were added to paragraph 2, requiring the repor
 
 *amended by* `32021R0337`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — no text, named by both signals that carry none: seen by corpus metadata, the instruction parse, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
