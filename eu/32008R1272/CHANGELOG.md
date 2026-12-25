@@ -17,7 +17,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 - **Act** `eu:32008R1272` · **In force** 2027-01-01 · **Detected** 2026-09-30
 - **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **7 disputed**
 - **Diff** 0 inserted · 9 modified · 1 deleted · 0 renumbered · 0 deferred · 67 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20260701` · `v2` = `02008R1272-20270101`
 
 ---
@@ -304,11 +304,7 @@ The Part 5 heading has been shortened from naming a list of hazardous substances
 
 Table entries: 0 added, 0 amended, 1 removed: Index No 022-006-00-2
 
-Note 10, which concerned the carcinogenicity-by-inhalation classification for powder mixtures containing titanium dioxide, no longer appears among the notes relating to the classification and labelling of mixtures. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VI)
-
-Within the visible portion of Part 3, an additional substance entry (decarbofuran) with its classification, labelling and notes data has been added compared to the earlier text. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VI)
-
-The surrounding text of Part 1 and the remainder of Part 3 shown is otherwise identical between the two versions, and both texts are cut off before the full table ends. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20260701`)
 
@@ -342,11 +338,7 @@ The surrounding text of Part 1 and the remainder of Part 3 shown is otherwise id
 
 **DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
-The revised Annex now names distributors referred to in Article 45(1b) and (1c), alongside importers and downstream users, as subject to the application and definitions provisions in Part A sections 1 and 2, and also adds a new definition of a composition conforming with a standard formula in section 2.4. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VIII)
-
-Part B section 1.1a is newly added requiring the name and product description of the standard formula or fuel name to be included in a submission, section 3.1 adds text on notifying standard formula components with concentration ranges including 0%, and section 3.6's heading and text are adjusted to refer to compositions conforming with a standard formula, while section 3.7's fuel table column heading changes from Fuel to Fuel name and section 4.1 adds a new residual category covering other changes relevant for emergency health response. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VIII)
-
-Part C section 1.4 and the standard formula tables in Part D now include a standard formula name and product description field that was not present before, and the text is truncated before showing the remainder of the Part D changes. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20270101#anx_VIII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20260701`)
 
