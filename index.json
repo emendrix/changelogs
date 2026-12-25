@@ -877,15 +877,15 @@
       "key": "32023R0956",
       "title": "Regulation (EU) 2023/956 of the European Parliament and of the Council of 10 May 2023 establishing a carbon border adjustment mechanism (Text with EEA relevance)",
       "index": "eu/32023R0956/index.json",
-      "index_sha256": "ec6e6bfccfe2f6406be744549db71156ef407453863516b3c7511821b4a12141",
+      "index_sha256": "c09b86f1c959e8f698178718d4f62fff4f705874b179bf618ff70ac8ee8817ad",
       "events": 1,
       "changes": 33,
       "provisions": 33,
-      "disputed": 2,
+      "disputed": 0,
       "newest_version": "02023R0956-20251020",
       "newest_in_force": "2025-10-20",
       "first_detected_on": "2026-12-17",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",

@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32023R0956` → `02023R0956-20251020`
 
 - **Act** `eu:32023R0956` · **In force** 2025-10-20 · **Detected** 2026-12-17
-- **Touched** 33 provisions — 33 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Touched** 33 provisions — 33 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 4 inserted · 29 modified · 0 deleted · 0 renumbered · 0 deferred · 13 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32023R0956` · `v2` = `02023R0956-20251020`
@@ -947,8 +947,6 @@ This category and entry do not appear in the earlier version of the Annex, which
 
 *within* `AN IV SCT 3`, `AN IV SCT 4`, `AN IV SCT 4 SCT 4.1`, `AN IV SCT 7` · *amended by* `32025R2083`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 In section 3, the restriction on which input materials count toward embedded emissions of complex goods changed from materials listed as relevant to the system boundaries of the production process specified in the Article 7(7) implementing act to materials listed in Annex I and originating in third countries and territories not exempted under point 1 of Annex III. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
 
 Section 4 removed the sentence requiring the Commission to publish guidance on correcting for waste gases or greenhouse gases used as process input before collecting data for default values, and section 4.1 dropped the reference to default values applying when actual emissions cannot be adequately determined by the authorised CBAM declarant, replacing the worst-performing-EU-ETS-installations fallback rule with a rule based on the 10 exporting countries with the highest emission intensities for which reliable data can be applied. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0956#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_IV)
@@ -1071,8 +1069,6 @@ Point (k)(iii) no longer begins with the conditional phrase limiting the require
 **INSERTED · Annex VII — The single mass-based threshold** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32025R2083`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says INSERTED, the instruction parse says MODIFIED
 
 Annex VII is a wholly new annex setting the single mass-based threshold referred to in Article 2a at 50 tonnes of net mass, and laying out a methodology for calculating this threshold using a target emissions share of 99%, a margin of 0.25 percentage points, and rounding to the nearest ten. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R0956-20251020#anx_VII)
 
