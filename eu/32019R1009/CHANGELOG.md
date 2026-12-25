@@ -757,6 +757,8 @@ The remaining visible text of Annex I, including the other PFC definitions and l
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
 Both the BEFORE and AFTER texts provided are truncated at nearly the same point, cutting off within CMC 12 before any visible difference in Annex II(g) appears. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_II)
 
 No textual distinction can be identified between the two versions within the portions shown, including the designation and requirements text for CMC 1 through the early part of CMC 12. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20221003#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_II)
@@ -826,6 +828,8 @@ No textual distinction can be identified between the two versions within the por
 *within* `AN IV`, `AN IV SCT 3 PTA (ba)`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32019R1009R(13)), not as an amendment.*
 
 A new point (ba) has been added to section 3.1 of Part I, listing micro-organisms as specified in CMC 7 in Part II of Annex II as a component material for which Module B followed by Module C may be used. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20230316#anx_IV)
 

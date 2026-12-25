@@ -742,7 +742,7 @@
       "key": "32019R1009",
       "title": "Regulation (EU) 2019/1009 of the European Parliament and of the Council of 5 June 2019 laying down rules on the making available on the market of EU fertilising products and amending Regulations (EC) No 1069/2009 and (EC) No 1107/2009 and repealing Regulation (EC) No 2003/2003 (Text with EEA relevance)",
       "index": "eu/32019R1009/index.json",
-      "index_sha256": "e18b10b333d091509818a1c5758fa52c1eaf5ba2fcfe50f12a0272d2abb3d8b2",
+      "index_sha256": "8d248a5d9f3bf726eb1b9de231d467530a63874fa14770b27ac4df7d48fca49c",
       "events": 8,
       "changes": 21,
       "provisions": 4,
@@ -750,7 +750,7 @@
       "newest_version": "02019R1009-20260701",
       "newest_in_force": "2026-07-01",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
