@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -60,6 +60,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2023-12-31",
@@ -94,7 +95,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -286,6 +288,9 @@
           }
         },
         "amending_acts": [],
+        "corrected_by": [
+          "32020R0171R(01)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -312,7 +317,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "both_others_silent"
+        "dispute_reason": "both_others_silent",
+        "same_letters": true
       },
       "outcome": "passed",
       "sentences": [
@@ -390,7 +396,8 @@
           "AN XIV"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -422,7 +429,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -443,7 +451,8 @@
               "display_name": "Commission Regulation (EU) 2020/507 of 7 April 2020 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards the percentage of registration dossiers to be selected for compliance checking (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -456,7 +465,8 @@
         "precision": 0.5,
         "recall": 1.0,
         "f1": 0.6666666666666666,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -467,7 +477,8 @@
         "precision": 0.5,
         "recall": 1.0,
         "f1": 0.6666666666666666,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -478,7 +489,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -503,7 +515,8 @@
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -584,6 +597,20 @@
       "kind": "tables",
       "repaired_on": "2026-10-17",
       "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "corrections",
+      "repaired_on": "2026-12-25",
+      "addressed": 2,
       "repaired": 1,
       "remaining": 0,
       "usage": {
