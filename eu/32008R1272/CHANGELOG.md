@@ -4823,7 +4823,7 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 - **Act** `eu:32008R1272` · **In force** 2018-12-01 · **Detected** 2026-09-04
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **2 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 66 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20180301` · `v2` = `02008R1272-20181201`
 
 ---
@@ -4954,11 +4954,7 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 
 Table entries: 24 added, 22 amended (8 only in spacing, dash forms or accents), 0 removed: Index No 006-046-00-8, Index No 014-046-00-4, Index No 047-003-00-3, Index No 048-012-00-5, Index No 048-013-00-0, Index No 048-014-00-6, Index No 050-030-00-3, Index No 603-235-00-2, Index No 604-057-00-8, Index No 604-093-00-4 and 36 more
 
-The table previously called Table 3.1 and Table 3.2 (with Note E only appearing in Table 3.2 and references to R-phrases and S-phrases alongside the GHS codes) has been consolidated into a single Table 3, with Note E removed and the surviving notes stripped of their Table 3.2-specific R-phrase and S-phrase cross-references. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
-
-Note K and Note P no longer include the parallel S-phrase alternative that previously sat alongside the precautionary statement option, and Note S's two separate paragraphs for Table 3.1 and Table 3.2 have been merged into one paragraph referencing only Table 3. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20180301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
-
-The column heading for specific concentration limits and M-factors now also expressly mentions ATE, and the Part 3 table title adds a note about a converted acute toxicity point estimate referencing Table 3.1.2 of Annex I. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20181201#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20180301`)
 
