@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -50,7 +50,11 @@
         "changed_within": [
           "AR 37 PA 1 ALN 1 PTA (c)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -76,7 +80,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -137,7 +143,11 @@
           "AR 41 PA 3 ALN 1",
           "AR 41 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -163,7 +173,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -229,7 +241,11 @@
         "changed_within": [
           "AR 42 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -255,7 +271,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -348,7 +366,11 @@
           "AR 43 PA 3 ALN 1",
           "AR 43 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -374,7 +396,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -466,7 +490,11 @@
         "changed_within": [
           "AR 57 PA 1 ALN 1 PTA (p)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -492,7 +520,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -555,7 +585,11 @@
           "AR 64 PA 7 ALN 1",
           "AR 64 PA 8 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -581,7 +615,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -647,7 +683,11 @@
         "changed_within": [
           "AR 65 PA 1 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -673,7 +713,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -733,7 +775,11 @@
         "changed_within": [
           "AR 69 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -759,7 +805,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -821,7 +869,11 @@
           "AR 70 PA 1 ALN 1 PTA (o)",
           "AR 70 PA 1 ALN 1 PTA (p)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32016R0679R(02)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -847,7 +899,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -938,26 +992,31 @@
           "AR 70"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
         "available": false,
         "units": [],
         "note": "0 annotations in (the act itself, 2016-05-04]",
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "no amending act in this window",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1005,6 +1064,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "corrections",
+      "repaired_on": "2026-12-25",
+      "addressed": 9,
+      "repaired": 9,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

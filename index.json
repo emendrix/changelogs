@@ -517,7 +517,7 @@
       "key": "32016R0679",
       "title": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (Text with EEA relevance)",
       "index": "eu/32016R0679/index.json",
-      "index_sha256": "8357c04301ba9119b85747837aab66a2fd85d58bd6f0bac95a24e338ac40b599",
+      "index_sha256": "9eec64c3e2612e6e96aa7b2675a38bdb55142d72e3caef4506be9b1f8b75a465",
       "events": 1,
       "changes": 9,
       "provisions": 9,
@@ -525,7 +525,7 @@
       "newest_version": "02016R0679-20160504",
       "newest_in_force": null,
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-09-05"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",

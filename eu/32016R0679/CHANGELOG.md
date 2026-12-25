@@ -26,6 +26,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AR 37 PA 1 ALN 1 PTA (c)`
 
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
+
 In point (c), the conjunction linking special categories of data under Article 9 and personal data relating to criminal convictions and offences under Article 10 was changed from "and" to "or". [Art. 37, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_37) [Art. 37, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_37)
 
 *before* (`32016R0679`)
@@ -55,6 +57,8 @@ In point (c), the conjunction linking special categories of data under Article 9
 **MODIFIED · Art. 41 — Monitoring of approved codes of conduct** · applies from: unchanged
 
 *within* `AR 41 PA 3 ALN 1`, `AR 41 PA 5 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
 
 In paragraph 3, the term used for what the competent supervisory authority submits to the Board changed from criteria to requirements for accreditation. [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_41)
 
@@ -88,6 +92,8 @@ In paragraph 5, the basis for revoking accreditation changed from referring to c
 
 *within* `AR 42 PA 7 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
+
 In paragraph 7, the wording about what must continue to be met for renewal was changed from referring to the relevant requirements to referring to the relevant criteria. [Art. 42, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_42) [Art. 42, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_42)
 
 Similarly, the basis for withdrawal of certification was changed from referring to requirements for the certification not being met to referring to criteria for the certification not being met. [Art. 42, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_42) [Art. 42, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_42)
@@ -113,6 +119,8 @@ Similarly, the basis for withdrawal of certification was changed from referring 
 **MODIFIED · Art. 43 — Certification bodies** · applies from: unchanged
 
 *within* `AR 43 PA 3 ALN 1`, `AR 43 PA 6 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
 
 In paragraph 3, the word describing the basis for accreditation was changed from referring to approved criteria to referring to approved requirements. [Art. 43, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_43) [Art. 43, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_43)
 
@@ -146,6 +154,8 @@ Paragraph 6 no longer includes the sentence stating that the Board shall collate
 
 *within* `AR 57 PA 1 ALN 1 PTA (p)`
 
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
+
 In point (p) of Article 57(1), the word "criteria" describing what supervisory authorities draft and publish for accreditation of monitoring bodies and certification bodies has been replaced with "requirements". [Art. 57, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_57) [Art. 57, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_57)
 
 *before* (`32016R0679`)
@@ -177,6 +187,8 @@ In point (p) of Article 57(1), the word "criteria" describing what supervisory a
 **MODIFIED · Art. 64 — Opinion of the Board** · applies from: unchanged
 
 *within* `AR 64 PA 1 ALN 1 PTA (c)`, `AR 64 PA 6 ALN 1`, `AR 64 PA 7 ALN 1`, `AR 64 PA 8 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
 
 Point (c) of paragraph 1 was expanded to cover approval of requirements for accreditation of a body under Article 41(3), a certification body under Article 43(3), and additionally the criteria for certification referred to in Article 42(5), whereas the earlier text referred only to approving criteria for accreditation of those two bodies. [Art. 64, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_64)
 
@@ -214,6 +226,8 @@ Paragraphs 6, 7 and 8 replaced the phrase "the supervisory authority" with "the 
 
 *within* `AR 65 PA 1 ALN 1 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
+
 In point (a) of Article 65(1), the phrase referring to "the lead authority" rejecting an objection has been changed to "the lead supervisory authority," and the text now adds that the lead supervisory authority has not followed the objection, in addition to the prior wording about rejecting it as not relevant or reasoned. [Art. 65, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_65) [Art. 65, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_65)
 
 *before* (`32016R0679`)
@@ -240,6 +254,8 @@ In point (a) of Article 65(1), the phrase referring to "the lead authority" reje
 
 *within* `AR 69 PA 2 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
+
 The cross-reference in paragraph 2 changed from citing point (b) of Article 70(1) and Article 70(2) separately to citing Article 70(1) and (2) together. [Art. 69, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_69) [Art. 69, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504#art_69)
 
 *before* (`32016R0679`)
@@ -259,6 +275,8 @@ The cross-reference in paragraph 2 changed from citing point (b) of Article 70(1
 **MODIFIED · Art. 70 — Tasks of the Board** · applies from: unchanged
 
 *within* `AR 70 PA 1 ALN 1 PTA (l)`, `AR 70 PA 1 ALN 1 PTA (o)`, `AR 70 PA 1 ALN 1 PTA (p)`
+
+*The consolidated text marks every new edit here as a correction (32016R0679R(02)), not as an amendment.*
 
 Point (l) no longer limits the review of practical application to the guidelines, recommendations and best practices referred to in points (e) and (f), instead referring simply to the guidelines, recommendations and best practices. [Art. 70, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679#art_70)
 
