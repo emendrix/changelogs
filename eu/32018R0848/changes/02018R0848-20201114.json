@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 3,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 1
   },
   "changes": [
     {
@@ -1240,95 +1240,11 @@
         "dispute_reason": null,
         "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The demarcated-beds derogation now expires on 31 December 2031 instead of 31 December 2030, and the associated Commission report deadline moves from 31 December 2025 to 31 December 2026.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32018R0848",
-                  "display_name": "Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007"
-                },
-                "version": "02018R0848-20201114",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II",
-              "label": "Annex II, 02018R0848-20201114"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32018R0848",
-                  "display_name": "Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007"
-                },
-                "version": "02018R0848-20180614",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#anx_II",
-              "label": "Annex II, 02018R0848-20180614"
-            }
-          ]
-        },
-        {
-          "text": "The feed-origin percentage requirement for bovine, ovine, caprine and equine animals still rises to 70%, but the date that triggers the increase moves from 1 January 2023 to 1 January 2024.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32018R0848",
-                  "display_name": "Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007"
-                },
-                "version": "02018R0848-20201114",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II",
-              "label": "Annex II, 02018R0848-20201114"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32018R0848",
-                  "display_name": "Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007"
-                },
-                "version": "02018R0848-20180614",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#anx_II",
-              "label": "Annex II, 02018R0848-20180614"
-            }
-          ]
-        },
-        {
-          "text": "Other date figures within the truncated sections were likewise shifted forward, but the visible text does not show the full content of those changes beyond the point where it was cut off.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32018R0848",
-                  "display_name": "Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007"
-                },
-                "version": "02018R0848-20201114",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II",
-              "label": "Annex II, 02018R0848-20201114"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     }
   ],
   "corroboration": {
@@ -1990,6 +1906,20 @@
       "repaired_on": "2026-12-25",
       "addressed": 11,
       "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

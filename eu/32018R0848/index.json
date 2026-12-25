@@ -158,7 +158,7 @@
       "updated_on": "2026-12-25",
       "schema_version": "1.5",
       "path": "eu/32018R0848/changes/02018R0848-20201114.json",
-      "sha256": "85995de956a00ea4636050fc476f5079718f0ec8464cb57906fa2d0e95c2488d",
+      "sha256": "21449b145343c48dd2ebc907cc5601c04aa3c6e6c86c628890973656b91589d0",
       "diff_only": false,
       "counts": {
         "touched": 11,
@@ -167,7 +167,7 @@
         "textless": 0,
         "disputed": 3,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 1
       },
       "repairs": [
         {
@@ -176,6 +176,10 @@
         },
         {
           "kind": "corrections",
+          "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "withdraw",
           "repaired_on": "2026-12-25"
         }
       ],
@@ -358,8 +362,8 @@
           "2025-12-31",
           "2030-12-31"
         ],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32020R1693"
         ],

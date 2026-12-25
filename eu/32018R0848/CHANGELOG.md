@@ -543,7 +543,7 @@ The former separate certificate validity period entries under each product categ
 - **Act** `eu:32018R0848` · **In force** 2020-11-14 · **Detected** 2026-09-04
 - **Touched** 11 provisions — 5 substantive · 6 date-only · 0 with no text · **3 disputed**
 - **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 6 deferred · 56 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02018R0848-20180614` · `v2` = `02018R0848-20201114`
 
 ---
@@ -799,11 +799,7 @@ The application date stated in this provision was changed from 1 January 2021 to
 
 *within* `AN II`, `AN II SCT 1 SCT 1.5`, `AN II SCT 1.9 SCT 1.9.1 SCT 1.9.1.1 PTA (a)`, `AN II SCT 1.9 SCT 1.9.2 SCT 1.9.2.1 PTA (a)`, `AN II SCT 1.9 SCT 1.9.3 SCT 1.9.3.1 PTA (c)`, `AN II SCT 1.9 SCT 1.9.4 SCT 1.9.4.2 PTA (c)`, `AN II SCT 3 SCT 3.1 SCT 3.1.2 SCT 3.1.2.1 PTA (e)` · *dates* -2021-01-01 -2023-01-01 -2023-12-31 -2025-12-31 -2030-12-31 +2022-01-01 +2024-01-01 +2024-12-31 +2026-12-31 +2031-12-31 · *amended by* `32020R1693`
 
-The demarcated-beds derogation now expires on 31 December 2031 instead of 31 December 2030, and the associated Commission report deadline moves from 31 December 2025 to 31 December 2026. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II) [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#anx_II)
-
-The feed-origin percentage requirement for bovine, ovine, caprine and equine animals still rises to 70%, but the date that triggers the increase moves from 1 January 2023 to 1 January 2024. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II) [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#anx_II)
-
-Other date figures within the truncated sections were likewise shifted forward, but the visible text does not show the full content of those changes beyond the point where it was cut off. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02018R0848-20180614`)
 
