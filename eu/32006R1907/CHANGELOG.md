@@ -602,7 +602,7 @@ Both versions are cut short before the full set of entries could be compared, so
 - **Act** `eu:32006R1907` · **In force** 2023-10-17, 2023-11-15 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20230806` · `v2` = `02006R1907-20231201`
 
 ---
@@ -641,11 +641,7 @@ Correspondingly, the sunset date for that same medical-devices derogation in ent
 
 Table entries: 25 added, 0 amended, 0 removed: Entry 78, Index No 023-001-00-8, Index No 601-024-00-X, Index No 603-243-00-6, Index No 606-153-00-5, Index No 035-005-00-7, Index No 050-032-00-4, Index No 050-033-00-X, Index No 052-001-00-0, Index No 052-002-00-6 and 15 more
 
-The reference list of related Union legal instruments at the start of the Annex has been expanded in the later version with additional entries, including a veterinary medicinal products regulation, a fertilising products regulation, a food additives regulation, an in vitro diagnostic medical devices regulation, a medical devices regulation, and a plant protection products regulation. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
-
-The earlier version's reference list ends with the biocidal products regulation and does not include these later additions. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
-
-Both texts are cut off before the full extent of the changes within the numbered entries and appendices can be seen, so only this difference in the introductory reference list can be described from the material shown. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20230806`)
 
