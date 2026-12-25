@@ -12927,7 +12927,7 @@ The only visible difference is a formatting change in point (b), where a duplica
 ### `02013R0575-20210629` → `02013R0575-20210930`
 
 - **Act** `eu:32013R0575` · **In force** 2021-09-30 · **Detected** 2026-08-13
-- **Touched** 61 provisions — 61 substantive · 0 date-only · 0 with no text · **56 disputed**
+- **Touched** 61 provisions — 61 substantive · 0 date-only · 0 with no text · **44 disputed**
 - **Diff** 0 inserted · 61 modified · 0 deleted · 0 renumbered · 0 deferred · 650 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20210629` · `v2` = `02013R0575-20210930`
@@ -13576,9 +13576,9 @@ In paragraph 5, the reference to the hedging set is changed from point (e)(i) of
 
 **MODIFIED · Art. 325a — Exemptions from specific reporting requirements for market risk** · applies from: unchanged
 
-*within* `AR 325a PA 2 ALN 1 PTA (c)` · *amended by* `32021R0424`
+*within* `AR 325a PA 2 ALN 1 PTA (c)`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 In point (c) of Article 325a(2)(1), the references to a position whose market value or fair value is unavailable now specify "trading book position" in place of the earlier unqualified "position". [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -13787,8 +13787,6 @@ The before text relied entirely on a delegated act under Article 461a for the tr
 **MODIFIED · Art. 325j — Treatment of collective investment undertakings** · applies from: unchanged
 
 *within* `AR 325j PA 1`, `AR 325j PA 2`, `AR 325j PA 3`, `AR 325j PA 4`, `AR 325j PA 5`, `AR 325j ALN 1` · *amended by* `32021R0424`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The earlier text simply directed institutions to treat collective investment undertakings according to a delegated act referred to in Article 461a, while the later text replaces that reference with a detailed set of rules directly in Article 325j itself. [Art. 325j, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325j) [Art. 325j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325j)
 
@@ -14097,8 +14095,6 @@ All surrounding text in paragraph 4, including the definitions of DRCACTP and DR
 
 *within* `AR 325ae PA 1 ALN 1`, `AR 325ae PA 2 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 In paragraph 1, Table 3 now lists a specific risk weight percentage for each maturity bucket, whereas the earlier version left those risk weights to be specified pursuant to a delegated act referred to in Article 461a. [Art. 325ae, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ae, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
 In paragraph 2, the text now states that institutions shall apply a fixed risk weight of 1,6 % to all sensitivities of inflation and to cross currency basis risk factors, replacing the earlier wording that a common risk weight for those sensitivities would be specified in the delegated act referred to in Article 461a. [Art. 325ae, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ae, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
@@ -14146,8 +14142,6 @@ In paragraph 2, the text now states that institutions shall apply a fixed risk w
 **MODIFIED · Art. 325ah — Risk weights for credit spread risk for non-securitisations** · applies from: unchanged
 
 *within* `AR 325ah PA 1 ALN 1` · *amended by* `32021R0424`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 4 in paragraph 1 adds a new bucket 10 for covered bonds issued by credit institutions in third countries, with separate risk weights for credit quality step 1 and for credit quality steps 2 to 3. [Art. 325ah, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -14197,8 +14191,6 @@ Two additional buckets, 19 and 20, are added for listed credit indices, distingu
 **MODIFIED · Art. 325aj — Correlations across buckets for credit spread risk for non-securitisations** · applies from: unchanged
 
 *within* `AR 325aj ALN 1` · *amended by* `32021R0424`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 5 in the after text adds new bucket rows and columns, extending bucket 9 to also cover bucket 10 and introducing buckets 18, 19 and 20, each with their own listed correlation percentages against the other buckets. [Art. 325aj, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -14251,8 +14243,6 @@ The before text's Table 5 only lists buckets through bucket 9, without any entri
 
 *within* `AR 325ak ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Table 6 in the after text adds a fourth column, Risk weight, listing a specific percentage value for each of the eighteen buckets, whereas the before text's table listed only bucket number, credit quality and sector without any weight figures. [Art. 325ak, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ak, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
 Bucket 9's sector description changes from covered bonds issued by credit institutions incorporated or established in Member States to covered bonds issued by credit institutions established in Member States, and bucket 11's credit quality description is expanded to add the words "and unrated" after "Credit quality step 4 to 6". [Art. 325ak, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
@@ -14298,8 +14288,6 @@ Bucket 9's sector description changes from covered bonds issued by credit instit
 **MODIFIED · Art. 325am — Risk weights for credit spread risk for securitisations not included in the ACTP** · applies from: unchanged
 
 *within* `AR 325am PA 1 ALN 1` · *amended by* `32021R0424`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 7 in the after text adds a fourth column of specific percentage risk weights for each of the 25 buckets, whereas the before text left the risk weight for each bucket to be specified pursuant to a delegated act. [Art. 325am, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325am, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
@@ -14411,8 +14399,6 @@ The only visible difference is a spelling correction of the term "ρkl(thranche)
 
 *within* `AR 325ap PA 1 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Table 8 in paragraph 1 now includes two additional columns showing specific risk weight percentages for equity spot price and equity repo rate for each bucket, values that were absent from the earlier table. [Art. 325ap, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a) [Art. 325ap, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a)
 
 The table also adds two new bucket rows, numbered 12 and 13, covering large market cap advanced economy indices and other indices, which did not appear in the earlier version. [Art. 325ap, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a) [Art. 325ap, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a)
@@ -14464,8 +14450,6 @@ The table also adds two new bucket rows, numbered 12 and 13, covering large mark
 
 *within* `AR 325aq PA 1 ALN 1`, `AR 325aq PA 2 ALN 1 PTA (d)`, `AR 325aq PA 2 ALN 1 PTA (e)`, `AR 325aq PA 3 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Paragraph 1 rewords the description of the two sensitivities and the shared issuer name condition without altering the 99,90% figure. [Art. 325aq, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325aq, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
 Paragraph 2 gains a new point (e) setting an 80% correlation between two sensitivities within the same bucket falling under bucket number 12 or 13. [Art. 325aq, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
@@ -14502,8 +14486,6 @@ Paragraph 3 now refers only to points (a) to (d) of paragraph 2 rather than to p
 
 *within* `AR 325ar ALN 1`, `AR 325ar ALN 2` · *amended by* `32021R0424`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The provision now ties the correlation parameter to the buckets of Table 8 in Article 325ap rather than stating a single rule, retaining the 15% figure for bucket numbers 1 to 10 but adding three further cases covering bucket 11, buckets 12 and 13, and all other bucket combinations. [Art. 325ar, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325ar, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
 *before* (`02013R0575-20210629`)
@@ -14526,8 +14508,6 @@ The provision now ties the correlation parameter to the buckets of Table 8 in Ar
 **MODIFIED · Art. 325as — Risk weights for commodity risk** · applies from: unchanged
 
 *within* `AR 325as ALN 1` · *amended by* `32021R0424`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The before text states that risk weights for each bucket in Table 9 are to be specified pursuant to a delegated act referred to in Article 461a, without listing numeric values in the table itself. [Art. 325as, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a)
 
@@ -14575,8 +14555,6 @@ The after text removes the reference to a delegated act and instead sets out a f
 
 *within* `AR 325av PA 1 ALN 1` · *amended by* `32021R0424`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Paragraph 1 no longer states that the risk weight for foreign exchange risk factor sensitivities will be specified in the delegated act referred to in Article 461a, and instead sets that risk weight directly at 15%. [Art. 325av, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a) [Art. 325av, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a)
 
 *before* (`02013R0575-20210629`)
@@ -14606,8 +14584,6 @@ Paragraph 1 no longer states that the risk weight for foreign exchange risk fact
 **MODIFIED · Art. 325ax — Vega and curvature risk weights** · applies from: unchanged
 
 *within* `AR 325ax PA 3 ALN 1` · *amended by* `32021R0424`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table 11 in paragraph 3 gains a new 'Risk weights' column giving a percentage value for each risk class, whereas the earlier version only listed the liquidity horizon figures. [Art. 325ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210930#art_325a) [Art. 325ax, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_325a)
 
