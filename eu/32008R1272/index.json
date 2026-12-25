@@ -78,17 +78,17 @@
       "in_force": [
         "2026-07-01"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32008R1272/changes/02008R1272-20260701.json",
-      "sha256": "010c7d0f9fa1d259801de462182a0312be0184a3b01b6ca979f3eb367d82f38b",
+      "sha256": "f7a2bc3c72236660e4f81ddb7e4ebbe63bd13eab47068e70de97c91677ed412c",
       "diff_only": false,
       "counts": {
         "touched": 18,
         "substantive": 18,
         "date_only": 0,
         "textless": 0,
-        "disputed": 5,
+        "disputed": 3,
         "quoted": 0,
         "unexplained": 0
       },
@@ -108,11 +108,16 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": [
+        "AR 1",
         "AR 2",
         "AR 13",
         "AR 18",
@@ -131,7 +136,9 @@
         "AR 53c",
         "AR 54",
         "AR 54a",
-        "AR 61"
+        "AR 61",
+        "AN VI",
+        "AN VIII"
       ],
       "group_only_units": []
     },
@@ -1475,14 +1482,14 @@
         "version": "02008R1272-20260701",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2026-07-01",
@@ -2320,14 +2327,14 @@
         "version": "02008R1272-20260701",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2026-07-01",

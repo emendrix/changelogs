@@ -382,7 +382,7 @@ Part C section 1.4 and the standard formula tables in Part D now include a stand
 ### `02008R1272-20260501` → `02008R1272-20260701`
 
 - **Act** `eu:32008R1272` · **In force** 2026-07-01 · **Detected** 2026-09-04
-- **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **5 disputed**
+- **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **3 disputed**
 - **Diff** 3 inserted · 15 modified · 0 deleted · 0 renumbered · 0 deferred · 59 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20260501` · `v2` = `02008R1272-20260701`
@@ -872,8 +872,6 @@ A new Article 48a is added, requiring that when substances or mixtures are place
 
 *within* `AN I SCT 1 SCT 1.2 SCT 1.2.1 SCT 1.2.1.6`, `AN I SCT 1 SCT 1.5 SCT 1.5.1`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (a)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (i)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (ii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (iii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (iv)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (v)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (vi)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (vii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (viii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (ix)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (x)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (xi)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (c)`, `AN I SCT 1 SCT 1.6` · *amended by* `32024R2865`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 A new section 1.2.1.6 on fold-out labels is added, setting out required elements for the front page, inner pages and back page of such labels. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_I)
 
 Section 1.5.1.2 is reworded to tie the inner-packaging labelling duty to section 1.5.1.1 and to add signal words and a trade name or designation reference for mixtures alongside the existing pictogram, product identifier and supplier contact details. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_I)
@@ -925,8 +923,6 @@ Section 1.5.2.4.1 is restructured from a single set of three cumulative conditio
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
 *within* `AN II SCT 3 SCT 3.4`, `AN II SCT 5` · *amended by* `32024R2865`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 A new section 3.4 has been added covering supply of hazardous substances or mixtures via refill stations, setting out conditions suppliers must meet such as labelling of the refill station, risk mitigation, staff training, and exclusion of certain hazard classes from refill supply, along with a derogation allowing a single label for several substances with identical label elements. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260701#anx_II)
 

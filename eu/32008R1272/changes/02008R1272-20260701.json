@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 18,
     "unchanged_units": 59,
-    "disputed": 5
+    "disputed": 3
   },
   "counts": {
     "touched": 18,
     "substantive": 18,
     "date_only": 0,
     "textless": 0,
-    "disputed": 5,
+    "disputed": 3,
     "quoted": 0,
     "unexplained": 0
   },
@@ -60,6 +60,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -90,7 +91,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -170,6 +172,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -200,7 +203,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -309,6 +313,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -325,7 +330,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32024R2865 J; 32024R2865 R",
+            "detail": "32024R2865 R; 32024R2865 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -339,7 +344,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -461,6 +467,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -491,7 +498,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -637,6 +645,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -667,7 +676,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -773,6 +783,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -803,7 +814,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -892,6 +904,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -908,7 +921,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32024R2865 J; 32024R2865 R",
+            "detail": "32024R2865 R; 32024R2865 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -922,7 +935,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1044,6 +1058,7 @@
             "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1072,7 +1087,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1206,6 +1222,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -1222,7 +1239,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32024R2865 J; 32024R2865 R",
+            "detail": "32024R2865 R; 32024R2865 J",
             "change_types": [
               "MODIFIED"
             ]
@@ -1236,7 +1253,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1327,6 +1345,7 @@
             "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -1358,7 +1377,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1449,6 +1469,7 @@
             "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -1480,7 +1501,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1554,6 +1576,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -1584,7 +1607,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1676,6 +1700,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -1706,7 +1731,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1830,6 +1856,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -1860,7 +1887,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1950,6 +1978,7 @@
             "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "1997-05-20"
         ],
@@ -1981,7 +2010,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2098,6 +2128,7 @@
             "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -2127,7 +2158,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2199,6 +2231,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -2221,13 +2254,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R2865, 0.951 of its instruction clauses read, 1 dated outside the window, 74 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (36)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2347,6 +2383,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-07-01",
@@ -2369,13 +2406,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R2865, 0.951 of its instruction clauses read, 1 dated outside the window, 74 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (37)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2512,28 +2552,6 @@
         "note": "35 annotations in (2026-05-01, 2026-07-01]",
         "claims": [
           {
-            "location": "AR 42 PA 3a",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 1 SCT 1.2.1.6",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 40 PA 2",
             "change_type": "MODIFIED",
             "in_force": "2026-07-01",
@@ -2545,139 +2563,7 @@
             }
           },
           {
-            "location": "AR 31 PA 1a",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 8",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 4",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 3",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 9 PA 4",
-            "change_type": "MODIFIED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 1 PTA (ca)",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 40 PA 1 ALN 1 PTA (e)",
-            "change_type": "MODIFIED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29 PA 4b",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 29 PA 3",
-            "change_type": "MODIFIED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 31 PA 1",
-            "change_type": "MODIFIED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 1 SCT 1.5.1.2",
-            "change_type": "MODIFIED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 35 PA 2a",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 5 PA 1 PTA (ca)",
+            "location": "AR 42 PA 3a",
             "change_type": "INSERTED",
             "in_force": "2026-07-01",
             "source": "32024R2865 J",
@@ -2699,7 +2585,7 @@
             }
           },
           {
-            "location": "AN I PRT 1 SCT 1.6",
+            "location": "AR 5 PA 7",
             "change_type": "INSERTED",
             "in_force": "2026-07-01",
             "source": "32024R2865 J",
@@ -2710,7 +2596,40 @@
             }
           },
           {
-            "location": "AR 10",
+            "location": "AR 5 PA 8",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN II PRT 3 SCT 3.4",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 3",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 31 PA 1",
             "change_type": "MODIFIED",
             "in_force": "2026-07-01",
             "source": "32024R2865 R",
@@ -2721,7 +2640,7 @@
             }
           },
           {
-            "location": "AR 40 PA 1 ALN 1 PTA (g)",
+            "location": "AN I PRT 1 SCT 1.2.1.6",
             "change_type": "INSERTED",
             "in_force": "2026-07-01",
             "source": "32024R2865 J",
@@ -2732,18 +2651,7 @@
             }
           },
           {
-            "location": "AR 5 PA 5",
-            "change_type": "INSERTED",
-            "in_force": "2026-07-01",
-            "source": "32024R2865 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R2865",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 6 PA 4",
+            "location": "AR 42 PA 1 ALN 3",
             "change_type": "MODIFIED",
             "in_force": "2026-07-01",
             "source": "32024R2865 R",
@@ -2754,10 +2662,10 @@
             }
           },
           {
-            "location": "AR 4 PA 11",
-            "change_type": "INSERTED",
+            "location": "AR 6 PA 3",
+            "change_type": "MODIFIED",
             "in_force": "2026-07-01",
-            "source": "32024R2865 J",
+            "source": "32024R2865 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32024R2865",
@@ -2787,7 +2695,29 @@
             }
           },
           {
-            "location": "AR 31 PA 1b",
+            "location": "AR 25 PA 3",
+            "change_type": "MODIFIED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 4",
+            "change_type": "MODIFIED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 5",
             "change_type": "INSERTED",
             "in_force": "2026-07-01",
             "source": "32024R2865 J",
@@ -2798,7 +2728,18 @@
             }
           },
           {
-            "location": "AR 40 PA 1 ALN 2",
+            "location": "AN I PRT 1 SCT 1.6",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 9 PA 4",
             "change_type": "MODIFIED",
             "in_force": "2026-07-01",
             "source": "32024R2865 R",
@@ -2820,7 +2761,7 @@
             }
           },
           {
-            "location": "AR 42 PA 1 ALN 3",
+            "location": "AN I PRT 1 SCT 1.5.1.2",
             "change_type": "MODIFIED",
             "in_force": "2026-07-01",
             "source": "32024R2865 R",
@@ -2831,7 +2772,7 @@
             }
           },
           {
-            "location": "AR 25 PA 3",
+            "location": "AR 10",
             "change_type": "MODIFIED",
             "in_force": "2026-07-01",
             "source": "32024R2865 R",
@@ -2842,10 +2783,43 @@
             }
           },
           {
-            "location": "AR 5 PA 7",
+            "location": "AR 31 PA 1b",
             "change_type": "INSERTED",
             "in_force": "2026-07-01",
             "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 40 PA 1 ALN 1 PTA (g)",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PA 11",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 40 PA 1 ALN 1 PTA (e)",
+            "change_type": "MODIFIED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32024R2865",
@@ -2864,7 +2838,7 @@
             }
           },
           {
-            "location": "AR 6 PA 3",
+            "location": "AR 29 PA 3",
             "change_type": "MODIFIED",
             "in_force": "2026-07-01",
             "source": "32024R2865 R",
@@ -2875,7 +2849,73 @@
             }
           },
           {
-            "location": "AN II PRT 3 SCT 3.4",
+            "location": "AR 29 PA 4b",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 40 PA 1 ALN 2",
+            "change_type": "MODIFIED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 6 PA 1 PTA (ca)",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 35 PA 2a",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 31 PA 1a",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 4",
+            "change_type": "INSERTED",
+            "in_force": "2026-07-01",
+            "source": "32024R2865 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 5 PA 1 PTA (ca)",
             "change_type": "INSERTED",
             "in_force": "2026-07-01",
             "source": "32024R2865 J",
@@ -2908,6 +2948,7 @@
         "signal": "instruction_parse",
         "available": true,
         "units": [
+          "AR 1",
           "AR 2",
           "AR 4",
           "AR 5",
@@ -2942,10 +2983,25 @@
           "AR 53c",
           "AR 54",
           "AR 54a",
-          "AR 61"
+          "AR 61",
+          "AN I",
+          "AN II",
+          "AN VI",
+          "AN VIII"
         ],
-        "note": "32024R2865, 0.951 of its instruction clauses read, 1 dated outside the window, 74 undated and claimed",
+        "note": "32024R2865, 1.000 of its instruction clauses read, 0 dated outside the window, 81 undated and claimed",
         "claims": [
+          {
+            "location": "AR 1 PA 1",
+            "change_type": "INSERTED",
+            "in_force": null,
+            "source": "AR 001 (1)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
+            }
+          },
           {
             "location": "AR 2",
             "change_type": "MODIFIED",
@@ -3781,6 +3837,50 @@
               "key": "32024R2865",
               "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
             }
+          },
+          {
+            "location": "AN I",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (36)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN II",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (37)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN VI",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (38)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN VIII",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (39)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R2865",
+              "display_name": "Regulation (EU) 2024/2865 of the European Parliament and of the Council of 23 October 2024 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures (Text with EEA relevance)"
+            }
           }
         ],
         "groups": []
@@ -3803,11 +3903,11 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 18,
-        "right_units": 35,
-        "shared": 16,
-        "precision": 0.8888888888888888,
-        "recall": 0.45714285714285713,
-        "f1": 0.6037735849056604,
+        "right_units": 40,
+        "shared": 18,
+        "precision": 1.0,
+        "recall": 0.45,
+        "f1": 0.6206896551724138,
         "kind_mismatches": 0,
         "group_confirmed": 0
       },
@@ -3815,11 +3915,11 @@
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 13,
-        "right_units": 33,
-        "shared": 11,
-        "precision": 0.8461538461538461,
-        "recall": 0.3333333333333333,
-        "f1": 0.47826086956521735,
+        "right_units": 38,
+        "shared": 13,
+        "precision": 1.0,
+        "recall": 0.34210526315789475,
+        "f1": 0.5098039215686275,
         "kind_mismatches": 0,
         "group_confirmed": 2
       }
@@ -3899,60 +3999,11 @@
             ]
           ]
         ]
-      },
-      {
-        "unit": "AN I",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN II",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
       }
     ],
     "metadata_only_units": [],
     "instruction_only_units": [
+      "AR 1",
       "AR 2",
       "AR 13",
       "AR 18",
@@ -3971,7 +4022,9 @@
       "AR 53c",
       "AR 54",
       "AR 54a",
-      "AR 61"
+      "AR 61",
+      "AN VI",
+      "AN VIII"
     ],
     "group_only_units": []
   },
@@ -4055,6 +4108,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 18,
       "repaired": 8,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 18,
+      "repaired": 5,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
