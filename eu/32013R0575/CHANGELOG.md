@@ -418,7 +418,7 @@ The text also removes the earlier paragraphs 7 and 8, which had set out a Commis
 - **Act** `eu:32013R0575` · **In force** 2024-12-24, 2025-01-01 · **Detected** 2026-08-13
 - **Touched** 303 provisions — 301 substantive · 0 date-only · 2 with no text · **28 disputed**
 - **Diff** 44 inserted · 230 modified · 29 deleted · 0 renumbered · 0 deferred · 473 unchanged
-- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20240709` · `v2` = `02013R0575-20250101`
 
 ---
@@ -427,11 +427,7 @@ The text also removes the earlier paragraphs 7 and 8, which had set out a Commis
 
 *within* `AR 4 PA 1 ALN 1 PO 1 PTA (b)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (i)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (ii)`, `AR 4 PA 1 ALN 1 PO 1 PTA (b) PTI (iii)`, `AR 4 PA 1 ALN 1 PO 15`, `AR 4 PA 1 ALN 1 PO 15 PTA (a)`, `AR 4 PA 1 ALN 1 PO 15 PTA (b)`, `AR 4 PA 1 ALN 1 PO 16`, `AR 4 PA 1 ALN 1 PO 16 PTA (a)`, `AR 4 PA 1 ALN 1 PO 16 PTA (b)`, `AR 4 PA 1 ALN 1 PO 20`, `AR 4 PA 1 ALN 1 PO 20 PTA (a)`, `AR 4 PA 1 ALN 1 PO 20 PTA (b)`, `AR 4 PA 1 ALN 1 PO 20 PTA (c)`, `AR 4 PA 1 ALN 1 PO 20 PTA (d)`, `AR 4 PA 1 ALN 1 PO 20a`, `AR 4 PA 1 ALN 1 PO 26`, `AR 4 PA 1 ALN 1 PO 26 PTA (a)`, `AR 4 PA 1 ALN 1 PO 26 PTA (b)`, `AR 4 PA 1 ALN 1 PO 26a`, `AR 4 PA 1 ALN 1 PO 27 PTA (c)`, `AR 4 PA 1 ALN 1 PO 28`, `AR 4 PA 1 ALN 1 PO 35`, `AR 4 PA 1 ALN 1 PO 37`, `AR 4 PA 1 ALN 1 PO 52`, `AR 4 PA 1 ALN 1 PO 52a`, `AR 4 PA 1 ALN 1 PO 52b`, `AR 4 PA 1 ALN 1 PO 52c`, `AR 4 PA 1 ALN 1 PO 52d`, `AR 4 PA 1 ALN 1 PO 52e`, `AR 4 PA 1 ALN 1 PO 52f`, `AR 4 PA 1 ALN 1 PO 52g`, `AR 4 PA 1 ALN 1 PO 52h`, `AR 4 PA 1 ALN 1 PO 52i`, `AR 4 PA 1 ALN 1 PO 54`, `AR 4 PA 1 ALN 1 PO 55`, `AR 4 PA 1 ALN 1 PO 56`, `AR 4 PA 1 ALN 1 PO 58`, `AR 4 PA 1 ALN 1 PO 59`, `AR 4 PA 1 ALN 1 PO 60`, `AR 4 PA 1 ALN 1 PO 60a`, `AR 4 PA 1 ALN 1 PO 74a`, `AR 4 PA 1 ALN 1 PO 75`, `AR 4 PA 1 ALN 1 PO 75 PTA (a)`, `AR 4 PA 1 ALN 1 PO 75 PTA (b)`, `AR 4 PA 1 ALN 1 PO 75 PTA (c)`, `AR 4 PA 1 ALN 1 PO 75 PTA (d)`, `AR 4 PA 1 ALN 1 PO 75a`, `AR 4 PA 1 ALN 1 PO 75b`, `AR 4 PA 1 ALN 1 PO 75c`, `AR 4 PA 1 ALN 1 PO 75d`, `AR 4 PA 1 ALN 1 PO 75e`, `AR 4 PA 1 ALN 1 PO 75f`, `AR 4 PA 1 ALN 1 PO 78`, `AR 4 PA 1 ALN 1 PO 78a`, `AR 4 PA 1 ALN 1 PO 78b`, `AR 4 PA 1 ALN 1 PO 114`, `AR 4 PA 1 ALN 1 PO 126`, `AR 4 PA 1 ALN 1 PO 127 PTA (b)`, `AR 4 PA 1 ALN 1 PO 144`, `AR 4 PA 1 ALN 1 PO 145 PTA (f)`, `AR 4 PA 1 ALN 1 PO 151`, `AR 4 PA 1 ALN 1 PO 152`, `AR 4 PA 1 ALN 1 PO 153`, `AR 4 PA 1 ALN 1 PO 154`, `AR 4 PA 1 ALN 1 PO 155`, `AR 4 PA 1 ALN 1 PO 12`, `AR 4 PA 1 ALN 1 PO 79`, `AR 4 PA 1 ALN 2`, `AR 4 PA 1 ALN 3`, `AR 4 PA 1 ALN 4`, `AR 4 PA 1 ALN 5` · *dates* -1978-07-25 +2002-07-19 +2006-12-20 +2020-06-18 +2021-03-15 · *amended by* `32024R1623`
 
-The definitions of parent undertaking and subsidiary are shortened and now simply cross-reference the control definition instead of citing Directive 83/349/EEC, and the control definition itself is re-based on Article 22 of Directive 2013/34/EU and on Regulation (EC) No 1606/2002 rather than on the earlier directive. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
-
-The credit institution definition's asset-threshold tests add wording about assets of the undertaking and its branches and subsidiaries established in a third country, and add an exclusion for investment firms whose authorisation as a credit institution is waived under Article 8a of Directive 2013/36/EU. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
-
-The financial holding company, financial institution and financial sector entity definitions are rewritten with new multi-condition tests and a new pure industrial holding company definition is inserted, while operational risk, model risk, PD, LGD, conversion factor, funded and unfunded credit protection, cash assimilated instrument and the residential/commercial property-related definitions are reworded and expanded with several newly added numbered points such as legal risk, ICT risk, ESG-related risks, gold bullion, property value, commercial immovable property and ADC/non-ADC exposures. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_4)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02013R0575-20240709`)
 
@@ -9639,6 +9635,8 @@ It also states that the Commission, based on that report and relevant BCBS stand
 *within* `AR 520 ALN 1 PO 3`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The two versions of Article 520(1)(3) are textually identical apart from a trailing stray period after the final sentence, which is removed in the later version. [Art. 520, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_520) [Art. 520, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20250101#art_520)
 
