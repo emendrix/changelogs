@@ -17,7 +17,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 - **Act** `eu:32009R1223` · **In force** 2026-05-18 · **Detected** 2026-09-11
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 46 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20260501` · `v2` = `02009R1223-20260518`
 
 ---
@@ -28,11 +28,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 Table entries: 1 added, 1 amended, 0 removed: Reference number 1597, Reference number 1767
 
-The after text adds a new applicability sentence stating that from 1 January 2027 cosmetic products containing Triphenyl Phosphate and not complying with the restrictions shall not be placed on the Union market, and that from 1 July 2028 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_II)
-
-This sentence does not appear in the before version of Annex II. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_II)
-
-The remainder of the visible text, including the numbered substance list, is unchanged between the two versions, and the comparison is truncated before the full extent of any further differences can be seen. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20260501`)
 
@@ -72,11 +68,7 @@ The remainder of the visible text, including the numbered substance list, is unc
 
 Table entries: 6 added, 3 amended, 0 removed: Reference number 24, Reference number 70, Reference number 75, Reference number 381, Reference number 382, Reference number 383, Reference number 384, Reference number 385, Reference number 386
 
-Two new transitional sentences were added near the end of the general notes, each stating that from 1 January 2027 cosmetic products containing "these substances" and not complying with the restrictions shall not be placed on the Union market, followed by a later date after which they shall not be made available on the market (1 July 2028 in the first sentence and 1 August 2028 in the second). [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
-
-Entry 24, concerning water-soluble zinc salts, was rewritten: the before text listed a short set of substances (zinc acetate, zinc chloride, zinc gluconate, zinc glutamate) with a single 1% zinc limit, while the after text lists additional substances (including zinc citrate and zinc sulphate) with CAS and EC numbers and splits the restriction into separate maximum concentrations for toothpaste for different age groups, mouthwash, and other products. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260501#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
-
-Because both supplied texts are truncated before the end of the Annex, further differences beyond the visible portions cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20260501`)
 
