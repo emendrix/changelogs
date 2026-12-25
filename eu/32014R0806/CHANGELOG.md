@@ -1435,7 +1435,9 @@ The remaining paragraphs on the Board addressing determinations to national reso
 
 **INSERTED · Art. 12a — Application and calculation of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12a is a newly added provision setting out that the Board and national resolution authorities are to ensure entities referred to in Article 12(1) and (3) meet own funds and eligible liabilities requirements at all times, where required under this Article and Articles 12b to 12i. [Art. 12a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12a)
 
@@ -1452,7 +1454,9 @@ It also newly specifies that this requirement is calculated under Article 12d(3)
 
 **INSERTED · Art. 12b — Exemption from the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a newly inserted provision that requires the Board to exempt mortgage credit institutions financed by covered bonds and not permitted to accept deposits under national law from the own funds and eligible liabilities requirement, subject to conditions about their wind-up proceedings and loss-bearing by creditors. [Art. 12b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12b)
 
@@ -1469,7 +1473,9 @@ It also states that institutions exempted from that requirement are not to be in
 
 **INSERTED · Art. 12c — Eligible liabilities for resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12c is an entirely new provision setting out detailed rules on which liabilities count toward the own funds and eligible liabilities of resolution entities, including conditions on debt instruments with embedded derivatives, intragroup issuances, subordination thresholds tied to percentages of total liabilities and risk exposure, and factors the Board must weigh when making related decisions. [Art. 12c, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12c)
 
@@ -1487,7 +1493,9 @@ Article 12c is an entirely new provision setting out detailed rules on which lia
 
 **INSERTED · Art. 12d — Determination of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12d is entirely new text, setting out criteria and formulas the Board uses to determine the minimum requirement for own funds and eligible liabilities for resolution entities and other entities within a resolution group. [Art. 12d, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12d)
 
@@ -1504,7 +1512,9 @@ It covers loss-absorption and recapitalisation amounts, thresholds for entities 
 
 **INSERTED · Art. 12e — Determination of the minimum requirement for own funds and eligible liabilities for resolution entities of G-SIIs and Union material subsidiaries of non-EU G-SIIs** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12e is a newly inserted provision setting out how the minimum requirement for own funds and eligible liabilities under Article 12a(1) is determined for resolution entities that are G-SIIs or part of a G-SII, and for Union material subsidiaries of non-EU G-SIIs, each by reference to specified own funds requirements plus any additional amount set by the Board for that entity. [Art. 12e, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12e)
 
@@ -1525,7 +1535,9 @@ It further states that the Board may impose such an additional requirement only 
 
 **INSERTED · Art. 12f — Application of the minimum requirement for own funds and eligible liabilities to resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12f is an entirely new provision setting out how resolution entities must meet the minimum requirement for own funds and eligible liabilities on a consolidated basis at the resolution group level. [Art. 12f, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12f)
 
@@ -1541,7 +1553,9 @@ It further describes how the Board, together with the group-level resolution aut
 
 **INSERTED · Art. 12g — Application of the minimum requirement for own funds and eligible liabilities to entities that are not themselves resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12g is a new provision setting out how institutions that are subsidiaries of a resolution entity, but are not themselves resolution entities, must comply with own funds and eligible liabilities requirements, including on an individual or consolidated basis depending on the case described. [Art. 12g, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12g)
 
@@ -1559,7 +1573,9 @@ It further specifies the categories of liabilities and own funds that can be use
 
 **INSERTED · Art. 12h — Waiver of the minimum requirement for own funds and eligible liabilities applied to entities that are not themselves resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12h is a newly added provision setting out conditions under which the Board may waive the minimum own funds and eligible liabilities requirement for a subsidiary that is not itself a resolution entity. [Art. 12h, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12h)
 
@@ -1580,7 +1596,9 @@ It sets two distinct sets of conditions for such a waiver: one applying where th
 
 **INSERTED · Art. 12i — Waiver for a central body and credit institutions permanently affiliated to a central body** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 This is a new article giving the Board the possibility to partially or fully waive the application of Article 12g for a central body or a credit institution permanently affiliated to a central body, subject to a set of conditions covering common supervision, joint liability or guarantee arrangements, consolidated monitoring of own funds and liquidity, the central body's power to instruct affiliated institutions, compliance with the requirement in Article 12f(3), and the absence of impediments to prompt transfer of funds within the resolution group. [Art. 12i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12i)
 
@@ -1598,7 +1616,9 @@ This is a new article giving the Board the possibility to partially or fully wai
 
 **INSERTED · Art. 12j — Breaches of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Article 12j is new text setting out how a breach of the minimum requirement for own funds and eligible liabilities is to be addressed, listing powers under Articles 10, 10a, 104 of Directive 2013/36/EU, early intervention under Article 13, and administrative penalties under Articles 110 and 111 of Directive 2014/59/EU, alongside a possible failing-or-likely-to-fail assessment under Article 18. [Art. 12j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12j)
 
@@ -1619,7 +1639,9 @@ It also adds a requirement that the Board, resolution authorities, and competent
 
 **INSERTED · Art. 12k — Transitional and post-resolution arrangements** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32019R0877`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 12k has been added, setting out transitional periods and post-resolution arrangements for entities to meet own funds and eligible liabilities requirements, including deadlines of 1 January 2022 and 1 January 2024 and provisions for setting, communicating and revising intermediate target levels. [Art. 12k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20201228#art_12k)
 

@@ -352,7 +352,7 @@
       "key": "32014R0806",
       "title": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010",
       "index": "eu/32014R0806/index.json",
-      "index_sha256": "1108111febcbb3140baaee7f3d99b18bdc75bbe4dc8d2ec0786c868025dca836",
+      "index_sha256": "1dba690c9f020ce1ab95dc7dae2b3b092ec8ac9b33a349dac9afdc30d52c9cfb",
       "events": 7,
       "changes": 62,
       "provisions": 45,
@@ -360,7 +360,7 @@
       "newest_version": "02014R0806-20260611",
       "newest_in_force": "2026-06-11",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
