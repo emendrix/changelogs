@@ -1819,7 +1819,7 @@ Both texts are truncated before the end of the Annex's substance table, so no fu
 - **Act** `eu:32009R1223` · **In force** 2021-06-17 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20210526` · `v2` = `02009R1223-20210617`
 
 ---
@@ -1870,9 +1870,7 @@ Table entries: 0 added, 0 amended, 1 removed: Reference number 1427
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 98
 
-Both the before and after versions of Annex III shown here are truncated at the same point, with the visible text being identical up to that cut, so no textual difference can be identified within the portion provided. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210526#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III)
-
-Any difference between the two versions must lie beyond the point where each text was cut off, and that omitted material is not available to describe. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20210617#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20210526`)
 
