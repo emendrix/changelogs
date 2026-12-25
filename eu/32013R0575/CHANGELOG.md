@@ -21822,6 +21822,8 @@ The paragraphs describing the Commission's reporting duty by 31 December 2015 an
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32019R0630R(02)), not as an amendment.*
+
 The sentence on full and timely repayment in Article 47a(6) changed from stating that repayment shall not be considered likely unless the obligor has executed regular and timely payments of the specified amounts, to stating that repayment may be considered likely where the obligor has executed such payments. [Art. 47a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_47a) [Art. 47a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20200627#art_47a)
 
 *before* (`02013R0575-20191225`)
