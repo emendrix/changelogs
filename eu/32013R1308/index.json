@@ -15,10 +15,10 @@
         "2029-08-19",
         "2030-03-19"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32013R1308/changes/02013R1308-20300319.json",
-      "sha256": "c810527028d15068666045c14715ef3501c4901b7d33fe69b2606315c8bb341d",
+      "sha256": "1a3099aab78d2b4a4964203fb78b3406dffa186029b9a8f67607c0f173435ff4",
       "diff_only": false,
       "counts": {
         "touched": 9,
@@ -37,6 +37,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -6380,7 +6384,9 @@
         "disputed": true,
         "dispute_reason": "metadata_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32021R2117R(12)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",

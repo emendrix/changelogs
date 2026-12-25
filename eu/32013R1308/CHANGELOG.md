@@ -28,6 +28,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
+*The consolidated text marks every new edit here as a correction (32021R2117R(12)), not as an amendment.*
+
 The footnote identifying the referenced strategic plans regulation now attributes it to Regulation (EU) 2021/2115 instead of Regulation (EU) 2021/2116, and its repealing clause now reads as repealing Regulations (EU) No 1305/2013 and (EU) No 1307/2013 rather than naming them as separate regulations of the European Parliament and of the Council. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
 
 The page reference in the Official Journal citation changed from "p1" to "p. 1", and the word "Common" in the title of the agricultural policy was changed to lowercase "common". [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20260818#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20300319#art_3)
