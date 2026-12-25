@@ -531,7 +531,7 @@ Both texts are cut off before the end of the Annex, so no comparison can be made
 - **Act** `eu:32006R1907` · **In force** 2024-06-06 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20231201` · `v2` = `02006R1907-20240606`
 
 ---
@@ -542,9 +542,7 @@ Both texts are cut off before the end of the Annex, so no comparison can be made
 
 Table entries: 0 added, 2 amended, 0 removed: Entry 70, Entry 75
 
-The list of referenced Union acts following the introductory paragraph of Annex XVII has gained an additional entry citing Regulation (EC) No 1223/2009 on cosmetic products, described as a recast, which was not present in the earlier list. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
-
-Both versions are cut short before the full set of entries could be compared, so any further differences beyond this added reference citation cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20240606#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20231201#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20231201`)
 
