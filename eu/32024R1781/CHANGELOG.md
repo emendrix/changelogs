@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32024R1781` → `02024R1781-20240628`
 
 - **Act** `eu:32024R1781` · **In force** not stated · **Detected** 2026-09-05
-- **Touched** 7 provisions — 7 substantive · 0 date-only · **0 disputed**
+- **Touched** 7 provisions — 7 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 7 modified · 0 deleted · 0 renumbered · 0 deferred · 81 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32024R1781` · `v2` = `02024R1781-20240628`
@@ -25,6 +25,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 **MODIFIED · Art. 10 — Requirements for the digital product passport** · applies from: unchanged
 
 *within* `AR 10 PA 1 ALN 1 PTA (d)`
+
+*The consolidated text marks every new edit here as a correction (32024R1781R(02)), not as an amendment.*
 
 The only change in point (d) is a spelling correction of the word previously written as "vender" to "vendor", with no change to the surrounding requirement. [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_10)
 
@@ -58,6 +60,8 @@ The only change in point (d) is a spelling correction of the word previously wri
 
 *within* `AR 20 ALN 2 PTA (d)`
 
+*The consolidated text marks every new edit here as a correction (32024R1781R(02)), not as an amendment.*
+
 Point (d) of Article 20 has been expanded from a brief reference to setting priorities under Article 26 into a more detailed description of setting priorities with regard to unsold consumer products for which a prohibition of destruction by economic operators is to be considered under Article 18(3), with particular mention of electrical and electronic equipment when first identifying those unsold consumer products. [Art. 20, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781#art_20) [Art. 20, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_20)
 
 *before* (`32024R1781`)
@@ -86,6 +90,8 @@ Point (d) of Article 20 has been expanded from a brief reference to setting prio
 
 *within* `AR 41 PA 4 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32024R1781R(02)), not as an amendment.*
+
 In paragraph 4, the cross-reference to the EU Ecolabel criteria provision has been changed from Article 16(2) of Regulation (EC) No 66/2010 to Article 8 of that Regulation. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781#art_41) [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_41)
 
 *before* (`32024R1781`)
@@ -109,6 +115,8 @@ In paragraph 4, the cross-reference to the EU Ecolabel criteria provision has be
 **MODIFIED · Art. 65 — Green public procurement** · applies from: unchanged
 
 *within* `AR 65 PA 3 ALN 5`
+
+*The consolidated text marks every new edit here as a correction (32024R1781R(02)), not as an amendment.*
 
 In the fifth subparagraph on targets, the phrase referring to the most environmentally sustainable products as referred to in the fourth subparagraph has been shortened to simply refer to the most environmentally sustainable products, removing the cross-reference to the fourth subparagraph. [Art. 65, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781#art_65) [Art. 65, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_65)
 
@@ -136,6 +144,8 @@ In the fifth subparagraph on targets, the phrase referring to the most environme
 
 *within* `AR 69 PA 5 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32024R1781R(02)), not as an amendment.*
+
 In paragraph 5, the phrase describing the non-compliance and the risk involved was changed from referring to "the non-compliance involved" to referring to "the risk involved". [Art. 69, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781#art_69) [Art. 69, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_69)
 
 *before* (`32024R1781`)
@@ -162,6 +172,8 @@ In paragraph 5, the phrase describing the non-compliance and the risk involved w
 
 *within* `AR 77 ALN 1`, `AR 77 ALN 1 PO 27`
 
+*The consolidated text marks every new edit here as a correction (32024R1781R(01)), not as an amendment.*
+
 The regulation number referenced in point (27) of Annex I to Directive (EU) 2020/1828 is changed from 2024/1726 to 2024/1781. [Art. 77, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781#art_77) [Art. 77, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_77)
 
 Correspondingly, the Official Journal reference and ELI link for that regulation are updated to match the new number, 2024/1781. [Art. 77, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_77)
@@ -183,6 +195,8 @@ Correspondingly, the Official Journal reference and ELI link for that regulation
 **MODIFIED · Art. 78 — Amendment of Regulation (EU) 2023/1542** · applies from: unchanged
 
 *within* `AR 78 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32024R1781R(01)), not as an amendment.*
 
 The reference to the regulation cited in the added paragraph 10 was changed from Regulation (EU) 2024/1726 to Regulation (EU) 2024/1781, including the corresponding OJ reference and ELI link. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781#art_78) [Art. 78, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1781-20240628#art_78)
 
