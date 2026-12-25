@@ -2795,7 +2795,7 @@ The earlier text contained no equivalent paragraphs 1a to 1d, moving directly fr
 ### `02012R0648-20191218` → `02012R0648-20200101`
 
 - **Act** `eu:32012R0648` · **In force** 2020-01-01 · **Detected** 2026-08-13
-- **Touched** 40 provisions — 39 substantive · 1 date-only · 0 with no text · **2 disputed**
+- **Touched** 40 provisions — 39 substantive · 1 date-only · 0 with no text · **0 disputed**
 - **Diff** 25 inserted · 14 modified · 0 deleted · 0 renumbered · 1 deferred · 86 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02012R0648-20191218` · `v2` = `02012R0648-20200101`
@@ -3708,8 +3708,6 @@ The date by which ESMA must assess staffing and resource needs and submit its re
 
 *amended by* `32019R2099`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says INSERTED, the instruction parse says MODIFIED
-
 A new Annex III has been added, setting out a categorized list of infringements referred to in Article 25j(1), grouped under headings covering capital requirements, organisational requirements or conflicts of interest, operational requirements, transparency and availability of information, and obstacles to supervisory activities. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#anx_III)
 
 Each listed item describes a specific infringement by a Tier 2 CCP, or in some cases any CCP, of a named article and paragraph of the Regulation, paired with a description of the conduct that constitutes that infringement. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#anx_III)
@@ -3729,8 +3727,6 @@ Each listed item describes a specific infringement by a Tier 2 CCP, or in some c
 **INSERTED · Annex IV — List of the coefficients linked to aggravating and mitigating factors for the application of Article 25j(3)** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2099`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex IV is newly added, setting out a list of coefficients tied to aggravating and mitigating factors used when applying Article 25j(3), including separate coefficient lists for aggravating factors such as repeated, prolonged, systemic, intentional, uncooperative or unremedied infringements, and for mitigating factors such as short-duration infringements, preventive measures, prompt disclosure to ESMA, or voluntary corrective action. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20200101#anx_IV)
 

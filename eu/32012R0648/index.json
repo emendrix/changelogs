@@ -355,17 +355,17 @@
       "in_force": [
         "2020-01-01"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32012R0648/changes/02012R0648-20200101.json",
-      "sha256": "244d0266ee78a17a37ca531d942c42a0104ad00f511027325d7cbf9248b11ab9",
+      "sha256": "09a48b17357a2f2dfdd5a2027348a06b8d72842ae789a49cf8539b5585884508",
       "diff_only": false,
       "counts": {
         "touched": 40,
         "substantive": 39,
         "date_only": 1,
         "textless": 0,
-        "disputed": 2,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 0
       },
@@ -389,6 +389,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -1007,8 +1011,8 @@
         "version": "02012R0648-20200101",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "kind_mismatch",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
@@ -1035,14 +1039,14 @@
         "version": "02012R0648-20200101",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "after",
         "in_force": "2020-01-01",
