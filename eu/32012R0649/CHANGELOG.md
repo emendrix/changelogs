@@ -190,7 +190,7 @@ Part 2 of the Annex, covering mercury and mercury-added products, remains identi
 - **Act** `eu:32012R0649` · **In force** 2025-03-01 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 36 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02012R0649-20231101` · `v2` = `02012R0649-20250301`
 
 ---
@@ -201,11 +201,7 @@ Part 2 of the Annex, covering mercury and mercury-added products, remains identi
 
 Table entries: 83 added, 4 amended, 1 removed: "1,2-benzenedicarboxylic acid, di-C6-10-alkyl esters or mixed decyl and hexyl and octyl diesters", "1,2-Benzenedicarboxylic acid, dihexyl ester, branched and linear", "Abamectin", "Acrolein", "Asulam-sodium", "Bendiocarb", "Benfluralin", "Benthiavalicarb", "Calcium phosphide", "Chloridazon" and 78 more
 
-The chemical lists in Parts 1 and 2 of the Annex have been expanded with numerous additional entries, including substances such as Abamectin, Acrolein, Asulam-sodium, Bendiocarb, Benfluralin, Benthiavalicarb, Calcium phosphide, Chloridazon, Chlorsulfuron, Clofentezine, d-Allethrin, Difenacoum, Dihexyl phthalate, Dimethomorph, Dimoxystrobin, Fenpropimorph, Flusilazole, Fuberidazole, Ioxynil, Ipconazole, Mepanipyrim, Methylene dithiocyanate, Metiram, Molinate, Oxadiazon, Oxamyl, Penflufen, Profenofos, Quinoclamine, Silver copper zeolite, Silver sodium hydrogen zirconium phosphate, Silver zeolite, S-metolachlor, Sodium perborate, Sodium peroxometaborate, Spirotetramat, Tralkoxydim, Triadimenol and Triflusulfuron-methyl, each with their CAS, EC and CN code details and subcategory/use-limitation codes. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
-
-Several existing entries also have added companion substances listed alongside them, such as the addition of 1,2-Benzenedicarboxylic acid dihexyl ester and the di-C6-10-alkyl ester mixture following the existing phthalate ester entries, and the Use limitation code for Warfarin in Part 1 and Zineb in Part 1 has been changed. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20231101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
-
-Part 3 in the earlier text listed Mercury compounds and Toxaphene among the chemicals subject to the PIC procedure, but the later text as shown is truncated before reaching these entries, so no comparison can be made for the remainder of Part 3. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20231101#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02012R0649-20231101`)
 

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 0,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 1
   },
   "changes": [
     {
@@ -3788,6 +3788,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-03-01",
@@ -3816,97 +3817,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The chemical lists in Parts 1 and 2 of the Annex have been expanded with numerous additional entries, including substances such as Abamectin, Acrolein, Asulam-sodium, Bendiocarb, Benfluralin, Benthiavalicarb, Calcium phosphide, Chloridazon, Chlorsulfuron, Clofentezine, d-Allethrin, Difenacoum, Dihexyl phthalate, Dimethomorph, Dimoxystrobin, Fenpropimorph, Flusilazole, Fuberidazole, Ioxynil, Ipconazole, Mepanipyrim, Methylene dithiocyanate, Metiram, Molinate, Oxadiazon, Oxamyl, Penflufen, Profenofos, Quinoclamine, Silver copper zeolite, Silver sodium hydrogen zirconium phosphate, Silver zeolite, S-metolachlor, Sodium perborate, Sodium peroxometaborate, Spirotetramat, Tralkoxydim, Triadimenol and Triflusulfuron-methyl, each with their CAS, EC and CN code details and subcategory/use-limitation codes.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20250301",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I",
-              "label": "Annex I, 02012R0649-20250301"
-            }
-          ]
-        },
-        {
-          "text": "Several existing entries also have added companion substances listed alongside them, such as the addition of 1,2-Benzenedicarboxylic acid dihexyl ester and the di-C6-10-alkyl ester mixture following the existing phthalate ester entries, and the Use limitation code for Warfarin in Part 1 and Zineb in Part 1 has been changed.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20231101",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20231101#anx_I",
-              "label": "Annex I, 02012R0649-20231101"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20250301",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I",
-              "label": "Annex I, 02012R0649-20250301"
-            }
-          ]
-        },
-        {
-          "text": "Part 3 in the earlier text listed Mercury compounds and Toxaphene among the chemicals subject to the PIC procedure, but the later text as shown is truncated before reaching these entries, so no comparison can be made for the remainder of Part 3.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20231101",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20231101#anx_I",
-              "label": "Annex I, 02012R0649-20231101"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0649",
-                  "display_name": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast)  Text with EEA relevance"
-                },
-                "version": "02012R0649-20250301",
-                "location": "AN I"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0649-20250301#anx_I",
-              "label": "Annex I, 02012R0649-20250301"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -4087,6 +4005,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-03-01",
@@ -4115,7 +4034,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4193,7 +4113,8 @@
           "AN V"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -4292,14 +4213,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "32024R3199, 0.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed, nothing claimed in this window, so this signal has no reading of it",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -4312,12 +4235,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -4449,6 +4374,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
