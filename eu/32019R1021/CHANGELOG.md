@@ -17,7 +17,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 - **Act** `eu:32019R1021` · **In force** 2026-11-23, 2026-12-16 · **Detected** 2026-12-02
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 27 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02019R1021-20260930` · `v2` = `02019R1021-20261216`
 
 ---
@@ -134,11 +134,7 @@ The remainder of paragraph 1 and paragraphs 2 through 5 are unchanged between th
 
 Table entries: 2 added, 0 amended, 0 removed: "Long chain perfluorocarboxylic acids (C9-C21 PFCAs), their salts and related compounds", "Medium-chain chlorinated paraffins (MCCPs)"
 
-The AFTER text adds a reference to Council Directive 98/24/EC of 7 April 1998 on the protection of the health and safety of workers from risks related to chemical agents at work to the list of referenced instruments at the start of Part A. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
-
-The AFTER text also inserts an entirely new substance entry, for Long chain perfluorocarboxylic acids (C9-C21 PFCAs), their salts and related compounds, with its own identity numbers and a set of specific exemptions and concentration limits, which does not appear in the BEFORE text. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260930#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
-
-The AFTER text is cut off partway through the exemptions for this new entry, so the remainder of that entry and any further changes following it cannot be described. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20261216#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02019R1021-20260930`)
 
