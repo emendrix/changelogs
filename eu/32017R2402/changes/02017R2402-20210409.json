@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -68,6 +68,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2019-11-27"
@@ -101,7 +102,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -190,6 +192,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2015-05-20",
@@ -224,7 +227,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -330,6 +334,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -360,7 +365,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -439,6 +445,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2018-07-18"
         ],
@@ -474,7 +481,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -580,6 +588,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -610,7 +619,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -697,6 +707,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -727,7 +738,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -796,6 +808,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -826,7 +839,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -927,6 +941,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2021-06-01",
@@ -961,7 +976,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1033,6 +1049,7 @@
             "display_name": "Regulation (EU) 2021/557 of the European Parliament and of the Council of 31 March 2021 amending Regulation (EU) 2017/2402 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation to help the recovery from the COVID-19 crisis (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -1064,7 +1081,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1136,6 +1154,7 @@
             "display_name": "Regulation (EU) 2021/557 of the European Parliament and of the Council of 31 March 2021 amending Regulation (EU) 2017/2402 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation to help the recovery from the COVID-19 crisis (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -1167,7 +1186,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1220,6 +1240,7 @@
             "display_name": "Regulation (EU) 2021/557 of the European Parliament and of the Council of 31 March 2021 amending Regulation (EU) 2017/2402 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation to help the recovery from the COVID-19 crisis (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -1251,7 +1272,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1323,6 +1345,7 @@
             "display_name": "Regulation (EU) 2021/557 of the European Parliament and of the Council of 31 March 2021 amending Regulation (EU) 2017/2402 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation to help the recovery from the COVID-19 crisis (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -1354,7 +1377,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1444,6 +1468,7 @@
             "display_name": "Regulation (EU) 2021/557 of the European Parliament and of the Council of 31 March 2021 amending Regulation (EU) 2017/2402 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation to help the recovery from the COVID-19 crisis (Text with EEA relevance)"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -1475,7 +1500,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1537,6 +1563,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2018-07-18"
         ],
@@ -1572,7 +1599,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1691,6 +1719,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -1721,7 +1750,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1808,6 +1838,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2019-01-18"
         ],
@@ -1844,7 +1875,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1923,6 +1955,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -1953,7 +1986,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2061,6 +2095,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2022-12-31"
@@ -2094,7 +2129,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2202,6 +2238,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -2232,7 +2269,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2304,6 +2342,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -2335,7 +2374,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2392,6 +2432,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -2422,7 +2463,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2513,6 +2555,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -2544,7 +2587,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2597,6 +2641,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-09",
@@ -2628,7 +2673,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2705,6 +2751,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2017-06-14"
@@ -2738,7 +2785,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3462,10 +3510,9 @@
           "AR 45",
           "AR 45a",
           "AR 46",
-          "SCT 1",
           "AN II"
         ],
-        "note": "32021R0557, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "note": "32021R0557, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 2",
@@ -3582,17 +3629,6 @@
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (6)",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0557",
-              "display_name": "Regulation (EU) 2021/557 of the European Parliament and of the Council of 31 March 2021 amending Regulation (EU) 2017/2402 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation to help the recovery from the COVID-19 crisis (Text with EEA relevance)"
-            }
-          },
-          {
-            "location": "SCT 1",
-            "change_type": "MODIFIED",
-            "in_force": null,
-            "source": "AR 001 (7)",
             "amending_act": {
               "corpus": "eu",
               "key": "32021R0557",
@@ -3972,11 +4008,11 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 24,
-        "right_units": 26,
+        "right_units": 25,
         "shared": 24,
         "precision": 1.0,
-        "recall": 0.9230769230769231,
-        "f1": 0.9600000000000001,
+        "recall": 0.96,
+        "f1": 0.9795918367346939,
         "kind_mismatches": 0,
         "group_confirmed": 0
       },
@@ -3984,11 +4020,11 @@
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 19,
-        "right_units": 21,
+        "right_units": 20,
         "shared": 19,
         "precision": 1.0,
-        "recall": 0.9047619047619048,
-        "f1": 0.9500000000000001,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
         "kind_mismatches": 0,
         "group_confirmed": 5
       }
@@ -3996,7 +4032,6 @@
     "disagreements": [],
     "metadata_only_units": [],
     "instruction_only_units": [
-      "SCT 1",
       "AN II"
     ],
     "group_only_units": []
@@ -4095,6 +4130,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 24,
       "repaired": 7,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 24,
+      "repaired": 0,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
