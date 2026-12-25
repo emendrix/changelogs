@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -55,6 +55,7 @@
           "AR 9 PA 1c",
           "AR 9 PA 1d"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -62,6 +63,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-06-18",
@@ -92,7 +94,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -175,7 +178,8 @@
           "AR 9"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -186,7 +190,7 @@
         "note": "4 annotations in (2020-01-01, 2020-06-18]",
         "claims": [
           {
-            "location": "AR 9 PA 1d",
+            "location": "AR 9 PA 1c",
             "change_type": "INSERTED",
             "in_force": "2020-06-18",
             "source": "32019R0834 J",
@@ -208,7 +212,7 @@
             }
           },
           {
-            "location": "AR 9 PA 1c",
+            "location": "AR 9 PA 1b",
             "change_type": "INSERTED",
             "in_force": "2020-06-18",
             "source": "32019R0834 J",
@@ -219,7 +223,7 @@
             }
           },
           {
-            "location": "AR 9 PA 1b",
+            "location": "AR 9 PA 1d",
             "change_type": "INSERTED",
             "in_force": "2020-06-18",
             "source": "32019R0834 J",
@@ -229,7 +233,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -260,9 +265,10 @@
           "AR 82",
           "AR 85",
           "AR 86",
-          "AR 89"
+          "AR 89",
+          "AN I"
         ],
-        "note": "32019R0834, 0.981 of its instruction clauses read, 0 dated outside the window, 53 undated and claimed",
+        "note": "32019R0834, 1.000 of its instruction clauses read, 0 dated outside the window, 54 undated and claimed",
         "claims": [
           {
             "location": "AR 2 PO 8",
@@ -846,8 +852,20 @@
               "key": "32019R0834",
               "display_name": "Regulation (EU) 2019/834 of the European Parliament and of the Council of 20 May 2019 amending Regulation (EU) No 648/2012 as regards the clearing obligation, the suspension of the clearing obligation, the reporting requirements, the risk-mitigation techniques for OTC derivative contracts not cleared by a central counterparty, the registration and supervision of trade repositories and the requirements for trade repositories (Text with EEA relevance.)"
             }
+          },
+          {
+            "location": "AN I",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (27)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R0834",
+              "display_name": "Regulation (EU) 2019/834 of the European Parliament and of the Council of 20 May 2019 amending Regulation (EU) No 648/2012 as regards the clearing obligation, the suspension of the clearing obligation, the reporting requirements, the risk-mitigation techniques for OTC derivative contracts not cleared by a central counterparty, the registration and supervision of trade repositories and the requirements for trade repositories (Text with EEA relevance.)"
+            }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -860,29 +878,32 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 1,
-        "right_units": 26,
+        "right_units": 27,
         "shared": 1,
         "precision": 1.0,
-        "recall": 0.038461538461538464,
-        "f1": 0.07407407407407407,
-        "kind_mismatches": 0
+        "recall": 0.037037037037037035,
+        "f1": 0.07142857142857142,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 1,
-        "right_units": 26,
+        "right_units": 27,
         "shared": 1,
         "precision": 1.0,
-        "recall": 0.038461538461538464,
-        "f1": 0.07407407407407407,
-        "kind_mismatches": 0
+        "recall": 0.037037037037037035,
+        "f1": 0.07142857142857142,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
@@ -912,8 +933,10 @@
       "AR 82",
       "AR 85",
       "AR 86",
-      "AR 89"
-    ]
+      "AR 89",
+      "AN I"
+    ],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -981,6 +1004,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 26,
       "repaired": 25,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 0,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
