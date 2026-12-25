@@ -1443,7 +1443,7 @@ In the description of Product-type 4, the phrasing describing products used to i
 ### `32012R0528` → `02012R0528-20130923`
 
 - **Act** `eu:32012R0528` · **In force** 2013-08-20, 2013-09-01 · **Detected** 2026-09-04
-- **Touched** 4 provisions — 3 substantive · 1 date-only · **3 disputed**
+- **Touched** 4 provisions — 1 substantive · 1 date-only · 2 with no text · **3 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 1 deferred · 102 unchanged
 - **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `32012R0528` · `v2` = `02012R0528-20130923`
@@ -1478,7 +1478,7 @@ All other text in Article 89, including the remaining paragraphs on transitional
 
 *amended by* `32014R0334`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships as `disputed`.*
 
@@ -1488,7 +1488,7 @@ All other text in Article 89, including the remaining paragraphs on transitional
 
 *amended by* `32014R0334`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships as `disputed`.*
 
@@ -1498,7 +1498,7 @@ All other text in Article 89, including the remaining paragraphs on transitional
 
 *within* `AN III` · *dates* +2013-09-01
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 A new point 2.5 has been added to the identity-of-the-biocidal-product sections of both the chemical products title and the micro-organisms title, requiring evidence of technical equivalence where the active substance was manufactured at different locations, by different processes, or from different starting materials than the substance evaluated for approval. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20130923#anx_III)
 
