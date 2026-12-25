@@ -925,7 +925,7 @@ Entry 46 (6-Methylcoumarin) now carries an added labelling condition requiring t
 - **Act** `eu:32009R1223` · **In force** 2022-12-01, 2022-12-17 · **Detected** 2026-08-13
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 46 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20221006` · `v2` = `02009R1223-20221217`
 
 ---
@@ -976,11 +976,7 @@ Table entries: 14 added, 1 amended, 0 removed: Reference number 1680, Reference 
 
 Table entries: 3 added, 1 amended, 0 removed: Reference number 22, Reference number 324, Reference number 325, Reference number 326
 
-The introductory notes section gains two new dated transitional statements, one tied to 1 July 2023 and 1 January 2024 for a substance's placement and availability on the Union market, and another using the same two dates specifically for non-oxidative hair dye products. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
-
-A new cross-reference note is also added directing to Annex IV, entry No 82, for use of a substance as a colorant. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
-
-Within entry 22, the wording on eyelash colouring is tightened by dropping the words "or eyebrows" from the instruction not to use the substance to dye eyelashes, while the surrounding table entries and restrictions are otherwise unchanged in the visible text, which is truncated before the comparison can continue further. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221006#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20221217#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20221006`)
 
@@ -1025,6 +1021,8 @@ Within entry 22, the wording on eyelash colouring is tightened by dropping the w
 *within* `AN V`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 Table entries: 0 added, 1 amended (1 only in spacing, dash forms or accents), 0 removed: Reference number 51
 
