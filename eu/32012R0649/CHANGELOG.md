@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02012R0649-20250301` → `02012R0649-20261001`
 
 - **Act** `eu:32012R0649` · **In force** 2026-10-01 · **Detected** 2026-09-11
-- **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 36 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02012R0649-20250301` · `v2` = `02012R0649-20261001`
@@ -69,8 +69,6 @@ The text provided is truncated before the end of Part 3, so further differences 
 **MODIFIED · Annex V — Chemicals and articles subject to export ban** · applies from: unchanged
 
 *within* `AN V` · *amended by* `32026R1278`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table entries: 3 added, 0 amended, 0 removed: "2-(2H-benzotriazol-2-yl)-4,6-di-tert-pentylphenol (UV-328)", "Dechlorane Plus", "Methoxychlor"
 

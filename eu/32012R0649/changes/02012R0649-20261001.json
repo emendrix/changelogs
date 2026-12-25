@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 2,
     "unchanged_units": 36,
-    "disputed": 1
+    "disputed": 0
   },
   "counts": {
     "touched": 2,
     "substantive": 2,
     "date_only": 0,
     "textless": 0,
-    "disputed": 1,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -2663,6 +2663,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-10-01",
@@ -2686,14 +2687,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 002",
+            "detail": "AR 001 (1); AR 002",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2985,6 +2987,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2026-10-01",
@@ -3007,13 +3010,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32026R1278, 0.333 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (2)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3110,7 +3116,8 @@
           "AN V"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -3122,7 +3129,7 @@
         "note": "7 annotations in (2025-03-01, 2026-10-01]",
         "claims": [
           {
-            "location": "AN I PRT 3 TAB TXT",
+            "location": "AN I PRT 1 TAB TXT",
             "change_type": "MODIFIED",
             "in_force": "2026-10-01",
             "source": "32026R1278 R",
@@ -3133,10 +3140,32 @@
             }
           },
           {
-            "location": "AN I PRT 1 TAB TXT",
+            "location": "AN I PRT 3 TAB TXT",
             "change_type": "INSERTED",
             "in_force": "2026-10-01",
             "source": "32026R1278 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1278",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 TAB TXT",
+            "change_type": "INSERTED",
+            "in_force": "2026-10-01",
+            "source": "32026R1278 J",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1278",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AN I PRT 2 TAB TXT",
+            "change_type": "DELETED",
+            "in_force": "2026-10-01",
+            "source": "32026R1278 DEL",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R1278",
@@ -3155,29 +3184,7 @@
             }
           },
           {
-            "location": "AN I PRT 2 TAB TXT",
-            "change_type": "INSERTED",
-            "in_force": "2026-10-01",
-            "source": "32026R1278 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32026R1278",
-              "display_name": null
-            }
-          },
-          {
             "location": "AN I PRT 3 TAB TXT",
-            "change_type": "INSERTED",
-            "in_force": "2026-10-01",
-            "source": "32026R1278 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32026R1278",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AN I PRT 1 TAB TXT",
             "change_type": "MODIFIED",
             "in_force": "2026-10-01",
             "source": "32026R1278 R",
@@ -3188,26 +3195,50 @@
             }
           },
           {
-            "location": "AN I PRT 2 TAB TXT",
-            "change_type": "DELETED",
+            "location": "AN I PRT 1 TAB TXT",
+            "change_type": "INSERTED",
             "in_force": "2026-10-01",
-            "source": "32026R1278 DEL",
+            "source": "32026R1278 J",
             "amending_act": {
               "corpus": "eu",
               "key": "32026R1278",
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": true,
         "units": [
-          "AN I"
+          "AN I",
+          "AN V"
         ],
-        "note": "32026R1278, 0.333 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "note": "32026R1278, 1.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
+          {
+            "location": "AN I",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (1)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1278",
+              "display_name": "Commission Delegated Regulation (EU) 2026/1278 of 9 June 2026 amending and correcting Regulation (EU) No 649/2012 of the European Parliament and of the Council as regards the listing of pesticides and industrial chemicals"
+            }
+          },
+          {
+            "location": "AN V",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (2)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32026R1278",
+              "display_name": "Commission Delegated Regulation (EU) 2026/1278 of 9 June 2026 amending and correcting Regulation (EU) No 649/2012 of the European Parliament and of the Council as regards the listing of pesticides and industrial chemicals"
+            }
+          },
           {
             "location": "AN I PRT 3",
             "change_type": "MODIFIED",
@@ -3219,7 +3250,8 @@
               "display_name": "Commission Delegated Regulation (EU) 2026/1278 of 9 June 2026 amending and correcting Regulation (EU) No 649/2012 of the European Parliament and of the Council as regards the listing of pesticides and industrial chemicals"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -3232,60 +3264,38 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 2,
-        "right_units": 1,
-        "shared": 1,
-        "precision": 0.5,
+        "right_units": 2,
+        "shared": 2,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.6666666666666666,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 2,
-        "right_units": 1,
-        "shared": 1,
-        "precision": 0.5,
+        "right_units": 2,
+        "shared": 2,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.6666666666666666,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AN V",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -3347,6 +3357,20 @@
         "schema_repairs": 1
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
