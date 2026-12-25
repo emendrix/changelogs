@@ -356,7 +356,7 @@ The definition of "Missiles" was changed by adding category reference 2 to its l
 - **Act** `eu:32021R0821` · **In force** 2023-01-12 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02021R0821-20220505` · `v2` = `02021R0821-20230112`
 
 ---
@@ -365,11 +365,7 @@ The definition of "Missiles" was changed by adding category reference 2 to its l
 
 *within* `AN I`, `AN I PTA (a)`, `AN I PTA (h)`, `AN I PTA (i)`, `AN I PTA (k)`, `AN I PTA (p)`, `AN I PTA (r)` · *amended by* `32023R0066`
 
-The acronyms and abbreviations list gains two new entries, ECAD (Electronic Computer-Aided Design) and GAAFET (Gate-All-Around Field-Effect Transistor), that were not present before. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
-
-A new defined term for Gate-All-Around Field-Effect Transistor (GAAFET) is added to the definitions section, including an explanatory note on nanosheet, nanowire and surrounding gate transistor structures. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
-
-The entry for Diffusion bonding changes its listed category references, and minor formatting adjustments appear elsewhere, such as spacing in a numerical exponent and a plus/minus sign, along with small wording and capitalisation tweaks in cross-references like Magnetic Gradiometer and Intrinsic Magnetic Gradiometer. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20220505#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021R0821-20230112#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02021R0821-20220505`)
 
