@@ -3193,7 +3193,7 @@ The corresponding sections in the earlier text contained neither Note X nor Note
 - **Act** `eu:32008R1272` · **In force** 2023-04-20 · **Detected** 2026-09-04
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 69 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20221217` · `v2` = `02008R1272-20230420`
 
 ---
@@ -3298,9 +3298,7 @@ The earlier version's list of thresholds in section 2.10 did not include any ref
 
 *within* `AN III SCT 1`, `AN III SCT 1 PTA (b)`, `AN III SCT 1 PTA (c)`, `AN III SCT 1 PTA (d)` · *amended by* `32023R0707`
 
-Two new precedence points, (c) and (d), have been added after the existing point (b): one allowing the statement on accumulation in the environment and living organisms to be omitted where the stronger EUH441 statement is assigned, and another allowing the statement on long-lasting and diffuse contamination of water resources to be omitted where the stronger EUH451 statement is assigned. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20230420#anx_III)
-
-The earlier version of this list of precedence principles contained only points (a) and (b), without any equivalent to the new (c) and (d) entries. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20221217`)
 
