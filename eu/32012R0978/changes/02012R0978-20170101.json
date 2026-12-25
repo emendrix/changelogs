@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -50,6 +50,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -57,6 +58,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2017-01-01",
@@ -81,12 +83,13 @@
             "status": "observed",
             "detail": "AR 001 (1); AR 001 (2)",
             "change_types": [
-              "DELETED",
               "MODIFIED"
             ]
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "textless_both_others",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -109,7 +112,8 @@
         "available": true,
         "units": [],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -130,7 +134,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -153,7 +158,7 @@
           },
           {
             "location": "AN II",
-            "change_type": "DELETED",
+            "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (2)",
             "amending_act": {
@@ -162,7 +167,8 @@
               "display_name": "Commission Delegated Regulation (EU) 2017/217 of 5 December 2016 amending Annex II to Regulation (EU) No 978/2012 of the European Parliament and of the Council applying a scheme of generalised tariff preferences"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -175,7 +181,8 @@
         "precision": 1.0,
         "recall": 0.0,
         "f1": 0.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -186,7 +193,8 @@
         "precision": 1.0,
         "recall": 0.0,
         "f1": 0.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -197,7 +205,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -221,7 +230,6 @@
           [
             "instruction_parse",
             [
-              "DELETED",
               "MODIFIED"
             ]
           ]
@@ -230,7 +238,9 @@
     ],
     "metadata_only_units": [
       "AN II"
-    ]
+    ],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -268,6 +278,20 @@
     {
       "kind": "corroboration",
       "repaired_on": "2026-09-05",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
       "addressed": 1,
       "repaired": 1,
       "remaining": 0,

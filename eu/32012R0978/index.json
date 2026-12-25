@@ -481,10 +481,10 @@
       "in_force": [
         "2017-01-01"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32012R0978/changes/02012R0978-20170101.json",
-      "sha256": "cea85c84788fca2b467d01c139e07f0d2ee538a7df3c2393c21a491864743c3e",
+      "sha256": "43728f8e78340de6c01099615bb22be2f123b323140bd680fe3873929a4311f8",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -499,6 +499,10 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": false,
