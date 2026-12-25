@@ -1252,21 +1252,26 @@
         "2019-07-04",
         "2019-10-30"
       ],
-      "updated_on": "2026-08-13",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32006R1907/changes/02006R1907-20191030.json",
-      "sha256": "1dd00d4966b6d5bb663cabc0dd6615570a289a86b9b40f89090f8995487f3a3a",
+      "sha256": "59bf4a43f57b15e4ee70bbd0869d9bb0cad914e3d6dd3631ecd18e6302173ff1",
       "diff_only": false,
       "counts": {
         "touched": 2,
-        "substantive": 2,
+        "substantive": 1,
         "date_only": 0,
-        "textless": 0,
+        "textless": 1,
         "disputed": 1,
         "quoted": 0,
         "unexplained": 1
       },
-      "repairs": [],
+      "repairs": [
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
+        }
+      ],
       "evidence": false,
       "metadata_only_units": [
         "AN XIV"

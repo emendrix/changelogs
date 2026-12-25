@@ -2351,7 +2351,7 @@ Further additions state that the hazard, PBT and vPvB assessment under Step 2 sh
 ### `02006R1907-20190702` → `02006R1907-20191030`
 
 - **Act** `eu:32006R1907` · **In force** 2019-07-04, 2019-10-30 · **Detected** 2026-08-13
-- **Touched** 2 provisions — 2 substantive · 0 date-only · **1 disputed**
+- **Touched** 2 provisions — 1 substantive · 0 date-only · 1 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 157 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20190702` · `v2` = `02006R1907-20191030`
@@ -2394,7 +2394,7 @@ Point 12 of Annex V now lists digestate alongside compost and biogas as an addit
 
 *amended by* `32020R2160`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships as `disputed`.*
 
