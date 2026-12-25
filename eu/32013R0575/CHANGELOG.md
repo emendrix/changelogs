@@ -9770,7 +9770,7 @@ Some wording was also altered, such as replacing the phrase 'without notice' wit
 ### `02013R0575-20240109` → `02013R0575-20240709`
 
 - **Act** `eu:32013R0575` · **In force** 2024-07-09 · **Detected** 2026-08-13
-- **Touched** 74 provisions — 72 substantive · 2 date-only · 0 with no text · **16 disputed**
+- **Touched** 74 provisions — 72 substantive · 2 date-only · 0 with no text · **6 disputed**
 - **Diff** 16 inserted · 56 modified · 0 deleted · 0 renumbered · 2 deferred · 656 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20240109` · `v2` = `02013R0575-20240709`
@@ -10772,8 +10772,6 @@ The only change is the date by which EBA must submit the draft regulatory techni
 
 *within* `AR 314 PA 9`, `AR 314 PA 10` · *dates* +2020-12-17 +2026-01-10 · *amended by* `32024R1623`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The after text adds two new paragraphs, numbered 9 and 10, to the article, which retains its original paragraphs 1 through 5 unchanged. [Art. 314, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_314)
 
 New paragraph 9 directs EBA to develop draft regulatory technical standards on business indicator components and the elements listed in paragraph 7, with submission to the Commission by 10 January 2026, and describes delegation of power to the Commission to adopt them. [Art. 314, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_314)
@@ -10808,8 +10806,6 @@ New paragraph 10 directs EBA to develop draft implementing technical standards m
 
 *within* `AR 315 PA 3 ALN 1`, `AR 315 PA 3 ALN 1 PTA (a)`, `AR 315 PA 3 ALN 1 PTA (b)`, `AR 315 PA 3 ALN 1 PTA (c)`, `AR 315 PA 3 ALN 2`, `AR 315 PA 3 ALN 3` · *dates* +2026-01-10 · *amended by* `32024R1623`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Paragraph 3 no longer describes a merger, acquisition or disposal exception that a competent authority could permit and had to notify to EBA; instead it now directs EBA to draft regulatory technical standards covering how institutions determine adjustments to the business indicator referred to in paragraphs 1 and 2, the conditions for competent authorities to grant the permission referred to in paragraph 2, and the timing of those adjustments. [Art. 315, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_315) [Art. 315, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_315)
 
 The revised paragraph 3 also adds a submission deadline of 10 January 2026 for EBA to send those draft standards to the Commission, and states that the Commission is empowered to adopt them under Articles 10 to 14 of Regulation (EU) No 1093/2010. [Art. 315, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_315)
@@ -10842,8 +10838,6 @@ The revised paragraph 3 also adds a submission deadline of 10 January 2026 for E
 **MODIFIED · Art. 316 — Relevant indicator** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 316 PA 3 ALN 1`, `AR 316 PA 3 ALN 2`, `AR 316 PA 3 ALN 3` · *dates* -2017-12-31 +2026-01-10 · *amended by* `32024R1623`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The mandate given to EBA for draft regulatory technical standards changes from determining the methodology to calculate the relevant indicator referred to in paragraph 2 to specifying the condition of unduly burdensome for the purposes of paragraph 1. [Art. 316, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_316) [Art. 316, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_316)
 
@@ -10891,8 +10885,6 @@ The description of the delegated power itself changes from adopting the regulato
 
 *within* `AR 317 PA 9`, `AR 317 PA 10` · *dates* +2026-01-10 · *amended by* `32024R1623`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The after text adds two new paragraphs, 9 and 10, that were not present in the before version of this article. [Art. 317, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_317)
 
 Paragraph 9 directs EBA to develop draft regulatory technical standards on a risk taxonomy for operational risk and a related loss-event classification methodology, to be submitted to the Commission by 10 January 2026, with power delegated to the Commission to adopt them under Articles 10 to 14 of Regulation (EU) No 1093/2010. [Art. 317, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_317)
@@ -10923,8 +10915,6 @@ Paragraph 10 directs EBA to issue guidelines under Article 16 of Regulation (EU)
 
 *within* `AR 320 PA 1`, `AR 320 PA 3`, `AR 320 ALN 1` · *dates* +2027-01-10 · *amended by* `32024R1623`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The unnumbered list of criteria in the earlier text is now labelled as paragraph 1, with its content unchanged. [Art. 320, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_320) [Art. 320, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_320)
 
 A new paragraph 3 has been added requiring EBA to develop draft regulatory technical standards specifying the conditions a competent authority must assess under paragraph 1, including how average annual operational risk loss is computed and what further information may be collected, with submission to the Commission required by 10 January 2027 and delegated power given to the Commission to adopt those standards. [Art. 320, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_320)
@@ -10951,8 +10941,6 @@ A new paragraph 3 has been added requiring EBA to develop draft regulatory techn
 **MODIFIED · Art. 321 — Inclusion of losses from merged or acquired entities or activities** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 321`, `AR 321 PA 1`, `AR 321 PA 2`, `AR 321 ALN 1` · *dates* +2027-01-10 · *amended by* `32024R1623`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The heading changed from 'Qualitative standards' to 'Inclusion of losses from merged or acquired entities or activities', and the former unlabelled list of qualitative standards is now designated as paragraph 1 while keeping the same items (a) to (g). [Art. 321, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_321) [Art. 321, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_321)
 
@@ -10990,8 +10978,6 @@ A new paragraph 2 was added directing the EBA to develop draft regulatory techni
 **MODIFIED · Art. 323 — Operational risk management framework** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 323`, `AR 323 PA 2 ALN 1`, `AR 323 PA 2 ALN 2`, `AR 323 PA 2 ALN 3` · *dates* +2027-01-10 · *amended by* `32024R1623`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The article's heading changed from referring to the impact of insurance and other risk transfer mechanisms to a broader label about the operational risk management framework. [Art. 323, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_323) [Art. 323, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_323)
 
@@ -11168,8 +11154,6 @@ Both new paragraphs refer to a paragraph 4a that does not appear in the text sho
 
 *within* `AR 325az PA 9 ALN 1`, `AR 325az PA 9 ALN 1 PTA (a)`, `AR 325az PA 9 ALN 1 PTA (b)`, `AR 325az PA 9 ALN 2`, `AR 325az PA 9 ALN 3`, `AR 325az PA 10` · *dates* +2024-06-30 · *amended by* `32024R1623`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Paragraph 9 no longer directs EBA to develop regulatory technical standards specifying the extraordinary circumstances and the add-on limitation described in the earlier version, and instead has EBA issue an opinion on whether extraordinary circumstances referred to in paragraph 5 and in Article 325bf(6) have occurred, and requires EBA to monitor market conditions and notify the Commission when such circumstances arise. [Art. 325az, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_325a) [Art. 325az, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a)
 
 A new paragraph 10 has been added requiring EBA to develop draft regulatory technical standards specifying the conditions and indicators EBA is to use to determine whether extraordinary circumstances have occurred, with submission to the Commission set by 30 June 2024 rather than the 28 June 2024 deadline used for the standards under paragraph 8. [Art. 325az, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325a)
@@ -11321,8 +11305,6 @@ All other paragraphs of the article, including paragraphs 1 through 9, remain un
 **DEFERRED · Art. 325bg — Profit and loss attribution requirement** · applies from: 2025-07-10
 
 *within* `AR 325bg PA 4 ALN 2` · *dates* -2020-03-28 +2025-07-10 · *amended by* `32024R1623`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The only textual change is the date by which EBA must submit the draft regulatory technical standards referred to in paragraph 4, moving from 28 March 2020 in the earlier version to 10 July 2025 in the later version. [Art. 325bg, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_325b) [Art. 325bg, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_325b)
 
@@ -11886,8 +11868,6 @@ The provision also states that institutions calculating own funds requirements f
 **MODIFIED · Art. 506 — Credit risk — credit insurance** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 506`, `AR 506 ALN 1`, `AR 506 ALN 1 PTA (a)`, `AR 506 ALN 1 PTA (b)`, `AR 506 ALN 1 PTA (c)`, `AR 506 ALN 2` · *dates* -2017-12-31 -2019-12-31 +2024-06-30 +2024-12-31 · *amended by* `32024R1623`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The heading and subject matter of Article 506 changed from a provision on the definition of default under Article 178(1) to a provision on credit insurance as a credit risk mitigation technique. [Art. 506, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240109#art_506) [Art. 506, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20240709#art_506)
 
