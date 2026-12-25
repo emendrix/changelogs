@@ -3601,7 +3601,7 @@ In entry 57, the product type/body parts column was changed from being blank to 
 - **Act** `eu:32009R1223` · **In force** 2016-08-01, 2016-08-03 · **Detected** 2026-08-13
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 46 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20160512` · `v2` = `02009R1223-20160810`
 
 ---
@@ -3614,9 +3614,7 @@ In entry 57, the product type/body parts column was changed from being blank to 
 
 Table entries: 9 added, 0 amended, 0 removed: Reference number 288, Reference number 289, Reference number 290, Reference number 291, Reference number 292, Reference number 293, Reference number 294, Reference number 295, Reference number 296
 
-The visible portions of Annex III are identical in wording between the two versions, and the only indication of a change is a larger amount of truncated, unseen text in the after version. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160512#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_III)
-
-Because the difference lies beyond the point where both texts were cut off, the specific content that was added, removed or altered cannot be described from what is shown here. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20160810#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20160512`)
 
