@@ -659,17 +659,17 @@
       "in_force": [
         "2021-06-17"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32009R1223/changes/02009R1223-20210617.json",
-      "sha256": "de444043b6244044fb07a0e691a0319ac0cc3e79ecc0ad39f063d3521ab029aa",
+      "sha256": "1cba8efcf1883b8057ea6714a44946a974647bd910d56d949f46c41b47dcabbc",
       "diff_only": false,
       "counts": {
         "touched": 2,
         "substantive": 2,
         "date_only": 0,
         "textless": 0,
-        "disputed": 2,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 1
       },
@@ -701,11 +701,18 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": [],
+      "instruction_only_units": [
+        "AN IV",
+        "AN VI"
+      ],
       "group_only_units": []
     },
     {
@@ -2248,8 +2255,8 @@
         "version": "02009R1223-20210617",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "kind_mismatch",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
@@ -2903,14 +2910,14 @@
         "version": "02009R1223-20210617",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2021-06-17",

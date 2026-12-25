@@ -1825,7 +1825,7 @@ Both texts are truncated before the end of the Annex's substance table, so no fu
 ### `02009R1223-20210526` → `02009R1223-20210617`
 
 - **Act** `eu:32009R1223` · **In force** 2021-06-17 · **Detected** 2026-08-13
-- **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **2 disputed**
+- **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20210526` · `v2` = `02009R1223-20210617`
@@ -1835,8 +1835,6 @@ Both texts are truncated before the end of the Annex's substance table, so no fu
 **MODIFIED · Annex II — LIST OF SUBSTANCES PROHIBITED IN COSMETIC PRODUCTS** · applies from: unchanged
 
 *within* `AN II` · *amended by* `32021R0850`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says MODIFIED, corpus metadata says MODIFIED, the instruction parse says DELETED
 
 Table entries: 0 added, 0 amended, 1 removed: Reference number 1427
 
@@ -1877,8 +1875,6 @@ Table entries: 0 added, 0 amended, 1 removed: Reference number 1427
 **MODIFIED · Annex III — LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN** · applies from: unchanged
 
 *within* `AN III` · *amended by* `32021R0850`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 98
 
