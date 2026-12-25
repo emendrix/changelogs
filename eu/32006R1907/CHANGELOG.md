@@ -4603,7 +4603,7 @@ Each newly added entry sets out its own intrinsic property classification, lates
 - **Act** `eu:32006R1907` · **In force** 2013-03-06 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20121009` · `v2` = `02006R1907-20130306`
 
 ---
@@ -4614,11 +4614,7 @@ Each newly added entry sets out its own intrinsic property classification, lates
 
 Table entries: 0 added, 163 amended, 1 removed: Entry 6, Entry 16, Entry 17, Entry 28, Entry 40, Entry 42, Entry 47, Entry 56, Index No 024-001-00-0, Index No 024-002-00-6 and 154 more
 
-Entry 6 now extends the manufacturing, marketing and use prohibition to mixtures containing these asbestos fibres intentionally added, in addition to articles, which was the only category covered before. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
-
-Entries 16 and 17 rephrase the derogation for lead compounds used in restoration of works of art and historic buildings, now also explicitly covering placing on the market for that use and adding a requirement that a Member State using the derogation inform the Commission, while the reference to ILO Convention 13 drops its description as covering white lead and sulphates of lead in paint. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
-
-The provision common to entries 28 to 30 adds a qualifying clause so that the Directive 1999/45/EC concentration applies only where Part 3 of Annex VI to Regulation (EC) No 1272/2008 sets no specific concentration limit, a condition absent from the earlier text. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20130306#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20121009`)
 
