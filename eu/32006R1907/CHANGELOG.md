@@ -703,7 +703,7 @@ Both texts are cut off before the full extent of the changes within the numbered
 - **Act** `eu:32006R1907` · **In force** 2023-08-06 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20230629` · `v2` = `02006R1907-20230806`
 
 ---
@@ -714,9 +714,7 @@ Both texts are cut off before the full extent of the changes within the numbered
 
 Table entries: 1 added, 0 amended, 0 removed: Entry 77
 
-The introductory list of referenced Union legal acts at the start of the Annex has been extended with an additional citation to Regulation (EU) No 528/2012 of 22 May 2012 on the making available on the market and use of biocidal products. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
-
-No other change is visible within the visible portion of the restriction entries themselves between the two versions, as the remaining text supplied is truncated before any further difference can be confirmed. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230629#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20230806#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20230629`)
 
