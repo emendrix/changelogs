@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 0,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 2
   },
   "changes": [
     {
@@ -62,6 +62,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2022-04-15"
@@ -93,110 +94,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The pre-submission consultation obligation now applies to the applicant directly, naming the prospective evaluating body, and adds a new requirement that the applicant document the consultations and their outcomes and include the relevant documents in the application, whereas the earlier text only described an obligation to initiate consultation without this documentation requirement.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20210610",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_II",
-              "label": "Annex II, 02012R0528-20210610"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20220415",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_II",
-              "label": "Annex II, 02012R0528-20220415"
-            }
-          ]
-        },
-        {
-          "text": "The wording on test methods under point 5 was revised to refer to conducting tests in accordance with Commission Regulation (EC) No 440/2008 or any revised version of those methods not yet included in it, and to require justification only where a method is inappropriate or not described in that Regulation, dropping the earlier reference to methods being 'whenever possible internationally recognised'.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20210610",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_II",
-              "label": "Annex II, 02012R0528-20210610"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20220415",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_II",
-              "label": "Annex II, 02012R0528-20220415"
-            }
-          ]
-        },
-        {
-          "text": "Within the Annex II table, the identity, efficacy, and toxicological information requirements (including sections on skin and eye effects, skin sensitisation, in vivo genotoxicity, reproductive toxicity, carcinogenicity testing in a second species, health data, neurotoxicity and endocrine disruption) were substantially rewritten with new tiered testing structures and additional sub-points such as 2.11.1 and 8.10.4, compared with the earlier single-paragraph descriptions, and the text provided is truncated before the full extent of these changes can be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20210610",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_II",
-              "label": "Annex II, 02012R0528-20210610"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20220415",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_II",
-              "label": "Annex II, 02012R0528-20220415"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -227,6 +132,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2008-05-30",
@@ -259,97 +165,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The provision adds a statement that information supplied for non-active substances under Title IV of Regulation (EC) No 1907/2006 and made available by the Agency may be insufficient or inadequate to determine hazardous properties, allowing the evaluating body to conclude that further data are required, and it changes the pre-submission consultation wording from an obligation the applicant 'has' to initiate to a duty the applicant 'shall' initiate with the prospective evaluating body, adding a requirement to document such consultations and include the relevant documents in the application.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20220415",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_III",
-              "label": "Annex III, 02012R0528-20220415"
-            }
-          ]
-        },
-        {
-          "text": "The testing-methods paragraph is reworded to specify Commission Regulation (EC) No 440/2008 with its OJ citation and to allow use of any revised version of its methods not yet incorporated into that Regulation, and it drops the earlier requirement that alternative methods be 'whenever possible internationally recognised,' retaining only the requirement that their appropriateness be justified.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20210610",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_III",
-              "label": "Annex III, 02012R0528-20210610"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20220415",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_III",
-              "label": "Annex III, 02012R0528-20220415"
-            }
-          ]
-        },
-        {
-          "text": "Within the data-requirement table, the toxicological profile sections on skin corrosion/irritation, eye irritation and skin sensitisation are rewritten with detailed tiered testing sequences, specific exemption conditions, and statements that in vivo studies carried out or initiated before 15 April 2022 are considered appropriate for those endpoints, while the toxicological and ecotoxicological data provisions on non-active substances and substances of concern are expanded to reference Annex II tests and to add conditions concerning endocrine disrupting properties, and the micro-organisms table section 4 physical hazards list and section 2.3 unit list are also altered, though the text is truncated before Section 9 of the micro-organisms table can be fully compared.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20210610",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_III",
-              "label": "Annex III, 02012R0528-20210610"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32012R0528",
-                  "display_name": "Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of biocidal products  Text with EEA relevance"
-                },
-                "version": "02012R0528-20220415",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_III",
-              "label": "Annex III, 02012R0528-20220415"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     }
   ],
   "corroboration": {
@@ -369,7 +192,8 @@
           "AN III"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -479,14 +303,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "32021R0525, 0.000 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed, nothing claimed in this window, so this signal has no reading of it",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -499,12 +325,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -580,6 +408,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 2,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

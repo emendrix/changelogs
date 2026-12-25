@@ -278,7 +278,7 @@ This entry, along with its associated restriction text, is not present in the BE
 - **Act** `eu:32012R0528` · **In force** 2022-04-15 · **Detected** 2026-09-04
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 102 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02012R0528-20210610` · `v2` = `02012R0528-20220415`
 
 ---
@@ -287,11 +287,7 @@ This entry, along with its associated restriction text, is not present in the BE
 
 *within* `AN II`, `AN II PO 2`, `AN II PO 5` · *dates* +2022-04-15 · *amended by* `32021R0525`
 
-The pre-submission consultation obligation now applies to the applicant directly, naming the prospective evaluating body, and adds a new requirement that the applicant document the consultations and their outcomes and include the relevant documents in the application, whereas the earlier text only described an obligation to initiate consultation without this documentation requirement. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_II)
-
-The wording on test methods under point 5 was revised to refer to conducting tests in accordance with Commission Regulation (EC) No 440/2008 or any revised version of those methods not yet included in it, and to require justification only where a method is inappropriate or not described in that Regulation, dropping the earlier reference to methods being 'whenever possible internationally recognised'. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_II)
-
-Within the Annex II table, the identity, efficacy, and toxicological information requirements (including sections on skin and eye effects, skin sensitisation, in vivo genotoxicity, reproductive toxicity, carcinogenicity testing in a second species, health data, neurotoxicity and endocrine disruption) were substantially rewritten with new tiered testing structures and additional sub-points such as 2.11.1 and 8.10.4, compared with the earlier single-paragraph descriptions, and the text provided is truncated before the full extent of these changes can be described. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02012R0528-20210610`)
 
@@ -315,11 +311,7 @@ Within the Annex II table, the identity, efficacy, and toxicological information
 
 *within* `AN III`, `AN III PO 2`, `AN III PO 5` · *dates* +2008-05-30 +2022-04-15 · *amended by* `32021R0525`
 
-The provision adds a statement that information supplied for non-active substances under Title IV of Regulation (EC) No 1907/2006 and made available by the Agency may be insufficient or inadequate to determine hazardous properties, allowing the evaluating body to conclude that further data are required, and it changes the pre-submission consultation wording from an obligation the applicant 'has' to initiate to a duty the applicant 'shall' initiate with the prospective evaluating body, adding a requirement to document such consultations and include the relevant documents in the application. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_III)
-
-The testing-methods paragraph is reworded to specify Commission Regulation (EC) No 440/2008 with its OJ citation and to allow use of any revised version of its methods not yet incorporated into that Regulation, and it drops the earlier requirement that alternative methods be 'whenever possible internationally recognised,' retaining only the requirement that their appropriateness be justified. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_III)
-
-Within the data-requirement table, the toxicological profile sections on skin corrosion/irritation, eye irritation and skin sensitisation are rewritten with detailed tiered testing sequences, specific exemption conditions, and statements that in vivo studies carried out or initiated before 15 April 2022 are considered appropriate for those endpoints, while the toxicological and ecotoxicological data provisions on non-active substances and substances of concern are expanded to reference Annex II tests and to add conditions concerning endocrine disrupting properties, and the micro-organisms table section 4 physical hazards list and section 2.3 unit list are also altered, though the text is truncated before Section 9 of the micro-organisms table can be fully compared. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20210610#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0528-20220415#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02012R0528-20210610`)
 
