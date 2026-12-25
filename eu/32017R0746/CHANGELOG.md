@@ -411,6 +411,8 @@ Point (i) states that Article 5(5), points (b), (c) and (e) to (i), shall apply 
 
 *within* `AR 10 PA 14 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0746R(02)), not as an amendment.*
+
 In paragraph 14, the cross-reference for where identity information on a designer or manufacturer of the device must be submitted was changed from Article 27(1) to Article 26(3). [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#art_10)
 
 *before* (`32017R0746`)
@@ -441,6 +443,8 @@ In paragraph 14, the cross-reference for where identity information on a designe
 
 *within* `AR 28 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0746R(02)), not as an amendment.*
+
 In paragraph 1, the cross-reference for the electronic system to which manufacturers, authorised representatives and importers submit registration information was changed from Article 30 to Article 27. [Art. 28, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_28) [Art. 28, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#art_28)
 
 *before* (`32017R0746`)
@@ -466,6 +470,8 @@ In paragraph 1, the cross-reference for the electronic system to which manufactu
 **MODIFIED · Art. 48 — Conformity assessment procedures** · applies from: unchanged
 
 *within* `AR 48 PA 7 ALN 1`, `AR 48 PA 9 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32017R0746R(02)), not as an amendment.*
 
 In paragraph 7, the reference to an assessment of the technical documentation set out in Sections 4.4 to 4.8 of Annex IX for class C devices has been replaced with a reference to an assessment of the technical documentation set out in Section 4 of that Annex. [Art. 48, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_48)
 
@@ -497,6 +503,8 @@ In paragraph 9, the same change is made for class B devices, replacing the refer
 
 *within* `AR 70 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0746R(02)), not as an amendment.*
+
 In the list of provisions applicable to PMPF studies, the reference to Article 76(5) is followed by a comma and now also includes Article 76(6), and a comma is inserted after the reference to Articles 71, 72 and 73. [Art. 70, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_70) [Art. 70, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#art_70)
 
 *before* (`32017R0746`)
@@ -516,6 +524,8 @@ In the list of provisions applicable to PMPF studies, the reference to Article 7
 **MODIFIED · Art. 74 — Coordinated assessment procedure for performance studies** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 74 PA 14 ALN 1` · *dates* -2029-05-27 +2029-05-25 +2029-05-26
+
+*The consolidated text marks every new edit here as a correction (32017R0746R(02)), not as an amendment.*
 
 Paragraph 14 changes the date marking the end of the voluntary application period for the coordinated assessment procedure from 27 May 2029 to 25 May 2029. [Art. 74, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_74)
 
@@ -545,6 +555,8 @@ It also changes the date from which all Member States are required to apply the 
 
 *within* `AR 83 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0746R(03)), not as an amendment.*
+
 The reference in Article 83(1) to the benefit-risk analysis sections of Annex I was changed from Sections 1 and 5 to Sections 1 and 8. [Art. 83, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_83) [Art. 83, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#art_83)
 
 *before* (`32017R0746`)
@@ -566,6 +578,8 @@ The reference in Article 83(1) to the benefit-risk analysis sections of Annex I 
 **MODIFIED · Art. 110 — Transitional provisions** · applies from: unchanged
 
 *within* `AR 110 PA 4 ALN 1`, `AR 110 PA 8 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32017R0746R(02), 32017R0746R(03)), not as an amendment.*
 
 In paragraph 4, the phrase describing devices placed on the market on 26 May 2022 was changed to describing devices placed on the market from that date. [Art. 110, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#art_110)
 
@@ -595,6 +609,8 @@ In paragraph 8, the derogation reference was expanded to add Article 15(5) of Di
 
 *within* `AR 112 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32017R0746R(03)), not as an amendment.*
+
 Point (b) of Article 112 now also names Article 15(5) of Directive 98/79/EC alongside Article 10 and points (a) and (b) of Article 12(1) as a provision repealed with effect from 18 months after the later of the dates referred to in Article 113(2) and point (f) of Article 113(3). [Art. 112, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#art_112)
 
 In the earlier version, point (b) listed only Article 10 and points (a) and (b) of Article 12(1) of Directive 98/79/EC. [Art. 112, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_112)
@@ -622,6 +638,8 @@ In the earlier version, point (b) listed only Article 10 and points (a) and (b) 
 **MODIFIED · Art. 113 — Entry into force and date of application** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 113 PA 3 ALN 1 PTA (a)`, `AR 113 PA 3 ALN 1 PTA (g)` · *dates* -2023-11-27 +2029-05-26
+
+*The consolidated text marks every new edit here as a correction (32017R0746R(02), 32017R0746R(03)), not as an amendment.*
 
 Point (a) no longer sets a fixed date of 27 November 2023 for Article 27(3) (renumbered as Article 26(3)) and Article 51(5), instead tying their application to 18 months after the later of the dates referred to in point (f). [Art. 113, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#art_113)
 
@@ -658,6 +676,8 @@ Point (g) changes the application date for the procedure set out in Article 74 f
 **MODIFIED · Annex III — ANNEX III** · applies from: unchanged
 
 *within* `AN III SCT 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32017R0746R(03)), not as an amendment.*
 
 In section 1(b), the phrase describing what the trend report methods and protocols manage was changed from referring to 'events' to referring to 'incidents'. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#anx_III)
 
@@ -701,6 +721,8 @@ In section 1(b), the phrase describing what the trend report methods and protoco
 
 *within* `AN VII SCT 4 SCT 4.5 SCT 4.5.2 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32017R0746R(02)), not as an amendment.*
+
 In section 4.5.2(a), the sampling plan requirement was reworded so that it now refers to ensuring that the entire range of devices covered by the certificate is sampled over the period of validity of the certificate, whereas the earlier text referred to ensuring that all devices covered by the certificate are sampled over that period. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0746#anx_VII)
 
 The bullet listing this sampling-plan requirement now ends with 'and' before the following bullet on selecting and assigning personnel, a connector that was absent in the earlier version. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#anx_VII)
@@ -730,6 +752,8 @@ The bullet listing this sampling-plan requirement now ends with 'and' before the
 **MODIFIED · Annex VIII — ANNEX VIII** · applies from: unchanged
 
 *within* `AN VIII SCT 2 SCT 2.2`
+
+*The consolidated text marks every new edit here as a correction (32017R0746R(03)), not as an amendment.*
 
 Rule 2 in section 2.2 now also covers devices intended to determine foeto-maternal blood group incompatibility, in addition to devices for blood grouping and tissue typing, as class C devices with the same listed exceptions falling into class D. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#anx_VIII)
 
@@ -770,6 +794,8 @@ Rule 2 in section 2.2 now also covers devices intended to determine foeto-matern
 **MODIFIED · Annex IX — ANNEX IX** · applies from: unchanged
 
 *within* `AN IX SCT 2 SCT 2.1`, `AN IX SCT 2 SCT 2.3`, `AN IX SCT 3`, `AN IX SCT 3 SCT 3.5`, `AN IX SCT 4 SCT 4.3`
+
+*The consolidated text marks every new edit here as a correction (32017R0746R(02)), not as an amendment.*
 
 Section 2.3 now extends the requirement for accompanying technical documentation assessment during quality management system review to class B and C devices, rather than only class C devices, and points to Section 4 generally rather than to Sections 4.4 to 4.8 specifically. [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0746-20170505#anx_IX)
 

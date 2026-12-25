@@ -622,7 +622,7 @@
       "key": "32017R0746",
       "title": "Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (Text with EEA relevance. )",
       "index": "eu/32017R0746/index.json",
-      "index_sha256": "6873a6c375c014f4d23e4c14a02b0dcac900e2d1584e03a1615963f72d3b0a52",
+      "index_sha256": "426958c6a5e8381aebe4b089cb917c0e266a1796be94bc1f4b6b4917e2267303",
       "events": 6,
       "changes": 24,
       "provisions": 15,
@@ -630,7 +630,7 @@
       "newest_version": "02017R0746-20250110",
       "newest_in_force": "2025-01-10",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
