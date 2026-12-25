@@ -4842,6 +4842,8 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
 *before* (`02008R1272-20180301`)
@@ -4917,6 +4919,8 @@ Paragraphs 3 and 4, which referenced Article 5a of Decision 1999/468/EC alongsid
 *within* `AN IV SCT 2`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*The consolidated text marks every new edit here as a correction (32008R1272R(17)), not as an amendment.*
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
