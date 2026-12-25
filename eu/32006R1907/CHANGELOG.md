@@ -4690,7 +4690,7 @@ The provision common to entries 28 to 30 adds a qualifying clause so that the Di
 - **Act** `eu:32006R1907` · **In force** 2012-10-09 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20120605` · `v2` = `02006R1907-20121009`
 
 ---
@@ -4701,11 +4701,7 @@ The provision common to entries 28 to 30 adds a qualifying clause so that the Di
 
 Table entries: 1 added, 1 amended, 0 removed: Entry 23, Entry 63
 
-A new Official Journal reference (OJ L 326, 29.12.1969, p. 36) has been added to the list of citations at the start of the Annex. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
-
-In entry 23, paragraph 1, the list of plastic materials covered was shortened by removing high-density polyethylene (HDPE), acrylonitrile butadiene styrene (ABS) and poly(methyl methacrylate) (PMMA) from the enumerated polymers, and the introductory wording now refers to "the following synthetic organic polymers" with the placing-on-the-market sentence now referring back to "plastic material as listed above". [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20120605#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
-
-A new sentence was added to entry 23, paragraph 1, stating that by 19 November 2012 the Commission shall ask the European Chemicals Agency to prepare a dossier under Annex XV to assess whether cadmium use in plastic material other than that listed should be restricted; the remainder of the text is truncated beyond this point so no further differences can be described. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20121009#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20120605`)
 
