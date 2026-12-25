@@ -1808,7 +1808,7 @@ Section 3.6's heading changes from referring to a mixture's composition conformi
 ### `02008R1272-20231201` → `02008R1272-20241210`
 
 - **Act** `eu:32008R1272` · **In force** 2024-12-10 · **Detected** 2026-09-04
-- **Touched** 38 provisions — 38 substantive · 0 date-only · 0 with no text · **19 disputed**
+- **Touched** 38 provisions — 38 substantive · 0 date-only · 0 with no text · **16 disputed**
 - **Diff** 2 inserted · 36 modified · 0 deleted · 0 renumbered · 0 deferred · 37 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20231201` · `v2` = `02008R1272-20241210`
@@ -1817,9 +1817,9 @@ Section 3.6's heading changes from referring to a mixture's composition conformi
 
 **MODIFIED · Art. 1 — Purpose and scope** · applies from: unchanged
 
-*within* `AR 1 PA 1 ALN 1 PTA (e)`, `AR 1 PA 1 ALN 1 PTA (f)`
+*within* `AR 1 PA 1 ALN 1 PTA (e)`, `AR 1 PA 1 ALN 1 PTA (f)` · *amended by* `32024R2865`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 Point (e) now ends with a semicolon instead of a full stop, and a new point (f) is added imposing an obligation on downstream users, importers and distributors referred to in Article 45(1b) and (1c) to submit information relevant to an adequate emergency health response to appointed bodies in accordance with Annex VIII. [Art. 1, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_1)
 
@@ -1897,8 +1897,6 @@ The prior version ended its list of definitions at intermediate packaging, with 
 **MODIFIED · Art. 4 — General obligations to classify, label and package** · applies from: unchanged
 
 *within* `AR 4 PA 3 ALN 1`, `AR 4 PA 3 ALN 2`, `AR 4 PA 3 ALN 3` · *amended by* `32024R2865`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Paragraph 3 now states that the exemption from Title II classification for hazard classes or differentiations covered by a harmonised entry in Part 3 of Annex VI also extends to forms or physical states covered by that entry. [Art. 4, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#art_4) [Art. 4, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20231201#art_4)
 
@@ -2869,8 +2867,6 @@ Paragraph 8 makes a parallel statement for substances and mixtures classified, l
 
 *within* `AN I SCT 1 SCT 1.1 SCT 1.1.1`, `AN I SCT 1 SCT 1.3 SCT 1.3.7`, `AN I SCT 1 SCT 1.5 SCT 1.5.1`, `AN I SCT 1 SCT 1.5 SCT 1.5.1 PTA (a)`, `AN I SCT 1 SCT 1.5 SCT 1.5.1 PTA (b)`, `AN I SCT 1 SCT 1.5 SCT 1.5.1 PTA (c)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (a)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (i)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (ii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (iii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (iv)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (v)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (vi)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (vii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (viii)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (ix)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (x)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (b) PTI (xi)`, `AN I SCT 1 SCT 1.5 SCT 1.5.2 SCT 1.5.2.4 PTA (c)`, `AN I SCT 1 SCT 1.6` · *amended by* `32024R2865`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Section 1.1.1.1 is expanded in several places: it adds a new rule that for substances information from category approach (grouping, read-across) and (Q)SAR results is also considered, separates treatment of substance-related and mixture-related information with the latter tied to Article 9(4), and rephrases the handling of site of action and mechanism or mode of action information. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I)
 
 A new section 1.3.7 on ammunition is added, allowing label elements for ammunition shot through a firearm to be placed on intermediate packaging, or on outer packaging if there is no intermediate packaging, instead of inner packaging. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_I)
@@ -2921,9 +2917,9 @@ Section 1.5.1 is rewritten to simplify the listed labelling options to tie-on ta
 
 **MODIFIED · Annex II — SPECIAL RULES FOR LABELLING AND PACKAGING OF CERTAIN SUBSTANCES AND MIXTURES** · applies from: unchanged
 
-*within* `AN II SCT 3 SCT 3.4`, `AN II SCT 5`
+*within* `AN II SCT 3 SCT 3.4`, `AN II SCT 5` · *amended by* `32024R2865`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new section 3.4 has been added setting out conditions that apply when hazardous substances or mixtures are supplied through refill stations, covering matters such as labelling of the station, risk mitigation, staff training, availability of assistance, and a list of hazard classes for which supply through a refill station is excluded. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_II)
 
@@ -2973,8 +2969,6 @@ Part 5, previously confined to a single line about ready mixed cement and concre
 
 *within* `AN VI SCT 2` · *amended by* `32024R2865`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Table entries: none changed.
 
 In Part 2, the proposal item now ends with a semicolon instead of a full stop, and the justification item's wording is adjusted to remove a comma after 'Part 1'. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VI)
@@ -3011,9 +3005,9 @@ The justification-for-other-effects paragraph now lists additional excluded effe
 
 **MODIFIED · Annex VIII — HARMONISED INFORMATION RELATING TO EMERGENCY HEALTH RESPONSE AND PREVENTATIVE MEASURES** · applies from: unchanged
 
-*within* `AN VIII`, `AN VIII SCT 1`, `AN VIII SCT 2`, `AN VIII SCT 2 PO 5`, `AN VIII SCT 2 PO 6`, `AN VIII SCT 3.1`, `AN VIII SCT 3.6`, `AN VIII SCT 3.7`, `AN VIII SCT 4.1`, `AN VIII SCT 1.4`
+*within* `AN VIII`, `AN VIII SCT 1`, `AN VIII SCT 2`, `AN VIII SCT 2 PO 5`, `AN VIII SCT 2 PO 6`, `AN VIII SCT 3.1`, `AN VIII SCT 3.6`, `AN VIII SCT 3.7`, `AN VIII SCT 4.1`, `AN VIII SCT 1.4` · *amended by* `32024R2865`
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 The revised Annex extends the application, purpose and derogation provisions of Part A sections 1 and 2 to distributors referred to in Article 45(1b) and (1c), in addition to importers and downstream users, and adds a new definition of a composition conforming with a standard formula in section 2.4. [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20241210#anx_VIII)
 
