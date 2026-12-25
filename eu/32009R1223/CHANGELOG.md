@@ -3059,7 +3059,7 @@ Entry 23 is restated to cover only the non-nano substance, and a new entry 23a i
 - **Act** `eu:32009R1223` · **In force** 2017-12-25 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 49 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20170903` · `v2` = `02009R1223-20171225`
 
 ---
@@ -3070,11 +3070,7 @@ Entry 23 is restated to cover only the non-nano substance, and a new entry 23a i
 
 Table entries: 2 added, 0 amended, 0 removed: Reference number 306, Reference number 307
 
-The after text inserts two new footnotes, one concerning peanut oil, extracts and derivatives and one concerning hydrolyzed wheat proteins, each stating a transition from a placing-on-the-market restriction effective 25 September 2018 to a making-available restriction effective 25 December 2018 for products not complying with the stated restriction. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_III)
-
-These two footnotes do not appear in the before text of the Annex. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_III)
-
-The remainder of the visible text, including the numbered substance entries, is unchanged between the two versions as far as can be seen before the text was truncated. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20170903#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20171225#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20170903`)
 
