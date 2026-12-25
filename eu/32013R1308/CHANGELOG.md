@@ -7293,7 +7293,7 @@ This point did not appear in the earlier version of the Annex, which ended at po
 - **Act** `eu:32013R1308` · **In force** 2014-01-01 · **Detected** 2026-09-04
 - **Touched** 18 provisions — 18 substantive · 0 date-only · 0 with no text · **16 disputed**
 - **Diff** 1 inserted · 15 modified · 2 deleted · 0 renumbered · 0 deferred · 231 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `32013R1308` · `v2` = `02013R1308-20140101`
 
 ---
@@ -7826,9 +7826,7 @@ In Part V, the CN code listed among those covering bovine animals changed from a
 
 *The consolidated text marks every new edit here as a correction (32013R1308R(06)), not as an amendment.*
 
-The visible portions of Annex VII, including Parts I through VIII up to the definition of crude olive-pomace oil, are identical between the two versions, with only a minor spacing difference in the conductivity figure under Part II point (14)(a). [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_VII)
-
-Both texts are cut off before reaching the end of the crude olive-pomace oil definition, and the after text is truncated much later than the before text, so no comparison can be made of the remaining content, including Annex VII(iii) and the appendices, beyond what is shown. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_VII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32013R1308`)
 

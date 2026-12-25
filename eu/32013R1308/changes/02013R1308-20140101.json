@@ -30,7 +30,7 @@
     "textless": 0,
     "disputed": 16,
     "quoted": 0,
-    "unexplained": 1
+    "unexplained": 2
   },
   "changes": [
     {
@@ -1546,76 +1546,11 @@
         "dispute_reason": "both_others_silent",
         "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The visible portions of Annex VII, including Parts I through VIII up to the definition of crude olive-pomace oil, are identical between the two versions, with only a minor spacing difference in the conductivity figure under Part II point (14)(a).",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R1308",
-                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
-                },
-                "version": "32013R1308",
-                "location": "AN VII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_VII",
-              "label": "Annex VII, 32013R1308"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R1308",
-                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
-                },
-                "version": "02013R1308-20140101",
-                "location": "AN VII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_VII",
-              "label": "Annex VII, 02013R1308-20140101"
-            }
-          ]
-        },
-        {
-          "text": "Both texts are cut off before reaching the end of the crude olive-pomace oil definition, and the after text is truncated much later than the before text, so no comparison can be made of the remaining content, including Annex VII(iii) and the appendices, beyond what is shown.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R1308",
-                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
-                },
-                "version": "32013R1308",
-                "location": "AN VII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1308#anx_VII",
-              "label": "Annex VII, 32013R1308"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32013R1308",
-                  "display_name": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007"
-                },
-                "version": "02013R1308-20140101",
-                "location": "AN VII"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20140101#anx_VII",
-              "label": "Annex VII, 02013R1308-20140101"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -2452,6 +2387,20 @@
       "repaired_on": "2026-12-25",
       "addressed": 18,
       "repaired": 14,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
