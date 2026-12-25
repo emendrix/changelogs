@@ -121,10 +121,10 @@
       "in_force": [
         "2019-12-14"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32009R1107/changes/02009R1107-20191214.json",
-      "sha256": "48913fab841e88bf8e8424ed415fd89c68a5e2d167a50b28399f94bfb8a7f0ca",
+      "sha256": "9d84870f444ee8aabd01b4524187c9dbb3dc08287ee56edd322a588bed95b0f7",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -147,6 +147,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,

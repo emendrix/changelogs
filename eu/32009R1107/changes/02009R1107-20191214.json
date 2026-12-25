@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -62,6 +62,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2019-12-14",
@@ -87,13 +88,13 @@
             "status": "observed",
             "detail": "AR 161 (1) (a); AR 161 (1) (b)",
             "change_types": [
-              "DELETED",
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -194,6 +195,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2019-12-14",
@@ -224,7 +226,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -364,7 +367,7 @@
           },
           {
             "location": "AR 68",
-            "change_type": "DELETED",
+            "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 161 (1) (b)",
             "amending_act": {
@@ -497,6 +500,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 2,
       "repaired": 0,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 2,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
