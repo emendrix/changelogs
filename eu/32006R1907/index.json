@@ -2620,10 +2620,10 @@
       "in_force": [
         "2009-01-20"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32006R1907/changes/02006R1907-20090120.json",
-      "sha256": "c44e4ed67fe8b3dd0fa73c17f931bc5b569d99241eef3be96a86113ae0987157",
+      "sha256": "3aa9a9577b9dfcab00ad3fcff28590b48e8f37cec8be9f5ca64b4d119723ee73",
       "diff_only": false,
       "counts": {
         "touched": 45,
@@ -2632,7 +2632,7 @@
         "textless": 0,
         "disputed": 32,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 1
       },
       "repairs": [
         {
@@ -2658,6 +2658,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "withdraw",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -5967,8 +5971,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32008R1272"
         ],

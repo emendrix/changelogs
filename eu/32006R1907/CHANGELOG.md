@@ -5386,7 +5386,7 @@ The portions of Appendix 1, Appendix 2 and Appendix 4 that are flagged as differ
 - **Act** `eu:32006R1907` · **In force** 2009-01-20 · **Detected** 2026-08-13
 - **Touched** 45 provisions — 45 substantive · 0 date-only · 0 with no text · **32 disputed**
 - **Diff** 0 inserted · 40 modified · 5 deleted · 0 renumbered · 0 deferred · 113 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20081012` · `v2` = `02006R1907-20090120`
 
 ---
@@ -6857,11 +6857,7 @@ The remaining sections 2 and 3, covering identification of substances under Arti
 
 Table entries: 0 added, 36 amended, 0 removed: Entry 1, Entry 3, Entry 5, Entry 6, Entry 12, Entry 16, Entry 18, Entry 19, Entry 20, Entry 21 and 26 more
 
-The heading and the body text of Annex XVII replace the term "preparations" with "mixtures" throughout, including in the column header "Designation of the substance, of the groups of substances or of the preparation/mixture" and in numerous individual entries describing restricted substances. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
-
-Entries 28, 29 and 30 are reworded to refer to classifications under Part 3 of Annex VI to Regulation (EC) No 1272/2008, including new category labels such as carcinogen category 1A or 1B and corresponding Table 3.1/3.2 references, in place of the earlier references to Annex I to Directive 67/548/EEC and its risk-phrase labelling. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20081012#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
-
-Because the provided text is truncated partway through entry 50, any further differences in the appendices or later entries cannot be described from what is shown. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090120#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20081012`)
 
