@@ -245,7 +245,7 @@ In point 7(b), the reference to Part II, section CMC 1, point 1(f)(i), (ii), (ii
 - **Act** `eu:32019R1009` · **In force** 2024-11-20 · **Detected** 2026-09-04
 - **Touched** 3 provisions — 3 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 3 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `02019R1009-20241117` · `v2` = `02019R1009-20241120`
 
 ---
@@ -254,11 +254,7 @@ In point 7(b), the reference to Part II, section CMC 1, point 1(f)(i), (ii), (ii
 
 *within* `AN I` · *amended by* `32024R2786`
 
-Throughout the pathogen limit tables for organic fertiliser, organo-mineral fertiliser, inorganic fertiliser, organic and inorganic soil improvers, and growing medium, the microbial parameter previously labelled 'Escherichia coli or Enterococcaceae' is now labelled 'Escherichia coli or enterococci'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_I)
-
-In the microbial plant biostimulant pathogen table, the row previously labelled 'Enterococcaceae' is now labelled 'Enterococci'. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_I)
-
-The visible portion of the text is truncated at the same point in both versions, so no comparison can be made beyond the start of the non-microbial plant biostimulant section. [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02019R1009-20241117`)
 
@@ -352,11 +348,7 @@ The visible portion of the text is truncated at the same point in both versions,
 
 *within* `AN II`, `AN II PO 6`, `AN II PO 6 PTA (a)`, `AN II PO 6 PTA (b)`, `AN II PO 7`, `AN II PO 2a`, `AN II PO 8`, `AN II PO 10`, `AN II PO 15` · *amended by* `32024R2786`, `32024R2787`
 
-The CMC 3 compost provisions gain a new point 6 allowing compliance with the PAH16 limit in point 4(a) to be presumed without testing where this follows certainly and uncontestably from the nature or recovery process of the compost or the manufacturing process, under the manufacturer's responsibility. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
-
-The CMC 5 digestate provisions similarly gain a new point 7 permitting the same kind of presumption of compliance without verification for the PAH16 limit in point 4, covering the digestate or its fraction or the manufacturing process. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
-
-The CMC 9 provisions on polymers other than nutrient polymers add a new point 1a allowing mulch film polymers in PFC 3 products, a new point 2a applying the biodegradability criteria of a new Appendix 2 to such mulch film polymers, extended toxicity testing requirements in point 3 and a new earthworm chronic toxicity test in point 4, alongside the detailed new Appendix 2 setting out biodegradability test methods and criteria, none of which appear in the earlier text. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02019R1009-20241117`)
 
@@ -422,11 +414,7 @@ The CMC 9 provisions on polymers other than nutrient polymers add a new point 1a
 
 *within* `AN III`, `AN III PO 1 PTA (fa)` · *amended by* `32024R2786`, `32024R2787`
 
-A new point (fa) has been inserted into Part I, point 1 of Annex III, adding labelling requirements for products belonging to PFC 3 that contain a polymer referred to in Part II, section CMC 9, point 1a, of Annex II. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III)
-
-This new point requires stating the functionality period of the soil improver, an instruction on buffer zones or a minimum 3 m distance from surface water bodies, and an instruction on following national measures for handling mulch films or otherwise incorporating and keeping the product buried after its functionality period. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241120#anx_III)
-
-No equivalent point (fa) appears in the earlier version of Part I, point 1 of this Annex. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1009-20241117#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02019R1009-20241117`)
 
