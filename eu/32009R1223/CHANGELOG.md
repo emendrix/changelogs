@@ -5401,7 +5401,7 @@ The entries also show minor spelling changes from "colourants" to "colorants" an
 - **Act** `eu:32009R1223` · **In force** 2013-07-11 · **Detected** 2026-08-13
 - **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 0 deferred · 45 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `32009R1223` · `v2` = `02009R1223-20130711`
 
 ---
@@ -5411,6 +5411,8 @@ The entries also show minor spelling changes from "colourants" to "colorants" an
 *within* `AR 13 PA 3 ALN 1 PTA (d)`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 In point (d) of Article 13(3)(1), the double period that ended the sentence in the earlier text has been reduced to a single period in the later text. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1223#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#art_13)
 
@@ -5470,11 +5472,7 @@ Aside from this punctuation correction and the addition of line breaks after eac
 
 Table entries: 44 added, 6 amended (1 only in spacing, dash forms or accents), 0 removed: Reference number 167, Reference number 450, Reference number 756, Reference number 758, Reference number 1136, Reference number 1151, Reference number 1329, Reference number 1330, Reference number 1331, Reference number 1332 and 40 more
 
-Entry 167 was changed from a general reference to esters of 4-aminobenzoic acid with the free amino group, excluding an item in Annex VI, to a specific listing naming 4-Aminobenzoic acid and its esters with the free amino group, together with a CAS number and EC number. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1223#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_II)
-
-Entry 450 was changed from covering verbena oil (Lippia citriodora Kunth.) when used as a fragrance ingredient to covering verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute when used as a fragrance ingredient, and an EC number was added to that entry. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1223#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_II)
-
-The remainder of the visible list is otherwise unchanged in substance, and the text provided is truncated before the end of the annex, so no further differences beyond these can be described. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32009R1223`)
 
@@ -5608,11 +5606,7 @@ The remainder of the visible list is otherwise unchanged in substance, and the t
 
 Table entries: 103 added, 75 amended, 0 removed: Reference number 8, Reference number 8a, Reference number 9, Reference number 9a, Reference number 10, Reference number 12, Reference number 14, Reference number 16, Reference number 22, Reference number 26 and 168 more
 
-The annex's footnote section gains several new notes, including a reference to an Official Journal citation, a note that a limit applies to the substance rather than the finished product, a note on combined substance limits, a note on permitted free base and salts of a hair colouring ingredient, and a new preservative cross-reference to Annex V, No 58. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
-
-Within the substance table, entry 8 is rewritten to cover N-substituted derivatives of p-Phenylenediamine and o-Phenylenediamine with new labelling and concentration conditions, a new entry 8a is added for p-Phenylenediamine and its salts, entry 9 is narrowed to exclude the substance now in new entry 9a and altered Annex II references, and entry 10 is emptied of its prior content. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1223#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
-
-Other entries such as 12, 14, 16, 22, 26 through 47, 56, 65, 72 and 73 have revised wording, conditions, concentration figures or product descriptions, while entry 68 is likewise emptied, and the text supplied here is truncated before the full extent of later entries can be seen. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20130711#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32009R1223`)
 
