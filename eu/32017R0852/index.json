@@ -48,17 +48,17 @@
       "in_force": [
         "2024-07-30"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32017R0852/changes/02017R0852-20240730.json",
-      "sha256": "35e7983eff61873a299ac180c49b402050b90fe937b2d6d6330edf9e1ffea156",
+      "sha256": "5d75ec7fab8ecef92de9d17549a9bc8465fba829fc15708a5e79fccd56e72b5c",
       "diff_only": false,
       "counts": {
         "touched": 4,
         "substantive": 4,
         "date_only": 0,
         "textless": 0,
-        "disputed": 1,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 0
       },
@@ -70,6 +70,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -184,14 +188,14 @@
         "version": "02017R0852-20240730",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2024-07-30",

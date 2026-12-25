@@ -70,7 +70,7 @@ This category of devices was previously only referenced as an exception within e
 ### `02017R0852-20231016` → `02017R0852-20240730`
 
 - **Act** `eu:32017R0852` · **In force** 2024-07-30 · **Detected** 2026-09-04
-- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 25 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02017R0852-20231016` · `v2` = `02017R0852-20240730`
@@ -190,8 +190,6 @@ Paragraph 3 was reworded to refer to the reports referred to in this Article gen
 **MODIFIED · Annex II — Mercury-added products referred to in Article 5** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AN II` · *dates* +2026-12-31 · *amended by* `32024R1849`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The list of mercury-added products in Part A gains several new entries not present before, including entry 3b covering compact fluorescent lamps not already covered by entries 3 and 3a, entries 4a through 4d covering additional tri-band phosphor and halophosphate phosphor lamps, and entry 5a covering high pressure sodium vapour lamps with specified mercury content thresholds. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0852-20240730#anx_II)
 
