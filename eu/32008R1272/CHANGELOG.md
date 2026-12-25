@@ -4295,7 +4295,7 @@ The rest of section 1.1.2.1.1 and the surrounding text of section 1.1, including
 - **Act** `eu:32008R1272` · **In force** 2020-05-01 · **Detected** 2026-09-04
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 72 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20200101` · `v2` = `02008R1272-20200501`
 
 ---
@@ -4306,11 +4306,7 @@ The rest of section 1.1.2.1.1 and the surrounding text of section 1.1, including
 
 Table entries: 16 added, 18 amended, 1 removed: Index No 006-044-00-7, Index No 015-101-00-5, Index No 016-096-00-2, Index No 017-011-00-1, Index No 025-002-00-9, Index No 603-180-00-4, Index No 604-014-00-3, Index No 604-016-00-4, Index No 604-090-00-8, Index No 604-094-00-X and 25 more
 
-The introductory note above Table 3 in Part 3 changed from a short explanation about converted acute toxicity point estimates to a note stating that ATEs for oral and dermal exposure routes are expressed in mg/kg bodyweight. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
-
-The table header column was also reworded, with the specific concentration limits and M-factors column now explicitly including ATEs and the Notes label moved onto its own line. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
-
-Because the remainder of the table entries was truncated in the material provided, no further differences beyond this introductory and header text can be described. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200101#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20200501#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20200101`)
 
