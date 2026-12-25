@@ -5134,7 +5134,7 @@ Aside from this addition and accompanying formatting adjustments throughout the 
 - **Act** `eu:32006R1907` · **In force** 2009-06-27 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20090220` · `v2` = `02006R1907-20090627`
 
 ---
@@ -5145,11 +5145,7 @@ Aside from this addition and accompanying formatting adjustments throughout the 
 
 Table entries: 7 added, 275 amended, 145 removed: Entry 1, Entry 2, Entry 3, Entry 4, Entry 5, Entry 6, Entry 7, Entry 8, Entry 9, Entry 10 and 417 more
 
-The annex's introductory material changed, replacing earlier footnoted Official Journal references and dates with a different set of Official Journal citations and adding a new general statement that restrictions on substances incorporated from Directive 76/769/EEC (entries 1 to 58) do not apply to storage, keeping, treatment, filling into containers, or transfer between containers for export, unless manufacture of the substance is prohibited. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII)
-
-Across numbered entries such as PCTs, vinyl chloride, benzene, asbestos, mercury, arsenic, organostannic compounds, cadmium, nickel, and others, the wording of the restriction conditions was substantially rewritten, with many provisions reformulated to state that substances, mixtures or articles "shall not be placed on the market, or used" rather than the earlier phrasing, and with new sub-paragraphs, derogations, and labelling obligations on suppliers added or altered, including a new entry 18a on mercury in measuring devices. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
-
-Numerous identification numbers (CAS and EC/EINECS numbers), cross-references to other legislation, and numeric thresholds were also updated or corrected throughout the entries, and the provided text is truncated before the full extent of further changes, including those in the appendices, can be seen. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090627#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20090220#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20090220`)
 
