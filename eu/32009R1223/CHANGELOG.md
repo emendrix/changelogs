@@ -2654,7 +2654,7 @@ The corresponding entry in the earlier version contained none of these added coa
 - **Act** `eu:32009R1223` · **In force** 2019-05-22, 2019-05-27, 2019-06-12 · **Detected** 2026-08-13
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 46 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20180801` · `v2` = `02009R1223-20190617`
 
 ---
@@ -2665,11 +2665,7 @@ The corresponding entry in the earlier version contained none of these added coa
 
 Table entries: 228 added, 1 amended, 0 removed: Reference number 395, Reference number 1384, Reference number 1385, Reference number 1386, Reference number 1387, Reference number 1388, Reference number 1389, Reference number 1390, Reference number 1391, Reference number 1392 and 219 more
 
-A new introductory statement has been added specifying that from 22 November 2019 hair dye, eyebrow dye and eyelash dye products containing certain substances shall not be placed on the Union market, and that from 22 February 2020 such products shall not be made available on the Union market. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_II)
-
-Entry 395 for Hydroxy-8-quinoline and its sulphate has been changed: the CAS number 148-24-3 is replaced with 148-24-2 for the base substance, the numbers are reformatted onto separate lines, and the qualifying phrase referencing an exception for uses under Annex III reference No 51 has been removed. [Annex II, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_II) [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_II)
-
-The text shown is truncated in both versions, so any further differences in the remaining entries cannot be described here. [Annex II, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_II)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20180801`)
 
@@ -2719,11 +2715,7 @@ The text shown is truncated in both versions, so any further differences in the 
 
 Table entries: 3 added, 1 amended, 5 removed: Reference number 1a, Reference number 1b, Reference number 7, Reference number 12, Reference number 13, Reference number 51, Reference number 310, Reference number 311, Reference number 312
 
-The BEFORE text includes several introductory footnote-style lines, such as a cross-reference to Annex V No. 5 and a note that a limit applies only above 0,05 % concentration, that are removed in the AFTER text, while a new footnote citing Directive 2005/36/EC by its full title and date is added along with new footnotes referencing Annex V entry 32 and application dates of 27 November 2019 and 27 February 2020 tied to 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
-
-Within the table itself, entry 1a/1b (boric acid, borates and tetraborates) and entry 7 (dichloromethane) are no longer present in the AFTER text, the heading of entry 12 now adds an exception for substances listed as Nos 1397, 1398 and 1399 in Annex II, and entry 13 (formaldehyde in nail hardening products) and entry 51 (quinolin-8-ol and its sulphate) are also absent from the AFTER text, while new entries 56, 57 and 58 appear covering magnesium fluoride, strontium chloride hexahydrate and strontium acetate hemihydrate. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
-
-The remainder of the table beyond entry 58 is cut off in the supplied AFTER text, so further differences past that point cannot be described. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20180801`)
 

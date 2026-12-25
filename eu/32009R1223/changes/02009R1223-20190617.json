@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -32,7 +32,7 @@
     "textless": 0,
     "disputed": 0,
     "quoted": 0,
-    "unexplained": 0
+    "unexplained": 2
   },
   "changes": [
     {
@@ -11411,6 +11411,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2019-11-22",
@@ -11443,84 +11444,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "A new introductory statement has been added specifying that from 22 November 2019 hair dye, eyebrow dye and eyelash dye products containing certain substances shall not be placed on the Union market, and that from 22 February 2020 such products shall not be made available on the Union market.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20190617",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_II",
-              "label": "Annex II, 02009R1223-20190617"
-            }
-          ]
-        },
-        {
-          "text": "Entry 395 for Hydroxy-8-quinoline and its sulphate has been changed: the CAS number 148-24-3 is replaced with 148-24-2 for the base substance, the numbers are reformatted onto separate lines, and the qualifying phrase referencing an exception for uses under Annex III reference No 51 has been removed.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20180801",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_II",
-              "label": "Annex II, 02009R1223-20180801"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20190617",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_II",
-              "label": "Annex II, 02009R1223-20190617"
-            }
-          ]
-        },
-        {
-          "text": "The text shown is truncated in both versions, so any further differences in the remaining entries cannot be described here.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20190617",
-                "location": "AN II"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_II",
-              "label": "Annex II, 02009R1223-20190617"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -12169,6 +12100,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2005-09-07",
@@ -12202,97 +12134,14 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
-      "outcome": "passed",
-      "sentences": [
-        {
-          "text": "The BEFORE text includes several introductory footnote-style lines, such as a cross-reference to Annex V No. 5 and a note that a limit applies only above 0,05 % concentration, that are removed in the AFTER text, while a new footnote citing Directive 2005/36/EC by its full title and date is added along with new footnotes referencing Annex V entry 32 and application dates of 27 November 2019 and 27 February 2020 tied to 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20180801",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III",
-              "label": "Annex III, 02009R1223-20180801"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20190617",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III",
-              "label": "Annex III, 02009R1223-20190617"
-            }
-          ]
-        },
-        {
-          "text": "Within the table itself, entry 1a/1b (boric acid, borates and tetraborates) and entry 7 (dichloromethane) are no longer present in the AFTER text, the heading of entry 12 now adds an exception for substances listed as Nos 1397, 1398 and 1399 in Annex II, and entry 13 (formaldehyde in nail hardening products) and entry 51 (quinolin-8-ol and its sulphate) are also absent from the AFTER text, while new entries 56, 57 and 58 appear covering magnesium fluoride, strontium chloride hexahydrate and strontium acetate hemihydrate.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20180801",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20180801#anx_III",
-              "label": "Annex III, 02009R1223-20180801"
-            },
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20190617",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III",
-              "label": "Annex III, 02009R1223-20190617"
-            }
-          ]
-        },
-        {
-          "text": "The remainder of the table beyond entry 58 is cut off in the supplied AFTER text, so further differences past that point cannot be described.",
-          "fallback": false,
-          "citations": [
-            {
-              "ref": {
-                "act": {
-                  "corpus": "eu",
-                  "key": "32009R1223",
-                  "display_name": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)"
-                },
-                "version": "02009R1223-20190617",
-                "location": "AN III"
-              },
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190617#anx_III",
-              "label": "Annex III, 02009R1223-20190617"
-            }
-          ]
-        }
-      ],
+      "outcome": "unexplained",
+      "sentences": [],
       "applicability_note": null,
-      "unexplained": "",
-      "unexplained_kind": ""
+      "unexplained": "part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected",
+      "unexplained_kind": "no_evidence_past_cap"
     },
     {
       "change": {
@@ -12774,6 +12623,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2019-06-17",
@@ -12806,7 +12656,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13028,6 +12879,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2019-05-22",
@@ -13056,7 +12908,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13489,6 +13342,20 @@
       "kind": "places",
       "repaired_on": "2026-12-24",
       "addressed": 4,
+      "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "withdraw",
+      "repaired_on": "2026-12-25",
+      "addressed": 2,
       "repaired": 2,
       "remaining": 0,
       "usage": {
