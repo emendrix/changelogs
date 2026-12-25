@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -23,14 +23,14 @@
     "deferred": 0,
     "touched_units": 227,
     "unchanged_units": 495,
-    "disputed": 58
+    "disputed": 14
   },
   "counts": {
     "touched": 227,
     "substantive": 223,
     "date_only": 0,
     "textless": 4,
-    "disputed": 58,
+    "disputed": 14,
     "quoted": 0,
     "unexplained": 4
   },
@@ -62,6 +62,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2019-11-27",
@@ -94,7 +95,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -202,6 +204,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -230,7 +233,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -347,6 +351,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2014-07-23"
@@ -378,7 +383,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -513,6 +519,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -541,7 +548,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -634,6 +642,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -662,7 +671,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -728,6 +738,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -757,7 +768,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -813,6 +825,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -841,7 +854,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -931,6 +945,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -961,7 +976,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1019,6 +1035,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -1049,7 +1066,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1102,6 +1120,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -1131,7 +1150,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1189,6 +1209,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -1217,7 +1238,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1325,6 +1347,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -1353,7 +1376,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1443,6 +1467,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -1471,7 +1496,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1562,6 +1588,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -1590,7 +1617,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1713,6 +1741,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -1741,7 +1770,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1851,6 +1881,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -1879,7 +1910,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2002,6 +2034,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -2030,7 +2063,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2134,6 +2168,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -2163,7 +2198,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2246,6 +2282,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -2274,7 +2311,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2396,6 +2434,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "1993-03-15",
           "1995-12-31"
@@ -2428,7 +2467,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2575,6 +2615,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -2603,7 +2644,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2720,6 +2762,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -2749,7 +2792,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2802,6 +2846,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -2831,7 +2876,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2884,6 +2930,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -2913,7 +2960,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2972,6 +3020,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -3000,7 +3049,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3108,6 +3158,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -3136,7 +3187,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3223,6 +3275,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -3251,7 +3304,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3343,6 +3397,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -3371,7 +3426,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3477,6 +3533,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -3505,7 +3562,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3605,6 +3663,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -3633,7 +3692,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3718,6 +3778,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -3745,7 +3806,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -3785,6 +3847,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -3813,7 +3876,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3944,6 +4008,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-01-01",
           "2015-01-01"
@@ -3976,7 +4041,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4110,6 +4176,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -4138,7 +4205,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4242,6 +4310,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -4271,7 +4340,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4343,6 +4413,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -4372,7 +4443,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4465,6 +4537,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -4493,7 +4566,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4580,6 +4654,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-06-30"
         ],
@@ -4611,7 +4686,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4711,6 +4787,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -4739,7 +4816,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4826,6 +4904,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -4854,7 +4933,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4923,6 +5003,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -4951,7 +5032,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5051,6 +5133,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -5079,7 +5162,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5166,6 +5250,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -5194,7 +5279,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5262,6 +5348,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -5290,7 +5377,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5359,6 +5447,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -5387,7 +5476,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5474,6 +5564,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -5502,7 +5593,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5570,6 +5662,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -5598,7 +5691,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5686,6 +5780,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -5714,7 +5809,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5801,6 +5897,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -5829,7 +5926,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5916,6 +6014,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -5944,7 +6043,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6042,6 +6142,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -6071,7 +6172,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6131,6 +6233,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2023-04-10",
@@ -6163,7 +6266,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6272,6 +6376,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -6300,7 +6405,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6429,6 +6535,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -6457,7 +6564,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6587,6 +6695,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -6616,7 +6725,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6688,6 +6798,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -6717,7 +6828,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6805,6 +6917,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -6831,7 +6944,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6934,6 +7048,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -6960,7 +7075,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7094,6 +7210,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -7120,7 +7237,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7265,6 +7383,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -7291,7 +7410,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7408,6 +7528,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -7435,7 +7556,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7513,6 +7635,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -7539,7 +7662,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7629,6 +7753,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -7655,7 +7780,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7756,6 +7882,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -7782,7 +7909,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7886,6 +8014,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -7913,7 +8042,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7985,6 +8115,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8012,7 +8143,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8089,6 +8221,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8115,7 +8248,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8219,6 +8353,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8246,7 +8381,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8318,6 +8454,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8345,7 +8482,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8417,6 +8555,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8444,7 +8583,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8497,6 +8637,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8524,7 +8665,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8596,6 +8738,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8623,7 +8766,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8695,6 +8839,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8722,7 +8867,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8812,6 +8958,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8838,7 +8985,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8966,6 +9114,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -8992,7 +9141,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -9099,6 +9249,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -9127,7 +9278,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -9231,6 +9383,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -9259,7 +9412,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -9359,6 +9513,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -9387,7 +9542,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -9482,6 +9638,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -9510,7 +9667,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -9608,6 +9766,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -9636,7 +9795,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -9755,6 +9915,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -9783,7 +9944,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -9853,6 +10015,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -9881,7 +10044,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -10005,6 +10169,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-06-30"
         ],
@@ -10036,7 +10201,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -10172,6 +10338,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -10200,7 +10367,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -10335,6 +10503,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -10363,7 +10532,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -10485,6 +10655,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -10513,7 +10684,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -10638,6 +10810,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -10666,7 +10839,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -10787,6 +10961,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -10815,7 +10990,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -10916,6 +11092,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -10944,7 +11121,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11053,6 +11231,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -11081,7 +11260,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11213,6 +11393,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -11241,7 +11422,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11347,6 +11529,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -11375,7 +11558,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11443,6 +11627,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -11471,7 +11656,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11559,6 +11745,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -11587,7 +11774,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11704,6 +11892,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -11733,7 +11922,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11807,6 +11997,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -11835,7 +12026,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11967,6 +12159,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -11995,7 +12188,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -12093,6 +12287,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -12121,7 +12316,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -12264,6 +12460,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -12292,7 +12489,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -12425,6 +12623,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -12453,7 +12652,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -12540,6 +12740,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -12568,7 +12769,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -12657,6 +12859,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -12685,7 +12888,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -12783,6 +12987,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -12811,7 +13016,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -12930,6 +13136,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -12958,7 +13165,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13095,6 +13303,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -13123,7 +13332,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13263,6 +13473,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -13291,7 +13502,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13432,6 +13644,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -13460,7 +13673,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13586,6 +13800,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -13614,7 +13829,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13705,6 +13921,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -13733,7 +13950,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13852,6 +14070,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -13880,7 +14099,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -13995,6 +14215,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -14023,7 +14244,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -14168,6 +14390,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-01-01",
           "2014-03-31"
@@ -14200,7 +14423,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -14334,6 +14558,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -14362,7 +14587,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -14495,6 +14721,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -14523,7 +14750,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -14644,6 +14872,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -14672,7 +14901,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -14804,6 +15034,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -14832,7 +15063,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -14932,6 +15164,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -14960,7 +15193,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15050,6 +15284,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -15079,7 +15314,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15132,6 +15368,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -15161,7 +15398,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15233,6 +15471,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -15262,7 +15501,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15334,6 +15574,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -15363,7 +15604,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15435,6 +15677,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -15464,7 +15707,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15517,6 +15761,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -15546,7 +15791,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15618,6 +15864,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -15647,7 +15894,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15719,6 +15967,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -15748,7 +15997,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15813,10 +16063,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -15830,9 +16087,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -15840,8 +16099,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15906,10 +16166,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -15923,9 +16190,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -15933,8 +16202,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -15999,10 +16269,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16016,9 +16293,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16026,8 +16305,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16073,10 +16353,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16090,9 +16377,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16100,8 +16389,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16166,10 +16456,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16183,9 +16480,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16193,8 +16492,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16240,10 +16540,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16257,9 +16564,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16267,8 +16576,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16314,10 +16624,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16331,9 +16648,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16341,8 +16660,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16388,10 +16708,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16405,9 +16732,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16415,8 +16744,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16481,10 +16811,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16498,9 +16835,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16508,8 +16847,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16555,10 +16895,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16572,9 +16919,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16582,8 +16931,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16648,10 +16998,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16665,9 +17022,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16675,8 +17034,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16741,10 +17101,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16758,9 +17125,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16768,8 +17137,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16834,10 +17204,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16851,9 +17228,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16861,8 +17240,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -16908,10 +17288,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -16925,9 +17312,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -16935,8 +17324,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17001,10 +17391,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17018,9 +17415,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17028,8 +17427,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17094,10 +17494,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17111,9 +17518,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17121,8 +17530,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17168,10 +17578,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17185,9 +17602,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17195,8 +17614,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17261,10 +17681,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17278,9 +17705,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17288,8 +17717,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17354,10 +17784,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17371,9 +17808,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17381,8 +17820,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17447,10 +17887,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17464,9 +17911,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17474,8 +17923,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17540,10 +17990,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17557,9 +18014,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17567,8 +18026,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17633,10 +18093,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17650,9 +18117,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17660,8 +18129,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17707,10 +18177,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17724,9 +18201,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17734,8 +18213,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17781,10 +18261,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17798,9 +18285,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17808,8 +18297,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17874,10 +18364,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17891,9 +18388,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17901,8 +18400,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -17948,10 +18448,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -17965,9 +18472,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -17975,8 +18484,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18041,10 +18551,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18058,9 +18575,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18068,8 +18587,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18134,10 +18654,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18151,9 +18678,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18161,8 +18690,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18227,10 +18757,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18244,9 +18781,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18254,8 +18793,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18320,10 +18860,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18337,9 +18884,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18347,8 +18896,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18413,10 +18963,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18430,9 +18987,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18440,8 +18999,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18506,10 +19066,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18523,9 +19090,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18533,8 +19102,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18580,10 +19150,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18597,9 +19174,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18607,8 +19186,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18654,10 +19234,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18671,9 +19258,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18681,8 +19270,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18747,10 +19337,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18764,9 +19361,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18774,8 +19373,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18840,10 +19440,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18857,9 +19464,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18867,8 +19476,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -18914,10 +19524,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -18931,9 +19548,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -18941,8 +19560,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19007,10 +19627,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -19024,9 +19651,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -19034,8 +19663,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19100,10 +19730,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -19117,9 +19754,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -19127,8 +19766,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19174,10 +19814,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -19191,9 +19838,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -19201,8 +19850,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19267,10 +19917,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -19284,9 +19941,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -19294,8 +19953,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19341,10 +20001,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -19358,9 +20025,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -19368,8 +20037,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19415,10 +20085,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -19432,9 +20109,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -19442,8 +20121,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19508,10 +20188,17 @@
         "previous_location": null,
         "changed_within": [],
         "table_entries": null,
-        "amending_acts": [],
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32019R0876",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
-        "in_force": null,
+        "in_force": "2021-06-28",
         "applies_from": {
           "kind": "unknown",
           "reason": "an inserted provision states its own application date only in prose"
@@ -19525,9 +20212,11 @@
             ]
           },
           "corpus_metadata": {
-            "status": "absent",
-            "detail": "288 annotations in (2020-12-28, 2021-06-29]; 3 annotations named a part, chapter, title or recital and are not counted as units",
-            "change_types": []
+            "status": "observed",
+            "detail": "via PRT 6 TIS IV: 32019R0876 J",
+            "change_types": [
+              "INSERTED"
+            ]
           },
           "instruction_parse": {
             "status": "unavailable",
@@ -19535,8 +20224,9 @@
             "change_types": []
           }
         },
-        "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19636,6 +20326,7 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -19662,7 +20353,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19831,6 +20523,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2008-04-23"
@@ -19862,7 +20555,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -19985,6 +20679,7 @@
         ],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -20011,7 +20706,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20122,6 +20818,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -20149,7 +20846,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20215,6 +20913,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -20242,7 +20941,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20308,6 +21008,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -20335,7 +21036,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20401,6 +21103,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -20428,7 +21131,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20475,6 +21179,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -20502,7 +21207,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20596,6 +21302,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2013-07-28"
         ],
@@ -20627,7 +21334,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20738,6 +21446,7 @@
         "changed_within": [],
         "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -20765,7 +21474,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20846,6 +21556,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -20872,7 +21583,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -20979,6 +21691,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -21005,7 +21718,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -21141,6 +21855,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-12-31"
         ],
@@ -21170,7 +21885,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -21287,6 +22003,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -21314,7 +22031,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -21386,6 +22104,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -21413,7 +22132,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -21485,6 +22205,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -21512,7 +22233,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -21587,6 +22309,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -21613,7 +22336,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -21722,6 +22446,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -21748,7 +22473,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -21880,6 +22606,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -21906,7 +22633,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -22028,6 +22756,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2013-07-28"
         ],
@@ -22057,7 +22786,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -22187,6 +22917,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -22214,7 +22945,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -22283,6 +23015,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -22309,7 +23042,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -22456,6 +23190,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -22482,7 +23217,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -22591,6 +23327,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-12-31"
         ],
@@ -22620,7 +23357,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -22755,6 +23493,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-07-01"
         ],
@@ -22784,7 +23523,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -22897,6 +23637,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -22923,7 +23664,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -23059,6 +23801,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2012-12-20",
           "2014-06-30",
@@ -23090,7 +23833,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -23214,6 +23958,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -23240,7 +23985,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -23373,6 +24119,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -23399,7 +24146,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -23490,6 +24238,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -23516,7 +24265,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -23644,6 +24394,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -23670,7 +24421,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -23747,6 +24499,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2021-06-28"
@@ -23776,7 +24529,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -23915,6 +24669,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -23941,7 +24696,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -24071,6 +24827,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -24098,7 +24855,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -24190,6 +24948,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2016-04-27"
@@ -24219,7 +24978,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -24346,6 +25106,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-06-30"
         ],
@@ -24375,7 +25136,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -24505,6 +25267,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -24532,7 +25295,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -24638,6 +25402,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -24664,7 +25429,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -24794,6 +25560,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -24820,7 +25587,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -24921,6 +25689,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -24947,7 +25716,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -25050,6 +25820,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -25076,7 +25847,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -25184,6 +25956,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -25212,7 +25985,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -25331,6 +26105,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -25359,7 +26134,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -25464,6 +26240,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -25492,7 +26269,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -25577,6 +26355,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -25606,7 +26385,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -25664,6 +26444,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -25691,7 +26472,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -25726,6 +26508,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2017-12-31"
         ],
@@ -25757,7 +26540,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -25823,6 +26607,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -25850,7 +26635,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -25883,6 +26669,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -25910,7 +26697,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_metadata_only"
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -25945,6 +26733,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -25973,7 +26762,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26058,6 +26848,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -26087,7 +26878,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26140,6 +26932,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -26169,7 +26962,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26244,6 +27038,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2015-12-31"
         ],
@@ -26275,7 +27070,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26343,6 +27139,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -26371,7 +27168,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26460,6 +27258,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-04-10",
@@ -26488,7 +27287,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26575,6 +27375,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -26603,7 +27404,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26673,6 +27475,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-28",
@@ -26701,7 +27504,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -26805,6 +27609,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-06-26",
@@ -26833,7 +27638,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -30472,13 +31278,57 @@
             "name": "PRT 6 TIS IV",
             "members": [
               "AR 428a",
+              "AR 428aa",
+              "AR 428ab",
+              "AR 428ac",
+              "AR 428ad",
+              "AR 428ae",
+              "AR 428af",
+              "AR 428ag",
+              "AR 428ah",
+              "AR 428ai",
+              "AR 428aj",
+              "AR 428ak",
+              "AR 428al",
+              "AR 428am",
+              "AR 428an",
+              "AR 428ao",
+              "AR 428ap",
+              "AR 428aq",
+              "AR 428ar",
+              "AR 428as",
+              "AR 428at",
+              "AR 428au",
+              "AR 428av",
+              "AR 428aw",
+              "AR 428ax",
+              "AR 428ay",
+              "AR 428az",
               "AR 428b",
               "AR 428c",
               "AR 428d",
               "AR 428e",
               "AR 428f",
               "AR 428g",
-              "AR 428h"
+              "AR 428h",
+              "AR 428i",
+              "AR 428j",
+              "AR 428k",
+              "AR 428l",
+              "AR 428m",
+              "AR 428n",
+              "AR 428o",
+              "AR 428p",
+              "AR 428q",
+              "AR 428r",
+              "AR 428s",
+              "AR 428t",
+              "AR 428u",
+              "AR 428v",
+              "AR 428w",
+              "AR 428x",
+              "AR 428y",
+              "AR 428z"
             ],
             "change_type": "INSERTED",
             "in_force": "2021-06-28",
@@ -30504,14 +31354,14 @@
       {
         "left": "structural_diff",
         "right": "corpus_metadata",
-        "left_units": 163,
+        "left_units": 119,
         "right_units": 115,
         "shared": 111,
-        "precision": 0.6809815950920245,
+        "precision": 0.9327731092436975,
         "recall": 0.9652173913043478,
-        "f1": 0.7985611510791367,
+        "f1": 0.9487179487179487,
         "kind_mismatches": 2,
-        "group_confirmed": 60
+        "group_confirmed": 104
       }
     ],
     "disagreements": [
@@ -30575,798 +31425,6 @@
             "corpus_metadata",
             [
               "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428i",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428j",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428k",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428l",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428m",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428n",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428o",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428p",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428q",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428r",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428s",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428t",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428u",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428v",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428w",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428x",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428y",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428z",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428aa",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ab",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ac",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ad",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ae",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428af",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ag",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ah",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ai",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428aj",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ak",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428al",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428am",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428an",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ao",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ap",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428aq",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ar",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428as",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428at",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428au",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428av",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428aw",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ax",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428ay",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 428az",
-        "reason": "seen by structural_diff, not by corpus_metadata",
-        "observed_by": [
-          "structural_diff"
-        ],
-        "absent_from": [
-          "corpus_metadata"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
             ]
           ]
         ]
@@ -31689,6 +31747,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 227,
       "repaired": 129,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 227,
+      "repaired": 44,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

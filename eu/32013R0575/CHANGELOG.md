@@ -15407,7 +15407,7 @@ The rest of the paragraph, including the percentage figures and the 28 June 2025
 ### `02013R0575-20201228` → `02013R0575-20210629`
 
 - **Act** `eu:32013R0575` · **In force** 2021-04-10, 2021-06-26, 2021-06-28 · **Detected** 2026-08-13
-- **Touched** 227 provisions — 223 substantive · 0 date-only · 4 with no text · **58 disputed**
+- **Touched** 227 provisions — 223 substantive · 0 date-only · 4 with no text · **14 disputed**
 - **Diff** 83 inserted · 137 modified · 7 deleted · 0 renumbered · 0 deferred · 495 unchanged
 - **Gate** 0 sentences quoted verbatim · 4 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20201228` · `v2` = `02013R0575-20210629`
@@ -19197,7 +19197,7 @@ It lists the categories of qualifying counterparties, the conditions relating to
 
 **INSERTED · Art. 428i — Calculation of the amount of available stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new article sets out that the available stable funding amount is calculated by multiplying the accounting value of categories of liabilities and own funds by the applicable available stable funding factors, with the total being the sum of those weighted amounts. [Art. 428i, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428i)
 
@@ -19212,7 +19212,7 @@ It also states that bonds and other debt securities issued by the institution, s
 
 **INSERTED · Art. 428j — Residual maturity of a liability or of own funds** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is entirely new text, setting out rules on how institutions determine the residual maturity of liabilities and own funds for purposes of available stable funding factors under Section 2. [Art. 428j, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428j)
 
@@ -19229,7 +19229,7 @@ It covers treatment of options, deposits with fixed notice periods, term deposit
 
 **INSERTED · Art. 428k — 0 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is an entirely new article establishing a 0% available stable funding factor for liabilities without a stated maturity, with specified exceptions for deferred tax liabilities and minority interests, and setting out further factors for those exceptions and for other listed liabilities and netting-set calculations. [Art. 428k, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428k)
 
@@ -19250,7 +19250,7 @@ This is an entirely new article establishing a 0% available stable funding facto
 
 **INSERTED · Art. 428l — 50 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 Article 428l is a newly added provision setting a 50% available stable funding factor for a defined list of liabilities. [Art. 428l, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428l)
 
@@ -19277,7 +19277,7 @@ The listed categories include certain operational deposits, liabilities with a r
 
 **INSERTED · Art. 428m — 90 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted article setting a 90% available stable funding factor for sight retail deposits, retail deposits with a fixed notice period of less than one year, and term retail deposits with a residual maturity of less than one year, where such deposits meet the criteria for other retail deposits laid down in the delegated act mentioned in Article 460(1). [Art. 428m, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428m)
 
@@ -19289,7 +19289,7 @@ This is a newly inserted article setting a 90% available stable funding factor f
 
 **INSERTED · Art. 428n — 95 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 A new Article 428n is added, setting a 95% available stable funding factor for sight retail deposits, retail deposits with a fixed notice period of less than one year, and term retail deposits with a residual maturity of less than one year, provided they meet the stable retail deposit criteria set out in the delegated act referred to in Article 460(1). [Art. 428n, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428n)
 
@@ -19301,7 +19301,7 @@ A new Article 428n is added, setting a 95% available stable funding factor for s
 
 **INSERTED · Art. 428o — 100 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 Article 428o is a newly added provision setting out that certain liabilities, capital items and instruments are to be subject to a 100% available stable funding factor, covering categories of Common Equity Tier 1 items, Additional Tier 1 items, Tier 2 items, other capital instruments, and other secured and unsecured borrowings and liabilities including term deposits, each with specified conditions on residual maturity and exclusions. [Art. 428o, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428o)
 
@@ -19318,7 +19318,7 @@ Article 428o is a newly added provision setting out that certain liabilities, ca
 
 **INSERTED · Art. 428p — Calculation of the amount of required stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This article is newly added and sets out the method for calculating the amount of required stable funding, including how accounting values are multiplied by required stable funding factors and summed across assets and off-balance-sheet items. [Art. 428p, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428p)
 
@@ -19335,7 +19335,7 @@ It also lays out rules for treating borrowed, lent, encumbered and unencumbered 
 
 **INSERTED · Art. 428q — Residual maturity of an asset** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is entirely new text, setting out how institutions are to determine the residual maturity of assets and off-balance-sheet items for purposes of calculating required stable funding factors, including rules on segregated assets, options affecting maturity, and amortising loans. [Art. 428q, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428q)
 
@@ -19349,7 +19349,7 @@ This provision is entirely new text, setting out how institutions are to determi
 
 **INSERTED · Art. 428r — 0 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is entirely new, setting out a list of asset categories that receive a 0% required stable funding factor, including certain unencumbered high-quality liquid assets, central bank reserves and claims, trade date receivables, interdependent assets, and certain collateralised securities financing monies due. [Art. 428r, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428r)
 
@@ -19369,7 +19369,7 @@ It also newly allows competent authorities, with the relevant central bank's agr
 
 **INSERTED · Art. 428s — 5 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is new text introducing Article 428s, which sets a 5% required stable funding factor for specified assets and off-balance-sheet items, including certain unencumbered CIU shares or units, monies due from short-term securities financing transactions with financial customers, undrawn portions of committed credit and liquidity facilities, and short-term trade finance off-balance-sheet products. [Art. 428s, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428s)
 
@@ -19389,7 +19389,7 @@ It also states that institutions are to apply a 5% required stable funding facto
 
 **INSERTED · Art. 428t — 7 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new article establishes that unencumbered assets qualifying as level 1 extremely high quality covered bonds under the delegated act referenced in Article 460(1) are assigned a required stable funding factor of 7%. [Art. 428t, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428t)
 
@@ -19403,7 +19403,7 @@ The text specifies that this 7% factor applies irrespective of whether those ass
 
 **INSERTED · Art. 428u — 7,5 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly added article specifying that trade finance off-balance-sheet related products referred to in Annex I, with a residual maturity of at least six months but less than one year, are assigned a required stable funding factor of 7.5 %. [Art. 428u, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428u)
 
@@ -19415,7 +19415,7 @@ This is a newly added article specifying that trade finance off-balance-sheet re
 
 **INSERTED · Art. 428v — 10 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is new, adding Article 428v, which lists three categories of assets and off-balance-sheet items that are assigned a 10% required stable funding factor. [Art. 428v, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428v)
 
@@ -19432,7 +19432,7 @@ The categories cover monies due from transactions with financial customers of le
 
 **INSERTED · Art. 428w — 12 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new provision establishes that unencumbered shares or units in CIUs eligible for a 12% haircut under the delegated act referred to in Article 460(1) for liquidity coverage ratio purposes are to carry a 12% required stable funding factor. [Art. 428w, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428w)
 
@@ -19446,7 +19446,7 @@ The provision states this factor applies regardless of whether the shares or uni
 
 **INSERTED · Art. 428x — 15 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a new provision setting a 15% required stable funding factor for unencumbered assets that qualify as level 2A assets under the delegated act referenced in Article 460(1), regardless of whether those assets meet the operational requirements or liquidity buffer composition requirements in that delegated act. [Art. 428x, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428x)
 
@@ -19458,7 +19458,7 @@ This is a new provision setting a 15% required stable funding factor for unencum
 
 **INSERTED · Art. 428y — 20 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This article is newly added and sets out that unencumbered shares or units in CIUs eligible for a 20% haircut under the delegated act referenced in Article 460(1) are assigned a 20% required stable funding factor. [Art. 428y, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428y)
 
@@ -19472,7 +19472,7 @@ The text specifies that this factor applies regardless of whether such shares or
 
 **INSERTED · Art. 428z — 25 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 A new Article 428z has been added, setting a required stable funding factor of 25 % for unencumbered level 2B securitisations referred to in the delegated act under Article 460(1). [Art. 428z, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428z)
 
@@ -19486,7 +19486,7 @@ The text specifies that this 25 % factor applies regardless of whether such secu
 
 **INSERTED · Art. 428aa — 30 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly added article setting a 30% required stable funding factor for two categories of unencumbered assets: certain high quality covered bonds and certain shares or units in collective investment undertakings, as identified by reference to the delegated act mentioned in Article 460(1). [Art. 428aa, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19502,7 +19502,7 @@ The text specifies that these assets receive this factor regardless of whether t
 
 **INSERTED · Art. 428ab — 35 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted article that sets a 35% required stable funding factor for two categories of unencumbered assets: level 2B securitisations under the delegated act referenced in Article 460(1), and shares or units in CIUs eligible for a 35% haircut under that same delegated act. [Art. 428ab, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19518,7 +19518,7 @@ The text specifies that both categories are covered regardless of whether they m
 
 **INSERTED · Art. 428ac — 40 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new article assigns a 40% required stable funding factor to unencumbered shares or units in CIUs that qualify for a 40% haircut under the liquidity coverage ratio delegated act referred to in Article 460(1). [Art. 428ac, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19532,7 +19532,7 @@ The text specifies that this factor applies regardless of whether those shares o
 
 **INSERTED · Art. 428ad — 50 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted provision setting out a list of asset categories that are subject to a 50 percent required stable funding factor, including certain unencumbered level 2B eligible assets, specified operational deposits, various short-term monies due from public sector, corporate, retail and financial counterparties, certain trade finance products, and certain encumbered or otherwise unspecified assets with residual maturities under one year. [Art. 428ad, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19554,7 +19554,7 @@ This is a newly inserted provision setting out a list of asset categories that a
 
 **INSERTED · Art. 428ae — 55 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a new article assigning a 55% required stable funding factor to unencumbered shares or units in CIUs that qualify for a 55% haircut under the delegated act referenced in Article 460(1), applying regardless of whether the operational and liquidity-buffer composition requirements in that delegated act are met. [Art. 428ae, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19566,7 +19566,7 @@ This is a new article assigning a 55% required stable funding factor to unencumb
 
 **INSERTED · Art. 428af — 65 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is entirely new, introducing Article 428af which sets a 65% required stable funding factor for two categories of unencumbered assets. [Art. 428af, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19582,7 +19582,7 @@ The first category covers loans secured by residential property mortgages or ful
 
 **INSERTED · Art. 428ag — 85 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted article listing specific categories of assets and off-balance-sheet items, such as margin and default-fund contributions posted for derivatives and CCPs, certain unencumbered loans, trade finance products, securities, exchange-traded equities, physically traded commodities, and assets encumbered in covered-bond cover pools, that are assigned an 85% required stable funding factor. [Art. 428ag, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19599,7 +19599,7 @@ This is a newly inserted article listing specific categories of assets and off-b
 
 **INSERTED · Art. 428ah — 100 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted provision setting a 100% required stable funding factor for certain assets, including encumbered assets with a residual maturity of one year or more and various other listed asset categories such as non-performing exposures and defaulted securities. [Art. 428ah, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19619,7 +19619,7 @@ It also sets out a calculation methodology applying a 100% factor to the positiv
 
 **INSERTED · Art. 428ai — Derogation for small and non-complex institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new article allows small and non-complex institutions, with the prior permission of their competent authority, to calculate the ratio between available and required stable funding by way of derogation from Chapters 3 and 4, referring instead to the available stable funding of Chapter 6 and the required stable funding of Chapter 7. [Art. 428ai, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19634,7 +19634,7 @@ It also permits a competent authority to require a small and non-complex institu
 
 **INSERTED · Art. 428aj — Simplified calculation of the amount of available stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a new article setting out a simplified method for calculating the amount of available stable funding, based on multiplying the accounting value of categories of liabilities and own funds by specified factors and summing the weighted amounts. [Art. 428aj, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19649,7 +19649,7 @@ It also adds a provision allowing certain bonds and debt securities issued by th
 
 **INSERTED · Art. 428ak — Residual maturity of a liability or own funds** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted article setting out how institutions determine the residual maturity of a liability or of own funds for the purpose of applying available stable funding factors. [Art. 428ak, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19666,7 +19666,7 @@ It covers treatment of options, notice-period and term deposits, and the splitti
 
 **INSERTED · Art. 428al — 0 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted article setting a 0% available stable funding factor for liabilities without a stated maturity, with specific treatment carved out for deferred tax liabilities and minority interests based on their residual maturity. [Art. 428al, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19689,7 +19689,7 @@ It also lists other liabilities subject to the 0% factor, including certain trad
 
 **INSERTED · Art. 428am — 50 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This article is entirely new, setting out a list of liabilities that are to be assigned a 50 % available stable funding factor. [Art. 428am, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19711,7 +19711,7 @@ The list covers operational deposits meeting criteria set in a delegated act und
 
 **INSERTED · Art. 428an — 90 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 A new Article 428an is added, setting a 90% available stable funding factor for sight retail deposits, retail deposits with a fixed notice period of less than one year, and term retail deposits with a residual maturity of less than one year that meet the criteria for other retail deposits set out in the delegated act referred to in Article 460(1). [Art. 428an, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19723,7 +19723,7 @@ A new Article 428an is added, setting a 90% available stable funding factor for 
 
 **INSERTED · Art. 428ao — 95 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new provision states that sight retail deposits, retail deposits with a fixed notice period of less than one year, and term retail deposits with a residual maturity of less than one year that meet the stable retail deposit criteria in the delegated act referred to in Article 460(1) are assigned a 95% available stable funding factor. [Art. 428ao, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19735,7 +19735,7 @@ This new provision states that sight retail deposits, retail deposits with a fix
 
 **INSERTED · Art. 428ap — 100 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is entirely new, setting out a list of liabilities, capital items and instruments that are to be assigned a 100% available stable funding factor, covering Common Equity Tier 1 items, Additional Tier 1 items, Tier 2 items, other capital instruments, and other secured and unsecured borrowings and liabilities with a residual maturity of one year or more. [Art. 428ap, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19754,7 +19754,7 @@ The listed categories are described with reference to adjustments, deductions an
 
 **INSERTED · Art. 428aq — Simplified calculation of the amount of required stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This article is entirely new text, setting out a simplified method for small and non-complex institutions to calculate required stable funding by applying required stable funding factors to categories of assets and off-balance-sheet items, and summing the resulting weighted amounts. [Art. 428aq, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19771,7 +19771,7 @@ It further sets out rules on treatment of borrowed and lent assets and beneficia
 
 **INSERTED · Art. 428ar — Residual maturity of an asset** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision, Article 428ar on the residual maturity of an asset, is entirely new text with no prior counterpart, setting out rules for institutions on taking residual contractual maturity into account for stable funding factors, on treating segregated assets under Article 11(3) of Regulation (EU) No 648/2012, on accounting for options when calculating residual maturity, and on treating portions of amortising loans by maturity band. [Art. 428ar, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19785,7 +19785,7 @@ This provision, Article 428ar on the residual maturity of an asset, is entirely 
 
 **INSERTED · Art. 428as — 0 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a new provision setting out which assets receive a 0 % required stable funding factor, covering certain unencumbered high quality liquid assets, central bank reserves and claims, and assets categorised as interdependent with liabilities. [Art. 428as, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19805,7 +19805,7 @@ It also allows competent authorities, with the agreement of the relevant central
 
 **INSERTED · Art. 428at — 5 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new provision sets out a 5 % required stable funding factor for the undrawn portion of committed credit and liquidity facilities specified in the delegated act referred to in Article 460(1). [Art. 428at, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19820,7 +19820,7 @@ It also requires institutions to apply a 5 % required stable funding factor to t
 
 **INSERTED · Art. 428au — 10 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This provision is newly added and sets a 10% required stable funding factor for two categories of items: unencumbered assets qualifying as level 1 extremely high quality covered bonds under the delegated act referenced in Article 460(1), irrespective of whether they meet that act's operational and liquidity buffer composition requirements, and trade finance off-balance-sheet related products listed in Annex I. [Art. 428au, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19834,7 +19834,7 @@ This provision is newly added and sets a 10% required stable funding factor for 
 
 **INSERTED · Art. 428av — 20 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly inserted provision setting a 20% required stable funding factor for unencumbered assets that qualify as level 2A assets under the delegated act referenced in Article 460(1), and for unencumbered shares or units in CIUs eligible under that same delegated act. [Art. 428av, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19848,7 +19848,7 @@ The text specifies that this 20% factor applies regardless of whether such asset
 
 **INSERTED · Art. 428aw — 50 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 Article 428aw is a newly added provision listing assets subject to a 50 % required stable funding factor, covering certain loans and other assets with a residual maturity under one year, and encumbered assets of at least six months but less than one year, with an exception referring to higher factors under other articles. [Art. 428aw, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19863,7 +19863,7 @@ Article 428aw is a newly added provision listing assets subject to a 50 % requir
 
 **INSERTED · Art. 428ax — 55 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a new provision setting a 55% required stable funding factor for assets eligible as level 2B assets and for shares or units in CIUs under the delegated act referred to in Article 460(1), applying regardless of whether they meet the operational requirements or the composition requirements of the liquidity buffer set out in that delegated act, as long as they are encumbered for less than one year. [Art. 428ax, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19875,7 +19875,7 @@ This is a new provision setting a 55% required stable funding factor for assets 
 
 **INSERTED · Art. 428ay — 85 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This new provision lists categories of assets and off-balance-sheet items that are to be assigned an 85% required stable funding factor, including certain margin and default fund postings, unencumbered loans and trade finance products of one year or more, certain unencumbered securities and exchange-traded equities, and physically traded commodities including gold but excluding commodity derivatives. [Art. 428ay, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
@@ -19895,7 +19895,7 @@ It also specifies that assets posted as initial margin or CCP default fund contr
 
 **INSERTED · Art. 428az — 100 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+*amended by* `32019R0876`
 
 This is a newly added article setting out a 100% required stable funding factor for specified categories of assets, including encumbered assets with residual maturity of one year or more and various other listed items such as non-performing exposures and defaulted securities. [Art. 428az, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20210629#art_428a)
 
