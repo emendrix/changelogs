@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -72,6 +72,7 @@
           "AR 74 PA 2 ALN 1 PTA (d)",
           "AR 74 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -79,6 +80,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2024-05-01",
@@ -95,7 +97,7 @@
           },
           "corpus_metadata": {
             "status": "observed",
-            "detail": "32023R2845 R; 32023R2845 J",
+            "detail": "32023R2845 J; 32023R2845 R",
             "change_types": [
               "MODIFIED"
             ]
@@ -109,7 +111,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -218,7 +221,8 @@
           "AR 74"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -229,43 +233,10 @@
         "note": "6 annotations in (2024-01-16, 2024-05-01]",
         "claims": [
           {
-            "location": "AR 74 PA 1 PTA (c)",
-            "change_type": "MODIFIED",
-            "in_force": "2024-05-01",
-            "source": "32023R2845 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32023R2845",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 74 PA 1 PTA (l)",
             "change_type": "INSERTED",
             "in_force": "2024-05-01",
             "source": "32023R2845 J",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32023R2845",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 74 PA 1 PTA (b)",
-            "change_type": "MODIFIED",
-            "in_force": "2024-05-01",
-            "source": "32023R2845 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32023R2845",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 74 PA 2",
-            "change_type": "MODIFIED",
-            "in_force": "2024-05-01",
-            "source": "32023R2845 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32023R2845",
@@ -293,8 +264,42 @@
               "key": "32023R2845",
               "display_name": null
             }
+          },
+          {
+            "location": "AR 74 PA 1 PTA (b)",
+            "change_type": "MODIFIED",
+            "in_force": "2024-05-01",
+            "source": "32023R2845 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32023R2845",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 74 PA 1 PTA (c)",
+            "change_type": "MODIFIED",
+            "in_force": "2024-05-01",
+            "source": "32023R2845 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32023R2845",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 74 PA 2",
+            "change_type": "MODIFIED",
+            "in_force": "2024-05-01",
+            "source": "32023R2845 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32023R2845",
+              "display_name": null
+            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -303,6 +308,7 @@
           "AR 2",
           "AR 6",
           "AR 7",
+          "AR 7a",
           "AR 12",
           "AR 17",
           "AR 19",
@@ -337,7 +343,7 @@
           "AR 74",
           "AR 75"
         ],
-        "note": "32023R2845, 0.988 of its instruction clauses read, 0 dated outside the window, 76 undated and claimed",
+        "note": "32023R2845, 1.000 of its instruction clauses read, 0 dated outside the window, 82 undated and claimed",
         "claims": [
           {
             "location": "AR 2 PA 1 PO 26",
@@ -375,6 +381,17 @@
           {
             "location": "AR 7",
             "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (3)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32023R2845",
+              "display_name": "Regulation (EU) 2023/2845 of the European Parliament and of the Council of 13 December 2023 amending Regulation (EU) No 909/2014 as regards settlement discipline, cross-border provision of services, supervisory cooperation, provision of banking-type ancillary services and requirements for third-country central securities depositories and amending Regulation (EU) No 236/2012 (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 7a",
+            "change_type": null,
             "in_force": null,
             "source": "AR 001 (3)",
             "amending_act": {
@@ -1274,7 +1291,8 @@
               "display_name": "Regulation (EU) 2023/2845 of the European Parliament and of the Council of 13 December 2023 amending Regulation (EU) No 909/2014 as regards settlement discipline, cross-border provision of services, supervisory cooperation, provision of banking-type ancillary services and requirements for third-country central securities depositories and amending Regulation (EU) No 236/2012 (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1287,29 +1305,32 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 1,
-        "right_units": 36,
+        "right_units": 37,
         "shared": 1,
         "precision": 1.0,
-        "recall": 0.027777777777777776,
-        "f1": 0.05405405405405406,
-        "kind_mismatches": 0
+        "recall": 0.02702702702702703,
+        "f1": 0.052631578947368425,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 1,
-        "right_units": 36,
+        "right_units": 37,
         "shared": 1,
         "precision": 1.0,
-        "recall": 0.027777777777777776,
-        "f1": 0.05405405405405406,
-        "kind_mismatches": 0
+        "recall": 0.02702702702702703,
+        "f1": 0.052631578947368425,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
@@ -1318,6 +1339,7 @@
       "AR 2",
       "AR 6",
       "AR 7",
+      "AR 7a",
       "AR 12",
       "AR 17",
       "AR 19",
@@ -1350,7 +1372,8 @@
       "AR 69",
       "AR 72",
       "AR 75"
-    ]
+    ],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1418,6 +1441,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 36,
       "repaired": 35,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
