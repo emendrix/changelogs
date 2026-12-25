@@ -3499,6 +3499,8 @@ No substances, concentrations, conditions, or wording of warnings were altered a
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
+*The consolidated text marks every new edit here as a correction (32016R0314R(01)), not as an amendment.*
+
 Table entries: 1 added, 0 amended, 1 removed: Reference number 297, Reference number x
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*

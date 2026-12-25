@@ -82,7 +82,7 @@
       "key": "32009R1223",
       "title": "Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (recast) (Text with EEA relevance)",
       "index": "eu/32009R1223/index.json",
-      "index_sha256": "273b8fd18ecaa664cf2be32889ddb2013b5780347c5a9a926044486897acc392",
+      "index_sha256": "c0f921e793a75525c139178b01ea47b3e65f3bb0d762be33404c2ba2c663a4ca",
       "events": 41,
       "changes": 97,
       "provisions": 8,
@@ -90,7 +90,7 @@
       "newest_version": "02009R1223-20260518",
       "newest_in_force": "2026-05-18",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
