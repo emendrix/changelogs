@@ -1770,10 +1770,10 @@
       "in_force": [
         "2016-07-19"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32013R0575/changes/02013R0575-20160719.json",
-      "sha256": "03d6c151d643d4826bfc5888fd311e095086fbfb7aba0daf1880c646b8d291f5",
+      "sha256": "7264254d8a72e2ef7ec18931da0a67699c5ad2b5c5d614c0f1977903eec02fc0",
       "diff_only": false,
       "counts": {
         "touched": 9,
@@ -1792,6 +1792,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -9570,7 +9574,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32013R0575R(04)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -9952,7 +9958,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": true,
-        "corrected_by": [],
+        "corrected_by": [
+          "32013R0575R(04)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -16050,7 +16058,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32013R0575R(04)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -23100,7 +23110,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32013R0575R(04)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -38361,7 +38373,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32013R0575R(04)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",

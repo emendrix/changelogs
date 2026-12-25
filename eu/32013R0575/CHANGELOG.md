@@ -28654,7 +28654,9 @@ Aside from removing that date restriction, the wording describing the waiver and
 
 *within* `AR 19 PA 2 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(04)), not as an amendment.*
 
 The only change in Article 19 is in point (c) of paragraph 2, where the phrase referring to the supervision of "credit institutions" is replaced with a reference to the supervision of "institutions". [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_19) [Art. 19, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_19)
 
@@ -28686,7 +28688,9 @@ The only change in Article 19 is in point (c) of paragraph 2, where the phrase r
 
 *within* `AR 36 PA 1 ALN 1 PTA (j)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(04)), not as an amendment.*
 
 In point (j) of paragraph 1, the phrase referring to the amount that the deducted items exceed was changed from the institution's Additional Tier 1 capital to the institution's Additional Tier 1 items. [Art. 36, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_36) [Art. 36, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_36)
 
@@ -28724,7 +28728,9 @@ In point (j) of paragraph 1, the phrase referring to the amount that the deducte
 
 *within* `AR 56 ALN 1 PTA (e)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(04)), not as an amendment.*
 
 Point (e) now refers to the amount exceeding the Tier 2 items of the institution, whereas the earlier version referred to the amount exceeding the Tier 2 capital of the institution. [Art. 56, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_56) [Art. 56, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_56)
 
@@ -28756,7 +28762,11 @@ Point (e) now refers to the amount exceeding the Tier 2 items of the institution
 
 *within* `AR 199 PA 3 ALN 1 PTA (a)`, `AR 199 PA 4 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(04)), not as an amendment.*
 
 In paragraph 3(1)(a) and paragraph 4(1)(a), the hyphenated term "mortgage-lending-value" was changed to the unhyphenated "mortgage lending value". [Art. 199, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_199) [Art. 199, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_199)
 
@@ -28792,7 +28802,9 @@ No other wording in these two sub-points, or elsewhere in the article, differs b
 
 *within* `AR 250 ALN 1 PTA (b)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The text of Article 250, including point (b), appears identical in both versions provided. [Art. 250, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_250) [Art. 250, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_250)
 
@@ -28846,7 +28858,9 @@ No wording difference can be identified between the before and after texts shown
 
 *within* `AR 262 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The text of Article 262(1) differs only in minor spacing within the embedded mathematical formula notation, with no wording or substantive content changed. [Art. 262, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_262) [Art. 262, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_262)
 
@@ -28900,7 +28914,9 @@ A similar minor spacing variation appears in the formula text of paragraph 2 as 
 
 *within* `AR 284 PA 6 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32013R0575R(04)), not as an amendment.*
 
 The only visible change is in the formula rendering of the weighted-average Effective EPE calculation in paragraph 6, where the mathematical expression's formatting and layout differ between the two texts without any accompanying change in the surrounding descriptive wording. [Art. 284, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20150118#art_284) [Art. 284, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_284)
 
