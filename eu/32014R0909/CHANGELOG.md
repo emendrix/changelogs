@@ -396,7 +396,7 @@ Paragraph 2 replaces the single annual 30 April deadline with a differentiated s
 ### `02014R0909-20220622` → `02014R0909-20240116`
 
 - **Act** `eu:32014R0909` · **In force** 2024-01-16 · **Detected** 2026-08-13
-- **Touched** 37 provisions — 37 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Touched** 37 provisions — 37 substantive · 0 date-only · 0 with no text · **2 disputed**
 - **Diff** 7 inserted · 29 modified · 1 deleted · 0 renumbered · 0 deferred · 46 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02014R0909-20220622` · `v2` = `02014R0909-20240116`
@@ -499,7 +499,9 @@ The delegated-act and regulatory-technical-standard mandates have been reworded 
 
 **INSERTED · Art. 7a — Mandatory buy-in process** · applies from: unknown (an inserted provision states its own application date only in prose)
 
-**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+*amended by* `32023R2845`
+
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, the instruction parse, not by corpus metadata
 
 A new Article 7a is inserted, setting out a mandatory buy-in process that the Commission may activate by implementing act for specified financial instruments or categories of transactions, subject to conditions concerning the effectiveness of the existing penalty mechanism and effects on Union financial stability. [Art. 7a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_7a)
 
@@ -1391,8 +1393,6 @@ The provision that amended Regulation (EU) No 236/2012 by deleting its Article 1
 **MODIFIED · Art. 74 — Reports** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 74 PA 3`, `AR 74 PA 4`, `AR 74 PA 5`, `AR 74 PA 6`, `AR 74 PA 7` · *dates* +2025-01-17 +2026-01-17 · *amended by* `32023R2845`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The revised article keeps paragraphs 1 and 2 unchanged but adds five new paragraphs, numbered 3 through 7, none of which existed before. [Art. 74, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20220622#art_74) [Art. 74, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0909-20240116#art_74)
 
