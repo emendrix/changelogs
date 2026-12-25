@@ -1072,7 +1072,7 @@
       "key": "32024R2847",
       "title": "Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act) (Text with EEA relevance)",
       "index": "eu/32024R2847/index.json",
-      "index_sha256": "4ef699b7c666f724cf43bce07005afbd394a3eae29761471e077e665732f51c1",
+      "index_sha256": "f38de9c41ea30f0a5574d97a4954913168b60898d8842d119579728854109941",
       "events": 1,
       "changes": 2,
       "provisions": 2,
@@ -1080,7 +1080,7 @@
       "newest_version": "02024R2847-20241120",
       "newest_in_force": null,
       "first_detected_on": "2026-08-29",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     }
   ]
 }

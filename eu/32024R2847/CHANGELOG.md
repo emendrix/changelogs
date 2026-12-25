@@ -26,6 +26,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AR 64 PA 10 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32024R2847R(02)), not as an amendment.*
+
 The range of paragraphs from which the derogation in paragraph 10 departs was changed from paragraphs 3 to 9 to paragraphs 2 to 9, so paragraph 2 is now included in that range. [Art. 64, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847#art_64) [Art. 64, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R2847-20241120#art_64)
 
 *before* (`32024R2847`)
@@ -49,6 +51,8 @@ The range of paragraphs from which the derogation in paragraph 10 departs was ch
 **MODIFIED · Art. 67 — Amendment to Directive (EU) 2020/1828** · applies from: unchanged
 
 *within* `AR 67 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32024R2847R(04)), not as an amendment.*
 
 The point number added to Annex I of Directive (EU) 2020/1828 changed from 69 to 72. [Art. 67, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847#art_67) [Art. 67, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R2847-20241120#art_67)
 
