@@ -2431,10 +2431,10 @@
       "in_force": [
         "2012-06-05"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32006R1907/changes/02006R1907-20120605.json",
-      "sha256": "970bfbc8dbc9e3a083a9a7fcc30787cfbd07af0ad8d83e772e2cc22278efc925",
+      "sha256": "344e7a911c0141b2f2a87cb7086e74b682c5187d03be4a9f3fadde001ebe5121",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -2443,7 +2443,7 @@
         "textless": 0,
         "disputed": 0,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 1
       },
       "repairs": [
         {
@@ -2465,6 +2465,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "withdraw",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -5823,8 +5827,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32012R0412"
         ],
