@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 53,
     "unchanged_units": 9,
-    "disputed": 13
+    "disputed": 6
   },
   "counts": {
     "touched": 53,
     "substantive": 53,
     "date_only": 0,
     "textless": 0,
-    "disputed": 13,
+    "disputed": 6,
     "quoted": 0,
     "unexplained": 0
   },
@@ -63,6 +63,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -93,7 +94,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -192,6 +194,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2009-07-13"
@@ -225,7 +228,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -334,6 +338,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -364,7 +369,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -496,6 +502,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -526,7 +533,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -626,6 +634,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -656,7 +665,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -724,6 +734,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -754,7 +765,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -823,6 +835,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -853,7 +866,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -956,6 +970,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -986,7 +1001,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1124,6 +1140,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "1958-04-15"
@@ -1157,7 +1174,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1298,6 +1316,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -1328,7 +1347,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1456,6 +1476,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -1486,7 +1507,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1608,6 +1630,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -1638,7 +1661,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1772,6 +1796,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -1802,7 +1827,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1914,6 +1940,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -1944,7 +1971,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2083,6 +2111,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2010-06-07",
           "2010-09-07",
@@ -2122,7 +2151,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2239,6 +2269,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -2270,7 +2301,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2348,6 +2380,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -2378,7 +2411,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2508,6 +2542,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -2539,7 +2574,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2592,6 +2628,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -2623,7 +2660,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2714,6 +2752,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -2745,7 +2784,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2817,6 +2857,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -2848,7 +2889,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2920,6 +2962,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -2951,7 +2994,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3021,6 +3065,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3051,7 +3096,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3179,6 +3225,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3209,7 +3256,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3294,6 +3342,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3325,7 +3374,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "dispute_reason": "kind_mismatch",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3382,6 +3432,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3412,7 +3463,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3513,6 +3565,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3543,7 +3596,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3660,6 +3714,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3689,7 +3744,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3742,6 +3798,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3763,13 +3820,16 @@
             "change_types": []
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (12)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3829,6 +3889,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -3859,7 +3920,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3982,6 +4044,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -4004,13 +4067,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (13)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4111,6 +4177,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -4133,13 +4200,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (13)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4237,6 +4307,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -4266,7 +4337,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4323,6 +4395,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2000-12-18"
@@ -4356,7 +4429,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4488,6 +4562,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -4510,13 +4585,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (15)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4616,6 +4694,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -4646,7 +4725,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4744,6 +4824,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -4775,7 +4856,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4866,6 +4948,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -4897,7 +4980,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4969,6 +5053,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5000,7 +5085,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5072,6 +5158,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5103,7 +5190,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5194,6 +5282,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5225,7 +5314,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5299,6 +5389,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5329,7 +5420,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5416,6 +5508,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5444,7 +5537,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5510,6 +5604,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5541,7 +5636,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5613,6 +5709,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5644,7 +5741,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5716,6 +5814,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5747,7 +5846,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5822,6 +5922,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2008-11-12",
           "2009-03-23",
@@ -5859,7 +5960,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5957,6 +6059,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -5988,7 +6091,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6043,6 +6147,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -6073,7 +6178,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6158,6 +6264,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -6189,7 +6296,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6267,6 +6375,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -6289,13 +6398,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (26)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6425,6 +6537,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -6448,13 +6561,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (27)",
+            "change_types": [
+              "INSERTED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6526,6 +6642,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2011-06-01",
@@ -6549,13 +6666,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001 (27)",
+            "change_types": [
+              "INSERTED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7547,9 +7667,13 @@
           "AR 26",
           "AR 27",
           "AR 28",
+          "AR 29",
           "AR 30",
+          "AR 31",
+          "AR 32",
           "AR 33",
           "AR 34",
+          "AR 35",
           "AR 36",
           "AR 36a",
           "AR 36b",
@@ -7565,10 +7689,11 @@
           "AR 39a",
           "AR 40",
           "AR 40a",
-          "TIT",
-          "AN II"
+          "AN I",
+          "AN III",
+          "AN IV"
         ],
-        "note": "32011R0513, 0.977 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
+        "note": "32011R0513, 0.980 of its instruction clauses read, 0 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 3 PA 1",
@@ -7989,7 +8114,40 @@
             }
           },
           {
+            "location": "AR 29",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 001 (12)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
             "location": "AR 30",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (13)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 31",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (13)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AR 32",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (13)",
@@ -8022,10 +8180,10 @@
             }
           },
           {
-            "location": "TIT",
+            "location": "AR 35",
             "change_type": "MODIFIED",
             "in_force": null,
-            "source": "AR 001 (16)",
+            "source": "AR 001 (15)",
             "amending_act": {
               "corpus": "eu",
               "key": "32011R0513",
@@ -8209,8 +8367,30 @@
             }
           },
           {
-            "location": "AN II",
+            "location": "AN I",
             "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (26)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AN III",
+            "change_type": "INSERTED",
+            "in_force": null,
+            "source": "AR 001 (27)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32011R0513",
+              "display_name": "Regulation (EU) No 513/2011 of the European Parliament and of the Council of 11 May 2011 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AN IV",
+            "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 001 (27)",
             "amending_act": {
@@ -8240,11 +8420,11 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 53,
-        "right_units": 48,
-        "shared": 46,
-        "precision": 0.8679245283018868,
-        "recall": 0.9583333333333334,
-        "f1": 0.910891089108911,
+        "right_units": 53,
+        "shared": 53,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
         "kind_mismatches": 6,
         "group_confirmed": 0
       },
@@ -8252,12 +8432,12 @@
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 53,
-        "right_units": 48,
-        "shared": 46,
-        "precision": 0.8679245283018868,
-        "recall": 0.9583333333333334,
-        "f1": 0.910891089108911,
-        "kind_mismatches": 3,
+        "right_units": 53,
+        "shared": 53,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 4,
         "group_confirmed": 0
       }
     ],
@@ -8441,182 +8621,10 @@
             ]
           ]
         ]
-      },
-      {
-        "unit": "AR 29",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 31",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 32",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 35",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN I",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN III",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN IV",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "INSERTED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "INSERTED"
-            ]
-          ]
-        ]
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": [
-      "TIT",
-      "AN II"
-    ],
+    "instruction_only_units": [],
     "group_only_units": [
       "AR 41"
     ]
@@ -8743,6 +8751,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 54,
       "repaired": 32,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 53,
+      "repaired": 7,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

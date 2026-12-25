@@ -361,17 +361,17 @@
       "in_force": [
         "2011-06-01"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32009R1060/changes/02009R1060-20110601.json",
-      "sha256": "df072e5f00e343f234fa073f362a7322d35b3dfeb6c6c6d303f6bc83bd8cccd4",
+      "sha256": "e29030d1064ac17aff1282f84eac3070b7ef85b828d31d819aca8e6070d9e187",
       "diff_only": false,
       "counts": {
         "touched": 53,
         "substantive": 53,
         "date_only": 0,
         "textless": 0,
-        "disputed": 13,
+        "disputed": 6,
         "quoted": 0,
         "unexplained": 0
       },
@@ -403,14 +403,15 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": [
-        "TIT",
-        "AN II"
-      ],
+      "instruction_only_units": [],
       "group_only_units": [
         "AR 41"
       ]
@@ -583,14 +584,14 @@
         "version": "02009R1060-20110601",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2011-06-01",
@@ -793,14 +794,14 @@
         "version": "02009R1060-20110601",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "after",
         "in_force": "2011-06-01",
@@ -821,14 +822,14 @@
         "version": "02009R1060-20110601",
         "change_type": "INSERTED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "after",
         "in_force": "2011-06-01",
@@ -2124,14 +2125,14 @@
         "version": "02009R1060-20110601",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2011-06-01",
@@ -2305,14 +2306,14 @@
         "version": "02009R1060-20110601",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2011-06-01",
@@ -2339,14 +2340,14 @@
         "version": "02009R1060-20110601",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2011-06-01",
@@ -2432,14 +2433,14 @@
         "version": "02009R1060-20110601",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2011-06-01",

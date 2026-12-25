@@ -1783,7 +1783,7 @@ The phrase describing the scope of the First Council Directive 73/239/EEC was al
 ### `02009R1060-20091207` → `02009R1060-20110601`
 
 - **Act** `eu:32009R1060` · **In force** 2011-06-01 · **Detected** 2026-08-13
-- **Touched** 53 provisions — 53 substantive · 0 date-only · 0 with no text · **13 disputed**
+- **Touched** 53 provisions — 53 substantive · 0 date-only · 0 with no text · **6 disputed**
 - **Diff** 19 inserted · 31 modified · 3 deleted · 0 renumbered · 0 deferred · 9 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02009R1060-20091207` · `v2` = `02009R1060-20110601`
@@ -2703,8 +2703,6 @@ Article 28, which set out procedures for one Member State's competent authority 
 
 *amended by* `32011R0513`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Article 29, which established a college of competent authorities and set out its membership, facilitator selection, and written coordination arrangements, no longer appears in the later version of the text. [Art. 29, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_29)
 
 *before* (`02009R1060-20091207`)
@@ -2758,8 +2756,6 @@ The statement that delegation does not affect the responsibility of the delegati
 
 *within* `AR 31`, `AR 31 PA 1 ALN 1`, `AR 31 PA 1 ALN 2`, `AR 31 PA 2 ALN 1`, `AR 31 PA 2 ALN 2` · *amended by* `32011R0513`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The article's heading and content changed from describing a CESR mediation mechanism for disagreements between competent authorities into provisions on notifications by a competent authority to ESMA about acts contrary to the Regulation and on requests that ESMA suspend the regulatory use of a credit rating agency's ratings. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_31)
 
 The earlier text had CESR establishing a mediation mechanism and receiving referrals from competent authorities who disagreed, while the later text instead has a competent authority notifying ESMA of suspected breaches, suggesting use of powers under Articles 23b and 23c, and requesting suspension of a credit rating agency's ratings with ESMA responding in writing. [Art. 31, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_31) [Art. 31, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_31)
@@ -2785,8 +2781,6 @@ The earlier text had CESR establishing a mediation mechanism and receiving refer
 **MODIFIED · Art. 32 — Professional secrecy** · applies from: unchanged
 
 *within* `AR 32 PA 1 ALN 1`, `AR 32 PA 2 ALN 1` · *amended by* `32011R0513`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The obligation of professional secrecy is extended to name ESMA itself and the competent authorities directly, alongside persons working for them, and the delegation reference changes from the competent authority delegating tasks to ESMA delegating tasks to any other person. [Art. 32, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_32) [Art. 32, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_32)
 
@@ -2851,8 +2845,6 @@ The rule on transfer of personal data to a third country now names ESMA as the a
 **MODIFIED · Art. 35 — Disclosure of information from third countries** · applies from: unchanged
 
 *within* `AR 35 ALN 1` · *amended by* `32011R0513`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The text now names ESMA as the actor that may disclose the information received, rather than the competent authority of a Member State. [Art. 35, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#art_35) [Art. 35, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#art_35)
 
@@ -3207,8 +3199,6 @@ It also provides for the transfer of files and records to ESMA, for ESMA to act 
 
 *within* `AN I SCT A SCT 2`, `AN I SCT B SCT 8`, `AN I SCT E PTA (a)`, `AN I SCT E PTA (b)`, `AN I SCT E PTA (c)` · *amended by* `32011R0513`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 In Section A point 2, opinions of the independent board members that were previously to be made available to the competent authority on request are now to be made available to ESMA on request. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#anx_I)
 
 In Section B point 8, records and audit trails that were previously to be made available upon request to the competent authorities of the Member States concerned are now to be made available upon request to ESMA. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20091207#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#anx_I)
@@ -3257,8 +3247,6 @@ In Section E, point II.2 now adds a new item (c) requiring an annual list of cre
 
 *amended by* `32011R0513`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 This is a newly added Annex III, setting out a categorised list of infringements referred to in Article 24(1) and Article 36a(1), divided into three groups covering conflicts of interest and organisational or operational requirements, obstacles to supervisory activities, and disclosure provisions. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#anx_III)
 
 Each numbered item in the list describes a specific way a credit rating agency infringes a named article or annex provision, ranging from endorsement and independence requirements to record-keeping, methodology reviews, and disclosure obligations. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#anx_III)
@@ -3289,8 +3277,6 @@ Each numbered item in the list describes a specific way a credit rating agency i
 **INSERTED · Annex IV — List of the coefficients linked to aggravating and mitigating factors for the application of Article 36a(3)** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32011R0513`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex IV is newly added, setting out coefficients tied to aggravating and mitigating factors that apply cumulatively to the basic amounts referenced in Article 36a(2). [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1060-20110601#anx_IV)
 
