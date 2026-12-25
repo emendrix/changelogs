@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 68,
     "unchanged_units": 26,
-    "disputed": 4
+    "disputed": 0
   },
   "counts": {
     "touched": 68,
     "substantive": 68,
     "date_only": 0,
     "textless": 0,
-    "disputed": 4,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -68,6 +68,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2010-11-24",
@@ -104,7 +105,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -212,6 +214,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -242,7 +245,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -370,6 +374,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -400,7 +405,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -468,6 +474,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -498,7 +505,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -585,6 +593,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -615,7 +624,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -724,6 +734,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -754,7 +765,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -872,6 +884,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2016-04-27"
@@ -905,7 +918,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1035,6 +1049,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1066,7 +1081,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1143,6 +1159,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1173,7 +1190,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1279,6 +1297,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1309,7 +1328,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1385,6 +1405,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1415,7 +1436,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1538,6 +1560,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1568,7 +1591,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1672,6 +1696,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1703,7 +1728,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1775,6 +1801,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1806,7 +1833,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1885,6 +1913,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -1915,7 +1944,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2019,6 +2049,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2050,7 +2081,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2124,6 +2156,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2147,14 +2180,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 003 (16); AR 003 (17) (b); AR 003 (17) (d)",
+            "detail": "AR 003 (16)",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2249,6 +2283,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2272,14 +2307,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 003 (17) (a); AR 003 (17) (c); AR 003 (17) (e)",
+            "detail": "AR 003 (17) (a); AR 003 (17) (b); AR 003 (17) (c); AR 003 (17) (d); AR 003 (17) (e)",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2388,6 +2424,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2418,7 +2455,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2553,6 +2591,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2583,7 +2622,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2689,6 +2729,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2719,7 +2760,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2793,6 +2835,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2823,7 +2866,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2898,6 +2942,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -2928,7 +2973,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3032,6 +3078,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -3063,7 +3110,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3173,6 +3221,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -3203,7 +3252,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3325,6 +3375,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -3355,7 +3406,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3459,6 +3511,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -3490,7 +3543,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3562,6 +3616,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -3593,7 +3648,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3674,6 +3730,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -3704,7 +3761,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3846,6 +3904,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -3876,7 +3935,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3993,6 +4053,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -4024,7 +4085,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4086,6 +4148,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -4109,14 +4172,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 003 (30) (a); AR 003 (30) (b); AR 003 (30) (c); AR 003 (31) (b)",
+            "detail": "AR 003 (30) (a); AR 003 (30) (b); AR 003 (30) (c)",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4258,6 +4322,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -4281,14 +4346,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 003 (31) (a); AR 003 (31) (c); AR 003 (31) (d); AR 003 (31) (e)",
+            "detail": "AR 003 (31) (a); AR 003 (31) (b); AR 003 (31) (c); AR 003 (31) (d); AR 003 (31) (e)",
             "change_types": [
               "MODIFIED"
             ]
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4425,6 +4491,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -4455,7 +4522,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4588,6 +4656,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -4618,7 +4687,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4717,6 +4787,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -4747,7 +4818,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -4884,6 +4956,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -4906,13 +4979,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32019R2175, 1.000 of its instruction clauses read, 0 dated outside the window, 163 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 003 (34)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5035,6 +5111,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5065,7 +5142,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5195,6 +5273,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5226,7 +5305,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5307,6 +5387,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5337,7 +5418,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5459,6 +5541,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5489,7 +5572,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5606,6 +5690,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5637,7 +5722,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5690,6 +5776,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5721,7 +5808,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5778,6 +5866,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5808,7 +5897,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -5943,6 +6033,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -5973,7 +6064,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6084,6 +6176,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6114,7 +6207,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6221,6 +6315,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6251,7 +6346,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6349,6 +6445,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6380,7 +6477,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6433,6 +6531,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6464,7 +6563,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6540,6 +6640,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6570,7 +6671,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6691,6 +6793,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6721,7 +6824,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6841,6 +6945,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6871,7 +6976,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -6975,6 +7081,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -6997,13 +7104,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32019R2175, 1.000 of its instruction clauses read, 0 dated outside the window, 163 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 003 (48)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7126,6 +7236,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -7156,7 +7267,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7262,6 +7374,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -7292,7 +7405,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7367,6 +7481,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -7397,7 +7512,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7495,6 +7611,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -7526,7 +7643,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7584,6 +7702,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2002-06-25"
         ],
@@ -7619,7 +7738,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7732,6 +7852,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2011-12-31"
         ],
@@ -7765,7 +7886,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -7895,6 +8017,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -7917,13 +8040,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32019R2175, 1.000 of its instruction clauses read, 0 dated outside the window, 163 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 003 (54)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8042,6 +8168,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2002-11-19"
         ],
@@ -8069,13 +8196,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32019R2175, 1.000 of its instruction clauses read, 0 dated outside the window, 163 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 003 (54)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8162,6 +8292,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2013-09-11"
@@ -8195,7 +8326,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8287,6 +8419,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2001-11-29"
         ],
@@ -8322,7 +8455,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8441,6 +8575,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2018-10-23"
@@ -8474,7 +8609,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8561,6 +8697,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2011-05-31"
         ],
@@ -8594,7 +8731,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8662,6 +8800,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -8692,7 +8831,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8784,6 +8924,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-01-01",
@@ -8814,7 +8955,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -8909,6 +9051,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-01-02"
         ],
@@ -8945,7 +9088,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -11311,6 +11455,7 @@
           "AR 39",
           "AR 40",
           "AR 41",
+          "AR 42",
           "AR 43",
           "AR 43a",
           "AR 44",
@@ -11326,12 +11471,15 @@
           "AR 54",
           "AR 55",
           "AR 56",
+          "AR 57",
           "AR 58",
           "AR 59",
           "AR 60",
           "AR 60a",
           "AR 62",
           "AR 63",
+          "AR 64",
+          "AR 65",
           "AR 66",
           "AR 70",
           "AR 71",
@@ -11340,7 +11488,7 @@
           "AR 76",
           "AR 81"
         ],
-        "note": "32019R2175, 1.000 of its instruction clauses read, 0 dated outside the window, 163 undated and claimed",
+        "note": "32019R2175, 1.000 of its instruction clauses read, 0 dated outside the window, 167 undated and claimed",
         "claims": [
           {
             "location": "AR 1 PA 2",
@@ -11926,7 +12074,7 @@
             }
           },
           {
-            "location": "AR 18 PA 1a",
+            "location": "AR 19 PA 1a",
             "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 003 (17) (b)",
@@ -11937,7 +12085,7 @@
             }
           },
           {
-            "location": "AR 18 PA 1b",
+            "location": "AR 19 PA 1b",
             "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 003 (17) (b)",
@@ -11959,7 +12107,7 @@
             }
           },
           {
-            "location": "AR 18 PA 3a",
+            "location": "AR 19 PA 3a",
             "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 003 (17) (d)",
@@ -12377,7 +12525,7 @@
             }
           },
           {
-            "location": "AR 36 PA 3a",
+            "location": "AR 37 PA 3a",
             "change_type": "INSERTED",
             "in_force": null,
             "source": "AR 003 (31) (b)",
@@ -12455,6 +12603,17 @@
           },
           {
             "location": "AR 41",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 003 (34)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2175",
+              "display_name": "Regulation (EU) 2019/2175 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority), Regulation (EU) No 1094/2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), Regulation (EU) No 1095/2010 establishing a European Supervisory Authority (European Securities and Markets Authority), Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) 2016/1011 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds, and Regulation (EU) 2015/847 on information accompanying transfers of funds (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 42",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 003 (34)",
@@ -12850,6 +13009,17 @@
             }
           },
           {
+            "location": "AR 57",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 003 (48)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2175",
+              "display_name": "Regulation (EU) 2019/2175 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority), Regulation (EU) No 1094/2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), Regulation (EU) No 1095/2010 establishing a European Supervisory Authority (European Securities and Markets Authority), Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) 2016/1011 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds, and Regulation (EU) 2015/847 on information accompanying transfers of funds (Text with EEA relevance)"
+            }
+          },
+          {
             "location": "AR 58 PA 1",
             "change_type": "MODIFIED",
             "in_force": null,
@@ -12950,6 +13120,28 @@
           },
           {
             "location": "AR 63",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 003 (54)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2175",
+              "display_name": "Regulation (EU) 2019/2175 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority), Regulation (EU) No 1094/2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), Regulation (EU) No 1095/2010 establishing a European Supervisory Authority (European Securities and Markets Authority), Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) 2016/1011 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds, and Regulation (EU) 2015/847 on information accompanying transfers of funds (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 64",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 003 (54)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32019R2175",
+              "display_name": "Regulation (EU) 2019/2175 of the European Parliament and of the Council of 18 December 2019 amending Regulation (EU) No 1093/2010 establishing a European Supervisory Authority (European Banking Authority), Regulation (EU) No 1094/2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), Regulation (EU) No 1095/2010 establishing a European Supervisory Authority (European Securities and Markets Authority), Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) 2016/1011 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds, and Regulation (EU) 2015/847 on information accompanying transfers of funds (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AR 65",
             "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 003 (54)",
@@ -13156,11 +13348,11 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 68,
-        "right_units": 64,
-        "shared": 64,
-        "precision": 0.9411764705882353,
+        "right_units": 68,
+        "shared": 68,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9696969696969697,
+        "f1": 1.0,
         "kind_mismatches": 0,
         "group_confirmed": 0
       },
@@ -13168,117 +13360,16 @@
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 68,
-        "right_units": 64,
-        "shared": 64,
-        "precision": 0.9411764705882353,
+        "right_units": 68,
+        "shared": 68,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9696969696969697,
+        "f1": 1.0,
         "kind_mismatches": 0,
         "group_confirmed": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 42",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 57",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 64",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 65",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
     "instruction_only_units": [],
     "group_only_units": []
@@ -13391,6 +13482,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 68,
       "repaired": 7,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 68,
+      "repaired": 8,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

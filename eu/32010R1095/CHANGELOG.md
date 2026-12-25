@@ -570,7 +570,7 @@ The rest of Article 40, including the existing sentence on Directive 97/9/EC rep
 ### `02010R1095-20140523` → `02010R1095-20200101`
 
 - **Act** `eu:32010R1095` · **In force** 2020-01-01 · **Detected** 2026-08-13
-- **Touched** 68 provisions — 68 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Touched** 68 provisions — 68 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 12 inserted · 54 modified · 2 deleted · 0 renumbered · 0 deferred · 26 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1095-20140523` · `v2` = `02010R1095-20200101`
@@ -1557,8 +1557,6 @@ The final paragraphs are renumbered and altered accordingly, with paragraph 5 no
 
 *within* `AR 42`, `AR 42 PA 1`, `AR 42 PA 2`, `AR 42 PA 3`, `AR 42 PA 4`, `AR 42 ALN 1` · *amended by* `32019R2175`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The heading changes from a general reference to independence to one specifically naming the Board of Supervisors, and the text is now organized into four numbered paragraphs rather than two unnumbered ones. [Art. 42, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_42) [Art. 42, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_42)
 
 The first paragraph no longer separately names the Chairperson as acting independently alongside the voting members, referring instead only to the members of the Board of Supervisors, and it drops the reference to a government of a Member State in favour of referring to any government. [Art. 42, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_42) [Art. 42, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_42)
@@ -1974,8 +1972,6 @@ The second paragraph adds a qualifier that the parallel adoption applies where r
 
 *within* `AR 57 PA 1 ALN 1`, `AR 57 PA 2 ALN 1`, `AR 57 PA 3 ALN 1`, `AR 57 PA 4 ALN 1`, `AR 57 PA 5` · *amended by* `32019R2175`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The provision now opens by stating that the Joint Committee may establish sub-committees for the purpose of preparing draft joint positions and common acts, whereas the earlier text opened by establishing a Sub-Committee on Financial Conglomerates and only later, in a separate paragraph, allowed the Joint Committee to establish further sub-committees. [Art. 57, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_57) [Art. 57, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_57)
 
 The chairperson of a sub-committee is now described as being elected from among the representatives of the relevant competent authorities and becoming an observer in the Joint Committee, rather than being elected from among the sub-committee's own members and becoming a member of the Joint Committee. [Art. 57, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_57) [Art. 57, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_57)
@@ -2177,8 +2173,6 @@ A new paragraph requires authorisation from the European Parliament and the Coun
 
 *within* `AR 64 PA 1 ALN 1`, `AR 64 PA 2 ALN 1`, `AR 64 PA 3 ALN 1`, `AR 64 PA 4 ALN 1`, `AR 64 PA 5 ALN 1`, `AR 64 PA 6 ALN 1`, `AR 64 PA 6 ALN 2`, `AR 64 PA 7 ALN 1`, `AR 64 PA 8 ALN 1`, `AR 64 PA 9 ALN 1`, `AR 64 PA 10`, `AR 64 PA 11` · *amended by* `32019R2175`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The provision restructures the accounts and reporting procedure, splitting the former single paragraph on provisional accounts into separate steps for sending provisional accounts, sending consolidation information, and sending the budgetary and financial management report, each with its own deadline. [Art. 64, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_64) [Art. 64, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_64)
 
 The final accounts procedure changes from the Management Board delivering an opinion to the Board of Supervisors delivering that opinion, and a new requirement is added for the accounting officer to send a standardised reporting package to the Commission's accounting officer by 15 June each year. [Art. 64, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_64) [Art. 64, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_64)
@@ -2210,8 +2204,6 @@ The publication of final accounts now specifies publication in the Official Jour
 **MODIFIED · Art. 65 — Financial rules** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 65 ALN 1` · *dates* -2002-11-19 +2018-12-18 · *amended by* `32019R2175`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The provision now identifies Commission Delegated Regulation (EU) 2019/715 of 18 December 2018, on the framework financial regulation for bodies set up under the TFEU and Euratom Treaty and referred to in Article 70 of Regulation (EU, Euratom) 2018/1046, as the instrument that the Authority's financial rules may not depart from, replacing the earlier reference to Commission Regulation (EC, Euratom) No 2343/2002 of 19 November 2002. [Art. 65, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20140523#art_65) [Art. 65, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1095-20200101#art_65)
 

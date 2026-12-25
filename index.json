@@ -142,15 +142,15 @@
       "key": "32010R1095",
       "title": "Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC",
       "index": "eu/32010R1095/index.json",
-      "index_sha256": "d8d20ae878a8db1679e9806c84c0a93409ca9d9dccc4d6c22da28b86e106b216",
+      "index_sha256": "67a64247e34881acbf7782865c2bb1b4b277362b99b975e46f811012f3fc7499",
       "events": 7,
       "changes": 88,
       "provisions": 71,
-      "disputed": 7,
+      "disputed": 3,
       "newest_version": "02010R1095-20251110",
       "newest_in_force": "2025-11-10",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
