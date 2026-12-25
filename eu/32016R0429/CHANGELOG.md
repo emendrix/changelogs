@@ -193,6 +193,8 @@ The definition of official veterinarian in point (53) changed from a veterinaria
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32016R0429R(05)), not as an amendment.*
+
 In point (a), the cross-reference to the compulsory eradication programme was changed from Article 30(1) to Article 31(1), matching the reference already used in point (b). [Art. 81, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_81) [Art. 81, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20191214#art_81)
 
 *before* (`02016R0429-20160331`)
@@ -216,6 +218,8 @@ In point (a), the cross-reference to the compulsory eradication programme was ch
 *within* `AR 227 ALN 1 PTA (d) PTI (iii)`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32016R0429R(05)), not as an amendment.*
 
 In point (d)(iii), the cross-reference to Article 165 has been replaced with a reference to Article 167, while the accompanying reference to Article 168 remains unchanged. [Art. 227, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_227) [Art. 227, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20191214#art_227)
 
