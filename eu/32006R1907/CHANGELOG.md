@@ -3394,7 +3394,7 @@ The after text also adds a statement that in vivo skin sensitisation studies car
 - **Act** `eu:32006R1907` · **In force** 2016-07-13 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20160621` · `v2` = `02006R1907-20160714`
 
 ---
@@ -3405,11 +3405,7 @@ The after text also adds a statement that in vivo skin sensitisation studies car
 
 Table entries: 1 added, 1 amended, 0 removed: Entry 6, Entry 65
 
-A new reference to Directive 2010/75/EU on industrial emissions has been added to the list of underlying directives cited at the start of the Annex. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_XVII)
-
-In entry 6 on asbestos fibres, the exemption wording for diaphragms containing chrysotile used in electrolysis installations has been replaced: instead of allowing Member States to exempt such diaphragms generally until end of service life or availability of substitutes, the text now ties continued non-application of the prohibition to installations in use on 13 July 2016 that had already been exempted under the prior wording, limits that non-application until 1 July 2025, requires compliance with permit conditions under Directive 2010/75/EU, and adds an annual reporting obligation by downstream users to the Member State, who must forward it to the Commission, including monitoring results where a Member State requires air monitoring. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160621#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160714#anx_XVII)
-
-The earlier provisions requiring Member States to report to the Commission by 1 June 2011 on substitute availability and to request a dossier from the Agency on prohibiting chrysotile diaphragms have been removed from this entry. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20160621#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20160621`)
 
