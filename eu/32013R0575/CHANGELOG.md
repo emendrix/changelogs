@@ -22499,7 +22499,7 @@ In paragraph 1, the word describing the entities subject to the reporting requir
 ### `02013R0575-20190426` → `02013R0575-20190627`
 
 - **Act** `eu:32013R0575` · **In force** 2019-06-27 · **Detected** 2026-08-13
-- **Touched** 161 provisions — 161 substantive · 0 date-only · 0 with no text · **14 disputed**
+- **Touched** 161 provisions — 161 substantive · 0 date-only · 0 with no text · **7 disputed**
 - **Diff** 101 inserted · 61 modified · 0 deleted · 0 renumbered · 0 deferred · 477 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R0575-20190426` · `v2` = `02013R0575-20190627`
@@ -22544,8 +22544,6 @@ A new paragraph has been added stating that the Regulation also lays down unifor
 **MODIFIED · Art. 2 — Supervisory powers** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 2 PA 1`, `AR 2 PA 2`, `AR 2 PA 3`, `AR 2 PA 4`, `AR 2 ALN 1` · *dates* +2013-10-15 +2014-05-15 +2014-07-15 · *amended by* `32019R0876`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The single unnumbered paragraph in the earlier text, which only referenced competent authorities' powers under Directive 2013/36/EU, is replaced by four numbered paragraphs. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_2)
 
@@ -22717,8 +22715,6 @@ Paragraph 3 now specifies that only the first subparagraph of paragraph 1 does n
 **MODIFIED · Art. 14 — Application of requirements of Article 5 of Regulation (EU) 2017/2402 on a consolidated basis** · applies from: unchanged
 
 *within* `AR 14`, `AR 14 PA 1 ALN 1`, `AR 14 PA 2 ALN 1`, `AR 14 PA 3` · *amended by* `32019R0876`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The heading and paragraph 1 now refer to obligations under Article 5 of Regulation (EU) 2017/2402 on a consolidated or sub-consolidated basis, replacing the earlier reference to obligations laid down in Part Five of this Regulation. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_14)
 
@@ -24086,6 +24082,8 @@ The provided text is truncated, showing only paragraph 4 of the new article, so 
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
 Comparing the two texts of Article 162 point (a) in paragraph 2, the wording and formula for calculating M for an instrument subject to a cash flow schedule are identical apart from a minor spacing difference in how the formula is rendered. [Art. 162, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_162) [Art. 162, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_162)
 
 No other wording in the provision differs between the two versions shown. [Art. 162, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_162) [Art. 162, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_162)
@@ -24146,8 +24144,6 @@ Paragraph 9 allows the ESRB, in close cooperation with EBA and by means of recom
 
 *within* `AR 277 PA 5` · *dates* +2019-12-28 · *amended by* `32019R0876`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 A new paragraph 5 is added requiring EBA to develop draft regulatory technical standards specifying the method for identifying transactions with only one material risk driver and the method for identifying transactions with more than one material risk driver and the most material of those drivers for purposes of paragraph 3. [Art. 277, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_277)
 
 The added paragraph also states that EBA shall submit those draft regulatory technical standards to the Commission by 28 December 2019 and that power is delegated to the Commission to adopt them under Articles 10 to 14 of Regulation (EU) No 1093/2010. [Art. 277, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_277)
@@ -24180,7 +24176,7 @@ Paragraphs 1 through 4 remain unchanged between the two versions. [Art. 277, v1]
 
 *amended by* `32019R0876`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED, the instruction parse names no kind
 
 This is a new provision, Article 279a, setting out a numbered paragraph 3 that directs EBA to draft regulatory technical standards covering the formula for the supervisory delta of call and put options mapped to the interest rate risk category and the method for determining whether a transaction is a long or short position in the primary or most material risk driver for transactions referred to in Article 277(3). [Art. 279a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_279a)
 
@@ -24199,8 +24195,6 @@ The text also states that EBA is to submit those draft standards to the Commissi
 **MODIFIED · Art. 325 — Approaches for calculating the own funds requirements for market risk** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 325`, `AR 325 PA 1 ALN 1`, `AR 325 PA 1 ALN 1 PTA (a)`, `AR 325 PA 1 ALN 1 PTA (b)`, `AR 325 PA 2 ALN 1`, `AR 325 PA 2 ALN 1 PTA (a)`, `AR 325 PA 2 ALN 1 PTA (b)`, `AR 325 PA 2 ALN 1 PTA (c)`, `AR 325 PA 3 ALN 1`, `AR 325 PA 3 ALN 1 PTA (a)`, `AR 325 PA 3 ALN 1 PTA (b)`, `AR 325 PA 3 ALN 1 PTA (c)`, `AR 325 PA 4`, `AR 325 PA 5`, `AR 325 PA 6`, `AR 325 PA 7`, `AR 325 PA 8`, `AR 325 PA 9` · *dates* +2020-09-28 · *amended by* `32019R0876`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The article's heading and entire substance changed from allowances for offsetting positions between institutions or undertakings for consolidated own funds calculations to a description of approaches for calculating own funds requirements for market risk. [Art. 325, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_325) [Art. 325, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325)
 
@@ -24240,8 +24234,6 @@ The later text states that EBA shall submit its draft regulatory technical stand
 
 *amended by* `32019R0876`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 A new Article 325a has been added, setting out conditions under which an institution is exempted from the market risk reporting requirement in Article 430b, based on the size of its on- and off-balance-sheet business subject to market risk relative to total assets and a fixed euro threshold. [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
 
 The provision describes how institutions calculate that business size, requires notification to competent authorities on starting or stopping such calculation, sets out when the exemption ceases to apply and how it may be regained, and prohibits entering into or trading positions solely to meet the exemption conditions during the monthly assessment. [Art. 325a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325a)
@@ -24263,8 +24255,6 @@ It also states that an institution eligible for the treatment in Article 94 is e
 **INSERTED · Art. 325b — Permission for consolidated requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R0876`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 This provision is new, introducing a permission allowing institutions to offset positions in one institution or undertaking against positions in another institution or undertaking solely for calculating net positions and own funds requirements on a consolidated basis. [Art. 325b, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325b)
 
@@ -26005,8 +25995,6 @@ It further states that within one year of that report's presentation, the Commis
 
 *within* `AR 432 PA 1 ALN 1`, `AR 432 PA 1 ALN 2`, `AR 432 PA 1 ALN 3`, `AR 432 PA 2 ALN 1`, `AR 432 PA 2 ALN 2`, `AR 432 PA 2 ALN 3`, `AR 432 PA 2 ALN 4` · *dates* -2014-12-31 · *amended by* `32019R0876`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The paragraph 1 exemption now covers disclosures listed in both Titles II and III, rather than only Title II, and the EBA guideline deadline of 31 December 2014 has been removed from both paragraph 1 and paragraph 2. [Art. 432, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_432) [Art. 432, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_432)
 
 Paragraph 2's wording on proprietary and confidential information has been rephrased, including describing the confidentiality obligation as institutions being obliged by customers or other counterparty relationships to keep information confidential, and referencing 'this paragraph' rather than 'the second and third subparagraphs'. [Art. 432, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190426#art_432) [Art. 432, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_432)
@@ -26037,7 +26025,7 @@ Paragraph 2's wording on proprietary and confidential information has been rephr
 
 *amended by* `32019R0876`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
+**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says INSERTED, corpus metadata says MODIFIED, the instruction parse names no kind
 
 This new article requires EBA to develop draft implementing technical standards setting out uniform disclosure formats and instructions for the disclosures required under Titles II and III, and it directs EBA to submit those drafts to the Commission by 28 June 2020. [Art. 434a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_434a)
 
