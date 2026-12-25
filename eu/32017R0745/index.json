@@ -292,7 +292,7 @@
       "updated_on": "2026-12-25",
       "schema_version": "1.5",
       "path": "eu/32017R0745/changes/02017R0745-20170505.json",
-      "sha256": "a881d253ff6cb9d56476875a0c784c8998191c5746ca4d3c65e8b42183e6aa04",
+      "sha256": "18e94172415e2387f10002476431c212cdc06261dbfee2e4f72c18ac3d956663",
       "diff_only": false,
       "counts": {
         "touched": 15,
@@ -301,7 +301,7 @@
         "textless": 0,
         "disputed": 0,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 1
       },
       "repairs": [
         {
@@ -310,6 +310,10 @@
         },
         {
           "kind": "corrections",
+          "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "withdraw",
           "repaired_on": "2026-12-25"
         }
       ],
@@ -375,8 +379,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [],
         "changed_within": [
           "AN I SCT 23 SCT 23.2 PTA (h)"

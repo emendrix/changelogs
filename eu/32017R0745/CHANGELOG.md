@@ -894,7 +894,7 @@ In Section 5.1(h), the date by which the Commission is to provide guidance for e
 - **Act** `eu:32017R0745` · **In force** not stated · **Detected** 2026-08-12
 - **Touched** 15 provisions — 15 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 15 modified · 0 deleted · 0 renumbered · 0 deferred · 125 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `32017R0745` · `v2` = `02017R0745-20170505`
 
 ---
@@ -1169,9 +1169,7 @@ All other text of Article 122, including the repeal date of 26 May 2020 and the 
 
 *The consolidated text marks every new edit here as a correction (32017R0745R(02)), not as an amendment.*
 
-Both versions provided are truncated before the differing text in section 23.2(h) is reached, so the specific wording change in that point cannot be identified from what is shown. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_I)
-
-Everything visible in Annex I up to the cut, including the general safety and performance requirements and the surrounding provisions of Section 23, reads identically in both texts. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_I)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32017R0745`)
 
