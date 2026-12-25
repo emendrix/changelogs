@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -58,6 +58,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -82,13 +83,13 @@
             "status": "observed",
             "detail": "AR 001 (1); AR 001 (2)",
             "change_types": [
-              "DELETED",
               "MODIFIED"
             ]
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "dispute_reason": "textless_both_others",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -157,7 +158,7 @@
           },
           {
             "location": "AN II",
-            "change_type": "DELETED",
+            "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 001 (2)",
             "amending_act": {
@@ -229,7 +230,6 @@
           [
             "instruction_parse",
             [
-              "DELETED",
               "MODIFIED"
             ]
           ]
@@ -294,6 +294,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 1,
       "repaired": 0,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
