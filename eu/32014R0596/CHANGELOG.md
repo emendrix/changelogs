@@ -920,7 +920,9 @@ The revised paragraph 2 also adds text requiring the Commission to draw up a rep
 
 *within* `AR 3 PA 1 ALN 1 PO 26 PTA (d)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*The consolidated text marks every new edit here as a correction (32014R0596R(03)), not as an amendment.*
 
 In point (d) of Article 3(1)(26), the phrase listing conditions for a legal person, trust or partnership to count as closely associated was changed by inserting the word "or" before "which is directly or indirectly controlled by such a person" and again before "which is set up for the benefit of such a person", turning the previously comma-separated list into a list joined by "or". [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0596#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20160703#art_3)
 
@@ -1025,7 +1027,9 @@ Paragraph 5 also drops the words "pursuant to referred to" before the list of ar
 
 *within* `AR 37 ALN 1` · *dates* -2004-04-29
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*The consolidated text marks every new edit here as a correction (32014R0596R(03)), not as an amendment.*
 
 The list of repealed acts no longer includes the descriptive footnote text identifying Commission Directive 2004/72/EC of 29 April 2004 and its subject matter. [Art. 37, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0596#art_37) [Art. 37, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0596-20160703#art_37)
 
