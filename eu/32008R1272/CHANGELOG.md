@@ -978,7 +978,7 @@ Part 5 also now adds separate wording concerning substances or mixtures supplied
 - **Act** `eu:32008R1272` · **In force** 2026-05-01 · **Detected** 2026-09-04
 - **Touched** 2 provisions — 1 substantive · 0 date-only · 1 with no text · **2 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 73 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20250901` · `v2` = `02008R1272-20260501`
 
 ---
@@ -1001,11 +1001,7 @@ Part 5 also now adds separate wording concerning substances or mixtures supplied
 
 Table entries: 25 added, 14 amended, 7 removed: Index No 005-005-00-1, Index No 005-017-00-7, Index No 005-017-01-4, Index No 005-018-00-2, Index No 005-018-01-X, Index No 005-019-00-8, Index No 005-019-01-5, Index No 005-023-00-X, Index No 005-024-00-5, Index No 006-104-00-2 and 36 more
 
-In the entry for trimethyl borate, the classification gains a Repr. 1B category with hazard statement H360FD, and the labelling adds pictogram GHS08, the H360FD statement and Note 11, alongside the existing flammable liquid and acute toxicity entries. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
-
-Several boron entries present in the earlier text, including the sodium perborate and perboric acid entries with their varying particle-size qualifiers and specific concentration limit tables, are no longer present as separate entries in the later text, while two new entries (005-023-00-X and 005-024-00-5) appear with their own classification, labelling and Acute Toxicity Estimate data. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
-
-The carbaryl entry's chemical name and identifiers are completed and its classification, hazard statements, pictograms and notes are filled in with specific content in the later text, where the earlier text's listing for that entry was cut off; because the provided excerpts are both truncated, further differences later in Table 3 cannot be described from what is shown. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20250901#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20260501#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20250901`)
 
