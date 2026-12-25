@@ -155,10 +155,10 @@
       "in_force": [
         "2020-11-14"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32018R0848/changes/02018R0848-20201114.json",
-      "sha256": "bd1f12c9c64142e1969a846c917d9e132841b9a0251cdebc77bb43816439e3eb",
+      "sha256": "85995de956a00ea4636050fc476f5079718f0ec8464cb57906fa2d0e95c2488d",
       "diff_only": false,
       "counts": {
         "touched": 11,
@@ -173,6 +173,10 @@
         {
           "kind": "corroboration",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": false,
@@ -646,7 +650,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32018R0848R(08)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -717,7 +723,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32018R0848R(09)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -745,7 +753,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32018R0848R(09)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",

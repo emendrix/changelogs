@@ -578,7 +578,9 @@ The deadline by which the Commission must present its report to the European Par
 
 *within* `AR 30 PA 5 ALN 1 PTA (b) PTI (ii)`, `AR 30 PA 5 ALN 1 PTA (c) PTI (iv)`, `AR 30 PA 6 ALN 1 PTA (a)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32018R0848R(08)), not as an amendment.*
 
 In point (b)(ii) and point (c)(iv) of Article 30(5)(1), the reference to compliance with points 1.5, 2.1(a), 2.1(b) and 2.2.1 of Part IV of Annex II now carries an added exception excluding the rules on restricted use of non-organic agricultural ingredients set out in point 2.2.1 of Part IV of Annex II. [Art. 30, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#art_30) [Art. 30, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#art_30)
 
@@ -606,7 +608,9 @@ In Article 30(6)(1)(a), the cross-reference to the specific rules changes from A
 
 *within* `AR 41`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32018R0848R(09)), not as an amendment.*
 
 The only change is to the article's heading, which now reads as covering suspected and established non-compliance and the common catalogue of measures, rather than simply non-compliance. [Art. 41, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#art_41) [Art. 41, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#art_41)
 
@@ -633,7 +637,9 @@ The body of the article, including all five numbered paragraphs, remains textual
 
 *within* `AR 42`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32018R0848R(09)), not as an amendment.*
 
 The body text of paragraphs 1 and 2 is identical between the two versions. [Art. 42, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20180614#art_42) [Art. 42, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20201114#art_42)
 

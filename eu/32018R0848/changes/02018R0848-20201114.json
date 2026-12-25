@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 29 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -59,6 +60,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2024-12-31"
         ],
@@ -90,7 +92,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -139,7 +143,11 @@
           "AR 30 PA 5 ALN 1 PTA (c) PTI (iv)",
           "AR 30 PA 6 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32018R0848R(08)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -165,7 +173,9 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -257,7 +267,11 @@
         "changed_within": [
           "AR 41"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32018R0848R(09)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -283,7 +297,9 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -375,7 +391,11 @@
         "changed_within": [
           "AR 42"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [
+          "32018R0848R(09)"
+        ],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -401,7 +421,9 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "both_others_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -480,6 +502,7 @@
         "changed_within": [
           "AR 48 PA 1 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -487,6 +510,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2025-12-31"
         ],
@@ -518,7 +542,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -565,6 +591,7 @@
         "changed_within": [
           "AR 49 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -572,6 +599,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2021-12-31"
         ],
@@ -603,7 +631,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -668,6 +698,7 @@
           "AR 53 PA 4 ALN 1",
           "AR 53 PA 7 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -675,6 +706,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2025-01-01",
           "2025-12-31",
@@ -715,7 +747,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -839,6 +873,7 @@
         "changed_within": [
           "AR 57 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -846,6 +881,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2023-12-31"
         ],
@@ -877,7 +913,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -937,6 +975,7 @@
         "changed_within": [
           "AR 60 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -944,6 +983,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2021-01-01"
         ],
@@ -975,7 +1015,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1035,6 +1077,7 @@
         "changed_within": [
           "AR 61 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1042,6 +1085,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2021-01-01"
         ],
@@ -1073,7 +1117,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1139,6 +1185,7 @@
           "AN II SCT 1.9 SCT 1.9.4 SCT 1.9.4.2 PTA (c)",
           "AN II SCT 3 SCT 3.1 SCT 3.1.2 SCT 3.1.2.1 PTA (e)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1146,6 +1193,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2021-01-01",
           "2023-01-01",
@@ -1188,7 +1236,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1307,7 +1357,8 @@
           "AN II"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1544,7 +1595,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -1781,7 +1833,8 @@
               "display_name": "Regulation (EU) 2020/1693 of the European Parliament and of the Council of 11 November 2020 amending Regulation (EU) 2018/848 on organic production and labelling of organic products as regards its date of application and certain other dates referred to in that Regulation (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1794,7 +1847,8 @@
         "precision": 0.7272727272727273,
         "recall": 1.0,
         "f1": 0.8421052631578948,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -1805,7 +1859,8 @@
         "precision": 0.7272727272727273,
         "recall": 1.0,
         "f1": 0.8421052631578948,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -1816,7 +1871,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -1878,7 +1934,9 @@
         ]
       }
     ],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1916,6 +1974,20 @@
     {
       "kind": "corroboration",
       "repaired_on": "2026-09-05",
+      "addressed": 11,
+      "repaired": 3,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "corrections",
+      "repaired_on": "2026-12-25",
       "addressed": 11,
       "repaired": 3,
       "remaining": 0,
