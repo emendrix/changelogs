@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 25,
     "unchanged_units": 221,
-    "disputed": 4
+    "disputed": 0
   },
   "counts": {
     "touched": 25,
     "substantive": 25,
     "date_only": 0,
     "textless": 0,
-    "disputed": 4,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -66,6 +66,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -96,7 +97,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -206,6 +208,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -236,7 +239,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -323,6 +327,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -353,7 +358,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -408,6 +414,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -438,7 +445,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -506,6 +514,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2008-01-15"
@@ -539,7 +548,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -629,6 +639,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -659,7 +670,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -771,6 +783,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -801,7 +814,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -920,6 +934,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -950,7 +965,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1030,6 +1046,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -1060,7 +1077,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1155,6 +1173,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2014-01-01",
           "2015-01-01"
@@ -1192,7 +1211,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1318,6 +1338,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -1348,7 +1369,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1441,6 +1463,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -1471,7 +1494,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1544,6 +1568,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -1574,7 +1599,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1676,6 +1702,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -1706,7 +1733,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1823,6 +1851,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -1854,7 +1883,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1907,6 +1937,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -1930,13 +1961,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32017R2393, 0.979 of its instruction clauses read, 1 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 004 (16)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1989,6 +2023,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2012,13 +2047,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32017R2393, 0.979 of its instruction clauses read, 1 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 004 (16)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2090,6 +2128,7 @@
             "display_name": "Regulation (EU) 2017/2393 of the European Parliament and of the Council of 13 December 2017 amending Regulations (EU) No 1305/2013 on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), (EU) No 1306/2013 on the financing, management and monitoring of the common agricultural policy, (EU) No 1307/2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy, (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products and (EU) No 652/2014 laying down provisions for the management of expenditure relating to the food chain, animal health and animal welfare, and relating to plant health and plant reproductive material"
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2121,7 +2160,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2195,6 +2235,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2225,7 +2266,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2296,6 +2338,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2326,7 +2369,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2461,6 +2505,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2491,7 +2536,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2566,6 +2612,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2596,7 +2643,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2696,6 +2744,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2020-06-30"
         ],
@@ -2729,7 +2778,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2829,6 +2879,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2851,13 +2902,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32017R2393, 0.979 of its instruction clauses read, 1 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 004 (23)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2963,6 +3017,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-01-01",
@@ -2985,13 +3040,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32017R2393, 0.979 of its instruction clauses read, 1 dated outside the window, 0 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 004 (23)",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -3748,14 +3806,18 @@
           "AR 161",
           "AR 168",
           "AR 169",
+          "AR 170",
+          "AR 171",
           "AR 172a",
           "AR 184",
           "AR 188",
           "AR 209",
           "AR 222",
-          "AR 232"
+          "AR 232",
+          "AN VII",
+          "AN VIII"
         ],
-        "note": "32017R2393, 0.979 of its instruction clauses read, 1 dated outside the window, 0 undated and claimed",
+        "note": "32017R2393, 1.000 of its instruction clauses read, 1 dated outside the window, 0 undated and claimed",
         "claims": [
           {
             "location": "AR 33 PA 1 PTA (f)",
@@ -4132,6 +4194,28 @@
             }
           },
           {
+            "location": "AR 170",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 004 (16)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2393",
+              "display_name": "Regulation (EU) 2017/2393 of the European Parliament and of the Council of 13 December 2017 amending Regulations (EU) No 1305/2013 on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), (EU) No 1306/2013 on the financing, management and monitoring of the common agricultural policy, (EU) No 1307/2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy, (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products and (EU) No 652/2014 laying down provisions for the management of expenditure relating to the food chain, animal health and animal welfare, and relating to plant health and plant reproductive material"
+            }
+          },
+          {
+            "location": "AR 171",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 004 (16)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2393",
+              "display_name": "Regulation (EU) 2017/2393 of the European Parliament and of the Council of 13 December 2017 amending Regulations (EU) No 1305/2013 on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), (EU) No 1306/2013 on the financing, management and monitoring of the common agricultural policy, (EU) No 1307/2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy, (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products and (EU) No 652/2014 laying down provisions for the management of expenditure relating to the food chain, animal health and animal welfare, and relating to plant health and plant reproductive material"
+            }
+          },
+          {
             "location": "AR 172a",
             "change_type": "INSERTED",
             "in_force": null,
@@ -4218,6 +4302,28 @@
               "key": "32017R2393",
               "display_name": "Regulation (EU) 2017/2393 of the European Parliament and of the Council of 13 December 2017 amending Regulations (EU) No 1305/2013 on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), (EU) No 1306/2013 on the financing, management and monitoring of the common agricultural policy, (EU) No 1307/2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy, (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products and (EU) No 652/2014 laying down provisions for the management of expenditure relating to the food chain, animal health and animal welfare, and relating to plant health and plant reproductive material"
             }
+          },
+          {
+            "location": "AN VII",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 004 (23)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2393",
+              "display_name": "Regulation (EU) 2017/2393 of the European Parliament and of the Council of 13 December 2017 amending Regulations (EU) No 1305/2013 on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), (EU) No 1306/2013 on the financing, management and monitoring of the common agricultural policy, (EU) No 1307/2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy, (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products and (EU) No 652/2014 laying down provisions for the management of expenditure relating to the food chain, animal health and animal welfare, and relating to plant health and plant reproductive material"
+            }
+          },
+          {
+            "location": "AN VIII",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 004 (23)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32017R2393",
+              "display_name": "Regulation (EU) 2017/2393 of the European Parliament and of the Council of 13 December 2017 amending Regulations (EU) No 1305/2013 on support for rural development by the European Agricultural Fund for Rural Development (EAFRD), (EU) No 1306/2013 on the financing, management and monitoring of the common agricultural policy, (EU) No 1307/2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy, (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products and (EU) No 652/2014 laying down provisions for the management of expenditure relating to the food chain, animal health and animal welfare, and relating to plant health and plant reproductive material"
+            }
           }
         ],
         "groups": []
@@ -4240,11 +4346,11 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 25,
-        "right_units": 21,
-        "shared": 21,
-        "precision": 0.84,
+        "right_units": 25,
+        "shared": 25,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9130434782608696,
+        "f1": 1.0,
         "kind_mismatches": 0,
         "group_confirmed": 0
       },
@@ -4252,117 +4358,16 @@
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 24,
-        "right_units": 20,
-        "shared": 20,
-        "precision": 0.8333333333333334,
+        "right_units": 24,
+        "shared": 24,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9090909090909091,
+        "f1": 1.0,
         "kind_mismatches": 0,
         "group_confirmed": 1
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 170",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AR 171",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN VII",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN VIII",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
     "instruction_only_units": [],
     "group_only_units": []
@@ -4447,6 +4452,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 25,
       "repaired": 10,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 25,
+      "repaired": 4,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

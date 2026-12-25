@@ -5974,7 +5974,7 @@ The after text adds a new paragraph 3 requiring Member States that grant such na
 ### `02013R1308-20170801` → `02013R1308-20180101`
 
 - **Act** `eu:32013R1308` · **In force** 2018-01-01 · **Detected** 2026-09-04
-- **Touched** 25 provisions — 25 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Touched** 25 provisions — 25 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 1 inserted · 21 modified · 3 deleted · 0 renumbered · 0 deferred · 221 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20170801` · `v2` = `02013R1308-20180101`
@@ -6521,8 +6521,6 @@ The provision setting out rules for contractual negotiations by recognised produ
 
 *amended by* `32017R2393`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 The provision setting out rules for contractual negotiations by recognised producer organisations in the beef and veal sector, including the conditions, thresholds and notification obligations it described, no longer appears in the text. [Art. 170, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_170)
 
 *before* (`02013R1308-20170801`)
@@ -6546,8 +6544,6 @@ The provision setting out rules for contractual negotiations by recognised produ
 **DELETED · Art. 171 — Contractual negotiations for certain arable crops** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32017R2393`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The entire text of Article 171, covering contractual negotiations for certain arable crops by recognised producer organisations, no longer appears in the later version. [Art. 171, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_171)
 
@@ -6745,8 +6741,6 @@ The remaining text, covering paragraph 1 and the renumbered paragraph 3, is othe
 
 *within* `AN VII` · *amended by* `32017R2393`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 In Part II, point (1)(c), the exception allowing the total alcoholic strength of protected-designation-of-origin wines produced without enrichment to exceed 15% volume has been extended to also cover such wines enriched only by partial concentration processes listed in point 1 of Section B of Part I of Annex VIII, subject to the product specification in the technical file allowing that possibility. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#anx_VII)
 
 The corresponding earlier text only referred to wines produced without enrichment, without any mention of partial concentration processes or the technical file condition. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#anx_VII)
@@ -6792,8 +6786,6 @@ Both texts provided are truncated before their end, so no comparison can be made
 **MODIFIED · Annex VIII — OENOLOGICAL PRACTICES REFERRED TO IN ARTICLE 80** · applies from: unchanged
 
 *within* `AN VIII PO 3` · *amended by* `32017R2393`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 In Part I, Section A, point 3, the mechanism for raising the enrichment limit by 0,5 % in exceptionally unfavourable years has changed from a Member State request followed by a Commission implementing act to a direct increase authorised by the Member State itself as an exception for the regions concerned, with notification to the Commission afterwards. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20180101#anx_VIII)
 
