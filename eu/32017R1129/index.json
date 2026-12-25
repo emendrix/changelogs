@@ -44,17 +44,17 @@
       "in_force": [
         "2026-06-05"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32017R1129/changes/02017R1129-20260605.json",
-      "sha256": "28c60b19f235c9328305c956ec347d2c15e3deeb2f42cae671bac7757af0c2ff",
+      "sha256": "6ad9725c8bd43ccf6756e41abf058ed88875865211350db8e7d5b459716b8007",
       "diff_only": false,
       "counts": {
         "touched": 5,
         "substantive": 5,
         "date_only": 0,
         "textless": 0,
-        "disputed": 1,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 0
       },
@@ -74,6 +74,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -85,10 +89,6 @@
         "AR 5",
         "AR 9",
         "AR 11",
-        "AR 14",
-        "AR 14a",
-        "AR 15",
-        "AR 15a",
         "AR 16",
         "AR 17",
         "AR 19",
@@ -103,7 +103,15 @@
         "AR 47",
         "AR 47a",
         "AR 48",
-        "AR 48a"
+        "AR 48a",
+        "AN I",
+        "AN II",
+        "AN III",
+        "AN IV",
+        "AN V",
+        "AN VII",
+        "AN VIII",
+        "AN IX"
       ],
       "group_only_units": []
     },
@@ -2309,14 +2317,14 @@
         "version": "02017R1129-20260605",
         "change_type": "MODIFIED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2026-06-05",

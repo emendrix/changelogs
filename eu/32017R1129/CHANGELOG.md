@@ -64,7 +64,7 @@ The earlier version of this point referred only to powers under Article 53(2), 5
 ### `02017R1129-20260305` → `02017R1129-20260605`
 
 - **Act** `eu:32017R1129` · **In force** 2026-06-05 · **Detected** 2026-08-13
-- **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 5 provisions — 5 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 5 modified · 0 deleted · 0 renumbered · 0 deferred · 55 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02017R1129-20260305` · `v2` = `02017R1129-20260605`
@@ -148,8 +148,6 @@ The earlier version's paragraph 2 contained only the general requirement that in
 **MODIFIED · Art. 7 — The prospectus summary** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 7 PA 3 ALN 2`, `AR 7 PA 4 ALN 1`, `AR 7 PA 5 ALN 1`, `AR 7 PA 5 ALN 1 PTA (f)`, `AR 7 PA 5 ALN 1 PTA (g)`, `AR 7 PA 6 ALN 1`, `AR 7 PA 6 ALN 1 PTA (a) PTI (vi)`, `AR 7 PA 7 ALN 1`, `AR 7 PA 8 ALN 1` · *dates* +2020-06-18 · *amended by* `32024R2809`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 The revised text adds a new warning item requiring, where applicable, a statement that the company has identified environmental issues as a material risk factor in accordance with Article 16, and adds a new sub-point requiring, for issuers of equity securities subject to Article 8 of Regulation (EU) 2020/852, a statement on whether the issuer's activities are associated with environmentally sustainable economic activities under that Regulation. [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R1129-20260605#art_7)
 
