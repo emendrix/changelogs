@@ -28,6 +28,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32024R1183R(02)), not as an amendment.*
+
 In paragraph 16, point (b), the word describing the privacy-preserving property changes from "unlikeability" to "unlinkability". [Art. 5a, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20240520#art_5a) [Art. 5a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20241018#art_5a)
 
 *before* (`02014R0910-20240520`)
@@ -76,6 +78,8 @@ Article 19, which set out security requirement obligations for qualified and non
 *within* `AR 47 PA 2 ALN 1`, `AR 47 PA 3 ALN 1`, `AR 47 PA 5 ALN 1`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*The consolidated text marks every new edit here as a correction (32024R1183R(02)), not as an amendment.*
 
 In paragraphs 2, 3 and 5, the cross-reference to Article 5c(7) has been changed to Article 5c(8) in each place it appears. [Art. 47, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0910-20241018#art_47)
 
