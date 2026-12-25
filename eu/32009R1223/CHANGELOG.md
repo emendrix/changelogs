@@ -2187,7 +2187,7 @@ No entry corresponding to this substance appeared in the earlier version of the 
 - **Act** `eu:32009R1223` · **In force** 2020-05-01 · **Detected** 2026-08-13
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 46 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20191218` · `v2` = `02009R1223-20200501`
 
 ---
@@ -2292,11 +2292,7 @@ Table entries: 12 added, 0 amended, 0 removed: Reference number 1612, Reference 
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 98
 
-One footnote sentence changed from stating that a restriction applies solely to products which might be used for children under 3 years of age and which remain in prolonged contact with the skin, to stating that it applies solely to products which might be used for children under 3 years of age, dropping the phrase about prolonged skin contact. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
-
-A separate footnote also changed wording from "For use as a preservative, see Annex V, No 3" to "For use as a preservative see Annex V, No 3", removing the comma after "use". [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20191218#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
-
-Beyond these two footnote wording changes, the remainder of the visible Annex III text is identical between the two versions, and the text provided is truncated before the end of the entry list. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20200501#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02009R1223-20191218`)
 
