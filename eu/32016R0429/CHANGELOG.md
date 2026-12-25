@@ -289,7 +289,7 @@ Article 281, which stated that this Regulation would prevail over Regulation (EC
 ### `32016R0429` → `02016R0429-20160331`
 
 - **Act** `eu:32016R0429` · **In force** not stated · **Detected** 2026-09-04
-- **Touched** 8 provisions — 8 substantive · 0 date-only · **0 disputed**
+- **Touched** 8 provisions — 8 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 8 modified · 0 deleted · 0 renumbered · 0 deferred · 280 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32016R0429` · `v2` = `02016R0429-20160331`
@@ -299,6 +299,8 @@ Article 281, which stated that this Regulation would prevail over Regulation (EC
 **MODIFIED · Art. 14 — Delegation by a competent authority of official activities** · applies from: unchanged
 
 *within* `AR 14 PA 1 ALN 1 PTA (c) PTI (i)`
+
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
 
 The list of article references in point (c)(i) of paragraph 1, second indent, was changed from citing Articles 79 and 80 to citing Articles 79, 80, 81 and 82. [Art. 14, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_14) [Art. 14, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_14)
 
@@ -336,6 +338,8 @@ The list of article references in point (c)(i) of paragraph 1, second indent, wa
 
 *within* `AR 149 PA 1 ALN 1 PTA (b)`
 
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
+
 In point (b) of Article 149(1), the cross-reference to Article 138(4) has been changed to Article 138(3). [Art. 149, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_149) [Art. 149, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_149)
 
 *before* (`32016R0429`)
@@ -370,6 +374,8 @@ In point (b) of Article 149(1), the cross-reference to Article 138(4) has been c
 
 *within* `AR 209`
 
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
+
 The heading of this Article has been shortened by removing the phrase referring to an implementing power, while the numbered paragraphs of the Article remain identical in wording. [Art. 209, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_209) [Art. 209, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_209)
 
 *before* (`32016R0429`)
@@ -391,6 +397,8 @@ The heading of this Article has been shortened by removing the phrase referring 
 **MODIFIED · Art. 219 — Obligation of operators concerning the notification of movements of aquatic animals to other Member States** · applies from: unchanged
 
 *within* `AR 219 PA 1 ALN 1 PTA (a)`, `AR 219 PA 1 ALN 1 PTA (b)`
+
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
 
 In point (a), the reference to rules adopted pursuant to Article 214(2) was changed to a reference to rules adopted pursuant to Article 214, and the reference to Article 211 was adjusted to refer to Articles 211 and 214 collectively. [Art. 219, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_219) [Art. 219, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_219)
 
@@ -426,6 +434,8 @@ In point (b), the wording referring to 'Article point (a) of 208(2)' was changed
 
 *within* `AR 223 PA 1 ALN 1 PTA (b) PTI (i)`
 
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
+
 The list of cross-referenced provisions in point (b)(i) of Article 223(1) no longer includes the reference to Articles 62(1) and 63(1) as a joint citation, instead citing only Article 62(1) separately. [Art. 223, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_223) [Art. 223, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_223)
 
 *before* (`32016R0429`)
@@ -460,6 +470,8 @@ The list of cross-referenced provisions in point (b)(i) of Article 223(1) no lon
 
 *within* `AR 264 PA 3 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
+
 The list of articles in paragraph 3 for which delegated-act power is conferred on the Commission was adjusted, replacing the single reference to Article 47 with Article 47(1), replacing Article 118 with Articles 118(1) and 118(2), replacing Article 119 with Article 119(1), and adding Article 162(3) alongside the existing Article 162(4). [Art. 264, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_264) [Art. 264, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_264)
 
 Aside from these added and revised cross-references within the list of empowering provisions, the remainder of Article 264 is unchanged. [Art. 264, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_264) [Art. 264, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_264)
@@ -486,6 +498,8 @@ Aside from these added and revised cross-references within the list of empowerin
 
 *within* `AR 271 PA 2 ALN 2`
 
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
+
 The reference in the second paragraph to the implementing acts provided for changed from Article 118 to Article 120 of the Regulation, with the rest of the text unchanged. [Art. 271, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_271) [Art. 271, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_271)
 
 *before* (`32016R0429`)
@@ -507,6 +521,8 @@ The reference in the second paragraph to the implementing acts provided for chan
 **MODIFIED · Art. 274 — Transitional measures related to the date of adoption of certain delegated and implementing acts** · applies from: unchanged
 
 *within* `AR 274 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32016R0429R(01)), not as an amendment.*
 
 The list of provisions for which delegated acts must be adopted was changed by substituting the reference to Article 122(2) with Article 122(1). [Art. 274, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0429#art_274) [Art. 274, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0429-20160331#art_274)
 

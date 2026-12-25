@@ -502,7 +502,7 @@
       "key": "32016R0429",
       "title": "Regulation (EU) 2016/429 of the European Parliament and of the Council of 9 March 2016 on transmissible animal diseases and amending and repealing certain acts in the area of animal health (‘Animal Health Law’) (Text with EEA relevance)",
       "index": "eu/32016R0429/index.json",
-      "index_sha256": "fde4fe6899f56d78814d5f3f1ea7ff0bf8042a71828e691a96871a0adee7584b",
+      "index_sha256": "b5e6ef32a8900418ca1c028f1784a828abb1468c5a250e12c388fc5051a01ef6",
       "events": 3,
       "changes": 14,
       "provisions": 14,
@@ -510,7 +510,7 @@
       "newest_version": "02016R0429-20210421",
       "newest_in_force": "2021-04-21",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",
