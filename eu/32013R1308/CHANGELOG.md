@@ -1829,7 +1829,7 @@ The earlier version in force before this amendment contained none of these addit
 ### `02013R1308-20211207` → `02013R1308-20230101`
 
 - **Act** `eu:32013R1308` · **In force** 2023-01-01 · **Detected** 2026-09-04
-- **Touched** 42 provisions — 42 substantive · 0 date-only · 0 with no text · **3 disputed**
+- **Touched** 42 provisions — 42 substantive · 0 date-only · 0 with no text · **2 disputed**
 - **Diff** 2 inserted · 6 modified · 34 deleted · 0 renumbered · 0 deferred · 175 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20211207` · `v2` = `02013R1308-20230101`
@@ -2586,8 +2586,6 @@ The remaining points (d) through (f) are unchanged between the two versions. [Ar
 
 *amended by* `32021R2117`
 
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says DELETED, corpus metadata says DELETED, the instruction parse says MODIFIED
-
 Article 226, which described the use of funds transferred from the Reserve for crises in the agricultural sector and listed the specific provisions for which such transferred funds would be made available, no longer appears in the text. [Art. 226, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#art_226)
 
 *before* (`02013R1308-20211207`)
@@ -2605,6 +2603,8 @@ Article 226, which described the use of funds transferred from the Reserve for c
 *within* `AN III`
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The only visible change is the removal of a semicolon after the citation of Council Regulation (EU) No 1370/2013, which now ends without punctuation. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20230101#anx_III)
 

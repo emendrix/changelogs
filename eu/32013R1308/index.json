@@ -256,17 +256,17 @@
       "in_force": [
         "2023-01-01"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32013R1308/changes/02013R1308-20230101.json",
-      "sha256": "eeb3b96da15cb7e4f008bb6aadfa2bd4648b13067372ffe226b0074cf62dfb07",
+      "sha256": "f072de8e33433c50a4d3ecd5343452d4260f15c781cb1e0d85b4f1e10cf8a248",
       "diff_only": false,
       "counts": {
         "touched": 42,
         "substantive": 42,
         "date_only": 0,
         "textless": 0,
-        "disputed": 3,
+        "disputed": 2,
         "quoted": 0,
         "unexplained": 0
       },
@@ -290,13 +290,15 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
       "metadata_only_units": [],
-      "instruction_only_units": [
-        "PRT II"
-      ],
+      "instruction_only_units": [],
       "group_only_units": [
         "AR 22",
         "AR 23",
@@ -5895,8 +5897,8 @@
         "version": "02013R1308-20230101",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "kind_mismatch",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
