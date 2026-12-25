@@ -940,10 +940,10 @@
       "in_force": [
         "2021-09-30"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32013R0575/changes/02013R0575-20210930.json",
-      "sha256": "aa42aec9b7f5987e5418ea179ad0bd2bb1f2175a3818cdc38e93955a282436de",
+      "sha256": "368b4ca5d7d815b7bbedfcbc3af014203d57304e09394ef44a16d4b2f42b94d8",
       "diff_only": false,
       "counts": {
         "touched": 61,
@@ -974,6 +974,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -3119,7 +3123,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -5091,7 +5097,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -5174,7 +5182,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -10865,7 +10875,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -15338,7 +15350,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -15421,7 +15435,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -15630,7 +15646,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -15712,7 +15730,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -15766,7 +15786,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -15821,7 +15843,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -18646,7 +18670,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -19270,7 +19296,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -19835,7 +19863,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -20100,7 +20130,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -20184,7 +20216,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -20266,7 +20300,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -21183,7 +21219,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -21867,7 +21905,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -21948,7 +21988,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -22207,7 +22249,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -26840,7 +26884,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -28095,7 +28141,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -28149,7 +28197,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -28820,7 +28870,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -28874,7 +28926,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -29350,7 +29404,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -29558,7 +29614,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -32743,7 +32801,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -32797,7 +32857,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -34373,7 +34435,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -34471,7 +34535,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -34525,7 +34591,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -35876,7 +35944,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -36223,7 +36293,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -37231,7 +37303,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -38467,7 +38541,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -39237,7 +39313,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -39645,7 +39723,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -39775,7 +39855,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -40161,7 +40243,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
@@ -41013,7 +41097,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32019R0876R(11)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
