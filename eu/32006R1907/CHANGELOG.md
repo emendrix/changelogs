@@ -2481,7 +2481,7 @@ Table entries: 1 added, 0 amended, 0 removed: Entry 73
 - **Act** `eu:32006R1907` · **In force** 2019-01-07 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20181201` · `v2` = `02006R1907-20190107`
 
 ---
@@ -2492,11 +2492,7 @@ Table entries: 1 added, 0 amended, 0 removed: Entry 73
 
 Table entries: 0 added, 1 amended, 0 removed: Entry 51
 
-A new reference has been added to the list of Official Journal citations at the start of the Annex, naming Commission Regulation (EU) No 10/2011 of 14 January 2011 on plastic materials and articles intended to come into contact with food. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20190107#anx_XVII)
-
-This citation does not appear in the earlier version of the Annex's introductory reference list. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
-
-The remainder of the text shown is truncated at the same point in both versions, so no further comparison can be made beyond entry 31. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20190107#anx_XVII) [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20181201`)
 
