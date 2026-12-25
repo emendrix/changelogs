@@ -1721,7 +1721,7 @@ Table entries: 6 added, 0 amended, 0 removed: Index No 604-016-00-4, Index No 60
 - **Act** `eu:32006R1907` · **In force** 2021-01-04 · **Detected** 2026-08-13
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 151 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20210101` · `v2` = `02006R1907-20210215`
 
 ---
@@ -1762,11 +1762,7 @@ Entry 42, concerning 4-(1,1,3,3-Tetramethylbutyl)phenol, ethoxylated, has had it
 
 Table entries: 91 added, 5 amended, 3 removed: Entry 3, Entry 22, Entry 28, Entry 46, Entry 58, Entry 63, Entry 67, Entry 68, Entry 75, CAS No 50-32-8, 63466-71-7 and 89 more
 
-The list of referenced Union acts in the introductory notes now includes an added citation to Regulation (EC) No 1223/2009 on cosmetic products, which was not present before. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
-
-In entry 3, the risk-phrase references to R65 have been removed, leaving only the H304 hazard statement in the conditions covering aspiration-hazard liquids, lamp oils and grill lighter fluids, and the derogation obligations tied to R65/H304 reporting and dossier requests that appeared in the earlier paragraphs 6 and 7 are no longer present. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210101#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
-
-Entry 22 on pentachlorophenol has been removed between the two versions, entry 24's cross-numbering now runs directly from entry 21 to entry 23, and a new derogation point covering devices under Regulation (EU) 2017/745 has been added to the exceptions for entries 28 to 30, while entry 31's restrictions on treated wood now list additional prohibited uses such as toys, playgrounds, and garden furniture manufacture. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210101#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20210215#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20210101`)
 
