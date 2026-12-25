@@ -2554,7 +2554,7 @@ The remainder of the text shown is truncated at the same point in both versions,
 - **Act** `eu:32006R1907` · **In force** 2018-05-24 · **Detected** 2026-08-13
 - **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 152 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
 - **Citations** `v1` = `02006R1907-20180509` · `v2` = `02006R1907-20181201`
 
 ---
@@ -2565,11 +2565,7 @@ The remainder of the text shown is truncated at the same point in both versions,
 
 Table entries: 56 added, 1 amended, 0 removed: Entry 28, Entry 72, Index No 048-012-00-5, Index No 048-013-00-0, Index No 048-014-00-6, Index No 605-001-00-5, Index No 606-151-00-4, Index No 607-123-00-4, Index No 607-721-00-5, Index No 612-290-00-1 and 47 more
 
-Entries 28, 29 and 30 were rewritten from separate multi-line descriptions naming both the Regulation (EC) No 1272/2008 category labels and the older Table 3.2 risk-phrase category labels, each pointing to its own Appendix, into a single shortened sentence per entry that refers only to the Regulation (EC) No 1272/2008 category 1A/1B classification and the corresponding pair of Appendices. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20180509#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
-
-The wording that previously cross-referenced the carcinogen, mutagen and reproductive-toxicant Table 3.1 and Table 3.2 category terminology separately for each Appendix (1 through 6) no longer appears, and is replaced by the shorter phrasing naming the Appendices in pairs. [Annex XVII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20180509#anx_XVII) [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
-
-The text shown is truncated beyond this point in both versions, so further differences appearing later in the Annex and its appendices cannot be described here. [Annex XVII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20181201#anx_XVII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02006R1907-20180509`)
 
