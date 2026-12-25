@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 10,
     "unchanged_units": 88,
-    "disputed": 1
+    "disputed": 0
   },
   "counts": {
     "touched": 10,
     "substantive": 10,
     "date_only": 0,
     "textless": 0,
-    "disputed": 1,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 0
   },
@@ -63,6 +63,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [
           "2010-11-24",
           "2015-05-20"
@@ -97,7 +98,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -198,6 +200,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -228,7 +231,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -315,6 +319,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -345,7 +350,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -411,6 +417,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -442,7 +449,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -495,6 +503,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -518,13 +527,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32024R1620, 0.944 of its instruction clauses read, 0 dated outside the window, 11 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 103 (4)",
+            "change_types": [
+              "DELETED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -581,6 +593,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -611,7 +624,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -718,6 +732,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -748,7 +763,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -835,6 +851,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -865,7 +882,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -933,6 +951,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2024-05-31"
@@ -966,7 +985,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1040,6 +1060,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-12-31",
@@ -1070,7 +1091,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1137,7 +1159,8 @@
           "AR 81"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1157,10 +1180,32 @@
         "note": "12 annotations in (2025-11-10, 2025-12-31]",
         "claims": [
           {
-            "location": "AR 1 PA 5 PTA (h)",
+            "location": "AR 4 PO 2 PTI (iii)",
             "change_type": "DELETED",
             "in_force": "2025-12-31",
             "source": "32024R1620 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1620",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 9b",
+            "change_type": "DELETED",
+            "in_force": "2025-12-31",
+            "source": "32024R1620 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1620",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 19 PA 4",
+            "change_type": "MODIFIED",
+            "in_force": "2025-12-31",
+            "source": "32024R1620 R",
             "amending_act": {
               "corpus": "eu",
               "key": "32024R1620",
@@ -1179,7 +1224,51 @@
             }
           },
           {
-            "location": "AR 4 PO 2 PTI (iii)",
+            "location": "AR 40 PA 7 ALN 1",
+            "change_type": "MODIFIED",
+            "in_force": "2025-12-31",
+            "source": "32024R1620 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1620",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 33 PA 1 ALN 2",
+            "change_type": "DELETED",
+            "in_force": "2025-12-31",
+            "source": "32024R1620 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1620",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 4 PO 1a",
+            "change_type": "DELETED",
+            "in_force": "2025-12-31",
+            "source": "32024R1620 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1620",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 81 PA 2b",
+            "change_type": "DELETED",
+            "in_force": "2025-12-31",
+            "source": "32024R1620 DEL",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1620",
+              "display_name": null
+            }
+          },
+          {
+            "location": "AR 1 PA 5 PTA (h)",
             "change_type": "DELETED",
             "in_force": "2025-12-31",
             "source": "32024R1620 DEL",
@@ -1212,17 +1301,6 @@
             }
           },
           {
-            "location": "AR 40 PA 7 ALN 1",
-            "change_type": "MODIFIED",
-            "in_force": "2025-12-31",
-            "source": "32024R1620 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1620",
-              "display_name": null
-            }
-          },
-          {
             "location": "AR 9a",
             "change_type": "DELETED",
             "in_force": "2025-12-31",
@@ -1232,63 +1310,9 @@
               "key": "32024R1620",
               "display_name": null
             }
-          },
-          {
-            "location": "AR 19 PA 4",
-            "change_type": "MODIFIED",
-            "in_force": "2025-12-31",
-            "source": "32024R1620 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1620",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 4 PO 1a",
-            "change_type": "DELETED",
-            "in_force": "2025-12-31",
-            "source": "32024R1620 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1620",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 9b",
-            "change_type": "DELETED",
-            "in_force": "2025-12-31",
-            "source": "32024R1620 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1620",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 33 PA 1 ALN 2",
-            "change_type": "DELETED",
-            "in_force": "2025-12-31",
-            "source": "32024R1620 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1620",
-              "display_name": null
-            }
-          },
-          {
-            "location": "AR 81 PA 2b",
-            "change_type": "DELETED",
-            "in_force": "2025-12-31",
-            "source": "32024R1620 DEL",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32024R1620",
-              "display_name": null
-            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -1298,13 +1322,14 @@
           "AR 4",
           "AR 8",
           "AR 9a",
+          "AR 9b",
           "AR 17",
           "AR 19",
           "AR 33",
           "AR 40",
           "AR 81"
         ],
-        "note": "32024R1620, 0.944 of its instruction clauses read, 0 dated outside the window, 11 undated and claimed",
+        "note": "32024R1620, 0.947 of its instruction clauses read, 0 dated outside the window, 12 undated and claimed",
         "claims": [
           {
             "location": "AR 1 PA 2 ALN 2",
@@ -1373,6 +1398,17 @@
             }
           },
           {
+            "location": "AR 9b",
+            "change_type": "DELETED",
+            "in_force": null,
+            "source": "AR 103 (4)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32024R1620",
+              "display_name": "Regulation (EU) 2024/1620 of the European Parliament and of the Council of 31 May 2024 establishing the Authority for Anti-Money Laundering and Countering the Financing of Terrorism and amending Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010 (Text with EEA relevance)"
+            }
+          },
+          {
             "location": "AR 17 PA 6",
             "change_type": "MODIFIED",
             "in_force": null,
@@ -1427,7 +1463,8 @@
               "display_name": "Regulation (EU) 2024/1620 of the European Parliament and of the Council of 31 May 2024 establishing the Authority for Anti-Money Laundering and Countering the Financing of Terrorism and amending Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010 (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1440,60 +1477,38 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 10,
-        "right_units": 9,
-        "shared": 9,
-        "precision": 0.9,
+        "right_units": 10,
+        "shared": 10,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9473684210526316,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 10,
-        "right_units": 9,
-        "shared": 9,
-        "precision": 0.9,
+        "right_units": 10,
+        "shared": 10,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9473684210526316,
-        "kind_mismatches": 0
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AR 9b",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "DELETED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1569,6 +1584,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 10,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

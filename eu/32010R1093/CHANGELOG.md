@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `02010R1093-20251110` → `02010R1093-20251231`
 
 - **Act** `eu:32010R1093` · **In force** 2025-12-31 · **Detected** 2026-08-13
-- **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 10 provisions — 10 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 8 modified · 2 deleted · 0 renumbered · 0 deferred · 88 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02010R1093-20251110` · `v2` = `02010R1093-20251231`
@@ -130,8 +130,6 @@ Article 9a, which set out the Authority's special tasks on preventing and counte
 **DELETED · Art. 9b — Request for investigation related to the prevention and countering of money laundering and of terrorist financing** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R1620`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 9b, which set out a procedure for the Authority to request competent authorities to investigate possible breaches related to the prevention and countering of money laundering and terrorist financing, to consider sanctions, and to consider requiring remedial action by a financial sector operator, along with related reporting duties and a reference to Article 17, no longer appears in the text. [Art. 9b, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02010R1093-20251110#art_9b)
 
