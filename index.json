@@ -847,7 +847,7 @@
       "key": "32022R1925",
       "title": "Regulation (EU) 2022/1925 of the European Parliament and of the Council of 14 September 2022 on contestable and fair markets in the digital sector and amending Directives (EU) 2019/1937 and (EU) 2020/1828 (Digital Markets Act) (Text with EEA relevance)",
       "index": "eu/32022R1925/index.json",
-      "index_sha256": "6a44c0411cf1f72198351debeb83efcf8c37ca3d24bfa9eb51a06df657edea12",
+      "index_sha256": "658ffeb3f385fe3ddc398da915b5afc8aee42261af342cac20d3348a1d348f4b",
       "events": 1,
       "changes": 1,
       "provisions": 1,
@@ -855,7 +855,7 @@
       "newest_version": "02022R1925-20221012",
       "newest_in_force": null,
       "first_detected_on": "2026-10-22",
-      "updated_on": "2026-10-22"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",

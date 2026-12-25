@@ -26,6 +26,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AR 13 PA 8 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32022R1925R(02)), not as an amendment.*
+
 Paragraph 8 now refers to paragraph 7 of the Article instead of paragraph 6, with no other wording changed. [Art. 13, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1925#art_13) [Art. 13, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R1925-20221012#art_13)
 
 *before* (`32022R1925`)
