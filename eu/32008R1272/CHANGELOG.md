@@ -3401,7 +3401,7 @@ The surrounding introductory text of Part 1 and the structure of sections 1.1 th
 - **Act** `eu:32008R1272` · **In force** 2022-12-17 · **Detected** 2026-09-04
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 71 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02008R1272-20220301` · `v2` = `02008R1272-20221217`
 
 ---
@@ -3412,9 +3412,9 @@ The surrounding introductory text of Part 1 and the structure of sections 1.1 th
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-Comparing the visible portions of Annex III section 1 in both versions, the only textual variation found is a single punctuation change in the H270 entry's heading line, where a space before the en-dash was adjusted. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_III)
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
-Both texts are cut off before the end of section 1, so any further differences beyond the truncation point cannot be described here. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_III)
+*No explanation shipped — the explanation published here did not match the two texts and was withdrawn; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20220301`)
 
@@ -3490,11 +3490,7 @@ Both texts are cut off before the end of section 1, so any further differences b
 
 Table entries: 23 added, 53 amended (15 only in spacing, dash forms or accents), 3 removed: Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 006-069-00-3, Index No 006-076-00-1, Index No 015-113-00-0, Index No 015-192-00-1, Index No 028-007-00-4 and 69 more
 
-The entries for boric acid, diboron trioxide and related borate substances were consolidated and reworded: the earlier versions carried percentage-based specific concentration limit footnotes for Repr. 1B/H360FD classification, and separate entries existed for disodium tetraborate anhydrous, its hydrate forms and the decahydrate and pentahydrate variants, each with their own concentration-limit notes. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_VI)
-
-In the later text these separate borate entries are merged into a single combined entry covering the hydrate, anhydrous and other hydrated forms together, and the specific concentration limit notes that previously accompanied the boric acid and diboron trioxide entries are no longer present. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_VI)
-
-The visible text is truncated before the end of Table 3, so further differences beyond these entries cannot be described. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20220301#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20221217#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02008R1272-20220301`)
 

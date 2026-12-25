@@ -474,10 +474,10 @@
       "in_force": [
         "2022-12-17"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32008R1272/changes/02008R1272-20221217.json",
-      "sha256": "ad1f34448219cdc85cfcd83e343838f71d2f6b675e5c471671007c8caa38d1ad",
+      "sha256": "f0d520f4eba86dd82a5fbdefae8e234c31c4544ceb77516bc213f11fd4f5c7bb",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -486,7 +486,7 @@
         "textless": 0,
         "disputed": 1,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 2
       },
       "repairs": [
         {
@@ -508,6 +508,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "withdraw",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -2805,8 +2809,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "withdrawn",
         "amending_acts": [],
         "changed_within": [
           "AN III SCT 1"
@@ -3813,8 +3817,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32021R0849"
         ],
