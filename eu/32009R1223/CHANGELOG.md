@@ -1533,7 +1533,7 @@ Entry 51 for Sodium hydroxymethylglycinate now includes an added condition restr
 ### `02009R1223-20210823` → `02009R1223-20211001`
 
 - **Act** `eu:32009R1223` · **In force** 2021-10-01 · **Detected** 2026-08-13
-- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **4 disputed**
+- **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 46 unchanged
 - **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02009R1223-20210823` · `v2` = `02009R1223-20211001`
@@ -1543,8 +1543,6 @@ Entry 51 for Sodium hydroxymethylglycinate now includes an added condition restr
 **MODIFIED · Annex II — LIST OF SUBSTANCES PROHIBITED IN COSMETIC PRODUCTS** · applies from: unchanged
 
 *within* `AN II` · *amended by* `32021R0850`
-
-**DISPUTED** — the kinds named share nothing: the signals disagree on the kind of change — the structural diff says MODIFIED, corpus metadata says MODIFIED, the instruction parse says DELETED
 
 Table entries: 12 added, 0 amended, 0 removed: Reference number 1645, Reference number 1646, Reference number 1647, Reference number 1648, Reference number 1649, Reference number 1650, Reference number 1651, Reference number 1652, Reference number 1653, Reference number 1654 and 2 more
 
@@ -1585,8 +1583,6 @@ Table entries: 12 added, 0 amended, 0 removed: Reference number 1645, Reference 
 **MODIFIED · Annex III — LIST OF SUBSTANCES WHICH COSMETIC PRODUCTS MUST NOT CONTAIN EXCEPT SUBJECT TO THE RESTRICTIONS LAID DOWN** · applies from: unchanged
 
 *within* `AN III` · *amended by* `32021R0850`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table entries: 1 added, 1 amended, 0 removed: Reference number 321, Reference number 322
 
@@ -1636,8 +1632,6 @@ Table entries: 1 added, 1 amended, 0 removed: Reference number 321, Reference nu
 
 *within* `AN IV` · *amended by* `32021R0850`
 
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
-
 Table entries: 0 added, 1 amended, 0 removed: Reference number 143
 
 The entry for Titanium dioxide (reference number 143) adds a new line stating that titanium dioxide in powder form containing 1% or more of particles with aerodynamic diameter of 10 micrometres or less is to be used in compliance with Annex III, No 321. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20211001#anx_IV)
@@ -1673,8 +1667,6 @@ The introductory UV-filter cross-reference wording is also tightened, changing "
 **MODIFIED · Annex VI — LIST OF UV FILTERS ALLOWED IN COSMETIC PRODUCTS** · applies from: unchanged
 
 *within* `AN VI` · *amended by* `32021R0850`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Table entries: 0 added, 1 amended, 0 removed: Reference number 27
 

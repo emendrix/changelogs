@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -21,14 +21,14 @@
     "deferred": 0,
     "touched_units": 4,
     "unchanged_units": 46,
-    "disputed": 4
+    "disputed": 0
   },
   "counts": {
     "touched": 4,
     "substantive": 4,
     "date_only": 0,
     "textless": 0,
-    "disputed": 4,
+    "disputed": 0,
     "quoted": 0,
     "unexplained": 2
   },
@@ -542,6 +542,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-10-01",
@@ -565,14 +566,15 @@
           },
           "instruction_parse": {
             "status": "observed",
-            "detail": "AR 002",
+            "detail": "AR 001; AR 002",
             "change_types": [
-              "DELETED"
+              "MODIFIED"
             ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "kind_mismatch"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -800,6 +802,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-10-01",
@@ -822,13 +825,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R0850, 0.500 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -995,6 +1001,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-10-01",
@@ -1017,13 +1024,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R0850, 0.500 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1277,6 +1287,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-10-01",
@@ -1299,13 +1310,16 @@
             ]
           },
           "instruction_parse": {
-            "status": "absent",
-            "detail": "32021R0850, 0.500 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
-            "change_types": []
+            "status": "observed",
+            "detail": "AR 001",
+            "change_types": [
+              "MODIFIED"
+            ]
           }
         },
-        "disputed": true,
-        "dispute_reason": "instruction_silent"
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1372,7 +1386,8 @@
           "AN VI"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -1385,6 +1400,17 @@
         ],
         "note": "4 annotations in (2021-08-23, 2021-10-01]",
         "claims": [
+          {
+            "location": "AN IV PO 143",
+            "change_type": "MODIFIED",
+            "in_force": "2021-10-01",
+            "source": "32021R0850 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0850",
+              "display_name": null
+            }
+          },
           {
             "location": "AN II TXT",
             "change_type": "INSERTED",
@@ -1417,31 +1443,68 @@
               "key": "32021R0850",
               "display_name": null
             }
-          },
-          {
-            "location": "AN IV PO 143",
-            "change_type": "MODIFIED",
-            "in_force": "2021-10-01",
-            "source": "32021R0850 R",
-            "amending_act": {
-              "corpus": "eu",
-              "key": "32021R0850",
-              "display_name": null
-            }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": true,
         "units": [
-          "AN II"
+          "AN II",
+          "AN III",
+          "AN IV",
+          "AN VI"
         ],
-        "note": "32021R0850, 0.500 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+        "note": "32021R0850, 1.000 of its instruction clauses read, 0 dated outside the window, 5 undated and claimed",
         "claims": [
           {
             "location": "AN II",
-            "change_type": "DELETED",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0850",
+              "display_name": "Commission Regulation (EU) 2021/850 of 26 May 2021 amending and correcting Annex II and amending Annexes III, IV and VI to Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN III",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0850",
+              "display_name": "Commission Regulation (EU) 2021/850 of 26 May 2021 amending and correcting Annex II and amending Annexes III, IV and VI to Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN IV",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0850",
+              "display_name": "Commission Regulation (EU) 2021/850 of 26 May 2021 amending and correcting Annex II and amending Annexes III, IV and VI to Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN VI",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32021R0850",
+              "display_name": "Commission Regulation (EU) 2021/850 of 26 May 2021 amending and correcting Annex II and amending Annexes III, IV and VI to Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (Text with EEA relevance)"
+            }
+          },
+          {
+            "location": "AN II",
+            "change_type": "MODIFIED",
             "in_force": null,
             "source": "AR 002",
             "amending_act": {
@@ -1450,7 +1513,8 @@
               "display_name": "Commission Regulation (EU) 2021/850 of 26 May 2021 amending and correcting Annex II and amending Annexes III, IV and VI to Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -1463,140 +1527,38 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 4,
-        "right_units": 1,
-        "shared": 1,
-        "precision": 0.25,
+        "right_units": 4,
+        "shared": 4,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.4,
-        "kind_mismatches": 1
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 4,
-        "right_units": 1,
-        "shared": 1,
-        "precision": 0.25,
+        "right_units": 4,
+        "shared": 4,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.4,
-        "kind_mismatches": 1
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
-    "disagreements": [
-      {
-        "unit": "AN II",
-        "reason": "signals disagree on the kind of change",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata",
-          "instruction_parse"
-        ],
-        "absent_from": [],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "instruction_parse",
-            [
-              "DELETED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN III",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN IV",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      },
-      {
-        "unit": "AN VI",
-        "reason": "seen by structural_diff, corpus_metadata, not by instruction_parse",
-        "observed_by": [
-          "structural_diff",
-          "corpus_metadata"
-        ],
-        "absent_from": [
-          "instruction_parse"
-        ],
-        "kinds": [
-          [
-            "structural_diff",
-            [
-              "MODIFIED"
-            ]
-          ],
-          [
-            "corpus_metadata",
-            [
-              "MODIFIED"
-            ]
-          ]
-        ]
-      }
-    ],
+    "disagreements": [],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1714,6 +1676,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 4,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
