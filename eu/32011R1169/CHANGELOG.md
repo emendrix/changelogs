@@ -156,6 +156,8 @@ Paragraph 5, which empowered the Commission to adjust and adapt the definition o
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32011R1169R(20)), not as an amendment.*
+
 The only change in this provision is to the Italian-language indication in point 7 of Part A, where the phrase used for meat or fish made of combined pieces was replaced with a different Italian wording. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20140219#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R1169-20180101#anx_VI)
 
 *before* (`02011R1169-20140219`)

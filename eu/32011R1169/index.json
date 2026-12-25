@@ -39,10 +39,10 @@
       "in_force": [
         "2015-12-31"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32011R1169/changes/02011R1169-20180101.json",
-      "sha256": "b0581d32f551867d96e339a234dc5859d01dadaa965edc32c4493f1bd0d8dfd3",
+      "sha256": "880ca1754adad760695738914a738488d7a71873c06dced41b17b30f7fcfcade",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -69,6 +69,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -280,7 +284,9 @@
         "disputed": true,
         "dispute_reason": "both_others_silent",
         "same_letters": false,
-        "corrected_by": [],
+        "corrected_by": [
+          "32011R1169R(20)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
