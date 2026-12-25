@@ -157,7 +157,7 @@ Paragraph 3 rephrases the description of the order data ESMA must specify, chang
 ### `02014R0600-20240109` → `02014R0600-20240328`
 
 - **Act** `eu:32014R0600` · **In force** 2024-03-28 · **Detected** 2026-08-13
-- **Touched** 52 provisions — 52 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 52 provisions — 52 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 12 inserted · 38 modified · 2 deleted · 0 renumbered · 0 deferred · 43 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02014R0600-20240109` · `v2` = `02014R0600-20240328`
@@ -674,8 +674,6 @@ The entire provision setting out obligations for systematic internalisers to mak
 **DELETED · Art. 19 — Monitoring by ESMA** · applies from: unknown (a deleted provision has no application date to move)
 
 *amended by* `32024R0791`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Article 19, which set out rules for competent authorities and ESMA to monitor the application of Article 18 on quote sizes and reasonable commercial basis, and which required ESMA to report to the Commission and empowered the Commission to adopt delegated acts on these matters, has been removed entirely and no longer appears in the text. [Art. 19, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0600-20240109#art_19)
 

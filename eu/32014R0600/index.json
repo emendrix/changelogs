@@ -119,17 +119,17 @@
       "in_force": [
         "2024-03-28"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32014R0600/changes/02014R0600-20240328.json",
-      "sha256": "cb562ff0640286b9956213147a8f12f28521c93c3b186c7d8c46c83f0cef61aa",
+      "sha256": "129d2eaca87d81f9403d7b60f34a49ad7d84f48d1531325731d4dc05f1db5aa0",
       "diff_only": false,
       "counts": {
         "touched": 52,
         "substantive": 52,
         "date_only": 0,
         "textless": 0,
-        "disputed": 1,
+        "disputed": 0,
         "quoted": 0,
         "unexplained": 0
       },
@@ -153,6 +153,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -979,14 +983,14 @@
         "version": "02014R0600-20240328",
         "change_type": "DELETED",
         "previous_location": null,
-        "disputed": true,
-        "dispute_reason": "instruction_silent",
+        "disputed": false,
+        "dispute_reason": null,
         "same_letters": false,
         "corrected_by": [],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "absent"
+          "instruction_parse": "observed"
         },
         "text": "before",
         "in_force": "2024-03-28",
