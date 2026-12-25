@@ -1433,7 +1433,7 @@
       "updated_on": "2026-12-25",
       "schema_version": "1.5",
       "path": "eu/32008R1272/changes/02008R1272-20101201.json",
-      "sha256": "cc9d76b555bb5882c446baf523245b62a1ebe8ede4c0b4c995fc5dcf7d9fa565",
+      "sha256": "15f7a4f4ea8dfaab3ec5c3429668cc2de04c0ae47b7270d7116ddc2db7c13f4a",
       "diff_only": false,
       "counts": {
         "touched": 4,
@@ -1442,7 +1442,7 @@
         "textless": 0,
         "disputed": 3,
         "quoted": 0,
-        "unexplained": 0
+        "unexplained": 3
       },
       "repairs": [
         {
@@ -1467,6 +1467,10 @@
         },
         {
           "kind": "places",
+          "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "withdraw",
           "repaired_on": "2026-12-25"
         }
       ],
@@ -3030,8 +3034,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [],
         "changed_within": [
           "AN III SCT 1",
@@ -3313,8 +3317,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [],
         "changed_within": [
           "AN IV SCT 2"
@@ -4285,8 +4289,8 @@
         "applies_from": "unchanged",
         "dates_added": [],
         "dates_removed": [],
-        "outcome": "passed",
-        "unexplained_kind": "",
+        "outcome": "unexplained",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32009R0790"
         ],

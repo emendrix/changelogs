@@ -8361,7 +8361,7 @@ In the row for N; R59, the entry under "This Regulation" changes from the code E
 - **Act** `eu:32008R1272` · **In force** 2010-12-01 · **Detected** 2026-08-13
 - **Touched** 4 provisions — 4 substantive · 0 date-only · 0 with no text · **3 disputed**
 - **Diff** 0 inserted · 4 modified · 0 deleted · 0 renumbered · 0 deferred · 65 unchanged
-- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 3 changes shipped without an explanation
 - **Citations** `v1` = `32008R1272` · `v2` = `02008R1272-20101201`
 
 ---
@@ -8440,11 +8440,7 @@ The portions of section 2.1 and its subsection 2.1.4 that are shown, including t
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-The visible portions of Annex III sections 1 through 3 in both versions contain the same hazard statement codes, category descriptions and translations across all listed languages, including the Romanian entries which merely show diacritical mark rendering differences (e.g. ș/ț versus ş/ţ) rather than substantive wording changes. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III)
-
-The formatting of entries also differs, with the AFTER text laying out the language code and its label on separate lines and adding blank lines between entries, whereas the BEFORE text presents them together on a single line without such spacing. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III)
-
-Both texts are truncated before their end, so no conclusion can be drawn about any differences that might appear in the portions not shown. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_III)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32008R1272`)
 
@@ -8619,11 +8615,7 @@ Both texts are truncated before their end, so no conclusion can be drawn about a
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-Both versions carry the same set of precautionary statement tables and translated phrases in Annex IV section 2, and the visible content of the codes, hazard classes, categories and conditions for use appears unchanged between the two texts. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_IV)
-
-The difference that can be observed is limited to formatting, such as how table rows and cells are laid out on the page, rather than to the wording of the precautionary statements themselves. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_IV)
-
-Because both texts were cut short before their end, any further differences beyond the truncation point cannot be described here. [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_IV)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32008R1272`)
 
@@ -8746,11 +8738,7 @@ Because both texts were cut short before their end, any further differences beyo
 
 Table entries: 1527 added, 1152 amended (3 only in spacing, dash forms or accents), 19 removed: Index No 001-002-00-4, Index No 003-003-00-5, Index No 005-006-00-7, Index No 005-007-00-2, Index No 005-008-00-8, Index No 005-011-00-4, Index No 005-011-01-1, Index No 005-011-02-9, Index No 005-013-00-5, Index No 005-014-00-0 and 2688 more
 
-The table of harmonised classification and labelling entries in Part 3 has additional substance entries inserted, such as isobutyllithium and several boron and perborate compounds, that were not present before, alongside revised classification, labelling and specific concentration limit data for some existing entries like aluminium lithium hydride and dibutyltin hydrogen borate. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
-
-The introductory and explanatory text of Annex VI in sections 1, 1.1 and 1.1.4.4 is substantially unchanged in wording between the two versions, aside from formatting differences and the removal of the reference symbol shown after the word reference in the non-conformity note. [Annex VI, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R1272#anx_VI) [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
-
-Because both texts are truncated before the end of Table 3.1 and Part 3, the full extent of entries added, removed or altered beyond the visible portion cannot be described. [Annex VI, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02008R1272-20101201#anx_VI)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`32008R1272`)
 
