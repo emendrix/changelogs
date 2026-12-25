@@ -39,10 +39,10 @@
       "in_force": [
         "2026-01-17"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32014R0909/changes/02014R0909-20260117.json",
-      "sha256": "239e94815b136f5dc1ee12f1e31df7815f58c257a0a6070ba0df5a243b5e47b2",
+      "sha256": "a5fe620040c82e3f6377bf68c1a2d7f3ef992313e27de457b0e297f707af82ab",
       "diff_only": false,
       "counts": {
         "touched": 5,
@@ -57,6 +57,10 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": true,
@@ -64,6 +68,7 @@
       "instruction_only_units": [
         "AR 2",
         "AR 6",
+        "AR 7a",
         "AR 12",
         "AR 17",
         "AR 19",
@@ -91,6 +96,7 @@
         "AR 68",
         "AR 69",
         "AR 72",
+        "AR 74",
         "AR 75"
       ],
       "group_only_units": []
