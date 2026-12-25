@@ -10,10 +10,10 @@
       "from_version": "32022R2560",
       "detected_on": "2026-08-13",
       "in_force": [],
-      "updated_on": "2026-08-13",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32022R2560/changes/02022R2560-20221223.json",
-      "sha256": "97548aa76b03b60b4d613e5fe0bb691ea6471bc7bf312f530e90ab0af27139d9",
+      "sha256": "ffb55bce71fcf82a9b9310cf63fc35ba909ddb619c67b2a20b3c5625d50c280d",
       "diff_only": false,
       "counts": {
         "touched": 6,
@@ -24,10 +24,16 @@
         "quoted": 0,
         "unexplained": 0
       },
-      "repairs": [],
+      "repairs": [
+        {
+          "kind": "corrections",
+          "repaired_on": "2026-12-25"
+        }
+      ],
       "evidence": false,
       "metadata_only_units": [],
-      "instruction_only_units": []
+      "instruction_only_units": [],
+      "group_only_units": []
     }
   ],
   "provisions": {
@@ -38,6 +44,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32022R2560R(02)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -68,6 +78,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32022R2560R(02)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -98,6 +112,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32022R2560R(02)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -129,6 +147,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32022R2560R(02)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -159,6 +181,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32022R2560R(02)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",
@@ -192,6 +218,10 @@
         "previous_location": null,
         "disputed": false,
         "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [
+          "32022R2560R(02)"
+        ],
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "unavailable",

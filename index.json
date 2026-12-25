@@ -862,7 +862,7 @@
       "key": "32022R2560",
       "title": "Regulation (EU) 2022/2560 of the European Parliament and of the Council of 14 December 2022 on foreign subsidies distorting the internal market",
       "index": "eu/32022R2560/index.json",
-      "index_sha256": "59f96ae01496b567b5cab1c40739c1f9e856ddb1ed5ac0a48d6a5d60a268f294",
+      "index_sha256": "d7b6ed5f6dd7464955604835d64e9c360dbd77b096b88e63fe1002466e9bd2b5",
       "events": 1,
       "changes": 6,
       "provisions": 6,
@@ -870,7 +870,7 @@
       "newest_version": "02022R2560-20221223",
       "newest_in_force": null,
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-08-13"
+      "updated_on": "2026-12-25"
     },
     {
       "corpus": "eu",

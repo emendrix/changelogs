@@ -15,7 +15,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ### `32022R2560` → `02022R2560-20221223`
 
 - **Act** `eu:32022R2560` · **In force** not stated · **Detected** 2026-08-13
-- **Touched** 6 provisions — 6 substantive · 0 date-only · **0 disputed**
+- **Touched** 6 provisions — 6 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 0 inserted · 6 modified · 0 deleted · 0 renumbered · 0 deferred · 48 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32022R2560` · `v2` = `02022R2560-20221223`
@@ -25,6 +25,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 **MODIFIED · Art. 46 — Guidelines** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 46 PA 1 ALN 1` · *dates* -2026-01-12 +2026-01-13
+
+*The consolidated text marks every new edit here as a correction (32022R2560R(02)), not as an amendment.*
 
 The deadline by which the Commission shall publish the guidelines referred to in paragraph 1 changed from 12 January 2026 to 13 January 2026. [Art. 46, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2560#art_46) [Art. 46, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R2560-20221223#art_46)
 
@@ -55,6 +57,8 @@ No other wording in the article, including the list of topics in points (a) to (
 **MODIFIED · Art. 47 — Implementing acts** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 47 PA 4 ALN 1` · *dates* -2023-07-12 +2023-07-13
+
+*The consolidated text marks every new edit here as a correction (32022R2560R(02)), not as an amendment.*
 
 The deadline in paragraph 4 for adopting the first implementing acts referred to in paragraph 1 was changed from 12 July 2023 to 13 July 2023. [Art. 47, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2560#art_47) [Art. 47, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R2560-20221223#art_47)
 
@@ -94,6 +98,8 @@ The deadline in paragraph 4 for adopting the first implementing acts referred to
 
 *within* `AR 50 PA 2 ALN 1`, `AR 50 PA 3 ALN 1` · *dates* -2025-01-12 +2025-01-13
 
+*The consolidated text marks every new edit here as a correction (32022R2560R(02)), not as an amendment.*
+
 In paragraph 2, the start date for the five-year delegation period concerning Articles 49(1) and (5) changed from 12 January 2025 to 13 January 2025. [Art. 50, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R2560-20221223#art_50)
 
 In paragraph 3, the start date for the five-year delegation period concerning Article 49(9) likewise changed from 12 January 2025 to 13 January 2025. [Art. 50, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R2560-20221223#art_50)
@@ -121,6 +127,8 @@ In paragraph 3, the start date for the five-year delegation period concerning Ar
 **MODIFIED · Art. 52 — Reporting and review** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 52 PA 2 ALN 1` · *dates* -2026-07-13 +2026-07-14
+
+*The consolidated text marks every new edit here as a correction (32022R2560R(02)), not as an amendment.*
 
 The deadline in paragraph 2 by which the Commission must first review its implementation and enforcement practice was changed from 13 July 2026 to 14 July 2026, with no other wording altered. [Art. 52, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2560#art_52) [Art. 52, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R2560-20221223#art_52)
 
@@ -150,6 +158,8 @@ The deadline in paragraph 2 by which the Commission must first review its implem
 
 *within* `AR 53 PA 1 ALN 1`, `AR 53 PA 2 ALN 1`, `AR 53 PA 3 ALN 1`, `AR 53 PA 4 ALN 1` · *dates* -2023-07-12 +2023-07-13
 
+*The consolidated text marks every new edit here as a correction (32022R2560R(02)), not as an amendment.*
+
 Each date referenced in paragraphs 1 through 4, previously 12 July 2023, now reads 13 July 2023. [Art. 53, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2560#art_53) [Art. 53, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R2560-20221223#art_53)
 
 *before* (`32022R2560`)
@@ -173,6 +183,8 @@ Each date referenced in paragraphs 1 through 4, previously 12 July 2023, now rea
 **MODIFIED · Art. 54 — Entry into force and date of application** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 54 PA 2 ALN 1`, `AR 54 PA 3 ALN 1`, `AR 54 PA 4 ALN 1` · *dates* -2023-01-11 -2023-07-12 -2023-10-12 -2024-01-12 +2023-01-12 +2023-07-13 +2023-10-13 +2024-01-13
+
+*The consolidated text marks every new edit here as a correction (32022R2560R(02)), not as an amendment.*
 
 The general application date in paragraph 2 shifts from 12 July 2023 to 13 July 2023. [Art. 54, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2560#art_54) [Art. 54, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022R2560-20221223#art_54)
 
