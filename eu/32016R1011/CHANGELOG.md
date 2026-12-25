@@ -2262,7 +2262,7 @@ A new paragraph 7 is added empowering the Commission to adopt a delegated act by
 ### `32016R1011` → `02016R1011-20191210`
 
 - **Act** `eu:32016R1011` · **In force** 2019-12-10 · **Detected** 2026-08-13
-- **Touched** 14 provisions — 14 substantive · 0 date-only · 0 with no text · **1 disputed**
+- **Touched** 14 provisions — 14 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 5 inserted · 9 modified · 0 deleted · 0 renumbered · 0 deferred · 52 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `32016R1011` · `v2` = `02016R1011-20191210`
@@ -2644,8 +2644,6 @@ Paragraph 4 sets a review by the Commission of minimum standards for EU Climate 
 **INSERTED · Annex III — ANNEX III** · applies from: unknown (an inserted provision states its own application date only in prose)
 
 *amended by* `32019R2089`
-
-**DISPUTED** — the instruction parse is silent: seen by the structural diff, corpus metadata, not by the instruction parse
 
 Annex III is newly added and sets out methodology requirements for EU Climate Transition Benchmarks and EU Paris-aligned Benchmarks, covering disclosure of constituents, criteria, weighting factors, exclusion criteria, decarbonisation trajectory data, and total carbon emissions of the index portfolio. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1011-20191210#anx_III)
 
