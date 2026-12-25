@@ -2704,7 +2704,7 @@ Annex VI, which listed the per-country, per-year budgetary limits for support pr
 - **Act** `eu:32013R1308` · **In force** 2021-01-01, 2021-12-07 · **Detected** 2026-09-04
 - **Touched** 105 provisions — 104 substantive · 0 date-only · 1 with no text · **3 disputed**
 - **Diff** 9 inserted · 59 modified · 37 deleted · 0 renumbered · 0 deferred · 148 unchanged
-- **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
+- **Gate** 0 sentences quoted verbatim · 2 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20201229` · `v2` = `02013R1308-20211207`
 
 ---
@@ -5370,11 +5370,7 @@ Section B.I, which set out the standard quality for sugar beet, including its so
 
 *within* `AN VII`, `AN VII PO 1 PTA (a)`, `AN VII PO 1 PTA (b)`, `AN VII APP I PO 1 PTA (c)`, `AN VII APP I PO 2 PTA (g)`, `AN VII APP I PO 4 PTA (f)`, `AN VII APP I PO 4 PTA (g)`, `AN VII APP I PO 6 PTA (g)`, `AN VII APP I PO 6 PTA (h)` · *amended by* `32021R2117`
 
-The United Kingdom entry has been removed from both the category V and category Z sales-description tables for meat of bovine animals aged less than 12 months. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20201229#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_VII)
-
-A new sentence has been added allowing a group referred to in Article 3(2) of Regulation (EU) No 1151/2012 to request that the relevant Member State decide that the age-classification conditions do not apply to meat with a protected designation of origin or geographical indication registered before 29 June 2007, alongside the pre-existing, separately worded non-application clause for such meat in point III.4. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_VII)
-
-Part II now opens with an added statement that the listed categories of grapevine products may undergo total or partial de-alcoholisation under Annex VIII, Part I, Section E once their characteristics are fully attained, and the definition of liqueur wine's actual alcoholic strength in point (3)(a) has been expanded to allow different limits for certain aged liqueur wines with a designation of origin or geographical indication, subject to the stated ageing and minimum-strength conditions. [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20211207#anx_VII)
+*No explanation shipped — part of the difference between the two versions lies beyond the characters this stage can show; the verbatim before and after texts are unaffected.*
 
 *before* (`02013R1308-20201229`)
 
