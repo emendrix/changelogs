@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -59,6 +59,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2014-06-21",
@@ -88,7 +89,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "dispute_reason": "textless_both_others",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -121,6 +123,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2014-06-21",
@@ -150,7 +153,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "textless_both_others"
+        "dispute_reason": "textless_both_others",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -183,6 +187,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2015-06-21",
@@ -214,7 +219,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -361,9 +367,11 @@
           "AR 36a",
           "AR 39",
           "AR 39a",
-          "AR 39b"
+          "AR 39b",
+          "AN I",
+          "AN III"
         ],
-        "note": "32013R0462, 0.965 of its instruction clauses read, 0 dated outside the window, 54 undated and claimed",
+        "note": "32013R0462, 1.000 of its instruction clauses read, 0 dated outside the window, 56 undated and claimed",
         "claims": [
           {
             "location": "AR 1",
@@ -969,6 +977,28 @@
               "key": "32013R0462",
               "display_name": "Regulation (EU) No 462/2013 of the European Parliament and of the Council of 21 May 2013 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
             }
+          },
+          {
+            "location": "AN I",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (27)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R0462",
+              "display_name": "Regulation (EU) No 462/2013 of the European Parliament and of the Council of 21 May 2013 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
+          },
+          {
+            "location": "AN III",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 001 (28)",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32013R0462",
+              "display_name": "Regulation (EU) No 462/2013 of the European Parliament and of the Council of 21 May 2013 amending Regulation (EC) No 1060/2009 on credit rating agencies  Text with EEA relevance"
+            }
           }
         ],
         "groups": []
@@ -991,11 +1021,11 @@
         "left": "structural_diff",
         "right": "instruction_parse",
         "left_units": 1,
-        "right_units": 31,
+        "right_units": 33,
         "shared": 1,
         "precision": 1.0,
-        "recall": 0.03225806451612903,
-        "f1": 0.0625,
+        "recall": 0.030303030303030304,
+        "f1": 0.05882352941176471,
         "kind_mismatches": 0,
         "group_confirmed": 0
       },
@@ -1003,11 +1033,11 @@
         "left": "corpus_metadata",
         "right": "instruction_parse",
         "left_units": 3,
-        "right_units": 31,
+        "right_units": 33,
         "shared": 3,
         "precision": 1.0,
-        "recall": 0.0967741935483871,
-        "f1": 0.17647058823529413,
+        "recall": 0.09090909090909091,
+        "f1": 0.16666666666666669,
         "kind_mismatches": 0,
         "group_confirmed": 0
       }
@@ -1096,7 +1126,9 @@
       "AR 36a",
       "AR 39",
       "AR 39a",
-      "AR 39b"
+      "AR 39b",
+      "AN I",
+      "AN III"
     ],
     "group_only_units": []
   },
@@ -1166,6 +1198,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 3,
       "repaired": 5,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "places",
+      "repaired_on": "2026-12-25",
+      "addressed": 3,
+      "repaired": 0,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

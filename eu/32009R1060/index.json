@@ -143,10 +143,10 @@
         "2014-06-21",
         "2015-06-21"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-25",
+      "schema_version": "1.5",
       "path": "eu/32009R1060/changes/02009R1060-20150621.json",
-      "sha256": "24630f794da0b78b6ac401458746894e0bb83532c5a943db26c369b1a3e24248",
+      "sha256": "c725548cb4d56181a6ef781a36b8dd95cbc4ca9f80d304ed29b21be6be75f89d",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -169,6 +169,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "places",
+          "repaired_on": "2026-12-25"
         }
       ],
       "evidence": false,
@@ -204,7 +208,9 @@
         "AR 36a",
         "AR 39",
         "AR 39a",
-        "AR 39b"
+        "AR 39b",
+        "AN I",
+        "AN III"
       ],
       "group_only_units": []
     },
