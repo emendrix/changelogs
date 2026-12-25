@@ -903,6 +903,10 @@ In Section 5.1(h), the date by which the Commission is to provide guidance for e
 
 *within* `AR 2 ALN 1 PO 30`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
+
 In the definition of manufacturer, the phrase describing marketing under the manufacturer's own identifier changes from "trademark" to "trade mark", a purely formal spelling change with no substantive difference in meaning. [Art. 2, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_2) [Art. 2, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_2)
 
 *before* (`32017R0745`)
@@ -941,6 +945,10 @@ In the definition of manufacturer, the phrase describing marketing under the man
 
 *within* `AR 7 ALN 1`
 
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
+
 The only change in this provision is that the term "trademarks" is now spelled as two words, "trade marks". [Art. 7, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_7) [Art. 7, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_7)
 
 *before* (`32017R0745`)
@@ -966,6 +974,8 @@ The only change in this provision is that the term "trademarks" is now spelled a
 **MODIFIED · Art. 10 — General obligations of manufacturers** · applies from: unchanged
 
 *within* `AR 10 PA 15 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
 
 In paragraph 15, the cross-reference to the provision governing submission of information on the identity of the person designing or manufacturing the device has been changed from Article 30(1) to Article 29(4). [Art. 10, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_10) [Art. 10, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_10)
 
@@ -997,6 +1007,8 @@ In paragraph 15, the cross-reference to the provision governing submission of in
 
 *within* `AR 74 PA 1 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
+
 In paragraph 1, the list of provisions applying to PMCF investigations changed how Articles 75, 76 and 77 are referenced, listing them together as 'Articles 75, 76 and 77' instead of separately as 'Article 75, Article 76, Article 77'. [Art. 74, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_74)
 
 The reference to Article 80(5) was expanded to also include Article 80(6). [Art. 74, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_74) [Art. 74, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_74)
@@ -1018,6 +1030,8 @@ The reference to Article 80(5) was expanded to also include Article 80(6). [Art.
 **MODIFIED · Art. 78 — Coordinated assessment procedure for clinical investigations** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 78 PA 8 ALN 2 PTA (c)`, `AR 78 PA 14 ALN 1` · *dates* -2027-05-27 +2027-05-25 +2027-05-26
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(01), 32017R0745R(02)), not as an amendment.*
 
 In paragraph 8(c), the cross-reference to the considerations submitted under point (b) of paragraph 4 was changed to point (d) of paragraph 4. [Art. 78, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_78)
 
@@ -1047,6 +1061,8 @@ In paragraph 14, the date until which the coordinated assessment procedure appli
 
 *within* `AR 84 ALN 1`
 
+*The consolidated text marks every new edit here as a correction (32017R0745R(02)), not as an amendment.*
+
 The reference to the section of Annex III setting out the requirements for the post-market surveillance plan was changed from Section 1.1 to Section 1. [Art. 84, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_84) [Art. 84, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_84)
 
 *before* (`32017R0745`)
@@ -1064,6 +1080,8 @@ The reference to the section of Annex III setting out the requirements for the p
 **MODIFIED · Art. 88 — Trend reporting** · applies from: unchanged
 
 *within* `AR 88 PA 1 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(02)), not as an amendment.*
 
 The reference to Annex I sections used for the benefit-risk analysis was changed from Sections 1 and 5 to Sections 1 and 8. [Art. 88, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#art_88)
 
@@ -1086,6 +1104,8 @@ The reference to Annex I sections used for the benefit-risk analysis was changed
 **MODIFIED · Art. 120 — Transitional provisions** · applies from: unknown (the text changed beyond its dates, so no date that moved can be read as the application date)
 
 *within* `AR 120 PA 3 ALN 1`, `AR 120 PA 4 ALN 1`, `AR 120 PA 6 ALN 1`, `AR 120 PA 8 ALN 1`, `AR 120 PA 10 ALN 1` · *dates* -2025-05-27 +2024-05-26 +2025-05-26
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(01), 32017R0745R(02)), not as an amendment.*
 
 Paragraph 3 now specifically extends to class I devices under Directive 93/42/EEC whose declaration of conformity was drawn up before 26 May 2020 and whose conformity assessment under the Regulation requires a notified body, sets a placing-on-the-market or putting-into-service deadline of 26 May 2024, and ties continued compliance to 26 May 2020 rather than to the Regulation's date of application. [Art. 120, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_120)
 
@@ -1114,6 +1134,8 @@ Paragraph 8 now also derogates from Article 11(5) of Directive 90/385/EEC and Ar
 **MODIFIED · Art. 122 — Repeal** · applies from: unchanged
 
 *within* `AR 122 ALN 1`
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(02)), not as an amendment.*
 
 The second bullet point now also lists Article 11(5) of Directive 90/385/EEC among the provisions repealed 18 months after the later of the dates referred to in point (d) of Article 123(3), alongside Article 10a and point (a) of Article 10b(1). [Art. 122, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#art_122)
 
@@ -1144,6 +1166,8 @@ All other text of Article 122, including the repeal date of 26 May 2020 and the 
 **MODIFIED · Annex I — ANNEX I** · applies from: unchanged
 
 *within* `AN I SCT 23 SCT 23.2 PTA (h)`
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(02)), not as an amendment.*
 
 Both versions provided are truncated before the differing text in section 23.2(h) is reached, so the specific wording change in that point cannot be identified from what is shown. [Annex I, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#anx_I) [Annex I, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_I)
 
@@ -1180,6 +1204,8 @@ Everything visible in Annex I up to the cut, including the general safety and pe
 **MODIFIED · Annex III — ANNEX III** · applies from: unchanged
 
 *within* `AN III SCT 1`, `AN III SCT 2`, `AN III SCT 1.1`, `AN III SCT 1.2`
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(02)), not as an amendment.*
 
 The section labels were changed from 1.1 and 1.2 to 1 and 2 respectively, while the surrounding text of those sections remains the same. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_III)
 
@@ -1225,6 +1251,8 @@ Within section 1(b), the phrase referring to managing events subject to the tren
 
 *within* `AN VII SCT 4 SCT 4.5 SCT 4.5.2 PTA (a)`
 
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
+
 In section 4.5.2(a), the description of the sampling plan's coverage requirement was reworded from ensuring that all devices covered by the certificate are sampled over the certificate's period of validity to ensuring that the entire range of devices covered by the certificate is sampled over that period. [Annex VII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#anx_VII) [Annex VII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_VII)
 
 *before* (`32017R0745`)
@@ -1252,6 +1280,8 @@ In section 4.5.2(a), the description of the sampling plan's coverage requirement
 **MODIFIED · Annex VIII — ANNEX VIII** · applies from: unchanged
 
 *within* `AN VIII SCT 3.2`
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
 
 Section 3.2 no longer refers to accessories for a product listed in Annex XVI; it now states that accessories for a medical device shall be classified in their own right separately from the device with which they are used, without mention of Annex XVI products. [Annex VIII, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#anx_VIII) [Annex VIII, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_VIII)
 
@@ -1295,6 +1325,8 @@ Section 3.2 no longer refers to accessories for a product listed in Annex XVI; i
 
 *within* `AN IX SCT 2 SCT 2.3`, `AN IX SCT 3`, `AN IX SCT 3 SCT 3.5`, `AN IX SCT 4 SCT 4.3`
 
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
+
 Section 2.3 now describes the representative-sample technical documentation assessment for class IIa and IIb devices as being carried out "as specified in Section 4" instead of by reference to Sections 4.4 to 4.8, and it also inserts a new second paragraph before what was previously the second paragraph, so the cross-reference in Section 3.5 to the rationale documentation now points to the third paragraph of Section 2.3 rather than the second. [Annex IX, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745#anx_IX) [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_IX)
 
 The heading of Section 3 no longer specifies that the surveillance assessment applies to class IIa, class IIb and class III devices, dropping that qualifying phrase from the title. [Annex IX, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_IX)
@@ -1332,6 +1364,8 @@ Section 3.5 also replaces its reference to Sections 4.4 to 4.8 with a reference 
 **MODIFIED · Annex XV — ANNEX XV** · applies from: unchanged
 
 *within* `AN XV`
+
+*The consolidated text marks every new edit here as a correction (32017R0745R(01)), not as an amendment.*
 
 In Chapter II, Section 2.5, the phrase describing undesirable effects to be summarised as part of the benefit-risk analysis was changed to refer to undesirable side-effects instead. [Annex XV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02017R0745-20170505#anx_XV)
 
