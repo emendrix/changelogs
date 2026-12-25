@@ -28,6 +28,8 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 **DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
+*The consolidated text marks every new edit here as a correction (32024R2987R(03)), not as an amendment.*
+
 Article 3(4)(1)(a) changes the reference used to identify a high-risk third country, replacing the citation to Article 29 of Regulation (EU) 2024/1624 with a citation to Article 9 of Directive (EU) 2015/849, along with the accompanying footnote identifying that Directive. [Art. 3, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20241224#art_3) [Art. 3, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0648-20250117#art_3)
 
 *before* (`02012R0648-20241224`)
