@@ -340,7 +340,7 @@ Paragraph 2 no longer lists order-book, quote-driven, hybrid, periodic auction a
 > 1. When applying a central limit order book or a periodic auction trading system, market operators and investment firms operating a trading venue shall make public current bid and offer prices and the depth of trading interests at those prices which are advertised through their systems in respect of bonds, structured finance products and emission allowances. Those market operators and investment firms shall make that information available to the public on a continuous basis during normal trading hours.
 > 2. The transparency requirements referred to in paragraph 1 shall be calibrated for different types of trading systems.
 
-**INSERTED · Art. 8a — Pre-trade transparency requirements for trading venues in respect of derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8a — Pre-trade transparency requirements for trading venues in respect of derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -359,7 +359,7 @@ It sets out obligations for market operators and investment firms to make public
 > (c) are credit default swaps that reference an index comprising global systemically important banks and that are centrally cleared.
 > Those market operators and investment firms shall make that infor […truncated by emendrix: 487 characters omitted…]
 
-**INSERTED · Art. 8b — Pre-trade transparency requirements for trading venues in respect of package orders** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8b — Pre-trade transparency requirements for trading venues in respect of package orders** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -474,7 +474,7 @@ The mandate for ESMA to develop draft regulatory technical standards was expande
 > When the period of deferral lapses, all the details of the transactions on an individual basis shall be published.
 > 1b. The arrangements for deferred publ […truncated by emendrix: 7924 characters omitted…]
 
-**INSERTED · Art. 11a — Deferred publication in respect of derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 11a — Deferred publication in respect of derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -742,7 +742,7 @@ The former single paragraph 4 on deferred and aggregated publication and suspens
 > 4a. With regard to OTC derivatives as referred to in Article 8a(2), investment firms may defer the publication of the price or volume on the same conditions as laid down in Article 11a.
 > 5. ESMA shall develop draft regulatory technical standards in such a way as to enable the publication of information required pursuant to Article 27g to s […truncated by emendrix: 862 characters omitted…]
 
-**INSERTED · Art. 21a — Designated publishing entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 21a — Designated publishing entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -793,7 +793,7 @@ The clause about determining whether an investment firm is a systematic internal
 > 3. ESMA shall develop draft regulatory technical standards to specify the content and frequency of data requests and the formats and the timeframe in which trading venues, APAs and CTPs are to respond to data requests referred to in paragraph 1, the type of data that is to be stored, and the minimum period for which trading venues, APAs and CTPs are to store data in order to be able to respond to data requests in accordance with paragraph 2.
 > Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.
 
-**INSERTED · Art. 22a — Transmission of data to the CTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 22a — Transmission of data to the CTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -810,7 +810,7 @@ The new article also sets conditions under which small SME growth market operato
 > (a) that investment firm or market operator is not a part of a group comprising or having close links with an investment firm or a market operator whose annual trading volume of shares represents more than 1 % of the annual trading volume of shares in the Union; or
 > (b) the regulated market or SME growth market operated by that investment firm or market operator accounts for more than 85 % of the annual trading volume of shares that were initially admitted to trading on that regulated market or SME growth […truncated by emendrix: 1702 characters omitted…]
 
-**INSERTED · Art. 22b — Data quality** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 22b — Data quality** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -830,7 +830,7 @@ The provision further specifies deadlines for establishing the expert stakeholde
 > The members of the expert stakeholder group shall be selected following an open and transparent selection procedure. In selecting the members of the expert stakeholder group, the Commission shall ensure that they reflect the diversity of market participants across the Union.
 > The expert stakeholder group shall elect a Chair from among its members, for a term of two years. The European Parliament may invite the Chair of the expert stakeholder group to make a statement before it and to answer any questions from its me […truncated by emendrix: 1998 characters omitted…]
 
-**INSERTED · Art. 22c — Synchronisation of business clocks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 22c — Synchronisation of business clocks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -1007,7 +1007,7 @@ Paragraphs 4(b) and 5 now describe the technical standards as covering informati
 > 4. ESMA shall develop draft regulatory technical standards to determine:
 > (a) the informatio […truncated by emendrix: 894 characters omitted…]
 
-**INSERTED · Art. 27da — Procedure for the selection of a single CTP for each asset class** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27da — Procedure for the selection of a single CTP for each asset class** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -1031,7 +1031,7 @@ It specifies deadlines for initiating each of these selection procedures, lists 
 > (a) the technical ability of the applicant to provide a resilient consolidated tape throughout the Union;
 > (b) the capacity […truncated by emendrix: 2684 characters omitted…]
 
-**INSERTED · Art. 27db — Procedures for granting and refusing applications for authorisation of CTPs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27db — Procedures for granting and refusing applications for authorisation of CTPs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -1190,7 +1190,7 @@ The earlier paragraphs on conflicts of interest, reasonable commercial basis for
 > (g) where the CTP is controlled by a group of economic operators, have a compliance system in place to ensure that the operation of the consolidated tape does not result in a distortion of competition.
 > For the purposes of the first subparagraph, point (d), a CTP for shares and ETFs shall not publish the market identifier code when disseminating the European best bid and offer as close as to real time as technically po […truncated by emendrix: 5079 characters omitted…]
 
-**INSERTED · Art. 27ha — Reporting obligations for CTPs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27ha — Reporting obligations for CTPs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -1339,7 +1339,7 @@ New paragraphs 4a to 4d are added, setting out ESMA's ability to request that th
 > 2. In order for the trading obligation to take effect:
 > (a) the class of derivative pursuant to paragraph 1, point (a), of this Article or a […truncated by emendrix: 5525 characters omitted…]
 
-**INSERTED · Art. 32a — Stand-alone suspension of the trading obligation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 32a — Stand-alone suspension of the trading obligation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
@@ -1517,7 +1517,7 @@ The scope of infringements covered by paragraph 1 has been expanded from only th
 > 2. The maximum amount of the fine referred to in paragraph 1 shall be EUR 200000 or, in the Member States whose currency is not the euro, the corresponding value in the national currency.
 > 3. When determining the level of a fine pursuant to paragraph 1, ESMA shall take into account the criteria set out in Article 38g(2).
 
-**INSERTED · Art. 39a — Prohibition of receiving payment for order flow** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 39a — Prohibition of receiving payment for order flow** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R0791`
 
