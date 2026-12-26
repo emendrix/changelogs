@@ -437,7 +437,7 @@ The phrasing describing the aim of this consideration was also changed from avoi
 > 4. Before requesting information in accordance with this Article, and in order to ensure that there is no duplication of reporting requirements, the Authority shall take account of information collected by other authorities as defined in Article 35a(12) and any relevant existing statistics produced and disseminated by the European Statistical System and the European System of Central Banks.
 > 5. Where information is not available or is not made available by the competent authorities in a timely fashion, the Authority may address a duly justified and reasoned request to other supervis […truncated by emendrix: 1765 characters omitted…]
 
-**INSERTED · Art. 35a — Exchange of information between authorities and with other entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 35a — Exchange of information between authorities and with other entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2088`
 
@@ -454,7 +454,7 @@ The article also defines the terms other authorities and financial institution f
 > The first subparagraph of this paragraph shall be without prejudice to the powers of the Authority or the European Central Bank as referred to in Article 4, point (2)(i), to obtain the requested information from financial institutions where the other authority is unable to share the information, where urgent action is needed or where obtaining the information directly from financial institutions is necessary for the performance of the Authority’s or the European Central Bank’s tasks pursuant to Union law.
 > 3. A r […truncated by emendrix: 10148 characters omitted…]
 
-**INSERTED · Art. 35b — Integrated reporting system** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 35b — Integrated reporting system** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2088`
 
