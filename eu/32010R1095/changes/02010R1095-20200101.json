@@ -1055,7 +1055,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1702,7 +1702,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1807,7 +1807,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -2055,7 +2055,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -3084,7 +3084,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -3517,7 +3517,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -3622,7 +3622,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -5279,7 +5279,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -5696,7 +5696,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -5782,7 +5782,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -6537,7 +6537,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -7617,7 +7617,7 @@
         "in_force": "2020-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -13496,6 +13496,20 @@
       "repaired_on": "2026-12-25",
       "addressed": 68,
       "repaired": 8,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 12,
+      "repaired": 12,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
