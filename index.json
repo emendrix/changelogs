@@ -472,7 +472,7 @@
       "key": "32016R0425",
       "title": "Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 March 2016 on personal protective equipment and repealing Council Directive 89/686/EEC (Text with EEA relevance)",
       "index": "eu/32016R0425/index.json",
-      "index_sha256": "a12e986e97ac74acf1030116379ab909bc4330dbb1382a9a65ec47a5ee3ddc5b",
+      "index_sha256": "99a3813bc652b35d68767b9db70a70cdaef62c2b38ac05f69d1f69dd38b21f26",
       "events": 1,
       "changes": 6,
       "provisions": 6,
@@ -480,7 +480,7 @@
       "newest_version": "02016R0425-20260529",
       "newest_in_force": "2026-05-29",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

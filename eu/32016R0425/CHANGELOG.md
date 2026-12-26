@@ -62,7 +62,7 @@ The definition of CE marking itself is unchanged apart from the punctuation need
 > (6) importer means any natural or legal person established within the Union who places PPE from a third country on the Union market;
 > (7) distributor means any natura […truncated by emendrix: 2296 characters omitted…]
 
-**INSERTED · Art. 41a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 41a — Application of emergency procedures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -80,7 +80,7 @@ It also states that Article 41c(7) continues to apply during the emergency mode 
 > However, Article 41c(7) of this Regulation shall apply during the internal market emergency mode and after its expiry or deactivation.
 > 4. The Commission may adopt implementing acts regarding the corrective or restrictive actions to be taken, the procedures to be followed and the specific labelling and traceability requirements with respect to PPE placed on the market in accordance with Articles 41c and 41d. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 44(3).
 
-**INSERTED · Art. 41b — Prioritisation of the conformity assessment of PPE designated as crisis-relevant goods** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 41b — Prioritisation of the conformity assessment of PPE designated as crisis-relevant goods** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -95,7 +95,7 @@ This is a newly inserted article setting out rules for prioritising conformity a
 > 3. The prioritisation of applications for a conformity assessment of PPE pursuant to paragraph 2 shall not result in additional disproportionate costs for the manufacturers who have lodged those applications.
 > 4. The notified bodies shall make reasonable efforts to increase their testing capacities for PPE referred to in paragraph 1 in respect of which they have been notified.
 
-**INSERTED · Art. 41c — Derogation from the conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 41c — Derogation from the conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -110,7 +110,7 @@ The new text also sets out the process for notifying the Commission and other Me
 > 1. By way of derogation from Article 19, a Member State may authorise, on a duly justified request from an economic operator, the placing on the market within the territory of that Member State, of specific PPE listed in the implementing act referred to in Article 41a(1) and for which the conformity assessment procedures referred to in Article 19 that require the mandatory involvement of a notified body have not been carried out but for which the compliance with all the applicable essential health and safety requirements laid down in Annex II has been demonstrated in accordance with procedures referred to in that authorisation.
 > 2. The Member State shall immediately inform the Commission and the other Member States of any authorisation granted in accordance with paragraph 1 of this Article. Provided that the requirements set out in the authorisation ensure conformity with the applicable essential health and safety requirements laid down in Annex II, the Commission shall adopt, without delay, an implementing act extending the validity of the authorisation granted by a Member State in accordance with paragraph 1 of this Article to the territory of the whole Union and shall set out the conditions under which the specific PPE may be placed on the market. When preparing the draft implementing act, the Commission may request national market surveillance authorities […truncated by emendrix: 4187 characters omitted…]
 
-**INSERTED · Art. 41d — Presumption of conformity based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 41d — Presumption of conformity based on standards and common specifications** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -127,7 +127,7 @@ The new article sets out procedures for adopting and consulting on such implemen
 > (b) where severe disruptions to the functioning of the internal market, which led to the activation of the internal market emergency mode in accordance with Article 18 of Regulation (EU) 2024/2747, significantly restrict the possibilities of manufacturers to make use of the harmonised standards that cover the applicable essential health and safety requirements set out in Annex II to this Regulation and the references of which have already been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012.
 > 2. The implementing acts referred to in paragraph 1 shall set out the most appropriate alternative technical solution for the purposes of providing a presumption of conformity in accordance wi […truncated by emendrix: 3037 characters omitted…]
 
-**INSERTED · Art. 41e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 41e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
