@@ -9839,7 +9839,7 @@ A series of new points (4) to (11) is added defining credit obligation, credit e
 > (6) facility or credit facility means a credit exposure arising from a contract or a set of contracts between an obligor and an institution;
 > (7) margin of conservatism means an add-on incorporated in risk parameter estimates to account for the expected range of estimation errors stemming from identified deficiencies in data, methods, models, and changes to underwriting standards, risk appetite, collection and recovery policies and any other source of additional uncertainty, as well as from general estim […truncated by emendrix: 2707 characters omitted…]
 
-**INSERTED · Art. 5a — Definitions specific to crypto-assets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5a — Definitions specific to crypto-assets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -10059,7 +10059,7 @@ The phrasing describing the guidelines' subject matter was also reworded from co
 > EBA shall monitor the range of supervisory practices and shall issue by 10 July 2027 guidelines, in accordance with Article 16 of Regulation (EU) No 1093/2010, on what exceptional circumstances entail for the purposes of the first subparagraph of this paragraph and of paragraph 5 of this Article. Until EBA issues those guidelines, competent authorities shall notify EBA of, and shall provide a rationale for, their decisions on whether or not to permit an institution to reclassify a position as referred to in paragraph 2 of this Article.
 > 2. Competent authorities shall grant permission to reclassify a trading book position as a non-trading book position or conversely a non-trading book position as a trading book position for the purpose of determining their own funds requirements only where the institution has provided the competent authorities with written evidence that its decision to reclassify that position is the result of an exceptional circumstance that is consistent […truncated by emendrix: 1623 characters omitted…]
 
-**INSERTED · Art. 104c — Treatment of foreign exchange risk hedges of capital ratios** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 104c — Treatment of foreign exchange risk hedges of capital ratios** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -10118,7 +10118,7 @@ Paragraphs 1 through 3 remain unchanged between the two versions. [Art. 111, v1]
 > When an institution is using the Financial Collateral Comprehensive Method under Article 223, the exposure value of securities or commodities sold, posted or lent under a repurchase transaction or under a securities or commodities lending or borrowing transaction, and margin lending transactions shall be increased by the volatility adjustment appropriate to such securities or commodities as prescribed in Articles 223 to 225.
 > 2. The exposure value of a derivative instrument listed in Annex II shall be determined in accordance with Chapter 6 with the effects of contracts of […truncated by emendrix: 1390 characters omitted…]
 
-**INSERTED · Art. 122a — Specialised lending exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 122a — Specialised lending exposures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -10202,7 +10202,7 @@ Paragraph 12 addresses ESRB guidance to authorities designated under paragraph 8
 > 1a. Member States shall designate an authority to be responsible for the application of paragraph 2. That authority shall be the competent authority or the designated authority.
 > Where the authority designated by the Member State for the application of this Article is the competent authority, it shall ensure that the relevant national bodies and authorities which have a macroprudential mandate are duly informed of the competent authority's intention to make use of this Article, and are appropriately involved in the assessment of financial stability concerns in its Member State in accordance with paragraph […truncated by emendrix: 6960 characters omitted…]
 
-**INSERTED · Art. 126a — Land acquisition, development and construction exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 126a — Land acquisition, development and construction exposures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11358,7 +11358,7 @@ This new paragraph also sets a submission deadline for those draft standards to 
 > (a) transactions with non-financial counterparties as defined in point (9) of Article 2 of Regulation (EU) No 648/2012, or with non-financial counterparties established in a third country, where those transactions do not exceed the clearing threshold as specified in Article 10(3) and (4) of that Regulation;
 > (b) intragroup transactions as provided for in Article 3 of Regulation (EU) No 648/2012, unless Member States adopt national law requiring the structural se […truncated by emendrix: 2747 characters omitted…]
 
-**INSERTED · Art. 383a — Regulatory CVA model** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383a — Regulatory CVA model** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11511,7 +11511,7 @@ The deadline for EBA to submit the draft implementing technical standards to the
 > EBA shall submit those draft implementing technical standards to the Commission by 10 July 2025.
 > Power is conferred on the Commission to adopt those implementing technical standards in accordance with Article 15 of Regulation (EU) No 1093/2010.
 
-**INSERTED · Art. 434c — Report on the feasibility of the use of information reported by institutions other than small and non-complex institutions to publish an extended set of disclosures on the EBA website** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 434c — Report on the feasibility of the use of information reported by institutions other than small and non-complex institutions to publish an extended set of disclosures on the EBA website** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11554,7 +11554,7 @@ This new paragraph 3 also confers on the Commission the power to adopt those imp
 > 3. EBA shall develop draft implementing technical standards to specify uniform disclosure formats, as laid down in Article 434a, for ESG risks ensuring that they are consistent with and uphold the principle of proportionality while avoiding duplication of disclosure requirements already established in other applicable Union law. Those formats shall not require disclosure of information beyond the information to be reported to competent authorities in accordance with Article 430(1), point (h), and shall in particular take into account the size and complexity of the institution and the relative exposure of small and non-complex institutions subject to Article 433b to ESG risks.
 > Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1093/2010.
 
-**INSERTED · Art. 451b — Disclosure of crypto-asset exposures and related activities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 451b — Disclosure of crypto-asset exposures and related activities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11698,7 +11698,7 @@ The description of covered bonds eligible for the exemption in point (a) was cha
 > (a) covered bonds as referred to in Article 129;
 > (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those regional government […truncated by emendrix: 6156 characters omitted…]
 
-**INSERTED · Art. 495b — Transitional arrangements for specialised lending exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495b — Transitional arrangements for specialised lending exposures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11720,7 +11720,7 @@ It further requires EBA to prepare a separate report analysing object finance ma
 > (b) the effective riskiness of the object finance exposures over a full economic cycle;
 > (c) the impact on own funds requirements of the treatment set o […truncated by emendrix: 651 characters omitted…]
 
-**INSERTED · Art. 495c — Transitional arrangements for leasing exposures as a credit risk mitigation technique** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495c — Transitional arrangements for leasing exposures as a credit risk mitigation technique** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11835,7 +11835,7 @@ The single reporting deadline of 28 June 2025 is replaced by a staggered set of 
 > (b) in consultation with EIOPA, the feasibility of introducing a standardised methodology to identify and qualify the exposures, for each exposure class determined in accordance with Part Three, Title II, based on a common set of principles to ESG risk classification, using the information on transition risk and physical risk indicators made available by sustainability disclosure reporting frameworks adopted in the Union and where available internationally, the guidance and conclusions coming from the supervisory stress-testing or scenario analysis of climate-related financial risks conducted by EBA or the competent authorities and if appropriately reflecting the ESG risks, the relevant ESG score of the credit risk rating by a nominated ECAI;
 > (c) the effective riskiness of exposures related to assets and activities subject to the impact of environmental or social factors compared to the riskiness of other exposures and the possible additional and more comprehensive revisio […truncated by emendrix: 1055 characters omitted…]
 
-**INSERTED · Art. 501d — Transitional provisions on the prudential treatment of crypto-assets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 501d — Transitional provisions on the prudential treatment of crypto-assets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11886,7 +11886,7 @@ The follow-up action also changed from a discretionary Commission proposal with 
 > (c) the consistency of own funds requirements laid down in this Regulation with the outcomes of the analysis under points (a) and (b).
 > On the basis of that report, the Commission shall, where appropriate, submit to the European Parliament and to the Council a legislative proposal to amend the treatment applicable to credit insurance referred to in Part Three, Title II, by 31 December 2024.
 
-**INSERTED · Art. 506e — Recognition of capped or floored unfunded credit protection** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 506e — Recognition of capped or floored unfunded credit protection** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11911,7 +11911,7 @@ The article further specifies matters EBA must assess within that report, includ
 > (c) in relation to paragraph 1, point (d), the application of the requirements set out in Chapter 2 of Regulation (EU) 2017/2402 and in Part Three, Title II, Chapter 5, of this Regulation.
 > On the basis of that report, the Commission shall, where appropri […truncated by emendrix: 101 characters omitted…]
 
-**INSERTED · Art. 506f — Prudential treatment of securities financing transactions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 506f — Prudential treatment of securities financing transactions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11949,7 +11949,7 @@ The paragraph also now specifies that any such legislative proposal would be sub
 > 1. EBA shall, by 28 June 2023, report to the Commission on the impact and the relative calibration of the approaches set out in Sections 3, 4 and 5 of Chapter 6 of Title II of Part Three to calculate the exposure values of derivative transactions.
 > 2. On the basis of the EBA report referred to in paragraph 1 and taking due account of the implementation in third countries of the internationally agreed standards developed by the BCBS, the Commission shall, where appropriate, submit a legislative proposal to the European Parliament and to the Council to amend the approaches set out in Part Three, Title II, Chapter 6, Sections 3, 4 and 5.
 
-**INSERTED · Art. 518c — Review of the framework for prudential requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 518c — Review of the framework for prudential requirements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11965,7 +11965,7 @@ The report is to review post-financial-crisis banking reforms for adequacy of de
 > That report shall take stock of the reforms to the banking sector which took place after the great financial crisis and assess whether these ensure an adequate level of depositor protection and safeguard financial stability at Member State, banking union and Union level.
 > That report shall also consider all banking union dimensions, as well as the implementation of the output floor as part of capital and liquidity requirements more generally. In that regard, the Commission shall duly consider the corresponding statements and conclusions on the banking union of both the European Parliament and the European Council.
 
-**INSERTED · Art. 519d — Minimum haircut floor framework for securities financing transactions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 519d — Minimum haircut floor framework for securities financing transactions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -11985,7 +11985,7 @@ It further provides that, based on that report and relevant Financial Stability 
 > (b) the materiality of the securities financing transactions held by institutions in the Union that are subject to the minimum haircut floor framework, including the breakdown of those securities financing transactions which do not comply with the minimum haircut floors;
 > (c) the estimated impact of the minimum haircut floor framework for institutions in the Union under the two implementation approaches recommended by the Financial Stability Board, namely a market regulation or more punitive own funds requirement under this Regulation, under a scenario in which institutions in the Union would not adjust haircuts to their securities financing transactions to comply with minimum haircut floors, and the estimated impact of the minimum haircut floor framework under an alternative scenario in which institutions in the Union would adjust those haircuts to comply w […truncated by emendrix: 982 characters omitted…]
 
-**INSERTED · Art. 519e — Operational risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 519e — Operational risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -12004,7 +12004,7 @@ It further states that, based on that report, the Commission shall, where approp
 > (d) the availability and quality of data used by institutions when calculating their own funds requirement for operational risk.
 > On the basis of that report, the Commission shall, where appropriate, submit to the European Parliament and to the Council a legislative proposal by 10 January 2029.
 
-**INSERTED · Art. 519f — Proportionality** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 519f — Proportionality** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 

@@ -220,10 +220,10 @@
       "in_force": [
         "2024-07-09"
       ],
-      "updated_on": "2026-12-25",
+      "updated_on": "2026-12-26",
       "schema_version": "1.5",
       "path": "eu/32013R0575/changes/02013R0575-20240709.json",
-      "sha256": "4fd685951646abe41c0ae1eadc79db3b1cfbf6d8caf284b316f9d4e088572e7f",
+      "sha256": "5c9340609b8611133800900979e45c32c4cffbe664acc37ad92d8397ffb6bd0e",
       "diff_only": false,
       "counts": {
         "touched": 74,
@@ -258,6 +258,10 @@
         {
           "kind": "withdraw",
           "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,
