@@ -7634,7 +7634,7 @@ The rest of paragraph 1, and paragraphs 2 and 3, remain textually identical betw
 > 2. In order to ensure the efficiency of the system, the Commission shall be empowered to adopt delegated acts in accordance with Article 227 to provide that the veracity of the declared entry price of a consignment is to be checked using a flat-rate import value, and to provide the conditions under which the lodging of a security is required.
 > 3. The Commission shall adopt implementing acts establishing rules for the calculation of the flat-rate import value referred to in paragraph 2. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
 
-**INSERTED · Art. 214a — National payments for certain sectors in Finland** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 214a — National payments for certain sectors in Finland** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R1310`
 
