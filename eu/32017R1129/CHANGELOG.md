@@ -1121,7 +1121,7 @@ New points (g) and (h) are added covering supervisory convergence in scrutiny an
 > (d) an analysis of whether the EU Follow-on prospectus strikes the proper balance between investor protection and the reduction of administrative burden for the persons entitled to use it;
 > (e) the cost of preparing and having an EU Follow-on prospectus […truncated by emendrix: 2309 characters omitted…]
 
-**INSERTED · Art. 48a — Transitional provisions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48a — Transitional provisions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2809`
 
@@ -1343,7 +1343,7 @@ The later text introduces numbered and lettered sub-points, such as items (i) th
 > 1. Responsibility statement (Registration document/Securities note)
 > Identify the persons responsible for drawing up the (registration document/securities note/EU Follow-on prospectus) and include a statement by those persons that, to the best of their knowledge, the information contained in the (registration document/securities note/EU Follow-on pr […truncated by emendrix: 8843 characters omitted…]
 
-**INSERTED · Annex VII — INFORMATION TO BE INCLUDED IN THE EU GROWTH ISSUANCE PROSPECTUS FOR SHARES AND OTHER TRANSFERABLE SECURITIES EQUIVALENT TO SHARES IN COMPANIES** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex VII — INFORMATION TO BE INCLUDED IN THE EU GROWTH ISSUANCE PROSPECTUS FOR SHARES AND OTHER TRANSFERABLE SECURITIES EQUIVALENT TO SHARES IN COMPANIES** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2809`
 
@@ -1362,7 +1362,7 @@ This annex is newly added and sets out the categories of information required in
 > Identify the persons responsible for drawing up the EU Growth issuance prospectus and include a statement by those persons that, to the best of their knowledge, the information contained in the EU Growth issuance prospectus is in accordance with the facts and that the EU Growth issuance prospectus makes no omission likely to affect its import.
 > Where applicable, the statement must contain information sourced from third parties, including the source(s) of that information, and statem […truncated by emendrix: 12084 characters omitted…]
 
-**INSERTED · Annex VIII — INFORMATION TO BE INCLUDED IN THE EU GROWTH ISSUANCE PROSPECTUS FOR SECURITIES OTHER THAN SHARES OR TRANSFERABLE SECURITIES EQUIVALENT TO SHARES IN COMPANIES** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex VIII — INFORMATION TO BE INCLUDED IN THE EU GROWTH ISSUANCE PROSPECTUS FOR SECURITIES OTHER THAN SHARES OR TRANSFERABLE SECURITIES EQUIVALENT TO SHARES IN COMPANIES** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2809`
 
@@ -1382,7 +1382,7 @@ This Annex is newly added and sets out a complete list of headings and content r
 > A. Responsibility statement
 > Identify the persons responsible for drawing up the EU Growth issuance prospectus and include a statement by those persons that, to the best of their knowledge, the information contained in the EU Growth […truncated by emendrix: 8963 characters omitted…]
 
-**INSERTED · Annex IX — INFORMATION TO BE INCLUDED IN THE DOCUMENT REFERRED TO IN ARTICLE 1(4), FIRST SUBPARAGRAPH, POINTS (DA) AND (DB), AND IN ARTICLE 1(5), FIRST SUBPARAGRAPH, POINT (BA)** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex IX — INFORMATION TO BE INCLUDED IN THE DOCUMENT REFERRED TO IN ARTICLE 1(4), FIRST SUBPARAGRAPH, POINTS (DA) AND (DB), AND IN ARTICLE 1(5), FIRST SUBPARAGRAPH, POINT (BA)** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2809`
 
