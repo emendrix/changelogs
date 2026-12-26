@@ -307,7 +307,7 @@
       "key": "32014R0596",
       "title": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance",
       "index": "eu/32014R0596/index.json",
-      "index_sha256": "b7c409a0d5bf58618cf7eb3cd1bf5d1f86c827ba7e2138487ae8763e7cfb3727",
+      "index_sha256": "7d10bf8d8451d833780b41644144eae0a948983f15bf6034f1dc83519f62706d",
       "events": 5,
       "changes": 34,
       "provisions": 21,
@@ -315,7 +315,7 @@
       "newest_version": "02014R0596-20260605",
       "newest_in_force": "2026-06-05",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
