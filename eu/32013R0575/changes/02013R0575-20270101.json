@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -58,12 +58,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -89,7 +90,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -180,12 +182,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -211,7 +214,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -283,12 +287,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -314,7 +319,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -386,12 +392,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -417,7 +424,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -489,12 +497,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -520,7 +529,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -592,12 +602,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -623,7 +634,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -695,12 +707,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -726,7 +739,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -798,12 +812,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -829,7 +844,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -901,12 +917,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -932,7 +949,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -985,12 +1003,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1016,7 +1035,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1106,12 +1126,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1137,7 +1158,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1190,12 +1212,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1221,7 +1244,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1311,12 +1335,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1342,7 +1367,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1432,12 +1458,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2027-01-01",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1463,7 +1490,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1981,6 +2009,20 @@
       "repaired_on": "2026-12-24",
       "addressed": 15,
       "repaired": 15,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 14,
+      "repaired": 14,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

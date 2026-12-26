@@ -22,7 +22,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 ---
 
-**INSERTED · Art. 495i — Transitional provisions as regards the profit and loss attribution test under the alternative internal model approach for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495i — Transitional provisions as regards the profit and loss attribution test under the alternative internal model approach for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -39,7 +39,7 @@ It also provides that, for those trading desks, institutions shall consider the 
 > 1. By way of derogation from Article 325az(2), point (d), and until 31 December 2029, institutions may use the alternative internal model approach to calculate their own funds requirements for market risk for trading desks that do not meet the requirements laid down in Article 325bg.
 > 2. For the purposes of paragraph 1, institutions shall consider that, for the trading desks in scope, the theoretical changes in the value of those trading desks’ portfolios, based on the institutions’ risk measurement models, are close to the hypothetical changes in the value of those trading desks’ portfolios, based on the institutions’ pricing models.
 
-**INSERTED · Art. 495j — Transitional operational relief measure on own funds requirements for non-modellable risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495j — Transitional operational relief measure on own funds requirements for non-modellable risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -56,7 +56,7 @@ The new article also sets out how a liquidity horizon is assigned to such risk f
 > 2. Institutions shall assign to the risk factors referred to in paragraph 1 a liquidity horizon equal to 250 divided by the number of verifiable prices identified in accordance with Delegated Regulation (EU) 2022/2060, rounded to the nearest longer liquidity horizon set out in Table 2 of Article 325bd of this Regulation.
 > The liquidity horizon assigned in accordance with the first subparagraph shall not be shorter than the liquidity horizon that would be ass […truncated by emendrix: 496 characters omitted…]
 
-**INSERTED · Art. 495k — Transitional provisions on data requirements for the assessment of modellability of new issuances** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495k — Transitional provisions on data requirements for the assessment of modellability of new issuances** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -72,7 +72,7 @@ It specifies that the observation period for such new risk factors begins on the
 > (a) the observation period referred to in Article 1(1) and Article 4 of Delegated Regulation (EU) 2022/2060 begins on the day on which those instruments are issued or traded for the first time in the market;
 > (b) the minimum number of verifiable prices which are representative of the risk factor in accordance with that Delegated Regulation are prorated until 12 months after that issuance or after that first trading date.
 
-**INSERTED · Art. 495l — Transitional provisions on own funds requirements under the internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495l — Transitional provisions on own funds requirements under the internal default risk model** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -86,7 +86,7 @@ The provision states that this treatment applies until 31 December 2029. [Art. 4
 > Transitional provisions on own funds requirements under the internal default risk model
 > By way of derogation from Article 325bp(5), point (a), and until 31 December 2029, institutions shall apply a multiplier equal to 0 to the probability of default estimates used for the calculation of the own funds requirements for default risk under the internal default risk model laid down in Part Three, Title IV, Chapter 1b, Section 3 for all issuers or obligors the exposures to which would attract a 0 % risk weight in the calculation of own funds requirements for default risk under the alternative standardised approach.
 
-**INSERTED · Art. 495m — Transitional provisions on the calculation frequency for the alternative internal model approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495m — Transitional provisions on the calculation frequency for the alternative internal model approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -101,7 +101,7 @@ It also allows institutions subject to the disclosure requirements in Article 45
 > 1. Until 31 December 2029, institutions that apply Article 325ba(1) for the calculation of their own funds requirements for market risk may choose to calculate the average values referred to in Article 325ba(1), point (b), over the preceding 12 weeks, instead of over the preceding 60 business days.
 > 2. Until 31 December 2029, institutions that must comply with the disclosure requirements laid down in Article 455(2), points (a) and (b), may choose to disclose the values referred to in that Article for the preceding 12 weeks, instead of over the preceding 60 business days.
 
-**INSERTED · Art. 495n — Transitional provisions on own funds requirements for positions in CIUs under the alternative internal model approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495n — Transitional provisions on own funds requirements for positions in CIUs under the alternative internal model approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -120,7 +120,7 @@ It allows institutions, until 31 December 2029, to look through only at least 50
 > 2. When carrying out the look through referred to in paragraph 1, institutions shall be able to monitor risks resulting from significant changes in the composition of the CIUs concerned between two calculation dates.
 > 3. By way of derogation from Article 325bh(1), point (i), an institution may use an alternative modelling approach for the calculation of the own funds requirements for market risk for positions in CIUs under the alternative internal model approach, subject to approval by its competent authority.
 
-**INSERTED · Art. 495o — Transitional provisions on own funds requirements for positions in CIUs under the alternative standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495o — Transitional provisions on own funds requirements for positions in CIUs under the alternative standardised approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -138,7 +138,7 @@ It also states that, as a derogation from Article 325j(1a) and (3) and until 31 
 > For the purposes of the first subparagraph, point (a), institutions shall calculate the own funds requirement for market risk for all remaining positions in those CIUs using the approach laid down in Article 325j(1), point (b)(i).
 > 2. By way of derogation from Article 325j(1a) and (3), and until 31 December 2029, institutions may consider positions in CIUs as single equity positions with a risk weight of 100 % for the calculation of their own funds requirements for vega risk, regardless of other approaches used for the calculation of their own funds requirements for other risk factors for the same positions.
 
-**INSERTED · Art. 495p — Transitional provisions on own funds requirements for residual risk add-on under the alternative standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495p — Transitional provisions on own funds requirements for residual risk add-on under the alternative standardised approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -155,7 +155,7 @@ The text states this multiplier applies until 31 December 2029. [Art. 495p, v2](
 > (b) instruments that are options that can be exercised on a finite set of predetermined dates and that would not attract a residual risk add-on for other reasons;
 > (c) instruments that are options on the difference between two constant maturity swap rates denominated in the same currency and that would not attract a residual risk add-on for other reasons.
 
-**INSERTED · Art. 495q — Transitional provisions on the calculation of the own funds requirements for default risk under the alternative standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495q — Transitional provisions on the calculation of the own funds requirements for default risk under the alternative standardised approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -169,7 +169,7 @@ This is a newly inserted provision allowing institutions, until 31 December 2029
 > (a) to cash equity positions that hedge derivative instruments, the same maturity as the maturity of the derivative instruments they hedge;
 > (b) a maturity of three months to equity derivative exposures.
 
-**INSERTED · Art. 495r — Transitional provisions on the calculation of own funds requirements under the alternative standardised approach for instruments subject to EU ETS carbon trading risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495r — Transitional provisions on the calculation of own funds requirements under the alternative standardised approach for instruments subject to EU ETS carbon trading risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -185,7 +185,7 @@ The text states that this derogation applies until 31 December 2029. [Art. 495r,
 > Transitional provisions on the calculation of own funds requirements under the alternative standardised approach for instruments subject to EU ETS carbon trading risk
 > By way of derogation from Article 325at(2) and until 31 December 2029, institutions shall divide by 99,1 % the tenor correlation parameter set out in that Article for the calculation of their own funds requirements for market risk under the alternative standardised approach for instruments subject to EU ETS carbon trading delta commodity risk.
 
-**INSERTED · Art. 495s — Transitional provisions on the phase-in of the own funds requirements under the alternative standardised approach and simplified standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495s — Transitional provisions on the phase-in of the own funds requirements under the alternative standardised approach and simplified standardised approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -198,7 +198,7 @@ A new Article 495s has been added, setting out transitional multipliers of 0,9 a
 > 1. Until 31 December 2029, institutions shall apply a multiplier of 0,9 to the result of the calculation of their own funds requirements for market risk under the sensitivities-based method in accordance with Article 325h(4).
 > 2. Until 31 December 2029, institutions shall apply a multiplier of 0,9 to the result of the calculation of their own funds requirements for market risk under the simplified standardised approach referred to in Article 325(2).
 
-**INSERTED · Art. 495t — Transitional provisions on the treatment of instruments in the ACTP portfolio** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495t — Transitional provisions on the treatment of instruments in the ACTP portfolio** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -214,7 +214,7 @@ The text states this option is available until 31 December 2029. [Art. 495t, v2]
 > Transitional provisions on the treatment of instruments in the ACTP portfolio
 > By way of derogation from Article 325i(1), points (a) and (b), and until 31 December 2029, institutions may choose to also apply the treatment laid down in that Article to positions included in the ACTP.
 
-**INSERTED · Art. 495u — Transitional provisions on the derogation for small trading book business institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495u — Transitional provisions on the derogation for small trading book business institutions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
@@ -230,7 +230,7 @@ The provision states this option applies until 31 December 2029. [Art. 495u, v2]
 > Transitional provisions on the derogation for small trading book business institutions
 > Until 31 December 2029, an institution that is eligible for the treatment set out in Article 94 may apply the approach referred to in Article 325(2) to calculate its own funds requirements for market risk of non-trading book positions that are subject to foreign exchange risk or commodity risk.
 
-**INSERTED · Art. 495v — Transitional provisions on the application of a multiplier to own funds requirements for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495v — Transitional provisions on the application of a multiplier to own funds requirements for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1221`
 
