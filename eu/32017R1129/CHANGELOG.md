@@ -365,7 +365,7 @@ Article 15, which set out the EU Growth prospectus regime describing which issue
 > (i) the final offer price, or the maximum price in the case referred to in point (b)(i) of Article 17(1);
 > (ii) the total number of shares outstanding immediately after the share offer to the public, calculated either on […truncated by emendrix: 2337 characters omitted…]
 
-**INSERTED · Art. 15a — EU Growth issuance prospectus** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 15a — EU Growth issuance prospectus** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2809`
 
