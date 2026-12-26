@@ -641,7 +641,7 @@ Article 26, which required the manager of an ELTIF marketed to retail investors 
 > ESMA shall submit those draft regulatory technical standards to the Commission by 9 September 2015.
 > Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1095/2010.
 
-**INSERTED · Art. 25a — Accessibility of information on the European single access point** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25a — Accessibility of information on the European single access point** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2869`
 
@@ -865,7 +865,7 @@ Paragraph 2 now sets a specific deadline of 10 April 2030 for the Commission to 
 > (i) whether the provisions concerning the marketing of units or shares of ELTIFs laid down in Chapter V are appropriate and ensure an effective protection of investors, including retail investors;
 > (j) whether ELTIFs have made a significant contribution to achieving Union objectives such as those set out in the European […truncated by emendrix: 487 characters omitted…]
 
-**INSERTED · Art. 37a — Review of sustainability aspects of ELTIFs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 37a — Review of sustainability aspects of ELTIFs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R0606`
 
