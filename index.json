@@ -967,7 +967,7 @@
       "key": "32023R2631",
       "title": "Regulation (EU) 2023/2631 of the European Parliament and of the Council of 22 November 2023 on European Green Bonds and optional disclosures for bonds marketed as environmentally sustainable and for sustainability-linked bonds (Text with EEA relevance)",
       "index": "eu/32023R2631/index.json",
-      "index_sha256": "f87b14c995ec11adf0eafd8276b4143b19456db28728be8ffdfaf11c5b5d178d",
+      "index_sha256": "933a4fd7e63771b4a8f907d7ae021b08410b63ae6016b3928fc22b95fd4fc881",
       "events": 1,
       "changes": 1,
       "provisions": 1,
@@ -975,7 +975,7 @@
       "newest_version": "02023R2631-20240109",
       "newest_in_force": "2024-01-09",
       "first_detected_on": "2026-09-05",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

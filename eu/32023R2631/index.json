@@ -12,10 +12,10 @@
       "in_force": [
         "2024-01-09"
       ],
-      "updated_on": "2026-10-08",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-26",
+      "schema_version": "1.5",
       "path": "eu/32023R2631/changes/02023R2631-20240109.json",
-      "sha256": "c9fd02c8014f9bbf912bd5ad2037c477ec6def30114b459b0ff410cd455945b6",
+      "sha256": "5d228e39c49276196899c99a204a9ab865c804ece73bd74ed682ffd4f22875e3",
       "diff_only": false,
       "counts": {
         "touched": 1,
@@ -34,6 +34,10 @@
         {
           "kind": "signals",
           "repaired_on": "2026-10-08"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": false,
