@@ -22,7 +22,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 ---
 
-**INSERTED · Art. 10a — Obligations in case of interruption or discontinuation of supply of certain devices** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 10a — Obligations in case of interruption or discontinuation of supply of certain devices** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1860`
 
