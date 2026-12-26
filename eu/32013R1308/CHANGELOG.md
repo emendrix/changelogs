@@ -6816,7 +6816,7 @@ The earlier text's reference to the Commission adopting the implementing act as 
 ### `02013R1308-20160731` → `02013R1308-20170801`
 
 - **Act** `eu:32013R1308` · **In force** not stated · **Detected** 2026-09-04
-- **Touched** 11 provisions — 11 substantive · 0 date-only · **0 disputed**
+- **Touched** 11 provisions — 11 substantive · 0 date-only · 0 with no text · **0 disputed**
 - **Diff** 1 inserted · 7 modified · 3 deleted · 0 renumbered · 0 deferred · 237 unchanged
 - **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
 - **Citations** `v1` = `02013R1308-20160731` · `v2` = `02013R1308-20170801`
@@ -6879,7 +6879,7 @@ The provisions on national aid, non-replacement of existing schemes, and public 
 > (a) fruit and vegetables and fresh products of the banana sector;
 > (b) drinking […truncated by emendrix: 5118 characters omitted…]
 
-**INSERTED · Art. 23a — Financing provisions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23a — Financing provisions** · applies from: unknown (no application date was read for this inserted provision)
 
 This provision is entirely new, setting out financing rules for the school scheme, including an overall aid ceiling of EUR 250 million per school year split between school fruit and vegetables and school milk, criteria for allocating aid among Member States, rules on requesting and transferring allocations, the relationship with national school schemes, optional national aid, and provisions on Union financing of information and publicity measures. [Art. 23a, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R1308-20170801#art_23a)
 

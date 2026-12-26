@@ -506,10 +506,10 @@
       "from_version": "02013R1308-20160731",
       "detected_on": "2026-09-04",
       "in_force": [],
-      "updated_on": "2026-09-04",
-      "schema_version": "1.0",
+      "updated_on": "2026-12-26",
+      "schema_version": "1.5",
       "path": "eu/32013R1308/changes/02013R1308-20170801.json",
-      "sha256": "b5ef0436ea26ba39d1d30ef31a10b5e9d8536352f7f771fac4b3d3f045c7efb3",
+      "sha256": "2e707a597831bf500c17734ddc9bf9f25d065313540286926d13cc9de2d24343",
       "diff_only": false,
       "counts": {
         "touched": 11,
@@ -520,7 +520,12 @@
         "quoted": 0,
         "unexplained": 0
       },
-      "repairs": [],
+      "repairs": [
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
+        }
+      ],
       "evidence": false,
       "metadata_only_units": [],
       "instruction_only_units": [],

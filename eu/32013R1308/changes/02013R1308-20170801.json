@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -25,6 +25,7 @@
     "touched": 11,
     "substantive": 11,
     "date_only": 0,
+    "textless": 0,
     "disputed": 0,
     "quoted": 0,
     "unexplained": 0
@@ -49,7 +50,9 @@
         "changed_within": [
           "AR 22 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -75,7 +78,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -113,7 +118,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -167,7 +173,9 @@
           "AR 23 PA 10 ALN 1",
           "AR 23 PA 11"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2008-12-16"
@@ -196,7 +204,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -298,7 +308,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -317,13 +328,15 @@
         "after": "Article 23a\nFinancing provisions\n1. Without prejudice to paragraph 4 of this Article, the aid under the school scheme allocated for the distribution of products, the accompanying educational measures and the related costs referred to in Article 23(1) shall not exceed EUR 250 million per school year.\nWithin that overall limit, the aid shall not exceed:\n(a) for school fruit and vegetables: EUR 150 million per school year;\n(b) for school milk: EUR 100 million per school year.\n2. The aid referred to in paragraph 1 shall be allocated to each Member State taking into account the following:\n(a) the number of six- to ten-year-old children in the Member State concerned;\n(b) the degree of development of the regions within the Member State concerned so as to ensure that higher aid is allocated to less developed regions and to the smaller Aegean Islands within the meaning of Article 1(2) of Regulation (EU) No 229/2013; and\n(c) for school milk, in addition to the criteria referred to in points (a) and (b), the historical use of the Union aid for the supply of milk and milk products to children.\nThe allocations for the Member States concerned shall ensure that higher aid is allocated to the outermost regions listed in Article 349 TFEU in order to take into account the specific situation of those regions in the sourcing of products and to promote such sourcing between outermost regions that are in geographical proximity to each other.\nThe allocations for school milk resulting from the application of the criteria laid down in this paragraph shall ensure that all Member States are entitled to receive at least a minimum amount of Union aid per child in the age group referred to in point (a) of the first subparagraph. That amount shall not be lower than the average use of Union aid per child across all Member States under the school milk scheme which applied prior to 1 August 2017.\nMeasures on the fixing of indicative and definitive allocations and on reallocation of Union aid for school fruit and vegetables and for school milk shall be taken by the Council in accordance with Article 43(3) TFEU.\n3. Member States wishing to participate in the school scheme shall submit every year their request for Union aid, specifying the amount requested for the school fruit and vegetables and the amount requested for the school milk that they wish to distribute.\n4. Without exceeding the overall limit of EUR 250 million laid down in paragraph 1, any Member State may transfer once per school year up to 20 % of either one or the other of its indicative allocations.\nThat percentage may be increased up to 25 % for the Member States with outermost regions listed in Article 349 TFEU and in other duly justified cases, such as where a Member State needs to address a specific market situation in the sector covered by the school scheme, its particular concerns regarding low consumption of either one of the groups of products, or other societal changes.\nTransfers may be made either:\n(a) prior to the fixing of definitive allocations for the following school year, between the Member State's indicative allocations; or\n(b) after the start of school year, between the Member State's definitive allocations, where such allocations have been set for the Member State in question.\nThe transfers referred to in point (a) of the third subparagraph may not be made from the indicative allocation for the group of products for which the Member State concerned requests an amount exceeding its indicative allocation. Member States shall notify to the Commission the amount of any transfers between indicative allocations.\n5. The school scheme shall be without prejudice to any separate national school schemes which are compatible with Union law. Union aid provided for in Article 23 may be used to extend the scope or effectiveness of any existing national school schemes or school distribution schemes providing school fruit and vegetables and school milk but shall not replace funding for those existing national schemes, except for free distribution of meals to children in educational establishments. If a Member State decides to extend the scope of an existing national school scheme or to make it more effective by requesting Union aid, it shall indicate in the strategy referred to in Article 23(8) how this will be achieved.\n6. Member States may, in addition to Union aid, grant national aid for the financing of the school scheme.\nMember States may finance that aid by means of a levy on the sector concerned or by means of any other contribution from the private sector.\n7. The Union may also finance, pursuant to Article 6 of Regulation (EU) No 1306/2013, information, publicity, monitoring and evaluation measures relating to the school scheme, including measures to raise public awareness of the scheme's objectives, and related networking measures aimed at exchanging experience and best practices in order to facilitate the implementation and management of the scheme.\nThe Commission may develop, in accordance with Article 24(4) of this Regulation, a common identifier or graphic elements to enhance the visibility of the school scheme.\n8. Member States participating in the school scheme shall publicise, at school premises or other relevant places, their involvement in the scheme and the fact that it is subsidised by the Union. Member States may use any suitable publicity tools, which may include posters, dedicated websites, informative graphic material, and information and awareness-raising campaigns. Member States shall ensure the added value and the visibility of the Union school scheme in relation to the provision of other meals in educational establishments.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -344,7 +357,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -388,7 +403,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -420,7 +436,9 @@
           "AR 24 PA 5",
           "AR 24 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -446,7 +464,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -535,7 +555,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -560,7 +581,9 @@
           "AR 25 ALN 1 PTA (d)",
           "AR 25 ALN 1 PTA (e)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -586,7 +609,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -675,7 +700,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -694,7 +720,9 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -721,7 +749,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -746,7 +776,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -765,7 +796,9 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -792,7 +825,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -817,7 +852,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -836,7 +872,9 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -863,7 +901,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -888,7 +928,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -912,7 +953,9 @@
           "AR 217 ALN 2",
           "AR 217 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -938,7 +981,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1040,7 +1085,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1063,7 +1109,9 @@
           "AR 225 ALN 1 PTA (e)",
           "AR 225 ALN 1 PTA (f)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2023-07-31"
@@ -1092,7 +1140,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1136,7 +1186,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     },
     {
       "change": {
@@ -1157,7 +1208,9 @@
         "changed_within": [
           "AN V"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -1183,7 +1236,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1253,7 +1308,8 @@
         }
       ],
       "applicability_note": null,
-      "unexplained": ""
+      "unexplained": "",
+      "unexplained_kind": ""
     }
   ],
   "corroboration": {
@@ -1282,26 +1338,31 @@
           "AN V"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
         "available": false,
         "units": [],
         "note": "0 annotations in (2016-07-31, 2017-08-01]",
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "no amending act in this window",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1314,6 +1375,7 @@
     "no_evidence": 0,
     "model_failed": 0,
     "nothing_to_explain": 0,
+    "provider_unavailable": 0,
     "usage": {
       "input_tokens": 41666,
       "output_tokens": 3546,
@@ -1333,5 +1395,22 @@
     "citations_rejected": 0,
     "notes_dropped": 0,
     "coordinates_unsupported": 0
-  }
+  },
+  "repairs": [
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    }
+  ],
+  "evidence": []
 }
