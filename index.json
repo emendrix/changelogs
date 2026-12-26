@@ -817,7 +817,7 @@
       "key": "32019R2088",
       "title": "Regulation (EU) 2019/2088 of the European Parliament and of the Council of 27 November 2019 on sustainability‐related disclosures in the financial services sector (Text with EEA relevance)",
       "index": "eu/32019R2088/index.json",
-      "index_sha256": "b07c71c98929c266d8b77bb950ec9e8c6354af4ff936f080dcbb3f82f530f359",
+      "index_sha256": "3004d8c4455528aee565313f62d8980de33bf92a5f11eb4999e22d1d6396540b",
       "events": 3,
       "changes": 7,
       "provisions": 7,
@@ -825,7 +825,7 @@
       "newest_version": "02019R2088-20260702",
       "newest_in_force": "2026-07-02",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -50,6 +50,7 @@
         "after": "Article 2a\nPrinciple of do no significant harm\n1. The European Supervisory Authorities established by Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010 of the European Parliament and of the Council (collectively, the ESAs) shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information in relation to the principle of do no significant harm referred to in point (17) of Article 2 of this Regulation consistent with the content, methodologies, and presentation in respect of the sustainability indicators in relation to the adverse impacts referred to in paragraphs 6 and 7 of Article 4 of this Regulation.\n2. The ESAs shall submit the draft regulatory technical standards referred to in paragraph 1 to the Commission by 30 December 2020.\n3. Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in paragraph 1 of this Article in accordance with Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -57,12 +58,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2020-07-12",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -87,7 +89,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -155,6 +159,7 @@
           "AR 8 PA 3 ALN 1",
           "AR 8 PA 4"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -162,6 +167,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2020-06-18",
@@ -197,7 +203,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -297,6 +305,7 @@
           "AR 9 PA 5 ALN 1",
           "AR 9 PA 6"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -304,6 +313,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2021-06-01",
@@ -337,7 +347,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -426,6 +438,7 @@
           "AR 11 PA 4 ALN 1",
           "AR 11 PA 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -433,6 +446,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2021-06-01",
@@ -466,7 +480,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -568,6 +584,7 @@
           "AR 20 PA 3 ALN 1 PTA (c)",
           "AR 20 PA 3 ALN 1 PTA (d)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -575,6 +592,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2020-07-12",
@@ -608,7 +626,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -689,7 +709,8 @@
           "AR 20"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -835,7 +856,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -970,7 +992,8 @@
               "display_name": "Regulation (EU) 2020/852 of the European Parliament and of the Council of 18 June 2020 on the establishment of a framework to facilitate sustainable investment, and amending Regulation (EU) 2019/2088 (Text with EEA relevance)"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -983,7 +1006,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -994,7 +1018,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -1005,11 +1030,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -1071,6 +1099,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

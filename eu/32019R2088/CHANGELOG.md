@@ -96,7 +96,7 @@ The article sets format and metadata requirements for the submitted information,
 
 ---
 
-**INSERTED · Art. 2a — Principle of do no significant harm** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 2a — Principle of do no significant harm** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R0852`
 
