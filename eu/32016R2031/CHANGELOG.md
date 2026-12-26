@@ -140,7 +140,7 @@ This paragraph did not appear in the earlier version of Article 19. [Art. 19, v1
 > 5. When deciding on the modifications referred to in paragraph 3 or the abolition of the demarcated area referred to in paragraph 4, the competent authority concerned shall take into account at least the following factors:
 > (a) the biology of t […truncated by emendrix: 1072 characters omitted…]
 
-**INSERTED · Art. 19a — Union Plant Health Emergency Team** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 19a — Union Plant Health Emergency Team** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R3115`
 
@@ -405,7 +405,7 @@ No such paragraph existed in the earlier version of Article 42. [Art. 42, v1](ht
 > (d) the handling of dossiers concerning confidentiality and data protection.
 > 2. High-risk plants, plant products or other objects listed in the implementin […truncated by emendrix: 3861 characters omitted…]
 
-**INSERTED · Art. 42a — Temporary derogations from the prohibitions provided for in Articles 40 and 42, and from the requirements referred to in Article 41** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 42a — Temporary derogations from the prohibitions provided for in Articles 40 and 42, and from the requirements referred to in Article 41** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R3115`
 

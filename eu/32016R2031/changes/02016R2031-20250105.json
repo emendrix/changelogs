@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 18 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -59,6 +60,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -88,7 +90,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -167,6 +171,7 @@
         "changed_within": [
           "AR 19 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -174,6 +179,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -203,7 +209,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -267,6 +275,7 @@
         "after": "Article 19a\nUnion Plant Health Emergency Team\n1. A Union Plant Health Emergency Team (the Team), composed of experts, shall be created with the purpose of providing Member States, upon their request, with urgent assistance in relation to the measures to be taken pursuant to Articles 10 to 19, 27 and 28 concerning new outbreaks of Union quarantine pests and pests subject to the measures adopted pursuant to Article 30. In justified cases, the Team may also provide urgent assistance to third countries bordering the Union territory or presenting an imminent phytosanitary risk for that territory, upon the request of one or more Member States and the third country concerned, in relation to the outbreaks in their territories of Union quarantine pests and pests subject to the measures adopted pursuant to Article 30.\nFor each case of assistance, the Commission shall appoint specific members of the Team, on the basis of their expertise, and in consultation with the Member State or third country concerned.\nThat assistance may include in particular:\n(a) scientific, technical and managerial on-the-spot or remote assistance as regards the eradication of the pests concerned, the prevention of their spread and other measures, in close collaboration with the competent authorities of the Member State or third country concerned by outbreaks of pests or suspicion thereof;\n(b) specific scientific advice on the suitable diagnostic methods, as appropriate, in coordination with the relevant European Union reference laboratory referred to in Article 94 of Regulation (EU) 2017/625 and other reference laboratories;\n(c) specific assistance, as appropriate, to support coordination among the competent authorities of the Member States or third countries and with those laboratories.\nThe content, conditions and timing of that assistance shall be determined by the Commission in agreement with the Member State or third country concerned and with the respective Member States providing the experts.\n2. Member States may submit to the Commission the list of experts that they propose for designation as members of the Team and keep it updated. On that occasion, Member States shall provide all relevant information on the professional profile and the field of expertise of each expert proposed.\n3. Members of the Team shall be entitled to an indemnity for their participation in the Team’s on-the-spot activities and, where applicable, for serving as team leaders or rapporteurs on a specific assistance mission.\nThat indemnity, and the reimbursement of travel and subsistence costs, shall be paid by the Commission in accordance with the rules for the reimbursement of travel, subsistence and other expenses for experts.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -274,12 +283,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -304,7 +314,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -370,6 +382,7 @@
         "changed_within": [
           "AR 22 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -377,6 +390,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -406,7 +420,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -486,6 +502,7 @@
           "AR 23 PA 1 ALN 3",
           "AR 23 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -493,6 +510,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -522,7 +540,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -614,6 +634,7 @@
         "changed_within": [
           "AR 24 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -621,6 +642,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -650,7 +672,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -716,6 +740,7 @@
         "changed_within": [
           "AR 25 PA 3 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -723,6 +748,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -752,7 +778,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -818,6 +846,7 @@
         "changed_within": [
           "AR 30 PA 1 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -825,6 +854,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -854,7 +884,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -920,6 +952,7 @@
         "changed_within": [
           "AR 34 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -927,6 +960,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -956,7 +990,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1022,6 +1058,7 @@
         "changed_within": [
           "AR 37 PA 10"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1029,6 +1066,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1058,7 +1096,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1137,6 +1177,7 @@
         "changed_within": [
           "AR 42 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1144,6 +1185,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1173,7 +1215,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1256,6 +1300,7 @@
         "after": "Article 42a\nTemporary derogations from the prohibitions provided for in Articles 40 and 42, and from the requirements referred to in Article 41\n1. By way of derogation from Article 40(1) and Article 41(1), the Commission may, by means of implementing acts, adopt temporary derogations from the prohibition provided for in Article 40(1), and from the special and equivalent requirements referred to in Article 41(2), concerning the introduction into the Union territory of specific plants, plant products and other objects originating from one or more third countries that present a phytosanitary risk which is not yet fully assessed.\nThose implementing acts shall:\n(a) set out temporary measures concerning the introduction of those plants, plant products and other objects into the Union territory, in accordance with the principles set out in Section 2 of Annex II; and\n(b) amend the relevant parts of the implementing acts referred to in Article 40(2) and Article 41(2) by inserting a reference to the derogation concerning the plant, plant product or other object concerned.\n2. The temporary derogations referred to in paragraph 1 may be adopted only if the following conditions have been fulfilled:\n(a) (i) the Commission has received evidence justifying the adoption of temporary derogations with requirements equivalent to, or more stringent than, those referred to in Article 41; or\n(ii) the third country concerned has submitted to the Commission a request containing official written guarantees for the application in its territory, prior to and at the moment of making the request, of the measures which are necessary for addressing the phytosanitary risk concerned; and\n(b) an assessment has shown that those plants, plant products or other objects pose a risk that can be reduced to an acceptable level by applying the measures which are necessary to address the phytosanitary risk concerned.\n3. The Commission is empowered to adopt a delegated act, in accordance with Article 105, supplementing this Regulation as regards the procedure to be followed in order to grant the temporary derogations referred to in paragraph 1 of this Article. That delegated act shall provide for the following elements of the procedure:\n(a) the preparation, content and submission of the requests and dossiers by the third countries concerned;\n(b) the actions to be taken following the reception of those requests and dossiers, including, where appropriate, the consultation of scientific bodies or the consideration of scientific opinions or studies;\n(c) handling of the requests and dossiers concerning confidentiality and data protection.\n4. By way of derogation from Article 42(2), the Commission may, by means of implementing acts, adopt temporary derogations from the acts referred to in Article 42(3) if all of the following conditions are fulfilled:\n(a) the phytosanitary risk of the high-risk plants, plant products or other objects concerned is not yet fully assessed;\n(b) a provisional assessment has shown that those plants, plant products or other objects pose a risk that can be reduced to an acceptable level by applying the measures which are necessary to address the phytosanitary risk concerned;\n(c) no implementing act pursuant to Article 42(4) has yet been adopted as regards the plants, plant products or other objects concerned.\nThose implementing acts shall set out temporary measures which concern the introduction of those plants, plant products and other objects into the Union and are necessary to reduce the respective phytosanitary risk to an acceptable level.\n5. The implementing acts referred to in paragraphs 1 and 4 shall provide for yearly reporting from the third country concerned about the application of the respective temporary measures. In the event that a report leads to the conclusion that the risk concerned is not appropriately addressed by the measures reported on, the act providing for those measures shall be immediately repealed or amended as necessary.\n6. The application period of the implementing acts referred to in paragraph 1 shall not be longer than five years. However, that period may be renewed, and the derogation concerned may be subject to amended requirements, if so justified on the basis of an updated assessment.\n7. The implementing acts referred to in paragraphs 1 and 4 shall be adopted in accordance with the examination procedure referred to in Article 107(2).",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1263,12 +1308,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1293,7 +1339,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1359,6 +1407,7 @@
         "changed_within": [
           "AR 44 PA 1 ALN 1 PTA (a)"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1366,6 +1415,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1395,7 +1445,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1455,6 +1507,7 @@
         "changed_within": [
           "AR 81 PA 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1462,6 +1515,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1491,7 +1545,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1590,6 +1646,7 @@
           "AR 88 ALN 2",
           "AR 88 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1597,6 +1654,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1626,7 +1684,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1708,6 +1768,7 @@
           "AR 94 PA 2 ALN 1 PTA (b)",
           "AR 94 PA 2 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1715,6 +1776,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1744,7 +1806,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1855,6 +1919,7 @@
         "changed_within": [
           "AR 99 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1862,6 +1927,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1891,7 +1957,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1951,6 +2019,7 @@
         "changed_within": [
           "AR 103 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1958,6 +2027,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -1987,7 +2057,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2047,6 +2119,7 @@
         "changed_within": [
           "AR 104 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2054,6 +2127,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-05",
@@ -2083,7 +2157,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2164,6 +2240,7 @@
           "AR 105 PA 3 ALN 1",
           "AR 105 PA 6 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -2171,6 +2248,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2025-01-05"
@@ -2203,7 +2281,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -2331,7 +2411,8 @@
           "AR 105"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -2613,7 +2694,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -2895,7 +2977,8 @@
               "display_name": "Regulation (EU) 2024/3115 of the European Parliament and of the Council of 27 November 2024 amending Regulation (EU) 2016/2031 as regards multiannual survey programmes, notifications concerning the presence of regulated non-quarantine pests, temporary derogations from import prohibitions and special import requirements and establishment of procedures for granting them, temporary import requirements for high-risk plants, plant products and other objects, the establishment of procedures for the listing of high-risk plants, the content of phytosanitary certificates and the use of plant passports, and as regards certain reporting requirements for demarcated areas and surveys of pests and amending Regulation (EU) 2017/625 as regards certain notifications of non-compliance"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -2908,7 +2991,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -2919,7 +3003,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -2930,11 +3015,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -2974,6 +3062,20 @@
       "repaired_on": "2026-09-05",
       "addressed": 21,
       "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 2,
+      "repaired": 2,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,
