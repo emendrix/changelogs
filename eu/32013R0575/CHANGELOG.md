@@ -12187,7 +12187,7 @@ Point (p) of Article 429a(1) now ends with a semicolon instead of a full stop, a
 > (ii) a 0 % risk weight applies to the guaranteed part of the exposure in accordance with Article 114(2) or (4) or Article 116(4);
 > (g) where the institution is a clearing member of a QCCP, the trade exposures of that institution, provided that they ar […truncated by emendrix: 8409 characters omitted…]
 
-**INSERTED · Art. 434b — Accessibility of information on the European single access point** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 434b — Accessibility of information on the European single access point** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2869`
 

@@ -527,10 +527,10 @@
         "2024-01-01",
         "2024-01-09"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-26",
+      "schema_version": "1.5",
       "path": "eu/32013R0575/changes/02013R0575-20240109.json",
-      "sha256": "49824958c5e8ef60966cfb63798dc7fee3a32f520b37f0ed65f912a4a6ec9de5",
+      "sha256": "44aff22a5d6c126a552cf9561ceb896d4af695438f55ffd3d5a9f93ab7fc5b18",
       "diff_only": false,
       "counts": {
         "touched": 6,
@@ -545,6 +545,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,
