@@ -231,7 +231,7 @@ The remaining text, formerly paragraph 2, now adds an exception for specific rul
 > Pseudonyms in electronic transaction
 > Without prejudice to specific rules of Union or national law requiring users to identify themselves or to the legal effect given to pseudonyms under national law, the use of pseudonyms that are chosen by the user shall not be prohibited.
 
-**INSERTED · Art. 5a — European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5a — European Digital Identity Wallets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -254,7 +254,7 @@ It further requires the Commission to adopt implementing acts by 21 November 202
 > 4. European Digital Identity Wallets shall enable the user, in a manner that is user-friendly, transparent, and traceable by the user, to:
 > (a) securely request, obtain, select, combine, store, delete, share and present, under the sole control of the user, person identification data and, where applicable, in combination with electronic attestations of attributes, to authenticate to relying parties online and, where appropriate, in offline mode, in order to access public and private services, wh […truncated by emendrix: 12074 characters omitted…]
 
-**INSERTED · Art. 5b — European Digital Identity Wallet-Relying Parties** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5b — European Digital Identity Wallet-Relying Parties** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -278,7 +278,7 @@ It sets out obligations covering registration in the Member State of establishme
 > 5. Member States shall make the information referred to in paragraph 2 publicly available online in electronically signed or sealed form suitable for automated processing.
 > 6. Relying parties registered in accordance with this Article shall inform Member States without delay abou […truncated by emendrix: 1303 characters omitted…]
 
-**INSERTED · Art. 5c — Certification of European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5c — Certification of European Digital Identity Wallets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -295,7 +295,7 @@ The text specifies that the Commission's implementing acts establishing referenc
 > Regulation (EU) 2019/881 of the European Parliament and of the Council of 17 April 2019on ENISA (the European Union Agency for Cybersecurity) and on information and communications technology cybersecurity certification and repealing Regulation (EU) No 526/2013 (Cybersecurity Act) (OJ L 151, 7.6.2019, p. 15). and referred to in the implementing acts referred to in paragraph 6 of this Article.
 > 3. For requirements referred to in paragraph 1 of this Article that are not relevant for cybersecurity, and, for requirements referred to in paragraph 1 of this Article that are relevant for cybersecurity, to the extent that cybersecurity certi […truncated by emendrix: 1858 characters omitted…]
 
-**INSERTED · Art. 5d — Publication of a list of certified European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5d — Publication of a list of certified European Digital Identity Wallets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -318,7 +318,7 @@ It further describes the Commission's role in establishing, publishing and maint
 > (e) arrangements for suspension or revocation of the electronic identification scheme or authentication or of the compromised parts concerned.
 > 3. On the basis of the information received pursuant to paragraph 1, the Commission shall establish, publish in the Official Journal of the European Union and maintain […truncated by emendrix: 1126 characters omitted…]
 
-**INSERTED · Art. 5e — Security breach of European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5e — Security breach of European Digital Identity Wallets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -336,7 +336,7 @@ It also directs the Commission to publish corresponding amendments to the list r
 > 2. If the security breach or compromise referred to in paragraph 1, first subparagraph, of this Article is not remedied within three months of the suspension, the Member State that provided the European Digital Identity Wallets shall withdraw European Digital Identity Wallets and revoke their validity. The Member State shall inform the users affected, the single points of contact designated pursuant to Article 46c(1), the relying parties and the Commission of the withdrawal accordingly.
 > 3. Where the security breach or com […truncated by emendrix: 883 characters omitted…]
 
-**INSERTED · Art. 5f — Cross-border reliance on European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5f — Cross-border reliance on European Digital Identity Wallets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -481,7 +481,7 @@ The article heading changed from "Security breach" to "Security breach of electr
 > 3. If the breach or compromise referred to in paragraph 1 is not remedied within three months of the suspension or revocation, the notifying Member State shall notify other Member States and the Commission of the withdrawal of the electronic identification scheme.
 > The Commission shall publish in the Official Journal of the European Union the corresponding amendments to the list referred to in Article 9(2) without undue delay.
 
-**INSERTED · Art. 11a — Cross-border identity matching** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 11a — Cross-border identity matching** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -551,7 +551,7 @@ Former paragraphs 5 and 6 on Member State cooperation and its components were re
 > (g) common operational security standards.
 > 5. Member States shall carry out peer reviews of the electronic identification schemes that fall within the scope of this Regulation and that are to be notified pursuant to Artic […truncated by emendrix: 1111 characters omitted…]
 
-**INSERTED · Art. 12a — Certification of electronic identification schemes** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12a — Certification of electronic identification schemes** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -569,7 +569,7 @@ The new text specifies that such certification is carried out under a cybersecur
 > 4. Notwithstanding paragraph 2, Member States may request, in accordance with that paragraph, additional information from a notifying Member State about electronic identification schemes or part thereof certified.
 > 5. The peer review of electronic identification schemes referred to in Article 12(5) shall not apply to electronic identification schemes or parts of such schemes certified in accordance with paragraph 1 of this Article. Member States may use a certificate or a statement of conformi […truncated by emendrix: 443 characters omitted…]
 
-**INSERTED · Art. 12b — Access to hardware and software features** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12b — Access to hardware and software features** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -724,7 +724,7 @@ Article 18, which set out rules on mutual assistance between supervisory bodies,
 > (c) providing the requested assistance would be incompatible with this Regulation.
 > 3. Where appropriate, Member States may authorise their respective supervisory bodies to carry out joint investigations in which staff from other Member States’ supervisory bodies is involved. The arrangements and procedures for such joint actions shall be agreed upon and established by the Member States concerned in accordance with their national law.
 
-**INSERTED · Art. 19a — Requirements for non-qualified trust service providers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 19a — Requirements for non-qualified trust service providers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -835,7 +835,7 @@ New paragraphs extend the revocation rules in paragraphs 3 and 4 to qualified el
 > (d) through the physical presence of the natural person or of an authorised representative of the legal person, by means of appropriate evidence and procedures, in accordance with national law.
 > 1b. The verification of the […truncated by emendrix: 7230 characters omitted…]
 
-**INSERTED · Art. 24a — Recognition of qualified trust services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24a — Recognition of qualified trust services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -987,7 +987,7 @@ Paragraphs 1 and 2 remain as they were, unchanged in wording from the earlier ve
 > 1a. Generating or managing electronic signature creation data or duplicating such signature creation data for back-up purposes shall be carried out only on behalf of the signatory, at the request of the signatory, and by a qualified trust service provider providing a qualified trust service for the management of a remote qualified electronic signature creation device.
 > 2. The Commission may, by means of implementing acts, establish reference numbers of standards for qualified electronic signature creation devices. Compliance with the requirements laid down in Annex II shall be presumed where a qualified electronic signature creation device meets those standards. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
-**INSERTED · Art. 29a — Requirements for a qualified service for the management of remote qualified electronic signature creation devices** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 29a — Requirements for a qualified service for the management of remote qualified electronic signature creation devices** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1105,7 +1105,7 @@ Paragraph 3 was changed from describing the Commission's establishing of referen
 > Compliance with the requirements laid down in the first subparagraph of this paragraph shall be presumed where the validation of qualified electronic signatures complies with the standards, specifications and procedures referred to in paragraph 3.
 > 2. The system used for validating the qualified electronic signature shall provide to the relying party the correct result of the validation process and shall allow the relying party to detect any […truncated by emendrix: 371 characters omitted…]
 
-**INSERTED · Art. 32a — Requirements for the validation of advanced electronic signatures based on qualified certificates** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 32a — Requirements for the validation of advanced electronic signatures based on qualified certificates** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1289,7 +1289,7 @@ The compliance-presumption sentence is correspondingly reworded so that meeting 
 > (b) the period of suspension shall be clearly indicated in the certificate database and the suspension status shall be visible, during the period of suspension, from the service providing information on the status of the certificate.
 > 6. By 21 May 2025, the Commission shall, by means of implementing acts, establish a list of reference standards and, where necessary, establish specifications and procedures for qualified certificates for electronic seals. Complian […truncated by emendrix: 293 characters omitted…]
 
-**INSERTED · Art. 39a — Requirements for a qualified service for the management of remote qualified electronic seal creation devices** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 39a — Requirements for a qualified service for the management of remote qualified electronic seal creation devices** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1301,7 +1301,7 @@ This provision is newly added and states that Article 29a applies mutatis mutand
 > Requirements for a qualified service for the management of remote qualified electronic seal creation devices
 > Article 29a shall apply mutatis mutandis to a qualified service for the management of remote qualified electronic seal creation devices.
 
-**INSERTED · Art. 40a — Requirements for the validation of advanced electronic seals based on qualified certificates** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 40a — Requirements for the validation of advanced electronic seals based on qualified certificates** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1430,7 +1430,7 @@ Paragraph 2 was changed from allowing the Commission to establish reference numb
 > 1b. Qualified certificates for website authentication shall not be subject to any mandatory requirements other than the requirements laid down in paragraph 1.
 > 2. By 21 May 2025, the Commission shall, by means of implementing acts, establish a list of reference standards and, where necessary, establish specifications and procedures for qualified certificates for website authentication, referred to in paragraph 1 of this Article. Those […truncated by emendrix: 109 characters omitted…]
 
-**INSERTED · Art. 45a — Cybersecurity precautionary measures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45a — Cybersecurity precautionary measures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1445,7 +1445,7 @@ A new Article 45a is added setting out cybersecurity precautionary measures for 
 > 3. Where a provider of a web-browser takes precautionary measures pursuant to paragraph 2, the provider of the web-browser shall notify its concerns in writing, without undue delay, together with a description of the measures taken to mitigate those concerns, to the Commission, the competent supervisory body, the entity to whom the certificate was issued and to the qualified trust service provider that issued that certificate or set of certificates. Upon receipt of such a notification, the competent supervisory body shall issue an acknowledgement of receipt to the provider of the web-browser in question.
 > 4. The competent supervisory body shall investigate the issues raised in the notification in accordance with Article 46b(4), point (k). Where the outcome of that investigation does not result in the withdrawal of the qualified status of the certificate, th […truncated by emendrix: 195 characters omitted…]
 
-**INSERTED · Art. 45b — Legal effects of electronic attestation of attributes** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45b — Legal effects of electronic attestation of attributes** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1461,7 +1461,7 @@ The new article further states that a qualified electronic attestation of attrib
 > 2. A qualified electronic attestation of attributes and attestations of attributes issued by, or on behalf of, a public sector body responsible for an authentic source shall have the same legal effect as lawfully issued attestations in paper form.
 > 3. An attestation of attributes issued by or on behalf of a public sector body responsible for an authentic source in one Member State shall be recognised as an attestation of attributes issued by or on behalf of a public sector body responsible for an authentic source in all Member States.
 
-**INSERTED · Art. 45c — Electronic attestation of attributes in public services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45c — Electronic attestation of attributes in public services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1475,7 +1475,7 @@ The new provision further states that when a Member State does allow such use, q
 > Electronic attestation of attributes in public services
 > Where an electronic identification using an electronic identification means and authentication is required under national law to access an online service provided by a public sector body, person identification data in the electronic attestation of attributes shall not substitute electronic identification using an electronic identification means and authentication for electronic identification unless specifically allowed by the Member State. In such a case, qualified electronic attestation of attributes from other Member States shall also be accepted.
 
-**INSERTED · Art. 45d — Requirements for qualified electronic attestation of attributes** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45d — Requirements for qualified electronic attestation of attributes** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1495,7 +1495,7 @@ The text itself states that the Commission is to adopt those implementing acts b
 > 4. Where a qualified electronic attestation of attributes has been revoked after initial issuance, it shall lose its validity from the moment of its revocation and its status shall not in any circumstances be reverted.
 > 5. By 21 November 2024, the Commission shall, by means of implementing acts, establish a list of reference standards and, where necessary, establish specifications and procedures for qualified electronic attestations of attributes. Those implementing acts shall be consistent with the implementing acts referred to in Article 5a(23) on the implementation of the European Digital Identity Wallet. They shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
-**INSERTED · Art. 45e — Verification of attributes against authentic sources** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45e — Verification of attributes against authentic sources** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1510,7 +1510,7 @@ It also requires the Commission, by 21 November 2024, to adopt implementing acts
 > 1. Member States shall ensure, within 24 months of the date of entry into force of the implementing acts referred to in Articles 5a(23) and 5c(6), that, at least for the attributes listed in Annex VI, wherever those attributes rely on authentic sources within the public sector, measures are taken to allow qualified trust service providers of electronic attestations of attributes to verify those attributes by electronic means at the request of the user, in accordance with Union or national law.
 > 2. By 21 November 2024, the Commission shall, taking into account relevant international standards, by means of implementing acts, establish a list of reference standards and, where necessary, establish specifications and procedures for the catalogue of attributes, as well as schemes for the attestation of attributes and verification procedures for qualified electronic attestations of attributes for the purposes of paragraph 1 of this Article. Those implementing acts shall be consistent with the implementing acts referred to in Article 5a(23) on the implementation of the European Digital Identity Wallet. They shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
-**INSERTED · Art. 45f — Requirements for electronic attestation of attributes issued by or on behalf of a public sector body responsible for an authentic source** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45f — Requirements for electronic attestation of attributes issued by or on behalf of a public sector body responsible for an authentic source** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1531,7 +1531,7 @@ The new article also addresses the reliability of issuing public sector bodies, 
 > 2. The Member State where public sector bodies referred to in Article 3, point (46), are established shall ensure that the public sector bodies that issue electronic attestations of attributes meet a level of reliability and trustworthiness equivalent to qualified trust service providers in accordance with Article 24.
 > 3. Member States shall notify public sector bodies referred to in […truncated by emendrix: 2307 characters omitted…]
 
-**INSERTED · Art. 45g — Issuing of electronic attestation of attributes to European Digital Identity Wallets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45g — Issuing of electronic attestation of attributes to European Digital Identity Wallets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1546,7 +1546,7 @@ It further states that providers of qualified electronic attestations of attribu
 > 1. Providers of electronic attestations of attributes shall provide European Digital Identity Wallet users with the possibility to request, obtain, store and manage the electronic attestation of attributes irrespective of the Member State where the European Digital Identity Wallet is provided.
 > 2. Providers of qualified electronic attestations of attributes shall provide an interface with European Digital Identity Wallets that are provided in accordance in Article 5a.
 
-**INSERTED · Art. 45h — Additional rules for the provision of electronic attestation of attributes services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45h — Additional rules for the provision of electronic attestation of attributes services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1562,7 +1562,7 @@ It further states that such personal data must be kept logically separate from o
 > 2. Personal data relating to the provision of electronic attestation of attributes services shall be kept logically separate from other data held by the provider of electronic attestation of attributes.
 > 3. Providers of qualified electronic attestation of attributes’ services shall implement the provision of such qualified trust services in a manner that is functionally separate from other services provided by them.
 
-**INSERTED · Art. 45i — Legal effect of electronic archiving services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45i — Legal effect of electronic archiving services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1577,7 +1577,7 @@ The new provision also states that data and documents preserved using a qualifie
 > 1. Electronic data and electronic documents preserved using an electronic archiving service shall not be denied legal effect or admissibility as evidence in legal proceedings on the sole ground that they are in electronic form or that they are not preserved using a qualified electronic archiving service.
 > 2. Electronic data and electronic documents preserved using a qualified electronic archiving service shall enjoy the presumption of their integrity and of their origin for the duration of the preservation period by the qualified trust service provider.
 
-**INSERTED · Art. 45j — Requirements for qualified electronic archiving services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45j — Requirements for qualified electronic archiving services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1597,7 +1597,7 @@ It also requires that report to be delivered reliably and efficiently and to bea
 > The report referred to in point (d) of the first subparagraph shall be provided in a reliable and efficient way and shall bear the qualified electronic signature or qualified electronic seal of the provider of the qualified electronic archiving service.
 > 2. By 21 May 2025, the Commission shall, by means of implementing acts, establish a list of reference standards and, where necessary, establish specifications and procedures for quali […truncated by emendrix: 351 characters omitted…]
 
-**INSERTED · Art. 45k — Legal effects of electronic ledgers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45k — Legal effects of electronic ledgers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1612,7 +1612,7 @@ It also states that data records held in a qualified electronic ledger benefit f
 > 1. An electronic ledger shall not be denied legal effect or admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements for qualified electronic ledgers.
 > 2. Data records contained in a qualified electronic ledger shall enjoy the presumption of their unique and accurate sequential chronological ordering and of their integrity.
 
-**INSERTED · Art. 45l — Requirements for qualified electronic ledgers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45l — Requirements for qualified electronic ledgers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1632,7 +1632,7 @@ It also provides that compliance with those requirements is presumed where a led
 > 2. Compliance with the requirements laid down in paragraph 1 shall be presumed where an electronic ledger complies with the standards, specifications and procedures referred to in paragraph 3.
 > 3. By 21 May 2025, the Commission shall, by means of implementing acts, establish a list of reference standards and, where necessary, establish specifications and procedures for the requirements laid down in paragraph 1 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(2).
 
-**INSERTED · Art. 46a — Supervision of the European Digital Identity Wallet Framework** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 46a — Supervision of the European Digital Identity Wallet Framework** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1653,7 +1653,7 @@ The text also directs the Commission to adopt implementing acts establishing for
 > 4. The tasks of the supervisory bodies designated pursuant to paragraph 1 shall include, in particular, the following:
 > (a) to cooperate with other supervisory bodies and to p […truncated by emendrix: 3215 characters omitted…]
 
-**INSERTED · Art. 46b — Supervision of trust services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 46b — Supervision of trust services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1672,7 +1672,7 @@ It did not exist in the earlier version of the text. [Art. 46b, v2](https://eur-
 > (a) to supervise qualified trust service providers established in the territory of the designating Member State and to ensure, by means of ex ante and ex post supervisory activities, that those qualified trust service providers and the qualified trust services that they provide meet the requirements laid down in this Regulation;
 > (b) to take action, if necessary, in relation to non-qualified trust service providers established in the territory of the designating Member State, by means of ex post supervisory activities, when informed that those non-qualified trust service providers or the trust services they provide allegedly do not mee […truncated by emendrix: 3636 characters omitted…]
 
-**INSERTED · Art. 46c — Single points of contact** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 46c — Single points of contact** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1689,7 +1689,7 @@ It sets out that this contact point liaises to facilitate cross-border cooperati
 > 3. Each Member State shall make public and, without undue delay, notify to the Commission the names and the addresses of the single point of contact designated pursuant to paragraph 1 and any subsequent change thereto.
 > 4. The Commission shall publish a list of the single points of contact notified pursuant to paragraph 3.
 
-**INSERTED · Art. 46d — Mutual assistance** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 46d — Mutual assistance** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1709,7 +1709,7 @@ The provision also lists grounds on which a supervisory body may refuse a reques
 > The arrangements and procedures for joint actions under the first subparagraph shall be agreed upon and established by the Member States concerned in accordance with their national law.
 > 3. A supervisory body to which a request for assistance is addressed may refuse […truncated by emendrix: 619 characters omitted…]
 
-**INSERTED · Art. 46e — The European Digital Identity Cooperation Group** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 46e — The European Digital Identity Cooperation Group** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1758,7 +1758,7 @@ In the earlier version these same paragraphs referred only to Article 30(4). [Ar
 > 4. As soon as it adopts a delegated act, the Commission shall notify it simultaneously to the European Parliament and to the Council.
 > 5. A delegated act adopted pursuant to Article 5c(7), Article 24(4b) or Article 30(4) shall enter into force only if no objection has been expressed either by the European Parliament or the Council within a period of two months of notification of that act to the European Parliament and the Council or if, before the expiry of that period, the European Parliament and the Council have both informed the Commission that they will not object. That period shall be extended by two months at the initiative of the European Par […truncated by emendrix: 26 characters omitted…]
 
-**INSERTED · Art. 48a — Reporting requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48a — Reporting requirements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -1992,7 +1992,7 @@ Point (j) changes from referring only to the location of the certificate validit
 > (f) details of the beginning and end of the certificate’s period of validity;
 > (g) the certificate identity code, […truncated by emendrix: 507 characters omitted…]
 
-**INSERTED · Annex V — REQUIREMENTS FOR QUALIFIED ELECTRONIC ATTESTATION OF ATTRIBUTES** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex V — REQUIREMENTS FOR QUALIFIED ELECTRONIC ATTESTATION OF ATTRIBUTES** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -2014,7 +2014,7 @@ Annex V is newly added and sets out a list of items that a qualified electronic 
 > (g) the qualified electronic signature or qualified electronic seal of the issuing qualified trust service provider;
 > (h) the location where the certificate supporting the qualified electronic signature or qualified electronic seal referred to in p […truncated by emendrix: 170 characters omitted…]
 
-**INSERTED · Annex VI — MINIMUM LIST OF ATTRIBUTES** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex VI — MINIMUM LIST OF ATTRIBUTES** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
@@ -2039,7 +2039,7 @@ It states that, pursuant to Article 45e, Member States shall ensure that measure
 > 10. Public permits and licences;
 > 11. For legal persons, financial and company data.
 
-**INSERTED · Annex VII — REQUIREMENTS FOR ELECTRONIC ATTESTATION OF ATTRIBUTES ISSUED BY OR ON BEHALF OF A PUBLIC BODY RESPONSIBLE FOR AN AUTHENTIC SOURCE** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex VII — REQUIREMENTS FOR ELECTRONIC ATTESTATION OF ATTRIBUTES ISSUED BY OR ON BEHALF OF A PUBLIC BODY RESPONSIBLE FOR AN AUTHENTIC SOURCE** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1183`
 
