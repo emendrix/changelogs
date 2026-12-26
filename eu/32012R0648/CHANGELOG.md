@@ -2138,7 +2138,7 @@ In section IV, points (g) and (h) are reworded to refer to margin simulation at 
 
 ---
 
-**INSERTED · Art. 6b — Suspension of clearing obligation in the case of resolution** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 6b — Suspension of clearing obligation in the case of resolution** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0023`
 
@@ -2270,7 +2270,7 @@ The new paragraph also states that clients shall be provided with sufficiently d
 > 4. A CCP shall publicly disclose the operational and technical requirements relating to the communication protocols covering content and message formats it uses to interact with third parties, including the operational and technical requirements referred to in Article 7.
 > 5. A CCP shall publicly disclose any breaches by clearing members of the criteria referred to in Article 37(1) and the requirements laid down in paragraph 1 of this Article, except where the competent authority, after consulting ESMA, consi […truncated by emendrix: 1499 characters omitted…]
 
-**INSERTED · Art. 45a — Temporary restrictions in the case of a significant non-default event** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45a — Temporary restrictions in the case of a significant non-default event** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0023`
 
