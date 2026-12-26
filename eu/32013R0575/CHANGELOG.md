@@ -15605,7 +15605,7 @@ The introductory wording of paragraph 1 now specifies that the waivable requirem
 > Member States may maintain and make use of existing national legislation regarding the application of the waiver referred to in the first subparagraph as long as it does not conflict with this Regulation or Directive 2013/36/EU.
 > 2. Where the competent authorities are satisfied that the conditions set out in paragraph 1 are met, and where the liabilities or commitments of the central body are entirely guaranteed by the affiliated institutions, the competent authoriti […truncated by emendrix: 94 characters omitted…]
 
-**INSERTED · Art. 10a — Application of prudential requirements on a consolidated basis where investment firms are parent undertakings** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 10a — Application of prudential requirements on a consolidated basis where investment firms are parent undertakings** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2033`
 
@@ -15910,7 +15910,7 @@ Paragraph 3 now also refers to a derogation as laid down in Article 6 of Regulat
 > where the subsidiary is an investment firm, the sum of the requirement laid down in Article 11 of Regulation (EU) 2019/2033, the specific own funds requirements referred to in point (a) of Article 39(2) of Directive (EU) 2019/2034, and any additional local supervisory regulations in third countries;
 > (ii) the amount of own funds that relates to the subsidiary that is required on a consolidated basis to meet the sum of the requirement laid down in point (c) of Article 92(1) of this Regulation, the requirements referred to in Articles 458 and 459 of this Regulation, the […truncated by emendrix: 1311 characters omitted…]
 
-**INSERTED · Art. 88a — Qualifying eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 88a — Qualifying eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -16393,7 +16393,7 @@ Paragraphs 2 and 3 add rules for institutions lacking such sufficient informatio
 > Institutions shall carry out the calculations referred to in the first subparagraph in accordance with the methods set out in this Chapter, in Chapter 5, and in Section 3, 4 or 5 of Chapter 6 of this Title.
 > 3. By way of derogation fro […truncated by emendrix: 1304 characters omitted…]
 
-**INSERTED · Art. 132b — Exclusions from the approaches for calculating risk-weighted exposure amounts of CIUs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 132b — Exclusions from the approaches for calculating risk-weighted exposure amounts of CIUs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -16408,7 +16408,7 @@ The new article also lets institutions exclude from those Article 132 calculatio
 > 1. Institutions may exclude from the calculations referred to in Article 132 Common Equity Tier 1, Additional Tier 1, Tier 2 instruments and eligible liabilities instruments held by a CIU which institutions shall deduct in accordance with Article 36(1) and Articles 56, 66 and 72e respectively.
 > 2. Institutions may exclude from the calculations referred to in Article 132 exposures in the form of units or shares in CIUs referred to in points (g) and (h) of Article 150(1) and instead apply the treatment set out in Article 133 to those exposures.
 
-**INSERTED · Art. 132c — Treatment of off-balance-sheet exposures to CIUs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 132c — Treatment of off-balance-sheet exposures to CIUs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -16901,7 +16901,7 @@ The wording on the credit assessment timing is rephrased, now stating the assess
 > 3. By way of derogation from paragraph 2 of this Article, the eligible providers of unfunded credit protection listed in point (g) of Article 201(1), shall have been assigned a credit assessment by a recognised ECAI which was credit quality step 2 or above at the time the credit protection was first recognised and is currently credit quality step 3 or above.
 > Institutions which are allowed to apply the IRB Approach to a direct exposure to the protection provider may assess eligibility in accordance with the first subparagraph based on the equivalence of the PD for the protection provider […truncated by emendrix: 4155 characters omitted…]
 
-**INSERTED · Art. 269a — Treatment of non-performing exposures (NPE) securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 269a — Treatment of non-performing exposures (NPE) securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0558`
 
@@ -17036,7 +17036,7 @@ A new paragraph 7 is inserted permitting perfectly matching OTC derivative contr
 > (a) Articles 233 to 236;
 > (b) in accordance with Article 153(3), or Article 183, where permission has been granted i […truncated by emendrix: 3575 characters omitted…]
 
-**INSERTED · Art. 273a — Conditions for using simplified methods for calculating the exposure value** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 273a — Conditions for using simplified methods for calculating the exposure value** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17057,7 +17057,7 @@ The article also specifies how the size of derivative business is to be calculat
 > 3. For the purposes of paragraphs 1 and 2, institutions shall calculate the size of their on- and off-balance-sheet derivative business on the basis of data as of the last day of each month in accordance with the following requirements:
 > (a) derivative positions shall be valued at their market values on that given date; where the market value of a position is not available on a given date, institutions shall take a fair value for the position on that date; where the market value and fair value of a position are not available on a […truncated by emendrix: 1321 characters omitted…]
 
-**INSERTED · Art. 273b — Non-compliance with the conditions for using simplified methods for calculating the exposure value of derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 273b — Non-compliance with the conditions for using simplified methods for calculating the exposure value of derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17267,7 +17267,7 @@ The former paragraphs on the sizing of risk positions for linear transactions, d
 > 4. Notwithstanding paragraphs 1, 2 and 3, when mapping transactions to the risk categories listed in paragraph 1, institutions shall apply the following requirements:
 > (a) where the primar […truncated by emendrix: 1144 characters omitted…]
 
-**INSERTED · Art. 277a — Hedging sets** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 277a — Hedging sets** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17413,7 +17413,7 @@ Paragraph 2 defines what constitutes a long position and a short position in the
 > T
 > the expiry date of the option; for options which can be exercised at one future date only, the expiry date is equal to that date; for options which can be exercised at multiple future dates, the expiry date is equal to the latest of those dates; the expiry date shall be expressed in years using the relevant business day convention; a […truncated by emendrix: 3380 characters omitted…]
 
-**INSERTED · Art. 279b — Adjusted notional amount** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 279b — Adjusted notional amount** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17439,7 +17439,7 @@ It also specifies how the notional amount or number of units of the underlying i
 > Where a transaction involves one or more contractual future dates on which the institution or the counterparty may decide to terminate the transaction prior to its contractual maturity, the start date of a transaction shall be equal to the earliest of the following:
 > (i) the date or the earliest of the […truncated by emendrix: 5090 characters omitted…]
 
-**INSERTED · Art. 279c — Maturity Factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 279c — Maturity Factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17510,7 +17510,7 @@ The prior calculation methodology and its formulas for notional value, delta equ
 > 5 for the hedging sets established in accordance with point (a) of Article 277a(2)
 > 0,5 for the hedging sets established in accordance with point (b) of Article 277a(2)
 
-**INSERTED · Art. 280a — Interest rate risk category add-on** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 280a — Interest rate risk category add-on** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17547,7 +17547,7 @@ It also sets out how transactions within a hedging set are mapped to one of thre
 > 3 > 5
 > Institutions shall then calculate the effective notional amount of hedging set j in accordance with the following […truncated by emendrix: 297 characters omitted…]
 
-**INSERTED · Art. 280b — Foreign exchange risk category add-on** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 280b — Foreign exchange risk category add-on** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17579,7 +17579,7 @@ It further specifies the calculation for each hedging set using a supervisory fa
 > l
 > the index that denotes the risk position.
 
-**INSERTED · Art. 280c — Credit risk category add-on** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 280c — Credit risk category add-on** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17602,7 +17602,7 @@ Article 280c is newly added, setting out how institutions establish credit refer
 > the credit risk category add-on for hedging set j calculated in accordance with paragraph 3.
 > 3. Institutions shall calculate the cr […truncated by emendrix: 3290 characters omitted…]
 
-**INSERTED · Art. 280d — Equity risk category add-on** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 280d — Equity risk category add-on** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17627,7 +17627,7 @@ The text specifies distinct rules and correlation and supervisory factor values 
 > the equity risk category add-on for hedging set j calculated in accordance with paragraph 3.
 > 3. Institutions […truncated by emendrix: 1556 characters omitted…]
 
-**INSERTED · Art. 280e — Commodity risk category add-on** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 280e — Commodity risk category add-on** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -17650,7 +17650,7 @@ It also allows competent authorities to require an institution significantly exp
 > 2. For the purpose of calculating the add-on for a commodity hedging set of a given netting set in accordance with paragraph 4, institutions shall establish the relevant commodity reference types of each hedging set. Commodity derivative transactions shall be assigned to the same commodity reference type only where the underlying commodity instrument of those transactions has the same nature, irrespective of the delivery location and quality of the commodity instrument.
 > 3. By way of derogation from paragraph 2, competent authorities may require an institution which is significantly exposed to the basis risk of different positions sharing the same nature as referred to in paragraph 2 to establish the commodity reference types for those positions using more characteristics than just the nature of the underlying commodity instrument. In such a situation, commodity derivative transactions shall be assigned the same commodity reference type only where they share those char […truncated by emendrix: 1366 characters omitted…]
 
-**INSERTED · Art. 280f — Other risks category add-on** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 280f — Other risks category add-on** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19081,7 +19081,7 @@ The same point also changed the reference to who may withdraw and request paymen
 > 2. The liquidity inflows shall be measured over the next 30 days. They shall comprise only contractual inflows from exposures that are not past due and for which the institution has no reason to expect non-performance within the 30-day time horizon. Liquidity inflows shall be reported in full with the following inflows reported separately:
 > (a) monies due from customers th […truncated by emendrix: 4867 characters omitted…]
 
-**INSERTED · Art. 428a — Application on a consolidated basis** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428a — Application on a consolidated basis** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2033`, `32019R0876`
 
@@ -19098,7 +19098,7 @@ A new Article 428a has been added, setting out rules for applying the net stable
 > (b) the liabilities and own funds of a subsidiary having its head office in a third country which are subject to available stable funding factors under the net stable funding requirement set out in the national law of that third country that are lower than those specified in Chapter 3 shall be subject to consolidation in accordance with the lower factors specified in the national law of that third country;
 > (c) third-country assets which meet the requirements laid down in the delegated act referred to in Article 460(1) and which are held by a subsidiary having its head office in a third country shall not be recognised as liquid assets for consolidation purposes where they do not qualify as liquid assets under the national law of that third country which sets out the liquidity coverage requirement.
 
-**INSERTED · Art. 428b — The net stable funding ratio** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428b — The net stable funding ratio** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19115,7 +19115,7 @@ The text also sets out consequences when the ratio falls or is expected to fall 
 > 3. Where, at any time, the net stable funding ratio of an institution has fallen below 100 %, or can be reasonably expected to fall below 100 %, the requirement laid down in Article 414 shall apply. The institution shall aim to restore its net stable funding ratio to the level referred to in paragraph 2 of this Article. Competent authorities shall assess the reasons for the institution's failure to comply with paragraph 2 of this Article before taking any supervisory measures.
 > 4. Institutions shall calculate and monitor their net stable funding ratio in the reporting currency for all their transactions, irrespective of their actual currency denomination, and separately for their transactions denominated in each of the currencies that is subject to separate reporting in accordance with Article 415 […truncated by emendrix: 1404 characters omitted…]
 
-**INSERTED · Art. 428c — Calculation of the net stable funding ratio** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428c — Calculation of the net stable funding ratio** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19132,7 +19132,7 @@ It further specifies that institutions apply stable funding factors from Chapter
 > 3. Institutions shall not double count required stable funding and available stable funding.
 > Unless otherwise specified in this Title, where an item can be allocated to more than one required stable funding category, it shall be allocated to the required stable funding category that produces the greatest contractual required stable funding for that item.
 
-**INSERTED · Art. 428d — Derivative contracts** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428d — Derivative contracts** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19151,7 +19151,7 @@ It did not exist in the earlier version of the text and appears here for the fir
 > 5. Cash received as collateral to mitigate the exposure of a derivative position shall be treated as such and shall not be treated as deposits to which Chapter 3 applies.
 > 6. Competent authorities […truncated by emendrix: 901 characters omitted…]
 
-**INSERTED · Art. 428e — Netting of secured lending transactions and capital market-driven transactions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428e — Netting of secured lending transactions and capital market-driven transactions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19163,7 +19163,7 @@ This is a newly added provision setting out that assets and liabilities arising 
 > Netting of secured lending transactions and capital market-driven transactions
 > Assets and liabilities resulting from securities financing transactions with a single counterparty shall be calculated on a net basis, provided that those assets and liabilities comply with the netting conditions set out in Article 429b(4).
 
-**INSERTED · Art. 428f — Interdependent assets and liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428f — Interdependent assets and liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19185,7 +19185,7 @@ It also lists specific products and services, such as centralised regulated savi
 > 2. Assets and liabilities shall be considered to meet the conditions set out in paragraph 1 and be considered as interdependent where they are directly linked to the following products or services:
 > (a) centralised regulated savings, provided that institutions are legally required to transfer regulated deposits to a centralised fund which is set up and controlled by the central government of a Member State and which provides loans to promote public interes […truncated by emendrix: 1597 characters omitted…]
 
-**INSERTED · Art. 428g — Deposits in institutional protection schemes and cooperative networks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428g — Deposits in institutional protection schemes and cooperative networks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19201,7 +19201,7 @@ It sets out that the depositing institution applies the required stable funding 
 > (a) the depositing institution shall apply the required stable funding factor under Section 2 of Chapter 4, depending on the treatment of those sight deposits as level 1, level 2A or level 2B assets pursuant to the delegated act referred to in Article 460(1) and depending on the relevant haircut applied to those sight deposits for the calculation of the liquidity coverage ratio;
 > (b) the central institution receiving the deposit shall apply the corresponding symmetric available stable funding factor.
 
-**INSERTED · Art. 428h — Preferential treatment within a group or within an institutional protection scheme** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428h — Preferential treatment within a group or within an institutional protection scheme** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19223,7 +19223,7 @@ It lists the categories of qualifying counterparties, the conditions relating to
 > (b) there are reasons to expect that the liability or committed credit or liquidity facility received by the institution constitutes a more stable source of funding, or that the asset or committed credit or liquidity facility granted by the institution requires less stable funding over the one-year horizon of the net stable funding ratio than the same liability, asset or committed credit or liquidity facility received or granted by other counterparties;
 > (c) the counterparty applies a required stable fund […truncated by emendrix: 1110 characters omitted…]
 
-**INSERTED · Art. 428i — Calculation of the amount of available stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428i — Calculation of the amount of available stable funding** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19238,7 +19238,7 @@ It also states that bonds and other debt securities issued by the institution, s
 > Unless otherwise specified in this Chapter, the amount of available stable funding shall be calculated by multiplying the accounting value of various categories or types of liabilities and own funds by the available stable funding factors to be applied under Section 2. The total amount of available stable funding shall be the sum of the weighted amounts of liabilities and own funds.
 > Bonds and other debt securities that are issued by the institution, sold exclusively in the retail market, and held in a retail account, may be treated as belonging to the appropriate retail deposit category. Limitations shall be in place, such that those instruments cannot be bought and held by parties other than retail customers.
 
-**INSERTED · Art. 428j — Residual maturity of a liability or of own funds** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428j — Residual maturity of a liability or of own funds** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19255,7 +19255,7 @@ It covers treatment of options, deposits with fixed notice periods, term deposit
 > 3. Institutions shall treat deposits with fixed notice periods in accordance with their notice period, and shall treat term deposits in accordance with their residual maturity. By way of derogation from paragraph 2 of this Article, institutions shall not take into account options for early withdrawals where the depositor has to pay a material penalty for early withdrawals which occur in less than one year, such penalty being laid down in the delegated act referred to in Article 460(1), to determine the residual maturity of term retail deposits.
 > 4. In order to determine the available stable funding factors to be applied under Se […truncated by emendrix: 350 characters omitted…]
 
-**INSERTED · Art. 428k — 0 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428k — 0 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19276,7 +19276,7 @@ This is an entirely new article establishing a 0% available stable funding facto
 > (a) trade date payables arising from purchases of financial instruments, of foreign currencies and of commodities, that are expected to settle within the standard settlement cycle or period that is customary for the relevant exchange or type of transactions, or that have failed to settle but are nonetheless expected to settle;
 > (b) liabilities that a […truncated by emendrix: 1412 characters omitted…]
 
-**INSERTED · Art. 428l — 50 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428l — 50 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19303,7 +19303,7 @@ The listed categories include certain operational deposits, liabilities with a r
 > (iii) financial customers;
 > (d) any other liabilities with a residual maturity of a minimum of six months but less than one year not referred to in Articles 428m, 428n and 428o.
 
-**INSERTED · Art. 428m — 90 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428m — 90 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19315,7 +19315,7 @@ This is a newly inserted article setting a 90% available stable funding factor f
 > 90 % available stable funding factor
 > Sight retail deposits, retail deposits with a fixed notice period of less than one year and term retail deposits having a residual maturity of less than one year that fulfil the relevant criteria for other retail deposits set out in the delegated act referred to in Article 460(1) shall be subject to a 90 % available stable funding factor.
 
-**INSERTED · Art. 428n — 95 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428n — 95 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19327,7 +19327,7 @@ A new Article 428n is added, setting a 95% available stable funding factor for s
 > 95 % available stable funding factor
 > Sight retail deposits, retail deposits with a fixed notice period of less than one year and term retail deposits having a residual maturity of less than one year that fulfil the relevant criteria for stable retail deposits set out in the delegated act referred to in Article 460(1) shall be subject to a 95 % available stable funding factor.
 
-**INSERTED · Art. 428o — 100 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428o — 100 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19344,7 +19344,7 @@ Article 428o is a newly added provision setting out that certain liabilities, ca
 > (d) any other capital instruments of the institution with a residual maturity of one year or more, excluding any instruments with explicit or embedded options that, if exercised, would reduce the effective residual maturity to less than one year;
 > (e) any other secured and unsecured borrowings and liabilities with a residual maturity of one year or more, including term deposits, unless otherwise specified in Articles 428k to 428n.
 
-**INSERTED · Art. 428p — Calculation of the amount of required stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428p — Calculation of the amount of required stable funding** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19361,7 +19361,7 @@ It also lays out rules for treating borrowed, lent, encumbered and unencumbered 
 > Assets that institutions have borrowed, including in securities financing transactions, shall be subject to the required stable funding factors to be applied under Section 2 where those assets are not accounted for on the balance sheet of the institution but the institution does have beneficial ownership of the assets.
 > 3. Assets that institutions have lent, including in securities financing transactions over which the institution retains beneficial ownership, shall be considered as encumbered assets for the purposes of this Chapter and shall be subject to the required stable funding factors to be applied under Section 2, even where the assets do not remain on the balance sheet of the instit […truncated by emendrix: 5703 characters omitted…]
 
-**INSERTED · Art. 428q — Residual maturity of an asset** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428q — Residual maturity of an asset** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19375,7 +19375,7 @@ This provision is entirely new text, setting out how institutions are to determi
 > 2. Institutions shall treat assets that have been segregated in accordance with Article 11(3) of Regulation (EU) No 648/2012 in accordance with the underlying exposure of those assets. Institutions shall, however, subject those assets to higher required stable funding factors, depending on the term of encumbrance to be determined by the competent authorities, who shall consider whether the institution is able to freely dispose of or exchange such assets and shall consider the term of the liabilities to the institutions' customers to whom that segregation requirement relates.
 > 3. When calculating the residual maturity of an asset, institutions shall take options into account, based on the assumption that the issuer or counterparty will exercise any option to extend the maturity of an asset. For options that are exercisable at the discretion of the institution, the institution and competent authorities shall take into account reputational factors that may limit the institution's ability not to exercise the option, in particular markets' and clients' expectations that the institution should extend the maturity of certain assets at their maturity […truncated by emendrix: 441 characters omitted…]
 
-**INSERTED · Art. 428r — 0 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428r — 0 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19395,7 +19395,7 @@ It also newly allows competent authorities, with the relevant central bank's agr
 > (e) trade date receivables arising from sales of financial instruments, foreign currencies or commodities that are expected to settle within the standard settlement cycle or period that is customary for the relevant exchange or type of transaction, or that have failed to settle but are nonetheless expected to settle;
 > (f) assets that are categorised […truncated by emendrix: 1450 characters omitted…]
 
-**INSERTED · Art. 428s — 5 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428s — 5 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19415,7 +19415,7 @@ It also states that institutions are to apply a 5% required stable funding facto
 > Institutions shall take the monies due referred to in point (b) of the first subparagraph of this paragraph into account on a net basis where Article 428e applies.
 > 2. For all netting sets of derivative contracts, institutions shall apply a 5 % required stable funding factor to the absolute fair value of those netting sets of derivative contracts, gross of any collateral posted, where those netting sets have a negative fair value. For the purposes of this paragraph, institutions shall determine […truncated by emendrix: 140 characters omitted…]
 
-**INSERTED · Art. 428t — 7 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428t — 7 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19429,7 +19429,7 @@ The text specifies that this 7% factor applies irrespective of whether those ass
 > 7 % required stable funding factor
 > Unencumbered assets that are eligible as level 1 extremely high quality covered bonds pursuant to the delegated act referred to in Article 460(1) shall be subject to a 7 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428u — 7,5 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428u — 7,5 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19441,7 +19441,7 @@ This is a newly added article specifying that trade finance off-balance-sheet re
 > 7,5 % required stable funding factor
 > Trade finance off-balance-sheet related products as referred to in Annex I with a residual maturity of at least six months but less than one year shall be subject to a 7,5 % required stable funding factor.
 
-**INSERTED · Art. 428v — 10 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428v — 10 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19458,7 +19458,7 @@ The categories cover monies due from transactions with financial customers of le
 > (b) trade finance on-balance-sheet related products with a residual maturity of less than six months;
 > (c) trade finance off-balance-sheet related products as referred to in Annex I with a residual maturity of one year or more.
 
-**INSERTED · Art. 428w — 12 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428w — 12 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19472,7 +19472,7 @@ The provision states this factor applies regardless of whether the shares or uni
 > 12 % required stable funding factor
 > Unencumbered shares or units in CIUs that are eligible for a 12 % haircut for the calculation of the liquidity coverage ratio in accordance with the delegated act referred to in Article 460(1) shall be subject to a 12 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428x — 15 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428x — 15 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19484,7 +19484,7 @@ This is a new provision setting a 15% required stable funding factor for unencum
 > 15 % required stable funding factor
 > Unencumbered assets that are eligible as level 2A assets pursuant to the delegated act referred to in Article 460(1) shall be subject to a 15 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428y — 20 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428y — 20 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19498,7 +19498,7 @@ The text specifies that this factor applies regardless of whether such shares or
 > 20 % required stable funding factor
 > Unencumbered shares or units in CIUs that are eligible for a 20 % haircut for the calculation of the liquidity coverage ratio in accordance with the delegated act referred to in Article 460(1) shall be subject to a 20 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428z — 25 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428z — 25 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19512,7 +19512,7 @@ The text specifies that this 25 % factor applies regardless of whether such secu
 > 25 % required stable funding factor
 > Unencumbered level 2B securitisations pursuant to the delegated act referred to in Article 460(1) shall be subject to a 25 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428aa — 30 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428aa — 30 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19528,7 +19528,7 @@ The text specifies that these assets receive this factor regardless of whether t
 > (a) unencumbered high quality covered bonds pursuant to the delegated act referred to in Article 460(1), regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act;
 > (b) unencumbered shares or units in CIUs that are eligible for a 30 % haircut for the calculation of the liquidity coverage ratio in accordance with the delegated act referred to in Article 460(1), regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428ab — 35 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ab — 35 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19544,7 +19544,7 @@ The text specifies that both categories are covered regardless of whether they m
 > (a) unencumbered level 2B securitisations pursuant to the delegated act referred to in Article 460(1), regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act;
 > (b) unencumbered shares or units in CIUs that are eligible for a 35 % haircut for the calculation of the liquidity coverage ratio pursuant to the delegated act referred to in Article 460(1), regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428ac — 40 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ac — 40 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19558,7 +19558,7 @@ The text specifies that this factor applies regardless of whether those shares o
 > 40 % required stable funding factor
 > Unencumbered shares or units in CIUs that are eligible for a 40 % haircut for the calculation of the liquidity coverage ratio pursuant to the delegated act referred to in Article 460(1) shall be subject to a 40 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428ad — 50 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ad — 50 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19580,7 +19580,7 @@ This is a newly inserted provision setting out a list of asset categories that a
 > (vi) credit unions authorised by a competent authority, personal investment companies and clients that are deposit brokers to the extent that those assets do not fall under point (b) of this paragraph;
 > (d) monies due from transactions with a residual maturity of at least six months but less than one […truncated by emendrix: 780 characters omitted…]
 
-**INSERTED · Art. 428ae — 55 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ae — 55 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19592,7 +19592,7 @@ This is a new article assigning a 55% required stable funding factor to unencumb
 > 55 % required stable funding factor
 > Unencumbered shares or units in CIUs that are eligible for a 55 % haircut for the calculation of the liquidity coverage ratio in accordance with the delegated act referred to in Article 460(1) shall be subject to a 55 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428af — 65 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428af — 65 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19608,7 +19608,7 @@ The first category covers loans secured by residential property mortgages or ful
 > (a) unencumbered loans secured by mortgages on residential property or unencumbered residential loans fully guaranteed by an eligible protection provider as referred to in point (e) of Article 129(1) with a residual maturity of one year or more, provided that those loans are assigned a risk weight of 35 % or less in accordance with Chapter 2 of Title II of Part Three;
 > (b) unencumbered loans with a residual maturity of one year or more, excluding loans to financial customers and loans referred to in Articles 428r to 428ad, provided that those loans are assigned a risk weight of 35 % or less in accordance with Chapter 2 of Title II of Part Three.
 
-**INSERTED · Art. 428ag — 85 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ag — 85 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19625,7 +19625,7 @@ This is a newly inserted article listing specific categories of assets and off-b
 > (d) trade finance on-balance-sheet related products, with a residual maturity of one year or more;
 > (e) unencumbered securities with a residual maturity of one year or more that are not in default in accordance with Article 178 and that are not eligible as liquid assets pursuant to the delegated act refe […truncated by emendrix: 550 characters omitted…]
 
-**INSERTED · Art. 428ah — 100 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ah — 100 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19645,7 +19645,7 @@ It also sets out a calculation methodology applying a 100% factor to the positiv
 > (a) variation margin received by institutions from their counterparties shall be deducted from the fair value of a netting set with positive fair value where the collateral received as variation margin qualifies as a level 1 asset pursuant to the delegated act referred to in Article 460(1), excluding extremely high quality covered bonds specified in that delegated act, and where institutions are legally entitled and operationally able to reuse that collateral;
 > (b) all variation margin posted by institutions with their counter […truncated by emendrix: 88 characters omitted…]
 
-**INSERTED · Art. 428ai — Derogation for small and non-complex institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ai — Derogation for small and non-complex institutions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19660,7 +19660,7 @@ It also permits a competent authority to require a small and non-complex institu
 > By way of derogation from Chapters 3 and 4, small and non-complex institutions may choose, with the prior permission of their competent authority, to calculate the ratio between an institution's available stable funding as referred to in Chapter 6, and the institution's required stable funding as referred to in Chapter 7, expressed as a percentage.
 > A competent authority may require a small and non-complex institution to comply with the net stable funding requirement based on an institution's available stable funding as referred to in Chapter 3 and the required stable funding as referred to in Chapter 4 where it considers that the simplified methodology is not adequate to capture the funding risks of that institution.
 
-**INSERTED · Art. 428aj — Simplified calculation of the amount of available stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428aj — Simplified calculation of the amount of available stable funding** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19675,7 +19675,7 @@ It also adds a provision allowing certain bonds and debt securities issued by th
 > 1. Unless otherwise specified in this Chapter, the amount of available stable funding shall be calculated by multiplying the accounting value of various categories or types of liabilities and own funds by the available stable funding factors to be applied under Section 2. The total amount of available stable funding shall be the sum of the weighted amounts of liabilities and own funds.
 > 2. Bonds and other debt securities that are issued by the institution, sold exclusively in the retail market, and held in a retail account, may be treated as belonging to the appropriate retail deposit category. Limitations shall be in place, such that those instruments cannot be bought and held by parties other than retail customers.
 
-**INSERTED · Art. 428ak — Residual maturity of a liability or own funds** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ak — Residual maturity of a liability or own funds** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19692,7 +19692,7 @@ It covers treatment of options, notice-period and term deposits, and the splitti
 > 3. Institutions shall treat deposits with fixed notice periods in accordance with their notice period, and shall treat term deposits in accordance with their residual maturity. By way of derogation from paragraph 2 of this Article, institutions shall not take into account options for early withdrawals where the depositor has to pay a material penalty for early withdrawals which occur in less than one year, such penalty being laid down in the delegated act referred to in Article 460(1), to determine the residual maturity of term retail deposits.
 > 4. In order to determine the available stable funding factors to be applied under Sect […truncated by emendrix: 333 characters omitted…]
 
-**INSERTED · Art. 428al — 0 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428al — 0 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19715,7 +19715,7 @@ It also lists other liabilities subject to the 0% factor, including certain trad
 > (b) liabilities that are categorised as being interdependent with assets in accordance with Article 428f;
 > (c) liabilities with a residual maturity of less than one year prov […truncated by emendrix: 1278 characters omitted…]
 
-**INSERTED · Art. 428am — 50 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428am — 50 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19737,7 +19737,7 @@ The list covers operational deposits meeting criteria set in a delegated act und
 > (v) non-financial corporate customers;
 > (vi) credit unions authorised by a competent authority, personal investment companies and clients that are deposit brokers, with the exception of deposits received, that fulfil the criteria for operational deposits as set out in the delegated act referred to in Article 460(1).
 
-**INSERTED · Art. 428an — 90 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428an — 90 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19749,7 +19749,7 @@ A new Article 428an is added, setting a 90% available stable funding factor for 
 > 90 % available stable funding factor
 > Sight retail deposits, retail deposits with a fixed notice period of less than one year and term retail deposits having a residual maturity of less than one year that fulfil the relevant criteria for other retail deposits set out in the delegated act referred to in Article 460(1) shall be subject to a 90 % available stable funding factor.
 
-**INSERTED · Art. 428ao — 95 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ao — 95 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19761,7 +19761,7 @@ This new provision states that sight retail deposits, retail deposits with a fix
 > 95 % available stable funding factor
 > Sight retail deposits, retail deposits with a fixed notice period of less than one year and term retail deposits having a residual maturity of less than one year that fulfil the relevant criteria for stable retail deposits set out in the delegated act referred to in Article 460(1) shall be subject to a 95 % available stable funding factor.
 
-**INSERTED · Art. 428ap — 100 % available stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ap — 100 % available stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19780,7 +19780,7 @@ The listed categories are described with reference to adjustments, deductions an
 > (d) any other capital instruments of the institution with a residual maturity of one year or more, excluding any instruments with explicit or embedded options that, if exercised, would reduce the effective residual maturity to less than one year;
 > (e) any other secured and unsecured borrowings and liabilities with a residual maturity of one year or more, including term deposits, unless otherwise specified in Articles 428al to 428ao.
 
-**INSERTED · Art. 428aq — Simplified calculation of the amount of required stable funding** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428aq — Simplified calculation of the amount of required stable funding** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19797,7 +19797,7 @@ It further sets out rules on treatment of borrowed and lent assets and beneficia
 > Assets that institutions have borrowed, including in securities financing transactions, that are not accounted for in their balance sheet but on which they have beneficial ownership shall be subject to the required stable funding factors to be applied under Section 2.
 > 3. Assets that institutions have lent, including in securities financing transactions, over which they retain beneficial ownership, even where they do not remain on their balance sheet, shall be considered as encumbered assets for the purposes of this Chapter and shall be subject to required stable funding factors to be applied under Section 2. Otherwise, such assets shall be excluded from the calculation of the amount of re […truncated by emendrix: 5519 characters omitted…]
 
-**INSERTED · Art. 428ar — Residual maturity of an asset** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ar — Residual maturity of an asset** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19811,7 +19811,7 @@ This provision, Article 428ar on the residual maturity of an asset, is entirely 
 > 2. Institutions shall treat assets that have been segregated in accordance with Article 11(3) of Regulation (EU) No 648/2012 in accordance with the underlying exposure of those assets. Institutions shall, however, subject those assets to higher required stable funding factors, depending on the term of encumbrance to be determined by the competent authorities, who shall consider whether the institution is able to freely dispose of or exchange such assets and shall consider the term of the liabilities to the institutions' customers to whom that segregation requirement relates.
 > 3. When calculating the residual maturity of an asset, institutions shall take options into account, based on the assumption that the issuer or counterparty will exercise any option to extend the maturity of an asset. For options that are exercisable at the discretion of the institution, the institution and competent authorities shall take into account reputational factors that may limit the institution's ability not to exercise the option, in particular markets' and clients' expectations that the institution should extend the maturity of certain assets at their maturity […truncated by emendrix: 416 characters omitted…]
 
-**INSERTED · Art. 428as — 0 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428as — 0 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19831,7 +19831,7 @@ It also allows competent authorities, with the agreement of the relevant central
 > 2. By way of derogation from point (b) of paragraph 1, competent authorities may decide, with the agreement of the relevant central bank, to apply a higher required stable funding factor to required reserves, taking into account, in particular, the extent to which reserve requirements exist over a one-year horizon and therefore require associated stable funding.
 > For subsidiaries having their head office in a third country, where the required central bank reserves are subject to a higher required stable funding factor under the net stable funding requirement set out in the national law of that th […truncated by emendrix: 111 characters omitted…]
 
-**INSERTED · Art. 428at — 5 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428at — 5 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19846,7 +19846,7 @@ It also requires institutions to apply a 5 % required stable funding factor to t
 > 1. The undrawn portion of committed credit and liquidity facilities specified in the delegated act referred to in Article 460(1) shall be subject to a 5 % required stable funding factor.
 > 2. For all netting sets of derivative contracts, institutions shall apply a 5 % required stable funding factor to the absolute fair value of those netting sets of derivative contracts, gross of any collateral posted, where those netting sets have a negative fair value. For the purposes of this paragraph, institutions shall determine the fair value as gross of any collateral posted or settlement payments and receipts related to market valuation changes of such contracts.
 
-**INSERTED · Art. 428au — 10 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428au — 10 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19860,7 +19860,7 @@ This provision is newly added and sets a 10% required stable funding factor for 
 > (a) unencumbered assets that are eligible as level 1 extremely high quality covered bonds pursuant to the delegated act referred to in Article 460(1), regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act;
 > (b) trade finance off-balance-sheet related products as referred to in Annex I.
 
-**INSERTED · Art. 428av — 20 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428av — 20 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19874,7 +19874,7 @@ The text specifies that this 20% factor applies regardless of whether such asset
 > 20 % required stable funding factor
 > Unencumbered assets that are eligible as level 2A assets pursuant to the delegated act referred to in Article 460(1), and unencumbered shares or units in CIUs pursuant to that delegated act shall be subject to a 20 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act.
 
-**INSERTED · Art. 428aw — 50 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428aw — 50 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19889,7 +19889,7 @@ Article 428aw is a newly added provision listing assets subject to a 50 % requir
 > (b) any other assets with a residual maturity of less than one year, unless otherwise specified in Articles 428as to 428av;
 > (c) assets encumbered for a residual maturity of at least six months but less than one year, except where those assets would be assigned a higher required stable funding factor in accordance with Articles 428ax, 428ay and 428az if they were held unencumbered, in which case the higher required stable funding factor that would apply to those assets if they were held unencumbered shall apply.
 
-**INSERTED · Art. 428ax — 55 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ax — 55 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19901,7 +19901,7 @@ This is a new provision setting a 55% required stable funding factor for assets 
 > 55 % required stable funding factor
 > Assets that are eligible as level 2B assets pursuant to the delegated act referred to in Article 460(1), and shares or units in CIUs pursuant to that delegated act shall be subject to a 55 % required stable funding factor, regardless of whether they comply with the operational requirements and with the requirements on the composition of the liquidity buffer as set out in that delegated act, provided that they are encumbered less than one year.
 
-**INSERTED · Art. 428ay — 85 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428ay — 85 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -19921,7 +19921,7 @@ It also specifies that assets posted as initial margin or CCP default fund contr
 > (e) unencumbered exchange-traded equities that are not eligible as level 2B assets pursuant to the delegated act referred to in Article 460(1);
 > (f) physically traded commodities, including gold but excluding commodity derivatives.
 
-**INSERTED · Art. 428az — 100 % required stable funding factor** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 428az — 100 % required stable funding factor** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -20060,7 +20060,7 @@ The later text also adds new provisions on settlement mechanisms functionally eq
 > For the purposes of this paragraph and paragraph 3, cash pooling arrangement means an arrangement whereby the credit or debit balances of several individual accounts are combined for the purposes of cash or liquidity management.
 > 3. By way of derogation from paragraph 2 of this Article, a cash pooling arrangement that does not meet the condition set out in point (b) of that paragraph, but meets the condition set out in point (a) of that paragraph, […truncated by emendrix: 2997 characters omitted…]
 
-**INSERTED · Art. 429c — Calculation of the exposure value of derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 429c — Calculation of the exposure value of derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -20078,7 +20078,7 @@ It also allows institutions to use an alternative method under Section 4 or 5 of
 > 2. Where the provision of collateral related to derivative contracts reduces the amount of assets under the applicable accounting framework, institutions shall reverse that reduction.
 > 3. For the purposes of paragraph 1 of this Article, institutions calculating the replacement cost of derivative contracts in accordance with Article 275 may recognise only collateral received in cash from their counterparties as the variation margin referred to in Article 275, where the applicable accounting framework has not already recognised the var […truncated by emendrix: 3150 characters omitted…]
 
-**INSERTED · Art. 429d — Additional provisions on the calculation of the exposure value of written credit derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 429d — Additional provisions on the calculation of the exposure value of written credit derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -20097,7 +20097,7 @@ It also sets conditions under which institutions may offset that exposure value 
 > (a) the remaining maturity of the purchased credit derivative is equal to or greater than the remaining maturity of the written credit derivative;
 > (b) the purchased credit derivative i […truncated by emendrix: 3083 characters omitted…]
 
-**INSERTED · Art. 429e — Counterparty credit risk add-on for securities financing transactions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 429e — Counterparty credit risk add-on for securities financing transactions** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -20130,7 +20130,7 @@ It specifies distinct formulas for calculating the add-on depending on whether t
 > Ei
 > the fair value of […truncated by emendrix: 2554 characters omitted…]
 
-**INSERTED · Art. 429f — Calculation of the exposure value of off-balance-sheet items** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 429f — Calculation of the exposure value of off-balance-sheet items** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -20145,7 +20145,7 @@ This provision is entirely new text setting out how institutions calculate the e
 > 2. By way of derogation from paragraph 1, institutions may reduce the credit exposure equivalent amount of an off-balance-sheet item by the corresponding amount of specific credit risk adjustments. The calculation shall be subject to a floor of zero.
 > 3. By way of derogation from paragraph 1 of this Article, institutions shall apply a conversion factor of 10 % to low-risk off-balance-sheet items referred to in point (d) of Article 111(1).
 
-**INSERTED · Art. 429g — Calculation of the exposure value of regular-way purchases and sales awaiting settlement** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 429g — Calculation of the exposure value of regular-way purchases and sales awaiting settlement** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -20200,7 +20200,7 @@ New paragraphs 9, 10 and 11 were added addressing consultation with EBA on conso
 > Institutions exempted in accordance with Article 6(5) shall not be subject to the reporting requirement on the leverage ratio set out in point (a) of the first subparagraph of this paragraph on an individual basis.
 > 1a. For the purposes of point (a) of paragraph 1 of this Article, when institutions report on own funds requirements on securitisations, the information they report shall include information on NPE securitisations benefitting from the treatment set out in Article 269a, on STS on-balance sheet securitisations that they originate, and on the breakdown of […truncated by emendrix: 8772 characters omitted…]
 
-**INSERTED · Art. 430a — Specific reporting obligations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 430a — Specific reporting obligations** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -20310,7 +20310,7 @@ The prior paragraph directing EBA to issue guidelines by 31 December 2014 on ass
 > Semi-annual and quarterly disclosures shall be published on the same date as the date on which the institutions publish their financial reports for the corresponding period where applicable or as soon as possible thereafter.
 > Any delay between the date of publication of the disclosures required under this Part and the relevant financial statements shall be reasonable and, in any event, shall not exceed the timeframe set by competent authorities pursuant to Article 106 of Directive 2013/36/EU.
 
-**INSERTED · Art. 433a — Disclosures by large institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 433a — Disclosures by large institutions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -20348,7 +20348,7 @@ It also sets a different, reduced frequency regime for large institutions other 
 > (b) the key metrics referred to in Article 447 on a semi-annual basis.
 > 3. Large institutions that are subject to Article 92a or 92b shall disclose the information required under Article 437a on a semi-annual basis, except for the key metrics referred to in point (h) of Article 447, which are to be disclosed on a quart […truncated by emendrix: 11 characters omitted…]
 
-**INSERTED · Art. 433b — Disclosures by small and non-complex institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 433b — Disclosures by small and non-complex institutions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -20368,7 +20368,7 @@ It also states that small and non-complex institutions that are non-listed insti
 > (b) on a semi-annual basis the key metrics referred to in Article 447.
 > 2. By way of derogation from paragraph 1 of this Article, small and non-complex institutions that are non-listed institutions shall disclose the key metrics referred to in Article 447 on an annual basis.
 
-**INSERTED · Art. 433c — Disclosures by other institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 433c — Disclosures by other institutions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -20527,7 +20527,7 @@ The former paragraph 2, which directed EBA to develop implementing technical sta
 > (e) a description of all restrictions applied to the calculation of own funds in accordance with this Regulation and the instruments, prudential filters and deductions to which those restrictions apply;
 > (f) a comprehensive explanation of the basis on which capital ratios are calculated where those capital ratios are calculated by using elements of own funds determined on a basis other than the basis laid down in this Regulation.
 
-**INSERTED · Art. 437a — Disclosure of own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 437a — Disclosure of own funds and eligible liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -20905,7 +20905,7 @@ Several earlier points, such as those on hedging policy, accounting sub-items, i
 > (ii) the risk incurred in relation to transactions originated by third parties;
 > (c) their approaches for calculating the risk-weighted exposure amounts that they apply to their securitisation activities, including the types of securitisation positions to which each approach appli […truncated by emendrix: 3700 characters omitted…]
 
-**INSERTED · Art. 449a — Disclosure of environmental, social and governance risks (ESG risks)** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 449a — Disclosure of environmental, social and governance risks (ESG risks)** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -20995,7 +20995,7 @@ The former paragraph 2, which set out EBA's mandate to develop implementing tech
 > 2. Public development credit institutions as defined in Article 429a(2) shall disclose the leverage ratio without the adjustment to the total exposure measure determined in accordance with point (d) of the first subparagraph of Article 429a(1).
 > 3. In addition to points (a) and (b) of paragraph 1 of this Article, large institutions shall disclose the leverage ratio and the breakdown of the total exposure measure referred to in Article 429(4) based on averages calculated in accordance with the implementing act referred to in Article 430(7).
 
-**INSERTED · Art. 451a — Disclosure of liquidity requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 451a — Disclosure of liquidity requirements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -21259,7 +21259,7 @@ The sentence stating that exposures not meeting those criteria are treated as ex
 > (a) covered bonds falling within Article 129(1), (3) and (6);
 > (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those region […truncated by emendrix: 6169 characters omitted…]
 
-**INSERTED · Art. 494c — Grandfathering of senior securitisation positions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 494c — Grandfathering of senior securitisation positions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0558`
 
@@ -21358,7 +21358,7 @@ The rest of the provision, including the list of assessment items and the report
 > EBA shall submit a report on its findings to the European Parliament, to the Council and to the Commission by 28 June 2025.
 > On the basis of that report, the Commission shall, if appropriate, submit to the European Parliament and to the Council a legislative proposal.
 
-**INSERTED · Art. 506a — CIUs with an underlying portfolio of euro area sovereign bonds** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 506a — CIUs with an underlying portfolio of euro area sovereign bonds** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0558`
 
@@ -21370,7 +21370,7 @@ A new Article 506a has been added, requiring the Commission, working closely wit
 > CIUs with an underlying portfolio of euro area sovereign bonds
 > In close cooperation with the ESRB and EBA, the Commission shall publish a report by 31 December 2021 in which it shall assess whether changes to the regulatory framework are needed to promote the market for, and bank purchases of, exposures in the form of units or shares in CIUs with an underlying portfolio consisting exclusively of sovereign bonds of Member States whose currency is the euro, where the relative weight of each Member States’ sovereign bonds in the total portfolio of the CIU is equal to the relative weight of each Member States’ capital contribution to the ECB.
 
-**INSERTED · Art. 506b — NPE securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 506b — NPE securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0558`
 
