@@ -580,7 +580,7 @@ The same substitution of "structured finance instruments" with "securitisation i
 
 *No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
-**INSERTED · Art. 11a — European rating platform** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 11a — European rating platform** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
