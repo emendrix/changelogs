@@ -22145,7 +22145,7 @@ Paragraph 2, which had set a rule for risk-weighting exposures to central govern
 > Competent authorities shall notify the Commission and EBA of the implementation of this paragraph.
 > 3. EBA shall develop draft regulatory technical standards to specify t […truncated by emendrix: 393 characters omitted…]
 
-**INSERTED · Art. 500a — Temporary treatment of public debt issued in the currency of another Member State** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 500a — Temporary treatment of public debt issued in the currency of another Member State** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R0873`
 
@@ -22169,7 +22169,7 @@ A further derogation permits institutions, with prior competent authority permis
 > (c) 50 % of the institution’s Tier 1 capital between 1 January and 31 December 2025.
 > The limits referred to in points (a), (b) and (c) of the first subparagraph of this paragraph shall apply to exposure values after taking into account the effect of the credit risk mitigation in accordance with Articles 399 […truncated by emendrix: 398 characters omitted…]
 
-**INSERTED · Art. 500b — Temporary exclusion of certain exposures to central banks from the total exposure measure in view of the COVID-19 pandemic** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 500b — Temporary exclusion of certain exposures to central banks from the total exposure measure in view of the COVID-19 pandemic** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R0873`
 
@@ -22189,7 +22189,7 @@ A new Article 500b is inserted, allowing an institution to exclude certain centr
 > (b) their average maturity does not significantly exceed the average maturity of the deposits taken by the institution.
 > An institution that excludes exposures to its cent […truncated by emendrix: 163 characters omitted…]
 
-**INSERTED · Art. 500c — Exclusion of overshootings from the calculation of the back-testing addend in view of the COVID-19 pandemic** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 500c — Exclusion of overshootings from the calculation of the back-testing addend in view of the COVID-19 pandemic** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R0873`
 
@@ -22203,7 +22203,7 @@ The exclusion applies only to overshootings that do not stem from deficiencies i
 > Exclusion of overshootings from the calculation of the back-testing addend in view of the COVID-19 pandemic
 > By way of derogation from Article 366(3), competent authorities may, in exceptional circumstances and in individual cases, permit institutions to exclude the overshootings evidenced by the institution’s back-testing on hypothetical or actual changes from the calculation of the addend set out in Article 366(3), provided that those overshootings do not result from deficiencies in the internal model and provided that they occurred between 1 January 2020 and 31 December 2021.
 
-**INSERTED · Art. 500d — Temporary calculation of the exposure value of regular-way purchases and sales awaiting settlement in view of the COVID-19 pandemic** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 500d — Temporary calculation of the exposure value of regular-way purchases and sales awaiting settlement in view of the COVID-19 pandemic** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R0873`
 
@@ -22293,7 +22293,7 @@ The after text adds paragraphs 1 through 3, setting out detailed eligibility cri
 > (e) the cash flows that the obligor generates are predictable and cover all future loan repayments during the duration of the loan;
 > (f) the re-financing risk of the exposure is low or adequately mitigated, taking into account a […truncated by emendrix: 5991 characters omitted…]
 
-**INSERTED · Art. 518b — Report on overshootings and supervisory powers to limit distributions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 518b — Report on overshootings and supervisory powers to limit distributions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R0873`
 
