@@ -5437,7 +5437,7 @@ Point (b) of Article 11(15), which specified the level of capital required for c
 > 3.
 > Financial counterparties shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative contracts that are entered into on or after 16 August 2012. Non-financial counterparties referred to in Article 10 shall have risk-management procedures that require the timely, accurate and appropriately segregated exchange of collateral with respect to OTC derivative […truncated by emendrix: 9335 characters omitted…]
 
-**INSERTED · Art. 50a — Calculation of K CCP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 50a — Calculation of K CCP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0575`
 
@@ -5473,7 +5473,7 @@ It also specifies that the calculation must be performed at least quarterly or m
 > 4.
 > For the purpose of paragraph 3, EBA shall develop draft implementing technical standards t […truncated by emendrix: 576 characters omitted…]
 
-**INSERTED · Art. 50b — General rules for the calculation of K CCP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 50b — General rules for the calculation of K CCP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0575`
 
@@ -5497,7 +5497,7 @@ Article 50b is entirely new text, setting out general rules a CCP follows to cal
 >
 > (c) when calculating the values referred to in point (a), the CCP shall subtract from its exposures the collateral posted by its clearing members, appropriately reduced by the su […truncated by emendrix: 2578 characters omitted…]
 
-**INSERTED · Art. 50c — Reporting of information** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 50c — Reporting of information** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0575`
 
@@ -5533,7 +5533,7 @@ It also specifies a minimum quarterly notification frequency, with more frequent
 >
 > (c) the situations in which the competent authority of an institution acting as a clearing member may require higher frequencies of reporting than those referred to in poi […truncated by emendrix: 289 characters omitted…]
 
-**INSERTED · Art. 50d — Calculation of specific items to be reported by the CCP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 50d — Calculation of specific items to be reported by the CCP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0575`
 
