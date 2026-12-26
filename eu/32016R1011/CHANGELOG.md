@@ -2346,7 +2346,7 @@ Paragraphs 1(a) through (c), paragraph 2, and paragraphs 3 and 4 remain otherwis
 > (a) advance notice, with a clear time frame, that gives the opportunity to analyse and comment upon the impact of such proposed material changes; and
 > (b) the comments referred to in point (a) of this paragraph, and the administrator's response to those comme […truncated by emendrix: 1724 characters omitted…]
 
-**INSERTED · Art. 19a — EU Climate Transition Benchmarks and EU Paris-aligned Benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 19a — EU Climate Transition Benchmarks and EU Paris-aligned Benchmarks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2089`
 
@@ -2365,7 +2365,7 @@ It also empowers the Commission to adopt delegated acts specifying minimum stand
 > (c) the determination of the decarbonisation trajectory for EU Climate Transition Benchmarks.
 > 3. Benchmark administrators which provide an EU Climate Transition Benchmark or an EU Paris-aligned Benchmark shall comply with this Regulation by 30 April 2020.
 
-**INSERTED · Art. 19b — Requirements for EU Climate Transition Benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 19b — Requirements for EU Climate Transition Benchmarks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2089`
 
@@ -2381,7 +2381,7 @@ Article 19b is a new provision setting out requirements for EU Climate Transitio
 > (iii) the companies disclose annual information on progress made towards those targets;
 > (iv) the activities relating to the underlying assets do not significantly harm other ESG objectives.
 
-**INSERTED · Art. 19c — Exclusions for EU Paris-aligned Benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 19c — Exclusions for EU Paris-aligned Benchmarks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2089`
 
@@ -2398,7 +2398,7 @@ It also states that the Commission is to take into account the work of the TEG w
 > 1. The Commission is empowered to adopt a delegated act in accordance with Article 49 in order to supplement this Regulation by identifying, in respect of EU Paris-aligned Benchmarks, the sectors to be excluded because they do not have measurable carbon emission reduction targets with specific deadlines that are aligned with the objectives of the Paris Agreement. The Commission shall adopt that delegated act by 1 January 2021 and update it every three years.
 > 2. When drawing up the delegated act referred to in paragraph 1, the Commission shall take into account the work of the TEG.
 
-**INSERTED · Art. 19d — Endeavour to provide EU Climate Transition Benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 19d — Endeavour to provide EU Climate Transition Benchmarks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2089`
 
@@ -2637,7 +2637,7 @@ Paragraph 4 sets a review by the Commission of minimum standards for EU Climate 
 > 2. The Commission shall review the evolution of international principles applicable to benchmarks and of legal frameworks and supervisory practices in third countries concerning the provision of benchmarks and report to the European Parliament and to the Council every five years after 1 January 2018. That report shall assess in particular whether there is a need to amend this Regulation and shall be accompanied by a legislative proposal, if appropriate.
 > 3. The Commission shall be empowered to adopt delegated acts in accordance with Article 49 in order to extend the 42-month period referred to in Article 51(2) by 24 months, if the report referred to in point (b) of paragraph 1 of this Article provides evidence that the transitional registration regime under Articl […truncated by emendrix: 1547 characters omitted…]
 
-**INSERTED · Annex III — ANNEX III** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex III — ANNEX III** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2089`
 

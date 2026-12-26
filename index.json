@@ -532,7 +532,7 @@
       "key": "32016R1011",
       "title": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)",
       "index": "eu/32016R1011/index.json",
-      "index_sha256": "d7f5ed95cd03a7a8c5a240e539e377be8522c41020b35e4ad854d6ee42011e77",
+      "index_sha256": "1fe9a45c5b720cee8a8346ab897a30462f426d353b8007fd12e399e23a790038",
       "events": 6,
       "changes": 92,
       "provisions": 63,
@@ -540,7 +540,7 @@
       "newest_version": "02016R1011-20260101",
       "newest_in_force": "2026-01-01",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
