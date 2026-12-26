@@ -679,7 +679,7 @@ Paragraph 5 extends the temporary prohibition or restriction power to the market
 > 2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the safety and soundness of markets, and convergence and effectiveness of regulatory and supervisory practices.
 > 3. The Authority may also issue w […truncated by emendrix: 2758 characters omitted…]
 
-**INSERTED · Art. 9a — No action letters** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 9a — No action letters** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -808,7 +808,7 @@ A new paragraph 2a states that guidelines and recommendations must not merely re
 > 2. The Authority shall, where appropriate, conduct open public consultations regarding the guidelines and recommendations which it issues and analyse the related potential costs and benefits of issuing such guidelines and recommendations. Those consultations and analyses shall be proportionate in relation to the scope, nature and impact of the guidelines or recommendations. The Authority shall, where appropriate, also request advice from the Insurance and Reinsurance Stakeholder Group and of the Occupational Pensions Stakeholder Group referred to in Article 37. Where the Authority does not conduct open public consultations or does not request advice from the Insurance and Reinsurance Stakeholder Group and of the Occupational Pensions Stakeholder Group, the Authority shall provide reasons.
 > 2a. Guidelines and recommendations shall not merely refer to, or reproduce, elements of legislative acts. […truncated by emendrix: 1375 characters omitted…]
 
-**INSERTED · Art. 16a — Opinions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 16a — Opinions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -825,7 +825,7 @@ It further sets out that such a request may include a public consultation or tec
 > 3. With regard to the prudential assessment of mergers and acquisitions falling within the scope of Directive 2009/138/EC and which, according to that Directive, require consultation between competent authorities from two or more Member States, the Authority may, at the request of one of the competent authorities concerned, issue and publish an opinion on a prudential assessment, except in relation to the criteria set out in point (e) of Article 59(1) of Directive 2009/138/EC. The opinion shall be issued promptly and, in any event, before the end of the assessment period in accordance with Directive 2009/138/EC.
 > 4. The Authority may, upon a request from the European Parliament, from the Council or from the Commission provide technical advice to the European Parliament, the Council and the Commission in the areas set out in the legislative acts referred to in Article 1(2).
 
-**INSERTED · Art. 16b — Questions and answers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 16b — Questions and answers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -872,7 +872,7 @@ Paragraphs 6 and 7 contain only minor wording adjustments, such as referring to 
 > Without prejudice to the powers laid down in Article 35, the competent authority shall, without delay, provide the Authority with all information which the Authority considers necessary for its investigation, including with regard to how the acts referred to in Article 1(2) are applied in accordance with Union law.
 > Without prejudice to the powers laid down in Article 35, the Authority may, after having informed the competent authority concerned, address a duly justified and rea […truncated by emendrix: 3735 characters omitted…]
 
-**INSERTED · Art. 17a — Protection of reporting persons** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 17a — Protection of reporting persons** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1067,7 +1067,7 @@ Paragraph 2 is expanded to require the Authority to develop and maintain an up-t
 > (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
 > (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, different forms of cooperatives and mutuals, f […truncated by emendrix: 1520 characters omitted…]
 
-**INSERTED · Art. 29a — Union strategic supervisory priorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 29a — Union strategic supervisory priorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1151,7 +1151,7 @@ A new paragraph 3 has been added, stating that the Authority shall promote super
 > (ea) taking appropriate measures to coordinate actions undertaken by relevant competent authorities with a view to facilitating the entry into the market of actors or products relying on technological innovation;
 > (f) centralising information received from competent authoriti […truncated by emendrix: 772 characters omitted…]
 
-**INSERTED · Art. 31a — Information exchange on fitness and propriety** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 31a — Information exchange on fitness and propriety** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1457,7 +1457,7 @@ Paragraph 8 removes the reference to removing the Chairperson from office under 
 > 6. The Board of Supervisors shall adopt the multi-annual work programme of the Authority, and shall transmit it for information to the European Parliament, the Council and the Commission.
 > The multi-annual work programme sha […truncated by emendrix: 371 characters omitted…]
 
-**INSERTED · Art. 43a — Transparency of decisions adopted by the Board of Supervisors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43a — Transparency of decisions adopted by the Board of Supervisors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1538,7 +1538,7 @@ The sentences on the voting majority, on participation of the Executive Director
 > 3. Meetings of the Management Board shall be convened by the Chairperson at his or her own initiative or at the request of at least a third of its members, and shall be chaired by the Chairperson. The Management Board shall meet prior to every meeting of the Board of Supervisors and as often as the Management Board deems necessary. It shall meet at least five times a year.
 > 4. The members of the Management Board may, subject to the rules of procedure, be assisted by advisers or experts. The non-voting members, with the exception of the Executive Director, shall not attend any discussions within the Management Board relating to individual financial institutions.
 
-**INSERTED · Art. 45a — Decision-making** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45a — Decision-making** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1552,7 +1552,7 @@ Article 45a is a new provision setting out decision-making rules for the Managem
 > 2. The Executive Director and a representative of the Commission shall participate in meetings of the Management Board without the right to vote. The representative of the Commission shall have the right to vote on matters referred to in Article 63.
 > 3. The Management Board shall adopt and make public its rules of procedure.
 
-**INSERTED · Art. 45b — Coordination Groups** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45b — Coordination Groups** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1705,7 +1705,7 @@ Article 50, titled "Report", which set out the Chairperson's duties to make stat
 > 2. The Chairperson shall report in writing on the main activities of the Authority to the European Parliament when requested and at least 15 days before making the statement referred to in paragraph 1.
 > 3. In addition to the information referred to in Articles 11 to 18 and Articles 20 and 33, the report shall also include any relevant information requested by the European Parliament on an ad-hoc basis.
 
-**INSERTED · Art. 49a — Expenses** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 49a — Expenses** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1940,7 +1940,7 @@ The time limit for the Board of Appeal to decide upon an appeal after it has bee
 > 4. If the appeal is admissible, the Board of Appeal shall examine whether it is well-founded. It shall invite the parties to the appeal proceedings to file observations on its own notifications or on communications from the other parties to the appeal proceedings, within specified time limits. Parties to the appeal proceedings shall be entitled to make oral representations.
 > 5. The Board of Appeal may confirm the decision taken by the competent bo […truncated by emendrix: 400 characters omitted…]
 
-**INSERTED · Art. 60a — Exceeding of competence by the Authority** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 60a — Exceeding of competence by the Authority** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 

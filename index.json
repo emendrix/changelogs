@@ -127,7 +127,7 @@
       "key": "32010R1094",
       "title": "Regulation (EU) No 1094/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Insurance and Occupational Pensions Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/79/EC",
       "index": "eu/32010R1094/index.json",
-      "index_sha256": "a4ddb2023b1594a997cc0e9026b46adf8775b1090fbf05e20ec46c94d77473f2",
+      "index_sha256": "5e639a1ef2909e8aeacc4bf10828c05e78154822e88e0007f88d0f8aa87de5f3",
       "events": 5,
       "changes": 82,
       "provisions": 69,
@@ -135,7 +135,7 @@
       "newest_version": "02010R1094-20270130",
       "newest_in_force": "2027-01-30",
       "first_detected_on": "2026-09-04",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
