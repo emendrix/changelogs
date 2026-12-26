@@ -4365,7 +4365,7 @@ The other paragraphs of Article 29 remain unchanged between the two versions. [A
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
-Table entries: 0 added, 1 amended, 0 removed: Index No 648-055-00-5
+1 row reads differently: Index No 648-055-00-5, "Pitch, coal tar, high-temp.; [The residue from the distillation of high temperat[…]", CAS 65996-93-2. 1 row without a number or name of its own was not compared. As printed in the consolidated text; computed from the table rows, not written by a model.
 
 *No explanation shipped — the difference between the two versions lies beyond the characters this stage can show, so no explanation was requested.*
 
@@ -4395,7 +4395,7 @@ Table entries: 0 added, 1 amended, 0 removed: Index No 648-055-00-5
 > 1.1.1.1. Index numbers
 > Entries in Part 3 are listed according to the atomic number of the element most characteristic of the properties of the substance. Organic substances, because of their variety, have been placed in classes. The Index number for each substance is in the form of a digit sequence of the type ABC-RST-VW-Y. ABC corresponds to the atomic number of the most characteristic element or the most characteristic organic group in the molecule. RST is the consecutive number of the substance in the series ABC. VW denotes the form in which the substance is produced or placed on the market. Y is the check-digit cal […truncated by emendrix: 1066462 characters omitted…]
 
-**INSERTED · Annex VIII — Harmonised information relating to emergency health response and preventative measures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex VIII — Harmonised information relating to emergency health response and preventative measures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R0011`, `32017R0542`
 
