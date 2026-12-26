@@ -697,7 +697,7 @@
       "key": "32017R2402",
       "title": "Regulation (EU) 2017/2402 of the European Parliament and of the Council of 12 December 2017 laying down a general framework for securitisation and creating a specific framework for simple, transparent and standardised securitisation, and amending Directives 2009/65/EC, 2009/138/EC and 2011/61/EU and Regulations (EC) No 1060/2009 and (EU) No 648/2012",
       "index": "eu/32017R2402/index.json",
-      "index_sha256": "68917de0aab16825088fd29a8d462495725c01326646e6e7c070b4588942a394",
+      "index_sha256": "88af998a8f85e4d9567a4b4308753252b110954b3db43a6a8e0a32136b473cc3",
       "events": 1,
       "changes": 24,
       "provisions": 24,
@@ -705,7 +705,7 @@
       "newest_version": "02017R2402-20210409",
       "newest_in_force": "2021-04-09",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

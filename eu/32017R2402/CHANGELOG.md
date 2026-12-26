@@ -240,7 +240,7 @@ A new paragraph 6 is added requiring the ESAs, by 10 July 2021, to develop draft
 > 3. The originator or the sponsor shall, before the pricing of the securitisation, make available to potential investors a liability cash flow model which precisely represents the contractual relationship between the underlying exposures and the payments flowing between the originator, sponsor, investors, other third parties and the SSPE, and shall, after pricing, make that model available to investors on an ongoing basis and to potential investors upon request.
 > 4. In the case of a securitisation where the underlying exposures are residential loans or auto loans or leases, the originator and sponsor shall publish the available information related to the environmental performance of the assets financed by such residential loans or auto loans or leases, as part o […truncated by emendrix: 1968 characters omitted…]
 
-**INSERTED · Art. 26a — Simple, transparent and standardised on-balance-sheet securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 26a — Simple, transparent and standardised on-balance-sheet securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0557`
 
@@ -255,7 +255,7 @@ It also provides that EBA, working closely with ESMA and EIOPA, may adopt guidel
 > 1. Synthetic securitisations that meet the requirements set out in Articles 26b to 26e shall be considered to be STS on-balance-sheet securitisations.
 > 2. EBA, in close cooperation with ESMA and EIOPA, may adopt, in accordance with Article 16 of Regulation (EU) No 1093/2010, guidelines and recommendations on the harmonised interpretation and application of the requirements set out in Articles 26b to 26e of this Regulation.
 
-**INSERTED · Art. 26b — Requirements relating to simplicity** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 26b — Requirements relating to simplicity** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0557`
 
@@ -275,7 +275,7 @@ This is a newly inserted article setting out detailed simplicity requirements fo
 > 4. The originator shall not hedge its exposure to the credit risk of the underlying exposures of the securitisation beyond the protection obtained through the credit protection agreement.
 > 5. The credit protection agreement shall comply with the credit risk mitigation rules laid down in Article 249 of Regulation (EU) No 575/2013, or where that Article is not applicable, with requirements that are no less stringent than the requirements set […truncated by emendrix: 8661 characters omitted…]
 
-**INSERTED · Art. 26c — Requirements relating to standardisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 26c — Requirements relating to standardisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0557`
 
@@ -295,7 +295,7 @@ There is no prior version of this article to compare against, so the entire text
 > (a) generally used market interest rates, or generally used sectoral rates that are reflective of the costs of funds, and do not reference complex formulae or derivatives;
 > (b) in […truncated by emendrix: 5735 characters omitted…]
 
-**INSERTED · Art. 26d — Requirements relating to transparency** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 26d — Requirements relating to transparency** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0557`
 
@@ -314,7 +314,7 @@ The article specifies timing for various disclosures, including that certain inf
 > 3. The originator shall, before the pricing of the securitisation, make available to potential investors a liability cash flow model which precisely represents the contractual relationship between the underlying exposures and the payments flowing between the originator, investors, other third parties and, where applicable, the SSPE, and shall, after pricing, make that model available to investors on an ongoing basis and to potential investors upon request.
 > 4. In the case of a securitisation where the underlying exposures are residential loans or auto loans or leases, the originator shall publish the available information related to the environmental performance of the assets financed by such residential loans, auto loans or leases, as part of the information disclosed pursuant […truncated by emendrix: 1950 characters omitted…]
 
-**INSERTED · Art. 26e — Requirements concerning the credit protection agreement, the third-party verification agent and the synthetic excess spread** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 26e — Requirements concerning the credit protection agreement, the third-party verification agent and the synthetic excess spread** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0557`
 
@@ -527,7 +527,7 @@ The same addition of Articles 26a to 26e is made in Article 32(2)(d) and Article
 > (h) a third party authorised pursuant to Article 28 has failed to notify material changes to the information provided in accordance with Article 28(1), or any other changes that could reasonably be considered to affect the assessment of its competent authority.
 > Member States shall also ensure that admini […truncated by emendrix: 3805 characters omitted…]
 
-**INSERTED · Art. 43a — Transitional provisions for STS on-balance-sheet securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43a — Transitional provisions for STS on-balance-sheet securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0557`
 
@@ -588,7 +588,7 @@ Article 45, which required the EBA to publish a report by 2 July 2019 on a speci
 > 1. By 2 July 2019, the EBA, in close cooperation with ESMA and EIOPA, shall publish a report on the feasibility of a specific framework for simple, transparent and standardised synthetic securitisation, limited to balance-sheet synthetic securitisation.
 > 2. By 2 January 2020, the Commission shall, on the basis of the EBA report referred to in paragraph 1, submit a report to the European Parliament and the Council on the creation of a specific framework for simple, transparent and standardised synthetic securitisation, limited to balance-sheet synthetic securitisation, together with a legislative proposal, if appropriate.
 
-**INSERTED · Art. 45a — Development of a sustainable securitisation framework** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45a — Development of a sustainable securitisation framework** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0557`
 
