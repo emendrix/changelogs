@@ -5780,7 +5780,7 @@ The latest expiry date for unused authorisations, in cases where a Member State 
 > 2. Authorisations granted pursuant to paragraph 1 shall have the same period of validity as the planting rights referred to in paragraph 1. If those authorisations are not used, they shall expire at the latest by 31 December 2018, or, where a Member State has taken the decision referred to in the second subparagraph of paragraph 1, at the latest by 31 December 2025.
 > 3. The areas covered by the authorisations granted pursuant to paragraph 1 shall be not be counted for the purposes of Article 63.
 
-**INSERTED · Art. 167a — Marketing rules to improve and stabilise the operation of the common market in olive oils** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 167a — Marketing rules to improve and stabilise the operation of the common market in olive oils** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32020R2220`
 
