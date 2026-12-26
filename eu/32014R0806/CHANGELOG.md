@@ -963,7 +963,7 @@ A new paragraph 8 has been added stating that the Article does not prevent the B
 
 ---
 
-**INSERTED · Art. 31a — Exchange of information between authorities and with other entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 31a — Exchange of information between authorities and with other entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2088`
 
