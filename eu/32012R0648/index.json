@@ -691,10 +691,10 @@
       "in_force": [
         "2016-01-12"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-26",
+      "schema_version": "1.5",
       "path": "eu/32012R0648/changes/02012R0648-20160112.json",
-      "sha256": "3528794d84d1847bb859ec1b2792f8689f79fe109845f706c4a8af2bd8c3f02b",
+      "sha256": "ab33e3e44b8cfc5bc99005ef45fdc4da8e641329d2b594d6c052ee54fc46f8d4",
       "diff_only": false,
       "counts": {
         "touched": 3,
@@ -721,6 +721,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,

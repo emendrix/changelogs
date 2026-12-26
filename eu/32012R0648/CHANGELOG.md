@@ -4957,7 +4957,7 @@ The wording also shifted slightly, from a market considered as equivalent to a m
 > (5) derivative or derivative contract means a financial instrument as set out in points (4) to (10) of Section C of Annex I to Directive 2004/39/EC as implemented by Article 38 and 39 of Regulation (EC) No 1287/2006;
 > (6) class of derivatives means a subset of derivatives sharing common and essential characteristics including at least the relationship with the underlying asset, the type of underlying asset, and currency of notional amou […truncated by emendrix: 7880 characters omitted…]
 
-**INSERTED · Art. 2a — Equivalence decisions for the purposes of the definition of OTC derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 2a — Equivalence decisions for the purposes of the definition of OTC derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32015R2365`
 
