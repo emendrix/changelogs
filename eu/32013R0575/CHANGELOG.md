@@ -28446,7 +28446,9 @@ The new provision also states that the report shall take into account regulatory
 
 *within* `AR 308 PA 3 ALN 1`, `AR 308 PA 3 ALN 1 PTA (b)`, `AR 308 PA 3 ALN 1 PTA (c)`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The formulas in paragraph 3, points (b) and (c), have minor spacing changes in how the term DF* is written, with no change to the symbols, variables, or structure of the calculation. [Art. 308, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_308) [Art. 308, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_308)
 
@@ -28508,7 +28510,9 @@ The definition of DFCM* in paragraph 3 drops a trailing double semicolon after t
 
 *within* `AR 309 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The only visible difference between the two versions of Article 309(1) is a formatting change in the spacing of the formula notation, with no change to the words or figures used in the provision. [Art. 309, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_309) [Art. 309, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_309)
 
@@ -28534,7 +28538,7 @@ The only visible difference between the two versions of Article 309(1) is a form
 
 *within* `AR 384 PA 1 ALN 1`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata
+**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
 In the discount factor formula given for the index hedge notional amount Bind, the exponent and denominator term was changed from Miind to Mind. [Art. 384, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20160719#art_384) [Art. 384, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_384)
 
@@ -28570,7 +28574,7 @@ In the discount factor formula given for the index hedge notional amount Bind, t
 > EADitotal
 > the total counterparty credit risk exposure value of counterparty i (summed across its netting sets) including the effect of collateral in accordance with the methods set out in Sections 3 to 6 of Title II, Chapter 6 as applicable to the calculation of the own funds […truncated by emendrix: 2500 characters omitted…]
 
-**INSERTED · Art. 473a — Introduction of IFRS 9** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 473a — Introduction of IFRS 9** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2395`
 
