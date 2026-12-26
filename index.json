@@ -367,7 +367,7 @@
       "key": "32014R0909",
       "title": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012  Text with EEA relevance",
       "index": "eu/32014R0909/index.json",
-      "index_sha256": "72a2547503a221d785ca913ea3dc6dab89654d2a6429e7eef8b45f184a7a50d0",
+      "index_sha256": "32b46d02f7601e4b3d936996ce957daca234f89a08029fe806462c9ccee82a2c",
       "events": 7,
       "changes": 50,
       "provisions": 40,
@@ -375,7 +375,7 @@
       "newest_version": "02014R0909-20271011",
       "newest_in_force": "2027-10-11",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

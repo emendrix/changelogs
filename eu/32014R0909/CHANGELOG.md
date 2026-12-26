@@ -497,7 +497,7 @@ The delegated-act and regulatory-technical-standard mandates have been reworded 
 > Before establishing the procedures referred to in the first subparagraph, a CSD shall consult the relevant trading venues and CCPs in respect of which it provides settlement services.
 > The penalty mechanism referred to in the first subparagraph shall include cash penalties for participants that cause settlement fails (failing participants). Cash penalties shall be calculated on a daily basis for each business day t […truncated by emendrix: 5279 characters omitted…]
 
-**INSERTED · Art. 7a — Mandatory buy-in process** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 7a — Mandatory buy-in process** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
@@ -687,7 +687,7 @@ Paragraph 7 now requires informing ESMA and, where applicable, the college refer
 > The consulted authorities may issue a reasoned opinion within their areas of competence within three months of receipt of the information from the competent authority.
 > Where a consulted authority do […truncated by emendrix: 3183 characters omitted…]
 
-**INSERTED · Art. 22a — Plans for recovery and orderly wind-down** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 22a — Plans for recovery and orderly wind-down** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
@@ -769,7 +769,7 @@ Paragraph 5 changes the host authority's action on finding a breach from referri
 > The competent authority of the home Member State shall transmit to ESMA and to the college referred to in Article 24a the findings of the on-site inspections and information on any remedial actions or penalties decided on by that competent authority.
 > 2. The competent authority of the home Member State or of the host Member State may require CSDs which provide services in accordance with Article 23 to report to them periodically on their activities in that host Member State, including for the purpose of collecting statistics. The competent authority of the host Member State […truncated by emendrix: 3238 characters omitted…]
 
-**INSERTED · Art. 24a — College of supervisors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24a — College of supervisors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
@@ -900,7 +900,7 @@ The former paragraph 8 concerning the competent authority's 60-working-day decis
 > 4. The management body shall be composed of suitable members of sufficiently good repute with an appropriate mix of skills, experience and knowledge of the entity and of the market. The non-executive members of the management body shall decide on a target for the representation of the under-represented gender in the management body and prepare a policy on how to increase the number of the under-represented gender in order to meet that target. The target, policy and its implementation shall be made public.
 > 5. A CSD shall clearly determine the role and responsibilities of the management body in accord […truncated by emendrix: 2073 characters omitted…]
 
-**INSERTED · Art. 27a — Information to competent authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27a — Information to competent authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
@@ -917,7 +917,7 @@ The article also addresses information requests during the assessment period, po
 > 2. Any natural or legal person or such persons acting in concert (the proposed acquirer), who have taken a decision either to acquire, directly or indirectly, a qualifying holding in a CSD or to further increase, directly or indirectly, such a qualifying holding in a CSD as a result of which the proportion of the voting rights or of the capital held would reach or exceed 10 %, 20 %, 30 % or 50 % or would lead to the CSD becoming its subsidiary (the proposed acquisition), shall first notify the competent authority of that CSD in writing thereof, indicating the size of the intended holding and relevant information, as referred to in Article 27b(4).
 > Any natural or legal person who has taken a decision to dispose, directly or indirectly, of a qualifying holding in a CSD (the proposed vendor) shall first notify the competent authority in writing thereof, indicating the size of such holding. Such a person shall likewise notify the competent authority where it has taken a decision to reduce […truncated by emendrix: 4018 characters omitted…]
 
-**INSERTED · Art. 27b — Assessment** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27b — Assessment** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
@@ -937,7 +937,7 @@ It also specifies limits on how Member States and competent authorities may trea
 > When assessing the financial soundness of the proposed acquirer, the competent authority shall pay particular attention to the type of business pursued and envisaged in the CSD in which the acquisition is proposed.
 > When assessing the CSD’s ability to comply with this Regulation, the competent authority shall pay particular attention to whether the group of which it will become a part has a struct […truncated by emendrix: 2351 characters omitted…]
 
-**INSERTED · Art. 27c — Derogation for CSDs providing banking-type ancillary services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27c — Derogation for CSDs providing banking-type ancillary services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
@@ -1083,7 +1083,7 @@ The remaining paragraphs 1 and 3 are unchanged in wording, with paragraph 3 reta
 > EBA shall submit those draft regulatory technical standards to the Commission by 18 June 2015.
 > Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.
 
-**INSERTED · Art. 47a — Deferred net settlement** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 47a — Deferred net settlement** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
