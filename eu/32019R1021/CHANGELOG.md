@@ -350,7 +350,7 @@ In paragraph 6, the connector between the listed articles was changed from 'and'
 > 4. Before adopting a delegated act, the Commission shall consult experts designated by each Member State in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making.
 > 5. As soon as it adopts a delegated act, the Commission shall notify it simultaneously to the E […truncated by emendrix: 585 characters omitted…]
 
-**INSERTED · Art. 21b — Review** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 21b — Review** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2457`
 
@@ -366,7 +366,7 @@ A new Article 21b, titled Review, has been added, directing the Commission to mo
 
 *within* `AN IV` · *amended by* `32025R2457`
 
-Table entries: 0 added, 5 amended, 0 removed: "Alkanes C10-C13, chloro (short-chain chlorinated paraffins) (SCCPs)", "Hexabromocyclododecane", "Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds", "Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds, as set out in Annex I", "Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) and dioxin-like polychlorinated biphenyls (dl-PCBs)"
+5 rows read differently: "Alkanes C10-C13, chloro (short-chain chlorinated paraffins) (SCCPs)"; "Hexabromocyclododecane"; "Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds"; "Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds, as set out[…]"; "Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) and dioxin-like[…]". As printed in the consolidated text; computed from the table rows, not written by a model.
 
 In each of the five review clauses concerning concentration limits (for short-chain chlorinated paraffins, PCDD/PCDF and dl-PCBs, hexabromocyclododecane, PFOA, and PFHxS), the wording changed from stating that the Commission shall adopt a legislative proposal to lower the value, to stating that the Commission shall adopt a delegated act in accordance with Article 15(2) to lower the value. [Annex IV, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20251203#anx_IV) [Annex IV, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R1021-20260101#anx_IV)
 
