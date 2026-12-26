@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -51,6 +51,7 @@
         "after": "Article 10a\nObligations in case of interruption or discontinuation of supply of certain devices\n1. Where a manufacturer anticipates an interruption or a discontinuation of the supply of a device, other than a custom-made device, and where it is reasonably foreseeable that such interruption or discontinuation could result in serious harm or a risk of serious harm to patients or public health in one or more Member States, the manufacturer shall inform the competent authority of the Member State where it or its authorised representative is established, as well as the economic operators, health institutions and healthcare professionals to whom it directly supplies the device, of the anticipated interruption or discontinuation.\nThe information referred to in the first subparagraph shall, other than in exceptional circumstances, be provided at least 6 months before the anticipated interruption or discontinuation. The manufacturer shall specify the reasons for the interruption or discontinuation in the information provided to the competent authority.\n2. The competent authority that has received the information referred to in paragraph 1 shall, without undue delay, inform the competent authorities of the other Member States and the Commission of the anticipated interruption or discontinuation.\n3. The economic operators who have received the information from the manufacturer in accordance with paragraph 1 or from another economic operator in the supply chain shall, without undue delay, inform any other economic operators, health institutions and healthcare professionals to whom they directly supply the device, of the anticipated interruption or discontinuation.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -58,12 +59,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2025-01-10",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -86,7 +88,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -154,6 +158,7 @@
           "AR 106 PA 14 ALN 2",
           "AR 106 PA 14 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -161,6 +166,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2022-01-25"
@@ -191,7 +197,9 @@
             "change_types": []
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -275,7 +283,8 @@
           "AR 106"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -308,14 +317,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "the window folds in 2 amending acts: 32024R0568, 32024R1860",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -328,11 +339,14 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [],
-    "metadata_only_units": []
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -380,6 +394,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 1,
+      "repaired": 1,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [

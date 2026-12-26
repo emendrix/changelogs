@@ -199,7 +199,7 @@ Sections 10.4.3 and 10.4.4 now assign the guideline-preparation task to the Euro
 
 ---
 
-**INSERTED · Art. 10a — Obligations in case of interruption or discontinuation of supply of certain devices** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 10a — Obligations in case of interruption or discontinuation of supply of certain devices** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1860`
 

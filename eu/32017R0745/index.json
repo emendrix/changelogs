@@ -103,10 +103,10 @@
         "2025-01-01",
         "2025-01-10"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-26",
+      "schema_version": "1.5",
       "path": "eu/32017R0745/changes/02017R0745-20250110.json",
-      "sha256": "ce640086811942b116fcdd3348ad1370cc9f694959bacb4b4019d64e2b8c4588",
+      "sha256": "a6e18812ce9d8a852824a9e1ee9f72e5371c8b14d0c520627473f56fa4c4ee0e",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -121,6 +121,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,
