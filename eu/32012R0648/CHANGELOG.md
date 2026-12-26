@@ -495,7 +495,7 @@ All other paragraphs of Article 4, including the intragroup exemption and cleari
 
 *No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
-**INSERTED · Art. 4b — Post-trade risk reduction services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 4b — Post-trade risk reduction services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -557,7 +557,7 @@ The before text contained no equivalent point (g). [Art. 6, v1](https://eur-lex.
 > (g) the proportion, as of the end of the calendar year, of derivatives contracts cleared in CCPs authorised in accordance with Article 14 compared with derivatives contracts cleared in third-country CCPs recognised in accordance with Article 25, presented on an aggregated basis and per asset class.
 > 3. Where a CCP is no longer authorised or recognised in accordance with this Regulation to clear a specific class of OTC derivatives, ESMA shall immediately remove that CCP from th […truncated by emendrix: 561 characters omitted…]
 
-**INSERTED · Art. 7a — Active account** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 7a — Active account** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -573,7 +573,7 @@ The new article also sets out exemptions for counterparties clearing a high prop
 > Where a financial counterparty or a non-financial counterparty becomes subject to the obligation to hold an active account in accordance with the first subparagraph, that financial counterparty or non-financial counterparty shall notify ESMA and its relevant competent authority thereof and shall establish such an active account within six months of becoming subject to that obligation.
 > 2. In determining its obligations in relation to paragraph 1, a counterparty belonging to a group subject to consolidated supervision in the Union shall consider all derivative contracts referred to in paragraph 6 that are cleared by that counterparty or by other entities within the group […truncated by emendrix: 10495 characters omitted…]
 
-**INSERTED · Art. 7b — Monitoring of the active account obligation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 7b — Monitoring of the active account obligation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -590,7 +590,7 @@ The new text also requires counterparties holding accounts at a Tier 2 CCP along
 > 2. Financial counterparties and non-financial counterparties subject to the obligation referred to in paragraph 1 of this Article which hold, for the derivative contracts referred to in Article 7a(6), accounts at a Tier 2 CCP in addition to active accounts, shall also report every six months to their competent authority information on the resources and systems that they have in place to ensure that the condition referred to in Article 7a(3), point (b), is met. The competent authority shall transmit that information to ESMA without undue delay.
 > 3. The competent authorities referred to in the first paragraph of this Article shall ensure th […truncated by emendrix: 546 characters omitted…]
 
-**INSERTED · Art. 7c — Information on the provision of clearing services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 7c — Information on the provision of clearing services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -611,7 +611,7 @@ It also requires disclosure, in a clear and understandable manner, of fees and o
 > ESMA shall submit the draft regulatory technical standards referred to in the first subparagraph to the Commission by 25 December 2025.
 > Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accor […truncated by emendrix: 61 characters omitted…]
 
-**INSERTED · Art. 7d — Information on clearing activity in CCPs recognised under Article 25** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 7d — Information on clearing activity in CCPs recognised under Article 25** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -635,7 +635,7 @@ It further specifies the annual content of these reports, requires competent aut
 > The competent authorities shall promptly transmit the information referred to in the second subparagraph to ESMA and the Joint Monitoring Mechanism.
 > 2. ESMA, in cooperation with EBA, EIOPA and the ESRB and after consulting the members of the ESCB, shall develop draft regulatory technical standards to further specify the content of the information to be reported and the level of detail of the information to be provided in accordance with paragraph 1 […truncated by emendrix: 1144 characters omitted…]
 
-**INSERTED · Art. 7e — Information on Union CCPs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 7e — Information on Union CCPs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -862,7 +862,7 @@ A new paragraph 4 is added requiring ESMA to develop draft implementing technica
 > 2. Where a CCP wishes to extend its business into a Member State other than that where it is established, the CCP’s competent authority shall immediately notify the competent authority of that other Member State.
 > 3. ESMA, in close cooperation with the ESCB, shall develop draft regulatory technical standards to specify the lists of required documents that shall accompany an application for an extension of authorisation pursuant to paragraph 1 and to specify the information that such documents shall contain. The lists of required documents and information shall be relevant and proportionate to the nature of the extension of authorisation procedures referred in paragraph 1, with a view to demonstrating that […truncated by emendrix: 1012 characters omitted…]
 
-**INSERTED · Art. 15a — Exemption from authorisation of an extension of clearing services or activities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 15a — Exemption from authorisation of an extension of clearing services or activities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -913,7 +913,7 @@ Paragraph 4 is reworded to incorporate the new opinions from ESMA and the colleg
 > 2. The CCP’s competent authority shall, following the acknowledgement of receipt referred to in paragraph 1, third subparagraph, notify the applicant CCP whether the application contains the documents and information required.
 > The notification shal […truncated by emendrix: 11104 characters omitted…]
 
-**INSERTED · Art. 17a — Accelerated procedure for authorisation of an extension of authorisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 17a — Accelerated procedure for authorisation of an extension of authorisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -936,7 +936,7 @@ It also mandates that ESMA, working with the ESCB, develop regulatory technical 
 > 2. A CCP that submits an application for an extension of its existing authorisation to additional clearing services or activities pursuant to the accelerated procedure set out in this Article, shall demonstrate that the proposed extension of its business to additional clearing services or activities qualifies to be assessed under such procedure.
 > The CCP shall submit its application for an ex […truncated by emendrix: 3270 characters omitted…]
 
-**INSERTED · Art. 17b — Procedure for adopting decisions, reports or other measures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 17b — Procedure for adopting decisions, reports or other measures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -956,7 +956,7 @@ The provision also describes what happens when a competent authority's decision,
 > 3. Unless otherwise specified under a relevant article, following the receipt of both the request for an opinion referred to in paragraph 1 and the draft decisions, reports or other measures referred to in paragraph 2:
 > (a) ESMA shall, with respect to A […truncated by emendrix: 3955 characters omitted…]
 
-**INSERTED · Art. 17c — Central database** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 17c — Central database** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -1150,7 +1150,7 @@ The provisions previously numbered as paragraphs 3 and 4, concerning ESMA's opin
 > 2. Competent authorities shall submit their draft decisions, reports or other measures to ESMA for its opinion before adopting any act or measure pursuant to Articles 7, 8 and 14, Article 15(1), second subparagraph, Article 21, Articles 29 to 33, and Articles 35, 36, 37, 41, 54 and, except where a decision is required urgently, Article 20.
 > Competent authorities may also submit draft decisions to ESMA for its opinion before adopting any other act or measure in accordance with their duties under Article 22(1).
 
-**INSERTED · Art. 23b — Joint Monitoring Mechanism** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23b — Joint Monitoring Mechanism** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
@@ -1890,7 +1890,7 @@ Paragraph 5 now tasks ESMA with developing regulatory technical standards on sig
 > 1a. All changes to models and parameters not assessed under Article 49a shall be assessed in accordance with the procedure laid down in this Article.
 > The adopted models and parameters, including any significa […truncated by emendrix: 10869 characters omitted…]
 
-**INSERTED · Art. 49a — Accelerated procedure for non-significant changes to a CCP’s models and parameters** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 49a — Accelerated procedure for non-significant changes to a CCP’s models and parameters** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2987`
 
