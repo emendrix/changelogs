@@ -442,7 +442,7 @@
       "key": "32015R2365",
       "title": "Regulation (EU) 2015/2365 of the European Parliament and of the Council of 25 November 2015 on transparency of securities financing transactions and of reuse and amending Regulation (EU) No 648/2012 (Text with EEA relevance)",
       "index": "eu/32015R2365/index.json",
-      "index_sha256": "dfa723e6f1a487d4dcb1e09c5c2cfa7bb53127b3510b96fe17a54f619ea7c914",
+      "index_sha256": "807b876157845c17fbbac61ef3e21526ebf9e4e166342b4fea0952189a87de74",
       "events": 2,
       "changes": 3,
       "provisions": 3,
@@ -450,7 +450,7 @@
       "newest_version": "02015R2365-20240109",
       "newest_in_force": "2024-01-09",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
