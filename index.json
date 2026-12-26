@@ -787,7 +787,7 @@
       "key": "32019R1238",
       "title": "Regulation (EU) 2019/1238 of the European Parliament and of the Council of 20 June 2019 on a pan-European Personal Pension Product (PEPP) (Text with EEA relevance)",
       "index": "eu/32019R1238/index.json",
-      "index_sha256": "56fa9d1f829fd2b7601b82529522190f23666e47e513adba98375c74d5529aff",
+      "index_sha256": "49949fb6c5681e1affd4a2e268705d1e7f664a2d4cfed4eb3c24d5aa1add3a77",
       "events": 1,
       "changes": 1,
       "provisions": 1,
@@ -795,7 +795,7 @@
       "newest_version": "02019R1238-20240109",
       "newest_in_force": "2024-01-09",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
