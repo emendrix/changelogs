@@ -3606,7 +3606,7 @@ The phrase describing who may request cancellation is reworded from a duly subst
 > (c) where an applicant satisfying the conditions laid down in Article 95 declares that it no longer wishes to maintain the protection of a designation of origin or a geographical indication.
 > Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
 
-**INSERTED · Art. 106a — Temporary labelling and presentation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 106a — Temporary labelling and presentation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -4066,7 +4066,7 @@ Article 144, which had set out implementing powers for the Commission to adopt r
 > (k) the adoption of a list of full-time refiners within the meaning of point 6 of Section B of Part II of Annex II.
 > Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
 
-**INSERTED · Art. 147a — Payment delays for sales of wine in bulk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 147a — Payment delays for sales of wine in bulk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -4485,7 +4485,7 @@ A new sentence is added requiring an organisation receiving contributions from n
 > Financial contributions of non-members
 > Where rules of a recognised producer organisation, a recognised association of producer organisations or a recognised interbranch organisation are extended under Article 164 and the activities covered by those rules are in the general economic interest of economic operators whose activities relate to the products concerned, the Member State which has granted recognition may, after consulting the relevant stakeholders, decide that individual economic operators or groups which are not members of the organisation but which benefit from those activities shall pay the organisation all or part of the financial contributions paid by its members to the extent that such contributions are intended to cover costs directly incurred as a result of pursuing one or more of the activities in question. Any organisation which receives contributions from non-members under this Article, if requested by a member or a non-member that contributes financially to the activities of the organisation, shall make available those parts of its yearly budget which relate to the pursuit of activities listed in Article 164(4).
 
-**INSERTED · Art. 166a — Regulation of supply of agricultural products with a protected designation of origin or protected geographical indication** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 166a — Regulation of supply of agricultural products with a protected designation of origin or protected geographical indication** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -4569,7 +4569,7 @@ The party farmers may agree with is changed from their first purchaser to downst
 > Value sharing
 > Without prejudice to any specific value-sharing clauses in the sugar sector, farmers, including associations of farmers, may agree with downstream operators on value sharing clauses, including market bonuses and losses, determining how any evolution of relevant market prices for the products concerned or other commodity markets is to be allocated between them.
 
-**INSERTED · Art. 172b — Guidance by interbranch organisations for the sale of grapes for wines with a protected designation of origin or protected geographical indication** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 172b — Guidance by interbranch organisations for the sale of grapes for wines with a protected designation of origin or protected geographical indication** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -4654,7 +4654,7 @@ No replacement text for this article is present in the later version. [Art. 193,
 > (b) isoglucose falling within CN codes 17023010, 17024010, 17026010 and 17029030.
 > Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
 
-**INSERTED · Art. 193a — Suspension of import duties for molasses** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 193a — Suspension of import duties for molasses** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -4893,7 +4893,7 @@ The former paragraph 4 listing incompatible practices is now numbered paragraph 
 > If the Commission finds at any time after issuing an opinion that the conditions referred to in paragraph 1 of this Article are no longer met, it shall declare that Article 101(1) TFEU shall apply in the future to the agreement, decision or concerted practice in question and inform the interbranch organisation accordingly.
 > The Commission may change the content of an opinion at its own […truncated by emendrix: 997 characters omitted…]
 
-**INSERTED · Art. 210a — Vertical and horizontal initiatives for sustainability** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 210a — Vertical and horizontal initiatives for sustainability** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -5077,7 +5077,7 @@ Paragraph 4 now also allows the measures where the Member State has taken phytos
 
 *No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
-**INSERTED · Art. 222a — Union market observatories** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 222a — Union market observatories** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -5101,7 +5101,7 @@ It further states that the Commission may decide for which agricultural sectors 
 > The Union market observatories shall produce reports containing the elements referred to in the first subparagraph.
 > 4. The Member States shall collect the information referred to in paragraph 3 and provide it to the Commission.
 
-**INSERTED · Art. 222b — Commission reporting on market developments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 222b — Commission reporting on market developments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 

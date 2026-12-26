@@ -317,10 +317,10 @@
         "2021-01-01",
         "2021-12-07"
       ],
-      "updated_on": "2026-12-25",
+      "updated_on": "2026-12-26",
       "schema_version": "1.5",
       "path": "eu/32013R1308/changes/02013R1308-20211207.json",
-      "sha256": "2ea7f5f72b641c74d0bf5c0e1abe9bf6ab6b5ec30733bb640866ba12e0de1e04",
+      "sha256": "ff27766b2af6d5b3e1e4ded051ac51ff61a0a970312c6f8a607760f62d88ac1a",
       "diff_only": false,
       "counts": {
         "touched": 105,
@@ -363,6 +363,10 @@
         {
           "kind": "withdraw",
           "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,
