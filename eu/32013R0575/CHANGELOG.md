@@ -22606,7 +22606,7 @@ This paragraph 3a did not appear in the earlier version of Article 11. [Art. 11,
 > Where more than one institution is controlled by a parent financial holding company or by a parent mixed financial holding company in a Member State, the first subparagraph shall apply only to the institution to which supervision on a consolidated basis applies in accordance with Article 111 of Directive 2013/36/EU.
 > 3. EU parent institutions, institutions controlled by an EU parent financial holding company and institutions controlled by […truncated by emendrix: 2908 characters omitted…]
 
-**INSERTED · Art. 12a — Consolidated calculation for G-SIIs with multiple resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12a — Consolidated calculation for G-SIIs with multiple resolution entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23273,7 +23273,7 @@ The condition on maturity in point (a)(i) now describes the short position's mat
 > (ii) either both the long position and the short position are held in the trading book or both are held in the non-trading book;
 > (b) they shall determine the amount to be deducted for direct, indirect and synthetic holdings of index securities by looking through to the underlying exposure to the capital instruments of the financial sector entities in those indices.
 
-**INSERTED · Art. 72a — Eligible liabilities items** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72a — Eligible liabilities items** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23296,7 +23296,7 @@ It also enumerates a detailed list of liabilities excluded from eligible liabili
 > (d) deposits that would be eligible deposits from natural persons, micro, small and medium–sized enterprises if they were not made through branches located outside the Union of institutions established in the Union;
 > (e) secured liabilities, including covered bonds and liabilities in the form of financial instruments used for hedgi […truncated by emendrix: 3219 characters omitted…]
 
-**INSERTED · Art. 72b — Eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72b — Eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23318,7 +23318,7 @@ It also establishes two discretionary allowances for a resolution authority to p
 > (d) the claim on the principal amount of the liabilities under the provisions governing the instruments is wholly subordinated to claims arising from the excluded liabilities referred to in Article 72a(2); that subordination requirement shall be considered to be met in any of the following situations:
 > (i) the contractual provisions governing the liabilities specify that in the event of normal insolvency proceedings as defined in point (47) of Article 2(1) of Directive 2014/59/EU, the claim on the principal amount of the instruments ranks below claims arising from any of the excluded […truncated by emendrix: 7261 characters omitted…]
 
-**INSERTED · Art. 72c — Amortisation of eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72c — Amortisation of eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23334,7 +23334,7 @@ A new Article 72c has been added, setting out rules for amortisation of eligible
 > 3. For the purposes of paragraph 1, where an eligible liabilities instrument includes an incentive for the issuer to call, redeem, repay or repurchase the instrument prior to the original stated maturity of the instrument, the maturity of the instrument shall be defined as the earliest possible date on which the issuer can exercise that option and request redemption or repayment of the instrument.
 > 4. For the purposes of paragraph 1, where an eligible liabilities instrument includes early redemption options that are exercisable at the sole discretion of the issuer prior to the original stated maturity of the instrument, but where the provisions governing the instrument do not include any incentive for the instrument to be called, redeemed, repaid or repurchased prior to its maturity and do not incl […truncated by emendrix: 157 characters omitted…]
 
-**INSERTED · Art. 72d — Consequences of the eligibility conditions ceasing to be met** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72d — Consequences of the eligibility conditions ceasing to be met** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23349,7 +23349,7 @@ It also states that liabilities referred to in Article 72b(2) may continue to co
 > Where, in the case of an eligible liabilities instrument, the applicable conditions set out in Article 72b cease to be met, the liabilities shall immediately cease to qualify as eligible liabilities instruments.
 > Liabilities referred to in Article 72b(2) may continue to count as eligible liabilities instruments as long as they qualify as eligible liabilities instruments under Article 72b(3) or (4).
 
-**INSERTED · Art. 72e — Deductions from eligible liabilities items** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72e — Deductions from eligible liabilities items** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23368,7 +23368,7 @@ The new provision also sets out treatment of instruments ranking pari passu with
 > (d) direct, indirect and synthetic holdings by the institution of eligible liabilities instruments of G-SII entities, where the institution has a significant investment in those entities, excluding underwriting positions held for five business days or fewer.
 > 2. For the purposes of this Section, all instruments ranking pari passu with eligible liabilities instruments shall be treated as eligible liabilities instruments, with the exception of instruments ranking pari passu with instruments recognised as eligible liabilitie […truncated by emendrix: 2937 characters omitted…]
 
-**INSERTED · Art. 72f — Deduction of holdings of own eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72f — Deduction of holdings of own eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23387,7 +23387,7 @@ Article 72f is a newly inserted provision setting out how institutions calculate
 > (i) the long and short positions are in the same underlying indices;
 > (ii) either both the long and the short positions are held in the trading book or both are held in the non-trading book.
 
-**INSERTED · Art. 72g — Deduction base for eligible liabilities items** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72g — Deduction base for eligible liabilities items** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23399,7 +23399,7 @@ This is a newly inserted provision setting out that, for purposes of certain poi
 > Deduction base for eligible liabilities items
 > For the purposes of points (b), (c) and (d) of Article 72e(1), institutions shall deduct the gross long positions subject to the exceptions laid down in Articles 72h and 72i.
 
-**INSERTED · Art. 72h — Deduction of holdings of eligible liabilities of other G-SII entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72h — Deduction of holdings of eligible liabilities of other G-SII entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23417,7 +23417,7 @@ It sets conditions under which net long positions in the same underlying exposur
 > (ii) either both the long position and the short position are held in the trading book or both are held in the non-trading book;
 > (b) they shall determine the amount to be deducted for direct, indirect and synthetic holdings of index securities by looking through to the underlying exposure to the eligible liabilities instruments in those indices.
 
-**INSERTED · Art. 72i — Deduction of eligible liabilities where the institution does not have a significant investment in G-SII entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72i — Deduction of eligible liabilities where the institution does not have a significant investment in G-SII entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23436,7 +23436,7 @@ The new provision also specifies exclusion of short-term underwriting positions 
 > (iii) Articles 44 and 45;
 > (b) the amount of direct, indirect and synthetic holdings by the institution of the eligible liabilities instruments of G-SII entities in which the institution does not have a significant investment divided by the aggregate amount of the direct, indirect and synthetic holdings by the institution of the Common Equity Tier 1, Additional Tier 1, Tier 2 instruments of financial sector entities and eligible liabilities instruments of […truncated by emendrix: 1885 characters omitted…]
 
-**INSERTED · Art. 72j — Trading book exception from deductions from eligible liabilities items** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72j — Trading book exception from deductions from eligible liabilities items** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23454,7 +23454,7 @@ It further states that amounts not deducted under this exception are subject to 
 > 2. The amounts of the items that are not deducted pursuant to paragraph 1 shall be subject to own funds requirements for items in the trading book.
 > 3. Where, in the case of holdings not deducted in accordance with paragraph 1, the conditions set out in that paragraph cease to be met, the holdings shall be deducted in accordance with Article 72g without applying the exceptions laid down in Articles 72h and 72i.
 
-**INSERTED · Art. 72k — Eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72k — Eligible liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23466,7 +23466,7 @@ A new Article 72k has been added, defining the eligible liabilities of an instit
 > Eligible liabilities
 > The eligible liabilities of an institution shall consist of the eligible liabilities items of the institution after the deductions referred to in Article 72e.
 
-**INSERTED · Art. 72l — Own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 72l — Own funds and eligible liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23628,7 +23628,7 @@ Paragraph 4 broadens the range of covered actions and adds new grounds (c) grand
 > (b) the institution has demonstrated to the satisfaction of the competent authority that the own funds and eligible liabilities of the institution would, following the action referred to in Article 77(1) of this Regulation, exceed the requirements laid down in this Regulation and in Directives 2013/36/EU and 2014/59/EU by a margin that the competent authority considers necessary.
 > Where an institution provides sufficient safeguards as to its capacity to operate with own funds above the amounts required in this Regulation and in Directive 2013/36/EU, the competent authority may grant that institution a general prior permission to take any of the actions set out in Article 77(1) of this Regulation, subject to criteria that ensure that any such future action will be in accordance with the conditions set out in points (a) a […truncated by emendrix: 4620 characters omitted…]
 
-**INSERTED · Art. 78a — Permission to reduce eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 78a — Permission to reduce eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23672,7 +23672,7 @@ The condition for the competent authority's assessment changed from deeming thos
 > EBA shall submit those draft regulatory technical standards to the Commission by 28 July 2013.
 > Power is delegated to the Commission to adopt the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.
 
-**INSERTED · Art. 79a — Assessment of compliance with the conditions for own funds and eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 79a — Assessment of compliance with the conditions for own funds and eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23824,7 +23824,7 @@ The remainder of the article, including the conditions in points (a) to (d) and 
 > (d) the only asset of the special purpose entity is its investment in the own funds of the parent undertaking or a subsidiary thereof that is included fully in the consolidation pursuant to Chapter 2 of Title II of Part One, the form of which satisfies the relevant conditions laid down in Articles 52(1) or 63, as applicable.
 > Where the competent authority considers the assets of a special purpose entity other than its investment in the own funds of the parent undertaking or a subsidiary thereof that is included in the scope of consolidation pursuant to Chapter 2 of Title II of Part One, to be minimal and ins […truncated by emendrix: 663 characters omitted…]
 
-**INSERTED · Art. 92a — Requirements for own funds and eligible liabilities for G-SIIs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 92a — Requirements for own funds and eligible liabilities for G-SIIs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23842,7 +23842,7 @@ A new Article 92a is added, setting out requirements for own funds and eligible 
 > (b) within the two years following the date on which the resolution authority has applied the bail-in tool in accordance with Directive 2014/59/EU;
 > (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution […truncated by emendrix: 545 characters omitted…]
 
-**INSERTED · Art. 92b — Requirement for own funds and eligible liabilities for non-EU G-SIIs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 92b — Requirement for own funds and eligible liabilities for non-EU G-SIIs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23860,7 +23860,7 @@ It further specifies that Additional Tier 1, Tier 2 and eligible liabilities ins
 > (a) in the event of normal insolvency proceedings as defined in point (47) of Article 2(1) of Directive 2014/59/EU, the claim resulting from the liability ranks below claims resulting from liabilities that do not fulfil the conditions set out in paragraph 2 of this Article and that do not qualify as own funds;
 > (b) it is subject to the write-down or conversion powers in accordance with Articles 59 to 62 of Directive 2014/59/EU.
 
-**INSERTED · Art. 104b — Requirements for trading desk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 104b — Requirements for trading desk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -23998,7 +23998,7 @@ Paragraph 5 no longer states that institutions of one Member State apply risk we
 > (b) forward-looking immovable property markets developments;
 > Competent authorities may set a higher risk weight or stricter […truncated by emendrix: 2886 characters omitted…]
 
-**INSERTED · Art. 132a — Approaches for calculating risk-weighted exposure amounts of CIUs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 132a — Approaches for calculating risk-weighted exposure amounts of CIUs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24114,7 +24114,7 @@ Paragraphs 1 through 4 remain unchanged between the two versions. [Art. 277, v1]
 > Where, under a transaction mentioned in point (a), (b) or (c), a payment leg or the underlying debt instrument is denominated in foreign currency, that payment leg or underlying instrument shall also be mapped to a risk position in that currency.
 > 2. For the purposes of paragraph 1, the size of a risk position from a transaction with linear risk profile shall be the effective notional value (market price multiplied by quantity) of the underlying financial instruments or commodities converted to the institution's domestic currency by multiplication with the relevant […truncated by emendrix: 1202 characters omitted…]
 
-**INSERTED · Art. 279a — Supervisory delta** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 279a — Supervisory delta** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24172,7 +24172,7 @@ The later text states that EBA shall submit its draft regulatory technical stand
 > (a) the alternative standardised approach set out in Chapter 1a;
 > (b) the alternative internal model approach se […truncated by emendrix: 2793 characters omitted…]
 
-**INSERTED · Art. 325a — Exemptions from specific reporting requirements for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325a — Exemptions from specific reporting requirements for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24194,7 +24194,7 @@ It also states that an institution eligible for the treatment in Article 94 is e
 > (b) all non-trading book positions that are subject to foreign exchange risk or commodity risk shall be included;
 > (c) all positions shall be valued at their market values on that date, except for positions referred to in point (b); where the market value of a position is not available on a given date, institutions shall take a fair value for the position on that date; where the fair value and market value of a position are not available on a given date, institution […truncated by emendrix: 1935 characters omitted…]
 
-**INSERTED · Art. 325b — Permission for consolidated requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325b — Permission for consolidated requirements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24215,7 +24215,7 @@ The text sets out conditions competent authorities must find met before granting
 > (b) on an individual basis, such undertakings comply with own funds requirements equivalent to those laid down in this Regulation;
 > (c) no regulations exist in the third countries in question which might significantly affect the transfer of funds within the group.
 
-**INSERTED · Art. 325c — Scope and structure of the alternative standardised approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325c — Scope and structure of the alternative standardised approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24233,7 +24233,7 @@ It further sets out that institutions calculate own funds requirements for marke
 > (b) the own funds requirement for the default risk set out in Section 5 which is only applicable to the trading book positions referred to in that Section;
 > (c) the own funds requirement for residual risks set out in Section 4 which is only applicable to the trading book positions referred to in that Section.
 
-**INSERTED · Art. 325d — Definitions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325d — Definitions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24257,7 +24257,7 @@ The risk class definition lists seven categories covering general interest rate 
 > (2) sensitivity means the relative change in the value of a position, as a result of a change in the value of one of the relevant risk factors of the position, calculated with the institution's pricing model in accordance with Subsection 2 of Section 3;
 > (3) bucket means a sub-category of positions within one risk class with a similar risk profile to which a risk weight as defined in Subsection 1 of Section 3 is assigned.
 
-**INSERTED · Art. 325e — Components of the sensitivities-based method** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325e — Components of the sensitivities-based method** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24278,7 +24278,7 @@ It further specifies that positions in instruments with optionality are subject 
 > (b) all the positions of instruments without optionality shall only be subject to the own funds requirements referred to in point (a) of paragraph 1.
 > For the purposes of this Chapter, instruments with optionality include, among others: calls, puts, caps, floors, swap options, barrier options and exotic options. Embedded options, such as prepayment or behavioural options, shall be considered to be stand-alone positions in options for the purpose of cal […truncated by emendrix: 246 characters omitted…]
 
-**INSERTED · Art. 325f — Own funds requirements for delta and vega risks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325f — Own funds requirements for delta and vega risks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24306,7 +24306,7 @@ The article defines the formulas and variables used at each stage, including wei
 > the risk factor.
 > 7. The weighted sensitivities to the different risk factors within each bucket shall be aggregate […truncated by emendrix: 1587 characters omitted…]
 
-**INSERTED · Art. 325g — Own funds requirements for curvature risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325g — Own funds requirements for curvature risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24318,7 +24318,7 @@ This provision is newly added and sets out that institutions calculate own funds
 > Own funds requirements for curvature risk
 > Institutions shall calculate the own funds requirements for curvature risk in accordance with the delegated act referred to in Article 461a.
 
-**INSERTED · Art. 325h — Aggregation of risk-class specific own funds requirements for delta, vega and curvature risks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325h — Aggregation of risk-class specific own funds requirements for delta, vega and curvature risks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24336,7 +24336,7 @@ A new Article 325h has been added, setting out a process by which institutions a
 > 3. Institutions shall calculate the sum of the delta, vega and curvature risk-class specific own funds requirements for each scenario to determine three scenario-specific, own funds requirements.
 > 4. The own funds requirement under the sensitivities-based method shall be the highest of the three scenario-specific own funds requiremen […truncated by emendrix: 30 characters omitted…]
 
-**INSERTED · Art. 325i — Treatment of index instruments and multi-underlying options** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325i — Treatment of index instruments and multi-underlying options** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24348,7 +24348,7 @@ This is a newly added provision requiring institutions to treat index instrument
 > Treatment of index instruments and multi-underlying options
 > Institutions shall treat the index instruments and multi-underlying options in accordance with the delegated act referred to in Article 461a.
 
-**INSERTED · Art. 325j — Treatment of collective investment undertakings** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325j — Treatment of collective investment undertakings** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24360,7 +24360,7 @@ This provision is new, adding Article 325j on the treatment of collective invest
 > Treatment of collective investment undertakings
 > Institutions shall treat the collective investment undertakings in accordance with the delegated act referred to in Article 461a.
 
-**INSERTED · Art. 325k — Underwriting positions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325k — Underwriting positions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24384,7 +24384,7 @@ It specifies a table of multiplying factors keyed to business days since an inst
 > For the purposes of this Article, business day 0 means the business day on which the institution becomes unconditionally committed to accepting a known quantity of securities at an agreed price.
 > 3. Institutions shall notify the competent authorities of the application of the process set out in this Article.
 
-**INSERTED · Art. 325l — General interest rate risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325l — General interest rate risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24402,7 +24402,7 @@ It also specifies how institutions are to derive risk-free rates, treat sovereig
 > 3. Where institutions cannot apply the approach referred to in paragraph 2, the risk-free rates shall be based on one or more market-implied swap curves used by the institution to mark positions to market, such as the interbank offered rate swap curves.
 > Where the data on market-implied swap curves described in paragraph 2 and the first subparagraph of this paragraph are insufficient, the risk-free rates may be derived from the most appropriate sovereign bond curve for a given c […truncated by emendrix: 5653 characters omitted…]
 
-**INSERTED · Art. 325m — Credit spread risk factors for non-securitisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325m — Credit spread risk factors for non-securitisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24418,7 +24418,7 @@ It specifies the maturities and bucketing used for issuer credit spread rates an
 > 2. The vega credit spread risk factors to be applied by institutions to options with non-securitisation underlyings that are sensitive to credit spread shall be the implied volatilities of the underlying's issuer credit spread rates inferred as laid down in paragraph 1, which shall be mapped to the following maturities in accordance with the maturity of the option subject to own funds requirements: 0,5 years, 1 year, 3 years, 5 years, 10 years. The same buckets shall be used as the buckets that were used for the delta credit spread risk for non-securitisation.
 > 3. The curvature credit spread risk factors to be applied by institutions to non-securitisation instruments shall consist of one vector of credit spread rates, representin […truncated by emendrix: 788 characters omitted…]
 
-**INSERTED · Art. 325n — Credit spread risk factors for securitisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325n — Credit spread risk factors for securitisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24440,7 +24440,7 @@ It also specifies that the applicable risk-weighting buckets for ACTP securitisa
 > (a) the delta risk factors shall be all the relevant credit spread rates of the issuers of the underlying exposures of the securitisation position, inferred from the relevant debt instruments and credit default swaps, and for each of the following maturities: 0,5 years, 1 year, 3 years, 5 years, 10 years.
 > (b) the vega risk factors applicable to options with securitisation positions that are included in the ACTP as underlyings shall be the implied volatilities of the credit spreads of the issuers of the un […truncated by emendrix: 2245 characters omitted…]
 
-**INSERTED · Art. 325o — Equity risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325o — Equity risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24459,7 +24459,7 @@ It defines buckets for equity risk factors, specifies equity spot prices and equ
 > 3. The equity vega risk factors to be applied by institutions to options with underlyings that are sensitive to equity shall be the implied volatilities of equity spot prices which shall be mapped to the following maturities in accordance with the maturities of the corresponding options subject to own funds requirements: 0,5 years, 1 year, 3 years, 5 years, 10 years. There shall be no own funds requirements for vega risk for equity repo rates.
 > 4. The equity curvature risk fac […truncated by emendrix: 259 characters omitted…]
 
-**INSERTED · Art. 325p — Commodity risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325p — Commodity risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24476,7 +24476,7 @@ It specifies the sector buckets, the commodity spot price maturities and conditi
 > 3. The commodity vega risk factors to be applied by institutions to options with underlyings that are sensitive to commodity shall be the implied volatilities of commodity prices per commodity type, which shall be mapped to the following maturities in accordance with the maturities of the corresponding options subject to own funds requirements: 0,5 years, 1 year, 3 years, 5 years, 10 years. Institutions shall consider sensitivities to the same commodity type and allocated to the same maturity to be a single risk factor which institutions shall then offset.
 > 4. The commodity curvature risk factors to be applied by institutions to options with underlyings that are sensitive to commodity shall be one set of commodity prices with different maturities per commodity type, expressed as a vector. For each instrument, the vector shall conta […truncated by emendrix: 580 characters omitted…]
 
-**INSERTED · Art. 325q — Foreign exchange risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325q — Foreign exchange risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24495,7 +24495,7 @@ It also states that institutions are not required to distinguish between onshore
 > 3. The foreign exchange curvature risk factors to be applied by institutions to options with underlyings that are sensitive to foreign exchange shall be the same as those referred to in paragraph 1.
 > 4. Institutions shall not be required to distinguish between onshore and offshore variants of a currency for all foreign exchange delta, vega and curvature risk factors.
 
-**INSERTED · Art. 325r — Delta risk sensitivities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325r — Delta risk sensitivities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24539,7 +24539,7 @@ It defines the specific variables and pricing functions used in each calculation
 > cskt
 > the value of the […truncated by emendrix: 2142 characters omitted…]
 
-**INSERTED · Art. 325s — Vega risk sensitivities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325s — Vega risk sensitivities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24567,7 +24567,7 @@ It further states that vega risk is not to be calculated for certain securitisat
 > 3. In the case of options that do not have a strike or barrier and options that have multiple strikes or barriers, institutions shall apply the mapping to strikes and maturity used internally by the institution to price the option. Those options shall also be subject to the residual risks add-on.
 > 4. Institutions shall not calculate the vega risk for securitisation tranches included in the ACTP, as referred to in Article 325(6), (7) and (8), that do not have an implied volatility. Own funds requirements for delta and curvature risk shall be computed for those securitisation tranches.
 
-**INSERTED · Art. 325t — Requirements on sensitivity computations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325t — Requirements on sensitivity computations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24584,7 +24584,7 @@ This article is newly added and sets out requirements for how institutions must 
 > (a) for general interest rate risk and credit spread risk, institutions shall assume, for each currency, that the underlying of the volatility risk factors for which vega risk is calculated follows either a lognormal or normal distribution in the pricing models used for those instruments;
 > (b) for equity risk, commodity risk and foreign exchange risk, institutions shall assume that the underlying of the vo […truncated by emendrix: 1956 characters omitted…]
 
-**INSERTED · Art. 325u — Own funds requirements for residual risks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325u — Own funds requirements for residual risks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24604,7 +24604,7 @@ The article also directs EBA to develop regulatory technical standards defining 
 > (ii) instruments that are positions that are included in the ACTP referred to in Article 325(6); hedges that are included in that ACTP, as referred to in Article 325(8), shall not be considered.
 > 3. Institutions shal […truncated by emendrix: 1629 characters omitted…]
 
-**INSERTED · Art. 325v — Definitions and general provisions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325v — Definitions and general provisions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24625,7 +24625,7 @@ It also states that own funds requirements for default risk apply to debt and eq
 > (f) default risk weight means the percentage representing the estimated probability of the default of each obligor, according to the creditworthiness of that obligor.
 > 2. Own funds requirements for the default risk shall apply to debt and equity instruments, to derivative instruments having those instruments as underlyings and to derivatives, the pay-offs or fair values of which are affected by the default of an obligor other than the counterparty to the d […truncated by emendrix: 393 characters omitted…]
 
-**INSERTED · Art. 325w — Gross jump-to-default amounts** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325w — Gross jump-to-default amounts** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24658,7 +24658,7 @@ It also directs the European Banking Authority to develop draft regulatory techn
 > P&Lshort
 > a term which adjusts for gains or losses already accounted for by the institution due to changes in the fair value of the instrument creating the short exposure; gains shall enter into the formula with a positive sign and losses shall enter into the formula […truncated by emendrix: 2954 characters omitted…]
 
-**INSERTED · Art. 325x — Net jump-to-default amounts** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325x — Net jump-to-default amounts** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24677,7 +24677,7 @@ It further specifies rules distinguishing full and partial offsetting based on m
 > 3. Where no offsetting is possible gross JTD amounts shall equal net JTD amounts in the case of exposures with maturities of one year or more. Gross JTD amounts with maturities of less than one year shall be multiplied by the ratio of the exposure's maturity relative to one year, with a floor of three months, to calculate net JTD amounts.
 > 4. For the purposes of paragraphs 2 and 3, the maturities of the derivative contracts shall be considered, rather than those of their underlyings. Cash equity exposures shall be assigned a maturity of either one year or three months, at the institution's discretion.
 
-**INSERTED · Art. 325y — Calculation of the own funds requirements for the default risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325y — Calculation of the own funds requirements for the default risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24713,7 +24713,7 @@ This is a newly inserted article setting out how the own funds requirement for d
 > a ratio recognising a benefit for hedging relationships within a bucket, which shall be calculated as follows:WtS netJTDlong netJTDlongnetJTDshort
 > For the purposes of calculating the DRCb and the WtS, the long positions and short positions shall be aggregated for all positions within a […truncated by emendrix: 323 characters omitted…]
 
-**INSERTED · Art. 325z — Jump-to-default amounts** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325z — Jump-to-default amounts** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24731,7 +24731,7 @@ It also states that the maturity rules of Article 325x apply to both the existin
 > 4. Where, by decomposing or combining existing exposures in underlying names, the entire tranche structure of an existing securitisation exposure can be perfectly replicated, the exposures resulting from that decomposition or combination may be used instead of the existing securitisation exposures for the purposes of offsetting. Where underlying names are used in that manner, they shall be removed from the non-securitisation default risk treatment.
 > 5. Article 32 […truncated by emendrix: 217 characters omitted…]
 
-**INSERTED · Art. 325aa — Calculation of the own funds requirement for the default risk for securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325aa — Calculation of the own funds requirement for the default risk for securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24750,7 +24750,7 @@ This is a newly inserted article setting out rules for calculating the own funds
 > For the purposes of the first subparagraph, the 11 asset classes are ABCP, auto loans/leases, residential mortgage-backed securities (RMBS), credit cards, commercial mortgage-backed securities (CMBS), collateralised loan obligations, collateralised debt obligations squared (CDO-squared), small and medium-sized enterprises (SMEs), student loans, other retail, other wholesale. The four regions are Asia, Europe, North America, and rest of the world.
 > 5. In order to assign a securitisation exposure to a bucket, inst […truncated by emendrix: 837 characters omitted…]
 
-**INSERTED · Art. 325ab — Scope** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ab — Scope** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24765,7 +24765,7 @@ It also states that for traded non-securitisation credit and equity derivatives,
 > 1. For the ACTP, the own funds requirements shall include the default risk for securitisation exposures and for non-securitisation hedges. Those hedges shall be removed from the default risk calculations for non-securitisation. There shall be no diversification benefit between the own funds requirements for the default risk for non-securitisations, the own funds requirements for the default risk for securitisations not included in the ACTP and own funds requirements for the default risk for securitisations included in the ACTP.
 > 2. For traded non-securitisation credit and equity derivatives, JTD amounts by individual constituents shall be determined by applying a look-through approach.
 
-**INSERTED · Art. 325ac — Jump-to-default amounts for the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ac — Jump-to-default amounts for the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24788,7 +24788,7 @@ It specifies how gross JTD amounts for securitisation and non-securitisation exp
 > where Total Names shall be the total number of names in the underlying basket or pool.
 > 4. Net JTD amounts shall be determined by offsetting long gross JTD amounts and short gross JTD amounts. Offsetting shall only be possible between exposure […truncated by emendrix: 1361 characters omitted…]
 
-**INSERTED · Art. 325ad — Calculation of the own funds requirements for the default risk for the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ad — Calculation of the own funds requirements for the default risk for the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24818,7 +24818,7 @@ This article is entirely new text, setting out a method for calculating own fund
 > DRCb
 > the own funds requirement for the default risk for bucket b.
 
-**INSERTED · Art. 325ae — Risk weights for general interest rate risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ae — Risk weights for general interest rate risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24846,7 +24846,7 @@ It also states that a common risk weight for inflation sensitivities and for cro
 > 2. A common risk weight both for all the sensitivities to inflation and for cross currency basis risk factors shall be specified in the delegated act referred to in Article 461a.
 > 3. For the currencies included in the most liquid currency sub-category as referred to in point (b) of 325bd(7) and the domestic currency of the institution, the risk weights of the risk-free rate risk factors shall be the risk weights referred to in Table 3 divided by √2.
 
-**INSERTED · Art. 325af — Intra bucket correlations for general interest rate risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325af — Intra bucket correlations for general interest rate risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24869,7 +24869,7 @@ It specifies fixed correlation values such as 99,90%, 40% and 0% for particular 
 > 4. Between any given weighted sensitivity of general interest rate risk factors WSk and any given weighted sensitivity of inflation risk factors WSl, the correlation shall be set at 40 %.
 > 5. Between any given weighted sensitivity of cross-currency basis risk factors WSk and any given weighted sensitivity of general interest rate risk factors WSl, including another cross-currency basis risk factor, the correlation shall be set at 0 %.
 
-**INSERTED · Art. 325ag — Correlations across buckets for general interest rate risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ag — Correlations across buckets for general interest rate risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24884,7 +24884,7 @@ It specifies a gamma value of 50% for aggregating risk factors from different bu
 > 1. The parameter γbc = 50 % shall be used to aggregate risk factors belonging to different buckets.
 > 2. The parameter γbc = 80 % shall be used to aggregate an interest rate risk factor based on a currency as referred to in Article 325av(3) and an interest rate risk factor based on the euro.
 
-**INSERTED · Art. 325ah — Risk weights for credit spread risk for non-securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ah — Risk weights for credit spread risk for non-securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24911,7 +24911,7 @@ It also sets out how institutions are to assign a risk exposure to a sector, req
 > 9 Covered bonds issued by credit institutions in Member States 1,0 %
 > 11 Credit quality step 4 to 6 Central government, including central banks, of a third country, multilateral development banks and international organisations referred to in Article 117(2) or Article 118 12 Regional or local aut […truncated by emendrix: 942 characters omitted…]
 
-**INSERTED · Art. 325ai — Intra-bucket correlations for credit spread risk for non-securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ai — Intra-bucket correlations for credit spread risk for non-securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24931,7 +24931,7 @@ It also states that these correlation parameters do not apply to bucket 18, for 
 > ρkl(basis) shall be equal to 1 where the two sensitivities are related to the same curves, otherwise it shall be equal to 99,90 %.
 > 2. The correlation parameters referred to in paragraph 1 of this Article shall not apply to bucket 18 in Table 4 of Article 325ah(1). The capital requirement for the delta risk aggregation formula within bucket 18 shall be equal to the sum of the absolute values of the net weighted sensitivities allocated to that bucket:Kbbucket 18kWSk
 
-**INSERTED · Art. 325aj — Correlations across buckets for credit spread risk for non-securitisations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325aj — Correlations across buckets for credit spread risk for non-securitisations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24959,7 +24959,7 @@ It specifies that the rating factor equals 1 when both buckets share the same cr
 > 8 and 17 5 %
 > 9 —
 
-**INSERTED · Art. 325ak — Risk weights for credit spread risk for securitisations included in the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ak — Risk weights for credit spread risk for securitisations included in the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -24986,7 +24986,7 @@ The buckets in Table 6 assign risk weights by combining credit quality step rang
 > 10 Covered bonds issued by credit institutions in third countries
 > 11 Credit quality step 4 to 6 Central government, including central banks, of a third country, multilateral […truncated by emendrix: 642 characters omitted…]
 
-**INSERTED · Art. 325al — Correlations for credit spread risk for securitisations included in the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325al — Correlations for credit spread risk for securitisations included in the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25001,7 +25001,7 @@ It also states that the correlation γbc for this purpose is to be derived in ac
 > 1. The delta risk correlation ρkl shall be derived in accordance with Article 325ai, except that, for the purposes of this paragraph, ρkl(basis) shall be equal to 1 where the two sensitivities are related to the same curves, otherwise it shall be equal to 99,00 %.
 > 2. The correlation γbc shall be derived in accordance with Article 325aj.
 
-**INSERTED · Art. 325m — Risk weights for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325m — Risk weights for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25043,7 +25043,7 @@ It also sets out, in a second paragraph, how institutions are to assign a risk e
 > 25 Other sector
 > 2. To assign a risk exposure to a sector, institutions shall rely on a classification that is commonly used in the market for grouping issuers by sector. Institutions shall assign each tranche to one of the sector buckets in Table 7. Risk exposures from any tranche that an institution cannot assign to a sector in such a manner shall be assigned to bucket 25.
 
-**INSERTED · Art. 325an — Intra-bucket correlations for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325an — Intra-bucket correlations for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25063,7 +25063,7 @@ It also states that these correlation parameters do not apply to bucket 25, for 
 > ρkl(basis) shall be equal to 1 where the two sensitivities are related to the same curves, otherwise it shall be equal to 99,90 %.
 > 2. The correlation parameters referred to in paragraph 1 shall not apply to bucket 25 in Table 7 of Article 325am(1). The own funds requirement for the delta risk aggregation formula within bucket 25 shall be equal to the sum of the absolute values of the net weighted sensitivities allocated to that bucket:Kbbucket 25kWSk
 
-**INSERTED · Art. 325ao — Correlations across buckets for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ao — Correlations across buckets for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25078,7 +25078,7 @@ It also specifies that the own funds requirement for bucket 25 is added directly
 > 1. The correlation parameter γbc shall apply to the aggregation of sensitivities between different buckets and shall be set at 0 %.
 > 2. The own funds requirement for bucket 25 shall be added to the overall risk class level capital, with no diversification or hedging effects recognised with any other bucket.
 
-**INSERTED · Art. 325ap — Risk weights for equity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ap — Risk weights for equity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25107,7 +25107,7 @@ It further specifies that the definitions of small and large market capitalisati
 > 2. For the purposes of this Article, what constitutes a small and a large market capitalisation shall be specified in the regulatory technical standards referred to in Article 325bd(7).
 > 3. For the purposes of this Article, EBA shall develop draft regulatory technical standards to specify what constitutes an emerging market and t […truncated by emendrix: 985 characters omitted…]
 
-**INSERTED · Art. 325aq — Intra-bucket correlations for equity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325aq — Intra-bucket correlations for equity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25128,7 +25128,7 @@ It specifies fixed correlation values between sensitivities to equity spot price
 > 3. The correlation parameter ρkl between two sensitivities WSk and WSl to equity repo rate within the same bucket shall be set in accordance with paragraph 2.
 > 4. Between two sensitivities WSk and WSl within the same bucket where one is a sensitivity to an equity spot price and the other a sensitivity to an equ […truncated by emendrix: 495 characters omitted…]
 
-**INSERTED · Art. 325ar — Correlations across buckets for equity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ar — Correlations across buckets for equity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25142,7 +25142,7 @@ It specifies that this parameter is set at 15% when the two buckets in question 
 > Correlations across buckets for equity risk
 > The correlation parameter γbc shall apply to the aggregation of sensitivities between different buckets. It shall be set at 15 % where the two buckets fall within buckets 1 to 10.
 
-**INSERTED · Art. 325as — Risk weights for commodity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325as — Risk weights for commodity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25169,7 +25169,7 @@ The article lists eleven numbered buckets with names covering categories such as
 > 10 Softs and other agricultural commodities
 > 11 Other commodity
 
-**INSERTED · Art. 325at — Intra-bucket correlations for commodity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325at — Intra-bucket correlations for commodity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25206,7 +25206,7 @@ It also sets out a table of fixed intra-bucket correlation values for eleven nam
 > 4. Notwithstanding paragraph 1, the following provisions apply:
 > (a) two risk factors tha […truncated by emendrix: 423 characters omitted…]
 
-**INSERTED · Art. 325au — Correlations across buckets for commodity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325au — Correlations across buckets for commodity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25220,7 +25220,7 @@ This is a new provision setting the cross-bucket correlation parameter γbc used
 > (a) 20 % where the two buckets fall within bucket numbers 1 to 10;
 > (b) 0 % where either of the two buckets is bucket number 11.
 
-**INSERTED · Art. 325av — Risk weights for foreign exchange risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325av — Risk weights for foreign exchange risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25240,7 +25240,7 @@ It further specifies distinct risk-weight treatments for the most liquid currenc
 > 4. The risk weight of the foreign exchange risk factors included in the most liquid currency pairs sub-category as referred to in point (c) of 325bd(7) shall be the risk weight referred to in paragraph 1 of this Article divided by √2.
 > 5. Where the daily exchange-rate data for the preceding three years show that a currency pair composed of euro and a non-euro currency of a Member State is constant and that the institution is always able to face […truncated by emendrix: 242 characters omitted…]
 
-**INSERTED · Art. 325aw — Correlations for foreign exchange risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325aw — Correlations for foreign exchange risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25252,7 +25252,7 @@ This provision is newly added and sets a uniform correlation parameter of 60% to
 > Correlations for foreign exchange risk
 > A uniform correlation parameter γbc equal to 60 % shall apply to the aggregation of sensitivities to foreign exchange risk factors.
 
-**INSERTED · Art. 325ax — Vega and curvature risk weights** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ax — Vega and curvature risk weights** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25285,7 +25285,7 @@ It also specifies that delta buckets and delta risk weights are to be used as th
 > 5. For foreign exchange and equity curvature risk factors, the curvature risk weights shall be relative shifts equal to the delta risk weights referred to in Subsection 1.
 > 6. For general interest rate, credit spread and commodity curvature risk factors, the curvature risk weight shall be the parallel shift of all the v […truncated by emendrix: 136 characters omitted…]
 
-**INSERTED · Art. 325ay — Vega and curvature risk correlations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ay — Vega and curvature risk correlations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25308,7 +25308,7 @@ It specifies formulas for vega correlations within a bucket for GIRR and for oth
 > 3. With regard to vega risk sensitivities between buckets within a risk class (GIRR and non-GIRR), the same correlation parameters for γbc, as specified for delta correlations for each risk class in Section 4, shall be used in the vega risk context.
 > 4. There shall be no diversification or hedging benefit recognised in […truncated by emendrix: 295 characters omitted…]
 
-**INSERTED · Art. 325az — Alternative internal model approach and permission to use alternative internal models** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325az — Alternative internal model approach and permission to use alternative internal models** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25329,7 +25329,7 @@ It covers matters such as the criteria trading desks must meet, notification dut
 > (e) for trading desks that have been assigned at least one of those trading book positions referred to in Article 325bl, the trading desks fulfil the requirements set out in Article 325bm for the internal default risk model;
 > (f) no securitisation or re-securitisation positi […truncated by emendrix: 4460 characters omitted…]
 
-**INSERTED · Art. 325ba — Own funds requirements when using alternative internal models** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325ba — Own funds requirements when using alternative internal models** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25352,7 +25352,7 @@ It also adds a separate own funds requirement for institutions holding traded de
 > (a) the most recent own funds requirement for default risk, calculated in accordance with Section 3;
 > (b) the average of the amou […truncated by emendrix: 56 characters omitted…]
 
-**INSERTED · Art. 325bb — Expected shortfall risk measure** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bb — Expected shortfall risk measure** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25387,7 +25387,7 @@ It specifies that scenarios of future shocks apply only to the specific set of m
 > PEStRC,i
 > the partial expected shortfall measure for broad risk factor category i that shall be calculated for all […truncated by emendrix: 1747 characters omitted…]
 
-**INSERTED · Art. 325bc — Partial expected shortfall calculations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bc — Partial expected shortfall calculations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25418,7 +25418,7 @@ It further specifies distinct calibration and risk-factor-subset requirements fo
 > PESt(T, j)
 > the partial expected shortfall measure that is determined by applying scenarios of future shocks with a 10-day time horizon only to the specific set of modellable risk factors of the positions in the portfolio set out in paragraphs 2, 3 and 4 for each partial expected shortfall measure referred to in Article 325bb(1) and of which the effective liquidity horizon, as determined in accorda […truncated by emendrix: 5194 characters omitted…]
 
-**INSERTED · Art. 325bd — Liquidity horizons** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bd — Liquidity horizons** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25436,7 +25436,7 @@ It also specifies a formula for calculating an effective liquidity horizon for m
 > An institution shall notify the competent authorities of the trading desks and the broad sub-categories of risk factors to which it decides to apply the treatment referred to in the first subparagraph.
 > 4. For the purpose of calculating th […truncated by emendrix: 3675 characters omitted…]
 
-**INSERTED · Art. 325be — Assessment of the modellability of risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325be — Assessment of the modellability of risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25452,7 +25452,7 @@ This is a newly added article setting out how institutions assess whether risk f
 > EBA shall submit those draft regulatory technical standards to the Commission by 28 March 2020.
 > Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.
 
-**INSERTED · Art. 325bf — Regulatory back-testing requirements and multiplication factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bf — Regulatory back-testing requirements and multiplication factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25472,7 +25472,7 @@ The text specifies that EBA must submit those draft regulatory technical standar
 > 2. Institutions shall count daily overshootings on the basis of back-testing of the hypothetical and actual changes in the value of the portfolio composed of all the positions assigned to the trading desk.
 > 3. An institution's trading desk shall be deemed to meet the back-testing requirements where the number of overshootings for that trading desk that occurred […truncated by emendrix: 5729 characters omitted…]
 
-**INSERTED · Art. 325bg — Profit and loss attribution requirement** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bg — Profit and loss attribution requirement** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25492,7 +25492,7 @@ It also directs EBA to draft regulatory technical standards covering the closene
 > (b) the consequences for an institution where the theoretical changes in the value of a trading desk's portfolio are not sufficiently close to the hypothetical changes in the value of a trading desk's portfolio for the purposes of paragraph 2;
 > (c) the frequency at which the P&L attribution is to be performed […truncated by emendrix: 821 characters omitted…]
 
-**INSERTED · Art. 325bh — Requirements on risk measurement** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bh — Requirements on risk measurement** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25509,7 +25509,7 @@ It also states conditions under which institutions may use empirical correlation
 > (b) the internal risk-measurement model shall capture nonlinearities for options and other products as well as correlation risk and basis risk;
 > (c) the internal risk-measurement model shall incorporate a set of risk factors that correspond to the interest rates in each currency in which the institution has interest rate sensitive on- or off-balance-sheet positions; the institution shall model the yield curves using one of the generally accepted approaches; the yield curve shall be divided into various maturity segments to capture the variations of volatility of rates along the yield curve; for material exposures to interest-rate risk i […truncated by emendrix: 3318 characters omitted…]
 
-**INSERTED · Art. 325bi — Qualitative requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bi — Qualitative requirements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25526,7 +25526,7 @@ It also adds a paragraph specifying the scope of the annual review of the overal
 > (b) an institution shall have a risk control unit that is independent from business trading units and that reports directly to senior management; that unit shall be responsible for designing and implementing any internal risk-measurement model; that unit shall conduct the initial and on-going validation of any internal model used for the purposes of this Chapter and shall be responsible for the overall risk management system; that unit shall produce and analyse daily reports on the output of any internal model used to calculate capital requirements for market risk, as well as reports on the appropriateness of measures to be taken in terms of trading limits;
 > (c) the management body and senior management shall be actively involved in the risk-control process, and the daily reports produced by the risk control unit shall be reviewed at a level of management with sufficient authority to require the reduction of positions taken by individual traders and to require th […truncated by emendrix: 4122 characters omitted…]
 
-**INSERTED · Art. 325bj — Internal validation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bj — Internal validation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25547,7 +25547,7 @@ It specifies that such validation must occur both when a model is first develope
 > (b) own internal model validation tests, including back-testing in addition to the regulatory back-testing programmes, in relation to the risks and structures of their portfolios;
 > (c) the use of hypothetical portfolios to ensure that the internal risk-measurement model is able to account for particular structural features tha […truncated by emendrix: 119 characters omitted…]
 
-**INSERTED · Art. 325bk — Calculation of stress scenario risk measure** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bk — Calculation of stress scenario risk measure** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25567,7 +25567,7 @@ It requires institutions to develop extreme shock scenarios for non-modellable r
 > (c) the circumstances under which institutions may calculate a stress scenario risk measure for more than one non-modellable risk factor;
 > (d) how institutions are to aggregate the stress scenario […truncated by emendrix: 888 characters omitted…]
 
-**INSERTED · Art. 325bl — Scope of the internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bl — Scope of the internal default risk model** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25582,7 +25582,7 @@ It also requires that for each such position an institution identify one issuer 
 > 1. All the positions of an institution that have been assigned to the trading desks for which the institution has been granted permission as referred to in Article 325az(2) shall be subject to an own funds requirement for default risk where those positions contain at least one risk factor that has been mapped to the broad categories of equity or credit spread risk factors in accordance with Article 325bd(1). That own funds requirement, which is incremental to the risks captured by the own funds requirements referred to in Article 325ba(1), shall be calculated using the institution's internal default risk model. That model which shall comply with the requirements laid down in this Section.
 > 2. For each of the positions referred to in paragraph 1, an institution shall identify one issuer of traded debt or equity instruments related to at least one risk factor.
 
-**INSERTED · Art. 325bm — Permission to use an internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bm — Permission to use an internal default risk model** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25597,7 +25597,7 @@ It also adds that where a trading desk holding at least one such position does n
 > 1. Competent authorities shall grant an institution permission to use an internal default risk model to calculate the own funds requirements referred to in Article 325ba(2) for all the trading book positions referred to in Article 325bl that are assigned to a trading desk for which the internal default risk model complies with the requirements set out in Articles 325bi, 325bj, 325bn, 325bo and 325bp.
 > 2. Where the trading desk of an institution, to which at least one of the trading book positions referred to in Article 325bl has been assigned, does not meet the requirements set out in paragraph 1 of this Article, the own funds requirements for market risk of all positions in that trading desk shall be calculated in accordance with the approach set out in Chapter 1a.
 
-**INSERTED · Art. 325bn — Own funds requirements for default risk using an internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bn — Own funds requirements for default risk using an internal default risk model** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25615,7 +25615,7 @@ It also specifies that this calculation must be performed at least weekly, and p
 > (c) institutions shall determine default correlations between different issuers on the basis of a conceptually sound methodology, using objective historical data on market credit spreads or equity prices that cover at least a 10 year period that includes the stress period identified by the institution in accordance with Article 325bc(2); the calculation of default correlations between different issuers shall be calibrated to a one-year time horizon;
 > (d) the internal default risk model shall be based on a one-year constant position assumpt […truncated by emendrix: 720 characters omitted…]
 
-**INSERTED · Art. 325bo — Recognition of hedges in an internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bo — Recognition of hedges in an internal default risk model** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25631,7 +25631,7 @@ It also requires institutions to capture material risks arising between a hedgin
 > 2. In their internal default risk models, institutions may only recognise hedging or diversification effects associated with long and short positions involving different instruments or different securities of the same obligor, as well as long and short positions in different issuers by explicitly modelling the gross long and short positions in the different instruments, including modelling of basis risks between different issuers.
 > 3. In their internal default risk models, institutions shall capture material risks between a hedging instrument and the hedged instrument that could occur during the interval between the maturity of a hedging instrument and the one-year time horizon, as well as the potential for significant basis risks in hedging strategies that arise from differences in the type of product, seniority in the capital structure, internal or external ratings, maturity, vintage and other differences. Institutions shall recognise a hedging instrument only to the extent that it can be maintained even as the obligor approaches a credit event or other event.
 
-**INSERTED · Art. 325bp — Particular requirements for an internal default risk model** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325bp — Particular requirements for an internal default risk model** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25898,7 +25898,7 @@ Paragraph 8 further directs that EBA's report classify institutions by size and 
 > Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1093/2010.
 > 7. EBA shall develop draft implementing technical standards to specify the uniform reporting formats and templates, the instructions and methodology on how to use those templates, the frequency and dates of reporting, the definiti […truncated by emendrix: 4007 characters omitted…]
 
-**INSERTED · Art. 430b — Specific reporting requirements for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 430b — Specific reporting requirements for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25912,7 +25912,7 @@ This is a newly inserted article setting out specific reporting requirements for
 > 2. Institutions referred to in paragraph 1 of this Article shall report separately the calculations set out in points (a), (b) and (c) of Article 325c(2) for the portfolio of all trading book positions or non-trading book positions that are subject to foreign exchange and commodity risks.
 > 3. In addition to the requirement set out in paragraph 1 of this Article, from the end of a three-year-period following the date of entry into force of the latest regulatory technical standards referred to in Articles 325bd(7), 325be(3), 325bf(9), 325bg(4), institutions shall report, for those positions assigned to trading desks for which they have been granted permission by the competent authorities to use the alternative internal model approach in accordance with Article 325az(2), the results of the calculations based on using that approach set o […truncated by emendrix: 1871 characters omitted…]
 
-**INSERTED · Art. 430c — Feasibility report on the integrated reporting system** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 430c — Feasibility report on the integrated reporting system** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -25963,7 +25963,7 @@ Paragraph 2's wording on proprietary and confidential information has been rephr
 > Information shall be regarded as proprietary to institutions where disclosing it publicly would undermine their competitive position. Proprietary information may include information on products or systems that would render the investments of institutions therein less valuable, if shared with competitors.
 > Information shall be regarded as confidential where the institutions are obliged by customers or other counterparty relationships to keep t […truncated by emendrix: 746 characters omitted…]
 
-**INSERTED · Art. 434a — Uniform disclosure formats** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 434a — Uniform disclosure formats** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26020,7 +26020,7 @@ Paragraph 2, containing the phasing-in schedule for the liquidity coverage requi
 > For this purpose the Commission shall take into account the reports referred to in Article 509(1), (2) and (3) and international standards developed by international fora as well as Union specificities.
 > The Commission shall adopt the delegated act referre […truncated by emendrix: 547 characters omitted…]
 
-**INSERTED · Art. 461a — Alternative standardised approach for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 461a — Alternative standardised approach for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26128,7 +26128,7 @@ The derogations now reference Articles 92a, 72b(3), 92(3) and (4), and 429(4), w
 > 2. By way of derogation from Article 72b(3), as from 27 June 2019 until 31 December 2021, the extent to which eligible liabilities instruments referred to in Article 72b(3) may be included in eligible liabilities items shall be 2,5 % of the total risk exposure amount calculated in accordance with Article 92(3) and (4).
 > 3. By way of derogation from Article 72b(3), until the resolution authority assesses for the first time the compliance with the condition set out in point (c) of that paragraph, liabilities shall qualify as eligible liabilities instruments up to an aggregate amount that does not exceed, until 31 December 2021, 2,5 % and, after that date, 3,5 % of the total risk exposure amount calculated in accordance […truncated by emendrix: 115 characters omitted…]
 
-**INSERTED · Art. 494a — Grandfathering of issuances through special purpose entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 494a — Grandfathering of issuances through special purpose entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26149,7 +26149,7 @@ For both Additional Tier 1 and Tier 2 treatment, the article requires that the r
 > (b) the instruments are issued through an entity within the consolidation pursuant to Chapter 2 of Title II of Part One;
 > (c) the proceeds are immediately available to the institution without limitation and in a form that satisfies the conditions set out in this paragraph.
 
-**INSERTED · Art. 494b — Grandfathering of own funds instruments and eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 494b — Grandfathering of own funds instruments and eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26228,7 +26228,7 @@ The structure of the provision also changed, with the earlier six paragraphs on 
 > The adjustment referred to in the first subparagraph may only be carried out until 28 June 2022 and its effects may last for as long as the corresponding exposures are included in the institution's own LGD estimates.
 > 2. Institutions shall notify the competent authority without delay when the condition set out in point (c) of paragraph 1 has been met.
 
-**INSERTED · Art. 501a — Adjustment to own funds requirements for credit risk for exposures to entities that operate or finance physical structures or facilities, systems and networks that provide or support essential public services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 501a — Adjustment to own funds requirements for credit risk for exposures to entities that operate or finance physical structures or facilities, systems and networks that provide or support essential public services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26248,7 +26248,7 @@ The text shown is truncated and does not include any paragraphs 1 through 3 that
 > (b) an analysis of the effective riskiness of entities referred to in point (b) of paragraph 1 over a full economic cycle;
 > (c) the consistency of own funds requirements laid down in this Regulation with the outcomes of the analysis under points (a) and (b) of this paragraph.
 
-**INSERTED · Art. 501b — Derogation from reporting requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 501b — Derogation from reporting requirements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26262,7 +26262,7 @@ The waiver applies as a derogation from Article 430 and is described as covering
 > Derogation from reporting requirements
 > By way of derogation from Article 430, during the period between the date of application of the relevant provisions of this Regulation and the date of the first remittance of reports specified in the implementing technical standards referred to in that Article, a competent authority may waive the requirement to report information in the format specified in the templates contained in the implementing act referred to in Article 430(7) where those templates have not been updated to reflect the provisions of this Regulation.
 
-**INSERTED · Art. 501c — Prudential treatment of exposures related to environmental and/or social objectives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 501c — Prudential treatment of exposures related to environmental and/or social objectives** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26281,7 +26281,7 @@ It further states that EBA is to submit a report on its findings to the European
 > EBA shall submit a report on its findings to the European Parliament, to the Council and to the Commission by 28 June 2025.
 > On the basis of that report, the Commission shall, if appropriate, submit to the European Parliament and to the Council a legislative proposal.
 
-**INSERTED · Art. 504a — Holdings of eligible liabilities instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 504a — Holdings of eligible liabilities instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26434,7 +26434,7 @@ The later text also introduces a numbered subparagraph (1) where the earlier tex
 > Method for the calculation of the exposure value of derivative transactions
 > 1. EBA shall, by 28 June 2023, report to the Commission on the impact and the relative calibration of the approaches set out in Sections 3, 4 and 5 of Chapter 6 of Title II of Part Three to calculate the exposure values of derivative transactions.
 
-**INSERTED · Art. 518a — Review of cross-default provisions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 518a — Review of cross-default provisions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26448,7 +26448,7 @@ The new article also states that, where appropriate, this review and assessment 
 > Review of cross-default provisions
 > By 28 June 2022, the Commission shall review and assess whether it is appropriate to require that eligible liabilities may be bailed-in without triggering cross-default clauses in other contracts, with a view to reinforcing as much as possible the effectiveness of the bail-in tool and to assessing whether a no-cross-default provision referring to eligible liabilities should be included in the terms or contracts governing other liabilities. Where appropriate, that review and assessment shall be accompanied by a legislative proposal.
 
-**INSERTED · Art. 519b — Own funds requirements for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 519b — Own funds requirements for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -26463,7 +26463,7 @@ It further provides that, by 30 June 2020, the Commission is to submit a report,
 > 1. By 30 September 2019, EBA shall report on the impact, on institutions in the Union, of international standards to calculate the own funds requirements for market risk.
 > 2. By 30 June 2020, the Commission shall, taking into account the results of the report referred to in paragraph 1 and the international standards and the approaches set out in Chapters 1a and 1b of Title IV of Part Three, submit a report together with a legislative proposal, where appropriate, to the European Parliament and to the Council on how to implement international standards on adequate own funds requirements for market risk.
 
-**INSERTED · Art. 519c — Compliance tool** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 519c — Compliance tool** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
