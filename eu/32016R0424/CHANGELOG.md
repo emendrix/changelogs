@@ -56,7 +56,7 @@ The earlier version contains no equivalent points (28) or (29) and ends its list
 > (5) operability means all the technical provisions and measures which have an impact on design and construction and are necessary in order for the cableway installation to operate safely;
 > (6) maintainability means all the technical provisions and measures which have an impact on design and construction and are necessary for maintenance, having been designed to ensu […truncated by emendrix: 4270 characters omitted…]
 
-**INSERTED · Art. 43a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43a — Application of emergency procedures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -74,7 +74,7 @@ It also states that Article 43c(7) continues to apply during the emergency mode 
 > However, Article 43c(7) of this Regulation shall apply during the internal market emergency mode and after its expiry or deactivation.
 > 4. The Commission may adopt implementing acts regarding the corrective or restrictive actions to be taken, the procedures to be followed and the specific labelling and traceability requirements with respect to subsystems and safety components placed on the market or incorporated into a cableway installation in accordance with Articles 43c and 43d. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 44(3).
 
-**INSERTED · Art. 43b — Prioritisation of the conformity assessment of subsystems and safety components designated as crisis-relevant goods** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43b — Prioritisation of the conformity assessment of subsystems and safety components designated as crisis-relevant goods** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -89,7 +89,7 @@ This new article sets out rules for prioritising conformity assessment of subsys
 > 3. The prioritisation of applications for a conformity assessment of subsystems and safety components pursuant to paragraph 2 shall not result in additional disproportionate costs for the manufacturers who have lodged those applications.
 > 4. The notified bodies shall make reasonable efforts to increase their testing capacities for subsystems and safety components referred to in paragraph 1 in respect of which they have been notified.
 
-**INSERTED · Art. 43c — Derogation from the conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43c — Derogation from the conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -104,7 +104,7 @@ It also lays out the procedure for informing the Commission and other Member Sta
 > 1. By way of derogation from Article 18, a Member State may authorise, on a duly justified request from an economic operator, the placing on the market or the incorporation into a cableway installation within the territory of that Member State, of a specific subsystem or safety component listed in the implementing act referred to in Article 43a(1) and for which the conformity assessment procedures referred to in Article 18 that require the mandatory involvement of a notified body have not been carried out but for which the compliance with all the applicable essential requirements laid down in Annex II has been demonstrated in accordance with procedures referred to in that authorisation.
 > 2. The Member State shall immediately inform the Commission and the other Member States of any authorisation granted in accordance with paragraph 1 of this Article. Provided that the requirements set out in the authorisation ensure conformity with the applicable essential requirements laid down in Annex II, the Commission shall adopt, without delay, an implementing act extending the validity of the authorisation granted by a Member State in accordance with paragraph 1 of this Article to the territory of the whole Union and shall set out the conditions under which the specific subsystem or safety component may be placed on the market or incorporated into a cableway installatio […truncated by emendrix: 4596 characters omitted…]
 
-**INSERTED · Art. 43d — Presumption of conformity based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43d — Presumption of conformity based on standards and common specifications** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -121,7 +121,7 @@ The new article sets out how such implementing acts are adopted, how long they a
 > (b) where severe disruptions to the functioning of the internal market, which led to the activation of the internal market emergency mode in accordance with Article 18 of Regulation (EU) 2024/2747, significantly restrict the possibilities of manufacturers to make use of the harmonised standards that cover the applicable essential requirements set out in Annex II to this Regulation and the references of which have already been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012.
 > 2. The implementing acts referred to in paragraph 1 shall set out the most appropriate alternative technical solution for the purposes of providing a presumption of conformity in accordan […truncated by emendrix: 3075 characters omitted…]
 
-**INSERTED · Art. 43e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
