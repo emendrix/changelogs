@@ -28027,7 +28027,7 @@ The later text introduces new conditions covering STS securitisation requirement
 > (i) the central government or the central bank of a Member State, a multilateral development bank, an international organisation or a promotional entity, provided that the exposures to the guarantor or counter-guarantor qualify for a 0 % risk weight under Chapter 2;
 > (ii) an ins […truncated by emendrix: 211 characters omitted…]
 
-**INSERTED · Art. 270a — Additional risk weight** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 270a — Additional risk weight** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2401`
 
@@ -28043,7 +28043,7 @@ It sets out that competent authorities impose an additional risk weight where an
 > 2. The EBA shall develop draft implementing technical standards to facilitate the convergence of supervisory practices with regard to the implementation of paragraph 1, including the measures to be taken in the case of breach of the due diligence and risk management obligations. The EBA shall submit those draft implementing technical standards to the Commission by 1 January 2014.
 > Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance […truncated by emendrix: 48 characters omitted…]
 
-**INSERTED · Art. 270b — Use of credit assessments by ECAIs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 270b — Use of credit assessments by ECAIs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2401`
 
@@ -28055,7 +28055,7 @@ This provision is new, adding Article 270b to set out that institutions may only
 > Use of credit assessments by ECAIs
 > Institutions may use only credit assessments to determine the risk weight of a securitisation position in accordance with this Chapter where the credit assessment has been issued or has been endorsed by an ECAI in accordance with Regulation (EC) No 1060/2009.
 
-**INSERTED · Art. 270c — Requirements to be met by the credit assessments of ECAIs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 270c — Requirements to be met by the credit assessments of ECAIs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2401`
 
@@ -28073,7 +28073,7 @@ There is no prior version of this article to compare against, as it did not exis
 > (c) the credit assessments are included in the ECAI’s transition matrix;
 > (d) the credit assessments are not based or partly based on unfunded support provided by the institution itself. Where a position is based or partly based on unfunded support, the institution shall consider that position as if it were unrated for the purposes of calculating risk-weighted exposure amounts for […truncated by emendrix: 176 characters omitted…]
 
-**INSERTED · Art. 270d — Use of credit assessments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 270d — Use of credit assessments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2401`
 
@@ -28093,7 +28093,7 @@ It also addresses how credit assessments interact with eligible credit protectio
 > (d) an institution shall not actively solicit the withdrawal of less favourable ratings.
 > 3. Where the exposures underlying a securitisation benefit from full or partial eligible credit protection in accordance with Chapter 4, and the effect of such protection has been reflected in the credit assessment of a securitisation position by a nominated ECAI, the institution shall use the risk weight associated with that credit assessment. Where t […truncated by emendrix: 551 characters omitted…]
 
-**INSERTED · Art. 270e — Securitisation mapping** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 270e — Securitisation mapping** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2401`
 
@@ -28118,6 +28118,8 @@ It directs the EBA to draft implementing technical standards mapping credit qual
 *within* `AR 276 PA 2 ALN 1`
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+
+*Only punctuation, symbols, spacing or capitals differ. A sign or a decimal point can still matter.*
 
 The formula in paragraph 2 shows a minor formatting change, with a comma and space inserted between the CMV and CMC terms in the exposure value expression. [Art. 276, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20180101#art_276) [Art. 276, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190101#art_276)
 
@@ -28410,7 +28412,7 @@ The earlier version contained no such consultation requirement and referred only
 
 *No text on either side: this unit was named by a signal that carries no text, and only the structural diff carries any.*
 
-**INSERTED · Art. 519a — Reporting and review** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 519a — Reporting and review** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2401`
 
