@@ -3906,7 +3906,7 @@ Point (b), which previously set out two separate limbs covering contracts entere
 > (iv) between, on the one side, a financial counterparty that meets the conditions set out in the second subparagraph of Article 4a(1) or a non-financial counterparty that meets the conditions set out in the second subparagraph of Article 10(1), and, on the other side, an entity established in a third country that would be subject to the clearing obligation if it were established in the Union;
 > (v) between two entities established in one or more third countries that would be subject to the clearing obligation if they were established in the Union, provided that the contract has a direct, substantial and foreseeable effect within the Union or where such an obligation is necessary or […truncated by emendrix: 5615 characters omitted…]
 
-**INSERTED · Art. 4a — Financial counterparties that are subject to the clearing obligation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 4a — Financial counterparties that are subject to the clearing obligation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0834`
 
@@ -4000,7 +4000,7 @@ Paragraph 3 now refers to a CCP no longer authorised or recognised to clear a sp
 > ESMA shall submit any such draft regulatory technical standards to the Commission by 30 September 2012.
 > Power is delegated to the Commission to adopt the regulatory technical standards referred to in the […truncated by emendrix: 88 characters omitted…]
 
-**INSERTED · Art. 6a — Suspension of clearing obligation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 6a — Suspension of clearing obligation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0834`
 
@@ -4331,7 +4331,7 @@ The proportionality requirement is expanded so that the fee amount must be propo
 > 2. The amount of any fee charged to a trade repository shall cover all reasonable administrative costs incurred by ESMA in relation to its registration and ESMA's supervisory activities and shall be proportionate to the turnover of the trade repository concerned and the type of registration and supervision exercised by ESMA.
 > 3. The Commission shall adopt a delegated act in accordance with Article 82 to specify further the type of fees, the matters for which fees are due, the amount of the fees and the manner in which they are to be paid.
 
-**INSERTED · Art. 76a — Mutual direct access to data** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 76a — Mutual direct access to data** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0834`
 
