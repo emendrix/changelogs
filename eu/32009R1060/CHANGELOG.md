@@ -129,7 +129,7 @@ Paragraph 2 now adds that the European single access point (ESAP) established un
 > Regulation (EU) 2023/2859 of the European Parliament and of the Council of 13 December 2023 establishing a European single access point providing centralised access to publicly available information of relevance to financial services, capital markets and sustainability (OJ L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj). may fulfil the functions of the European rating platform.
 > 3. This Article shall not apply to credit ratings or rating outlooks which are exclusively produced for and disclosed to investors for a fee.
 
-**INSERTED · Art. 13a — Accessibility of information on ESAP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 13a — Accessibility of information on ESAP** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2869`
 
