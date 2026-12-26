@@ -731,7 +731,7 @@ Point 5 of the PFOA entry no longer includes the sub-point on manufacture of PTF
 
 ---
 
-**INSERTED · Art. 21a — Transitional provision** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 21a — Transitional provision** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32022R2400`
 
