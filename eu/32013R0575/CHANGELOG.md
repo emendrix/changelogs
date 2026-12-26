@@ -22327,7 +22327,7 @@ The provision also states that the Commission shall consider further measures if
 
 *within* `AR 325m`, `AR 325m PA 1 ALN 1`, `AR 325m PA 2 ALN 1`, `AR 325m PA 3`, `AR 325m PA 4`
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 The BEFORE text shown is actually Article 325am covering risk weights for credit spread risk of securitisations not included in the ACTP, using a bucket table keyed to credit quality and sector, while the AFTER text is Article 325m covering delta, vega and curvature credit spread risk factors for non-securitisation instruments and options, defined by reference to issuer credit spread rates, implied volatilities and pricing-model maturity vectors. [Art. 325m, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20190627#art_325m) [Art. 325m, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_325m)
 
@@ -22375,9 +22375,9 @@ The AFTER text organizes the provision into four paragraphs addressing delta ris
 > 2. The vega credit spread risk factors to be applied by institutions to options with non-securitisation underlyings that are sensitive to credit spread shall be the implied volatilities of the underlying's issuer credit spread rates inferred as laid down in paragraph 1, which shall be mapped to the following maturities in accordance with the maturity of the option subject to own funds requirements: 0,5 years, 1 year, 3 years, 5 years, 10 years. The same buckets shall be used as the buckets that were used for the delta credit spread risk for non-securitisation.
 > 3. The curvature credit spread risk factors to be applied by institutions to non-securitisation instruments shall consist of one vector of credit spread rates, representin […truncated by emendrix: 788 characters omitted…]
 
-**INSERTED · Art. 325am — Risk weights for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 325am — Risk weights for credit spread risk for securitisations not included in the ACTP** · applies from: unknown (no application date was read for this inserted provision)
 
-**DISPUTED** — seen by the structural diff, not by corpus metadata, the instruction parse
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
 This is a newly inserted article setting out risk weights for sensitivities to credit spread risk factors for securitisations not included in the ACTP, applying the same risk weight across all listed maturities within each bucket of Table 7, with the actual weight values to be specified in a delegated act referred to in Article 461a. [Art. 325am, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0575-20191225#art_325a)
 
