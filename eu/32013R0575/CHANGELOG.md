@@ -12510,7 +12510,7 @@ The remaining text of paragraphs 1 and 2 is unchanged between the two versions. 
 > (b) within the two years following the date on which the resolution authority has applied the bail-in tool in accordance with Directive 2014/59/EU;
 > (c) within the two years following the date on which the resolution entity has put in place an alternative private sector measure referred to in point (b) of Article 32(1) of Directive 2014/59/EU by which capital instruments and other liabilities have been written down or converted into Common Equity Tier 1 items in order to recapitalise the resolution entity witho […truncated by emendrix: 39 characters omitted…]
 
-**INSERTED · Art. 477a — Deductions from eligible liabilities items** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 477a — Deductions from eligible liabilities items** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32022R2036`
 
