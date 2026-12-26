@@ -367,7 +367,7 @@ Point (a) now ends with the word or, connecting it to point (b), which was not p
 > (a) upon application by the declarant; or
 > (b) after 30 days have elapsed since the declaration was lodged.
 
-**INSERTED · Art. 260a — Goods repaired or altered in the context of international agreements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 260a — Goods repaired or altered in the context of international agreements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0474`
 
@@ -479,7 +479,7 @@ A new paragraph 3 sets a transitional allowance until 31 December 2025 for syste
 > 3. Until 31 December 2025 at the latest, means other than the electronic data-processing techniques referred to in Article 6(1) may be used on a transitional basis, where the electronic systems which are necessary for the application of the following provisions of the Code are not yet operational:
 > (a) the provisions on guarantees for potential or existing customs debts laid down in point (b) of Article 89(2 […truncated by emendrix: 724 characters omitted…]
 
-**INSERTED · Art. 278a — Reporting obligations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 278a — Reporting obligations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0632`
 
