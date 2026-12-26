@@ -49,7 +49,7 @@ A new paragraph 3a has been added excluding electricity generated, and hydrogen 
 > The Commission shall adopt implementing acts laying down detailed conditions for the application of the CBAM to such goods, in particular as regards the notions equivalent to those of importation into the customs territory of the Union and of release for free circulation, as regards the procedures relating to the submission of the CBAM declaration in respect of such goods and the controls to be carried out by customs authorities. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 29(2) of this Regulation.
 > 3. By way of derogation from paragraphs 1 and 2, this Regulation shall not apply to goods to be moved or used in […truncated by emendrix: 7197 characters omitted…]
 
-**INSERTED · Art. 2a — De minimis exemption** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 2a — De minimis exemption** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2083`
 
@@ -300,7 +300,7 @@ Article 10(7) now also allows disclosure to an authorised CBAM declarant of info
 > 5. The operator shall:
 > (a) determine the embedded emissions calculated in accordance with the methods set out in Annex IV, by type of goods produced at the i […truncated by emendrix: 2558 characters omitted…]
 
-**INSERTED · Art. 10a — Registration of accredited verifiers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 10a — Registration of accredited verifiers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2083`
 
@@ -652,7 +652,7 @@ Paragraphs 3 and 4 extend the recipients and scope of the Commission's and custo
 > 3. The Commission shall communicate the information referred to in paragraph 2 of this Article periodically to the competent authority of the Member State where the authorised CBAM declarant or the importer is established and shall, for each CBAM declarant, cross-check that information with the data in the CBAM registry pursuant to Article 14.
 > 4. The customs authorities may communicate, in accordance with Art […truncated by emendrix: 853 characters omitted…]
 
-**INSERTED · Art. 25a — Monitoring and enforcement of the single mass-based threshold** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25a — Monitoring and enforcement of the single mass-based threshold** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2083`
 
@@ -1066,7 +1066,7 @@ Point (k)(iii) no longer begins with the conditional phrase limiting the require
 > The verifier shall prepare a verification report establishing the embedded emissions of the goods and specifying all issues relevant to the work carried out and including, at least, the following information:
 > (a) identification of the installations where the […truncated by emendrix: 1499 characters omitted…]
 
-**INSERTED · Annex VII — The single mass-based threshold** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex VII — The single mass-based threshold** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2083`
 
