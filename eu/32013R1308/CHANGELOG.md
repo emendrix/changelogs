@@ -1641,7 +1641,7 @@ The separate paragraph 1(2) and the entirety of former paragraph 2, which covere
 > (c) the exclusion or anonymisation of personal data.
 > 2. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 88(2) of Regulation (EU) 2024/1143.
 
-**INSERTED · Art. 113a — Relationship with designations of origin and geographical indications** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 113a — Relationship with designations of origin and geographical indications** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1143`
 
