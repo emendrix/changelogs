@@ -104,7 +104,7 @@ The earlier version of Article 3 ended with the definition of antiques at point 
 > (6) making available on the market means any supply of a product for distribution, consumption or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge;
 > (7) placing on the market means the first maki […truncated by emendrix: 5365 characters omitted…]
 
-**INSERTED · Art. 8a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8a — Application of emergency procedures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -122,7 +122,7 @@ It further states that Articles 8b and 8c apply only to products designated as c
 > 2. Articles 8b and 8c of this Regulation shall apply only to products covered by this Regulation which have been designated as crisis-relevant goods pursuant to Article 18(4) of Regulation (EU) 2024/2747.
 > 3. Articles 8b and 8c of this Regulation shall apply only during the internal market emergency mode that has been activated in accordance with Article 18 of Regulation (EU) 2024/2747.
 
-**INSERTED · Art. 8b — Presumption of conformity with the general safety requirement in the context of an internal market emergency** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8b — Presumption of conformity with the general safety requirement in the context of an internal market emergency** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -141,7 +141,7 @@ It further states that Article 7(3) applies to the presumption of conformity est
 > 1. In addition to the presumption of conformity laid down in Article 7 of this Regulation, where severe disruptions to the functioning of the internal market, which were taken into consideration when the internal market emergency mode was activated in accordance with Article 18 of Regulation (EU) 2024/2747, significantly restrict the possibilities for manufacturers to make use of relevant European standards the references of which have already been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012, the presumption of conformity with the general safety requirement laid down in Article 5 may also be established for the purpose of placing products on the market if the product conforms to national requirements as regards the risks and risk categories covered by health and safety requirements laid down in the national law of the Member State in which the product is made available on the market, provided that such law is in compliance with Union law.
 > 2. In addition to the cases where the presumption of conformity with the general safety requirement laid down in Article 5 of this Regulation applies under paragraph 1 of this Article and Article 7(1) of this Regulation, Member States shall take all appropriate measures to ensure that, for the purpose of placing or making available of products on the market, their […truncated by emendrix: 938 characters omitted…]
 
-**INSERTED · Art. 8c — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8c — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 

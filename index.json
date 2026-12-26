@@ -892,7 +892,7 @@
       "key": "32023R0988",
       "title": "Regulation (EU) 2023/988 of the European Parliament and of the Council of 10 May 2023 on general product safety, amending Regulation (EU) No 1025/2012 of the European Parliament and of the Council and Directive (EU) 2020/1828 of the European Parliament and the Council, and repealing Directive 2001/95/EC of the European Parliament and of the Council and Council Directive 87/357/EEC (Text with EEA relevance)",
       "index": "eu/32023R0988/index.json",
-      "index_sha256": "3e9b5685315173ef3613b02b23c050c9dfb3c0441f38a96a324c9914755d0058",
+      "index_sha256": "aab8bb173867545a379a5098a71db4672393241388ebab079bfaa33447e5182a",
       "events": 1,
       "changes": 5,
       "provisions": 5,
@@ -900,7 +900,7 @@
       "newest_version": "02023R0988-20260529",
       "newest_in_force": "2026-05-29",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
