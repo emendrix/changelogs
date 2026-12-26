@@ -851,7 +851,7 @@ Paragraph 4 renames the committee to cover consumer protection and financial inn
 > (g) coordinating mystery shopping activities of competent authorities, if applicable.
 > 2. The Authority shall monitor new and existing financial activities and may adopt guidelines and recommendations with a view to promoting the s […truncated by emendrix: 2898 characters omitted…]
 
-**INSERTED · Art. 9a — Special tasks related to preventing and countering money laundering and terrorist financing** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 9a — Special tasks related to preventing and countering money laundering and terrorist financing** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -866,7 +866,7 @@ It also sets out mandates for the Authority to develop draft regulatory technica
 > 1. The Authority shall, within its respective competences, take a leading, coordinating and monitoring role in promoting integrity, transparency and security in the financial system by means of adopting measures to prevent and counter money laundering and terrorist financing in that system. In line with the principle of proportionality, those measures shall not exceed what is necessary to achieve the objectives of this Regulation and of the legislative acts referred to in Article 1(2) and shall have due regard to the nature, scale and complexity of risks, business practices, business models and size of financial sector operators and of markets. Those measures shall include:
 > (a) collecting information from competent authorities relating to weaknesses identified during ongoing supervision and authorisation procedures in the processes and procedures, governance arrangements, fitness and propriety, acquisition of qualifying holdings, business models and activities of financial sector operators in relation to preventing and countering money laundering and terrorist financing as well as measures taken by competent authorities, in response to the following material weaknesses affecting one or more requirements of the legislative acts referred to in Article 1(2) of this Regulation, Article 1(2) of Regulation (EU) No 1094/2010 and Article 1(2) of Regulation (EU) No 1095/2010 and of a […truncated by emendrix: 13908 characters omitted…]
 
-**INSERTED · Art. 9b — Request for investigation related to the prevention and countering of money laundering and of terrorist financing** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 9b — Request for investigation related to the prevention and countering of money laundering and of terrorist financing** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -881,7 +881,7 @@ The provision also sets a requirement that the competent authority comply with s
 > 1. In matters concerning the prevention of and countering the use of the financial system for the purposes of money laundering and terrorist financing, in accordance with Directive (EU) 2015/849, the Authority may, where it has indications of material breaches, request a competent authority as referred to in point (2)(iii) of Article 4: (a) to investigate possible breaches of Union law, and where such Union law is composed of Directives or explicitly grants options for Member States, breaches of national law to the extent that it transposes Directives or exercises options granted to Member States by Union law, by a financial sector operator; and (b) to consider imposing sanctions on that operator in respect of such breaches. Where necessary, it may also request a competent authority as referred to in point (2)(iii) of Article 4 to consider adopting an individual decision addressed to that financial sector operator requiring it to undertake all necessary action to comply with its obligations under directly applicable Union law, or under national law to the extent that it transposes Directives or exercises options granted to Member States by Union law, including the cessation of any practice. The requests referred to in this paragraph shall not impede ongoing supervisory measures by the competent authority to which the request is addressed.
 > 2. The compete […truncated by emendrix: 547 characters omitted…]
 
-**INSERTED · Art. 9c — No action letters** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 9c — No action letters** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1012,7 +1012,7 @@ A new paragraph 2a states that guidelines and recommendations shall not merely r
 > 2. The Authority shall, where appropriate, conduct open public consultations regarding the guidelines and recommendations which it issues and analyse the related potential costs and benefits of issuing such guidelines and recommendations. Those consultations and analyses shall be proportionate in relation to the scope, nature and impact of the guidelines or recommendations. The Authority shall, where appropriate, also request advice from the Banking Stakeholder Group referred to in Article 37. Where the Authority does not conduct open public consultations or does not request advice from the Banking Stakeholder Group, the Authority shall provide reasons.
 > 2a. Guidelines and recommendations shall not merely refer to, or reproduce, elements of legislative acts. Before issuing a new guideline or recommendation, the Authority shall first review existing guidelines and recommendations, in order to a […truncated by emendrix: 1237 characters omitted…]
 
-**INSERTED · Art. 16a — Opinions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 16a — Opinions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1029,7 +1029,7 @@ The new article also specifies that such a request may include a public consulta
 > 3. With regard to assessments referred to in Article 22 of Directive 2013/36/EU, and which according to that Article require consultation between competent authorities from two or more Member States, the Authority may, at the request of one of the competent authorities concerned, issue and publish an opinion on such assessments. The opinion shall be issued promptly and, in any event, before the end of the assessment period referred to in that Article.
 > 4. The Authority may, upon a request from the European Parliament, from the Council or from the Commission provide technical advice to the European Parliament, the Council and the Commission in the areas set out in the legislative acts referred to in Article 1(2).
 
-**INSERTED · Art. 16b — Questions and answers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 16b — Questions and answers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1076,7 +1076,7 @@ Paragraph 6 is expanded to extend the individual decision power to other financi
 > Without prejudice to the powers laid down in Article 35, the competent authority shall, without delay, provide the Authority with all information which the Authority considers necessary for its investigation including as to how the acts referred to in Article 1(2) are applied in accordance with Union law.
 > Without prejudice to the powers laid down in Article 35, the Authority may, after having informed the competent authority concerned, address a duly justified and reasoned req […truncated by emendrix: 4918 characters omitted…]
 
-**INSERTED · Art. 17a — Protection of reporting persons** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 17a — Protection of reporting persons** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1292,7 +1292,7 @@ In paragraph 2, the single European supervisory handbook was replaced by separat
 > (d) reviewing the application of the relevant regulatory and implementing technical standards adopted by the Commission, and of the guidelines and recommendations issued by the Authority and proposing amendments where appropriate;
 > (e) establishing sectoral and cross-sectoral training programmes, including with respect to technological innovation, facilitating personnel exchanges and encouragi […truncated by emendrix: 1827 characters omitted…]
 
-**INSERTED · Art. 29a — Union strategic supervisory priorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 29a — Union strategic supervisory priorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1372,7 +1372,7 @@ A new paragraph 3 has been added requiring the Authority to promote supervisory 
 > (ea) taking appropriate measures to coordinate actions undertaken by relevant competent authorities with a view to facilitating the entry into the market of actors or products relying on technological innovation;
 > (f) centralising information received from competent authorities in accordance with Articles 21 and 35 as the result of the regulatory reporting obligations of institutions. The Autho […truncated by emendrix: 613 characters omitted…]
 
-**INSERTED · Art. 31a — Information exchange on fitness and propriety** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 31a — Information exchange on fitness and propriety** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1685,7 +1685,7 @@ Paragraph 8 removes the reference to removing the Chairperson from office under 
 > 6. The Board of Supervisors shall adopt the multi-annual work programme of the Authority, and shall transmit it for information to the European Parliament, the Council and the Commission.
 > The multi-annual work programme sha […truncated by emendrix: 371 characters omitted…]
 
-**INSERTED · Art. 43a — Transparency of decisions adopted by the Board of Supervisors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 43a — Transparency of decisions adopted by the Board of Supervisors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1761,7 +1761,7 @@ The former paragraph 2 provisions on voting, the Executive Director's and Commis
 > 3. Meetings of the Management Board shall be convened by the Chairperson at his or her own initiative or at the request of at least a third of its members, and shall be chaired by the Chairperson. The Management Board shall meet prior to every meeting of the Board of Supervisors and as often as the Management Board deems necessary. It shall meet at least five times a year.
 > 4. The members of the Management Board may, subject to the rules of procedure, be assisted by advisers or experts. The non-voting members, with the exception of the Executive Director, shall not attend any discussions within the Management Board relating to individual financial institutions.
 
-**INSERTED · Art. 45a — Decision-making** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45a — Decision-making** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1777,7 +1777,7 @@ It further provides that the Executive Director and a representative of the Comm
 > 2. The Executive Director and a representative of the Commission shall participate in meetings of the Management Board without the right to vote. The representative of the Commission shall have the right to vote on matters referred to in Article 63.
 > 3. The Management Board shall adopt and make public its rules of procedure.
 
-**INSERTED · Art. 45b — Coordination Groups** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 45b — Coordination Groups** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2167,7 +2167,7 @@ The time limit for the Board of Appeal to decide upon a lodged appeal likewise c
 > 4. If the appeal is admissible, the Board of Appeal shall examine whether it is well-founded. It shall invite the parties to the appeal proceedings to file observations on its own notifications or on communications from the other parties to the appeal proceedings, within specified time limits. Parties to the appeal proceedings shall be entitled to make oral representations.
 > 5. The Board of Appeal may confirm the decision taken by the competent b […truncated by emendrix: 401 characters omitted…]
 
-**INSERTED · Art. 60a — Exceeding of competence by the Authority** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 60a — Exceeding of competence by the Authority** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
