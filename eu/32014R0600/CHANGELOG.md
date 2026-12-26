@@ -1855,7 +1855,7 @@ A new paragraph 4 is added giving ESMA power to suspend the reporting obligation
 > (a) ESMA effectively receives the financial instrument reference data pursuant to paragraph 1 of this Article;
 > (b) the quality of the financial instrument reference data r […truncated by emendrix: 2942 characters omitted…]
 
-**INSERTED · Art. 27a — Article 27a** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27a — Article 27a** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1866,7 +1866,7 @@ A new Article 27a has been added that defines the term national competent author
 > Article 27a
 > For the purposes of this Title, a national competent authority means a competent authority as defined in point (26) of Article 4(1) of Directive 2014/65/EU.
 
-**INSERTED · Art. 27b — Requirement for authorisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27b — Requirement for authorisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1885,7 +1885,7 @@ It also allows an investment firm or market operator running a trading venue to 
 > Where ESMA, or a national competent authority where relevant, has withdrawn an authorisation in accordance with Article 27e, that withdrawal shall be published in the register for a period of five years.
 > 4. Data reporting services providers shall provide their services under the supervision of ESMA or the national competent authority where relevant. ESMA, or the […truncated by emendrix: 343 characters omitted…]
 
-**INSERTED · Art. 27c — Authorisation of data reporting services providers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27c — Authorisation of data reporting services providers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1904,7 +1904,7 @@ It further specifies that the authorisation identifies the particular data repor
 > 3. An authorised data reporting services provider shall comply at all times with the conditions for authorisation referred to in this Title. An authorised data reporting services provider shall, without undue delay, notify ESMA, or the national competent authority where relevant, of any material changes to the conditions for authorisation.
 > 4. The authorisation referred to in paragraph 1 shall be effective and valid for the entire territory of the Union, and shall allow the data reporting services provider to provide the services for which it has been authorised throughout the Union.
 
-**INSERTED · Art. 27d — Procedures for granting and refusing applications for authorisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27d — Procedures for granting and refusing applications for authorisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1922,7 +1922,7 @@ The article also directs ESMA to develop draft regulatory technical standards on
 > After assessing an application as complete, ESMA, or the national competent authority where relevant, shall notify the data reporting services provider accordingly.
 > 3. ESMA, or the national competent authority where relevant, shall, within six months from the receipt of a complete application, assess the compliance of the data reporting services provider with this Title. It shall adopt a fully reasoned decision granting or refusing authorisation and shall notify the applicant data service provider accordingly within five w […truncated by emendrix: 887 characters omitted…]
 
-**INSERTED · Art. 27e — Withdrawal of authorisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27e — Withdrawal of authorisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1941,7 +1941,7 @@ It also adds a duty for ESMA to notify, where relevant and without undue delay, 
 > (d) has seriously and systematically infringed this Regulation.
 > 2. ESMA shall, where relevant, without undue delay, notify the national competent authority in the Member State where the data reporting services provider is established of a decision to withdraw the authorisation of a data reporting services provider.
 
-**INSERTED · Art. 27f — Requirements for the management body of a data reporting services provider** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27f — Requirements for the management body of a data reporting services provider** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1959,7 +1959,7 @@ It also establishes notification duties to ESMA or the national competent author
 > 2. A data reporting services provider shall notify to ESMA, or the national competent authority where relevant, the names of all members of its management body and any changes to its membership, along with all information needed to assess whether the entity complies with paragraph 1.
 > 3. The management body of a data reporting services provider shall define and oversee the implementation of the governance arrangements that ens […truncated by emendrix: 1381 characters omitted…]
 
-**INSERTED · Art. 27g — Organisational requirements for APAs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27g — Organisational requirements for APAs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1981,7 +1981,7 @@ This entry adds a new Article 27g setting out organisational requirements for AP
 > (h) if applicable, an indicator that the transaction was subject to specific conditions.
 > 3. An APA shall operate and maintain effective administrative arrangements designed to prevent conflicts of interest with its clients. In particular, an APA who is also a market operator or investment firm shall treat all information c […truncated by emendrix: 2091 characters omitted…]
 
-**INSERTED · Art. 27h — Organisational requirements for CTPs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27h — Organisational requirements for CTPs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2005,7 +2005,7 @@ Article 27h is a newly inserted provision setting out organisational requirement
 > (j) if the obligation to make public the information referred to in Article 3(1) was waived in accordance with point (a) or (b) of Article 4(1), a flag to indicate which of those waivers the transaction was subject to.
 > The information shall be made available free of charge 15 minutes after the CTP has published it. The CTP shall be able to efficiently and consistentl […truncated by emendrix: 4571 characters omitted…]
 
-**INSERTED · Art. 27i — Organisational requirements for ARMs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 27i — Organisational requirements for ARMs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2023,7 +2023,7 @@ It also directs ESMA to develop draft regulatory technical standards on the mean
 > 4. The ARM shall have systems in place that can effectively check transaction reports for completeness, identify omissions and obvious errors caused by the investment firm, and where such error or omission occurs, to communicate details of the error or omission to the investment firm and request re-transmission of any such erroneous reports.
 > The ARM shall have systems in place to ena […truncated by emendrix: 697 characters omitted…]
 
-**INSERTED · Art. 38a — Exercise of ESMA’s powers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38a — Exercise of ESMA’s powers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2035,7 +2035,7 @@ This is a new provision stating that the powers given to ESMA, or to any officia
 > Exercise of ESMA’s powers
 > The powers conferred on ESMA or any official of or other person authorised by ESMA by Articles 38b to 38e shall not be used to require the disclosure of information or documents which are subject to legal privilege.
 
-**INSERTED · Art. 38b — Request for information** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38b — Request for information** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2064,7 +2064,7 @@ The text sets out separate content requirements for a simple request versus a re
 > (c) specify the information required;
 > (d) set a tim […truncated by emendrix: 1183 characters omitted…]
 
-**INSERTED · Art. 38c — General investigations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38c — General investigations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2084,7 +2084,7 @@ The text also describes the authorisation and procedural requirements for such i
 > (e) request records of telephone and data traffic.
 > 2. The officials and other persons authorised by ESMA for the purposes of the investigations referred to in paragraph 1 shall exercise their powers upon production of a written authorisation specifying the subject matter and purpose of the investigation. That authorisation shall also indicate the periodic penalty payments provided for in Article 38i where the production of the required records, data, procedures or any other material, or the answers to questions asked to persons referred to in Article 38b( […truncated by emendrix: 2413 characters omitted…]
 
-**INSERTED · Art. 38d — On-site inspections** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38d — On-site inspections** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2102,7 +2102,7 @@ The text specifies powers of officials conducting inspections, including entry t
 > 4. The officials and other persons authorised by ESMA to conduct an on-site inspection shall exercise their powers upon production of a written authorisation specifying the subject matter and purpose of the inspection and the periodic penalty payments provided for in Article 38i where the persons concerned do not submit to the inspection.
 > 5. The persons refer […truncated by emendrix: 2701 characters omitted…]
 
-**INSERTED · Art. 38e — Exchange of information** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38e — Exchange of information** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2114,7 +2114,7 @@ A new Article 38e is added, titled Exchange of information, stating that ESMA an
 > Exchange of information
 > ESMA and the competent authorities shall, without undue delay, provide each other with the information required for the purposes of carrying out their duties under this Regulation.
 
-**INSERTED · Art. 38f — Professional secrecy** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38f — Professional secrecy** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2126,7 +2126,7 @@ This is a new provision, Article 38f, which states that the professional secrecy
 > Professional secrecy
 > The obligation of professional secrecy referred to in Article 76 of Directive 2014/65/EU shall apply to ESMA and all persons who work or who have worked for ESMA or for any other person to whom ESMA has delegated tasks, including auditors and experts contracted by ESMA.
 
-**INSERTED · Art. 38g — Supervisory measures by ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38g — Supervisory measures by ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2152,7 +2152,7 @@ It also lists criteria ESMA must weigh when choosing among those actions, and se
 > (g) the importance of the profits gained, losses avoided by the person responsible for the infringement or the losses for third parties derived from the infringement, insofar as they can be determined;
 > (h) the level of cooperation of the person responsible for the infringement with E […truncated by emendrix: 1179 characters omitted…]
 
-**INSERTED · Art. 38h — Fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38h — Fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2171,7 +2171,7 @@ It also specifies that an infringement is treated as intentional where ESMA find
 > 2. The maximum amount of the fine referred to in paragraph 1 shall be EUR 200000 or, in the Member States whose currency is not the euro, the corresponding value in the national currency.
 > 3. When determining the level of a fine pursuant to paragraph 1, ESMA shall take into account the criteria set out in Article 38g(2).
 
-**INSERTED · Art. 38i — Periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38i — Periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2193,7 +2193,7 @@ It specifies that such payments must be effective and proportionate, charged per
 > 3. Notwithstanding paragraph 2, the amount of the periodic penalty payments shall be 3 % of the average daily turnover in the preceding business year, or, in the case of natural persons, 2 % of the average daily income in the preceding calendar year. It shall be calculated from the date stipulated in the decision imposing the periodic penalty payment.
 > 4. A periodic penalty payment shall be imposed for a maximum period of six months following the notification of ESMA’s decision. Following the end of the period, ESMA shall review the measure.
 
-**INSERTED · Art. 38j — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38j — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2213,7 +2213,7 @@ It further provides that such fines and penalty payments are administrative in n
 > Enforcement shall be governed by the rules of procedure in force in the Member State in the territory of which it is carried out.
 > 5. The amo […truncated by emendrix: 111 characters omitted…]
 
-**INSERTED · Art. 38k — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38k — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2229,7 +2229,7 @@ Article 38k is a newly inserted provision setting out procedural rules for ESMA'
 > 4. Where carrying out his or her tasks, the investigation officer shall have access to all documents and information gathered by ESMA in its supervisory activities.
 > 5. Upon completion of his or her investigation and before submitting the file with his or her findings to ESMA, the investigation officer shall give the persons subject […truncated by emendrix: 2404 characters omitted…]
 
-**INSERTED · Art. 38l — Hearing of the persons concerned** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38l — Hearing of the persons concerned** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2245,7 +2245,7 @@ The new provision also establishes that the rights of defence of persons under i
 > The first subparagraph shall not apply if urgent action is needed in order to prevent significant and imminent damage to the financial system. In such a case ESMA may adopt an interim decision and shall give the persons concerned the opportunity to be heard as soon as possible after taking its decision.
 > 2. The rights of the defence of the persons subject to investigations shall be fully respected in the proceedings. They shall be entitled to have access to ESMA’s file, subject to the legitimate interest of other persons in the protection of their business secrets. The right of access to the file shall not extend to confidential information or ESMA’s internal preparatory documents.
 
-**INSERTED · Art. 38m — Review by the Court of Justice** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38m — Review by the Court of Justice** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2259,7 +2259,7 @@ The new text also states that the Court of Justice may annul, reduce or increase
 > Review by the Court of Justice
 > The Court of Justice shall have unlimited jurisdiction to review decisions whereby ESMA has imposed a fine or a periodic penalty payment. It may annul, reduce or increase the fine or periodic penalty payment imposed.
 
-**INSERTED · Art. 38n — Authorisation and supervisory fees** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38n — Authorisation and supervisory fees** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2275,7 +2275,7 @@ It also states that the Commission is to adopt a delegated act by 1 October 2021
 > 2. The amount of an individual fee charged to a particular data reporting services provider shall cover all administrative costs incurred by ESMA for the authorisation and supervisory activities relating to that provider. It shall be proportionate to the turnover of the data reporting services provider.
 > 3. The Commission shall adopt a delegated act in accordance with Article 50 supplementing this Regulation by 1 October 2021 to specify the type of fees, the matters for which fees are due, the amount of the fees and the manner in which they are to be paid.
 
-**INSERTED · Art. 38o — Delegation of tasks by ESMA to competent authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38o — Delegation of tasks by ESMA to competent authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2462,7 +2462,7 @@ The wording describing the Commission's determination changed from assessing tha
 > 1. Third‐country firms may continue to provide services and activities in Member States, in accordance with national regimes, until three years after the adoption by the Commission of a decision in relation to the relevant third country in accordance with Article 47. Services and activities not covered by such a decision may continue to be provided in accordance with national regime.
 > 2. If the Commission concludes that there is no need to exclude exchange-traded derivatives from the scope of Articles 35 and 36 in accordance with Article 52(12), a CCP or a trading venue may, before 22 June 2022, apply to its competent authority for permission to avail itself of transitional arrangements. The competent authority, taking into account the risks to the orderly functioning of the relevant CCP or trading venue resulting from the application of the access rights under Article 35 or 36 as regards exchange-traded derivatives, may decide that Article 35 or 36 does not apply to the relevant CCP or trading venue, respectively, in respect of exchange-traded derivatives, for a transitional period until 3 July 2023. Where the competent authority decides to approve such a transitional period, the CCP or trading venue shall not benefit from the access rights under Article 35 or 36 as regards exchange-traded derivatives for the duration of the transitional period. The competent authority shall notify ESMA and, in the case of a CCP, the college of competent aut […truncated by emendrix: 635 characters omitted…]
 
-**INSERTED · Art. 54a — Transitional measures related to ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 54a — Transitional measures related to ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -2480,7 +2480,7 @@ The new provision also addresses the transfer of files, working documents and re
 > 3. The competent authorities referred to in paragraph 1 shall ensure that any existing records and working papers, or certified copies thereof, shall be transferred to ESMA as soon as possible and in any event by 1 January 2022. Those competent authorities shall also render all necessary assistance and advice to ESMA to facilitate effective and efficient transfer and taking-up of supervisory and enforcement activity in the field of data reporting services providers.
 > 4. ESMA shall act as the legal successor to the competent a […truncated by emendrix: 449 characters omitted…]
 
-**INSERTED · Art. 54b — Relations with auditors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 54b — Relations with auditors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 

@@ -216,10 +216,10 @@
         "2021-07-04",
         "2022-01-01"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.4",
+      "updated_on": "2026-12-26",
+      "schema_version": "1.5",
       "path": "eu/32014R0600/changes/02014R0600-20220101.json",
-      "sha256": "6e20e59d9323e50e0dca204121d74377178ea0dfe8cba81f804f335ef20fd3f0",
+      "sha256": "c5f58e006e645f420d6a3360333b540960251fadc69a71428bb9ca930ce20107",
       "diff_only": false,
       "counts": {
         "touched": 36,
@@ -242,6 +242,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-24"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,
