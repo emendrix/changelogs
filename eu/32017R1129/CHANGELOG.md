@@ -1422,7 +1422,7 @@ Annex IX is newly added, setting out a list of information items to be included 
 
 ---
 
-**INSERTED · Art. 21a — Accessibility of information on the European single access point** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 21a — Accessibility of information on the European single access point** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2869`
 
