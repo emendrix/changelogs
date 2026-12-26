@@ -682,7 +682,7 @@
       "key": "32017R1131",
       "title": "Regulation (EU) 2017/1131 of the European Parliament and of the Council of 14 June 2017 on money market funds (Text with EEA relevance. )",
       "index": "eu/32017R1131/index.json",
-      "index_sha256": "a8e26ea93ef8c986cbb7bb24495ef7ee479d7b72b95bb0b6c6271e38a04903d1",
+      "index_sha256": "87ab4ac06a5ebabc070cdae2688fea268e6a7e6259ac7a0e7aeee740f0355c8a",
       "events": 3,
       "changes": 5,
       "provisions": 5,
@@ -690,7 +690,7 @@
       "newest_version": "02017R1131-20241224",
       "newest_in_force": "2024-12-24",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

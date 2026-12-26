@@ -137,7 +137,7 @@ Paragraph 6(c) now refers to financial derivative instruments that are not centr
 
 ---
 
-**INSERTED · Art. 37a — Accessibility of information on the European single access point** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 37a — Accessibility of information on the European single access point** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2869`
 
