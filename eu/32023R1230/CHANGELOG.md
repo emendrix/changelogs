@@ -158,7 +158,7 @@ The earlier text ends the list of definitions at point 36, professional user, wi
 > (f) an assembly as referred to in points (a) to (e) missing only the uploading of the software intended for the specific application foreseen by the manufacturer;
 > (2) interchangeable equipment means a device which, after the putting into service of machinery or an agricultural or forestry tractor, is assembled with that machinery or agricultural or forestry tractor by the operator in order to change it […truncated by emendrix: 8563 characters omitted…]
 
-**INSERTED · Art. 25a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25a — Application of emergency procedures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -176,7 +176,7 @@ The new article also states that Article 25c(7) continues to apply during the em
 > However, Article 25c(7) of this Regulation shall apply during the internal market emergency mode and after its expiry or deactivation.
 > 4. The Commission may adopt implementing acts regarding the corrective or restrictive actions to be taken, the procedures to be followed and the specific labelling and traceability requirements with respect to machinery and related products placed on the market or put into service in accordance with Articles 25c and 25d. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 48(3).
 
-**INSERTED · Art. 25b — Prioritisation of the conformity assessment of machinery and related products designated as crisis-relevant goods** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25b — Prioritisation of the conformity assessment of machinery and related products designated as crisis-relevant goods** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -193,7 +193,7 @@ It defines its own scope by reference to the list in the emergency implementing 
 > 3. The prioritisation of applications for a conformity assessment of machinery and related products pursuant to paragraph 2 shall not result in additional disproportionate additional costs for the manufacturers, who have lodged those applications.
 > 4. The notified bodies shall make reasonable efforts to increase their testing capacities for machinery and related products referred to in paragraph 1 in respect of which they have been notified.
 
-**INSERTED · Art. 25c — Derogation from conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25c — Derogation from conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -208,7 +208,7 @@ The provision sets out related mechanisms including Commission notification and 
 > 1. By way of derogation from Article 25, a Member State may authorise, on a duly justified request from an economic operator, the placing on the market or putting into service within the territory of that Member State, of specific machinery or related products listed in the implementing act referred to in Article 25a(1) and for which the conformity assessment procedures referred to in Article 25 that require the mandatory involvement of a notified body have not been carried out but for which the compliance with all the applicable essential health and safety requirements set out in Annex III has been demonstrated in accordance with procedures referred to in that authorisation.
 > 2. The Member State shall immediately inform the Commission and the other Member States of any authorisation granted in accordance with paragraph 1 of this Article. Provided that the requirements set out in the authorisation ensure conformity with the applicable essential health and safety requirements laid down in Annex III, the Commission shall adopt, without delay, an implementing act extending for a limited period of time the validity of the authorisation granted by a Member State in accordance with paragraph 1 of this Article to the territory of the whole Union and shall set out the conditions under which the specific machinery or related products may be placed on the market or put int […truncated by emendrix: 4331 characters omitted…]
 
-**INSERTED · Art. 25d — Presumption of conformity based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25d — Presumption of conformity based on standards and common specifications** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -225,7 +225,7 @@ The provision describes the procedure for adopting and time-limiting such implem
 > (b) where severe disruptions to the functioning of the internal market, which led to the activation of the internal market emergency mode in accordance with Article 18 of Regulation (EU) 2024/2747, significantly restrict the possibilities of manufacturers to make use of the harmonised standards that cover the applicable essential health and safety requirements set out in Annex III to this Regulation and the references of which have already been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012.
 > 2. The implementing acts referred to in paragraph 1 shall set out the most appropriate alternative technical solution for the purposes o […truncated by emendrix: 3204 characters omitted…]
 
-**INSERTED · Art. 25e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
