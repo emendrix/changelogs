@@ -371,10 +371,10 @@
       "in_force": [
         "2011-06-01"
       ],
-      "updated_on": "2026-12-25",
+      "updated_on": "2026-12-26",
       "schema_version": "1.5",
       "path": "eu/32009R1060/changes/02009R1060-20110601.json",
-      "sha256": "e29030d1064ac17aff1282f84eac3070b7ef85b828d31d819aca8e6070d9e187",
+      "sha256": "e02e1a220659884bd9bfb0fbb47a3eaa966d29b6d60380d15db40dd94e6b7b57",
       "diff_only": false,
       "counts": {
         "touched": 53,
@@ -417,6 +417,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,

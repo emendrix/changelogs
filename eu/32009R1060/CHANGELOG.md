@@ -2345,7 +2345,7 @@ A new paragraph requiring an annual report to the European Parliament, the Counc
 >
 > (d) the assessmen […truncated by emendrix: 985 characters omitted…]
 
-**INSERTED · Art. 22a — Examination of compliance with the back-testing obligation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 22a — Examination of compliance with the back-testing obligation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2400,7 +2400,7 @@ The former paragraphs 2 and 3, which listed supervisory and investigatory powers
 > Non-interference with content of ratings or methodologies
 > In carrying out their duties under this Regulation, ESMA, the Commission or any public authorities of a Member State shall not interfere with the content of credit ratings or methodologies.
 
-**INSERTED · Art. 23a — Exercise of the powers referred to in Articles 23b to 23d** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23a — Exercise of the powers referred to in Articles 23b to 23d** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2414,7 +2414,7 @@ A new Article 23a is added, stating that the powers given to ESMA, or to any off
 > Exercise of the powers referred to in Articles 23b to 23d
 > The powers conferred on ESMA or any official of or other person authorised by ESMA by Articles 23b to 23d shall not be used to require the disclosure of information or documents which are subject to legal privilege.
 
-**INSERTED · Art. 23b — Requests for information** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23b — Requests for information** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2457,7 +2457,7 @@ The article also addresses who must supply the requested information, including 
 >
 > (d) set a time-limit within which the information is to be provided […truncated by emendrix: 1251 characters omitted…]
 
-**INSERTED · Art. 23c — General investigations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23c — General investigations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2486,7 +2486,7 @@ The provision also sets out procedural requirements for such investigations, inc
 > 2.
 > The officials of and other persons authorised by ESMA for the purposes of the investigations referred to in paragraph 1 shall exercise their powers upon production of a written authorisation specifying the subject matter and purpose of the investigation. That authorisation shall also indicate the periodic penalty payments provided for in Article 36b where the production of the required records, data, procedures or any other material, or the answers to questions asked of the persons referred […truncated by emendrix: 2438 characters omitted…]
 
-**INSERTED · Art. 23d — On-site inspections** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23d — On-site inspections** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2510,7 +2510,7 @@ It describes the powers of ESMA officials during inspections, the obligations of
 > 4.
 > The persons referred to in Article 23b(1) shall submit to on-site inspections ordered by decision of ESMA. The decision shall specify the subject matter and purpose of the inspection, specify the date on which it is to begin […truncated by emendrix: 2809 characters omitted…]
 
-**INSERTED · Art. 23e — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23e — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2617,7 +2617,7 @@ The later text introduces provisions on the right to be heard before decisions u
 > 2.
 > The rights of defence of the persons subject to the proceedings shall be fully respected during the proceedings. They shall be entitled to have access to ESMA's file, subject to the legitimate interest of other persons in the protection of their business secrets. The right of access to the file shall not extend to confidential information.
 
-**INSERTED · Art. 25a — Sectoral competent authorities responsible for the supervision and enforcement of Article 4(1) (the use of credit ratings)** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25a — Sectoral competent authorities responsible for the supervision and enforcement of Article 4(1) (the use of credit ratings)** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2884,7 +2884,7 @@ The authority responsible for disclosing imposed penalties changes from the comp
 > Member States shall ensure that the sectoral competent authority disclose to the public every penalty that has been imposed for infringements of Article 4(1), unless such disclosure would seriously jeopardise the financial markets or cause disproportionate damage to the parties involved.
 > By 7 December 2010 the Member States shall notify the rules referred to in the first subparagraph to the Commission. They shall notify the Commission without delay of any subsequent amendment thereto.
 
-**INSERTED · Art. 36a — Fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 36a — Fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2914,7 +2914,7 @@ It also caps any fine at 20% of the agency's preceding-year turnover, requires t
 >
 > (e) for the infringements referred t […truncated by emendrix: 2836 characters omitted…]
 
-**INSERTED · Art. 36b — Periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 36b — Periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2944,7 +2944,7 @@ It further specifies that the payment must be effective and proportionate, impos
 > 4.
 > A periodic penalty payment may be imposed for a perio […truncated by emendrix: 75 characters omitted…]
 
-**INSERTED · Art. 36c — Hearing of the persons subject to the proceedings** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 36c — Hearing of the persons subject to the proceedings** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2961,7 +2961,7 @@ It also adds a second paragraph stating that the rights of defence of the person
 > 2.
 > The rights of defence of the persons subject to the proceedings shall be fully respected during the proceedings. They shall be entitled to have access to ESMA's file, subject to the legitimate interest of other persons in the protection of their business secrets. The right of access to the file shall not extend to confidential information or internal preparatory documents of ESMA.
 
-**INSERTED · Art. 36d — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 36d — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -2986,7 +2986,7 @@ The new text also provides that the amounts collected from these fines and perio
 > When those formalities have been completed on application by the party concerned, the latter may proceed to enforcement in accordance with the national law, by bringing the matter directly before the competent body.
 > Enforcement may be suspended only by a decision of the Court of Justice of the European Union. However, the courts of the Member State concerned shall have jurisdiction over complaints that enforcement is being carried out in an irregular manner […truncated by emendrix: 123 characters omitted…]
 
-**INSERTED · Art. 36e — Review by the Court of Justice of the European Union** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 36e — Review by the Court of Justice of the European Union** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -3049,7 +3049,7 @@ Paragraph 2, which had applied Article 5a(1) to (4) and Article 7 of Decision 19
 > Where reference is made to this paragraph, Article 5 and Article 7 of Decision 1999/468/EC shall apply, having regard to the provisions of Article 8 thereof.
 > The period laid down in Article 5(6) of Decision 1999/468/EC shall be set at three months.
 
-**INSERTED · Art. 38a — Exercise of the delegation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38a — Exercise of the delegation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -3068,7 +3068,7 @@ The new article also states that the Commission must notify the European Parliam
 > 3.
 > The power to adopt delegated acts is conferred on the Commission subject to the conditions laid down in Articles 38b and 38c.
 
-**INSERTED · Art. 38b — Revocation of the delegation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38b — Revocation of the delegation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -3087,7 +3087,7 @@ It further describes that the institution beginning an internal procedure to con
 > 3.
 > The decision of revocation shall put an end to the delegation of the power specified in that decision. It shall take effect immediately or at a later date specified therein. It shall not affect the validity of the delegated acts already in force. It shall be published in the Official Journal of the European Union.
 
-**INSERTED · Art. 38c — Objections to delegated acts** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38c — Objections to delegated acts** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -3137,7 +3137,7 @@ Paragraph 3 keeps its subject matter concerning third-country regulatory and sup
 > 3.
 > By 1 July 2011, the Commission shall, in the light of developments in the regulatory and supervisory framework for credit rating agencies in third countries, present a report to the European Parliament and to the Council concerning the effects of those developments and of the transitional provisions referred to in Article 40 on the stability of financial markets in the Union.
 
-**INSERTED · Art. 39a — Report by ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 39a — Report by ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -3173,7 +3173,7 @@ The cross-reference for what applies if registration is refused changes from Art
 > Credit rating agencies shall submit their application for registration no earlier than 7 June 2010. Existing credit rating agencies shall submit their application for registration by 7 September 2010
 > Existing credit rating agencies may continue issuing credit ratings which may be used for regulatory purposes by the financial institutions and other entities referred to in Article 4(1) unless registration is refused. Where registration is refused, Article 24(4) and (5) shall apply.
 
-**INSERTED · Art. 40a — Transitional measures related to ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 40a — Transitional measures related to ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -3241,7 +3241,7 @@ In Section E, point II.2 now adds a new item (c) requiring an annual list of cre
 > At least one third, but no less than two, of the members of the administrative or supervisory board of a credit rating agency shall be independent members who are not involved in credit rating activities.
 > The compensation of the independent members of the administrative or supervisory board shall not be linked to the business performance of the credit rating agency and shall be arranged so as to ensure the independence of their judgement. The term of office of the independent members of the administrative or supervisory board shall be for a pre-agreed fixed period not exceeding five years and shall not be renewable. The dism […truncated by emendrix: 26015 characters omitted…]
 
-**INSERTED · Annex III — List of infringements referred to in Article 24(1) and Article 36a(1)** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex III — List of infringements referred to in Article 24(1) and Article 36a(1)** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
@@ -3272,7 +3272,7 @@ Each numbered item in the list describes a specific way a credit rating agency i
 >
 > 6. The credit rating agency infringes Article 6(2), in conjunction with the third paragraph of point 2 of […truncated by emendrix: 21190 characters omitted…]
 
-**INSERTED · Annex IV — List of the coefficients linked to aggravating and mitigating factors for the application of Article 36a(3)** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex IV — List of the coefficients linked to aggravating and mitigating factors for the application of Article 36a(3)** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32011R0513`
 
