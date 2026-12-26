@@ -112,7 +112,7 @@ A new paragraph 3a has been added stating that the Article does not prevent the 
 > 3a. This Article shall not prevent the Authority from exchanging information with other authorities as defined in Article 92a(12).
 > 4. The Authori […truncated by emendrix: 344 characters omitted…]
 
-**INSERTED · Art. 92a — Exchange of information between authorities and with other entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 92a — Exchange of information between authorities and with other entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2088`
 

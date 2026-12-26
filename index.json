@@ -1027,7 +1027,7 @@
       "key": "32024R1620",
       "title": "Regulation (EU) 2024/1620 of the European Parliament and of the Council of 31 May 2024 establishing the Authority for Anti-Money Laundering and Countering the Financing of Terrorism and amending Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010 (Text with EEA relevance)",
       "index": "eu/32024R1620/index.json",
-      "index_sha256": "851c9bea31e88df9e751ba8ae12a16d6803ed633ca9b9374682b5bb7ac1a2248",
+      "index_sha256": "f66d8496e84d8370e4a6035d15e76d9292b6148027c2f0a9b0f71ab54f564d61",
       "events": 1,
       "changes": 4,
       "provisions": 4,
@@ -1035,7 +1035,7 @@
       "newest_version": "02024R1620-20251110",
       "newest_in_force": "2025-11-10",
       "first_detected_on": "2026-09-05",
-      "updated_on": "2026-09-05"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
