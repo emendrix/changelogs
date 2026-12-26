@@ -138,7 +138,7 @@ The list of things the Authority must take account of before requesting informat
 > 4. Before requesting information in accordance with this Article and in order to ensure that there is no duplication of reporting requirements, the Authority shall take account of information collected by other authorities as defined in Article 35a(12) and any relevant existing statistics produced and disseminated by the European Statistical System and the European System of Central Banks.
 > 5. Where information is not available or is not made available by the competent authorities in a timely fashion, the Authority may address a duly justified and reasoned request to other supervisory author […truncated by emendrix: 960 characters omitted…]
 
-**INSERTED · Art. 35a — Exchange of information between authorities and with other entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 35a — Exchange of information between authorities and with other entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2088`
 
@@ -156,7 +156,7 @@ The provision also defines the terms "other authorities" and "financial institut
 > 3. A request to exchange information pursuant to paragraph 1 of this Article shall indicate the legal basis under Union law that entitles the requesting authority to obtain the information from financial institutions or the other authorities.
 > The requesting authority and the Authority shall be subject to the obligations […truncated by emendrix: 9521 characters omitted…]
 
-**INSERTED · Art. 35b — Integrated reporting system** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 35b — Integrated reporting system** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2088`
 
