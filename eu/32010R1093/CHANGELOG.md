@@ -3215,7 +3215,7 @@ It also refers to the "Union acts" referred to in Article 1(2) instead of simply
 > 3.
 > If the competent authorities concerned fail to reach an agreement within the conciliation phase referred to in paragraph 2, the Authority may, in accordance with the procedure set out in the third and fourth subparagraph of Article 44(1) take a decision requiring them to take spe […truncated by emendrix: 1246 characters omitted…]
 
-**INSERTED · Art. 20a — Convergence of supervisory review process** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 20a — Convergence of supervisory review process** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R1022`
 
@@ -3869,7 +3869,7 @@ The remaining paragraphs of Article 47 are otherwise unchanged in wording, with 
 > 8.
 > The Management Board shall appoint and remove the members of the Board of Appeal in accordance with Article 58(3) and (5).
 
-**INSERTED · Art. 49a — Expenses** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 49a — Expenses** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R1022`
 
@@ -3885,7 +3885,7 @@ The same new article states that expenses are to be recorded publicly in accorda
 > Expenses
 > The Chair shall make public meetings held and hospitality received. Expenses shall be recorded publicly in accordance with the Staff Regulations.
 
-**INSERTED · Art. 52a — Expenses** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 52a — Expenses** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R1022`
 
@@ -3989,7 +3989,7 @@ In paragraph 3, the factors the Commission must take account of when drawing up 
 >
 > (d) the evolution of the […truncated by emendrix: 957 characters omitted…]
 
-**INSERTED · Art. 81a — Review of voting arrangements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 81a — Review of voting arrangements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R1022`
 
