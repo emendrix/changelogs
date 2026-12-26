@@ -22,7 +22,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 ---
 
-**INSERTED · Art. 15 — Buy-in procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 15 — Buy-in procedures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2845`
 
