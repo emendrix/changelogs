@@ -60,7 +60,7 @@ The prior version ended the list at point 28 with the 'life cycle' definition an
 > 8. threshold level means a minimum or maximum performance level of an essential characteristic of a construction product;
 > 9. product-type means the set of representative performance levels or classes of a construc […truncated by emendrix: 4124 characters omitted…]
 
-**INSERTED · Art. 38a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38a — Application of emergency procedures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -77,7 +77,7 @@ It also allows the Commission to adopt implementing acts on corrective or restri
 > 3. Articles 38b to 38d of this Regulation shall apply only during the internal market emergency mode that has been activated in accordance with Article 18 of Regulation (EU) 2024/2747.
 > 4. The Commission may adopt implementing acts regarding the corrective or restrictive actions to be taken, the procedures to be followed and the specific labelling and traceability requirements with respect to construction products placed on the market in accordance with Articles 38b and 38c. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 64(2a).
 
-**INSERTED · Art. 38b — Prioritisation of the assessment and verification of constancy of performance of construction products designated as crisis-relevant goods** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38b — Prioritisation of the assessment and verification of constancy of performance of construction products designated as crisis-relevant goods** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -94,7 +94,7 @@ The provision also states that this prioritisation must not result in additional
 > 3. The prioritisation of requests for third party tasks related to the assessment and verification of constancy of performance of construction products pursuant to paragraph 2 shall not result in additional disproportionate costs for the manufacturers who have lodged those requests.
 > 4. The notified bodies shall make reasonable efforts to increase their respective assessment and verification capacities regarding construction products referred to in paragraph 1 in respect of which they have been notified.
 
-**INSERTED · Art. 38c — Assessment and declaration of performance based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38c — Assessment and declaration of performance based on standards and common specifications** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -111,7 +111,7 @@ The provision sets out procedural steps for adopting and amending such implement
 > Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European Parliament and of the Council (OJ L 316, 14.11.2012, p. 12). and no such reference is expected to be published within a reasonable period; or
 > (b) where severe disruptions to the functioning of the internal market, which led to the activation of the internal market eme […truncated by emendrix: 3681 characters omitted…]
 
-**INSERTED · Art. 38d — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 38d — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
