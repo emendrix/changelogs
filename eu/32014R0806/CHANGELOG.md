@@ -557,7 +557,7 @@ Paragraph 6 similarly widens the set of authorities required to cooperate with t
 > 3. Where the Board obtains information directly from those entities and persons, it shall make that information available to the national resolution authorities concerned.
 > 4. The Board shall be able to obtain, […truncated by emendrix: 1253 characters omitted…]
 
-**INSERTED · Art. 41a — Review by the Court of Justice of the European Union** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 41a — Review by the Court of Justice of the European Union** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R0808`
 
@@ -885,7 +885,7 @@ The same new paragraph also requires the Board to provide the Commission and the
 > The Board shall contract for the Fund financial arrangements, including, where possible, public financial arrangements, regarding the immediate availability of additional financial means to be used in accordance with Article 76, where the amounts raised or available in accordance with Articles 70 and 71 are not sufficient to meet the Funds' obligations.
 > The Board shall inform the Commission and the ECB as soon as it considers that it might be necessary to activate the financial arrangements contracted for the Fund in accordance with this Article, and shall provide the Commission and the ECB with all of the information necessary for the performance of their tasks in respect of those financial arrangements.
 
-**INSERTED · Art. 79b — Reporting on liquidity in resolution** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 79b — Reporting on liquidity in resolution** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R0808`
 
