@@ -247,7 +247,7 @@ Paragraph 4 adds a sentence describing the composition of the ad hoc working gro
 > 4. For each candidate scheme, ENISA shall establish an ad hoc working group in accordance with Article 20(4) for the purpose of providing ENISA with specific advice and expertise. Those ad hoc working groups shall, as appropriate and without prejudice to the procedures and discretion provided for in Article 20(4), include experts from the public administrations of the Member States, the Union institutions, bodies, offices and agencies, and the private sector.
 > 5. ENISA shall closely cooperate with the ECCG. The ECCG shall provide ENIS […truncated by emendrix: 1251 characters omitted…]
 
-**INSERTED · Art. 49a — Information and consultation on the European cybersecurity certification schemes** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 49a — Information and consultation on the European cybersecurity certification schemes** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R0037`
 
@@ -303,7 +303,7 @@ The opening sentence of Article 51 similarly adds the words "for ICT products, I
 > (h) to restore the availability and access to data, services and functions in a timely manner in the event of a physical or technical incident;
 > (i) that ICT prod […truncated by emendrix: 283 characters omitted…]
 
-**INSERTED · Art. 51a — Security objectives of European cybersecurity certification schemes for managed security services** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 51a — Security objectives of European cybersecurity certification schemes for managed security services** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R0037`
 

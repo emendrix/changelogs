@@ -727,7 +727,7 @@
       "key": "32019R0881",
       "title": "Regulation (EU) 2019/881 of the European Parliament and of the Council of 17 April 2019 on ENISA (the European Union Agency for Cybersecurity) and on information and communications technology cybersecurity certification and repealing Regulation (EU) No 526/2013 (Cybersecurity Act) (Text with EEA relevance)",
       "index": "eu/32019R0881/index.json",
-      "index_sha256": "3cd1c1dd75bcdef4864dc593865c596ff8cb7ea06d82dbd6c93b9ba34b41fc8f",
+      "index_sha256": "29f645c70d825927a1f6dc5d6049922814271c7931bc93545896b25f8181b186",
       "events": 1,
       "changes": 18,
       "provisions": 18,
@@ -735,7 +735,7 @@
       "newest_version": "02019R0881-20250204",
       "newest_in_force": "2025-02-04",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-10-08"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
