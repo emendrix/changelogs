@@ -118,7 +118,7 @@ Paragraph 3 remains textually identical between the two versions. [Art. 92, v1](
 > (c) for cross-border market abuse situations, coordination procedures between the relevant competent authorities for the detection and sanctioning of market abuse.
 > ESMA shall submit the draft regulat […truncated by emendrix: 707 characters omitted…]
 
-**INSERTED · Art. 110a — Accessibility of information on the European single access point** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 110a — Accessibility of information on the European single access point** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2869`
 
