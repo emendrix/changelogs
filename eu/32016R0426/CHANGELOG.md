@@ -62,7 +62,7 @@ The prior version ended its list of definitions at point (31), the CE marking de
 > (9) gas family means a group of gaseous fuels with similar burning behaviour linked together by a range of Wobbe indices;
 > (10) g […truncated by emendrix: 4139 characters omitted…]
 
-**INSERTED · Art. 40a — Application of emergency procedures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 40a — Application of emergency procedures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -80,7 +80,7 @@ The new article also gives the Commission power to adopt implementing acts on co
 > However, Article 40c(7) of this Regulation shall apply during the internal market emergency mode and after its expiry or deactivation.
 > 4. The Commission may adopt implementing acts regarding the corrective or restrictive actions to be taken, the procedures to be followed and the specific labelling and traceability requirements with respect to appliances and fittings placed on the market or used for the manufacturer’s own purposes in accordance with Articles 40c and 40d. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 42(3).
 
-**INSERTED · Art. 40b — Prioritisation of the conformity assessment of appliances and fittings designated as crisis-relevant goods** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 40b — Prioritisation of the conformity assessment of appliances and fittings designated as crisis-relevant goods** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -97,7 +97,7 @@ It further states that this prioritisation must not cause additional disproporti
 > 3. The prioritisation of applications for a conformity assessment of appliances and fittings pursuant to paragraph 2 shall not result in additional disproportionate costs for the manufacturers who have lodged those applications.
 > 4. The notified bodies shall make reasonable efforts to increase their testing capacities for appliances and fittings referred to in paragraph 1 in respect of which they have been notified.
 
-**INSERTED · Art. 40c — Derogation from the conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 40c — Derogation from the conformity assessment procedures requiring the mandatory involvement of a notified body** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -112,7 +112,7 @@ It also specifies obligations on manufacturers, content requirements for any suc
 > 1. By way of derogation from Article 14, a Member State may authorise, on a duly justified request from an economic operator, the placing on the market or use for the manufacturer’s own purposes within the territory of that Member State, of a specific appliance or fitting listed in the implementing act referred to in Article 40a(1) and for which the conformity assessment procedures referred to in Article 14 that require the mandatory involvement of a notified body have not been carried out but for which the compliance with all the applicable essential requirements laid down in Annex I has been demonstrated in accordance with procedures referred to in that authorisation.
 > 2. The Member State shall immediately inform the Commission and the other Member States of any authorisation granted in accordance with paragraph 1 of this Article. Provided that the requirements set out in the authorisation ensure conformity with the applicable essential requirements laid down in Annex I, the Commission shall adopt, without delay, an implementing act extending the validity of the authorisation granted by a Member State in accordance with paragraph 1 of this Article to the territory of the whole Union and shall set out the conditions under which the specific appliance or fitting may be placed on the market or used for the manufacturer’s own purposes. When preparing the draft […truncated by emendrix: 4531 characters omitted…]
 
-**INSERTED · Art. 40d — Presumption of conformity based on standards and common specifications** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 40d — Presumption of conformity based on standards and common specifications** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
@@ -129,7 +129,7 @@ The provision sets out procedural steps for adopting and reviewing such acts, th
 > (b) where severe disruptions to the functioning of the internal market, which led to the activation of the internal market emergency mode in accordance with Article 18 of Regulation (EU) 2024/2747, significantly restrict the possibilities of manufacturers to make use of the harmonised standards that cover the applicable essential requirements set out in Annex I to this Regulation and the references of which have already been published in the Official Journal of the European Union in accordance with Regulation (EU) No 1025/2012.
 > 2. The implementing acts referred to in paragraph 1 shall set out the most appropriate alternative technical solution for the purposes of providing a presumption of conformity in accordance with paragraph 5. To […truncated by emendrix: 3065 characters omitted…]
 
-**INSERTED · Art. 40e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 40e — Prioritisation of market surveillance activities and mutual assistance among authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2748`
 
