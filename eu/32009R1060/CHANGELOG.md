@@ -862,7 +862,7 @@ Paragraph 8 was changed from applying Articles 20 and 24 mutatis mutandis to cer
 > 2. The credit rating agency referred to in paragraph 1 may apply for certification. The application shall be submitted to ESMA in accordance with the relevant provisions of Article 15.
 > 3. ESMA shall examine and decide on the application for certification in accordance with the procedure set out in Article 16. The certification decision shall be based on the criteria set out in points (a […truncated by emendrix: 3812 characters omitted…]
 
-**INSERTED · Art. 5a — Over-reliance on credit ratings by financial institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5a — Over-reliance on credit ratings by financial institutions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -877,7 +877,7 @@ It also directs sectoral competent authorities supervising those entities to mon
 > 1. The entitites referred to in the first subparagraph of Article 4(1) shall make their own credit risk assessment and shall not solely or mechanistically rely on credit ratings for assessing the creditworthiness of an entity or financial instrument.
 > 2. Sectoral competent authorities in charge of supervising the entities referred to in the first subparagraph of Article 4(1) shall, taking into account the nature, scale and complexity of their activities, monitor the adequacy of their credit risk assessment processes, assess the use of contractual references to credit ratings and, where appropriate, encourage them to mitigate the impact of such references, with a view to reducing sole and mechanistic reliance on credit ratings, in line with specific sectoral legislation.
 
-**INSERTED · Art. 5b — Reliance on credit ratings by the European Supervisory Authorities and the European Systemic Risk Board** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5b — Reliance on credit ratings by the European Supervisory Authorities and the European Systemic Risk Board** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -895,7 +895,7 @@ It also states that the European Systemic Risk Board is not to refer to credit r
 > 2. The European Systemic Risk Board (ESRB) established by Regulation (EU) No 1092/2010 of the European Parliament and of the Council of 24 November 2010 on European Union macro-prudential oversight of the financial system and establishing a European Systemic Risk Board
 > OJ L 331, 15.12.2010, p. 1. shall not refer to credit ratings in its warnings and recommendations where such references have the potential t […truncated by emendrix: 57 characters omitted…]
 
-**INSERTED · Art. 5c — Over-reliance on credit ratings in Union law** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 5c — Over-reliance on credit ratings in Union law** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -947,7 +947,7 @@ A new paragraph 4 is added requiring credit rating agencies to establish, mainta
 > (a) the credit rating agency has fewer than 50 employees;
 > (b) the credit rating agency has implemented measures and procedures, in particular internal control mechanisms, reporting arrangements and measures ensuring independence of rating analysts and persons approving credit ratings, which ensure the effective compliance with the objectives of t […truncated by emendrix: 1180 characters omitted…]
 
-**INSERTED · Art. 6a — Conflicts of interest concerning investments in credit rating agencies** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 6a — Conflicts of interest concerning investments in credit rating agencies** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -970,7 +970,7 @@ The new text also excludes diversified collective investment scheme holdings suc
 > The prohibition referred to in point (a) of the first subparagraph does not apply to holdings in diversified collective investment schemes, including managed funds such as pension funds or life insurance, provided that the holdings in such schemes do not put the shareholder or member of a credit rating agency in a position to exercise significant influence on the business activities of those schemes.
 > 2. This Article does not apply to investments in other credit rating agencies belonging to the same group of credit rating agencies.
 
-**INSERTED · Art. 6b — Maximum duration of the contractual relationship with a credit rating agency** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 6b — Maximum duration of the contractual relationship with a credit rating agency** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -1062,7 +1062,7 @@ Paragraph 6 now ties methodology changes to Article 14(3) and adds new points (a
 > 3. A credit rating agency shall use rating methodologies that are rigorous, systematic, continuous and subject to validation based on historical experience, including back-testing.
 > 4. Where a credit rating agency is using an existing credit rating prepared by another credit rating agency with respect to underlying assets or structured finance instruments, it shall not refuse to issue a credit rating of an entity or a financial instrument because a porti […truncated by emendrix: 2963 characters omitted…]
 
-**INSERTED · Art. 8a — Sovereign ratings** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8a — Sovereign ratings** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -1081,7 +1081,7 @@ The provision also sets conditions for deviating from that published calendar, r
 > 3. A credit rating agency shall, taking into consideration the second subparagraph of Article 8(5), publish on its website and submit to ESMA on an annual basis, in accordance with point 3 of Part III of Section D of Annex I, a calendar at the end of December for the following 12 months, setting a maximum of three dates for the publication of unsolicited sovereign ratings and related rating outlooks and setting the dates for the publication of solicited sovereign ratings and related rating outlooks. Such dates shall be set on a Friday.
 > 4. Deviation of the publication of sovereign ratings or […truncated by emendrix: 306 characters omitted…]
 
-**INSERTED · Art. 8b — Information on structured finance instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8b — Information on structured finance instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -1106,7 +1106,7 @@ The provision further requires ESMA to set up the website referenced in paragrap
 > ESMA shall submit those draft regulatory technical standards to the Commission by 21 June 2014.
 > Power is delegated to the Commission to adopt the regulatory tech […truncated by emendrix: 285 characters omitted…]
 
-**INSERTED · Art. 8c — Double credit rating of structured finance instruments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8c — Double credit rating of structured finance instruments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -1129,7 +1129,7 @@ The provision also sets out conditions the appointed agencies must satisfy in re
 > (e) none of the members of their administrative or supervisory boards are a member of the administrative or supervisory boards of any of the other credit rating agencies;
 > (f) they do not exercise, or have the power to exercise, control or a dominant influence over any of the other credit rating agencies.
 
-**INSERTED · Art. 8d — Use of multiple credit rating agencies** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 8d — Use of multiple credit rating agencies** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -1412,7 +1412,7 @@ The operative sentence was correspondingly expanded so that the sectoral compete
 > Sectoral competent authorities responsible for the supervision and enforcement of Article 4(1) and Articles 5a, 8b, 8c and 8d
 > The sectoral competent authorities shall be responsible for the supervision and enforcement of Article 4(1) and Articles 5a, 8b, 8c and 8d in accordance with the relevant sectoral legislation.
 
-**INSERTED · Art. 35a — Civil liability** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 35a — Civil liability** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
@@ -1540,7 +1540,7 @@ The deadline by which ESMA must assess its staffing and resources needs and subm
 > ESMA’s staffing and resources
 > By 21 June 2014, ESMA shall assess its staffing and resources needs arising from the assumption of its powers and duties under this Regulation and shall submit a report to the European Parliament, the Council and the Commission.
 
-**INSERTED · Art. 39b — Reporting obligations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 39b — Reporting obligations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32013R0462`
 
