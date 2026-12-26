@@ -2625,7 +2625,7 @@ Two new paragraphs were added: one prohibiting advertisements from containing st
 > 3. Any advertisement for a substance or a mixture classified as hazardous shall not contain statements that are not to appear on the label or packaging of that substance or mixture in accordance with Article 25(4).
 > 4. By way of derogation from paragraphs 1 and 2, the hazard pictograms and signal words may be omitted where the advertisement is non-visual.
 
-**INSERTED · Art. 48a — Distance sales offers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48a — Distance sales offers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2865`
 
@@ -2792,7 +2792,7 @@ The reference to Articles 5 and 7 of Decision 1999/468/EC and the provisions of 
 > Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (OJ L 55, 28.2.2011, p. 13)..
 > 2. Where reference is made to this paragraph, Article 5 of Regulation (EU) No 182/2011 shall apply.
 
-**INSERTED · Art. 54a — Reporting and review** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 54a — Reporting and review** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2865`
 
