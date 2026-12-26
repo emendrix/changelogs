@@ -2459,7 +2459,7 @@ The accompanying provision specifying that such implementing acts were to be ado
 > The Commission may adopt implementing acts laying down the measures necessary for the application of this Section concerning the payment of aid.
 > Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 229(2).
 
-**INSERTED · Art. 90a — Checks and penalties related to marketing rules** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 90a — Checks and penalties related to marketing rules** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
@@ -2475,7 +2475,7 @@ This is a newly inserted article establishing checks and administrative penaltie
 > 4. Without prejudice to acts concerning the wine sector that have been adopted pursuant to Article 58 of Regulation (EU) 2021/2116, in the event of an infringement of Union rules in the wine sector, Member States shall apply proportionate, effective and dissuasive administrative penalties in accordance with Title IV, Chapter I, of that Regulation. Member States shall not apply such penalties where the non-compliance is of a minor nature.
 > 5. In order to protect Union funds and to protect the identity, provenance and quality of Union wine, the Commission shall be empowered to adopt delegated acts in accordance with Article 227, supplementing […truncated by emendrix: 1120 characters omitted…]
 
-**INSERTED · Art. 116a — Checks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 116a — Checks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R2117`
 
