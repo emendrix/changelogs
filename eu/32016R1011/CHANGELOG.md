@@ -393,7 +393,7 @@ The former single notification duty on an administrator falling below the thresh
 > 2. An administrator shall immediately notify the competent authority of the Member State where it is located or, if located in a third country, ESMA, when one or several of that administrator’s benchmarks reach the threshold referred to in paragraph 1, point (a). Following receipt of that notification, the competent authority or ESMA, as applicable, shall publish a statement on its website stating that that benchmark is significant.
 > An administrator shall, upon the request of the competent authority of the Member State where it is located […truncated by emendrix: 9974 characters omitted…]
 
-**INSERTED · Art. 24a — Requirements for administrators of significant benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24a — Requirements for administrators of significant benchmarks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R0914`
 
