@@ -187,7 +187,7 @@
       "key": "32012R0236",
       "title": "Regulation (EU) No 236/2012 of the European Parliament and of the Council of 14 March 2012 on short selling and certain aspects of credit default swaps  Text with EEA relevance",
       "index": "eu/32012R0236/index.json",
-      "index_sha256": "46734517f86996722222a26e4a51b3effb0a108a730c1d40cf89d47c071884af",
+      "index_sha256": "d3df13a922c1982d039d20dea51836b3488acaa74fadde517f1d1c715fd5b376",
       "events": 4,
       "changes": 4,
       "provisions": 3,
@@ -195,7 +195,7 @@
       "newest_version": "02012R0236-20240116",
       "newest_in_force": "2024-01-16",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

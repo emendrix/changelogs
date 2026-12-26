@@ -50,7 +50,7 @@ Article 15 is a new provision requiring central counterparties in a Member State
 
 ---
 
-**INSERTED · Art. 11a — Accessibility of information on the European single access point** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 11a — Accessibility of information on the European single access point** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32023R2869`
 
