@@ -483,7 +483,7 @@ This paragraph did not appear in the earlier version of Article 25. [Art. 25, v1
 > The competent authorities and ESMA shall cooperate in accordance with Regulation (EU) No 1095/2010, in particular Article 35 thereof.
 > Where Member States have chosen, in accordance with Article 30(1), second subparagraph, to lay down criminal sanctions for infringements of the provisions of this Regulation referred to in that Article, they shall ensure that appropriate measures are in place so that competent authorities have all the necessary powers to liaise with judicial authorities within their jurisdiction to receive specific information related to criminal investigations or proceedings commenced for possible infringements of this Regulation and provide the same to other competent authorities and ESMA to fulfil their obligation to cooperate with each other and ESMA for the purposes […truncated by emendrix: 7373 characters omitted…]
 
-**INSERTED · Art. 25a — Mechanism to exchange order data** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25a — Mechanism to exchange order data** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2809`
 
@@ -502,7 +502,7 @@ The provision sets out obligations for trading venues and competent authorities,
 > 3. The request for ongoing order data from a competent authority may be submitted for a specific set of financial instruments.
 > 4. A competent authority […truncated by emendrix: 4582 characters omitted…]
 
-**INSERTED · Art. 25b — Collaboration platforms** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25b — Collaboration platforms** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2809`
 
