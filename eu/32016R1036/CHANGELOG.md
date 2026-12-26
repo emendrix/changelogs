@@ -334,7 +334,7 @@ A new paragraph 5a on registration during the pre-disclosure period, new sentenc
 > 3. Special provisions, in particular with regard to the common definition of the concept of origin, as contained in Regulation (EU) No 952/2013 of the European Parliament and of the Council
 > R […truncated by emendrix: 4054 characters omitted…]
 
-**INSERTED · Art. 14a — Continental shelf or exclusive economic zone** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 14a — Continental shelf or exclusive economic zone** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32018R0825`
 
@@ -375,7 +375,7 @@ In paragraph 2, the time period given to parties to make themselves known and pr
 > 3. In cases where the investigation has been limited in accordance with this Article, an individual margin of dumping shall, nevertheless, be calculated for any exporter or producer not initially selected who submits the necessary information within the time limits provided for in this Regulation, except where the number of exporters or producers is so large that individual examinations would be unduly burdensome and would prevent completion of the investigation in good time.
 > 4. Where it is decided to sample and there is a degree of non-cooperati […truncated by emendrix: 305 characters omitted…]
 
-**INSERTED · Art. 19a — Information at provisional stage** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 19a — Information at provisional stage** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32018R0825`
 
@@ -439,7 +439,7 @@ A new paragraph 4 is added requiring the Commission to submit to the European Pa
 > The Report shall also include how social and environmental standards have been considered and taken into account in the investigations. Such standards shall cover those embodied in multilateral environmental agreements to which the Union is party and in ILO Conventions listed in Annex Ia to this Regulation, as well as equivalent national legislation of the exporting country.
 > 2. The European Parliament may invite the Commission to an ad-hoc meeting of its responsible committee to […truncated by emendrix: 757 characters omitted…]
 
-**INSERTED · Art. 23a — Exercise of the delegation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23a — Exercise of the delegation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32018R0825`
 
@@ -461,7 +461,7 @@ This new article sets out the conditions under which the Commission may exercise
 
 *amended by* `32018R0825`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 
