@@ -154,7 +154,7 @@ The article now numbers this obligation as paragraph 1 and adds two new paragrap
 > 2. The Commission and the Member States shall support and facilitate the efforts of providers and deployers of AI systems, in particular SMEs, in fulfilling their obligation under paragraph 1 of this Article. For that purpose, the Commission shall publish practical examples of how to comply with that obligation on the single information platform referred to in Article 62(3), point (b).
 > 3. The Board shall adopt recommendations, taking into account European competence frameworks, to support the Commission and Member States in the promotion of AI literacy required under paragraph 1, including by setting out common objectives.
 
-**INSERTED · Art. 4a — Processing of special categories of personal data for bias detection and correction** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 4a — Processing of special categories of personal data for bias detection and correction** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1744`
 
@@ -722,7 +722,7 @@ Paragraph 2 similarly now covers testing of high-risk AI systems covered by Unio
 > 2. Providers or prospective providers may conduct testing of high-risk AI systems referred to in Annex III or covered by Union harmonisation legislation listed in Section A of Annex I in real world conditions at any time before the placing on the market or the putting into service of the high-risk AI system on their own or in partnership with one or more deployers or prospective deployers.
 > 3. The testing of high-risk AI systems in real world conditions under this Article shall be without prejudice to any ethical review that is requir […truncated by emendrix: 6464 characters omitted…]
 
-**INSERTED · Art. 60a — Testing of high-risk AI systems covered by Union harmonisation legislation listed in Section B of Annex I in real-world conditions outside AI regulatory sandboxes** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 60a — Testing of high-risk AI systems covered by Union harmonisation legislation listed in Section B of Annex I in real-world conditions outside AI regulatory sandboxes** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1744`
 
@@ -890,7 +890,7 @@ A new paragraph 2a is added allowing a market surveillance authority to request 
 > The exclusive competence referred to in the first subparagraph shall apply to the providers of those systems. It shall apply to the deployers of those systems only when they are also the provider or form part of the same undertaking as the provider.
 > 1a. By way of derogation from Article 73, providers of high-risk AI systems subject to the competence of the AI Office pursuant to paragraph 1 of this Article shall report any serious incident […truncated by emendrix: 6022 characters omitted…]
 
-**INSERTED · Art. 75a — Supervisory and enforcement powers of the AI Office** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 75a — Supervisory and enforcement powers of the AI Office** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1744`
 
@@ -906,7 +906,7 @@ It also specifies procedural safeguards such as notification requirements, the i
 > 2. Where the AI Office has reasonable grounds to suspect non-compliance with this Regulation by a provider or a deployer of an AI system referred to in Article 75(1) of this Regulation, it may adopt a decision to start an investigation into that non-compliance in accordance with Article 14(4), point (f) of Regulation (EU) 2019/1020. Upon starting such an investigation, the AI Office shall notify the operator of the AI system concerned. The AI Office may exercise the powers referred to in paragraph 1 of this Article on its own initiative or following a complaint received pursuant to Article 85 of this Regulation, even before starting an investigation pursuant to Article 14(4), point (f) of Regulation (EU) 2019/1020.
 > Where a market surveillance authority has reason to sus […truncated by emendrix: 6332 characters omitted…]
 
-**INSERTED · Art. 75b — Commitments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 75b — Commitments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1744`
 
@@ -924,7 +924,7 @@ The provision also states that if the AI Office considers the offered commitment
 > (c) the decision was based on incomplete, incorrect or misleading information provided by the operator concerned.
 > Where the AI Office considers that the commitments offered by the operator concerned are unable to ensure effective compliance with the relevant provisions of this Regulation, it shall reject those commitments in a reasoned decision when concluding the proceedings.
 
-**INSERTED · Art. 75c — Non-compliance, fines and periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 75c — Non-compliance, fines and periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1744`
 
@@ -941,7 +941,7 @@ It also sets out administrative fines and periodic penalty payments for various 
 > 3. In the decision pursuant to paragraph 1 of this Article, the AI Office shall, where relevant, order the operator concerned to take the necessary measures to ensure compliance with the relevant provisions of this Regulation within a reasonable period specified therein and to provide information on the measures that that operator intends to take to comply with the decision. The operator concerned shall provide the AI Office with a description of the measures it has taken to ensure compliance with the decision upon their implementation. Prior to requesting any measure, the AI Office may engage in a structured dialogue with the operator of the AI system in question. During this dialogue, the operator may propose commitments in accordance with Article 75b.
 > 4. A decision adopted pursuant to paragra […truncated by emendrix: 3410 characters omitted…]
 
-**INSERTED · Art. 75d — Safeguards and further specification** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 75d — Safeguards and further specification** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1744`
 
@@ -1271,7 +1271,7 @@ The former point 9 on the Member States where the AI system has been placed on t
 > 9. A scanned copy of the certificate referred to in point 8, where applicable;
 > 10. Any Member States in which the AI system has been placed on the market, put int […truncated by emendrix: 2234 characters omitted…]
 
-**INSERTED · Annex XIV — ANNEX XIV** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex XIV — ANNEX XIV** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1744`
 

@@ -1042,7 +1042,7 @@
       "key": "32024R1689",
       "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) (Text with EEA relevance)",
       "index": "eu/32024R1689/index.json",
-      "index_sha256": "47ee2fa728e0bea019da7ee3c766be1b188eadc462beec4d3d3f62f3e2eed808",
+      "index_sha256": "03e57d3e9b7734be37e1877f33b26dd7edbec04d85d326632cb6122b9fbf0486",
       "events": 1,
       "changes": 45,
       "provisions": 45,
@@ -1050,7 +1050,7 @@
       "newest_version": "02024R1689-20260727",
       "newest_in_force": "2026-07-27",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-12-24"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
