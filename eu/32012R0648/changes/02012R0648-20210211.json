@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -53,7 +53,9 @@
           "AR 1 PA 4 ALN 1 PTA (c) PTI (viii)",
           "AR 1 PA 4 ALN 1 PTA (c) PTI (ix)"
         ],
+        "table_entries": null,
         "amending_acts": [],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": null,
@@ -80,7 +82,8 @@
           }
         },
         "disputed": true,
-        "dispute_reason": "metadata_silent"
+        "dispute_reason": "metadata_silent",
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -157,6 +160,7 @@
         "after": "Article 13a\nReplacement of interest rate benchmarks in legacy trades\n1. Counterparties referred to in Article 11(3) may continue to apply the risk-management procedures that they have in place at the date of application of this Regulation in respect of non-centrally cleared OTC derivative contracts entered into or novated before the date on which the obligation to have risk-management procedures pursuant to Article 11(3) takes effect where, after 11 February 2021, those contracts are novated for the sole purpose of replacing the interest rate benchmark they are referring to or of introducing fallback provisions in relation to that benchmark.\n2. Transactions entered into or novated before the date on which the clearing obligation takes effect pursuant to Article 4 and which, after 11 February 2021, are subsequently novated for the sole purpose of replacing the interest rate benchmark they are referring to or of introducing fallback provisions in relation to that benchmark, shall not, for that reason, become subject to the clearing obligation referred to in Article 4.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -164,12 +168,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2021-02-11",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -193,7 +198,8 @@
           }
         },
         "disputed": false,
-        "dispute_reason": null
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -258,7 +264,8 @@
           "AR 13a"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -279,14 +286,16 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
         "available": false,
         "units": [],
         "note": "32021R0023, 0.938 of its instruction clauses read, 10 dated outside the window, 0 undated and claimed, nothing claimed in this window, so this signal has no reading of it",
-        "claims": []
+        "claims": [],
+        "groups": []
       }
     ],
     "agreements": [
@@ -299,7 +308,8 @@
         "precision": 0.5,
         "recall": 1.0,
         "f1": 0.6666666666666666,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -323,7 +333,8 @@
       }
     ],
     "metadata_only_units": [],
-    "instruction_only_units": []
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -391,6 +402,20 @@
       "repaired_on": "2026-10-08",
       "addressed": 2,
       "repaired": 2,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
+    },
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 1,
+      "repaired": 1,
       "remaining": 0,
       "usage": {
         "input_tokens": 0,

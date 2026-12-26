@@ -2723,7 +2723,7 @@ All other text of Article 1, including paragraphs 1 through 3, 5, and 6, remains
 > 5. With the exception of the reporting obligation under Article 9, this Regulation shall not apply to the following entities:
 > (a) multilateral development banks, as li […truncated by emendrix: 1481 characters omitted…]
 
-**INSERTED · Art. 13a — Replacement of interest rate benchmarks in legacy trades** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 13a — Replacement of interest rate benchmarks in legacy trades** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0023`
 
