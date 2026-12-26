@@ -2782,7 +2782,7 @@ The wording describing what happens once a transitional period is approved is re
 
 ---
 
-**INSERTED · Art. 17a — Tick sizes** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 17a — Tick sizes** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2033`
 
