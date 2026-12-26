@@ -1098,7 +1098,7 @@ A new subparagraph is added after point (b) allowing the competent authority to 
 > (1) where the subsidiary is one of those listed in Article 81(1), point (a), of this Regulation but not an investment firm or an intermediate investment holding company, the sum of the requirement laid down in Article 92(1), point (c), of this Regulation, the requirements referred to in Articles 458 and 459 of this Regulation, the specific own funds requirements referred to in Article 104 of Directive 2013/36/EU and the combined buffer requirement defined in Article 128, point (6), of that Directive, or any local supervisory regulations in third countries insofar as those requirements are to be met by own funds;
 > (2) where the subsidiary is an investment firm or an intermediate investment holding company, the sum of the requirement laid down in Article 11 of Regulation (EU) 2019/2033, the specific own funds requirements referred to in Article 39(2), point (a), of Directive (EU) 2019/2034, or any local supervisory regulations in third countries insofar as those req […truncated by emendrix: 2019 characters omitted…]
 
-**INSERTED · Art. 88b — Undertakings in third countries** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 88b — Undertakings in third countries** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -1560,7 +1560,7 @@ New paragraphs 4, 5 and 6 are added, setting out conditions under which loans to
 > 2. For an exposure to which an institution applies the IRB Approach by using its own estimates of LGD under Article 143, the institution may take into account the effect of funded credit protection in accordance with Chapter 3 in the calculation of risk-weighted exposure amounts for the purposes of Article 92(4), points (a) and (g), and, where relevant, expected loss amounts for the purposes of the calculation referred to in Article 36(1), point (d), and Article 62, point (d).
 > 3. Where an institution applies the IRB Approach by using its own estimates of LGD under Article 143 for both the original exposure and for comparable direct exposures to the protection provider, the institution may take into account the effect of unfunded credit protection in accordance with Chapter 3 in the calculat […truncated by emendrix: 4428 characters omitted…]
 
-**INSERTED · Art. 110a — Monitoring of contractual arrangements that are not commitments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 110a — Monitoring of contractual arrangements that are not commitments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -2030,7 +2030,7 @@ The pensioner and employee loan provisions, previously in paragraph 1, now appea
 > Exposures that do not comply with the criteria referred to in points (a) to (c) of the first subparagraph shall not be eligible for the retail exposures class.
 > By 10 July 2025, EBA shall issue guidelines, in accordance with Article 16 of Regulation (EU) No 1093/2010, to specify proportionate diversification methods under which an exposure is to be considered as one of a significant numbe […truncated by emendrix: 1942 characters omitted…]
 
-**INSERTED · Art. 123a — Exposures with a currency mismatch** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 123a — Exposures with a currency mismatch** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -3006,7 +3006,7 @@ Paragraph 2 retains the treatment of discounts on defaulted balance-sheet exposu
 > Where the calculation performed in accordance with the first subparagraph results in a positive amount, the amount obtained shall be called IRB excess. Where the calculation performed in accordance with the first subparagraph results in a negative amount, the amount obtained shall be called IRB shortfall.
 > 2. For the purposes of the calculation referred to in the paragraph 1 of this Article, institutions shall treat discounts determined in accordance with Article 166(1) on balance-sheet exposures purchased when in default in the same manner as specific credit risk adjustments. Discounts on balance-sheet exposures purchased when not in default shall not be allowed to be included in the calculation of the IRB shortfall or IRB excess. Specific credit risk adjustments on exposures […truncated by emendrix: 281 characters omitted…]
 
-**INSERTED · Art. 159a — Non-application of PD, LGD and CCF input floors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 159a — Non-application of PD, LGD and CCF input floors** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -4823,7 +4823,7 @@ Paragraph 3 now describes the extended treatment as applying as if the guarantee
 > 2. Where the protected amount (GA) is less than the exposure (E), institutions may apply the formula specified in paragraph 1 only where the protected and unprotected parts of the exposure are of equal seniority.
 > 3. Institutions may extend the preferential treatment set out in Article 114(4) and (7), to exposures or parts of exposures guaranteed […truncated by emendrix: 250 characters omitted…]
 
-**INSERTED · Art. 235a — Calculating risk-weighted exposure amounts and expected loss amounts under the substitution approach where the guaranteed exposure is treated under the IRB Approach and a comparable direct exposure to the protection provider is treated under the Standardised Approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 235a — Calculating risk-weighted exposure amounts and expected loss amounts under the substitution approach where the guaranteed exposure is treated under the IRB Approach and a comparable direct exposure to the protection provider is treated under the Standardised Approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -4873,7 +4873,7 @@ Paragraph 3 was reworded to define GA as the amount of credit protection adjuste
 > 1. For an exposure with unfunded credit protection to which an institution applies the IRB Approach set out in Chapter 3, but without using its own estimates of LGD, and where comparable direct exposures to the protection provider are treated under the IRB Approach set out in Chapter 3, the institution shall determine the covered part of the exposure as the lower of the exposure value (E) and the adjusted value of the unfunded credit protection (GA).
 > 1a. Institutions that apply the IRB Approach to comparable direct exposures to the protection provider using own estimates of PD shall calculate the risk-weighted exposure amount and the expected loss amount for the covered part of the exposure value by using the PD of the protection provider and the LGD applicable for a comparable direct exposure to the protection provider as referred to in Article 161(1), in accordance with paragraph 1b of this Article. For subordinated exposures and non-subordinated unfunded credit protection, the LGD to be applied by institutions to the covered part of the exposure value shall be the LGD associated with senior claims and the institutions may account for any funded credit protection secur […truncated by emendrix: 2969 characters omitted…]
 
-**INSERTED · Art. 236a — Calculating risk-weighted exposure amounts and expected loss amounts under the substitution approach where the guaranteed exposure is treated under the IRB Approach using own estimates of LGD and a comparable direct exposure to the protection provider is treated under the IRB Approach** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 236a — Calculating risk-weighted exposure amounts and expected loss amounts under the substitution approach where the guaranteed exposure is treated under the IRB Approach using own estimates of LGD and a comparable direct exposure to the protection provider is treated under the IRB Approach** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -5320,7 +5320,7 @@ Point (f) of Article 291(5) now refers to market risk calculations for default r
 > 4. An institution shall maintain procedures to identify, monitor and control cases of Specific Wrong-Way risk for each legal entity, beginning at the inception of a transaction and continuing through the life of the transaction.
 > 5. Institutions shall calculate the own funds requi […truncated by emendrix: 2142 characters omitted…]
 
-**INSERTED · Art. 311a — Definitions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 311a — Definitions** · applies from: unknown (no application date was read for this inserted provision)
 
 **DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
 
@@ -7545,7 +7545,7 @@ New paragraphs 4a, 4b and 4c are added, covering an institution's option to calc
 > (a) transactions with non-financial counterparties as defined in point (9) of Article 2 of Regulation (EU) No 648/2012, or with non-financial counterparties established in a third country, where those transactions do not exceed the clearing threshold as specified in Article 10(3) and (4) of that Regulation;
 > (aa) intragroup transactions entered into with non-financial counterparties as defined in Article 2, point (9), […truncated by emendrix: 5409 characters omitted…]
 
-**INSERTED · Art. 382a — Approaches for calculating the own funds requirements for CVA risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 382a — Approaches for calculating the own funds requirements for CVA risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7636,7 +7636,7 @@ Paragraphs 4 and 5, concerning EBA regulatory technical standards, remain identi
 > (d) at each future time point, the simulated discounted future exposure of the portfolio of transactions with a counterparty is calculated with an exposure model by repricing all transactions in that portfolio, based on the simulated joint changes of the market risk factors that are material to those transactions using an appropriate number of scenarios, and discounting the prices to the date of calculation using risk-free interest rates;
 > (e) the regulatory CVA model is capable of modelling significa […truncated by emendrix: 9755 characters omitted…]
 
-**INSERTED · Art. 383b — Own funds requirements for delta and vega risks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383b — Own funds requirements for delta and vega risks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7652,7 +7652,7 @@ This is a newly inserted article setting out a detailed methodology for calculat
 > By way of derogation from paragraph 1 of this Article, subject to the permission of the competent authority, an institution may use alternative definitions of delta and vega risk sensitivities in the calculation of the own funds requirements of a trading book position under this Chapter, provided that the institution meets all of the following conditions:
 > (a) those alternative definitions are used for in […truncated by emendrix: 4181 characters omitted…]
 
-**INSERTED · Art. 383c — Interest rate risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383c — Interest rate risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7670,7 +7670,7 @@ Article 383c is a wholly new provision setting out interest rate risk factors us
 > 4. Institutions shall obtain the risk-free rates per currency from money market instruments held in their trading book that have the lowest credit risk, including overnight index swaps.
 > 5. Where institutions cannot apply t […truncated by emendrix: 957 characters omitted…]
 
-**INSERTED · Art. 383d — Foreign exchange risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383d — Foreign exchange risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7684,7 +7684,7 @@ Article 383d is a newly inserted provision that defines foreign exchange delta a
 > 2. The foreign exchange vega risk factors to be applied by institutions to instruments in the CVA portfolio sensitive to foreign exchange volatility shall be the implied volatilities of foreign exchange rates between the currency pairs referred to in paragraph 1. There shall be one bucket for all currencies and maturities, containing all foreign exchange vega risk factors and a single net sensitivity.
 > 3. Institutions shall not be required to distinguish between onshore and offshore variants of a currency for foreign exchange delta and vega risk factors.
 
-**INSERTED · Art. 383e — Counterparty credit spread risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383e — Counterparty credit spread risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7699,7 +7699,7 @@ It also states that the counterparty credit spread risk class is not subject to 
 > 1. The counterparty credit spread delta risk factors applicable to counterparty credit spread sensitive instruments in the CVA portfolio shall be the credit spreads of individual counterparties and reference names and qualified indices for the following maturities: 0,5 years, 1 year, 3 years, 5 years and 10 years.
 > 2. The counterparty credit spread risk class shall not be subject to vega risk own funds requirements.
 
-**INSERTED · Art. 383f — Reference credit spread risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383f — Reference credit spread risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7714,7 +7714,7 @@ It specifies that delta risk factors are the credit spreads of all maturities fo
 > 1. The reference credit spread delta risk factors applicable to reference credit spread sensitive instruments in the CVA portfolio shall be the credit spreads of all maturities for all reference names within a bucket. There shall be one net sensitivity computed for each bucket.
 > 2. The reference credit spread vega risk factors applicable to instruments in the CVA portfolio sensitive to reference credit spread volatility shall be the volatilities of the credit spreads of all tenors for all reference names within a bucket. There shall be one net sensitivity computed for each bucket.
 
-**INSERTED · Art. 383g — Equity risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383g — Equity risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7730,7 +7730,7 @@ It specifies that all equity risk factor buckets are those referred to in Articl
 > 2. The equity delta risk factors to be applied by institutions to instruments in the CVA portfolio sensitive to equity spot prices shall be the spot prices of all equities mapped to the same bucket referred to in paragraph 1. There shall be one net sensitivity computed for each bucket.
 > 3. The equity vega risk factors to be applied by institutions to instruments in the CVA portfolio sensitive to equity volatility shall be the implied volatilities of all equities mapped to the same bucket referred to in paragraph 1. There shall be one net sensitivity computed for each bucket.
 
-**INSERTED · Art. 383h — Commodity risk factors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383h — Commodity risk factors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7746,7 +7746,7 @@ It specifies that commodity delta risk factors are the spot prices of commoditie
 > 2. The commodity delta risk factors to be applied by institutions to instruments in the CVA portfolio sensitive to commodity spot prices shall be the spot prices of all commodities mapped to the same sector bucket referred to in paragraph 1. There shall be one net sensitivity computed for each sector bucket.
 > 3. The commodity vega risk factors to be applied by institutions to instruments in the CVA portfolio sensitive to commodity price volatility shall be the implied volatilities of all commodities mapped to the same sector bucket referred to in paragraph 1. There shall be one net sensitivity computed for each sector bucket.
 
-**INSERTED · Art. 383i — Delta risk sensitivities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383i — Delta risk sensitivities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7789,7 +7789,7 @@ For each risk factor category the provision defines a specific sensitivity formu
 > = risk factors other than inflkt in the pricing function Vi.
 > 2. Institutions shall calculate the delta sensitivities of the aggregate CVA to risk factors consisting of […truncated by emendrix: 3282 characters omitted…]
 
-**INSERTED · Art. 383j — Vega risk sensitivities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383j — Vega risk sensitivities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7814,7 +7814,7 @@ Article 383j is an entirely new provision setting out how institutions are to ca
 > w,z
 > = risk factors other than volk in the pricing function Vi.
 
-**INSERTED · Art. 383k — Risk weights for interest rate risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383k — Risk weights for interest rate risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7837,7 +7837,7 @@ A new Article 383k is added, setting out risk weights for interest rate risk, in
 > 4. For inflation rate risk denominated in a currency other than the currencies referred to in Article 383c(2), the risk weight of the delta sensitivity to the inflation rate risk shall be 1,58 %.
 > 5. The risk weights to be applied to sensitivities to interest rate vega risk factors and to inflation rate vega risk factors for all currencies shall be 100 %.
 
-**INSERTED · Art. 383l — Intra-bucket correlations for interest rate risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383l — Intra-bucket correlations for interest rate risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7858,7 +7858,7 @@ This is a newly added article setting out correlation parameters that institutio
 > 2. Institutions shall apply a correlation parameter of 40 % for the aggregation of inflation rate delta risk sensitivity and risk-free rate delta sensitivity denominated in the same currency.
 > 3. Institutions shall apply a correlation parameter of 40 % for the aggregation of inflation rate vega risk factor sensitivity and interest rate vega risk factor sensitivity denominated in the same currency.
 
-**INSERTED · Art. 383m — Correlation across buckets for interest rate risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383m — Correlation across buckets for interest rate risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7870,7 +7870,7 @@ This is a newly inserted provision setting the cross-bucket correlation paramete
 > Correlation across buckets for interest rate risk
 > The cross-bucket correlation parameter for interest rate delta and vega risks shall be set at 0,5 for all currency pairs.
 
-**INSERTED · Art. 383n — Risk weights for foreign exchange risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383n — Risk weights for foreign exchange risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7887,7 +7887,7 @@ This is a new provision setting out risk weights for foreign exchange risk, spec
 > 3. Notwithstanding paragraph 2, the risk weight of the foreign exchange risk factors concerning currencies referred to in that paragraph which participate in ERM II with a formally agreed fluctuation band narrower than the standard band of plus or minus 15 % shall equal the maximum percentage fluctuation within that narrower band.
 > 4. The risk weights for all vega sensitivities to foreign exchange risk factor shall be 100 %.
 
-**INSERTED · Art. 383o — Correlations for foreign exchange risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383o — Correlations for foreign exchange risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7902,7 +7902,7 @@ It also sets the same 60% uniform correlation parameter for aggregating sensitiv
 > 1. A uniform correlation parameter equal to 60 % shall apply to the aggregation of sensitivities to delta foreign exchange risk factor across buckets.
 > 2. A uniform correlation parameter equal to 60 % shall apply to the aggregation of sensitivities to vega foreign exchange risk factor across buckets.
 
-**INSERTED · Art. 383p — Risk weights for counterparty credit spread risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383p — Risk weights for counterparty credit spread risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7932,7 +7932,7 @@ It also specifies how institutions are to assign risk exposures to sectors and b
 > 12 Qualified indices 1,5 %
 > 13 C […truncated by emendrix: 1941 characters omitted…]
 
-**INSERTED · Art. 383q — Intra-bucket correlations for counterparty credit spread risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383q — Intra-bucket correlations for counterparty credit spread risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7955,7 +7955,7 @@ For buckets 1 to 11 and 13 to 20, the correlation depends on whether the vertice
 > shall be equal to 1 where the two names of sensitivities k and l are identical and the two indices are of the same series, 90 % if the two indices are the same but of distinct series, otherwise it shall be equal to 80 %;
 > shall be equal to 1 where the two names are both in bucket 12 or both in bucket 21, otherwise it shall be equal to 80 %.
 
-**INSERTED · Art. 383r — Correlations across buckets for counterparty credit spread risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383r — Correlations across buckets for counterparty credit spread risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -7978,7 +7978,7 @@ Article 383r is a newly inserted provision that sets out a table of cross-bucket
 > 11 and 20 100 % 0 %
 > 12 and 21 100 %
 
-**INSERTED · Art. 383s — Risk weights for reference credit spread risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383s — Risk weights for reference credit spread risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -8006,7 +8006,7 @@ It also sets the risk weight for reference credit spread volatilities at 100%, a
 > Credit quality steps 2 to 3 2,5 %
 > 11 Credit Quality Step 1 to 3 Qualified indic […truncated by emendrix: 1948 characters omitted…]
 
-**INSERTED · Art. 383t — Intra-bucket correlations for reference credit spread risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383t — Intra-bucket correlations for reference credit spread risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -8027,7 +8027,7 @@ Article 383t is a newly inserted provision that sets out correlation parameters 
 > shall be equal to 1 where the two names of sensitivities k and l are identical and the two indices are of the same series, 90 % if the two indices are the same but of distinct series, otherwise it shall be equal to 80 %;
 > shall be equal to 1 where the two names are both in bucket 11 or both in bucket 19, otherwise it shall be equal to 80 %.
 
-**INSERTED · Art. 383u — Correlations across buckets for reference credit spread risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383u — Correlations across buckets for reference credit spread risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -8055,7 +8055,7 @@ It also adds a rule stating that the correlation values from that table are to b
 > 19 100 %
 > 2. By way of derogation from paragraph 1, the cross-bucket correlation values calculated in that paragraph shall be divided by 2 for correlations between a bucket from the group of buckets 1 to 10 and a bucket from the group of buckets 12 to 18.
 
-**INSERTED · Art. 383v — Risk weight buckets for equity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383v — Risk weight buckets for equity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -8085,7 +8085,7 @@ It also directs that the criteria distinguishing small from large capitalisation
 > 13 Other Qualified indices 25 %
 > 2. For the purposes of paragraph 1 of this Article, what constitutes a small and a large capitalisation shall be specified in the regulat […truncated by emendrix: 1022 characters omitted…]
 
-**INSERTED · Art. 383w — Correlations across buckets for equity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383w — Correlations across buckets for equity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -8101,7 +8101,7 @@ This is an entirely new provision setting out cross-bucket correlation parameter
 > (c) 45 %, where one of the buckets is bucket 12 or 13 in Article 383v(1), Table 1, and the other bucket falls within buckets 1 to 10 in Article 383v(1), Table 1;
 > (d) 0 %, where one of the two buckets is bucket 11 in Article 383v(1), Table 1.
 
-**INSERTED · Art. 383x — Risk weight buckets for commodity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383x — Risk weight buckets for commodity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -8131,7 +8131,7 @@ It also sets a separate risk weight of 100% for commodity vega risk. [Art. 383x,
 > 13 Other commodity 50 %
 > 2. The risk weights for commodity vega risk shall be set at 100 %.
 
-**INSERTED · Art. 383z — Correlations across buckets for commodity risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 383z — Correlations across buckets for commodity risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -8949,7 +8949,7 @@ The new paragraph 2 requires institutions calculating own funds requirements und
 > (b) securitisation instruments not held in the ACTP, with a separate identification of the own funds requirements for credit spread risk and of the own funds requirements for default risk;
 > (c) securitisation instruments held in the ACTP, with a separate identification of the own funds requirements for credit spread risk and of the own funds requirements for default risk.
 
-**INSERTED · Art. 445a — Disclosure of CVA risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 445a — Disclosure of CVA risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9073,7 +9073,7 @@ Paragraph 3 on EBA's implementing technical standards remains textually unchange
 > 3. EBA shall develop draft implementing technical standards to specify uniform disclosure formats, as laid down in Article 434a, for ESG risks ensuring that they are consistent with and uphold the principle of proportionality while avoiding duplication of disclosure requirements already established in other applicable Union law. Those formats shall not require disclosure of information beyond the information to be reported to competent authorities in accordance with Article 430(1), point (h), and shall in particular take into account the size and complexity of the institution and the relative exposure of small and non-complex institutions subject to Article 433b to ESG risks.
 > Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with Article 15 of Regulation (EU) No 1093/2010.
 
-**INSERTED · Art. 449b — Disclosure of aggregate exposure to shadow banking entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 449b — Disclosure of aggregate exposure to shadow banking entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9258,7 +9258,7 @@ The revised text also adds a qualification that the bucket 3 off-balance-sheet u
 > (a) covered bonds as referred to in Article 129;
 > (b) asset items constituting claims on regional governments or local authorities of Member States where those claims would be assigned a 20 % risk weight under Part Three, Title II, Chapter 2 and other exposures to or guaranteed by those regional government […truncated by emendrix: 6200 characters omitted…]
 
-**INSERTED · Art. 494d — Reversion to less sophisticated approaches** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 494d — Reversion to less sophisticated approaches** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9308,7 +9308,7 @@ The former provisions on EBA's regulatory technical standards and the 30 June 20
 > For the purposes of this paragraph, the conditions to revert to the use of less sophisticated approaches set out in Article 149 shall not apply.
 > 3. Institutions applying the treatment laid down in paragraph 1 of this Article shall calculate the expected loss amount in accordance with Article 158(7), (8) or (9), as applicable, in the version of those paragraphs applicable o […truncated by emendrix: 578 characters omitted…]
 
-**INSERTED · Art. 495a — Transitional arrangements for equity exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495a — Transitional arrangements for equity exposures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9400,7 +9400,7 @@ The remainder of the article, covering the EBA report and the Commission's possi
 > EBA shall submit that report to the European Parliament, to the Council and to the Commission by 10 July 2027.
 > On the basis of that report, and taking into account the internationally agreed standards developed by the BCBS, the Commission shall, where appropriate, submit to the European P […truncated by emendrix: 72 characters omitted…]
 
-**INSERTED · Art. 495d — Transitional arrangements for unconditional cancellable commitments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495d — Transitional arrangements for unconditional cancellable commitments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9421,7 +9421,7 @@ It also requires EBA to prepare and submit to the European Parliament, Council a
 > EBA shall submit that report to the European Parliament, to the Council and to the Commission by 31 December 2028.
 > On the basis of that report and taking due account of the related internationally agreed standards developed by the BCBS and the impact of those standards on financial stability, the Commission shall, where appropriate, submit to the European Parliament and to the Council a legislative proposal by 31 December 2031.
 
-**INSERTED · Art. 495e — Transitional arrangements for ECAI credit assessments of institutions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495e — Transitional arrangements for ECAI credit assessments of institutions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9433,7 +9433,7 @@ This is a newly inserted article that allows competent authorities to permit ins
 > Transitional arrangements for ECAI credit assessments of institutions
 > By way of derogation from Article 138, point (g), competent authorities may allow institutions to continue using an ECAI credit assessment in relation to an institution which incorporates assumptions of implicit government support until 31 December 2029.
 
-**INSERTED · Art. 495f — Transitional arrangements for property revaluation requirements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495f — Transitional arrangements for property revaluation requirements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9447,7 +9447,7 @@ This continued valuation approach applies until a property value review is requi
 > Transitional arrangements for property revaluation requirements
 > By way of derogation from Article 229(1), points (a) to (d), for exposures secured by residential property or commercial immovable property granted before 1 January 2025, institutions may continue to value residential property or commercial immovable property at or less than the market value, or in those Member States that have provided for rigorous criteria for the assessment of the mortgage lending value in statutory or regulatory provisions, the mortgage lending value of that property, until a review of the property value is required in accordance with Article 208(3), or 31 December 2027, whichever is earlier.
 
-**INSERTED · Art. 495g — Transitional arrangements for certain public guarantees schemes** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495g — Transitional arrangements for certain public guarantees schemes** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9461,7 +9461,7 @@ It states that such a guarantee is treated as meeting the conditions in Article 
 > Transitional arrangements for certain public guarantees schemes
 > By way of derogation from Articles 183(1) and 213(1), a guarantee that can be cancelled in the event of fraud by the obligor or the extent of credit protection of which can be diminished in such event, shall be considered to meet the requirements referred to in Article 183(1), point (d), and in Article 213(1), point (c), where the guarantee was provided by an entity referred to in Article 214(2), point (a), no later than 31 December 2024.
 
-**INSERTED · Art. 495h — Transitional arrangements for the use of the alternative internal model approach for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 495h — Transitional arrangements for the use of the alternative internal model approach for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9597,7 +9597,7 @@ The reporting deadline changed from 31 December 2014 to 31 December 2030 for the
 > (iv) water use efficiency;
 > (v) a confirmation of positive impact on the indicators referred to in points (i) to (iv) of this point with an organic production logo of the European Union referred to in Regulation (EU) 2018/848 […truncated by emendrix: 741 characters omitted…]
 
-**INSERTED · Art. 506c — Credit risk — interaction between Common Equity Tier 1 capital reductions and credit risk parameters** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 506c — Credit risk — interaction between Common Equity Tier 1 capital reductions and credit risk parameters** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9612,7 +9612,7 @@ The provision also specifies that this report must consider the maximum possible
 > By 31 December 2026, EBA shall report to the Commission on the consistency between the current measurement of credit risk and the individual credit risk parameters and on the treatment of any adjustments for the purpose of the computation of the IRB shortfall or IRB excess as referred to in Article 159, and on its consistency with the determination of the exposure value in accordance with Article 166 and with the estimation of LGD.
 > That report shall consider the maximum possible economic loss arising from a default event along with its achieved coverage in terms of Common Equity Tier 1 capital reductions, taking into account any accounting-based Common Equity Tier 1 capital reductions, including from expected credit losses or fair value adjustments, and any discounts on received exposures, and their implications for regulatory deductions.
 
-**INSERTED · Art. 506d — Prudential treatment of securitisation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 506d — Prudential treatment of securitisation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R1623`
 
@@ -9694,7 +9694,7 @@ The two versions of Article 520(1)(3) are textually identical apart from a trail
 > All values in the formula in the first subparagraph shall relate to the valuation at the end of the day before the margin called on the final margin call of that day is exchanged.
 > 3. A CCP shall undertake the calculation required by paragraph 2 at le […truncated by emendrix: 9889 characters omitted…]
 
-**INSERTED · Art. 520a — Application of own funds requirements for market risk** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 520a — Application of own funds requirements for market risk** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2795`
 
