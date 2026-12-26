@@ -1632,7 +1632,7 @@ Paragraph 2 also changes the timing requirement for providing information to ESM
 > ESMA shall submit the draft implementing technical standards referred to in the first subparagraph to the Commission by 1 April 2017.
 > Power is conferred to the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with Article 15 of Regulation (EU) No 1095/2010.
 
-**INSERTED · Art. 48a — Exercise of the powers by ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48a — Exercise of the powers by ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1644,7 +1644,7 @@ This new article states that powers given to ESMA, to any ESMA official, or to a
 > Exercise of the powers by ESMA
 > The powers conferred on ESMA, on any official of ESMA or on any other person authorised by ESMA by Articles 48b to 48d shall not be used to require the disclosure of information or documents that are subject to legal privilege.
 
-**INSERTED · Art. 48b — Request for information** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48b — Request for information** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1671,7 +1671,7 @@ It also addresses who must supply the information, including representatives and
 > (e) include a statement that there is no obligation on the person from whom the information is requested to provide that information but that in the event of a voluntary reply to the request, the information provided must not be incorrect or misleading;
 > (f) indicate the amount of the fine to be imposed in accordance with Article 48f wh […truncated by emendrix: 1501 characters omitted…]
 
-**INSERTED · Art. 48c — General investigations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48c — General investigations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1691,7 +1691,7 @@ The article also details procedural requirements for such investigations, includ
 > (e) request records of telephone and data traffic.
 > 2. The officials and other persons authorised by ESMA for the purposes of the investigations referred to in paragraph 1 shall exercise their powers upon production of a written authorisation specifying the subject matter and purpose of the investigation. That authorisation shall indicate the periodic penalty payments provided for in Article 48g where the production of the required records, data, procedures or any other material, or the answers to questions asked to the persons referred to in Article 48b(1) are not pr […truncated by emendrix: 2375 characters omitted…]
 
-**INSERTED · Art. 48d — On-site inspections** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48d — On-site inspections** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1709,7 +1709,7 @@ The provision also specifies the matters a national judicial authority must veri
 > 4. The officials and other persons authorised by ESMA to conduct an on-site inspection shall exercise their powers upon production of a written authorisation, specifying the subject matter and purpose of the inspection and the periodic penalty payments provided for in Article 48g where the persons concerned do not submit to the inspection.
 > 5. The persons referred to in Arti […truncated by emendrix: 2816 characters omitted…]
 
-**INSERTED · Art. 48e — Supervisory measures by ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48e — Supervisory measures by ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1735,7 +1735,7 @@ It also lists criteria ESMA must weigh when choosing among those actions, and se
 > (g) the importance of the profits gained, losses avoided by the person responsible for the infringement or the losses for third parties derived from the infringement, insofar as they can be determined;
 > (h) the level of cooperation of the person responsible for the infringement with ESMA, without prejudice to the need to […truncated by emendrix: 1143 characters omitted…]
 
-**INSERTED · Art. 48f — Fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48f — Fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1752,7 +1752,7 @@ This is a newly inserted provision setting out fines that ESMA may impose on a p
 > (b) in the case of a natural person, EUR 500000, or, in the Member States whose currency is not the euro, the corresponding value in the national currency on 30 June 2016.
 > Notwithstanding the first subparagraph, the maximum amount of the fine for infringements of point (d) of Article 11(1) or of Article 11(4) shall be EUR 250000 or, in the Member States whose official currency is not the euro, the corresponding value in the national currency on 30 June 2016 or 2 % of the total annual turnover of that legal person according to the last available financial statements approved by the management body, whic […truncated by emendrix: 1298 characters omitted…]
 
-**INSERTED · Art. 48g — Periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48g — Periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1774,7 +1774,7 @@ The provision specifies that such payments must be effective and proportionate, 
 > 3. Notwithstanding paragraph 2, the amount of the periodic penalty payments shall be 3 % of the average daily turnover in the preceding business year, or, in the case of natural persons, 2 % of the average daily income in the preceding calendar year. It shall be calculated from the date stipulated in the decision imposing the periodic penalty payment.
 > 4. A periodic penalty payment shall be imposed for a maximum period of six months following the notification of ESMA’s decision. Following the end of the period, ESMA shall review the measure.
 
-**INSERTED · Art. 48h — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48h — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1794,7 +1794,7 @@ It further states that such fines and penalty payments are administrative in nat
 > Enforcement shall be governed by the rules of procedure in force in the Member State or third country in which it is carried out.
 > 5. […truncated by emendrix: 122 characters omitted…]
 
-**INSERTED · Art. 48i — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48i — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1812,7 +1812,7 @@ It also directs that delegated acts specifying rules of procedure for imposing f
 > 4. Where carrying out those tasks, the investigation officer shall have access to all documents and information that have been gathered by ESMA in its supervisory activities.
 > 5. Upon completion of his or her investigation and before submitting the file with his or her findings to ESMA’s Board of Supervisors, the investi […truncated by emendrix: 2533 characters omitted…]
 
-**INSERTED · Art. 48j — Hearing of the persons subject to investigations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48j — Hearing of the persons subject to investigations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1828,7 +1828,7 @@ The new provision also states that the rights of defence of persons subject to t
 > The first subparagraph shall not apply if urgent action pursuant to Article 48e is needed in order to prevent significant and imminent damage to the financial system. In such a case ESMA may adopt an interim decision and shall give the persons concerned the opportunity to be heard as soon as possible after taking its decision.
 > 2. The rights of the defence of the persons subject to the proceedings shall be fully respected in the investigations. They shall be entitled to have access to ESMA’s file, subject to the legitimate interest of other persons in the protection of their business secrets. The right of access to the file shall not extend to confidential information or ESMA’s internal preparatory documents.
 
-**INSERTED · Art. 48k — Review by the Court of Justice** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48k — Review by the Court of Justice** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1842,7 +1842,7 @@ It states that the Court of Justice may annul, reduce or increase the fine or pe
 > Review by the Court of Justice
 > The Court of Justice shall have unlimited jurisdiction to review decisions whereby ESMA has imposed a fine or a periodic penalty payment. It may annul, reduce or increase the fine or periodic penalty payment imposed.
 
-**INSERTED · Art. 48l — Supervisory fees** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48l — Supervisory fees** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1858,7 +1858,7 @@ The provision further states that an individual administrator's fee shall cover 
 > 2. The amount of an individual fee charged to an administrator shall cover all administrative costs incurred by ESMA for its activities in relation to the supervision and it shall be proportionate to the turnover of the administrator.
 > 3. By 1 October 2021, the Commission shall adopt delegated acts in accordance with Article 49 in order to supplement this Regulation by specifying the type of fees, the matters for which fees are due, the amount of the fees and the manner in which they are to be paid.
 
-**INSERTED · Art. 48m — Delegation of tasks by ESMA to competent authorities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48m — Delegation of tasks by ESMA to competent authorities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
@@ -1880,7 +1880,7 @@ The new article also requires ESMA to consult the relevant competent authority b
 > 4. ESMA shall review any delegation made in accordance with paragraph 1 at appropriate intervals. A delegation may be revoked at any time.
 > 5. A delegation of tasks shall not affect the responsibility of ESMA nor limit ESMA’s ability to conduct and oversee the delegated activity.
 
-**INSERTED · Art. 48n — Transition measures related to ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48n — Transition measures related to ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2175`
 
