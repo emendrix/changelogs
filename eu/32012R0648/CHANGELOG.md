@@ -3003,7 +3003,7 @@ Paragraph 6 is replaced: instead of describing ESMA's coordination role, peer re
 > 4. The competent authorities shall regularly, and at least annually, inform the college of the results of the review and evaluation as referred to in paragraph 1, including any remedial action taken or penalty imposed.
 > 5. The competent authorities shall require any CCP that does not meet the requirements laid down in this Regulatio […truncated by emendrix: 719 characters omitted…]
 
-**INSERTED · Art. 23a — Supervisory cooperation between competent authorities and ESMA with regards to authorised CCPs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23a — Supervisory cooperation between competent authorities and ESMA with regards to authorised CCPs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3044,7 +3044,7 @@ The list of possible adverse effects has been expanded to include the transmissi
 > Emergency situations
 > The CCP's competent authority or any other relevant authority shall inform ESMA, the college, the relevant members of the ESCB and other relevant authorities without undue delay of any emergency situation relating to a CCP, including developments in financial markets, which may have an adverse effect on market liquidity, the transmission of monetary policy, the smooth operation of payment systems or the stability of the financial system in any of the Member States where the CCP or one of its clearing members are established.
 
-**INSERTED · Art. 24a — CCP Supervisory Committee** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24a — CCP Supervisory Committee** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3063,7 +3063,7 @@ This article is entirely new text, establishing a permanent internal ESMA commit
 > (i) where the CCP Supervisory Committee convenes in relation to third-country CCPs, in respect of the preparation of all decisions pertaining to Articles referred to in paragraph 10 of this Article in relation to Tier 2 CCPs and to Article 25(2a), the central banks of issue referred to in point (f) of Article 25(3) that have requested membership of the CCP Supervisory Committee, who shall be non-voting;
 > (ii) where the CCP Supervisory Committe […truncated by emendrix: 8196 characters omitted…]
 
-**INSERTED · Art. 24b — Consultation of central banks of issue** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24b — Consultation of central banks of issue** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3079,7 +3079,7 @@ It also establishes a separate agreement-seeking procedure for decisions under s
 > 2. Where the CCP Supervisory Committee does not reflect in its draft decision the amendments proposed by a central bank of issue, the CCP Supervisory Committee shall inform that central bank of issue in writing stating its full reasons for not taking into account the amendments proposed by that central bank of issue, providing an explanation for any deviations from those amendments. The CCP Supervisory Committee shall submit to the Board of Supervisors the amendments proposed by central banks of issue and its explanations for not taking them into account together with its draft decision.
 > 3. With regard to decisions to be taken pursuant to Articles 25(2c) and 85(6), th […truncated by emendrix: 996 characters omitted…]
 
-**INSERTED · Art. 24c — Decision making within the CCP Supervisory Committee** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24c — Decision making within the CCP Supervisory Committee** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3091,7 +3091,7 @@ This provision is newly added and sets out that the CCP Supervisory Committee de
 > Decision making within the CCP Supervisory Committee
 > The CCP Supervisory Committee shall take its decisions by a simple majority of its voting members. In the event of a tie, the Chair shall have the casting vote.
 
-**INSERTED · Art. 24d — Decision making within the Board of Supervisors** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24d — Decision making within the Board of Supervisors** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3106,7 +3106,7 @@ It distinguishes decisions arising under a specified list of articles, including
 > Where the CCP Supervisory Committee submits draft decisions to the Board of Supervisors pursuant to Articles 25(2), 25(2a), 25(2b), 25(2c), 25(5), 25p, 85(6), 89(3b) of this Regulation and additionally only for Tier 2 CCPs in accordance with Articles 41, 44, 46, 50 and 54 of this Regulation, the Board of Supervisors shall decide on those draft decisions in accordance with Article 44 of Regulation (EU) No 1095/2010 within 10 working days.
 > Where the CCP Supervisory Committee submits draft decisions to the Board of Supervisors pursuant to Articles other than those referred to in the first subparagraph, the Board of Supervisors shall decide on those draft decisions in accordance with Article 44 of Regulation (EU) No 1095/2010 within three working days.
 
-**INSERTED · Art. 24e — Accountability** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24e — Accountability** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3156,7 +3156,7 @@ Paragraphs 4 to 7 are revised to reflect the Tier 1/Tier 2 distinction, add a ro
 > (d) the CCP is established or authorised in a third country that is not considered, by the Commission in accordance with Directive (EU) 2015/849 of the European Parliament and of the Council
 > Directive (EU) 2015/849 of the European Parliament and of the Council of 20 May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing, amending Regulation (EU) No 648/2012 of the European Parliament and of the Council, and repealing Directive 2005/60/EC of the European Parliament and of the Council and Commission Directive 2006/70/EC (OJ L 141, 5.6.2015, p. 73)., as having strategic deficiencies in its national anti-money laundering and counter […truncated by emendrix: 22173 characters omitted…]
 
-**INSERTED · Art. 25a — Comparable compliance** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25a — Comparable compliance** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3175,7 +3175,7 @@ The new provision also specifies what the request must contain, and requires the
 > (b) the modalities and conditions to carry out the assessment.
 > The Commission shall adopt the delegated act referred to in the first subparagraph in accordance with Article 82 by 2 January 2021.
 
-**INSERTED · Art. 25b — Ongoing compliance with the conditions for recognition** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25b — Ongoing compliance with the conditions for recognition** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3193,7 +3193,7 @@ It also sets out consequences when a CCP fails to provide that confirmation or w
 > 2. Where a Tier 2 CCP fails to provide ESMA with the confirmation referred to in the second subparagraph of paragraph 1 or where ESMA receives a notification pursuant to the third subparagraph of paragraph 1, the CCP shall be considered as no longer meeting the conditions for recognition pursuant to Article 25(2b) and the procedure set out in Article 25p(2), (3) and (4) shall apply.
 > 3. ESMA shall, in cooperation with the ESRB, carry out assessments of the resilience of recognised Tier 2 CCPs to adverse market developments in accordance with Article 32(2) of Regulation (EU) No 1095/2010, in coordinatio […truncated by emendrix: 462 characters omitted…]
 
-**INSERTED · Art. 25c — Third-country CCP college** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25c — Third-country CCP college** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3219,7 +3219,7 @@ It also provides that the college's establishment and functioning rest on a writ
 > 3. The college members may request that the CCP Supervisory Committee discusses specific matters in relation to a CCP established in a third country. Such request shall be made in writing and shall include detailed reasoning for the request. The CCP Supervisory Committee shall duly consider such requests and provide an appropriate response.
 > 4. The establishment and functioning of the college shall be based on a written agreement between all its members. The obligation of professional secrecy in accordance with Article 83 […truncated by emendrix: 36 characters omitted…]
 
-**INSERTED · Art. 25d — Fees** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25d — Fees** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3244,7 +3244,7 @@ It further provides that these fees must be proportionate to the CCP's turnover 
 > (ii) a recognised CCP classified as a Tier 1 CCP in accordance with Article 25(2);
 > (iii) a recognised CCP classified as a Tier 2 CCP in accordance with Article 25(2b).
 
-**INSERTED · Art. 25e — Exercise of the powers referred to in Articles 25f to 25h** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25e — Exercise of the powers referred to in Articles 25f to 25h** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3256,7 +3256,7 @@ A new Article 25e has been added, stating that the powers given to ESMA or any o
 > Exercise of the powers referred to in Articles 25f to 25h
 > The powers conferred on ESMA or any official of or other person authorised by them by Articles 25f to 25h shall not be used to require the disclosure of information or documents which are subject to legal privilege.
 
-**INSERTED · Art. 25f — Request for information** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25f — Request for information** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3284,7 +3284,7 @@ The provision sets out the content that must be included in a simple request (le
 > (e) the periodic penalty payments provided for in Article 25k where the production of the required information is incomplete;
 > (f) the fine provided for in Article 25j in conjunction with point (a) of Section V of A […truncated by emendrix: 1071 characters omitted…]
 
-**INSERTED · Art. 25g — General investigations** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25g — General investigations** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3306,7 +3306,7 @@ It also describes the procedural requirements for such investigations, including
 > The third-country CCP college referred to in Article 25c shall be informed without undue delay of any findings that may be relevant for the execution of its tasks.
 > 2. The officials and other persons authorised by ESMA for t […truncated by emendrix: 1723 characters omitted…]
 
-**INSERTED · Art. 25h — On-site inspections** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25h — On-site inspections** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3326,7 +3326,7 @@ It also provides for participation requests by central banks of issue and for in
 > 2. The officials and other persons authorised by ESMA to conduct an on-site inspection may enter any business premises, land or property of the legal persons subject to an inspection decision adopted by ESMA and shall have all the powers stipulated in Article 25g(1). They shall also have the power to seal any business premises and books or records for the period of, and to the extent necessary for, the inspection.
 > 3. In sufficient time before the inspection, ESMA shall give notice of the inspection to the relevant third-country competent authority where the inspection is to be conducted. Where the proper conduct and efficiency of the inspection so require, ESMA, after informing the relevant third-country competent authority, may carry out the on-site inspection without prior notice to the CCP. Inspe […truncated by emendrix: 1889 characters omitted…]
 
-**INSERTED · Art. 25i — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25i — Procedural rules for taking supervisory measures and imposing fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3344,7 +3344,7 @@ It also provides for delegated acts specifying further procedural rules on fines
 > Where carrying out his or her tasks, the investigation officer shall have access to all documents and information gathered by ESMA in its activities.
 > 3. Upon completion of his or her investigation and before submitting the file with his or her findings to ESMA, the investigation officer shall give the persons subject to the investiga […truncated by emendrix: 2506 characters omitted…]
 
-**INSERTED · Art. 25j — Fines** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25j — Fines** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3365,7 +3365,7 @@ It also states that where conduct constitutes more than one listed infringement,
 > The relevant aggravating coefficients shall be applied one by one to the basic amount. If more than one aggravating coefficient is applicable, the difference between the basic amount and the amount resulting from the application of each individual aggravating coefficient shall be added to the basic amount.
 > The relevant mitigating coefficients shall be applied one by one to the basic amount. If more than one mitigating coefficient is applicable, the difference between the basic amount and the amount r […truncated by emendrix: 648 characters omitted…]
 
-**INSERTED · Art. 25k — Periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25k — Periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3387,7 +3387,7 @@ The provision specifies that such payments must be effective and proportionate, 
 > 3. Notwithstanding paragraph 2, the amount of the periodic penalty payments shall be 3 % of the average daily turnover in the preceding business year, or, in the case of natural persons, 2 % of the average daily income in the preceding calendar year. It shall be calculated from the date stipulated in the decision imposing the periodic penalty payment.
 > 4. A periodic penalty payment shall be imposed for a maximum period of six months following the notification of ESMA's decision. Following the end of that period, ESMA shall review the measure.
 
-**INSERTED · Art. 25l — Hearing of the persons concerned** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25l — Hearing of the persons concerned** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3403,7 +3403,7 @@ The new provision also states that the rights of defence of the persons subject 
 > The first subparagraph of this paragraph shall not apply where urgent action is needed in order to prevent significant and imminent damage to the financial system. In such a case ESMA may adopt an interim decision and shall give the persons concerned the opportunity to be heard as soon as possible after taking its decision.
 > 2. The rights of the defence of the persons subject to the proceedings shall be fully respected in the proceedings. They shall be entitled to have access to ESMA's file, subject to the legitimate interest of other persons in the protection of their business secrets. The right of access to the file shall not extend to confidential information or ESMA's internal preparatory documents.
 
-**INSERTED · Art. 25m — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25m — Disclosure, nature, enforcement and allocation of fines and periodic penalty payments** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3422,7 +3422,7 @@ It covers ESMA's public disclosure of such fines and penalty payments subject to
 > Enforcement shall be governed by the rules of civil procedure in force in the Member State or third-country in which it is carried out.
 > 5. The amounts of the fines and periodic penalty payments shall be allocated to the general budget of the European Union.
 
-**INSERTED · Art. 25n — Review by the Court of Justice** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25n — Review by the Court of Justice** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3436,7 +3436,7 @@ It also states that the Court may annul, reduce or increase the fine or periodic
 > Review by the Court of Justice
 > The Court of Justice shall have unlimited jurisdiction to review decisions whereby ESMA has imposed a fine or a periodic penalty payment. It may annul, reduce or increase the fine or periodic penalty payment imposed.
 
-**INSERTED · Art. 25o — Amendments to Annex IV** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25o — Amendments to Annex IV** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3448,7 +3448,7 @@ This article is newly added and empowers the Commission to adopt delegated acts 
 > Amendments to Annex IV
 > In order to take account of developments on financial markets the Commission is empowered to adopt delegated acts in accordance with Article 82 concerning measures to amend Annex IV.
 
-**INSERTED · Art. 25p — Withdrawal of recognition** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25p — Withdrawal of recognition** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3469,7 +3469,7 @@ It lists circumstances such as non-use or renunciation of recognition, obtaining
 > ESMA may limit the withdrawal of the recognition to a particular service, activity or class of financial instruments.
 > When determining the date of entry into effect of the decisi […truncated by emendrix: 1370 characters omitted…]
 
-**INSERTED · Art. 25q — Supervisory measures by ESMA** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 25q — Supervisory measures by ESMA** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3704,7 +3704,7 @@ The date by which ESMA must assess staffing and resource needs and submit its re
 > Staff and resources of ESMA
 > By 2 January 2022, ESMA shall assess the staffing and resources needs arising from the assumption of its powers and duties in accordance with this Regulation and submit a report to the European Parliament, the Council and the Commission.
 
-**INSERTED · Annex III — List of infringements referred to in Article 25j(1)** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex III — List of infringements referred to in Article 25j(1)** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
@@ -3724,7 +3724,7 @@ Each listed item describes a specific infringement by a Tier 2 CCP, or in some c
 > (b) a Tier 2 CCP infringes Article 26(2) by not adopting policies and procedures which are sufficiently effective to ensure compliance including that of its managers and employees, with this Regulation;
 > (c) a Tier 2 CCP infringes Article 26(3) by not mainta […truncated by emendrix: 24024 characters omitted…]
 
-**INSERTED · Annex IV — List of the coefficients linked to aggravating and mitigating factors for the application of Article 25j(3)** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex IV — List of the coefficients linked to aggravating and mitigating factors for the application of Article 25j(3)** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R2099`
 
