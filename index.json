@@ -37,7 +37,7 @@
       "key": "32008R1272",
       "title": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)",
       "index": "eu/32008R1272/index.json",
-      "index_sha256": "4e6b1c857e4927733a3e7d44088ac532e3346fedc0f5097a346f54272a823c85",
+      "index_sha256": "d6bdf6bb71b3960c81d48e01f7647433665a148bc242428f35c3d9488d0d0e11",
       "events": 31,
       "changes": 188,
       "provisions": 49,
@@ -45,7 +45,7 @@
       "newest_version": "02008R1272-20270101",
       "newest_in_force": "2027-01-01",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",

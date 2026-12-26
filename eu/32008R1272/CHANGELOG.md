@@ -4695,7 +4695,7 @@ The urgency mechanism changes from a reference to the urgency procedure in Artic
 > Where imperative grounds of urgency so require, the procedure provided for in Article 53b shall apply to delegated acts adopted pursuant to this paragraph.
 > 2. Member States and the Commission shall, in the manner appropriate to their role in the relevant UN fora, promote the harmonisation of the criteria for classification and labelling of persistent, bioaccumulative and toxic (PBT) and very persistent and very bioaccumulative (vPvB) substances at the level of the UN.
 
-**INSERTED · Art. 53a — Exercise of the delegation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 53a — Exercise of the delegation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R1243`
 
@@ -4712,7 +4712,7 @@ A new Article 53a has been added, setting out the conditions under which the Com
 > OJ L 123, 12.5.2016, p. 1..
 > 5. As soon as it adopts a delegated act, the Commission shal […truncated by emendrix: 625 characters omitted…]
 
-**INSERTED · Art. 53b — Urgency procedure** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 53b — Urgency procedure** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R1243`
 
@@ -4727,7 +4727,7 @@ It further provides that either the European Parliament or the Council may objec
 > 1. Delegated acts adopted under this Article shall enter into force without delay and shall apply as long as no objection is expressed in accordance with paragraph 2. The notification of a delegated act to the European Parliament and to the Council shall state the reasons for the use of the urgency procedure.
 > 2. Either the European Parliament or the Council may object to a delegated act in accordance with the procedure referred to in Article 53a(6). In such a case, the Commission shall repeal the act immediately following the notification of the decision to object by the European Parliament or by the Council.
 
-**INSERTED · Art. 53c — Separate delegated acts for different delegated powers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 53c — Separate delegated acts for different delegated powers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R1243`
 
