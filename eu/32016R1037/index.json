@@ -48,10 +48,10 @@
       "in_force": [
         "2018-06-08"
       ],
-      "updated_on": "2026-09-05",
-      "schema_version": "1.2",
+      "updated_on": "2026-12-26",
+      "schema_version": "1.5",
       "path": "eu/32016R1037/changes/02016R1037-20180608.json",
-      "sha256": "5340d274c3d5cf912b52c0681602756a488b1dc8d60ed67501b7e0ed3bf7589f",
+      "sha256": "f75ec7b4361ce5e27af42eae4054c593dd47c0e59c6a489e5e35b74b9d1295fe",
       "diff_only": false,
       "counts": {
         "touched": 17,
@@ -74,6 +74,10 @@
         {
           "kind": "evidence",
           "repaired_on": "2026-09-05"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,

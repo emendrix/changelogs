@@ -361,7 +361,7 @@ A new paragraph 5a on registration during the pre-disclosure period and TARIC-co
 > 3. Special provisions, in particular with regard to the common definition of the concept of origin, as contained in Regulation (EU) No 952/2013 of the European Parliament and of the Council
 > Regula […truncated by emendrix: 4050 characters omitted…]
 
-**INSERTED · Art. 24a — Continental shelf of a Member State or exclusive economic zone** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 24a — Continental shelf of a Member State or exclusive economic zone** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32018R0825`
 
@@ -404,7 +404,7 @@ Paragraph 2 changes the deadline for interested parties to make themselves known
 > 3. In cases where the investigation has been limited in accordance with this Article, an individual amount of countervailable subsidisation shall be calculated for any exporter or producer not initially selected who submits the necessary information within the time limits provided for in this Regulation, except where the number of exporters or producers is so large that individual examinations would be unduly burdensome and would prevent completion of the investigation in good time.
 > 4. Where it is decided to sample and there is a degree of non-c […truncated by emendrix: 313 characters omitted…]
 
-**INSERTED · Art. 29a — Information at provisional stage** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 29a — Information at provisional stage** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32018R0825`
 
@@ -441,7 +441,7 @@ Paragraph 4 shortens the period for submitting comments on the application of pr
 > 1. A determination as to whether the Union's interest calls for intervention shall be based on an appraisal of all the various interests taken as a whole, including the interests of the domestic industry and users and consumers. A determination pursuant to this Article shall be made only where all parties have been given the opportunity to make their views known pursuant to paragraph 2. In such an examination, the need to eliminate the trade-distorting effects of injurious subsidisation and to restore effective competition shall be given special consideration. Measures, as determined on the basis of subsidisation and injury found, may not be applied where the authorities, on the basis of all the information submitted, can clearly conclude that it is not in the Union's interest to apply such measures.
 > 2. In order to provide a sound basis on which the Commission can take account of all views and information in the decision as to whether or not the imposition of measures is in the Union’s interest, the Union producers, trade unions, importers and their representative associations, representative users and representative consumer organisations may, within the time limits specified in the notice of initiation of the countervailing duty proceedings, make themselves known, and provide information, to the Commission. Such information, or appropriate summaries thereof, shall be made available to the other parties specified in this Article, and they shall be e […truncated by emendrix: 1643 characters omitted…]
 
-**INSERTED · Art. 32a — Report** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 32a — Report** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32018R0825`
 
@@ -458,7 +458,7 @@ The new article also requires the Commission to submit a periodic review of the 
 > The Report shall also include how social and environmental standards have been considered and taken into account in the investigations. Such standards shall cover those embodied in multilateral environmental agreements to which the Union is party and in ILO Conventions listed in Annex Ia to this Regulation, as well as equivalent national legislation of the exporting country.
 > 2. By 9 June 2023 and every five years thereafter, the Commission shall submit, to the European Parliament and to the Co […truncated by emendrix: 328 characters omitted…]
 
-**INSERTED · Art. 32b — Exercise of the delegation** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 32b — Exercise of the delegation** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32018R0825`
 
@@ -480,7 +480,7 @@ A new Article 32b has been added, setting out the conditions under which the Com
 
 *amended by* `32018R0825`
 
-**DISPUTED** — seen by corpus metadata, not by the structural diff, the instruction parse
+**DISPUTED** — no text, named by corpus metadata alone: seen by corpus metadata, not by the structural diff, the instruction parse
 
 *No explanation shipped — the structural diff did not see this change, so it carries no text; another signal named the unit and the disagreement ships marked disputed.*
 

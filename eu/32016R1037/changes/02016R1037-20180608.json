@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.5",
   "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
   "act": {
     "corpus": "eu",
@@ -52,6 +52,7 @@
         "changed_within": [
           "AR 9 PA 1 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -59,6 +60,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -88,7 +90,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -151,6 +155,7 @@
           "AR 10 PA 1 ALN 4",
           "AR 10 PA 1a"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -158,6 +163,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -187,7 +193,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -288,6 +296,7 @@
           "AR 11 PA 11",
           "AR 11 PA 12"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -295,6 +304,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -324,7 +334,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -429,6 +441,7 @@
           "AR 12 PA 1a",
           "AR 12 PA 1b"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -436,6 +449,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [
           "2020-06-09"
@@ -468,7 +482,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -561,6 +577,7 @@
           "AR 13 PA 4 ALN 1",
           "AR 13 PA 4 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -568,6 +585,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -597,7 +615,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -721,6 +741,7 @@
         "changed_within": [
           "AR 14 PA 5 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -728,6 +749,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -757,7 +779,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -786,6 +810,7 @@
           "AR 15 PA 1 ALN 4",
           "AR 15 PA 1 ALN 5"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -793,6 +818,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -822,7 +848,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -901,6 +929,7 @@
         "changed_within": [
           "AR 18 PA 1 ALN 2"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -908,6 +937,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -937,7 +967,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1018,6 +1050,7 @@
           "AR 23 PA 6 ALN 2",
           "AR 23 PA 6 ALN 3"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1025,6 +1058,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -1054,7 +1088,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1171,6 +1207,7 @@
           "AR 24 PA 6 ALN 1",
           "AR 24 PA 8"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1178,6 +1215,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -1207,7 +1245,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1303,6 +1343,7 @@
         "after": "Article 24a\nContinental shelf of a Member State or exclusive economic zone\n1. A countervailing duty may also be imposed on any subsidised product brought in significant quantities to an artificial island, a fixed or floating installation or any other structure in the continental shelf of a Member State or the exclusive economic zone declared by a Member State pursuant to UNCLOS, where this would cause injury to the Union industry. The Commission shall adopt implementing acts laying down the conditions for the incurrence of such duties, as well as the procedures relating to the notification and declaration of such products and the payment of such duties, including recovery, repayment and remission (customs tool). Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 25(3).\n2. The Commission shall only impose duties as referred to in paragraph 1 as of the date the customs tool referred to in paragraph 1 is operational. The Commission shall inform all economic operators that the customs tool is operational by separate publication in the Official Journal of the European Union.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1310,12 +1351,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1340,7 +1382,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1409,6 +1453,7 @@
           "AR 27 PA 1 ALN 1 PTA (b)",
           "AR 27 PA 2 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1416,6 +1461,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -1445,7 +1491,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1522,6 +1570,7 @@
         "after": "Article 29a\nInformation at provisional stage\n1. Union producers, importers and exporters and their representative associations, and the country of origin and/or export, may request information on the planned imposition of provisional duties. Requests for such information shall be made in writing within the time limit prescribed in the notice of initiation. Such information shall be provided to those parties three weeks before the imposition of provisional duties. Such information shall include: a summary of the proposed duties for information purposes only, and details of the calculation of the amount of the countervailable subsidy and the margin adequate to remove the injury to the Union industry, due account being taken of the need to respect the confidentiality obligations contained in Article 29. Parties shall have a period of three working days from the supply of such information to provide comments on the accuracy of the calculations.\n2. In cases where it is intended not to impose provisional duties but to continue the investigation, interested parties shall be informed of the non-imposition of duties three weeks before the expiry of the deadline mentioned in Article 12(1) for the imposition of provisional duties.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1529,12 +1578,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1559,7 +1609,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1626,6 +1678,7 @@
           "AR 31 PA 2 ALN 1",
           "AR 31 PA 4 ALN 1"
         ],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1633,6 +1686,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -1662,7 +1716,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1752,6 +1808,7 @@
         "after": "Article 32a\nReport\n1. The Commission shall, with due regard to the protection of confidential information within the meaning of Article 29, present an annual report on the application and implementation of this Regulation to the European Parliament and to the Council.\nThat report shall include information about the application of provisional and definitive measures, the termination of investigations without measures, undertakings, reinvestigations, reviews, significant distortions and verification visits, and the activities of the various bodies responsible for monitoring the implementation of this Regulation and fulfilment of the obligations arising therefrom. The report shall also cover the use of trade defence instruments by third countries targeting the Union and appeals against the measures imposed. It shall include the activities of the Hearing Officer of the Commission’s Directorate General for Trade and those of the SME Helpdesk in relation to the application of this Regulation.\nThe Report shall also include how social and environmental standards have been considered and taken into account in the investigations. Such standards shall cover those embodied in multilateral environmental agreements to which the Union is party and in ILO Conventions listed in Annex Ia to this Regulation, as well as equivalent national legislation of the exporting country.\n2. By 9 June 2023 and every five years thereafter, the Commission shall submit, to the European Parliament and to the Council, a review of the application of the third and fourth subparagraphs of Article 12(1), the third and fourth subparagraphs of Article 13(1), and of the third and fourth subparagraphs of Article 15(1), including an evaluation of this application. Such a review may, where appropriate, be accompanied by a legislative proposal.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1759,12 +1816,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1789,7 +1847,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1853,6 +1913,7 @@
         "after": "Article 32b\nExercise of the delegation\n1. The power to adopt delegated acts is conferred on the Commission subject to the conditions laid down in this Article.\n2. The power to adopt delegated acts referred to in Article 12(1) shall be conferred on the Commission for period of two years from 8 June 2018 and it can be exercised only once.\n3. The delegation of power referred to in Article 12(1) may be revoked at any time by the European Parliament or by the Council. A decision to revoke shall put an end to the delegation of the power specified in that decision. It shall take effect the day following the publication of the decision in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.\n4. Before adopting a delegated act, the Commission shall consult experts designated by each Member State in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making\nOJ L 123, 12.5.2016, p. 1..\n5. As soon as it adopts a delegated act, the Commission shall notify it simultaneously to the European Parliament and to the Council.\n6. A delegated act adopted pursuant to Article 12(1) shall enter into force only if no objection has been expressed either by the European Parliament or by the Council within a period of two months of notification of that act to the European Parliament and to the Council or if, before the expiry of that period, the European Parliament and the Council have both informed the Commission that they will not object. That period shall be extended by two months at the initiative of the European Parliament or of the Council.",
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1860,12 +1921,13 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
         "applies_from": {
           "kind": "unknown",
-          "reason": "an inserted provision states its own application date only in prose"
+          "reason": "no application date was read for this inserted provision"
         },
         "signals": {
           "structural_diff": {
@@ -1890,7 +1952,9 @@
             ]
           }
         },
-        "disputed": false
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
       },
       "outcome": "passed",
       "sentences": [
@@ -1935,6 +1999,7 @@
         "after": null,
         "previous_location": null,
         "changed_within": [],
+        "table_entries": null,
         "amending_acts": [
           {
             "corpus": "eu",
@@ -1942,6 +2007,7 @@
             "display_name": null
           }
         ],
+        "corrected_by": [],
         "dates_removed": [],
         "dates_added": [],
         "in_force": "2018-06-08",
@@ -1968,7 +2034,9 @@
             "change_types": []
           }
         },
-        "disputed": true
+        "disputed": true,
+        "dispute_reason": "textless_metadata_only",
+        "same_letters": false
       },
       "outcome": "unexplained",
       "sentences": [],
@@ -2008,7 +2076,8 @@
           "AR 32b"
         ],
         "note": null,
-        "claims": []
+        "claims": [],
+        "groups": []
       },
       {
         "signal": "corpus_metadata",
@@ -2408,7 +2477,8 @@
               "display_name": null
             }
           }
-        ]
+        ],
+        "groups": []
       },
       {
         "signal": "instruction_parse",
@@ -2763,7 +2833,8 @@
               "display_name": "Regulation (EU) 2018/825 of the European Parliament and of the Council of 30 May 2018 amending Regulation (EU) 2016/1036 on protection against dumped imports from countries not members of the European Union and Regulation (EU) 2016/1037 on protection against subsidised imports from countries not members of the European Union"
             }
           }
-        ]
+        ],
+        "groups": []
       }
     ],
     "agreements": [
@@ -2776,7 +2847,8 @@
         "precision": 1.0,
         "recall": 0.9411764705882353,
         "f1": 0.9696969696969697,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "structural_diff",
@@ -2787,7 +2859,8 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       },
       {
         "left": "corpus_metadata",
@@ -2798,7 +2871,8 @@
         "precision": 0.9411764705882353,
         "recall": 1.0,
         "f1": 0.9696969696969697,
-        "kind_mismatches": 0
+        "kind_mismatches": 0,
+        "group_confirmed": 0
       }
     ],
     "disagreements": [
@@ -2824,7 +2898,9 @@
     ],
     "metadata_only_units": [
       "AN Ia"
-    ]
+    ],
+    "instruction_only_units": [],
+    "group_only_units": []
   },
   "explain": {
     "model_id": "openrouter:anthropic/claude-sonnet-5",
@@ -2900,6 +2976,20 @@
         "schema_repairs": 0
       },
       "coordinates_checked": true
+    },
+    {
+      "kind": "reasons",
+      "repaired_on": "2026-12-26",
+      "addressed": 4,
+      "repaired": 4,
+      "remaining": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "schema_repairs": 0
+      },
+      "coordinates_checked": false
     }
   ],
   "evidence": [
