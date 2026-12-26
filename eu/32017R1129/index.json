@@ -348,10 +348,10 @@
       "in_force": [
         "2021-03-18"
       ],
-      "updated_on": "2026-12-25",
+      "updated_on": "2026-12-26",
       "schema_version": "1.5",
       "path": "eu/32017R1129/changes/02017R1129-20210318.json",
-      "sha256": "337f7fc9e6aa6b800a455585ae53a954416c9ba065cf26940a579a62fc81ce22",
+      "sha256": "98942cc0cfbcd9549b5fb9c38fd4d9d4f17cd47943d8d754e7b2a9dc95e0c5d9",
       "diff_only": false,
       "counts": {
         "touched": 10,
@@ -382,6 +382,10 @@
         {
           "kind": "places",
           "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,

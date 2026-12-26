@@ -1617,7 +1617,7 @@ No such paragraph 12a appears in the earlier version of the article. [Art. 7, v1
 > (a) be presented and laid out in a way that is easy to read, using characters of readable size;
 > (b) be written in a language and a style that facilitate the understanding of the information, in particular, in l […truncated by emendrix: 13397 characters omitted…]
 
-**INSERTED · Art. 14a — EU Recovery prospectus** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 14a — EU Recovery prospectus** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0337`
 
@@ -1729,7 +1729,7 @@ Paragraphs 1, 2, 3, 4, 5, 6 and 7 remain unchanged between the two versions. [Ar
 > Such a supplement shall be approved in the same way as a prospectus in a maximum of five working days and published in accordance with at least the same arrangements as were applied when the original prospectus was published in accordance with Article 21. The summary, and any translations thereof, shall also be supplemented, where necessary, to take into account the new information included in the supplement.
 > 2. Where the prospectus relates to an offer of securities to the public, investors who have already agreed to purchase or subscribe for the securities before the supplement is published shall have the right, exercisable within two working days after the publication of the supplement, to withdraw their acceptances, provided that the significant new factor, material mistake or material inaccuracy referred to in paragraph 1 arose or was noted before the closing of the offer period or the delivery of the securities, whichever occurs first. That period may be extended by the issuer or the offeror. The […truncated by emendrix: 5886 characters omitted…]
 
-**INSERTED · Art. 47a — Time limitation of the EU Recovery prospectus regime** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 47a — Time limitation of the EU Recovery prospectus regime** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0337`
 

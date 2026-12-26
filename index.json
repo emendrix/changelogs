@@ -667,7 +667,7 @@
       "key": "32017R1129",
       "title": "Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (Text with EEA relevance)",
       "index": "eu/32017R1129/index.json",
-      "index_sha256": "8dda917da238b6ba5f0ca240b3574cb39edc45bca490627cec898cd0d55eb8f3",
+      "index_sha256": "d6fd3c1b1b30b87743b21056656ece0f5765931806833ee13e477bcf8a6d0864",
       "events": 8,
       "changes": 61,
       "provisions": 40,
@@ -675,7 +675,7 @@
       "newest_version": "02017R1129-20270130",
       "newest_in_force": "2027-01-30",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
