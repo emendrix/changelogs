@@ -667,7 +667,7 @@ Paragraph 1b sets out requirements for a data carrier linking to a digital label
 > 4. The shape, colour and the size of a hazard pictogram as well as the dimensions of the label shall be as set out in section 1.2.1 of Annex I.
 > 5. A label shall not be required when the label elemen […truncated by emendrix: 204 characters omitted…]
 
-**INSERTED · Art. 34a — Physical and digital labelling** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 34a — Physical and digital labelling** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2865`
 
@@ -686,7 +686,7 @@ It also states that where information is provided through a digital label, the r
 > Where the label elements set out in section 1.6 of Annex I are provided on a digital label only, suppliers shall, upon oral or written request or when the digital label is temporarily unavailable at the time of purchase of the substance or mixture, provide those label elements by alternative means. Suppliers shall provide those elements independently of a purchase and free of charge.
 > 3. Where the information is provided through a digital label, the requirements for digital labels set out in Article 34b shall apply.
 
-**INSERTED · Art. 34b — Requirements for digital labelling** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 34b — Requirements for digital labelling** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2865`
 
@@ -846,7 +846,7 @@ Two new provisions were added: one prohibiting advertisements from containing st
 > 3. Any advertisement for a substance or a mixture classified as hazardous shall not contain statements that are not to appear on the label or packaging of that substance or mixture in accordance with Article 25(4).
 > 4. By way of derogation from paragraphs 1 and 2, the hazard pictograms and signal words may be omitted where the advertisement is non-visual.
 
-**INSERTED · Art. 48a — Distance sales offers** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 48a — Distance sales offers** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32024R2865`
 
