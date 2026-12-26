@@ -6553,7 +6553,7 @@ All of its provisions, including the list of covered products, the conditions fo
 > A producer organisation fulfils the objectives mentioned in this paragraph provided that the pursuit of those objectives leads to the integration of activities and such integration is likely to generate significant efficiencies so that the activities of the producer organisation overall contribute to the fulfilment of the objectives of Article 39 TFEU.
 > This c […truncated by emendrix: 3954 characters omitted…]
 
-**INSERTED · Art. 172a — Value-sharing** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 172a — Value-sharing** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32017R2393`
 
