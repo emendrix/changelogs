@@ -12221,7 +12221,7 @@ It also designates EBA as the collection body, tasks EBA with developing impleme
 
 ---
 
-**INSERTED · Art. 104a — Reclassification of a position** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 104a — Reclassification of a position** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
@@ -12272,7 +12272,7 @@ New paragraphs 4 through 7 have been added covering equity derivative internal h
 > 3. Where an institution hedges a non-trading book credit risk exposure or counterparty risk exposure using a credit derivative booked in its trading book, that credit derivative position shall be recognised as an internal hedge of the non-trading book credit risk exposure or counterparty risk exposure for the purpose of calculating the risk-weighted exposure amounts referred to in point (a) of Article 92(3) where the institution enters into another credit derivative transaction with an eligible third party protection provider that meets the requirements for unfunded credit protection in the non-trading book and perfectly offsets the market risk of the internal hedge.
 > Both an internal hedge recognised in accordance with the first subparagraph and the […truncated by emendrix: 3793 characters omitted…]
 
-**INSERTED · Art. 204a — Eligible types of equity derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 204a — Eligible types of equity derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0876`
 
