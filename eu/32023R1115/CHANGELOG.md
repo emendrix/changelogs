@@ -169,7 +169,7 @@ Paragraph 7 now refers to communicating reference numbers of due diligence state
 > 3. By making the due diligence statement available to competent authorities or, in the case of micro or small primary operators, by submitting the simplified declaration referred to in Article 4a, the operator shall assume responsibility for the compliance of the relevant product with Article 3. Operators shall keep a record of the due diligence statements for five years from the date the statement is submitted through the information system referred to in Article 33.
 > 4. Operators shall not place r […truncated by emendrix: 1436 characters omitted…]
 
-**INSERTED · Art. 4a — Simplified regime for micro or small primary operators** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 4a — Simplified regime for micro or small primary operators** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2650`
 
@@ -902,7 +902,7 @@ Item 4, which in the earlier version covered the reference number for operators 
 > 2. Harmonised System code, free-text description, including the trade name as well as, where applicable, the full scientific name, and quantity of the relevant product that the operator intends to place on the market or export. For relevant products entering or leaving the market, the quantity is to be expressed in kilograms of net mass and, where applicable, in the supplementary unit set out in Annex I to Regulation (EEC) No 2658/87 against the indicated Harmonised System code or, in all other cases, expressed in net mass specifying a percentage estimate or deviation or, where applicable, volume or number of items. A supplementary unit is applicable where it is defined consistently for all possible subheadings under the Harmonised System code referred to in the due diligence statement.
 > 3. Country of production and the geolocation of all plots of land where the relevant commodities were produced. For relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle […truncated by emendrix: 624 characters omitted…]
 
-**INSERTED · Annex III — Simplified declaration for micro or small primary operators** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Annex III — Simplified declaration for micro or small primary operators** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32025R2650`
 

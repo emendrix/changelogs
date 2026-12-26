@@ -922,7 +922,7 @@
       "key": "32023R1115",
       "title": "Regulation (EU) 2023/1115 of the European Parliament and of the Council of 31 May 2023 on the making available on the Union market and the export from the Union of certain commodities and products associated with deforestation and forest degradation and repealing Regulation (EU) No 995/2010 (Text with EEA relevance)",
       "index": "eu/32023R1115/index.json",
-      "index_sha256": "0a8654ef29571bde89b84344312a97ac8e44aa6582b7d2c2780f9e904ec34543",
+      "index_sha256": "aec687ebc35d5eddb072af693f19baf4dba0fdbd2e9597c085a3dd3068aafb7e",
       "events": 3,
       "changes": 34,
       "provisions": 31,
@@ -930,7 +930,7 @@
       "newest_version": "02023R1115-20260918",
       "newest_in_force": "2026-09-18",
       "first_detected_on": "2026-08-12",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-26"
     },
     {
       "corpus": "eu",
