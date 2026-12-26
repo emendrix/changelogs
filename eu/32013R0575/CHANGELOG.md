@@ -30417,7 +30417,7 @@ The rules for exposure values of derivatives, off-balance sheet items, and repur
 > (b) physical or financial collateral, guarantees or credit risk mitigation purchased shall not be used to reduce exposure values of assets;
 > (c) loans […truncated by emendrix: 4757 characters omitted…]
 
-**INSERTED · Art. 429a — Exposure value of derivatives** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 429a — Exposure value of derivatives** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32015R0062`, `32018R0405`
 
@@ -30435,7 +30435,7 @@ It also permits, as a derogation, use of an alternative method for certain contr
 > 2. Where the provision of collateral related to derivatives contracts reduces the amount of assets under the applicable accounting framework, institutions shall reverse that reduction.
 > 3. For the purposes of paragraph 1, institutions may deduct variation margin received in cash from the counterparty from the current replacement cost portion of the exposure value in so far as under the applicable accounting framework the variation margin has not already be […truncated by emendrix: 5742 characters omitted…]
 
-**INSERTED · Art. 429b — Counterparty credit risk add-on for repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 429b — Counterparty credit risk add-on for repurchase transactions, securities or commodities lending or borrowing transactions, long settlement transactions and margin lending transactions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32015R0062`, `32018R0405`
 
