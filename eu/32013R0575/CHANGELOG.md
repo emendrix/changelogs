@@ -26531,7 +26531,7 @@ Point (l), which addresses foreseeable tax charges relating to Common Equity Tie
 > (h) the applicable amount of direct, indirect and synthetic holdings by the institution of Common Equity Tier 1 instruments of financial sector entities where the institution does not have a significant investment in those entities;
 > (i) the applicable amount of direct, indirect and synthetic holdings by the institution of the Common Equity Tier 1 […truncated by emendrix: 2960 characters omitted…]
 
-**INSERTED · Art. 47a — Non-performing exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 47a — Non-performing exposures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0630`
 
@@ -26548,7 +26548,7 @@ A new Article 47a is added, setting out definitions and criteria for non-perform
 > For the purposes of point (m) of Article 36(1), the exposure value of a debt instrument that was purchased at a price lower than the amount owed by the debtor shall include the difference between the purchase price and the amount owed by the debtor.
 > For the purposes of point (m) of Article 36(1), the exposure value of a loan commi […truncated by emendrix: 4745 characters omitted…]
 
-**INSERTED · Art. 47b — Forbearance measures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 47b — Forbearance measures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0630`
 
@@ -26569,7 +26569,7 @@ It further sets out a list of situations that count as forbearance measures, a s
 > (c) the exposure under the initial contract terms was classified as non-performing before the modification to the contract terms or would have been classified as non-performing in the absence of modification to the contract terms;
 > (d) the m […truncated by emendrix: 1884 characters omitted…]
 
-**INSERTED · Art. 47c — Deduction for non-performing exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 47c — Deduction for non-performing exposures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0630`
 
@@ -26709,7 +26709,7 @@ The same point also now adds a reference to point (m) of Article 36(1) alongside
 > (a) for overdrafts, days past due commence once an obligor has breached an advised limit, has been advised a limit smaller than current outstandings, or has drawn credit without authorisation and the underlying amount is material;
 > (b) for the purposes of point (a), an advised limit comprises any […truncated by emendrix: 3272 characters omitted…]
 
-**INSERTED · Art. 469a — Derogation from deductions from Common Equity Tier 1 items for non-performing exposures** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 469a — Derogation from deductions from Common Equity Tier 1 items for non-performing exposures** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0630`
 
