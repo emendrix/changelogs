@@ -2044,7 +2044,7 @@ In point (24)(a)(i), the reference to input data contributed from a trading venu
 > (b) collecting, analysing or processing input data for the purpose of determining a benchmark; and
 > (c) determining a benchmark through the application of […truncated by emendrix: 15464 characters omitted…]
 
-**INSERTED · Art. 18a — Spot foreign exchange benchmarks** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 18a — Spot foreign exchange benchmarks** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0168`
 
@@ -2062,7 +2062,7 @@ The new article also directs the Commission to hold a public consultation by 31 
 > 2. By 31 December 2022, the Commission shall conduct a public consultation to identify spot foreign exchange benchmarks that fulfil the criteria laid down in paragraph 1.
 > 3. By 15 June 2023, the Commission shall adopt a delegated act in accordance with Article 49 to create a list of spot foreign exchange benchmarks that fulfil the criteria laid down in paragraph 1 of this Article. The Commission shall update that list as appropriate.
 
-**INSERTED · Art. 23a — Scope of the statutory replacement of a benchmark** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23a — Scope of the statutory replacement of a benchmark** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0168`
 
@@ -2076,7 +2076,7 @@ A new Article 23a is added, setting out that the Chapter's rules on statutory re
 > (a) any contract, or any financial instrument as defined in Directive 2014/65/EU, that references a benchmark and is subject to the law of one of the Member States; and
 > (b) any contract, the parties to which are all established in the Union, that references a benchmark and that is subject to the law of a third country and where that law does not provide for the orderly wind-down of a benchmark.
 
-**INSERTED · Art. 23b — Replacement of a benchmark by Union law** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23b — Replacement of a benchmark by Union law** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0168`
 
@@ -2096,7 +2096,7 @@ The new article covers which benchmarks it applies to, the triggering events for
 > (a) the competent authority for the administrator of that benchmark has issued a public statement, or has published information, in which it is announced that that benchmark no longer reflects the underlying market or economic reality; in the case of a benchmark designated as critical by an implementing act adopted pursuant to point (a) or (c) of Article 20(1), the competent authority shall make such an announcement only where, following the exercise of the powers set out in Article 23, the benchmark still does not reflect the underlying market or economic reality;
 > (b) the administrator of that benchmark, or a person acting on behalf of that administrator, has issued a public statement, or has published information, or such public statement has been made or such information has been publis […truncated by emendrix: 6474 characters omitted…]
 
-**INSERTED · Art. 23c — Replacement of a benchmark by national law** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 23c — Replacement of a benchmark by national law** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32021R0168`
 
