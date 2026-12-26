@@ -15,10 +15,10 @@
         "2029-08-19",
         "2030-03-19"
       ],
-      "updated_on": "2026-12-25",
+      "updated_on": "2026-12-26",
       "schema_version": "1.5",
       "path": "eu/32013R1308/changes/02013R1308-20300319.json",
-      "sha256": "1a3099aab78d2b4a4964203fb78b3406dffa186029b9a8f67607c0f173435ff4",
+      "sha256": "c360c46d74ece948746898268728567805edf6be19cca08687db6ee61676464a",
       "diff_only": false,
       "counts": {
         "touched": 9,
@@ -41,6 +41,10 @@
         {
           "kind": "corrections",
           "repaired_on": "2026-12-25"
+        },
+        {
+          "kind": "reasons",
+          "repaired_on": "2026-12-26"
         }
       ],
       "evidence": true,

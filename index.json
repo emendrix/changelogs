@@ -292,7 +292,7 @@
       "key": "32013R1308",
       "title": "Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007",
       "index": "eu/32013R1308/index.json",
-      "index_sha256": "afc5a43bfa9c7cef8c1dc4e010d79e3c8dd0eed5979eaed5927cc87938cdd720",
+      "index_sha256": "71ec898aedbed6e2deaaa1da4fbc15cd29c645f1ab8bc31821772ef7941ea602",
       "events": 15,
       "changes": 272,
       "provisions": 191,

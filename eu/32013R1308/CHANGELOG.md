@@ -79,7 +79,7 @@ The revised text also adds a rule stating that when the area condition is no lon
 > De minimis
 > The scheme of authorisations for vine plantings established in this Chapter shall not apply in Member States where the vineyard area has not exceeded 10000 ha in at least three of the previous five marketing years unless the Member State decides to implement the scheme of authorisations. Where the condition of the area not exceeding 10000 ha is no longer fulfilled, the scheme of authorisations for vine plantings shall apply as from the beginning of the marketing year following that in which the condition ceased to be fulfilled.
 
-**INSERTED · Art. 88a — Optional terms for commercial modalities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 88a — Optional terms for commercial modalities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32026R1739`
 
