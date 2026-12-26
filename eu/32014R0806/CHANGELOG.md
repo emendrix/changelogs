@@ -1384,7 +1384,7 @@ In paragraph 11, points (i) and (j) now refer to Articles 12f and 12g instead of
 > 2. The ECB or the relevant national competent authority shall provide the Board with a recovery plan or group recovery plan. The Board shall examine the recovery plan with a view to identifying any actions in the recovery plan which may adversely impact the resolvability of the institution or group and make recommendations to the ECB or the national competent authority on those matters.
 > 3. When drafting a resolution plan, the Board shall assess the extent to which such an entity is resolvable in accordance with this Regulation. An entity shall be deemed to be resolvable if it is feasible and credible for the Board to either liquidate it under normal insolvency proceedings or to resolve it by applying to it resolut […truncated by emendrix: 10548 characters omitted…]
 
-**INSERTED · Art. 10a — Power to prohibit certain distributions** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 10a — Power to prohibit certain distributions** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1433,7 +1433,7 @@ The remaining paragraphs on the Board addressing determinations to national reso
 > 3. When drafting resolution plans in accordance with Article 9, after consulting the competent authorities, national resolution authorities shall determine the requirements for own funds and eligible liabilities, as referred to in Articles 12a to 12i, subject to write-down and conversion powers, which are to be met at all times by the entities referred to in Article 7(3). In that regard the procedure established in Article 31 shall apply.
 > 4. The Board shall make any determination referred to in paragraph 1 of t […truncated by emendrix: 905 characters omitted…]
 
-**INSERTED · Art. 12a — Application and calculation of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12a — Application and calculation of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1452,7 +1452,7 @@ It also newly specifies that this requirement is calculated under Article 12d(3)
 > (a) the total risk exposure amount of the relevant entity referred to in paragraph 1 of this Article, calculated in accordance with Article 92(3) of Regulation (EU) No 575/2013; and
 > (b) the total exposure measure of the relevant entity referred to in paragraph 1 of this Article, calculated in accordance with Articles 429 and 429a of Regulation (EU) No 575/2013.
 
-**INSERTED · Art. 12b — Exemption from the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12b — Exemption from the minimum requirement for own funds and eligible liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1471,7 +1471,7 @@ It also states that institutions exempted from that requirement are not to be in
 > (b) the proceedings referred to in point (a) ensure that creditors of those institutions, including holders of covered bonds, where relevant, bear losses in a way that meets the resolution objectives.
 > 2. Institutions exempted from the requirement laid down in Article 12(1) shall not be part of the consolidation referred to in Article 12f(1).
 
-**INSERTED · Art. 12c — Eligible liabilities for resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12c — Eligible liabilities for resolution entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1491,7 +1491,7 @@ Article 12c is an entirely new provision setting out detailed rules on which lia
 > 2. Liabilities that arise from debt instruments with embedded derivatives, such as structured notes, that meet the conditions of the first subparagraph of paragraph 1, except for point (l) of Article 72a(2) of Regulation (EU) No 575/2013, shall be included in the amount of own funds and eligible liabilities only where one of the following conditions is met:
 > (a) the principal amount of the liability arising from the debt instrument is known at the time of issue, is fixed or increasing, and is not affected by an embedded derivative feature, and the total amount of the liability arising from the debt instrument, including the embedded derivative, can be valued on a daily basis by reference to an active and liqu […truncated by emendrix: 12244 characters omitted…]
 
-**INSERTED · Art. 12d — Determination of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12d — Determination of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1510,7 +1510,7 @@ It covers loss-absorption and recapitalisation amounts, thresholds for entities 
 > (b) the need to ensure, where appropriate, that the resolution entity and its subsidiaries that are institutions or entities referred to in Article 12(1) and (3) but are not resolution entities have sufficient own funds and eligible liabilities to ensure that, if the bail-in tool or write-down and conversion powers, respectively, were to be applied to them, losses could be absorbed and the total capital ratio and, as applicable, the leverage ratio, of the relevant entities can be restored to a level necessary to enable them to continue to comply with the conditions for authorisation and to carry on the activities for which they are authorised under Directive 2013/36/EU or Directive 2014/65/EU;
 > (c) the need to ensure, if the resolution plan anticipates the possibility for certain classes of eligible liabilities to be excluded from bail-in pursuant to Article 27(5) of this Regulation or to be transferred in full to a recipient under a partial transfer, that the resolution entity h […truncated by emendrix: 15893 characters omitted…]
 
-**INSERTED · Art. 12e — Determination of the minimum requirement for own funds and eligible liabilities for resolution entities of G-SIIs and Union material subsidiaries of non-EU G-SIIs** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12e — Determination of the minimum requirement for own funds and eligible liabilities for resolution entities of G-SIIs and Union material subsidiaries of non-EU G-SIIs** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1533,7 +1533,7 @@ It further states that the Board may impose such an additional requirement only 
 > 3. The Board shall impose an additional requirement for own funds and eligible liabilities referred to in point (b) of paragraph 1 and point (b) of paragraph 2 only:
 > (a) where the requirement referred to in point (a) of paragraph 1 or point (a) of paragraph 2 of this Article is not sufficient to fulfil the conditions set […truncated by emendrix: 691 characters omitted…]
 
-**INSERTED · Art. 12f — Application of the minimum requirement for own funds and eligible liabilities to resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12f — Application of the minimum requirement for own funds and eligible liabilities to resolution entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1551,7 +1551,7 @@ It further describes how the Board, together with the group-level resolution aut
 > 2. The Board, after consulting the group-level resolution authority, if that authority is not the Board, and the consolidating supervisor shall determine the requirement referred to in Article 12a(1) for a resolution entity established in a participating Member State at the consolidated resolution group level on the basis of the requirements laid down in Articles 12c to 12e and on the basis of whether the third-country subsidiaries of the group are to be resolved separately under the resolution plan.
 > 3. For resolution groups identified in accordance with point (b) of point (24b) of Article 3(1), the Board shall decide, depending on the features of the solidarity mechanism and of the preferred resolution strategy, which entities in the resolution group are to be required to comply with Article 12d(3) and (4) and Article 12e(1), in order to ensure that the resolution group as a whole complies with paragraphs 1 and 2 of this Article, and how such entities are to do so in conformity with the resolution plan.
 
-**INSERTED · Art. 12g — Application of the minimum requirement for own funds and eligible liabilities to entities that are not themselves resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12g — Application of the minimum requirement for own funds and eligible liabilities to entities that are not themselves resolution entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1571,7 +1571,7 @@ It further specifies the categories of liabilities and own funds that can be use
 > For resolution groups identified in accordance with point (b) of point (24b) of Article 3(1), those credit institutions which are permanently affiliated to a central body, but are not themselves resolution entities, a central body which is not itself a resolution entity, and any resolution entities that are not subject to a requirement under Article 12f(3), shall comply with Article 12d(6) on an individual basis.
 > The requirement referred to in Article 12a(1) for an entity referred to in this paragraph shall be determined on the basis of the requirements laid down in Article 12d […truncated by emendrix: 4943 characters omitted…]
 
-**INSERTED · Art. 12h — Waiver of the minimum requirement for own funds and eligible liabilities applied to entities that are not themselves resolution entities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12h — Waiver of the minimum requirement for own funds and eligible liabilities applied to entities that are not themselves resolution entities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1594,7 +1594,7 @@ It sets two distinct sets of conditions for such a waiver: one applying where th
 > (b) the parent undertaking complies on a consolidated basis with the requirement referred to in Article 12a(1) in that participating Member State;
 > (c) there is no current or foreseen material practical or legal impediment to the prompt transfer of own funds or repayment of liabilities by the parent undertakin […truncated by emendrix: 188 characters omitted…]
 
-**INSERTED · Art. 12i — Waiver for a central body and credit institutions permanently affiliated to a central body** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12i — Waiver for a central body and credit institutions permanently affiliated to a central body** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1614,7 +1614,7 @@ This is a new article giving the Board the possibility to partially or fully wai
 > (e) the relevant resolution group complies with the requirement referred to in Article 12f(3); and,
 > (f) there is no current or foreseen material practical or legal impediment to the prompt transfer of own funds or repaym […truncated by emendrix: 122 characters omitted…]
 
-**INSERTED · Art. 12j — Breaches of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12j — Breaches of the minimum requirement for own funds and eligible liabilities** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
@@ -1637,7 +1637,7 @@ It also adds a requirement that the Board, resolution authorities, and competent
 > Furthermore, the Board or the ECB may carry out an assessment of whether the institution is failing or is likely to fail, in accordance with Article 18.
 > 2. The Board, resolution authorities and competent authorities of participating Member States shall consult each other when they exercise their respective powers referred to in paragraph 1.
 
-**INSERTED · Art. 12k — Transitional and post-resolution arrangements** · applies from: unknown (an inserted provision states its own application date only in prose)
+**INSERTED · Art. 12k — Transitional and post-resolution arrangements** · applies from: unknown (no application date was read for this inserted provision)
 
 *amended by* `32019R0877`
 
