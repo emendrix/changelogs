@@ -14,7 +14,7 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 ## Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and […]
 ### `02018R0848-20241201` → `02018R0848-20250325`
 
-- **Act** `eu:32018R0848` · **In force** 2025-03-18 · **Detected** 2026-09-04
+- **Act** `eu:32018R0848` · **In force** 2025-03-18 · **Detected** 2026-12-30
 - **Touched** 2 provisions — 2 substantive · 0 date-only · 0 with no text · **1 disputed**
 - **Diff** 0 inserted · 2 modified · 0 deleted · 0 renumbered · 0 deferred · 65 unchanged
 - **Gate** 0 sentences quoted verbatim · 1 changes shipped without an explanation
@@ -60,11 +60,11 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 
 *within* `AN III SCT 2 SCT 2.1`
 
-**DISPUTED** — corpus metadata is silent: seen by the structural diff, not by corpus metadata
+**DISPUTED** — found by the structural diff alone: seen by the structural diff, not by corpus metadata, the instruction parse
 
-The paragraph that previously formed the final unnumbered paragraph of point 2.1.3, concerning the presentation of information in points 2.1.1 and 2.1.2 on an accompanying document, has been separated out and given its own numbered heading, 2.1.4. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20241201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20250325#anx_III)
+The paragraph that previously appeared as an unnumbered final paragraph of point 2.1.3, stating that the information in points 2.1.1 and 2.1.2 may be presented solely on an accompanying document, is now given its own numbered point 2.1.4. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20241201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20250325#anx_III)
 
-The wording of that paragraph itself is unchanged between the two versions, so the difference is limited to its numbering and placement as a distinct sub-point. [Annex III, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20241201#anx_III) [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20250325#anx_III)
+The wording of that paragraph itself is unchanged; only its placement and numbering within section 2.1 differ between the two texts. [Annex III, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0848-20250325#anx_III)
 
 *before* (`02018R0848-20241201`)
 

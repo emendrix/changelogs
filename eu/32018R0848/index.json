@@ -8,14 +8,14 @@
     {
       "to_version": "02018R0848-20250325",
       "from_version": "02018R0848-20241201",
-      "detected_on": "2026-09-04",
+      "detected_on": "2026-12-30",
       "in_force": [
         "2025-03-18"
       ],
-      "updated_on": "2026-12-24",
-      "schema_version": "1.3",
+      "updated_on": "2026-12-30",
+      "schema_version": "1.5",
       "path": "eu/32018R0848/changes/02018R0848-20250325.json",
-      "sha256": "2b56c8342cfb475bcd609a329a660e32d0bef8541008531e966093dbbc0a81c0",
+      "sha256": "779e31d1069a2216e6660bd8d24fde934cc1dcec58022d37d8e33cf6a3a37da8",
       "diff_only": false,
       "counts": {
         "touched": 2,
@@ -26,20 +26,7 @@
         "quoted": 0,
         "unexplained": 1
       },
-      "repairs": [
-        {
-          "kind": "corroboration",
-          "repaired_on": "2026-09-05"
-        },
-        {
-          "kind": "signals",
-          "repaired_on": "2026-10-08"
-        },
-        {
-          "kind": "evidence",
-          "repaired_on": "2026-12-24"
-        }
-      ],
+      "repairs": [],
       "evidence": true,
       "metadata_only_units": [],
       "instruction_only_units": [],
@@ -238,7 +225,7 @@
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "observed",
-          "instruction_parse": "unavailable"
+          "instruction_parse": "observed"
         },
         "text": "both",
         "in_force": "2025-03-18",
@@ -252,7 +239,7 @@
           "2009-07-14"
         ],
         "outcome": "unexplained",
-        "unexplained_kind": "",
+        "unexplained_kind": "no_evidence_past_cap",
         "amending_acts": [
           "32025R0405"
         ],
@@ -422,14 +409,14 @@
         "change_type": "MODIFIED",
         "previous_location": null,
         "disputed": true,
-        "dispute_reason": "metadata_silent",
+        "dispute_reason": "both_others_silent",
         "same_letters": false,
         "corrected_by": [],
         "row_note": "",
         "signals": {
           "structural_diff": "observed",
           "corpus_metadata": "absent",
-          "instruction_parse": "unavailable"
+          "instruction_parse": "absent"
         },
         "text": "both",
         "in_force": null,
