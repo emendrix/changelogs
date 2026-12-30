@@ -6,6 +6,33 @@
   "title": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010",
   "events": [
     {
+      "to_version": "02014R0806-20270130",
+      "from_version": "02014R0806-20260611",
+      "detected_on": "2026-12-30",
+      "in_force": [
+        "2027-01-30"
+      ],
+      "updated_on": "2026-12-30",
+      "schema_version": "1.5",
+      "path": "eu/32014R0806/changes/02014R0806-20270130.json",
+      "sha256": "c20ce9fcbda2d33d731ef5cc83040fa5dc8c03e83474f0bb569cf35ffad0cc3e",
+      "diff_only": false,
+      "counts": {
+        "touched": 1,
+        "substantive": 1,
+        "date_only": 0,
+        "textless": 0,
+        "disputed": 0,
+        "quoted": 0,
+        "unexplained": 0
+      },
+      "repairs": [],
+      "evidence": true,
+      "metadata_only_units": [],
+      "instruction_only_units": [],
+      "group_only_units": []
+    },
+    {
       "to_version": "02014R0806-20260611",
       "from_version": "02014R0806-20251110",
       "detected_on": "2026-09-23",
@@ -2268,6 +2295,35 @@
       }
     ],
     "AR 88": [
+      {
+        "version": "02014R0806-20270130",
+        "change_type": "MODIFIED",
+        "previous_location": null,
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false,
+        "corrected_by": [],
+        "row_note": "",
+        "signals": {
+          "structural_diff": "observed",
+          "corpus_metadata": "observed",
+          "instruction_parse": "observed"
+        },
+        "text": "both",
+        "in_force": "2027-01-30",
+        "applies_from": "unchanged",
+        "dates_added": [],
+        "dates_removed": [],
+        "outcome": "passed",
+        "unexplained_kind": "",
+        "amending_acts": [
+          "32025L0001"
+        ],
+        "changed_within": [
+          "AR 88 PA 6 ALN 1"
+        ],
+        "occurrence": 1
+      },
       {
         "version": "02014R0806-20260611",
         "change_type": "MODIFIED",

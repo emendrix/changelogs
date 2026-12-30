@@ -10,6 +10,45 @@ Generated — do not edit by hand. Entries are delimited by `<!-- emendrix:entry
 > Not legal advice: this output is machine-computed from published texts, carries no lawyer's
 > review, and is engineering assistance only.
 
+<!-- emendrix:entry b7f4a1c2-9e3d 02014R0806-20270130 -->
+## Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules […]
+### `02014R0806-20260611` → `02014R0806-20270130`
+
+- **Act** `eu:32014R0806` · **In force** 2027-01-30 · **Detected** 2026-12-30
+- **Touched** 1 provisions — 1 substantive · 0 date-only · 0 with no text · **0 disputed**
+- **Diff** 0 inserted · 1 modified · 0 deleted · 0 renumbered · 0 deferred · 113 unchanged
+- **Gate** 0 sentences quoted verbatim · 0 changes shipped without an explanation
+- **Citations** `v1` = `02014R0806-20260611` · `v2` = `02014R0806-20270130`
+
+---
+
+**MODIFIED · Art. 88 — Professional secrecy and exchange of information** · applies from: unchanged
+
+*within* `AR 88 PA 6 ALN 1` · *amended by* `32025L0001`
+
+In paragraph 6, the list of bodies the Board and other authorities may share information with no longer includes designated authorities as a named category. [Art. 88, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_88) [Art. 88, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20270130#art_88)
+
+The reference to Article 33 in that same paragraph now specifies that it refers to Article 33 of this Regulation, where previously it cited Article 33 without that qualifier. [Art. 88, v1](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_88) [Art. 88, v2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20270130#art_88)
+
+*before* (`02014R0806-20260611`)
+
+> Article 88
+> Professional secrecy and exchange of information
+> 1. Members of the Board, the Vice-Chair, the members of the Board referred to in Article 43(1)(b), the staff of the Board and staff exchanged with or seconded by participating Member States carrying out resolution duties shall be subject to the requirements of professional secrecy pursuant to Article 339 TFEU and the relevant provisions in Union legislation, even after their duties have ceased. They shall in particular be prohibited from disclosing confidential information received during the course of their professional activities or from a competent authority or resolution authority in connection with their functions under this Regulation, to any person or authority, unless it is in the exercise of their functions under this Regulation or in summary or collective form such that entities referred to in Article 2 cannot be identified or with the express and prior consent of the authority or the entity which provided the information.
+> Information subject to the requirements of professional secrecy shall not be disclosed to another public or private entity except where such disclosure is due for the purpose of legal proceedings.
+> Those requirements shall also apply to potential purchasers contacted in order to prepare for the resolution of an entity pursuant to Article 13(3).
+> 2. The Board shall ensure that individuals who provide any service, directly or indirectly, permanently or occasionally, relating to the discharge […truncated by emendrix: 3024 characters omitted…]
+
+*after* (`02014R0806-20270130`)
+
+> Article 88
+> Professional secrecy and exchange of information
+> 1. Members of the Board, the Vice-Chair, the members of the Board referred to in Article 43(1)(b), the staff of the Board and staff exchanged with or seconded by participating Member States carrying out resolution duties shall be subject to the requirements of professional secrecy pursuant to Article 339 TFEU and the relevant provisions in Union legislation, even after their duties have ceased. They shall in particular be prohibited from disclosing confidential information received during the course of their professional activities or from a competent authority or resolution authority in connection with their functions under this Regulation, to any person or authority, unless it is in the exercise of their functions under this Regulation or in summary or collective form such that entities referred to in Article 2 cannot be identified or with the express and prior consent of the authority or the entity which provided the information.
+> Information subject to the requirements of professional secrecy shall not be disclosed to another public or private entity except where such disclosure is due for the purpose of legal proceedings.
+> Those requirements shall also apply to potential purchasers contacted in order to prepare for the resolution of an entity pursuant to Article 13(3).
+> 2. The Board shall ensure that individuals who provide any service, directly or indirectly, permanently or occasionally, relating to the discharge […truncated by emendrix: 3019 characters omitted…]
+<!-- emendrix:entry-end b7f4a1c2-9e3d 02014R0806-20270130 -->
+
 <!-- emendrix:entry b7f4a1c2-9e3d 02014R0806-20260611 -->
 ## Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules […]
 ### `02014R0806-20251110` → `02014R0806-20260611`

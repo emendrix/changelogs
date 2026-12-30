@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.5",
+  "disclaimer": "Not legal advice: this output is machine-computed from published texts, carries no lawyer's review, and is engineering assistance only.",
+  "act": {
+    "corpus": "eu",
+    "key": "32014R0806",
+    "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+  },
+  "from_version": "02014R0806-20260611",
+  "to_version": "02014R0806-20270130",
+  "detected_on": "2026-12-30",
+  "in_force": [
+    "2027-01-30"
+  ],
+  "diff_only": false,
+  "summary": {
+    "inserted": 0,
+    "modified": 1,
+    "deleted": 0,
+    "renumbered": 0,
+    "deferred": 0,
+    "touched_units": 1,
+    "unchanged_units": 113,
+    "disputed": 0
+  },
+  "counts": {
+    "touched": 1,
+    "substantive": 1,
+    "date_only": 0,
+    "textless": 0,
+    "disputed": 0,
+    "quoted": 0,
+    "unexplained": 0
+  },
+  "changes": [
+    {
+      "change": {
+        "change_type": "MODIFIED",
+        "provision": {
+          "act": {
+            "corpus": "eu",
+            "key": "32014R0806",
+            "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+          },
+          "version": "02014R0806-20270130",
+          "location": "AR 88"
+        },
+        "heading": "Professional secrecy and exchange of information",
+        "before": "Article 88\nProfessional secrecy and exchange of information\n1. Members of the Board, the Vice-Chair, the members of the Board referred to in Article 43(1)(b), the staff of the Board and staff exchanged with or seconded by participating Member States carrying out resolution duties shall be subject to the requirements of professional secrecy pursuant to Article 339 TFEU and the relevant provisions in Union legislation, even after their duties have ceased. They shall in particular be prohibited from disclosing confidential information received during the course of their professional activities or from a competent authority or resolution authority in connection with their functions under this Regulation, to any person or authority, unless it is in the exercise of their functions under this Regulation or in summary or collective form such that entities referred to in Article 2 cannot be identified or with the express and prior consent of the authority or the entity which provided the information.\nInformation subject to the requirements of professional secrecy shall not be disclosed to another public or private entity except where such disclosure is due for the purpose of legal proceedings.\nThose requirements shall also apply to potential purchasers contacted in order to prepare for the resolution of an entity pursuant to Article 13(3).\n2. The Board shall ensure that individuals who provide any service, directly or indirectly, permanently or occasionally, relating to the discharge of its duties, including officials and other persons authorised by the Board or appointed by the national resolution authorities to conduct on-site inspections, are subject to the requirements of professional secrecy equivalent to those referred to in paragraph 1.\n3. The requirements of professional secrecy referred to in paragraph 1 shall also apply to observers who attend the Board's meetings and to observers from non-participating Member States who take part in internal resolution teams in accordance with Article 83(3).\n4. The Board shall take the necessary measures to ensure the safe handling and processing of confidential information.\n5. Before any information is disclosed, the Board shall ensure that it does not contain confidential information, in particular, by assessing the effects that the disclosure could have on the public interest as regards financial, monetary or economic policy, on the commercial interests of natural and legal persons, on the purpose of inspections, on investigations and on audits. The procedure for checking the effects of disclosing information shall include a specific assessment of the effects of any disclosure of the contents and details of resolution plans as referred to in Articles 8 and 9, the result of any assessment carried out under Article 10 or the resolution scheme referred to in Article 18.\n6. This Article shall not prevent the Board, the Council, the Commission, the ECB, the national resolution authorities or the national competent authorities, including their employees and experts, from sharing information with each other and with competent ministries, central banks, designated authorities, deposit guarantee schemes, investor compensation schemes, authorities responsible for normal insolvency proceedings, insurance resolution authorities, insurance supervisory authorities, resolution and competent authorities from non-participating Member States, EBA, or, subject to Article 33, third-country authorities that carry out functions equivalent to those of a resolution authority, or, subject to strict confidentiality requirements, with a potential purchaser for the purposes of planning or carrying out a resolution action.\n7. This Article shall not prevent the Board from exchanging information with other authorities as defined in Article 31a(12).\n8. This Article shall not prevent the Board from disclosing its analyses or assessments, including when they are based on information provided by the entities referred to in Article 2 or other authorities as referred to in paragraph 6 of this Article, when the Board assesses that the disclosure would not undermine the protection of the public interest as regards financial, monetary or economic policy and that there is a public interest in disclosing which overrides any other interests referred to in paragraph 5 of this Article. Such disclosure shall be considered to be made by the Board in the exercise of its functions under this Regulation for the purposes of paragraph 1 of this Article.",
+        "after": "Article 88\nProfessional secrecy and exchange of information\n1. Members of the Board, the Vice-Chair, the members of the Board referred to in Article 43(1)(b), the staff of the Board and staff exchanged with or seconded by participating Member States carrying out resolution duties shall be subject to the requirements of professional secrecy pursuant to Article 339 TFEU and the relevant provisions in Union legislation, even after their duties have ceased. They shall in particular be prohibited from disclosing confidential information received during the course of their professional activities or from a competent authority or resolution authority in connection with their functions under this Regulation, to any person or authority, unless it is in the exercise of their functions under this Regulation or in summary or collective form such that entities referred to in Article 2 cannot be identified or with the express and prior consent of the authority or the entity which provided the information.\nInformation subject to the requirements of professional secrecy shall not be disclosed to another public or private entity except where such disclosure is due for the purpose of legal proceedings.\nThose requirements shall also apply to potential purchasers contacted in order to prepare for the resolution of an entity pursuant to Article 13(3).\n2. The Board shall ensure that individuals who provide any service, directly or indirectly, permanently or occasionally, relating to the discharge of its duties, including officials and other persons authorised by the Board or appointed by the national resolution authorities to conduct on-site inspections, are subject to the requirements of professional secrecy equivalent to those referred to in paragraph 1.\n3. The requirements of professional secrecy referred to in paragraph 1 shall also apply to observers who attend the Board's meetings and to observers from non-participating Member States who take part in internal resolution teams in accordance with Article 83(3).\n4. The Board shall take the necessary measures to ensure the safe handling and processing of confidential information.\n5. Before any information is disclosed, the Board shall ensure that it does not contain confidential information, in particular, by assessing the effects that the disclosure could have on the public interest as regards financial, monetary or economic policy, on the commercial interests of natural and legal persons, on the purpose of inspections, on investigations and on audits. The procedure for checking the effects of disclosing information shall include a specific assessment of the effects of any disclosure of the contents and details of resolution plans as referred to in Articles 8 and 9, the result of any assessment carried out under Article 10 or the resolution scheme referred to in Article 18.\n6. This Article shall not prevent the Board, the Council, the Commission, the ECB, the national resolution authorities or the national competent authorities, including their employees and experts, from sharing information with each other and with competent ministries, central banks, deposit guarantee schemes, investor compensation schemes, authorities responsible for normal insolvency proceedings, insurance resolution authorities, insurance supervisory authorities, resolution and competent authorities from non-participating Member States, EBA, or, subject to Article 33 of this Regulation, third-country authorities that carry out functions equivalent to those of a resolution authority, or, subject to strict confidentiality requirements, with a potential purchaser for the purposes of planning or carrying out a resolution action.\n7. This Article shall not prevent the Board from exchanging information with other authorities as defined in Article 31a(12).\n8. This Article shall not prevent the Board from disclosing its analyses or assessments, including when they are based on information provided by the entities referred to in Article 2 or other authorities as referred to in paragraph 6 of this Article, when the Board assesses that the disclosure would not undermine the protection of the public interest as regards financial, monetary or economic policy and that there is a public interest in disclosing which overrides any other interests referred to in paragraph 5 of this Article. Such disclosure shall be considered to be made by the Board in the exercise of its functions under this Regulation for the purposes of paragraph 1 of this Article.",
+        "previous_location": null,
+        "changed_within": [
+          "AR 88 PA 6 ALN 1"
+        ],
+        "table_entries": null,
+        "amending_acts": [
+          {
+            "corpus": "eu",
+            "key": "32025L0001",
+            "display_name": null
+          }
+        ],
+        "corrected_by": [],
+        "dates_removed": [],
+        "dates_added": [],
+        "in_force": "2027-01-30",
+        "applies_from": {
+          "kind": "unchanged"
+        },
+        "signals": {
+          "structural_diff": {
+            "status": "observed",
+            "detail": "structural_diff",
+            "change_types": [
+              "MODIFIED"
+            ]
+          },
+          "corpus_metadata": {
+            "status": "observed",
+            "detail": "32025L0001 R",
+            "change_types": [
+              "MODIFIED"
+            ]
+          },
+          "instruction_parse": {
+            "status": "observed",
+            "detail": "AR 094",
+            "change_types": [
+              "MODIFIED"
+            ]
+          }
+        },
+        "disputed": false,
+        "dispute_reason": null,
+        "same_letters": false
+      },
+      "outcome": "passed",
+      "sentences": [
+        {
+          "text": "In paragraph 6, the list of bodies the Board and other authorities may share information with no longer includes designated authorities as a named category.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0806",
+                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+                },
+                "version": "02014R0806-20260611",
+                "location": "AR 88"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_88",
+              "label": "Art. 88, 02014R0806-20260611"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0806",
+                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+                },
+                "version": "02014R0806-20270130",
+                "location": "AR 88"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20270130#art_88",
+              "label": "Art. 88, 02014R0806-20270130"
+            }
+          ]
+        },
+        {
+          "text": "The reference to Article 33 in that same paragraph now specifies that it refers to Article 33 of this Regulation, where previously it cited Article 33 without that qualifier.",
+          "fallback": false,
+          "citations": [
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0806",
+                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+                },
+                "version": "02014R0806-20260611",
+                "location": "AR 88"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20260611#art_88",
+              "label": "Art. 88, 02014R0806-20260611"
+            },
+            {
+              "ref": {
+                "act": {
+                  "corpus": "eu",
+                  "key": "32014R0806",
+                  "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+                },
+                "version": "02014R0806-20270130",
+                "location": "AR 88"
+              },
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0806-20270130#art_88",
+              "label": "Art. 88, 02014R0806-20270130"
+            }
+          ]
+        }
+      ],
+      "applicability_note": null,
+      "unexplained": "",
+      "unexplained_kind": ""
+    }
+  ],
+  "corroboration": {
+    "act": {
+      "corpus": "eu",
+      "key": "32014R0806",
+      "display_name": "Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010"
+    },
+    "from_version": "02014R0806-20260611",
+    "to_version": "02014R0806-20270130",
+    "signals": [
+      {
+        "signal": "structural_diff",
+        "available": true,
+        "units": [
+          "AR 88"
+        ],
+        "note": null,
+        "claims": [],
+        "groups": []
+      },
+      {
+        "signal": "corpus_metadata",
+        "available": true,
+        "units": [
+          "AR 88"
+        ],
+        "note": "1 annotations in (2026-06-11, 2027-01-30]",
+        "claims": [
+          {
+            "location": "AR 88 PA 6",
+            "change_type": "MODIFIED",
+            "in_force": "2027-01-30",
+            "source": "32025L0001 R",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025L0001",
+              "display_name": null
+            }
+          }
+        ],
+        "groups": []
+      },
+      {
+        "signal": "instruction_parse",
+        "available": true,
+        "units": [
+          "AR 88"
+        ],
+        "note": "32025L0001, 1.000 of its instruction clauses read, 0 dated outside the window, 1 undated and claimed",
+        "claims": [
+          {
+            "location": "AR 88 PA 6",
+            "change_type": "MODIFIED",
+            "in_force": null,
+            "source": "AR 094",
+            "amending_act": {
+              "corpus": "eu",
+              "key": "32025L0001",
+              "display_name": "Directive (EU) 2025/1 of the European Parliament and of the Council of 27 November 2024 establishing a framework for the recovery and resolution of insurance and reinsurance undertakings and amending Directives 2002/47/EC, 2004/25/EC, 2007/36/EC, 2014/59/EU and (EU) 2017/1132 and Regulations (EU) No 1094/2010, (EU) No 648/2012, (EU) No 806/2014 and (EU) 2017/1129 (Text with EEA relevance)"
+            }
+          }
+        ],
+        "groups": []
+      }
+    ],
+    "agreements": [
+      {
+        "left": "structural_diff",
+        "right": "corpus_metadata",
+        "left_units": 1,
+        "right_units": 1,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
+      },
+      {
+        "left": "structural_diff",
+        "right": "instruction_parse",
+        "left_units": 1,
+        "right_units": 1,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
+      },
+      {
+        "left": "corpus_metadata",
+        "right": "instruction_parse",
+        "left_units": 1,
+        "right_units": 1,
+        "shared": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "kind_mismatches": 0,
+        "group_confirmed": 0
+      }
+    ],
+    "disagreements": [],
+    "metadata_only_units": [],
+    "instruction_only_units": [],
+    "group_only_units": []
+  },
+  "explain": {
+    "model_id": "openrouter:anthropic/claude-sonnet-5",
+    "changes": 1,
+    "explained": 1,
+    "unavailable": 0,
+    "replayed": 0,
+    "synthetic": 0,
+    "truncated": 0,
+    "no_evidence": 0,
+    "model_failed": 0,
+    "nothing_to_explain": 0,
+    "provider_unavailable": 0,
+    "usage": {
+      "input_tokens": 4988,
+      "output_tokens": 227,
+      "requests": 1,
+      "schema_repairs": 0
+    }
+  },
+  "gate": {
+    "changes": 1,
+    "passed_first": 1,
+    "passed_on_retry": 0,
+    "fallback": 0,
+    "unexplained": 0,
+    "retries": 0,
+    "sentences": 2,
+    "citations": 4,
+    "citations_rejected": 0,
+    "notes_dropped": 0,
+    "coordinates_unsupported": 0
+  },
+  "repairs": [],
+  "evidence": [
+    {
+      "location": "AR 88",
+      "occurrence": 0,
+      "digest": "sha256:d39d18a653ed137deaf36df5bdd59ee8c83baafd1a895775cf48994295e004e4"
+    }
+  ]
+}
