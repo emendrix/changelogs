@@ -832,15 +832,15 @@
       "key": "32021R0821",
       "title": "Regulation (EU) 2021/821 of the European Parliament and of the Council of 20 May 2021 setting up a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items (recast)",
       "index": "eu/32021R0821/index.json",
-      "index_sha256": "2ac5071646d1bc9261bffd542822abbaae4d7e32b90413c03c4e5103534ffcc0",
-      "events": 8,
-      "changes": 9,
+      "index_sha256": "f132f57b55dd727cc8343eb2e139b83989a171f2259d5ee86e21f2fd5af0ca28",
+      "events": 9,
+      "changes": 10,
       "provisions": 3,
       "disputed": 1,
-      "newest_version": "02021R0821-20260921",
-      "newest_in_force": "2026-09-21",
+      "newest_version": "02021R0821-20261120",
+      "newest_in_force": "2026-11-20",
       "first_detected_on": "2026-08-13",
-      "updated_on": "2026-12-25"
+      "updated_on": "2026-12-30"
     },
     {
       "corpus": "eu",
